@@ -1,0 +1,93 @@
+{
+  "ticker": "GDYN",
+  "quarter": "T3 '26",
+  "call_date": "2026-10-29",
+  "tone": 80,
+  "tone_why": {
+    "it": "Una call euforica dopo un trimestre record e lungamente atteso. Ricavi 114,3 milioni $ (+9,7%, sopra la guidance), EBITDA non-GAAP record 22,9 milioni (20% dei ricavi, contro una guidance di 16,5-17,5 milioni), margine lordo +370 punti base sul trimestre, ricavi da IA +45% e vicini al 32% del totale. I dipendenti calano dell'8,3% mentre i ricavi crescono, e il ricavo per dipendente supera i 100.000 $. Il CEO annuncia il ritorno a una crescita «a doppia cifra» nel 2027 e acquisizioni più grandi. Le cautele sono poche: concentrazione sui primi 10 clienti (63%), margine del T4 un po' più basso, numeri sul 2027 non forniti.",
+    "en": "A euphoric call after a long-awaited record quarter. Revenue $114.3m (+9.7%, above guidance), record non-GAAP EBITDA $22.9m (20% of revenue, vs $16.5-17.5m guidance), gross margin +370bp sequentially, AI revenue +45% and close to 32% of the total. Headcount falls 8.3% while revenue grows, and revenue per employee tops $100,000. The CEO announces a return to \"double-digit\" growth in 2027 and larger acquisitions. Caveats are few: top-10 concentration (63%), a slightly lower Q4 margin, no 2027 numbers."
+  },
+  "guidance": [
+    {
+      "metric": {"it": "Ricavi T4", "en": "Q4 revenue"},
+      "value": {"it": "113,5-115,5 milioni $", "en": "$113.5-115.5m"},
+      "direction": "prima"
+    },
+    {
+      "metric": {"it": "EBITDA non-GAAP T4", "en": "Q4 non-GAAP EBITDA"},
+      "value": {"it": "20-22 milioni $", "en": "$20-22m"},
+      "direction": "prima"
+    },
+    {
+      "metric": {"it": "Margine T4 2026 sul T4 2025", "en": "Q4 2026 margin vs Q4 2025"},
+      "value": {"it": "+300 punti base promessi, già superati nel T3", "en": "+300bp promised, already beaten in Q3"},
+      "direction": "alzata"
+    },
+    {
+      "metric": {"it": "Crescita 2027", "en": "2027 growth"},
+      "value": {"it": "ritorno a una crescita «a doppia cifra» e sostenuta negli anni successivi", "en": "a return to \"healthy double-digit\" growth, sustained in following years"},
+      "direction": "prima"
+    },
+    {
+      "metric": {"it": "Acquisizioni", "en": "Acquisitions"},
+      "value": {"it": "pronti ad acquisire aziende più grandi nel 2027", "en": "ready to acquire larger companies in 2027"},
+      "direction": "prima"
+    }
+  ],
+  "qa": [
+    {
+      "question": {"it": "Cosa è cambiato di più e quanto è sostenibile?", "en": "What changed most and how sustainable is it?"},
+      "answer_summary": {"it": "Cambio strutturale: più progetti a prezzo fisso e IA, uso interno degli strumenti, consolidamento delle funzioni; nessun numero sulla durata.", "en": "Structural change: more fixed-price and AI projects, internal tool use, consolidated functions; no number on durability."},
+      "directness": 3
+    },
+    {
+      "question": {"it": "La crescita del 2027 sarà diffusa o legata a pochi grandi clienti?", "en": "Will 2027 growth be broad or carried by a few big clients?"},
+      "answer_summary": {"it": "«Un po' entrambe»: contratti più lunghi con i clienti esistenti e nuovi clienti dai partner; «troppo presto per dare numeri».", "en": "\"A little bit of both\": longer deals with existing clients and new clients via partners; \"too soon to guide\"."},
+      "directness": 3
+    },
+    {
+      "question": {"it": "Potete crescere a doppia cifra senza nuovi grandi clienti?", "en": "Can you grow double digits without big new wins?"},
+      "answer_summary": {"it": "Sì, «molto chiaramente»: la quota di spesa nei primi 10-20 clienti cresce.", "en": "Yes, \"to be very clear\": wallet share in the top 10-20 clients is growing."},
+      "directness": 5
+    },
+    {
+      "question": {"it": "Come pensare ai margini nel 2027?", "en": "How should we think about 2027 margins?"},
+      "answer_summary": {"it": "«Sapevo che sarebbe arrivata»: i cambiamenti sono strutturali e vicini ai margini storici, ma con investimenti; nessuna cifra.", "en": "\"I knew this was going to come\": changes are structural and near historical margins, but with investment; no figure."},
+      "directness": 2
+    },
+    {
+      "question": {"it": "Il calo dei dipendenti riguarda gli ingegneri?", "en": "Did the headcount cut involve engineers?"},
+      "answer_summary": {"it": "No, quasi tutto personale non ingegneristico; l'utilizzo resta stabile.", "en": "No, almost all non-engineering staff; utilization stays stable."},
+      "directness": 4
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {"it": "Dipendenti e ricavi", "en": "Headcount and revenue"},
+      "from": {"it": "crescita legata al numero di ingegneri", "en": "growth tied to engineer count"},
+      "to": {"it": "«disaccoppiamento» tra ricavi e dipendenti: +9,7% contro -8,3%", "en": "\"decoupling\" of revenue and headcount: +9.7% vs -8.3%"},
+      "note": {"it": "Nuova metrica chiave: ricavo per dipendente sopra 100.000 $.", "en": "A new key metric: revenue per employee above $100,000."}
+    },
+    {
+      "topic": {"it": "Modello di consegna", "en": "Delivery model"},
+      "from": {"it": "verso una consegna nativa con IA", "en": "heading toward AI-native delivery"},
+      "to": {"it": "«oggi è così che consegniamo»: «software factory» e progetti a prezzo fisso", "en": "\"today, it's how we deliver\": a \"software factory\" and fixed-price projects"},
+      "note": {"it": "Margini definiti «nuova norma».", "en": "Margins called \"a new norm\"."}
+    },
+    {
+      "topic": {"it": "Settori", "en": "Verticals"},
+      "from": {"it": "forte dipendenza dal retail", "en": "heavy reliance on retail"},
+      "to": {"it": "tecnologia e finanza dominano i primi clienti; robotica e IA fisica come nuovi fronti", "en": "tech and finance dominate top clients; robotics and physical AI as new fronts"},
+      "note": {"it": "Il retail cresce ancora (+13%) ma pesa meno nel racconto.", "en": "Retail still grows (+13%) but weighs less in the story."}
+    },
+    {
+      "topic": {"it": "Dimensione", "en": "Size"},
+      "from": {"it": "scala come limite", "en": "scale as a limitation"},
+      "to": {"it": "«ora le dimensioni ridotte sono un vantaggio» per i grandi clienti", "en": "\"now, lack of scale is considered a very positive thing\" by large clients"},
+      "note": {"it": "Insieme alla spinta verso acquisizioni più grandi.", "en": "Alongside a push for larger acquisitions."}
+    }
+  ],
+  "file": "GDYN_2026Q3.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}

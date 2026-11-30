@@ -1,0 +1,93 @@
+{
+  "ticker": "ALSN",
+  "quarter": "T3 '26",
+  "call_date": "2026-11-02",
+  "tone": 74,
+  "tone_why": {
+    "it": "Una call forte e sicura dopo la prima integrazione dell'Off-Highway (l'ex attività di Dana). Ricavi 1,53 miliardi $ (+121%), con la parte storica Allison Transmission a un record di 881 milioni (+27%) e tutti e cinque i mercati in crescita; il Nord America on-highway sale del 41% a un record di 462 milioni. EBITDA rettificato 400 milioni (+56%, margine 26,1%), utile per azione 2,90 $ (+59%), flusso di cassa libero +51%. Per il secondo trimestre di fila alza la guidance su ricavi, utili e cassa. I punti deboli sono pochi e detti chiaramente: agricoltura e industria ancora deboli nell'Off-Highway, costi di acciaio e alluminio in aumento, margine Off-Highway al 12,7% nel trimestre stagionalmente più debole.",
+    "en": "A strong, confident call after the first integration of Off-Highway (the former Dana business). Revenue $1.53bn (+121%), with the legacy Allison Transmission unit at a record $881m (+27%) and all five end markets up; North America on-highway rose 41% to a record $462m. Adjusted EBITDA $400m (+56%, 26.1% margin), EPS $2.90 (+59%), free cash flow +51%. For the second quarter running it raises guidance on revenue, earnings and cash. The weak spots are few and plainly stated: agriculture and industrial still soft in Off-Highway, rising steel and aluminium costs, Off-Highway margin at 12.7% in its seasonally weakest quarter."
+  },
+  "guidance": [
+    {
+      "metric": {"it": "Vendite nette 2026", "en": "2026 net sales"},
+      "value": {"it": "5,975-6,075 miliardi $", "en": "$5.975-6.075bn"},
+      "direction": "alzata"
+    },
+    {
+      "metric": {"it": "EBITDA rettificato 2026", "en": "2026 adjusted EBITDA"},
+      "value": {"it": "1,53-1,58 miliardi $, margine circa 25,8% al punto medio", "en": "$1.53-1.58bn, about 25.8% margin at midpoint"},
+      "direction": "alzata"
+    },
+    {
+      "metric": {"it": "Utile netto 2026", "en": "2026 net income"},
+      "value": {"it": "645-685 milioni $, con circa 125 milioni di costi una tantum per l'acquisizione", "en": "$645-685m, including about $125m of one-time acquisition costs"},
+      "direction": "alzata"
+    },
+    {
+      "metric": {"it": "Flusso di cassa libero rettificato 2026", "en": "2026 adjusted free cash flow"},
+      "value": {"it": "850-900 milioni $; investimenti 240-260 milioni", "en": "$850-900m; capex $240-260m"},
+      "direction": "alzata"
+    },
+    {
+      "metric": {"it": "Sinergie Off-Highway", "en": "Off-Highway synergies"},
+      "value": {"it": "120 milioni $, con alta fiducia di realizzarle dal 2027", "en": "$120m, with high confidence of delivery from 2027"},
+      "direction": "confermata"
+    }
+  ],
+  "qa": [
+    {
+      "question": {"it": "Com'è il magazzino dei concessionari e la domanda di camion medi è un acquisto anticipato?", "en": "What is channel inventory and is medium-duty demand a pre-buy?"},
+      "answer_summary": {"it": "Magazzino «normalizzato»; non è anticipo ma domanda arretrata di flotte vecchie, con il noleggio che rientra; vocazionale Classe 8 «robusto».", "en": "Inventory \"somewhat normalized\"; not a pre-buy but pent-up demand from aged fleets, with lease and rental leaning in; Class 8 vocational \"robust\"."},
+      "directness": 5
+    },
+    {
+      "question": {"it": "Dove può arrivare il margine dell'azienda combinata nel lungo periodo?", "en": "Where can the combined company's margin go long term?"},
+      "answer_summary": {"it": "«Molto positivi» grazie a volumi, sinergie e un possibile calo dell'inflazione; nessun obiettivo numerico.", "en": "\"Very positive\" thanks to volume, synergies and possible easing inflation; no numeric target."},
+      "directness": 2
+    },
+    {
+      "question": {"it": "Vedete un'accelerazione dell'elettrificazione e quanto costerà?", "en": "Do you see electrification accelerating and what will it cost?"},
+      "answer_summary": {"it": "La domanda è sulla bassa tensione; nell'alta tensione «non vediamo un'accelerazione»; nessuna cifra sui costi.", "en": "Demand is in low voltage; in high voltage \"we do not see that adoption curve accelerating\"; no cost figure."},
+      "directness": 3
+    },
+    {
+      "question": {"it": "Le spese generali al 7% delle vendite sono il nuovo livello?", "en": "Is SG&A at 7% of sales the new run rate?"},
+      "answer_summary": {"it": "Sì, «una buona stima», aiutata da costi spostati al centro e da minori costi di garanzia.", "en": "Yes, \"a good estimate\", helped by costs moved to the center and lower warranty expense."},
+      "directness": 5
+    },
+    {
+      "question": {"it": "Se il portafoglio ordini difesa 2027 si riempie, quanto cresceranno i volumi?", "en": "If the 2027 defense order book fills, how much will volumes grow?"},
+      "answer_summary": {"it": "Il grande salto è stato nel 2026; il 2027 sarà simile, con un passaggio a nuovi prodotti e clienti fuori dal Nord America.", "en": "The big step-up was in 2026; 2027 will be similar, with a shift to new products and customers outside North America."},
+      "directness": 4
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {"it": "Identità dell'azienda", "en": "Company identity"},
+      "from": {"it": "produttore di trasmissioni automatiche", "en": "an automatic transmission maker"},
+      "to": {"it": "«fornitore integrato di sistemi di propulsione» sotto un unico marchio Allison", "en": "an \"integrated propulsion systems provider\" under a single Allison name"},
+      "note": {"it": "Il racconto di crescita ora poggia su contenuto per veicolo e vendite incrociate.", "en": "The growth story now rests on content per vehicle and cross-selling."}
+    },
+    {
+      "topic": {"it": "Elettrificazione", "en": "Electrification"},
+      "from": {"it": "attesa di standard per l'alta tensione", "en": "waiting for high-voltage standards"},
+      "to": {"it": "portafoglio «agnostico rispetto all'energia» con focus sulla bassa tensione", "en": "an \"energy agnostic\" portfolio focused on low voltage"},
+      "note": {"it": "L'alta tensione esce dal centro del racconto.", "en": "High voltage moves out of the center of the story."}
+    },
+    {
+      "topic": {"it": "Camion medi", "en": "Medium-duty trucks"},
+      "from": {"it": "ripresa graduale", "en": "a gradual ramp"},
+      "to": {"it": "«aumento significativo» con domanda arretrata che prosegue nel 2027", "en": "a \"significant uptick\" with pent-up demand continuing into 2027"},
+      "note": {"it": "Non viene letta come acquisto anticipato alle nuove regole.", "en": "Not read as a pre-buy ahead of new rules."}
+    },
+    {
+      "topic": {"it": "Difesa", "en": "Defense"},
+      "from": {"it": "esposizione al governo degli Stati Uniti", "en": "exposure to the US government"},
+      "to": {"it": "più clienti in Europa e Corea, con il più grande ordine di sempre (BAE Hägglunds, oltre 250 milioni $)", "en": "more customers in Europe and Korea, with the largest order ever (BAE Hägglunds, over $250m)"},
+      "note": {"it": "Crescita piatta nel 2027 dopo il salto del 2026.", "en": "Flat growth in 2027 after the 2026 step-up."}
+    }
+  ],
+  "file": "ALSN_2026Q3.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}

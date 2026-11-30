@@ -1,0 +1,103 @@
+{
+  "ticker": "C",
+  "quarter": "T3 '26",
+  "call_date": "2026-10-13",
+  "tone": 70,
+  "tone_why": {
+    "it": "Una call sicura che sottolinea che «la strategia funziona». Utile netto 5,2 miliardi $ (+17%), utile per azione 2,85 $, rendimento sul capitale tangibile 11,5% (+180 punti base), ricavi +8%, il miglior terzo trimestre da dieci anni. Services cresce del 15% con rendimento al 31%, il wealth porta 38 miliardi di nuovi patrimoni, la qualità del credito resta alta. Alza la guidance sul rendimento 2026 (sopra l'11%) e sul margine d'interesse, conferma 3 miliardi di riacquisti nel trimestre e dividendo +12%. Le cautele: il T4 implica un rendimento a una cifra alta per la stagionalità dei mercati, i requisiti di capitale salgono di 50 punti base entro il 2028 con regole ancora incerte (possibili riacquisti più lenti), e le carte di credito hanno ricavi piatti per i pagamenti ai partner.",
+    "en": "A confident call stressing that \"our strategy is working\". Net income $5.2bn (+17%), EPS $2.85, ROTCE 11.5% (+180bp), revenue +8%, the best third quarter in a decade. Services grows 15% with a 31% return, wealth brings in $38bn of new assets, credit quality stays high. It raises 2026 ROTCE guidance (above 11%) and net interest income guidance, delivers $3bn of buybacks in the quarter and a 12% dividend increase. The caveats: Q4 implies a high-single-digit return on markets seasonality, capital requirements rise 50bp by 2028 under still-uncertain rules (possibly slower buybacks), and cards revenue is flat on partner payments."
+  },
+  "guidance": [
+    {
+      "metric": {"it": "Rendimento sul capitale tangibile 2026", "en": "2026 ROTCE"},
+      "value": {"it": "sopra l'11% (prima: parte alta del 10-11% o poco sopra)", "en": "above 11% (previously the high end of 10-11% or a bit better)"},
+      "direction": "alzata"
+    },
+    {
+      "metric": {"it": "Margine d'interesse esclusi i mercati 2026", "en": "2026 NII ex-markets"},
+      "value": {"it": "crescita tra il 6% medio e alto (inizio anno 5-6%)", "en": "growth in the mid-to-high 6% range (start of year 5-6%)"},
+      "direction": "alzata"
+    },
+    {
+      "metric": {"it": "Perdite su carte di credito Stati Uniti 2026", "en": "2026 US card net credit losses"},
+      "value": {"it": "circa 4%, il basso della forchetta precedente", "en": "about 4%, the low end of the prior range"},
+      "direction": "alzata"
+    },
+    {
+      "metric": {"it": "Efficienza e mercati", "en": "Efficiency and markets"},
+      "value": {"it": "rapporto costi/ricavi sotto il 60%; mercati in calo stagionale nel T4 di circa il 20% o un po' di più", "en": "efficiency ratio below 60%; markets seasonal Q4 decline of about 20% or a bit more"},
+      "direction": "confermata"
+    },
+    {
+      "metric": {"it": "Obiettivi di rendimento", "en": "Return targets"},
+      "value": {"it": "11-13% nel 2027-2028, poi 14-15% in modo sostenibile", "en": "11-13% in 2027-2028, then 14-15% sustainably"},
+      "direction": "confermata"
+    },
+    {
+      "metric": {"it": "Capitale", "en": "Capital"},
+      "value": {"it": "minimo regolamentare dall'11,6% al 12,1% dal gennaio 2028 con le regole attuali; obiettivo CET1 13,1%", "en": "regulatory minimum from 11.6% to 12.1% from January 2028 under current rules; CET1 target 13.1%"},
+      "direction": "confermata"
+    },
+    {
+      "metric": {"it": "Banamex", "en": "Banamex"},
+      "value": {"it": "deconsolidamento nel 2027 con perdita contabile di circa 9 miliardi $ a inizio 2027, lievemente positiva per il CET1; IPO dopo", "en": "deconsolidation in 2027 with about a $9bn CTA loss in early 2027, slightly accretive to CET1; IPO later"},
+      "direction": "prima"
+    }
+  ],
+  "qa": [
+    {
+      "question": {"it": "Cosa implica la guidance per il rendimento del T4 e dei prossimi due anni?", "en": "What does guidance imply for Q4 and next two years' returns?"},
+      "answer_summary": {"it": "Il T4 viene a una cifra alta per la stagionalità; nessun cambio sugli obiettivi 11-13%, testati su vari scenari.", "en": "Q4 lands at high single digits on seasonality; no change to the 11-13% targets, tested across scenarios."},
+      "directness": 4
+    },
+    {
+      "question": {"it": "Quanto degli investimenti anticipati è stato speso nel T3 e su cosa?", "en": "How much of the pulled-forward investment was spent in Q3 and on what?"},
+      "answer_summary": {"it": "Circa metà dei 500 milioni, di cui circa 200 milioni di uscite di personale; tutto dentro i 5 miliardi già previsti.", "en": "About half of the $500m, including about $200m of severance; all within the planned $5bn."},
+      "directness": 5
+    },
+    {
+      "question": {"it": "Potete mantenere il ritmo dei riacquisti con tassi più alti?", "en": "Can you keep the buyback pace with higher rates?"},
+      "answer_summary": {"it": "La CEO privilegia gli investimenti ad alto rendimento; il CFO cita 13,3 miliardi da inizio anno e il percorso di capitale, ma non conferma il ritmo.", "en": "The CEO favours high-return investment; the CFO cites $13.3bn year to date and the capital path, but does not confirm the pace."},
+      "directness": 2
+    },
+    {
+      "question": {"it": "Perché il rendimento di Services dovrebbe scendere dal 30% verso l'obiettivo del 25%?", "en": "Why would Services returns fall from 30% toward the mid-20s target?"},
+      "answer_summary": {"it": "L'obiettivo è sull'intero ciclo; la CEO descrive il «fossato» del business senza spiegare il calo atteso.", "en": "The target is through the cycle; the CEO describes the business's \"moat\" without explaining the expected decline."},
+      "directness": 2
+    },
+    {
+      "question": {"it": "Citi è vittima o beneficiaria dell'IA, anche sul rischio di fuga dei depositi?", "en": "Is Citi an AI victim or beneficiary, including deposit flight risk?"},
+      "answer_summary": {"it": "Beneficiaria: benefici già superiori agli investimenti, spesa verso fornitori tecnologici -30%, 100 processi ridisegnati; «non sono preoccupata» per i depositi. Nessuna cifra sulla spesa in sicurezza informatica.", "en": "Beneficiary: benefits already exceed investments, tech vendor spend -30%, 100 processes re-engineered; \"not worried\" about deposits. No figure on cyber spend."},
+      "directness": 4
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {"it": "Obiettivo di rendimento", "en": "Return target"},
+      "from": {"it": "10-11% nel 2026", "en": "10-11% in 2026"},
+      "to": {"it": "«sopra l'11%», alzato due volte in 30 giorni", "en": "\"above 11%\", raised twice in 30 days"},
+      "note": {"it": "Più fiducia, ma il T4 implicito è debole.", "en": "More confidence, but the implied Q4 is weak."}
+    },
+    {
+      "topic": {"it": "Intelligenza artificiale", "en": "Artificial intelligence"},
+      "from": {"it": "crescita, efficienza, formazione", "en": "growth, efficiency, training"},
+      "to": {"it": "aggiunta la «quarta lente»: difesa informatica contro attori ostili armati di IA", "en": "a \"fourth lens\" added: cyber defense against AI-armed bad actors"},
+      "note": {"it": "Primo spazio dedicato al rischio informatico nell'intervento iniziale.", "en": "The first time cyber risk gets dedicated space in the opening remarks."}
+    },
+    {
+      "topic": {"it": "Contesto economico", "en": "Macro backdrop"},
+      "from": {"it": "economia solida", "en": "a solid economy"},
+      "to": {"it": "condizioni «un po' ammorbidite», energia cara e politica monetaria più stretta, ma prospettiva «positiva»", "en": "conditions \"did soften a bit\", higher energy and tighter policy, but a \"positive\" outlook"},
+      "note": {"it": "Tassi in salita come nuovo vento contrario per clienti marginali.", "en": "Rising rates as a new headwind for marginal borrowers."}
+    },
+    {
+      "topic": {"it": "Capitale e riacquisti", "en": "Capital and buybacks"},
+      "from": {"it": "riacquisti sopra il 2025", "en": "buybacks above 2025"},
+      "to": {"it": "priorità all'investimento in opportunità ad alto rendimento, con regole di capitale ancora incerte", "en": "priority on investing in high-return opportunities, with capital rules still uncertain"},
+      "note": {"it": "Possibile rallentamento dei riacquisti letto dagli analisti.", "en": "Analysts read a possible buyback slowdown."}
+    }
+  ],
+  "file": "C_2026Q3.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}

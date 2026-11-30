@@ -1,0 +1,93 @@
+{
+  "ticker": "VLO",
+  "quarter": "T3 '26",
+  "call_date": "2026-10-22",
+  "tone": 74,
+  "tone_why": {
+    "it": "Un trimestre eccezionale per i margini di raffinazione legati alla crisi in Medio Oriente, raccontato con toni sobri ma molto sicuri. Utile netto 6,8 miliardi $ (23,90 $ per azione contro 3,66 $ un anno prima), utile operativo della raffinazione 8,8 miliardi, raffinerie quasi al massimo, cassa operativa rettificata 7,3 miliardi, cassa in bilancio 9,8 miliardi. Il Golfo del Messico è avvantaggiato perché i noli altissimi abbassano il prezzo del greggio americano. Il management non vede «alcun segno di distruzione della domanda» e giudica i margini «molto sostenibili». Restano cautele: in molte risposte si parla di volatilità, un greggio più caro potrebbe comprimere i margini del diesel e il 2027 potrebbe avere molta manutenzione nel settore.",
+    "en": "An exceptional quarter for refining margins tied to the Middle East crisis, told in sober but very confident tones. Net income $6.8bn ($23.90 per share vs $3.66 a year earlier), refining operating income $8.8bn, refineries near record utilization, adjusted operating cash $7.3bn, $9.8bn of cash on the balance sheet. The Gulf Coast is advantaged because sky-high freight lowers US crude prices. Management sees \"no signs of demand destruction at all\" and calls margins \"very sustainable\". Caveats remain: many answers mention volatility, pricier crude could compress diesel margins and 2027 may bring heavy industry maintenance."
+  },
+  "guidance": [
+    {
+      "metric": {"it": "Volumi di raffinazione T4", "en": "Q4 refining throughput"},
+      "value": {"it": "Golfo 1,855-1,91 milioni di barili al giorno; Mid-Continent 440-460 mila; West Coast 100-110 mila; Nord Atlantico 480-500 mila", "en": "Gulf Coast 1.855-1.91m bpd; Mid-Continent 440-460k; West Coast 100-110k; North Atlantic 480-500k"},
+      "direction": "prima"
+    },
+    {
+      "metric": {"it": "Costi operativi raffinazione T4", "en": "Q4 refining cash opex"},
+      "value": {"it": "4,85 $ al barile", "en": "$4.85 per barrel"},
+      "direction": "prima"
+    },
+    {
+      "metric": {"it": "Investimenti 2026", "en": "2026 capex"},
+      "value": {"it": "circa 2 miliardi $, di cui 1,7 per il mantenimento; riparazione DHT di Port Arthur (250 milioni) completata entro fine anno", "en": "about $2bn, $1.7bn sustaining; Port Arthur DHT repair ($250m) done by year end"},
+      "direction": "confermata"
+    },
+    {
+      "metric": {"it": "Etanolo e diesel rinnovabile T4", "en": "Q4 ethanol and renewable diesel"},
+      "value": {"it": "etanolo 4,9 milioni di galloni al giorno; diesel rinnovabile circa 25 milioni di galloni", "en": "ethanol 4.9m gallons a day; renewable diesel about 25m gallons"},
+      "direction": "prima"
+    },
+    {
+      "metric": {"it": "Cassa e rendimenti agli azionisti", "en": "Cash and shareholder returns"},
+      "value": {"it": "obiettivo di lungo periodo 4-5 miliardi $ invariato; la cassa in eccesso andrà ai soci; payout sopra il 50%", "en": "long-term target $4-5bn unchanged; excess cash will go to owners; payout above 50%"},
+      "direction": "confermata"
+    }
+  ],
+  "qa": [
+    {
+      "question": {"it": "Gli sconti sul greggio sono strutturali o ciclici?", "en": "Are crude differentials structural or cyclical?"},
+      "answer_summary": {"it": "Oggi li spingono i noli (VLCC verso l'Asia a 30-35 $ al barile contro 5 $); a lungo termine la nuova offerta pesante e acida li sostiene.", "en": "Freight drives them today (VLCC to Asia at $30-35 a barrel vs $5); long term, new heavy sour supply supports them."},
+      "directness": 5
+    },
+    {
+      "question": {"it": "Cosa farete con tanta cassa?", "en": "What will you do with so much cash?"},
+      "answer_summary": {"it": "Riserva contro la volatilità; nessun cambio sugli investimenti; alla fine andrà tutta ai soci.", "en": "A buffer against volatility; no change to capex discipline; ultimately it all goes to owners."},
+      "directness": 4
+    },
+    {
+      "question": {"it": "Vedete distruzione della domanda?", "en": "Are you seeing demand destruction?"},
+      "answer_summary": {"it": "No: benzina +4% e distillati +2% nella rete americana; solo il gasolio da riscaldamento nel Regno Unito è in calo del 10%.", "en": "No: gasoline +4% and distillate +2% in the US network; only UK heating oil is down 10%."},
+      "directness": 5
+    },
+    {
+      "question": {"it": "L'amministrazione vuole riaprire raffinerie chiuse: farete ripartire Benicia?", "en": "The administration wants idled refineries reopened: will you restart Benicia?"},
+      "answer_summary": {"it": "No, nessun piano: servirebbero scorte, personale e una lunga manutenzione.", "en": "No, no plans: it would need inventory, staff and an extensive turnaround."},
+      "directness": 5
+    },
+    {
+      "question": {"it": "Con un greggio più caro, i margini del diesel possono comprimersi?", "en": "With higher crude, can diesel margins compress?"},
+      "answer_summary": {"it": "Sì, «è una descrizione corretta»: se il greggio sale, i margini potrebbero ridursi.", "en": "Yes, \"a fair characterization\": if crude runs up, cracks could compress."},
+      "directness": 5
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {"it": "Margini di raffinazione", "en": "Refining margins"},
+      "from": {"it": "volatilità e scorte basse", "en": "volatility and low inventories"},
+      "to": {"it": "ambiente «molto sostenibile» per costi più alti dei concorrenti asiatici", "en": "a \"very sustainable\" environment on higher costs for Asian competitors"},
+      "note": {"it": "Visione di un livello medio del ciclo più alto.", "en": "A view of a higher mid-cycle."}
+    },
+    {
+      "topic": {"it": "Domanda", "en": "Demand"},
+      "from": {"it": "un po' di distruzione della domanda nel Regno Unito", "en": "some demand destruction in the UK"},
+      "to": {"it": "domanda «molto resiliente», «sorpresi» dall'assenza di reazione ai prezzi", "en": "\"very resilient\" demand, \"surprised\" by the lack of price response"},
+      "note": {"it": "Il Regno Unito si è ripreso nel T3.", "en": "The UK recovered in Q3."}
+    },
+    {
+      "topic": {"it": "Greggio pesante", "en": "Heavy crude"},
+      "from": {"it": "flessibilità sul greggio", "en": "crude flexibility"},
+      "to": {"it": "record di greggio venezuelano e possibili investimenti per lavorare più greggio pesante", "en": "a Venezuelan crude record and possible investment to run more heavy sour"},
+      "note": {"it": "Nuova area di crescita e di possibili acquisizioni.", "en": "A new area for growth and possible acquisitions."}
+    },
+    {
+      "topic": {"it": "Dividendo", "en": "Dividend"},
+      "from": {"it": "dividendo come impegno permanente", "en": "the dividend as a permanent commitment"},
+      "to": {"it": "crescita del dividendo «più regolare» con un ciclo medio più alto", "en": "\"more ratable\" dividend growth with a higher mid-cycle"},
+      "note": {"it": "I riacquisti restano lo strumento flessibile.", "en": "Buybacks remain the flexible tool."}
+    }
+  ],
+  "file": "VLO_2026Q3.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}

@@ -1,0 +1,98 @@
+{
+  "ticker": "RMBS",
+  "quarter": "T3 '26",
+  "call_date": "2026-10-26",
+  "tone": 78,
+  "tone_why": {
+    "it": "Un trimestre «davvero eccezionale» con ricavi e utili record sopra la guidance: ricavi 218 milioni $ (+22%), prodotti 114 milioni (+22%, +15% sul trimestre), utile per azione non-GAAP 0,84 $ (+35%), cassa operativa record. La guidance del T4 prevede prodotti +34% e un altro record; la domanda per il 2027 «si rafforza» grazie al rapporto CPU-GPU che cresce con l'IA agentica. Riacquisto accelerato da 100 milioni e investimento in ChipAgents. I limiti sono detti apertamente: MRDIMM partirà più lentamente, i moduli di memoria hanno meno capacità per i prezzi della memoria, i tempi di consegna dei fornitori si allungano e il margine lordo dei prodotti è al fondo della forchetta (60,4%).",
+    "en": "A \"truly exceptional\" quarter with record revenue and earnings above guidance: revenue $218m (+22%), product $114m (+22%, +15% sequentially), non-GAAP EPS $0.84 (+35%), record operating cash. Q4 guidance sees product +34% and another record; 2027 demand is \"strengthening\" as agentic AI lifts CPU-to-GPU ratios. A $100m accelerated buyback and an investment in ChipAgents. The limits are stated openly: MRDIMM will ramp more slowly, memory modules carry less capacity because of memory prices, supplier lead times are lengthening and product gross margin sits at the bottom of the range (60.4%)."
+  },
+  "guidance": [
+    {
+      "metric": {"it": "Ricavi T4", "en": "Q4 revenue"},
+      "value": {"it": "227-233 milioni $; prodotti 127-133 milioni (+34% al punto medio)", "en": "$227-233m; product $127-133m (+34% at midpoint)"},
+      "direction": "prima"
+    },
+    {
+      "metric": {"it": "Utile per azione non-GAAP T4", "en": "Q4 non-GAAP EPS"},
+      "value": {"it": "0,84-0,92 $ (+30% al punto medio)", "en": "$0.84-0.92 (+30% at midpoint)"},
+      "direction": "prima"
+    },
+    {
+      "metric": {"it": "Anno 2026 (implicito)", "en": "Full year 2026 (implied)"},
+      "value": {"it": "ricavi circa +18%, prodotti circa +24%, utile per azione circa +24%", "en": "revenue about +18%, product about +24%, EPS about +24%"},
+      "direction": "prima"
+    },
+    {
+      "metric": {"it": "Silicon IP", "en": "Silicon IP"},
+      "value": {"it": "circa 130 milioni $ l'anno, crescita verso la parte alta del 10-15%", "en": "about $130m a year, growth toward the high end of 10-15%"},
+      "direction": "alzata"
+    },
+    {
+      "metric": {"it": "Margine lordo prodotti", "en": "Product gross margin"},
+      "value": {"it": "60-63% nel breve, lieve miglioramento nel T4; obiettivo di lungo periodo 60-65%", "en": "60-63% near term, slight Q4 uptick; long-term target 60-65%"},
+      "direction": "confermata"
+    },
+    {
+      "metric": {"it": "Opportunità MRDIMM", "en": "MRDIMM opportunity"},
+      "value": {"it": "600 milioni $ in totale, ma con una partenza più lenta del solito", "en": "$600m in total, but with a shallower ramp than usual"},
+      "direction": "ridotta"
+    }
+  ],
+  "qa": [
+    {
+      "question": {"it": "Quanto della crescita del T4 viene da chip accessori o MRDIMM?", "en": "How much of Q4 growth comes from companion chips or MRDIMM?"},
+      "answer_summary": {"it": "Soprattutto la nuova generazione di RCD; i chip accessori crescono ogni trimestre, MRDIMM è «ancora molto modesto».", "en": "Mostly the new RCD generation; companion chips grow each quarter, MRDIMM is \"still very modest\"."},
+      "directness": 4
+    },
+    {
+      "question": {"it": "Perché pensate di guidare MRDIMM se un concorrente ha vinto la prima generazione?", "en": "Why expect leadership in MRDIMM when a competitor won the first generation?"},
+      "answer_summary": {"it": "Non risponde sulla quota: dice che la crescita sarà più lenta, con una sola piattaforma e moduli con meno capacità.", "en": "No answer on share: he says the ramp will be shallower, with one platform and lower-capacity modules."},
+      "directness": 2
+    },
+    {
+      "question": {"it": "Come vedete la stagionalità e la visibilità sul primo semestre 2027?", "en": "How do you see seasonality and visibility into first-half 2027?"},
+      "answer_summary": {"it": "Domanda che si rafforza, migliore visibilità sugli ordini, solita stagionalità; «fiduciosi» sul 2027 senza numeri.", "en": "Strengthening demand, better backlog visibility, usual seasonality; \"confident\" on 2027 without numbers."},
+      "directness": 3
+    },
+    {
+      "question": {"it": "Il margine lordo al fondo della forchetta dipende dal mix o dai costi dei fornitori?", "en": "Is gross margin at the low end due to mix or supplier costs?"},
+      "answer_summary": {"it": "Soprattutto i costi della catena di fornitura, compensati da risparmi; lieve miglioramento nel T4, anno a metà forchetta.", "en": "Mainly supply chain input costs, offset by savings; slight Q4 uptick, full year mid-range."},
+      "directness": 4
+    },
+    {
+      "question": {"it": "I tempi di consegna si allungano e i clienti fanno scorte?", "en": "Are lead times lengthening and are customers building inventory?"},
+      "answer_summary": {"it": "Sì dai fornitori, compensati con scorte proprie; non verso i clienti; i clienti ordinano prima ma non vedono accumulo di scorte.", "en": "Yes from suppliers, offset with own inventory; not to customers; customers order earlier but no inventory build seen."},
+      "directness": 5
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {"it": "Motore della domanda", "en": "Demand driver"},
+      "from": {"it": "aggiornamento dei server e IA", "en": "server refresh and AI"},
+      "to": {"it": "IA agentica che alza il rapporto CPU-GPU e la memoria principale per ogni utente o agente", "en": "agentic AI raising CPU-to-GPU ratios and main memory per user or agent"},
+      "note": {"it": "Nuovo racconto che favorisce i loro chip per la memoria standard.", "en": "A new story that favours their standard-memory chips."}
+    },
+    {
+      "topic": {"it": "Fornitura", "en": "Supply"},
+      "from": {"it": "vincoli di fornitura nel primo semestre", "en": "supply constraints in the first half"},
+      "to": {"it": "«la fornitura resterà tesa» nel 2027, gestita con scorte e bilancio", "en": "\"supply will remain tight\" in 2027, managed with inventory and balance sheet"},
+      "note": {"it": "Scorte in crescita di circa 12 milioni a trimestre.", "en": "Inventory rising by about $12m a quarter."}
+    },
+    {
+      "topic": {"it": "MRDIMM", "en": "MRDIMM"},
+      "from": {"it": "grande opportunità in arrivo", "en": "a big opportunity ahead"},
+      "to": {"it": "crescita «più piatta» delle generazioni precedenti, con «de-specing» della memoria", "en": "a \"shallower\" ramp than past generations, with memory \"de-specing\""},
+      "note": {"it": "Aspettative ridimensionate senza cambiare la cifra di 600 milioni.", "en": "Expectations tempered without changing the $600m figure."}
+    },
+    {
+      "topic": {"it": "Sviluppo prodotto", "en": "Product development"},
+      "from": {"it": "ricerca e sviluppo interna", "en": "in-house R&D"},
+      "to": {"it": "progettazione di chip guidata da agenti di IA con ChipAgents", "en": "AI agent-driven chip design with ChipAgents"},
+      "note": {"it": "Investimento strategico presentato come vantaggio competitivo.", "en": "A strategic investment framed as a competitive edge."}
+    }
+  ],
+  "file": "RMBS_2026Q3.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}

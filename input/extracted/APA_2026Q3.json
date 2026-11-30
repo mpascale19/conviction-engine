@@ -1,0 +1,103 @@
+{
+  "ticker": "APA",
+  "quarter": "T3 '26",
+  "call_date": "2026-11-04",
+  "tone": 72,
+  "tone_why": {
+    "it": "Una call sicura e ordinata, con prezzi alti a favore e molta disciplina sui costi. Utile rettificato 1,94 $ per azione, flusso di cassa libero circa 700 milioni $ nel trimestre e 2,9 miliardi attesi nell'anno (+600 milioni rispetto ad agosto). Produzione di petrolio negli Stati Uniti sopra la guidance e alzata a 124.000 barili al giorno, 537 milioni restituiti ai soci, 450 milioni di debito rimborsato. I risparmi (500 milioni) sono arrivati con due anni di anticipo e c'è un nuovo obiettivo di debito netto di 2 miliardi. Il 2027 prevede investimenti più alti (circa 2,5 miliardi) con produzione piatta e un programma di esplorazione ampio; GranMorgu in Suriname resta in tempo per il 2028. Le cautele: inflazione dei costi a una cifra media e risposte prudenti sui pozzi in Alaska.",
+    "en": "A confident, orderly call, helped by high prices and strong cost discipline. Adjusted EPS $1.94, free cash flow about $700m in the quarter and $2.9bn expected for the year (+$600m vs August). US oil output above guidance and raised to 124,000 barrels a day, $537m returned to shareholders, $450m of debt retired. Savings ($500m) arrived two years early and there is a new $2bn net debt target. 2027 brings higher capex (about $2.5bn) with flat production and a broad exploration program; GranMorgu in Suriname remains on track for 2028. Caveats: mid-single-digit cost inflation and guarded answers on the Alaska wells."
+  },
+  "guidance": [
+    {
+      "metric": {"it": "Flusso di cassa libero 2026", "en": "2026 free cash flow"},
+      "value": {"it": "circa 2,9 miliardi $ (+600 milioni da agosto); altri circa 650 milioni di riacquisti entro fine anno", "en": "about $2.9bn (+$600m vs August); about $650m more buybacks by year end"},
+      "direction": "alzata"
+    },
+    {
+      "metric": {"it": "Produzione di petrolio negli Stati Uniti 2026", "en": "2026 US oil production"},
+      "value": {"it": "124.000 barili al giorno (iniziale 120-122 mila)", "en": "124,000 bpd (initial 120-122k)"},
+      "direction": "alzata"
+    },
+    {
+      "metric": {"it": "Investimenti upstream 2026", "en": "2026 upstream capex"},
+      "value": {"it": "2,1 miliardi $ (+30 milioni per più attività nel Permiano)", "en": "$2.1bn (+$30m on more Permian activity)"},
+      "direction": "alzata"
+    },
+    {
+      "metric": {"it": "Investimenti 2027 (preliminari)", "en": "2027 capex (preliminary)"},
+      "value": {"it": "circa 2,5 miliardi $, produzione Stati Uniti ed Egitto simile; esplorazione al 10-15% degli investimenti", "en": "about $2.5bn, similar US and Egypt production; exploration at 10-15% of capex"},
+      "direction": "prima"
+    },
+    {
+      "metric": {"it": "Debito netto", "en": "Net debt"},
+      "value": {"it": "obiettivo di 3 miliardi $ raggiunto a breve; nuovo obiettivo 2 miliardi, circa a fine decennio a prezzi medi", "en": "$3bn target reached soon; new $2bn target, around end of decade at mid-cycle prices"},
+      "direction": "alzata"
+    },
+    {
+      "metric": {"it": "Trading del gas", "en": "Gas trading"},
+      "value": {"it": "circa 1,1 miliardi $ prima delle tasse nel 2026 e 950 milioni nel 2027 ai prezzi futuri", "en": "about $1.1bn pretax in 2026 and $950m in 2027 at strip"},
+      "direction": "prima"
+    },
+    {
+      "metric": {"it": "Risparmi sui costi", "en": "Cost savings"},
+      "value": {"it": "500 milioni $ annui entro fine 2026 (obiettivo iniziale 350 milioni entro il 2027)", "en": "$500m a year by end-2026 (original target $350m by 2027)"},
+      "direction": "alzata"
+    }
+  ],
+  "qa": [
+    {
+      "question": {"it": "Il pozzo King Street riduce il rischio del prospetto Chinook in Alaska?", "en": "Does the King Street well derisk the Chinook prospect in Alaska?"},
+      "answer_summary": {"it": "È incoraggiante, ma «stiamo interpolando un po' troppo»: non c'è un collegamento diretto.", "en": "Encouraging, but \"we are interpolating a bit too much\": no direct link."},
+      "directness": 4
+    },
+    {
+      "question": {"it": "Dove si colloca lo smantellamento degli impianti tra le priorità della cassa?", "en": "Where does decommissioning rank among cash priorities?"},
+      "answer_summary": {"it": "Circa 300 milioni l'anno, gestibili; leva con questa voce circa 0,75 volte.", "en": "About $300m a year, manageable; leverage including it about 0.75x."},
+      "directness": 5
+    },
+    {
+      "question": {"it": "Come arriverete al nuovo obiettivo di debito se i bond non si possono richiamare?", "en": "How will you reach the new debt target if bonds can't be called?"},
+      "answer_summary": {"it": "Riacquisti opportunistici sotto la pari e possibile accumulo di cassa; l'obiettivo è una «stella polare».", "en": "Opportunistic buybacks below par and possible cash build; the target is a \"guiding star\"."},
+      "directness": 3
+    },
+    {
+      "question": {"it": "Cosa vi aspettate dal trading del gas nel 2027?", "en": "What do you expect from gas trading in 2027?"},
+      "answer_summary": {"it": "950 milioni ai prezzi della settimana scorsa, oggi più vicino a 850-900 milioni.", "en": "$950m at last week's strip, now closer to the mid-to-high $800m."},
+      "directness": 5
+    },
+    {
+      "question": {"it": "Quale successo minimo serve in Alaska per procedere?", "en": "What minimum success is needed in Alaska to proceed?"},
+      "answer_summary": {"it": "«È presto»: prima i pozzi di valutazione, poi i dettagli.", "en": "\"It's early\": appraisal wells first, details later."},
+      "directness": 1
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {"it": "Debito", "en": "Debt"},
+      "from": {"it": "obiettivo di 3 miliardi in 3-4 anni", "en": "a $3bn target in 3-4 years"},
+      "to": {"it": "raggiunto in 18 mesi, nuovo obiettivo di 2 miliardi per essere «all'attacco»", "en": "reached in 18 months, a new $2bn target to be \"on the offensive\""},
+      "note": {"it": "Più spazio per finanziare sviluppi futuri.", "en": "More room to fund future developments."}
+    },
+    {
+      "topic": {"it": "Esplorazione", "en": "Exploration"},
+      "from": {"it": "spesa ridotta", "en": "reduced spending"},
+      "to": {"it": "ritorno al 10-15% degli investimenti: Suriname, Alaska, Uruguay", "en": "a return to 10-15% of capex: Suriname, Alaska, Uruguay"},
+      "note": {"it": "I pozzi in Suriname sono definiti già «a rischio ridotto».", "en": "The Suriname wells are called already \"derisked\"."}
+    },
+    {
+      "topic": {"it": "Costi", "en": "Costs"},
+      "from": {"it": "obiettivo di 350 milioni di risparmi", "en": "a $350m savings target"},
+      "to": {"it": "680 milioni di risparmi annui con gli interessi, pari all'80% del flusso di cassa del 2024", "en": "$680m of annual savings with interest, equal to 80% of 2024 free cash flow"},
+      "note": {"it": "Ma il 2027 sconta inflazione dei costi.", "en": "But 2027 assumes cost inflation."}
+    },
+    {
+      "topic": {"it": "Permiano", "en": "Permian"},
+      "from": {"it": "85% Midland, 15% Delaware", "en": "85% Midland, 15% Delaware"},
+      "to": {"it": "spostamento verso due terzi-un terzo e poi 60/40", "en": "a shift toward two-thirds/one-third and later 60/40"},
+      "note": {"it": "Efficienze nel Delaware non ancora nelle stime.", "en": "Delaware efficiencies not yet in estimates."}
+    }
+  ],
+  "file": "APA_2026Q3.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}

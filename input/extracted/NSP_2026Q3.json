@@ -1,0 +1,88 @@
+{
+  "ticker": "NSP",
+  "quarter": "T3 '26",
+  "call_date": "2026-10-29",
+  "tone": 62,
+  "tone_why": {
+    "it": "Una call di recupero, soddisfatta sui margini ma cauta sulla crescita. Il piano di recupero dei margini funziona: utile lordo per dipendente gestito +8% (dopo cali per tutto il 2025), utile per azione rettificato 0,22 $ contro una perdita di 0,20 $, EBITDA rettificato +210% a 31 milioni, spese operative -5%. Ma i dipendenti gestiti calano dell'1,8%, i prezzi più alti frenano nuove vendite e rinnovi, i costi degli infortuni sul lavoro salgono e il CEO avverte che i risultati della campagna di vendita autunnale hanno «una forbice ampia». Ampio spazio al racconto sull'IA come aumento della domanda di servizi HR per le piccole imprese.",
+    "en": "A recovery call, pleased on margins but cautious on growth. The margin recovery plan is working: gross profit per worksite employee +8% (after declines throughout 2025), adjusted EPS $0.22 vs a $0.20 loss, adjusted EBITDA +210% to $31m, operating expenses -5%. But worksite employees fall 1.8%, higher prices weigh on new sales and renewals, workers' compensation costs rise and the CEO warns the fall selling campaign has \"a wide range\" of possible outcomes. Much space goes to the story of AI increasing small businesses' need for HR services."
+  },
+  "guidance": [
+    {
+      "metric": {"it": "Dipendenti gestiti T4", "en": "Q4 worksite employees"},
+      "value": {"it": "306.000-308.000 (-1,4% a -2,0%); anno 305.500-306.000 (-1,3% a -1,5%)", "en": "306,000-308,000 (-1.4% to -2.0%); year 305,500-306,000 (-1.3% to -1.5%)"},
+      "direction": "prima"
+    },
+    {
+      "metric": {"it": "EBITDA rettificato", "en": "Adjusted EBITDA"},
+      "value": {"it": "T4 24-44 milioni $; anno 194-214 milioni (+48-63%), punto medio invariato", "en": "Q4 $24-44m; year $194-214m (+48-63%), midpoint unchanged"},
+      "direction": "confermata"
+    },
+    {
+      "metric": {"it": "Utile per azione rettificato", "en": "Adjusted EPS"},
+      "value": {"it": "T4 0,07-0,42 $; anno 1,93-2,28 $ (+87-121%)", "en": "Q4 $0.07-0.42; year $1.93-2.28 (+87-121%)"},
+      "direction": "confermata"
+    },
+    {
+      "metric": {"it": "Anno 2027", "en": "2027"},
+      "value": {"it": "obiettivo di equilibrio tra crescita e redditività; punto di partenza dei dipendenti ancora incerto", "en": "a goal of balancing growth and profitability; employee starting point still uncertain"},
+      "direction": "prima"
+    }
+  ],
+  "qa": [
+    {
+      "question": {"it": "Quanto usate gli strumenti di IA di Workday e quanto i vostri?", "en": "How much do you use Workday's AI tools versus your own?"},
+      "answer_summary": {"it": "Entrambi: grande entusiasmo per Workday e propria capacità interna; nessuna ripartizione concreta.", "en": "Both: great enthusiasm for Workday and their own in-house capability; no concrete split."},
+      "directness": 2
+    },
+    {
+      "question": {"it": "Come evolveranno i costi sanitari e degli infortuni nel 2027?", "en": "How will health and workers' comp costs evolve in 2027?"},
+      "answer_summary": {"it": "Il beneficio strutturale del 2026 diventa neutro; il mix clienti aiuta ancora; i costi di mercato restano alti e gli infortuni si inaspriscono.", "en": "The 2026 structural tailwind turns neutral; client mix still helps; market costs stay high and workers' comp hardens."},
+      "directness": 4
+    },
+    {
+      "question": {"it": "A che punto è la vendita congiunta con Workday?", "en": "Where is the joint go-to-market with Workday?"},
+      "answer_summary": {"it": "In linea, con alcune migliaia di dipendenti in implementazione; alcuni clienti partono da HR360.", "en": "On track, with several thousand employees in implementation; some clients start on HR360."},
+      "directness": 4
+    },
+    {
+      "question": {"it": "HRScale sarà un motore importante di utili nel 2027?", "en": "Will HRScale be a material 2027 earnings driver?"},
+      "answer_summary": {"it": "«Una componente significativa», senza numeri; attenzione anche al recupero delle piccole imprese.", "en": "\"A significant component\", no numbers; focus also on recovering small accounts."},
+      "directness": 2
+    },
+    {
+      "question": {"it": "Come cresceranno i costi del personale con la ripresa delle vendite?", "en": "How will compensation costs grow as sales recover?"},
+      "answer_summary": {"it": "Dopo il taglio c'è spazio per reinvestire; piani 2027 ancora da definire.", "en": "After the cut there is room to reinvest; 2027 plans still being set."},
+      "directness": 2
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {"it": "Margini", "en": "Margins"},
+      "from": {"it": "piano di recupero dei margini in corso", "en": "margin recovery plan under way"},
+      "to": {"it": "«traguardo chiave» raggiunto: utile lordo per dipendente in crescita", "en": "a \"key milestone\" reached: gross profit per employee growing"},
+      "note": {"it": "Primo aumento dopo oltre un anno di cali.", "en": "The first increase after over a year of declines."}
+    },
+    {
+      "topic": {"it": "Crescita", "en": "Growth"},
+      "from": {"it": "priorità ai margini a scapito dei volumi", "en": "margins prioritized over volume"},
+      "to": {"it": "«ricostruire lo slancio della crescita» con la campagna autunnale", "en": "\"rebuild growth momentum\" with the fall campaign"},
+      "note": {"it": "Ma i risultati sono ancora incerti.", "en": "But results are still uncertain."}
+    },
+    {
+      "topic": {"it": "Intelligenza artificiale", "en": "Artificial intelligence"},
+      "from": {"it": "strumento interno", "en": "an internal tool"},
+      "to": {"it": "«trasformazione del lavoro» che aumenta la domanda di servizi HR per le piccole imprese", "en": "a \"workplace transformation\" that raises small businesses' need for HR services"},
+      "note": {"it": "L'IA presentata come opportunità e non come minaccia al modello.", "en": "AI framed as an opportunity rather than a threat to the model."}
+    },
+    {
+      "topic": {"it": "Infortuni sul lavoro", "en": "Workers' compensation"},
+      "from": {"it": "rettifiche favorevoli sugli anni passati", "en": "favourable prior-year adjustments"},
+      "to": {"it": "mercato che «si inasprisce», gravità dei sinistri in aumento", "en": "a market that is \"hardening\", rising claim severity"},
+      "note": {"it": "Nuovi aumenti di prezzo previsti.", "en": "New price increases planned."}
+    }
+  ],
+  "file": "NSP_2026Q3.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}

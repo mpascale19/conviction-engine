@@ -1,0 +1,93 @@
+{
+  "ticker": "BRKR",
+  "quarter": "T3 '26",
+  "call_date": "2026-11-04",
+  "tone": 62,
+  "tone_why": {
+    "it": "Margini molto migliorati ma ricavi ancora fermi, con un management fiducioso nella ripresa degli ordini. Ricavi 874 milioni $ (+1,6%, organico +0,7%), margine operativo non-GAAP 16,3% (+400 punti base) e utile per azione 0,56 $ (+24%) grazie ai tagli dei costi. Gli ordini superano le consegne per il quinto trimestre: università e governo negli Stati Uniti a doppia cifra (prima volta dal 2025), Cina +20%, semiconduttori +30% da inizio anno. Guidance annuale confermata. Le ombre: perdita GAAP di 0,81 $ per azione con una svalutazione di 175 milioni sulla biologia spaziale, ricavi dagli strumenti in calo, ordini del trimestre solo in crescita a una cifra bassa e un 2027 descritto ancora come «anno di transizione».",
+    "en": "Much better margins but revenue still flat, with management confident in the order recovery. Revenue $874m (+1.6%, organic +0.7%), non-GAAP operating margin 16.3% (+400bp) and EPS $0.56 (+24%) thanks to cost cuts. Bookings exceed shipments for the fifth quarter running: US academic and government up double digits (first time since 2025), China +20%, semiconductors +30% year to date. Full-year guidance confirmed. The shadows: a GAAP loss of $0.81 per share with a $175m spatial biology impairment, instrument revenue down, quarterly bookings only up low single digits and 2027 still described as a \"transition year\"."
+  },
+  "guidance": [
+    {
+      "metric": {"it": "Ricavi 2026", "en": "2026 revenue"},
+      "value": {"it": "3,52-3,56 miliardi $ (aggiornati per i cambi); crescita organica 1-2% confermata", "en": "$3.52-3.56bn (updated for FX); organic growth 1-2% confirmed"},
+      "direction": "confermata"
+    },
+    {
+      "metric": {"it": "Utile per azione non-GAAP 2026", "en": "2026 non-GAAP EPS"},
+      "value": {"it": "2,10-2,15 $ (+15-17%); margine operativo +250-300 punti base", "en": "$2.10-2.15 (+15-17%); operating margin +250-300bp"},
+      "direction": "confermata"
+    },
+    {
+      "metric": {"it": "Quarto trimestre", "en": "Fourth quarter"},
+      "value": {"it": "crescita organica a una cifra medio-bassa; margine operativo verso il 17-19% su circa 1 miliardo di ricavi", "en": "lower mid-single-digit organic growth; operating margin toward the high teens on about $1bn revenue"},
+      "direction": "prima"
+    },
+    {
+      "metric": {"it": "Anno 2027 (indicazioni)", "en": "2027 (directional)"},
+      "value": {"it": "crescita organica almeno a una cifra medio-bassa, margine +oltre 100 punti base, utile per azione a doppia cifra; guidance a febbraio", "en": "at least lower mid-single-digit organic growth, margin +over 100bp, double-digit EPS growth; guidance in February"},
+      "direction": "prima"
+    },
+    {
+      "metric": {"it": "Risparmi sui costi", "en": "Cost savings"},
+      "value": {"it": "140 milioni $ annui a regime, in linea", "en": "$140m annualized run rate, on track"},
+      "direction": "confermata"
+    }
+  ],
+  "qa": [
+    {
+      "question": {"it": "Cosa vi dà fiducia nel salto di margine del T4?", "en": "What gives you confidence in the Q4 margin step-up?"},
+      "answer_summary": {"it": "Non serve più +500 punti base ma arrivare al 17-19%; contribuiscono risparmi, ordini dalla Cina e semiconduttori rinviati.", "en": "No longer +500bp needed but reaching the high teens; savings, China orders and deferred semiconductors help."},
+      "directness": 4
+    },
+    {
+      "question": {"it": "Quanto contribuisce oggi l'IA?", "en": "How much does AI contribute today?"},
+      "answer_summary": {"it": "Ordini nei semiconduttori +30%; nella scoperta di farmaci con IA «non sposta ancora l'ago».", "en": "Semiconductor orders +30%; in AI drug discovery it is \"still not moving the needle\"."},
+      "directness": 3
+    },
+    {
+      "question": {"it": "Quale quadro per il 2027?", "en": "What is the framing for 2027?"},
+      "answer_summary": {"it": "Utile per azione a doppia cifra, margine +oltre 100 punti base, crescita organica almeno a una cifra medio-bassa.", "en": "Double-digit EPS, margin +over 100bp, organic growth at least lower mid-single digits."},
+      "directness": 4
+    },
+    {
+      "question": {"it": "Se gli ordini crescono da cinque trimestri, perché i ricavi no?", "en": "If bookings have grown for five quarters, why hasn't revenue?"},
+      "answer_summary": {"it": "Il rinvio nei semiconduttori e i tempi lunghi della risonanza magnetica nucleare; crescita organica nel T4.", "en": "The semiconductor pushout and long NMR lead times; organic growth in Q4."},
+      "directness": 4
+    },
+    {
+      "question": {"it": "Gli ordini del T3 sono cresciuti?", "en": "Were Q3 bookings up?"},
+      "answer_summary": {"it": "A una cifra bassa sull'anno, contro un T3 2025 molto forte; in crescita sul trimestre precedente.", "en": "Low single digits year on year against a very strong Q3 2025; up sequentially."},
+      "directness": 5
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {"it": "Università e governo negli Stati Uniti", "en": "US academic and government"},
+      "from": {"it": "debolezza per i tagli dell'NIH", "en": "weakness from NIH cuts"},
+      "to": {"it": "primi ordini in crescita dal 2025, «migliora» ma non è una ripresa piena", "en": "first booking growth since 2025, \"getting better\" but not a full rebound"},
+      "note": {"it": "Il CEO cita le elezioni di metà mandato come possibile aiuto.", "en": "The CEO cites the midterms as a possible help."}
+    },
+    {
+      "topic": {"it": "Margini", "en": "Margins"},
+      "from": {"it": "un grande salto nel T4 da realizzare", "en": "a big Q4 step-up to deliver"},
+      "to": {"it": "T4 «molto meno rischioso» dopo un T3 sopra le attese", "en": "Q4 \"significantly de-risked\" after a Q3 beat"},
+      "note": {"it": "Merito di tagli e mix favorevole.", "en": "Thanks to cuts and favourable mix."}
+    },
+    {
+      "topic": {"it": "Biologia spaziale", "en": "Spatial biology"},
+      "from": {"it": "area di crescita", "en": "a growth area"},
+      "to": {"it": "svalutazione di 175 milioni per un mercato accademico debole", "en": "a $175m impairment on a weak academic market"},
+      "note": {"it": "Prima ammissione contabile del problema.", "en": "The first accounting admission of the problem."}
+    },
+    {
+      "topic": {"it": "Scoperta di farmaci", "en": "Drug discovery"},
+      "from": {"it": "proteomica e biologia strutturale", "en": "proteomics and structural biology"},
+      "to": {"it": "aggiunta degli organi su chip (MIMETAS) e dei laboratori autonomi con IA", "en": "adding organs-on-a-chip (MIMETAS) and AI self-driving labs"},
+      "note": {"it": "Posizionamento sugli strumenti per l'IA in biologia.", "en": "Positioning on tools for AI in biology."}
+    }
+  ],
+  "file": "BRKR_2026Q3.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}

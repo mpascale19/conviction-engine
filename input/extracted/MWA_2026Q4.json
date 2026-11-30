@@ -1,0 +1,93 @@
+{
+  "ticker": "MWA",
+  "quarter": "T4 '26 (anno fiscale)",
+  "call_date": "2026-11-04",
+  "tone": 64,
+  "tone_why": {
+    "it": "Un anno record raccontato con soddisfazione, ma un quarto trimestre più debole e un 2027 di crescita lenta. Nell'anno fiscale 2026 EBITDA rettificato +14% a 372 milioni $, margine 25,2% (+940 punti base in tre anni), utile per azione record 1,57 $ (+20%), dividendo +14% e 300 milioni in più per i riacquisti. Nel T4 però le vendite calano dell'1,1%, l'utile per azione è piatto e il segmento Water Management perde l'8% di EBITDA. Esce dai contatori idrici (in perdita) cedendoli a Zenner senza incasso e con 26 milioni di costi una tantum. La guidance 2027 prevede vendite quasi piatte al netto dei contatori, edilizia residenziale ancora in calo e comuni prudenti; la crescita poggia sulle valvole speciali e su un aumento dei prezzi non ancora annunciato.",
+    "en": "A record year told with satisfaction, but a weaker fourth quarter and a slow-growth 2027. In fiscal 2026 adjusted EBITDA +14% to $372m, margin 25.2% (+940bp in three years), record EPS $1.57 (+20%), dividend +14% and $300m more for buybacks. In Q4, though, sales fall 1.1%, EPS is flat and Water Management EBITDA drops 8%. It exits loss-making metering by handing it to Zenner with no proceeds and $26m of one-time costs. The 2027 guide has sales roughly flat excluding metering, residential construction still falling and cautious municipalities; growth rests on specialty valves and a price increase not yet announced."
+  },
+  "guidance": [
+    {
+      "metric": {"it": "Vendite nette 2027", "en": "2027 net sales"},
+      "value": {"it": "1,44-1,47 miliardi $ (da piatte a +2,5% esclusi i contatori)", "en": "$1.44-1.47bn (flat to +2.5% excluding metering)"},
+      "direction": "prima"
+    },
+    {
+      "metric": {"it": "EBITDA rettificato 2027", "en": "2027 adjusted EBITDA"},
+      "value": {"it": "378-388 milioni $, margine al punto medio 26,3% (+110 punti base)", "en": "$378-388m, midpoint margin 26.3% (+110bp)"},
+      "direction": "prima"
+    },
+    {
+      "metric": {"it": "Prezzi 2027", "en": "2027 pricing"},
+      "value": {"it": "beneficio da basso a medio a una cifra, con un aumento non ancora annunciato nel T2", "en": "low- to mid-single-digit benefit, including an unannounced Q2 increase"},
+      "direction": "prima"
+    },
+    {
+      "metric": {"it": "Uscita dai contatori", "en": "Metering exit"},
+      "value": {"it": "26 milioni $ di costi una tantum nel 2027; beneficio di 100-140 punti base di margine (circa 8 milioni $ annui) dal T2", "en": "$26m one-time costs in 2027; 100-140bp margin benefit (about $8m a year) from Q2"},
+      "direction": "prima"
+    },
+    {
+      "metric": {"it": "Flusso di cassa e investimenti 2027", "en": "2027 cash flow and capex"},
+      "value": {"it": "flusso di cassa libero oltre l'80% dell'utile netto rettificato; investimenti 60-70 milioni $; aliquota fiscale 24-26%", "en": "free cash flow above 80% of adjusted net income; capex $60-70m; tax rate 24-26%"},
+      "direction": "prima"
+    }
+  ],
+  "qa": [
+    {
+      "question": {"it": "Cosa assumete per edilizia residenziale, comuni e valvole speciali nel 2027?", "en": "What are you assuming for residential construction, municipalities and specialty valves in 2027?"},
+      "answer_summary": {"it": "Crescita dell'1,5% esclusi i contatori; residenziale in calo a una cifra bassa dopo un calo a due cifre, comuni prudenti, valvole speciali a due cifre.", "en": "1.5% growth excluding metering; residential down low single digits after a double-digit fall, cautious municipalities, specialty valves double digits."},
+      "directness": 5
+    },
+    {
+      "question": {"it": "Perché includete un aumento dei prezzi non ancora annunciato?", "en": "Why include a price increase that has not been announced?"},
+      "answer_summary": {"it": "Fiducia nei marchi e chiarezza verso gli analisti; arriverà a fine T2 come ogni anno.", "en": "Confidence in the brands and clarity for analysts; it will come late in Q2 as every year."},
+      "directness": 4
+    },
+    {
+      "question": {"it": "Ricevete qualcosa per i contatori o vi limitate a pagare 26 milioni e cedere i clienti?", "en": "Do you get anything for metering or just pay $26m and hand over the customers?"},
+      "answer_summary": {"it": "Ricorda che il business calava del 10% l'anno in perdita e cita il beneficio di 8 milioni; non dice se c'è un prezzo di vendita né chiarisce le passività residue.", "en": "He recalls the business shrank 10% a year at a loss and cites the $8m benefit; he does not say whether there is a sale price or clarify residual liabilities."},
+      "directness": 2
+    },
+    {
+      "question": {"it": "Quanto pesa la normalizzazione degli arretrati di idranti?", "en": "How much does the hydrant backlog normalization weigh?"},
+      "answer_summary": {"it": "Minima nel T4; circa il 2% delle vendite come vento contrario nel 2027.", "en": "Minimal in Q4; about 2% of sales as a 2027 headwind."},
+      "directness": 5
+    },
+    {
+      "question": {"it": "Date un obiettivo di margine di medio termine, magari sopra il 30%?", "en": "Will you give a medium-term margin target, maybe above 30%?"},
+      "answer_summary": {"it": "Nessun obiettivo: il nuovo CFO aiuterà a costruire il racconto di lungo periodo; «c'è spazio per crescere».", "en": "No target: the new CFO will help build the longer-term narrative; \"there is room to run\"."},
+      "directness": 2
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {"it": "Contatori idrici", "en": "Water metering"},
+      "from": {"it": "parte della tecnologia per l'acqua", "en": "part of the water technology offer"},
+      "to": {"it": "business «sottodimensionato e svantaggiato» da cui uscire", "en": "a \"subscale and competitively disadvantaged\" business to exit"},
+      "note": {"it": "Seconda uscita di portafoglio dopo i2O.", "en": "Second portfolio exit after i2O."}
+    },
+    {
+      "topic": {"it": "Identità dell'azienda", "en": "Company identity"},
+      "from": {"it": "valvole e idranti per le reti idriche", "en": "valves and hydrants for water networks"},
+      "to": {"it": "«piattaforma più ampia di controllo dei flussi», con industria e valvole speciali", "en": "\"a broader flow control platform\", with industrial and specialty valves"},
+      "note": {"it": "Il nuovo racconto di crescita dopo anni di margini.", "en": "The new growth story after years of margin gains."}
+    },
+    {
+      "topic": {"it": "Domanda", "en": "Demand"},
+      "from": {"it": "domanda finale resiliente", "en": "resilient end-market demand"},
+      "to": {"it": "residenziale in calo e comuni «prudenti» per i bilanci sotto pressione", "en": "residential decline and \"cautious\" municipalities under budget pressure"},
+      "note": {"it": "I volumi restano piatti nel 2027 anche esclusi gli effetti una tantum.", "en": "Volumes stay flat in 2027 even excluding one-offs."}
+    },
+    {
+      "topic": {"it": "Prezzi", "en": "Pricing"},
+      "from": {"it": "aumenti inclusi solo dopo l'annuncio", "en": "increases included only once announced"},
+      "to": {"it": "aumento non annunciato già nella guidance", "en": "an unannounced increase already in guidance"},
+      "note": {"it": "Più rischio dentro la guidance; rapporto prezzi-costi solo neutro sul margine.", "en": "More risk inside guidance; price-cost only neutral on margin."}
+    }
+  ],
+  "file": "MWA_2026Q4.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}

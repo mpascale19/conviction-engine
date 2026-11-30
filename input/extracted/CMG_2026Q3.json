@@ -1,0 +1,98 @@
+{
+  "ticker": "CMG",
+  "quarter": "T3 '26",
+  "call_date": "2026-10-28",
+  "tone": 56,
+  "tone_why": {
+    "it": "Una call che rassicura molto, sopra numeri tiepidi. Ricavi +9,6% a 3,3 miliardi $, vendite a parità di ristoranti +2,1% e transazioni +0,8%, fedeltà al massimo (33% delle vendite), espansione in Messico, Arabia Saudita e Corea del Sud. Ma il margine dei ristoranti scende di 120 punti base al 23,3%, l'utile per azione rettificato cala del 7% a 0,27 $, a metà luglio c'è stato un rallentamento contrastato con promozioni, e ottobre è partito in calo. Il T4 è indicato a circa +2% con margini sotto il 22%. Il CEO insiste che «la maggior parte della crescita è ancora davanti a noi» e chiude con «siamo ancora un marchio in crescita? Assolutamente sì», una frase che risponde a un dubbio implicito degli investitori.",
+    "en": "A heavily reassuring call over lukewarm numbers. Revenue +9.6% to $3.3bn, comparable sales +2.1% and transactions +0.8%, loyalty at a record (33% of sales), expansion into Mexico, Saudi Arabia and South Korea. But restaurant margin falls 120bp to 23.3%, adjusted EPS drops 7% to $0.27, there was a mid-July slowdown countered with promotions, and October started lower. Q4 is pointed to about +2% with margins under 22%. The CEO insists \"most of the growth is still well ahead of us\" and closes with \"are we still a growth brand? We absolutely are\", a line that answers an unspoken investor doubt."
+  },
+  "guidance": [
+    {
+      "metric": {"it": "Vendite a parità di ristoranti 2026", "en": "2026 comparable sales"},
+      "value": {"it": "crescita a una cifra bassa; T4 circa +2% con uscita d'anno al 3-4%", "en": "low single-digit growth; Q4 about +2% with a 3-4% year-end exit rate"},
+      "direction": "confermata"
+    },
+    {
+      "metric": {"it": "Margine dei ristoranti T4", "en": "Q4 restaurant margin"},
+      "value": {"it": "poco sotto il 22% (-150 punti base); 2026 intorno al 23,5%; base 2027 circa 24,5%", "en": "just under 22% (-150bp); 2026 around 23.5%; 2027 baseline about 24.5%"},
+      "direction": "prima"
+    },
+    {
+      "metric": {"it": "Prezzi", "en": "Pricing"},
+      "value": {"it": "circa 3% nel T4, circa 2% nel 2026; inflazione 2027 a una cifra medio-bassa", "en": "about 3% in Q4, about 2% in 2026; 2027 inflation low-to-mid single digits"},
+      "direction": "prima"
+    },
+    {
+      "metric": {"it": "Aperture 2027", "en": "2027 openings"},
+      "value": {"it": "340-360 ristoranti di proprietà negli Stati Uniti e in Canada; 15-25 all'estero tramite partner; circa 350 nel 2026", "en": "340-360 company-owned in the US and Canada; 15-25 abroad via partners; about 350 in 2026"},
+      "direction": "prima"
+    },
+    {
+      "metric": {"it": "Marketing 2027", "en": "2027 marketing"},
+      "value": {"it": "circa il 3% delle vendite, flessibile", "en": "about 3% of sales, flexible"},
+      "direction": "prima"
+    },
+    {
+      "metric": {"it": "Catering", "en": "Catering"},
+      "value": {"it": "lancio nazionale dal T1 2027; obiettivo +1-2 punti di vendite nei prossimi anni", "en": "national rollout from Q1 2027; goal of +1-2 points of sales in coming years"},
+      "direction": "prima"
+    }
+  ],
+  "qa": [
+    {
+      "question": {"it": "Cosa è successo a ottobre e cosa significa per la strategia e il 2027?", "en": "What happened in October and what does it mean for strategy and 2027?"},
+      "answer_summary": {"it": "Settembre +3,8%, ottobre debole come il settore, transazioni tornate positive; T4 circa +2%; nessuna indicazione sul 2027.", "en": "September +3.8%, October weak like the industry, transactions back to positive; Q4 about +2%; no 2027 view."},
+      "directness": 3
+    },
+    {
+      "question": {"it": "Potete far crescere il traffico anche se il mercato non migliora?", "en": "Can you grow traffic even if the market doesn't improve?"},
+      "answer_summary": {"it": "«Assolutamente sì», citando tre trimestri di transazioni positive; nessun numero sul 2027.", "en": "\"Absolutely yes\", citing three quarters of positive transactions; no 2027 number."},
+      "directness": 2
+    },
+    {
+      "question": {"it": "Quale crescita serve per stabilizzare i margini?", "en": "What comp is needed to stabilize margins?"},
+      "answer_summary": {"it": "Circa 1 punto di transazioni oltre a prezzi pari all'inflazione: un +4% nominale con inflazione al 3%.", "en": "About 1 point of transactions plus pricing matching inflation: a 4% nominal comp with 3% inflation."},
+      "directness": 5
+    },
+    {
+      "question": {"it": "Quanto spenderete in marketing nel 2027?", "en": "How much will you spend on marketing in 2027?"},
+      "answer_summary": {"it": "Circa il 3% delle vendite, più o meno a seconda dei ritorni.", "en": "About 3% of sales, up or down depending on returns."},
+      "directness": 4
+    },
+    {
+      "question": {"it": "Il nuovo equipaggiamento in cucina continua a far crescere le vendite?", "en": "Does the new kitchen equipment keep lifting sales?"},
+      "answer_summary": {"it": "Sì, un aumento di un paio di centinaia di punti base che si mantiene; solo metà dei ristoranti lo ha da abbastanza tempo.", "en": "Yes, a couple hundred basis points that holds; only half the restaurants have had it long enough."},
+      "directness": 4
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {"it": "Domanda", "en": "Demand"},
+      "from": {"it": "slancio in crescita", "en": "building momentum"},
+      "to": {"it": "«venti contrari del settore» da metà luglio e ottobre «più debole»", "en": "\"industry headwinds\" from mid-July and a \"softened\" October"},
+      "note": {"it": "Le promozioni sono servite a recuperare clienti.", "en": "Promotions were used to win back guests."}
+    },
+    {
+      "topic": {"it": "Promozioni", "en": "Promotions"},
+      "from": {"it": "uso limitato degli sconti", "en": "limited use of discounts"},
+      "to": {"it": "promozioni «compra uno, prendi uno» e quattro prodotti a tempo all'anno, difese come investimenti con ritorno", "en": "buy-one-get-one deals and four limited-time proteins a year, defended as return-generating"},
+      "note": {"it": "Marketing salito di oltre il 20% da inizio anno.", "en": "Marketing up over 20% year to date."}
+    },
+    {
+      "topic": {"it": "Margini", "en": "Margins"},
+      "from": {"it": "margini in espansione", "en": "expanding margins"},
+      "to": {"it": "«modello economico intatto», ma margine in calo con prezzi sotto l'inflazione", "en": "\"unit economic model remains intact\", but margins down with pricing below inflation"},
+      "note": {"it": "La ripresa dei margini dipende dal traffico futuro.", "en": "Margin recovery depends on future traffic."}
+    },
+    {
+      "topic": {"it": "Identità del marchio", "en": "Brand identity"},
+      "from": {"it": "crescita data per scontata", "en": "growth taken for granted"},
+      "to": {"it": "«siamo ancora un marchio in crescita? Assolutamente sì»", "en": "\"are we still a growth brand? We absolutely are\""},
+      "note": {"it": "Risposta a un dubbio che nessuno ha posto direttamente.", "en": "An answer to a doubt nobody raised directly."}
+    }
+  ],
+  "file": "CMG_2026Q3.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}

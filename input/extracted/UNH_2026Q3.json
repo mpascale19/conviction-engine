@@ -1,0 +1,103 @@
+{
+  "ticker": "UNH",
+  "quarter": "T3 '26",
+  "call_date": "2026-10-13",
+  "tone": 68,
+  "tone_why": {
+    "it": "Una call di rilancio dopo un 2025 difficile, sicura ma attenta a non promettere troppo. Ricavi 113 miliardi $, utile per azione rettificato 4,69 $ contro 2,92 $ un anno prima, rapporto tra costi medici e premi all'88,4% contro 89,9%. La guidance 2026 sale ad almeno 20,50 $ per azione e il direttore finanziario dice che le attese degli analisti per il 2027 «potrebbero sottovalutare» l'opportunità, indicando come base la parte bassa della crescita del 13-16%. Medicare va verso la parte alta della forchetta di margine, Medicaid migliora. Le cautele: costi medici ancora «ostinatamente alti», commerciale con tendenze sopra l'11% e obiettivi di margine allungati nel tempo, controversie arbitrali costose, Optum Health ancora in perdita nel T4. Molte risposte sul 2027 vengono rinviate all'incontro di fine anno.",
+    "en": "A turnaround call after a tough 2025, confident but careful not to overpromise. Revenue $113bn, adjusted EPS $4.69 vs $2.92 a year earlier, medical care ratio 88.4% vs 89.9%. 2026 guidance rises to at least $20.50 per share and the CFO says analysts' 2027 consensus \"may understate\" the opportunity, pointing to the low end of 13-16% growth as a base. Medicare heads to the top of its margin range, Medicaid improves. Caveats: medical costs still \"stubbornly high\", commercial trend above 11% with margin targets stretched out, costly arbitration disputes, Optum Health still loss-making in Q4. Many 2027 answers are pushed to a year-end meeting."
+  },
+  "guidance": [
+    {
+      "metric": {"it": "Utile per azione rettificato 2026", "en": "2026 adjusted EPS"},
+      "value": {"it": "almeno 20,50 $, considerato una base solida da cui crescere", "en": "at least $20.50, seen as a solid run rate to grow from"},
+      "direction": "alzata"
+    },
+    {
+      "metric": {"it": "Crescita 2027", "en": "2027 growth"},
+      "value": {"it": "parte bassa dell'obiettivo di lungo periodo del 13-16% come punto di partenza «più ragionevole»; le attese degli analisti potrebbero essere basse", "en": "low end of the 13-16% long-term target as a \"more reasonable starting point\"; consensus may be too low"},
+      "direction": "prima"
+    },
+    {
+      "metric": {"it": "Margine Medicare Advantage 2026", "en": "2026 Medicare Advantage margin"},
+      "value": {"it": "vicino alla parte alta del 2-4%", "en": "near the top end of 2-4%"},
+      "direction": "alzata"
+    },
+    {
+      "metric": {"it": "Margine Medicaid", "en": "Medicaid margin"},
+      "value": {"it": "2026 come anno minimo, poco meglio di -1%; margini obiettivo entro fine 2028", "en": "2026 as trough year, moderately better than -1%; target margins by end-2028"},
+      "direction": "alzata"
+    },
+    {
+      "metric": {"it": "Optum Health", "en": "Optum Health"},
+      "value": {"it": "crescita degli utili nel 2027, margine 6-8% nel 2028", "en": "earnings growth in 2027, 6-8% margin in 2028"},
+      "direction": "confermata"
+    },
+    {
+      "metric": {"it": "Commerciale", "en": "Commercial"},
+      "value": {"it": "tendenze di costo oltre l'11%; tempi più lunghi per tornare ai margini obiettivo", "en": "cost trend above 11%; longer timeline to target margins"},
+      "direction": "ridotta"
+    },
+    {
+      "metric": {"it": "Capitale", "en": "Capital"},
+      "value": {"it": "debito su capitale verso il 40% a fine anno; dividendi oltre 8 miliardi $ nel 2026", "en": "debt-to-capital approaching 40% by year end; dividends above $8bn in 2026"},
+      "direction": "confermata"
+    }
+  ],
+  "qa": [
+    {
+      "question": {"it": "Medicaid è tornato in pareggio? Dove sono i margini Medicare?", "en": "Is Medicaid back to breakeven? Where are Medicare margins?"},
+      "answer_summary": {"it": "Medicaid meglio della forchetta ma ancora negativo; Medicare vicino alla parte alta del 2-4%.", "en": "Medicaid better than the range but still negative; Medicare near the top of 2-4%."},
+      "directness": 4
+    },
+    {
+      "question": {"it": "Come affronterete la crescita in Medicare Advantage nel 2027?", "en": "How will you approach Medicare Advantage growth in 2027?"},
+      "answer_summary": {"it": "Nessuna guidance sugli iscritti; focus su piani D-SNP, C-SNP e HMO, copertura geografica ampliata.", "en": "No membership guidance; focus on D-SNP, C-SNP and HMO plans, expanded footprint."},
+      "directness": 3
+    },
+    {
+      "question": {"it": "Con che ritmo tornerà il margine del commerciale?", "en": "At what pace will commercial margins recover?"},
+      "answer_summary": {"it": "Tendenze stabilizzate ma alte; il ritorno ai margini obiettivo si allunga; più dettagli tra qualche mese.", "en": "Trends stabilized but high; the return to target margins stretches out; more detail in a few months."},
+      "directness": 3
+    },
+    {
+      "question": {"it": "Le tendenze dei costi medici stanno accelerando nel corso dell'anno?", "en": "Are medical cost trends accelerating through the year?"},
+      "answer_summary": {"it": "No: commerciale stabile sopra l'11%, moderazione in Medicaid, Medicare meglio del previsto.", "en": "No: commercial steady above 11%, moderation in Medicaid, Medicare better than expected."},
+      "directness": 5
+    },
+    {
+      "question": {"it": "Dove arriveranno i margini di Optum Health nel 2027 e oltre?", "en": "Where will Optum Health margins land in 2027 and beyond?"},
+      "answer_summary": {"it": "Il CEO dice che hanno già dato più indicazioni del solito; «buon ritmo» verso il 6-8% nel 2028, senza cifra 2027.", "en": "The CEO says they've already given more forward views than usual; a \"strong pace\" toward 6-8% in 2028, no 2027 figure."},
+      "directness": 2
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {"it": "Identità aziendale", "en": "Corporate identity"},
+      "from": {"it": "crescita e integrazione verticale", "en": "growth and vertical integration"},
+      "to": {"it": "«ritorno alla missione», «umiltà» e ascolto di medici e regolatori", "en": "\"return to our core mission\", \"humility\" and listening to clinicians and regulators"},
+      "note": {"it": "Tono più conciliante dopo le critiche pubbliche.", "en": "A more conciliatory tone after public criticism."}
+    },
+    {
+      "topic": {"it": "Autorizzazioni preventive", "en": "Prior authorizations"},
+      "from": {"it": "strumento di controllo dei costi", "en": "a cost-control tool"},
+      "to": {"it": "riduzione del 30% e di due terzi per i minori, «solo l'inizio»", "en": "a 30% cut and two-thirds for minors, \"only the beginning\""},
+      "note": {"it": "Risposta alla pressione politica sui rifiuti di cura.", "en": "A response to political pressure on care denials."}
+    },
+    {
+      "topic": {"it": "Prospettive 2027", "en": "2027 outlook"},
+      "from": {"it": "anno di risanamento", "en": "a repair year"},
+      "to": {"it": "le attese degli analisti «potrebbero sottovalutare l'opportunità»", "en": "consensus \"may understate the opportunity ahead\""},
+      "note": {"it": "Prima indicazione positiva esplicita sull'anno seguente.", "en": "The first explicit positive signal on the following year."}
+    },
+    {
+      "topic": {"it": "Arbitrati sulle fatture a sorpresa", "en": "Surprise billing arbitration"},
+      "from": {"it": "costo marginale", "en": "a marginal cost"},
+      "to": {"it": "«abuso» del processo, con premi fino a 10-11 volte Medicare", "en": "\"abuse\" of the process, with awards up to 10-11 times Medicare"},
+      "note": {"it": "Nuovo bersaglio esterno per spiegare i costi commerciali.", "en": "A new external target to explain commercial costs."}
+    }
+  ],
+  "file": "UNH_2026Q3.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}

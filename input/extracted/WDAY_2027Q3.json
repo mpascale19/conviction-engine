@@ -1,0 +1,98 @@
+{
+  "ticker": "WDAY",
+  "quarter": "T3 '27 (anno fiscale)",
+  "call_date": "2026-11-24",
+  "tone": 66,
+  "tone_why": {
+    "it": "Una call molto centrata sull'IA, con numeri di adozione forti ma una crescita complessiva che rallenta. Ricavi da abbonamenti 2,53 miliardi $ (+13%), ricavi totali +11%, portafoglio a 12 mesi +12,3% (sopra la guidance, ma grazie a rinnovi anticipati), margine operativo non-GAAP 31,4%, flusso di cassa libero +26%. Le soluzioni di IA superano i 750 milioni di ricavi ricorrenti (+130%) e il 30% dei clienti ne ha comprata almeno una. Guidance annuale e margini alzati. Ma il T4 prevede abbonamenti solo +10% e portafoglio +10-11%, gli Stati Uniti crescono meno del 10%, il 2028 è indicato a circa +11% e il CEO ammette che serve «tornare a concentrarsi sui prodotti principali» e che l'IA è «ai primi giorni».",
+    "en": "A very AI-centric call, with strong adoption numbers but slowing overall growth. Subscription revenue $2.53bn (+13%), total revenue +11%, 12-month backlog +12.3% (above guidance, but on early renewals), non-GAAP operating margin 31.4%, free cash flow +26%. AI products exceed $750m in ARR (+130%) and 30% of customers have bought at least one. Annual guidance and margins raised. But Q4 sees subscriptions only +10% and backlog +10-11%, US revenue grows under 10%, FY28 is pointed to about +11% and the CEO admits the need to \"refocus back on the core applications\" and that AI is in \"early days\"."
+  },
+  "guidance": [
+    {
+      "metric": {"it": "Ricavi da abbonamenti anno fiscale 2027", "en": "FY27 subscription revenue"},
+      "value": {"it": "9,958 miliardi $ (+13%)", "en": "$9.958bn (+13%)"},
+      "direction": "alzata"
+    },
+    {
+      "metric": {"it": "Abbonamenti T4", "en": "Q4 subscription revenue"},
+      "value": {"it": "circa 2,6 miliardi $ (+10%, +11% al netto di effetti una tantum); portafoglio a 12 mesi +10-11%", "en": "about $2.6bn (+10%, +11% adjusted); 12-month backlog +10-11%"},
+      "direction": "prima"
+    },
+    {
+      "metric": {"it": "Margine operativo non-GAAP anno fiscale 2027", "en": "FY27 non-GAAP operating margin"},
+      "value": {"it": "31,5%; T4 31,7%", "en": "31.5%; Q4 31.7%"},
+      "direction": "alzata"
+    },
+    {
+      "metric": {"it": "Flusso di cassa anno fiscale 2027", "en": "FY27 cash flow"},
+      "value": {"it": "cassa operativa 3,45 miliardi $, flusso di cassa libero 3,18 miliardi (+15%)", "en": "operating cash $3.45bn, free cash flow $3.18bn (+15%)"},
+      "direction": "confermata"
+    },
+    {
+      "metric": {"it": "Anno fiscale 2028", "en": "FY28"},
+      "value": {"it": "abbonamenti circa +11%, margine operativo non-GAAP almeno 33%", "en": "subscriptions about +11%, non-GAAP operating margin at least 33%"},
+      "direction": "confermata"
+    },
+    {
+      "metric": {"it": "Servizi professionali", "en": "Professional services"},
+      "value": {"it": "155 milioni $ nel T4, 694 milioni nell'anno, in calo per il maggior uso dei partner", "en": "$155m in Q4, $694m for the year, down on greater partner use"},
+      "direction": "ridotta"
+    }
+  ],
+  "qa": [
+    {
+      "question": {"it": "Quando l'IA inizierà a far crescere davvero i clienti che la adottano?", "en": "When will AI start to really lift growth at adopting customers?"},
+      "answer_summary": {"it": "«Siamo ai primi giorni» del modello a consumo; avremo un'idea chiara nei primi trimestri del prossimo anno.", "en": "\"Still early days\" for the consumption model; a clear sense in the first quarters of next year."},
+      "directness": 3
+    },
+    {
+      "question": {"it": "Quanto contano i rinnovi anticipati nel portafoglio a 12 mesi?", "en": "How much did early renewals add to the 12-month backlog?"},
+      "answer_summary": {"it": "Hanno portato la crescita sopra l'11-12%; non si ripeteranno nel T4. Nessuna cifra precisa.", "en": "They pushed growth above 11-12%; they won't repeat in Q4. No precise figure."},
+      "directness": 3
+    },
+    {
+      "question": {"it": "I clienti usano davvero Sana o i responsabili IT esitano ad attivarlo?", "en": "Are customers really using Sana, or are CIOs reluctant to turn it on?"},
+      "answer_summary": {"it": "È la schermata predefinita, ma i cicli di cambiamento nelle aziende sono lenti; 2 milioni di utenti abilitati.", "en": "It is the default home screen, but enterprise change cycles are slow; 2 million users provisioned."},
+      "directness": 4
+    },
+    {
+      "question": {"it": "Perché gli Stati Uniti sono scesi sotto il 10%? Problemi di esecuzione?", "en": "Why did the US fall below 10%? Execution issues?"},
+      "answer_summary": {"it": "Meno servizi professionali per lo spostamento verso i partner; «nient'altro di insolito».", "en": "Lower professional services from the shift to partners; \"nothing unusual\"."},
+      "directness": 4
+    },
+    {
+      "question": {"it": "La spesa in IA dei clienti toglie budget alle licenze esistenti?", "en": "Does customer AI spend come at the expense of existing licenses?"},
+      "answer_summary": {"it": "«Un po' entrambe»: c'è un budget IA separato ma anche concorrenza con i moduli; serve rifocalizzarsi sul core.", "en": "\"A bit of both\": there is a separate AI budget but also competition with modules; a need to refocus on the core."},
+      "directness": 4
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {"it": "Intelligenza artificiale", "en": "Artificial intelligence"},
+      "from": {"it": "i clienti dicevano che eravamo lenti", "en": "customers said we weren't moving fast enough"},
+      "to": {"it": "«quasi troppo da assorbire»: 750 milioni di ricavi ricorrenti dall'IA", "en": "\"almost too much to take in\": $750m of AI ARR"},
+      "note": {"it": "Ma l'impatto sulla crescita totale resta da dimostrare.", "en": "But the impact on total growth is still to be proven."}
+    },
+    {
+      "topic": {"it": "Prodotti principali", "en": "Core products"},
+      "from": {"it": "attenzione quasi totale all'IA", "en": "almost total focus on AI"},
+      "to": {"it": "«dobbiamo tornare a concentrarci sui prodotti principali»", "en": "\"we do need to refocus back on the core applications\""},
+      "note": {"it": "Ammissione che i venditori hanno trascurato il core.", "en": "An admission that sales neglected the core."}
+    },
+    {
+      "topic": {"it": "Ruolo di Workday", "en": "Workday's role"},
+      "from": {"it": "sistema per HR e finanza", "en": "a system for HR and finance"},
+      "to": {"it": "livello di identità e sicurezza per «persone, denaro e agenti autonomi» dopo C1.ai", "en": "an identity and security layer for \"people, money and autonomous agents\" after C1.ai"},
+      "note": {"it": "Apertura verso i responsabili IT e della sicurezza.", "en": "An opening toward CIOs and CISOs."}
+    },
+    {
+      "topic": {"it": "Modello di ricavo", "en": "Revenue model"},
+      "from": {"it": "abbonamenti", "en": "subscriptions"},
+      "to": {"it": "abbonamenti più consumo con Flex Credits; ingegneri presso i clienti per accelerare", "en": "subscriptions plus consumption via Flex Credits; forward-deployed engineers to accelerate"},
+      "note": {"it": "Il CEO lo vede come espansione dei margini.", "en": "The CEO sees it as margin expansion."}
+    }
+  ],
+  "file": "WDAY_2027Q3.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}

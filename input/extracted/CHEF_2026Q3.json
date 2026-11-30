@@ -1,0 +1,93 @@
+{
+  "ticker": "CHEF",
+  "quarter": "T3 '26",
+  "call_date": "2026-10-28",
+  "tone": 76,
+  "tone_why": {
+    "it": "Un trimestre molto forte raccontato con entusiasmo («Goldilocks»). Vendite +11,2% a 1,14 miliardi $ con crescita organica del 10,3%, margine lordo +84 punti base al 25%, EBITDA rettificato 82 milioni (+26%), utile per azione rettificato 0,66 $ contro 0,50. Ottobre continua a crescere a doppia cifra, il Medio Oriente è tornato al 100% dell'anno precedente e la guidance annuale sale per la terza volta; il margine EBITDA tocca già il 7%, obiettivo che era fissato per il 2028. Il rifinanziamento elimina il convertibile 2028. I rischi citati sono pochi: carburante e trasporti più cari, una certa prudenza su dicembre in Medio Oriente e qualche convegno con meno partecipanti.",
+    "en": "A very strong quarter told with enthusiasm (\"Goldilocks\"). Sales +11.2% to $1.14bn with 10.3% organic growth, gross margin +84bp to 25%, adjusted EBITDA $82m (+26%), adjusted EPS $0.66 vs $0.50. October keeps growing double digits, the Middle East is back to 100% of the prior year and full-year guidance rises again; EBITDA margin already reaches 7%, a target set for 2028. The refinancing removes the 2028 convertible. Few risks are cited: higher fuel and freight costs, some caution on December in the Middle East and some conferences with fewer attendees."
+  },
+  "guidance": [
+    {
+      "metric": {"it": "Vendite nette 2026", "en": "2026 net sales"},
+      "value": {"it": "4,56-4,61 miliardi $", "en": "$4.56-4.61bn"},
+      "direction": "alzata"
+    },
+    {
+      "metric": {"it": "Utile lordo 2026", "en": "2026 gross profit"},
+      "value": {"it": "1,13-1,14 miliardi $", "en": "$1.13-1.14bn"},
+      "direction": "alzata"
+    },
+    {
+      "metric": {"it": "EBITDA rettificato 2026", "en": "2026 adjusted EBITDA"},
+      "value": {"it": "317-321 milioni $, margine circa 7% (obiettivo 2028 raggiunto in anticipo)", "en": "$317-321m, about 7% margin (2028 target reached early)"},
+      "direction": "alzata"
+    },
+    {
+      "metric": {"it": "Debito netto a fine 2026", "en": "Year-end 2026 net debt"},
+      "value": {"it": "550-600 milioni $, leva 1,7-2,0 volte; interessi T4 15,5-17,5 milioni", "en": "$550-600m, leverage 1.7-2.0x; Q4 interest $15.5-17.5m"},
+      "direction": "prima"
+    },
+    {
+      "metric": {"it": "Azioni diluite", "en": "Diluted shares"},
+      "value": {"it": "43,0-43,5 milioni nel T4; 42-43 milioni nel 2027", "en": "43.0-43.5m in Q4; 42-43m in 2027"},
+      "direction": "prima"
+    }
+  ],
+  "qa": [
+    {
+      "question": {"it": "La crescita viene da quote di mercato o dalla forza dei clienti ricchi? Ci sono aree deboli?", "en": "Is growth from share gains or strong affluent consumers? Any weak pockets?"},
+      "answer_summary": {"it": "«È Goldilocks», un po' da tutto; non cita aree deboli.", "en": "\"It is Goldilocks\", a bit of everything; no weak pockets named."},
+      "directness": 2
+    },
+    {
+      "question": {"it": "La guidance implica un rallentamento nel T4: avete visto qualcosa?", "en": "Guidance implies a Q4 slowdown: have you seen anything?"},
+      "answer_summary": {"it": "No: fine dell'effetto acquisizione Atalco (50-80 punti base), prudenza sul Medio Oriente e confronto più difficile; organico circa 10%.", "en": "No: lapping the Atalco acquisition (50-80bp), Middle East caution and a tougher comp; organic about 10%."},
+      "directness": 5
+    },
+    {
+      "question": {"it": "Riuscite a trasferire il caro carburante?", "en": "Are you passing through higher fuel costs?"},
+      "answer_summary": {"it": "La maggior parte sì, non tutto; si vede nelle spese piatte compensate dal margine lordo.", "en": "Most of it, not all; it shows in flat opex offset by gross margin."},
+      "directness": 5
+    },
+    {
+      "question": {"it": "Il mercato domestico ha rallentato? Che visibilità avete sulle feste?", "en": "Did the domestic business slow? What visibility on the holidays?"},
+      "answer_summary": {"it": "Ottobre a doppia cifra, molti eventi privati e aziendali; qualche convegno con il 10-12% di partecipanti in meno.", "en": "October double digits, many private and corporate events; some conferences with 10-12% fewer attendees."},
+      "directness": 4
+    },
+    {
+      "question": {"it": "Quanto potete risparmiare con l'IA?", "en": "How much can you save with AI?"},
+      "answer_summary": {"it": "Nessuna cifra: le previsioni non includono «momenti eureka»; un punto o due di margine sarebbe «incredibile».", "en": "No figure: forecasts include no \"big aha moments\"; a point or two of margin would be \"truly incredible\"."},
+      "directness": 2
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {"it": "Medio Oriente", "en": "Middle East"},
+      "from": {"it": "operazioni colpite dal conflitto", "en": "operations hit by the conflict"},
+      "to": {"it": "ricavi tornati a circa il 100% dell'anno prima, «margini alti»", "en": "revenue back to about 100% of the prior year, \"high EBITDA margin\""},
+      "note": {"it": "Resta prudenza su dicembre.", "en": "Caution remains on December."}
+    },
+    {
+      "topic": {"it": "Margini", "en": "Margins"},
+      "from": {"it": "obiettivo 7% nel 2028", "en": "7% target in 2028"},
+      "to": {"it": "7% già nel 2026", "en": "7% already in 2026"},
+      "note": {"it": "Raggiunto con due anni di anticipo.", "en": "Reached two years early."}
+    },
+    {
+      "topic": {"it": "Costi", "en": "Costs"},
+      "from": {"it": "inflazione moderata", "en": "moderate inflation"},
+      "to": {"it": "«il nuovo mondo ha costi più alti»: da combattere con tecnologia e scala", "en": "\"the new world is higher cost\": to be fought with technology and scale"},
+      "note": {"it": "Carburante salito molto da marzo.", "en": "Fuel has risen sharply since March."}
+    },
+    {
+      "topic": {"it": "Struttura del capitale", "en": "Capital structure"},
+      "from": {"it": "convertibile in scadenza nel 2028", "en": "convertible due 2028"},
+      "to": {"it": "nuovo prestito a sette anni, meno azioni diluite", "en": "a new seven-year term loan, fewer diluted shares"},
+      "note": {"it": "Allineata agli obiettivi 2030.", "en": "Aligned with the 2030 targets."}
+    }
+  ],
+  "file": "CHEF_2026Q3.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}

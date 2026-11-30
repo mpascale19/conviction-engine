@@ -1,0 +1,98 @@
+{
+  "ticker": "UTI",
+  "quarter": "T4 '26 (anno fiscale)",
+  "call_date": "2026-11-18",
+  "tone": 55,
+  "tone_why": {
+    "it": "Una call difensiva dopo un trimestre deludente, che spinge molto sugli obiettivi lontani. Nell'anno ricavi +7% a 897 milioni $, studenti attivi +7%, tre nuovi campus sopra le attese. Ma nel T4 le nuove iscrizioni crescono solo del 3,3%, per problemi di personale nel canale delle scuole superiori (circa 1.000 studenti persi in 5 campus su 17, soprattutto auto e diesel) e per posti esauriti nei mestieri tecnici. Il 2027 ne paga il conto: ricavi solo +4% al punto medio nonostante iscrizioni +9%, utile netto tra 0 e 5 milioni, EBITDA piatto, investimenti saliti a 160-170 milioni. Il management ripete più volte gli obiettivi 2029 (oltre 1,2 miliardi di ricavi, EBITDA vicino a 220 milioni) e dice che il problema è «risolto», ma i primi riscontri arriveranno solo nel T4 2027.",
+    "en": "A defensive call after a disappointing quarter, leaning hard on distant targets. For the year revenue +7% to $897m, active students +7%, three new campuses ahead of plan. But Q4 new starts grew only 3.3%, because of staffing problems in the high school channel (about 1,000 students lost at 5 of 17 campuses, mostly auto and diesel) and sold-out seats in skilled trades. 2027 pays the price: revenue only +4% at midpoint despite starts +9%, net income $0-5m, flat EBITDA, capex up to $160-170m. Management repeats the 2029 targets (over $1.2bn revenue, EBITDA approaching $220m) several times and says the problem is \"fixed\", but the first proof only arrives in Q4 2027."
+  },
+  "guidance": [
+    {
+      "metric": {"it": "Nuove iscrizioni 2027", "en": "2027 new student starts"},
+      "value": {"it": "34.000-35.500 (+9% al punto medio)", "en": "34,000-35,500 (+9% at midpoint)"},
+      "direction": "prima"
+    },
+    {
+      "metric": {"it": "Ricavi 2027", "en": "2027 revenue"},
+      "value": {"it": "925-945 milioni $ (crescita a una cifra media), frenati dal T4 2026 debole", "en": "$925-945m (mid-single-digit growth), held back by the weak Q4 2026"},
+      "direction": "prima"
+    },
+    {
+      "metric": {"it": "Utile netto e EBITDA 2027", "en": "2027 net income and EBITDA"},
+      "value": {"it": "utile netto 0-5 milioni $ (0,00-0,09 $ per azione); EBITDA rettificato riportato 100-106 milioni, di base 135-141 milioni", "en": "net income $0-5m ($0.00-0.09 per share); reported adjusted EBITDA $100-106m, baseline $135-141m"},
+      "direction": "prima"
+    },
+    {
+      "metric": {"it": "Investimenti 2027", "en": "2027 capex"},
+      "value": {"it": "160-170 milioni $, livello simile nel 2028", "en": "$160-170m, a similar level in 2028"},
+      "direction": "alzata"
+    },
+    {
+      "metric": {"it": "Obiettivi 2028-2029", "en": "2028-2029 targets"},
+      "value": {"it": "2028: oltre 1 miliardo di ricavi, EBITDA vicino a 150 milioni; 2029: oltre 1,2 miliardi, EBITDA vicino a 220 milioni", "en": "2028: over $1bn revenue, EBITDA approaching $150m; 2029: over $1.2bn, EBITDA approaching $220m"},
+      "direction": "confermata"
+    },
+    {
+      "metric": {"it": "Capacità e campus", "en": "Capacity and campuses"},
+      "value": {"it": "fino a 1.000 posti in più nei mestieri tecnici entro fine 2027; 4 campus all'anno nel 2027-2029, oltre 45 campus a fine 2029", "en": "up to 1,000 more skilled-trades seats by end-2027; 4 campuses a year in 2027-2029, over 45 campuses by end-2029"},
+      "direction": "prima"
+    }
+  ],
+  "qa": [
+    {
+      "question": {"it": "Se la domanda nei mestieri supera i posti, perché le iscrizioni crescono poco? Rallenta auto e diesel?", "en": "If trades demand exceeds seats, why is starts growth weak? Is auto and diesel slowing?"},
+      "answer_summary": {"it": "La debolezza era concentrata in auto e diesel in 4-5 campus; i mestieri sono andati bene ma senza posti sufficienti.", "en": "The weakness was concentrated in auto and diesel at 4-5 campuses; trades did fine but lacked seats."},
+      "directness": 4
+    },
+    {
+      "question": {"it": "Lo spostamento verso i mestieri, con corsi più brevi, non pesa sui margini 2029?", "en": "Doesn't the shift to shorter trades programs pressure 2029 margins?"},
+      "answer_summary": {"it": "Più studenti nello stesso spazio riducono il divario; il cambio di mix è già nel ponte verso il 2029.", "en": "More students in the same space shrink the gap; the mix shift is already in the bridge to 2029."},
+      "directness": 3
+    },
+    {
+      "question": {"it": "Perché i ricavi 2027 crescono del 4% con iscrizioni +9%?", "en": "Why does 2027 revenue grow 4% with starts +9%?"},
+      "answer_summary": {"it": "Solo per l'effetto di trascinamento del T4 2026 debole, perso a fine anno.", "en": "Only the carry-in effect of the weak Q4 2026, lost at year end."},
+      "directness": 5
+    },
+    {
+      "question": {"it": "Come arrivate a 160-170 milioni di investimenti per quattro campus?", "en": "How do you get to $160-170m of capex for four campuses?"},
+      "answer_summary": {"it": "Questione di tempi: lavori per i campus 2027 e 2028 nello stesso anno; 50% campus, oltre 15% programmi, 10% espansioni.", "en": "Timing: work for both 2027 and 2028 campuses in one year; 50% campuses, over 15% programs, 10% expansions."},
+      "directness": 4
+    },
+    {
+      "question": {"it": "Quanto fanno risparmiare i 23 milioni di costi di integrazione e ristrutturazione?", "en": "What annual savings come from the $23m of integration and restructuring costs?"},
+      "answer_summary": {"it": "«Non li abbiamo quantificati».", "en": "\"We have not quantified them\"."},
+      "directness": 1
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {"it": "Canale delle scuole superiori", "en": "High school channel"},
+      "from": {"it": "un problema di personale da correggere", "en": "a staffing issue to fix"},
+      "to": {"it": "«abbiamo risolto» con 185 rappresentanti e formazione centralizzata", "en": "\"we've corrected course\" with 185 reps and centralized training"},
+      "note": {"it": "La prova arriverà solo nel T4 2027.", "en": "The proof only arrives in Q4 2027."}
+    },
+    {
+      "topic": {"it": "Mestieri tecnici", "en": "Skilled trades"},
+      "from": {"it": "nuova area di crescita", "en": "a new growth area"},
+      "to": {"it": "«siamo rimasti senza posti»: corsi dopo mezzanotte e campus «Skilled Trades Max» più grandi", "en": "\"we simply ran out of open seats\": classes after midnight and bigger \"Skilled Trades Max\" campuses"},
+      "note": {"it": "Più investimenti e aumenti di prezzo nei corsi più richiesti.", "en": "More investment and price rises in the most demanded programs."}
+    },
+    {
+      "topic": {"it": "Intelligenza artificiale", "en": "Artificial intelligence"},
+      "from": {"it": "non trattata", "en": "not discussed"},
+      "to": {"it": "«positiva nel complesso»: data center spingono la domanda di tecnici, rischio limitato dalla ricerca senza clic", "en": "\"a net positive\": data centers drive technician demand, limited risk from zero-click search"},
+      "note": {"it": "Risposta preventiva ai timori degli investitori.", "en": "A pre-emptive answer to investor worries."}
+    },
+    {
+      "topic": {"it": "Auto e diesel", "en": "Auto and diesel"},
+      "from": {"it": "programmi principali", "en": "core programs"},
+      "to": {"it": "spazi da «reimmaginare», utilizzo al 40-50%", "en": "space to \"reimagine\", 40-50% utilization"},
+      "note": {"it": "Il programma storico perde centralità a favore dei mestieri.", "en": "The legacy program loses centrality to the trades."}
+    }
+  ],
+  "file": "UTI_2026Q4.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}

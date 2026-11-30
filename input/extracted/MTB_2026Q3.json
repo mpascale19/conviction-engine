@@ -1,0 +1,98 @@
+{
+  "ticker": "MTB",
+  "quarter": "T3 '26",
+  "call_date": "2026-10-16",
+  "tone": 58,
+  "tone_why": {
+    "it": "Una call tranquilla e prudente, condotta dal solo direttore finanziario. L'utile netto scende a 775 milioni $ (5,04 $ per azione contro 5,32 $ nel trimestre precedente), il margine d'interesse cala di 5 punti base al 3,65% e le spese salgono. Prestiti +2% (immobili commerciali +7%), depositi in crescita, rendimento sul capitale tangibile al 17,3%, sopra l'obiettivo. Ma i crediti problematici aumentano (+245 milioni), crescono i crediti in sofferenza su uffici e residenze assistite, e la banca sposta 8,3 miliardi di titoli per proteggere il capitale dai tassi più alti. Il tono resta positivo ma cauto: i tassi in salita renderanno il 2027 «impegnativo».",
+    "en": "A calm, cautious call, led by the CFO alone. Net income falls to $775m ($5.04 per share vs $5.32 the prior quarter), net interest margin drops 5bp to 3.65% and expenses rise. Loans +2% (commercial real estate +7%), deposits growing, ROTCE at 17.3%, above target. But criticized loans rise (+$245m), non-accruals grow in office and assisted living, and the bank moves $8.3bn of securities to protect capital from higher rates. The tone stays positive but careful: rising rates will make 2027 \"challenging\"."
+  },
+  "guidance": [
+    {
+      "metric": {"it": "Margine d'interesse T4", "en": "Q4 net interest income"},
+      "value": {"it": "1,83-1,85 miliardi $; margine a metà del 3,60%, con un rialzo dei tassi a dicembre", "en": "$1.83-1.85bn; margin in the mid-3.60s, assuming a December rate hike"},
+      "direction": "prima"
+    },
+    {
+      "metric": {"it": "Prestiti e depositi T4", "en": "Q4 loans and deposits"},
+      "value": {"it": "prestiti medi 145-146 miliardi $; depositi 169-170 miliardi", "en": "average loans $145-146bn; deposits $169-170bn"},
+      "direction": "prima"
+    },
+    {
+      "metric": {"it": "Commissioni e spese T4", "en": "Q4 fees and expenses"},
+      "value": {"it": "commissioni 710-730 milioni $; spese 1,39-1,41 miliardi", "en": "fees $710-730m; expenses $1.39-1.41bn"},
+      "direction": "prima"
+    },
+    {
+      "metric": {"it": "Perdite su crediti T4", "en": "Q4 net charge-offs"},
+      "value": {"it": "35-40 punti base", "en": "35-40bp"},
+      "direction": "prima"
+    },
+    {
+      "metric": {"it": "Capitale", "en": "Capital"},
+      "value": {"it": "CET1 10-10,25% fino a fine anno", "en": "CET1 10-10.25% through year end"},
+      "direction": "confermata"
+    },
+    {
+      "metric": {"it": "Rendimento sul capitale tangibile 2027", "en": "2027 ROTCE"},
+      "value": {"it": "17% «raggiungibile» ma «impegnativo» con tassi più alti", "en": "17% \"attainable\" but \"challenging\" with higher rates"},
+      "direction": "confermata"
+    }
+  ],
+  "qa": [
+    {
+      "question": {"it": "Perché sono saliti i costi dei depositi e c'è ancora beneficio dal mix?", "en": "Why did deposit costs rise and is there more mix benefit left?"},
+      "answer_summary": {"it": "+10 punti base: 4 dai depositi vincolati in promozione, il resto dal rialzo dei tassi; ottimisti sul margine.", "en": "+10bp: 4 from promotional CDs, the rest from the rate hike; optimistic on margin."},
+      "directness": 5
+    },
+    {
+      "question": {"it": "Gli immobili commerciali continueranno a crescere con tassi più alti?", "en": "Will commercial real estate keep growing with higher rates?"},
+      "answer_summary": {"it": "Più difficile, ma crescita «a una cifra media, più o meno».", "en": "Harder, but \"mid-single digit, plus or minus\" growth."},
+      "directness": 4
+    },
+    {
+      "question": {"it": "I crediti problematici si stabilizzeranno?", "en": "Will criticized loans stabilize?"},
+      "answer_summary": {"it": "Nel breve in calo, ma con tassi alti potrebbero risalire nell'immobiliare nel 2027.", "en": "Down near term, but with high rates they could creep back up in real estate in 2027."},
+      "directness": 4
+    },
+    {
+      "question": {"it": "Il margine al 3,60% è sostenibile?", "en": "Is the mid-3.60s margin sustainable?"},
+      "answer_summary": {"it": "Nessuna guidance 2027, ma titoli e prestiti a tasso fisso si riprezzano al rialzo; «piuttosto ottimista».", "en": "No 2027 guidance, but securities and fixed loans reprice higher; \"pretty optimistic\"."},
+      "directness": 3
+    },
+    {
+      "question": {"it": "Gli agenti di IA sposteranno i depositi verso tassi più alti?", "en": "Will AI agents move deposits toward higher rates?"},
+      "answer_summary": {"it": "Dipenderà dalla fiducia dei clienti; oggi non vedono uscite rilevanti.", "en": "It will depend on customer trust; no meaningful outflows seen today."},
+      "directness": 4
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {"it": "Tassi", "en": "Rates"},
+      "from": {"it": "ambiente di tassi stabile", "en": "a stable rate environment"},
+      "to": {"it": "tassi in salita: un rialzo a settembre, uno atteso a dicembre", "en": "rising rates: a September hike, another expected in December"},
+      "note": {"it": "Impatto atteso su mutui, immobiliare e qualità del credito.", "en": "Expected impact on mortgages, real estate and credit quality."}
+    },
+    {
+      "topic": {"it": "Capitale tangibile", "en": "Tangible capital"},
+      "from": {"it": "riacquisti regolari", "en": "regular buybacks"},
+      "to": {"it": "protezione del capitale: 8,3 miliardi di titoli spostati per evitare perdite contabili", "en": "capital protection: $8.3bn of securities moved to avoid mark-to-market losses"},
+      "note": {"it": "Attenzione anche alle agenzie di rating.", "en": "Attention to rating agencies too."}
+    },
+    {
+      "topic": {"it": "Qualità del credito", "en": "Credit quality"},
+      "from": {"it": "in miglioramento", "en": "improving"},
+      "to": {"it": "«rimbalziamo sul fondo»: sofferenze in leggero aumento", "en": "\"bouncing along the bottom\": non-accruals edging up"},
+      "note": {"it": "Casi definiti isolati, ma più di uno.", "en": "Cases called idiosyncratic, but more than one."}
+    },
+    {
+      "topic": {"it": "Commissioni", "en": "Fees"},
+      "from": {"it": "voce «altre entrate» indistinta", "en": "an undifferentiated \"other revenue\" line"},
+      "to": {"it": "nuove voci separate e obiettivo di portare le commissioni oltre il 30% dei ricavi", "en": "new separate lines and a goal of fees above 30% of revenue"},
+      "note": {"it": "Più trasparenza apprezzata dagli analisti.", "en": "More transparency welcomed by analysts."}
+    }
+  ],
+  "file": "MTB_2026Q3.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}

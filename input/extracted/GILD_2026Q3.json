@@ -1,0 +1,98 @@
+{
+  "ticker": "GILD",
+  "quarter": "T3 '26",
+  "call_date": "2026-10-29",
+  "tone": 72,
+  "tone_why": {
+    "it": "Un trimestre eccezionale accompagnato da una notizia negativa sul 2028. Le vendite del business di base salgono del 16% a 8,2 miliardi $, la crescita più alta da oltre dieci anni: HIV +18%, prevenzione quasi raddoppiata, Trodelvy +42%, Livdelzi +93%. La guidance annuale sale ancora (in totale +1,65 miliardi da inizio anno) e il margine operativo è al 50%. Ma Medicare ha fissato per Biktarvy un prezzo scontato del 38% e l'azienda stima un impatto netto di circa 1,5 miliardi sui ricavi del 2028; il CEO dice che il prezzo «non riflette il valore» del farmaco. In più, parte della crescita viene da scorte e prezzi favorevoli che si normalizzeranno, la terapia cellulare cala del 18% e due programmi sono in sospensione clinica.",
+    "en": "An exceptional quarter paired with negative news for 2028. Base business sales rise 16% to $8.2bn, the fastest growth in over a decade: HIV +18%, prevention nearly doubled, Trodelvy +42%, Livdelzi +93%. Full-year guidance rises again (+$1.65bn since the start of the year) and operating margin is 50%. But Medicare set Biktarvy's price at a 38% discount and the company estimates about a $1.5bn net hit to 2028 revenue; the CEO says the price \"does not reflect the value\" of the drug. Also, part of the growth comes from inventory and pricing that will normalize, cell therapy falls 18% and two programs are on clinical hold."
+  },
+  "guidance": [
+    {
+      "metric": {"it": "Vendite business di base 2026", "en": "2026 base business sales"},
+      "value": {"it": "30,7-31,0 miliardi $ (+900 milioni rispetto ad agosto)", "en": "$30.7-31.0bn (+$900m vs August)"},
+      "direction": "alzata"
+    },
+    {
+      "metric": {"it": "Vendite totali 2026", "en": "2026 total product sales"},
+      "value": {"it": "31,0-31,3 miliardi $; HIV circa +12%; Yeztugo circa 1 miliardo; Veklury circa 300 milioni", "en": "$31.0-31.3bn; HIV about +12%; Yeztugo about $1bn; Veklury about $300m"},
+      "direction": "alzata"
+    },
+    {
+      "metric": {"it": "Utile per azione non-GAAP 2026 escluse acquisizioni", "en": "2026 non-GAAP EPS ex acquisitions"},
+      "value": {"it": "8,75-9,10 $ (+0,25 $); con le acquisizioni perdita per azione tra 1,20 e 0,85 $", "en": "$8.75-9.10 (+$0.25); including acquisitions a loss per share of $1.20 to $0.85"},
+      "direction": "alzata"
+    },
+    {
+      "metric": {"it": "Terapia cellulare 2026", "en": "2026 cell therapy"},
+      "value": {"it": "calo del 15% circa", "en": "down mid-teens"},
+      "direction": "confermata"
+    },
+    {
+      "metric": {"it": "Biktarvy 2028", "en": "Biktarvy 2028"},
+      "value": {"it": "impatto netto di circa 1,5 miliardi $ dal prezzo Medicare (2.600 $ al mese, -38%); ricavi Biktarvy in calo, ma HIV, vendite totali e utile per azione in crescita sul 2027", "en": "about $1.5bn net impact from the Medicare price ($2,600 a month, -38%); Biktarvy revenue down, but HIV, total sales and EPS up vs 2027"},
+      "direction": "prima"
+    },
+    {
+      "metric": {"it": "Scadenze regolatorie", "en": "Regulatory milestones"},
+      "value": {"it": "anito-cel decisione FDA il 23 dicembre; lenacapavir orale settimanale per PrEP a febbraio 2027; islatravir più lenacapavir in deposito entro l'anno", "en": "anito-cel FDA decision on 23 December; weekly oral lenacapavir PrEP in February 2027; islatravir plus lenacapavir filing this year"},
+      "direction": "prima"
+    }
+  ],
+  "qa": [
+    {
+      "question": {"it": "Come si combinano in pratica l'IL-23 orale e l'alfa-4-beta-7 se entrambi richiedono il digiuno?", "en": "How would oral IL-23 and alpha-4-beta-7 be combined in practice if both need fasting?"},
+      "answer_summary": {"it": "«Molto presto», stanno lavorando sulle formulazioni; «restate sintonizzati».", "en": "\"Very early\", they are working on formulations; \"stay tuned\"."},
+      "directness": 1
+    },
+    {
+      "question": {"it": "Come si divide l'impatto di 1,5 miliardi tra Medicare, Medicaid e 340B?", "en": "How does the $1.5bn impact split across Medicare, Medicaid and 340B?"},
+      "answer_summary": {"it": "Il CEO critica la politica dei prezzi; poi solo «soprattutto Medicare» più ricadute, senza ripartizione.", "en": "The CEO criticizes the pricing policy; then only \"primarily Medicare\" plus spillovers, no split."},
+      "directness": 2
+    },
+    {
+      "question": {"it": "Cosa serve per compensare l'impatto su Biktarvy?", "en": "What would it take to offset the Biktarvy impact?"},
+      "answer_summary": {"it": "Visione complessiva su HIV e nuovi prodotti; mitigazioni allo studio, «più dettagli in seguito».", "en": "A holistic HIV view and new products; mitigations under study, \"more to come\"."},
+      "directness": 2
+    },
+    {
+      "question": {"it": "Cosa sta succedendo al programma orale mensile 3107 in sospensione clinica?", "en": "What is happening with the monthly oral 3107 on clinical hold?"},
+      "answer_summary": {"it": "Metaboliti con effetti inattesi; ci lavorano e hanno molecole di riserva.", "en": "Metabolites with unexpected effects; they are working on it and have backup molecules."},
+      "directness": 4
+    },
+    {
+      "question": {"it": "Perché i prezzi realizzati nell'HIV sono più alti nel T3?", "en": "Why were HIV realized prices higher in Q3?"},
+      "answer_summary": {"it": "Mix dei canali e scorte più alte del solito; il T4 avrà meno accumulo di scorte.", "en": "Channel mix and higher-than-usual inventory; Q4 will see a smaller inventory build."},
+      "directness": 4
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {"it": "Prezzo di Biktarvy", "en": "Biktarvy pricing"},
+      "from": {"it": "impatto atteso dal 2028, senza cifre", "en": "an expected 2028 impact, no figures"},
+      "to": {"it": "1,5 miliardi $ di impatto e una «penalità sulle pillole» che «mette a rischio l'innovazione»", "en": "a $1.5bn impact and a \"pill penalty\" that \"can put investment in new medicines at risk\""},
+      "note": {"it": "Tono politico esplicito del CEO.", "en": "An explicitly political tone from the CEO."}
+    },
+    {
+      "topic": {"it": "Infiammazione", "en": "Inflammation"},
+      "from": {"it": "area in costruzione", "en": "an area being built"},
+      "to": {"it": "«inizia a rivelarsi» con 13 programmi e primi dati clinici", "en": "\"starting to reveal itself\" with 13 programs and first clinical data"},
+      "note": {"it": "Terzo pilastro di crescita oltre HIV e oncologia.", "en": "A third growth pillar beyond HIV and oncology."}
+    },
+    {
+      "topic": {"it": "Mercato HIV", "en": "HIV market"},
+      "from": {"it": "crescita del mercato del 2-3%", "en": "2-3% market growth"},
+      "to": {"it": "«segnali di stabilizzazione», non ancora ritorno alla crescita tipica", "en": "\"signs of stabilization\", not yet back to typical growth"},
+      "note": {"it": "La crescita del trimestre è aiutata da scorte e prezzi.", "en": "The quarter's growth is helped by inventory and pricing."}
+    },
+    {
+      "topic": {"it": "Terapia cellulare", "en": "Cell therapy"},
+      "from": {"it": "pressione competitiva", "en": "competitive pressure"},
+      "to": {"it": "«prossimo capitolo» con anito-cel e obiettivo di leadership in 18 mesi; ma sospensione parziale per PALISADES", "en": "a \"next chapter\" with anito-cel and a leadership goal within 18 months; but a partial hold on PALISADES"},
+      "note": {"it": "Vendite attuali ancora in calo.", "en": "Current sales still declining."}
+    }
+  ],
+  "file": "GILD_2026Q3.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}

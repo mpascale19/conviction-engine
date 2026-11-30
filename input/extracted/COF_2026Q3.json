@@ -1,0 +1,93 @@
+{
+  "ticker": "COF",
+  "quarter": "T3 '26",
+  "call_date": "2026-10-20",
+  "tone": 68,
+  "tone_why": {
+    "it": "Un trimestre solido letto come prova che l'acquisizione di Discover funziona, ma con molte risposte lunghe e poco precise. Utile 3,5 miliardi $, utile per azione rettificato 6,69 $, utile prima degli accantonamenti +10% sul trimestre, margine d'interesse 8,41% (+40 punti base), perdite su carte al 3,98% (-65 punti base sull'anno), 2,6 miliardi di riacquisti. Le sinergie di Discover sono avanti sui tempi (1,8 miliardi annui) e il CEO dice che la redditività attesa si può già «toccare con mano». Ma il trimestre beneficia di un rilascio di riserve, le carte Discover continuano a calare (-2,9%, «brownout» per altri trimestri), il marketing crescerà di più nel 2027 e l'accordo Visa-MasterCard ridurrà le commissioni. Alle domande su rendimenti, costi e benefici dell'IA non arrivano cifre.",
+    "en": "A solid quarter read as proof the Discover deal works, but with many long, imprecise answers. Earnings $3.5bn, adjusted EPS $6.69, pre-provision earnings +10% sequentially, NIM 8.41% (+40bp), card charge-offs 3.98% (-65bp year on year), $2.6bn of buybacks. Discover synergies are ahead of schedule ($1.8bn annualized) and the CEO says the expected earnings power can already be \"reached out and touched\". But the quarter benefits from a reserve release, Discover card loans keep shrinking (-2.9%, a \"brownout\" for several more quarters), marketing will grow more in 2027 and the Visa-MasterCard settlement will cut interchange. Questions on returns, costs and AI benefits get no figures."
+  },
+  "guidance": [
+    {
+      "metric": {"it": "Marketing T4", "en": "Q4 marketing"},
+      "value": {"it": "crescita T3-T4 simile a quella del 2025, per stagionalità", "en": "Q3-to-Q4 growth similar to 2025, on seasonality"},
+      "direction": "prima"
+    },
+    {
+      "metric": {"it": "Marketing 2027", "en": "2027 marketing"},
+      "value": {"it": "«spingeremo di più»: ripresa del marketing Discover, clienti ad alta spesa, banca nazionale", "en": "\"lean harder\": Discover marketing resumes, heavy spenders, national bank"},
+      "direction": "alzata"
+    },
+    {
+      "metric": {"it": "Sinergie Discover", "en": "Discover synergies"},
+      "value": {"it": "circa 1,8 miliardi $ annui già raggiunti, avanti sui tempi; le sinergie residue compensano circa l'effetto dell'accordo Visa-MasterCard", "en": "about $1.8bn annualized already achieved, ahead of schedule; remaining synergies roughly offset the Visa-MasterCard settlement"},
+      "direction": "alzata"
+    },
+    {
+      "metric": {"it": "Prestiti carte Discover", "en": "Discover card loans"},
+      "value": {"it": "ancora in calo per diversi trimestri, poi crescita positiva; migrazione completata nel T1 2027", "en": "still shrinking for several quarters, then positive growth; conversion complete in Q1 2027"},
+      "direction": "prima"
+    },
+    {
+      "metric": {"it": "Margine d'interesse", "en": "Net interest margin"},
+      "value": {"it": "effetti strutturali di Discover conclusi; neutro ai tassi, solo stagionalità e mix", "en": "structural Discover effects done; neutral to rates, only seasonality and mix"},
+      "direction": "prima"
+    }
+  ],
+  "qa": [
+    {
+      "question": {"it": "Come misurate il ritorno del marketing, ad esempio sul brownout di Discover?", "en": "How do you measure marketing returns, e.g. on the Discover brownout?"},
+      "answer_summary": {"it": "Lunga spiegazione dell'«economia orizzontale» e del cambio di mix; nessun numero sul ritorno.", "en": "A long explanation of \"horizontal economics\" and mix change; no return figure."},
+      "directness": 2
+    },
+    {
+      "question": {"it": "Con le vostre correzioni, il rendimento sul capitale arriva sopra il 20%?", "en": "With your adjustments, does return on equity reach 20%+?"},
+      "answer_summary": {"it": "«Non siamo nel business dei numeri precisi»: la redditività è coerente con quanto annunciato all'acquisizione, senza cifra.", "en": "\"We're not in the precise-number business\": earnings power is consistent with the deal announcement, no figure."},
+      "directness": 2
+    },
+    {
+      "question": {"it": "Perché migliora il credito sulle carte e continuerà?", "en": "Why is card credit improving and will it continue?"},
+      "answer_summary": {"it": "Ritardi in miglioramento rispetto alla stagionalità e recuperi più forti; negli ultimi mesi però solo in linea con la stagionalità.", "en": "Delinquencies better than seasonality and stronger recoveries; in recent months, though, only in line with seasonality."},
+      "directness": 4
+    },
+    {
+      "question": {"it": "Quantificherete i benefici dell'IA?", "en": "Will you quantify AI benefits?"},
+      "answer_summary": {"it": "«Non intendiamo quantificarli», poi un lungo discorso sulla trasformazione tecnologica dal 2013.", "en": "\"We certainly do not intend to quantify the benefits\", then a long talk on the tech transformation since 2013."},
+      "directness": 1
+    },
+    {
+      "question": {"it": "Quando torneranno a crescere i prestiti Discover?", "en": "When will Discover loans grow again?"},
+      "answer_summary": {"it": "Contrazione per diversi trimestri ancora, poi crescita; nuove aperture in aumento per la prima volta dalla chiusura del deal.", "en": "Contraction for several more quarters, then growth; new originations up for the first time since the deal closed."},
+      "directness": 4
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {"it": "Redditività di Discover", "en": "Discover earnings power"},
+      "from": {"it": "da attendere dopo l'integrazione", "en": "to be awaited after integration"},
+      "to": {"it": "«si può toccare con mano» già nel 2026, con poche correzioni", "en": "\"you can reach out and touch it\" already in 2026, with a few adjustments"},
+      "note": {"it": "Le correzioni includono un rilascio di riserve non ripetibile.", "en": "The adjustments include a non-repeatable reserve release."}
+    },
+    {
+      "topic": {"it": "Marketing", "en": "Marketing"},
+      "from": {"it": "investimento elevato", "en": "elevated investment"},
+      "to": {"it": "«spingeremo di più nel 2027»; cresce più dei ricavi per il mix", "en": "\"lean harder into marketing in 2027\"; grows faster than revenue on mix"},
+      "note": {"it": "Pressione sui costi annunciata in anticipo.", "en": "Cost pressure flagged in advance."}
+    },
+    {
+      "topic": {"it": "Commissioni interbancarie", "en": "Interchange"},
+      "from": {"it": "rischio regolamentare lontano", "en": "a distant regulatory risk"},
+      "to": {"it": "accordo Visa-MasterCard già incluso nei piani come probabile", "en": "the Visa-MasterCard settlement already planned for as likely"},
+      "note": {"it": "Nessuna stima dell'impatto: «barra di errore ampia».", "en": "No impact estimate: \"a pretty wide error bar\"."}
+    },
+    {
+      "topic": {"it": "Credito", "en": "Credit"},
+      "from": {"it": "migliore della stagionalità", "en": "better than seasonality"},
+      "to": {"it": "«in linea con la stagionalità» negli ultimi mesi; più peso agli scenari geopolitici avversi", "en": "\"in line with seasonality\" in recent months; more weight on adverse geopolitical scenarios"},
+      "note": {"it": "Il miglioramento del credito sta rallentando.", "en": "Credit improvement is slowing."}
+    }
+  ],
+  "file": "COF_2026Q3.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}

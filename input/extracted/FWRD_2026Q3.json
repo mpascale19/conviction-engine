@@ -1,0 +1,88 @@
+{
+  "ticker": "FWRD",
+  "quarter": "T3 '26",
+  "call_date": "2026-11-09",
+  "tone": 72,
+  "tone_why": {
+    "it": "Una call di ripresa sicura di sé. Ricavi record per il secondo trimestre di fila (674 milioni $), utile operativo quasi triplicato (44 contro 15 milioni), EBITDA consolidato +30% a 101 milioni, leva finanziaria sotto 5 volte e al minimo da quasi tre anni. Tutti e tre i segmenti migliorano e c'è un accordo per tenere gran parte del lavoro con uno dei clienti più grandi per due anni. Il CFO scherza sul fatto che «non diamo nessuna guidance» e il CEO chiude con «quando i risultati sono ottimi non arrivano molte domande». Le ombre: la vendita dell'Intermodal è sospesa perché le offerte erano troppo basse, il flusso di cassa operativo del trimestre è sceso (35 contro 53 milioni) e sul 2027 non ci sono numeri.",
+    "en": "A confident turnaround call. Record revenue for the second quarter in a row ($674m), operating income nearly tripled ($44m vs $15m), consolidated EBITDA +30% to $101m, leverage below 5x and at a near three-year low. All three segments improve, and there is an agreement to keep much of the work with one of the largest customers for two years. The CFO jokes that \"we don't like to give any\" guidance and the CEO closes with \"when you do great results, you don't get that many questions\". The shadows: the Intermodal sale is paused because bids were too low, quarterly operating cash flow fell ($35m vs $53m) and there are no 2027 numbers."
+  },
+  "guidance": [
+    {
+      "metric": {"it": "Quarto trimestre", "en": "Fourth quarter"},
+      "value": {"it": "tendenze simili all'uscita dal T3, con la solita stagionalità e meno giorni lavorativi", "en": "trends similar to the Q3 exit, with the usual seasonality and fewer working days"},
+      "direction": "prima"
+    },
+    {
+      "metric": {"it": "Grande cliente (Omni)", "en": "Major customer (Omni)"},
+      "value": {"it": "servizi mantenuti per due anni; i ricavi trattenuti supereranno i 250 milioni $ del 2025 tutti i servizi inclusi; transizione del resto da novembre a marzo", "en": "services retained for two years; retained revenue to exceed the $250m total of 2025; transition of the rest from November to March"},
+      "direction": "prima"
+    },
+    {
+      "metric": {"it": "Vendita Intermodal", "en": "Intermodal sale"},
+      "value": {"it": "sospesa: non più sui tempi annunciati, possibile più avanti a un prezzo giusto", "en": "paused: no longer on the announced timeline, possible later at a fair price"},
+      "direction": "ridotta"
+    },
+    {
+      "metric": {"it": "Capacità libera della rete", "en": "Spare network capacity"},
+      "value": {"it": "15-18%", "en": "15-18%"},
+      "direction": "prima"
+    }
+  ],
+  "qa": [
+    {
+      "question": {"it": "Quali sono i margini normalizzati e cosa ci aspetta nel 2027?", "en": "What are normalized margins and what should we expect in 2027?"},
+      "answer_summary": {"it": "Tendenze simili nel T4 con stagionalità; sul 2027 «non diamo nessuna guidance», solo «coerenza» in ciò che controllano.", "en": "Similar trends in Q4 with seasonality; on 2027 \"we don't like to give any\" guidance, only \"consistency\" in what they control."},
+      "directness": 2
+    },
+    {
+      "question": {"it": "Cosa spinge la crescita dei volumi e basta la rete di autisti?", "en": "What is driving volume growth and is the driver network enough?"},
+      "answer_summary": {"it": "La gestione della rete; spedizioni +7,9%, peso +6,9%, ricavo escluso carburante +4,3%; oltre 50 autisti aggiunti, «nessuna preoccupazione».", "en": "How the network is run; shipments +7.9%, weight +6.9%, revenue ex-fuel +4.3%; over 50 drivers added, \"no concerns\"."},
+      "directness": 4
+    },
+    {
+      "question": {"it": "Quanta capacità in eccesso c'è nella rete?", "en": "How much excess capacity is in the network?"},
+      "answer_summary": {"it": "«Tra il 15% e il 18%».", "en": "\"Somewhere between 15% and 18%\"."},
+      "directness": 5
+    },
+    {
+      "question": {"it": "Omni può crescere nel 2027 dopo l'accordo con il grande cliente?", "en": "Can Omni grow in 2027 after the major customer agreement?"},
+      "answer_summary": {"it": "«Può e crescerà»; i servizi mantenuti supereranno i 250 milioni del 2025, ma nessuna cifra totale per Omni.", "en": "\"Can and will\"; retained services will exceed the 2025 $250m, but no total figure for Omni."},
+      "directness": 3
+    },
+    {
+      "question": {"it": "Expedited Freight può raggiungere i margini medi dei concorrenti?", "en": "Can Expedited Freight reach peers' average margins?"},
+      "answer_summary": {"it": "«C'è ancora succo nel serbatoio», è solo questione di quando; nessun obiettivo né data.", "en": "\"There's more juice left in the tank\", just a matter of when; no target or date."},
+      "directness": 2
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {"it": "Stato dell'azienda", "en": "State of the company"},
+      "from": {"it": "stabilizzazione dopo l'acquisizione di Omni", "en": "stabilization after the Omni acquisition"},
+      "to": {"it": "«ora sfrutteremo la crescita»: i risultati «non sono più un singolo dato»", "en": "\"now we're going to take advantage of the growth\": results are \"no longer a data point\""},
+      "note": {"it": "Il passaggio dalla difesa all'attacco è esplicito.", "en": "The shift from defence to offence is explicit."}
+    },
+    {
+      "topic": {"it": "Vendita dell'Intermodal", "en": "Intermodal sale"},
+      "from": {"it": "dismissione annunciata", "en": "announced divestiture"},
+      "to": {"it": "«più convinzione che mai» nel business, vendita in pausa", "en": "\"more conviction than ever\" in the business, sale paused"},
+      "note": {"it": "Raccontata come scelta, ma il processo non ha dato il prezzo voluto.", "en": "Told as a choice, but the process did not yield the price they wanted."}
+    },
+    {
+      "topic": {"it": "Grande cliente", "en": "Major customer"},
+      "from": {"it": "rischio di perdere il cliente", "en": "risk of losing the customer"},
+      "to": {"it": "accordo che porta «stabilità» a utili e cassa", "en": "an agreement that brings \"stability\" to earnings and cash"},
+      "note": {"it": "Una parte dei servizi passa comunque altrove entro marzo.", "en": "Part of the services still moves elsewhere by March."}
+    },
+    {
+      "topic": {"it": "Prezzi", "en": "Pricing"},
+      "from": {"it": "ricavo per peso", "en": "revenue per hundredweight"},
+      "to": {"it": "«non spediamo rendimento, spediamo ricavi»: conta il ricavo escluso carburante", "en": "\"we don't ship yield, we ship revenue\": revenue ex-fuel is what counts"},
+      "note": {"it": "Cambio della metrica di riferimento quando quella vecchia peggiora per l'aumento del peso.", "en": "A change of reference metric when the old one worsens with heavier shipments."}
+    }
+  ],
+  "file": "FWRD_2026Q3.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}

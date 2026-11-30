@@ -1,0 +1,93 @@
+{
+  "ticker": "BKNG",
+  "quarter": "T3 '26",
+  "call_date": "2026-11-03",
+  "tone": 62,
+  "tone_why": {
+    "it": "Un trimestre sopra il massimo della guidance su ogni voce, ma uno sguardo prudente sul quarto. Notti prenotate +7% (dal +5% del T2), prenotazioni lorde +10%, ricavi rettificati +9%, EBITDA +9% con margine al 47%, utile per azione +17% grazie anche al 7,5% di azioni in meno. Gran parte della call è sull'intelligenza artificiale: l'amministratore delegato Glenn Fogel la chiama il momento «più trasformativo dalla Rivoluzione industriale» e mostra primi segnali concreti (conversione doppia per chi usa gli assistenti, costi di assistenza clienti in calo). Ma la domanda ha rallentato a fine trimestre, ottobre ha risentito del Medio Oriente e di disordini in alcune città europee, e la guidance del T4 è debole: notti +1-3%, ricavi +0-2%, EBITDA piatto per più investimenti.",
+    "en": "A quarter above the top of guidance on every line, but a cautious look at the fourth. Room nights +7% (from +5% in Q2), gross bookings +10%, adjusted revenue +9%, EBITDA +9% with a 47% margin, EPS +17% helped by a 7.5% lower share count. Much of the call is about AI: CEO Glenn Fogel calls it the \"most transformational time since the dawn of the Industrial Revolution\" and shows early concrete signs (twice the conversion for assistant users, lower customer service costs). But demand moderated at quarter end, October was hit by the Middle East and unrest in some European cities, and Q4 guidance is soft: room nights +1-3%, revenue +0-2%, EBITDA flat on higher investment."
+  },
+  "guidance": [
+    {
+      "metric": {"it": "Quarto trimestre", "en": "Fourth quarter"},
+      "value": {"it": "notti +1-3%, prenotazioni lorde +2-4% (+4-6% a cambi costanti), ricavi rettificati +0-2%, EBITDA rettificato circa piatto per investimenti pianificati", "en": "room nights +1-3%, gross bookings +2-4% (+4-6% constant currency), adjusted revenue +0-2%, adjusted EBITDA about flat on planned investments"},
+      "direction": "prima"
+    },
+    {
+      "metric": {"it": "Anno 2026", "en": "Full year 2026"},
+      "value": {"it": "prenotazioni lorde, ricavi rettificati ed EBITDA in crescita «a una cifra alta»; utile per azione rettificato «dal basso al medio dieci per cento»; margine EBITDA stabile", "en": "gross bookings, adjusted revenue and EBITDA up high single digits; adjusted EPS up low to mid-teens; stable EBITDA margin"},
+      "direction": "confermata"
+    },
+    {
+      "metric": {"it": "Programma di trasformazione", "en": "Transformation Program"},
+      "value": {"it": "650 milioni $ di risparmi annui a regime nel 2027", "en": "$650m of annual run-rate savings in 2027"},
+      "direction": "confermata"
+    },
+    {
+      "metric": {"it": "Obiettivo di lungo periodo", "en": "Long-term ambition"},
+      "value": {"it": "almeno +8% per prenotazioni lorde e ricavi, +15% per l'utile per azione (a cambi costanti); effetto dell'IA sull'obiettivo «troppo presto per dirlo»", "en": "at least +8% for gross bookings and revenue, +15% for EPS (constant currency); AI effect on the algorithm \"too early to tell\""},
+      "direction": "confermata"
+    },
+    {
+      "metric": {"it": "Primo semestre 2027", "en": "First half 2027"},
+      "value": {"it": "prenotazioni già a calendario «sane»; guidance 2027 a febbraio", "en": "on-the-books bookings look \"healthy\"; 2027 guidance in February"},
+      "direction": "prima"
+    }
+  ],
+  "qa": [
+    {
+      "question": {"it": "Ci sono benefici misurabili dell'IA sui ricavi, come conversione o frequenza?", "en": "Are there measurable AI benefits on the top line, such as conversion or frequency?"},
+      "answer_summary": {"it": "Visite con ricerca IA ×10 sul trimestre, conversione circa doppia per chi usa gli assistenti, prenotazioni il 20% più grandi su Agoda, 190.000 coperti OpenTable via OpenAI a settembre.", "en": "AI search visitors up 10x sequentially, about twice the conversion for assistant users, bookings 20% larger at Agoda, 190,000 OpenTable covers via OpenAI in September."},
+      "directness": 5
+    },
+    {
+      "question": {"it": "Gli assistenti di IA favoriscono i siti diretti degli hotel rispetto alle agenzie online?", "en": "Do AI agents favour direct hotel sites over online agencies?"},
+      "answer_summary": {"it": "Vedono anche il contrario; il traffico da modelli di IA è ancora molto sotto l'1% delle notti e arriva per lo più a loro. Nessun dato sulla preferenza.", "en": "They see the opposite too; LLM traffic is still well under 1% of room nights and mostly comes to them. No data on preference."},
+      "directness": 3
+    },
+    {
+      "question": {"it": "Gli investimenti più alti del T4 continueranno nel 2027 e peseranno sull'utile?", "en": "Will the higher Q4 investments continue into 2027 and weigh on earnings?"},
+      "answer_summary": {"it": "«Troppo presto», guidance a febbraio; margine 2026 stabile e prenotazioni del primo semestre 2027 «sane».", "en": "\"A bit too early\", guidance in February; stable 2026 margin and \"healthy\" first-half 2027 bookings."},
+      "directness": 2
+    },
+    {
+      "question": {"it": "Le nuove regole europee sui risultati di Google vi stanno aiutando?", "en": "Are the new EU rules on Google results helping you?"},
+      "answer_summary": {"it": "«Non lo abbiamo ancora visto»; la regolazione potrebbe rallentare gli assistenti personali in Europa.", "en": "\"I haven't seen it yet\"; regulation could slow personal agents in Europe."},
+      "directness": 4
+    },
+    {
+      "question": {"it": "Come evolverà il programma fedeltà Genius senza dipendere dagli sconti dei fornitori?", "en": "How will Genius evolve without relying on supplier-funded discounts?"},
+      "answer_summary": {"it": "«Voglio stare attento a cosa dico»: sarà migliorato con altri vantaggi, senza dire quali né quando.", "en": "\"I just want to be very careful what I say\": it will be improved with other benefits, without saying which or when."},
+      "directness": 1
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {"it": "Intelligenza artificiale", "en": "Artificial intelligence"},
+      "from": {"it": "sperimentazione e prove", "en": "experimentation and tests"},
+      "to": {"it": "«dalla sperimentazione al valore misurabile»: due nuove aziende native IA (Lola, Vayo) come laboratori", "en": "\"from experimentation to measurable operating value\": two new AI-native businesses (Lola, Vayo) as test beds"},
+      "note": {"it": "Prima volta che vengono dati numeri su conversione e valore delle prenotazioni.", "en": "The first time numbers on conversion and booking value are given."}
+    },
+    {
+      "topic": {"it": "Domanda", "en": "Demand"},
+      "from": {"it": "domanda di viaggio resiliente", "en": "resilient travel demand"},
+      "to": {"it": "«un ambiente misto»: rallentamento a fine trimestre, viaggi più brevi e più vicini", "en": "\"the travel environment is mixed\": moderation at quarter end, shorter trips closer to home"},
+      "note": {"it": "La guidance del T4 è la più bassa dell'anno anche per un confronto difficile.", "en": "Q4 guidance is the year's lowest, partly on a tough comparison."}
+    },
+    {
+      "topic": {"it": "Fornitori indipendenti", "en": "Independent suppliers"},
+      "from": {"it": "Booking come canale di vendita", "en": "Booking as a sales channel"},
+      "to": {"it": "Booking come chi rende visibili i piccoli hotel agli assistenti di IA: le dieci grandi catene sono solo una piccola quota delle notti", "en": "Booking as the one making small hotels visible to AI agents: the ten big chains are only a low double-digit share of room nights"},
+      "note": {"it": "Una difesa del modello di intermediario contro la disintermediazione.", "en": "A defence of the intermediary model against disintermediation."}
+    },
+    {
+      "topic": {"it": "B2B", "en": "B2B"},
+      "from": {"it": "spesa di marketing in crescita da spiegare", "en": "rising marketing spend to explain"},
+      "to": {"it": "un'unica attività B2B dal 1° gennaio, con numeri separati", "en": "a single B2B business from 1 January, likely with separate numbers"},
+      "note": {"it": "Più trasparenza promessa su un'area che pesa sui margini.", "en": "More transparency promised on an area that weighs on margins."}
+    }
+  ],
+  "file": "BKNG_2026Q3.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}

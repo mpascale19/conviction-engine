@@ -1,0 +1,103 @@
+{
+  "ticker": "ICE",
+  "quarter": "T3 '26",
+  "call_date": "2026-10-29",
+  "tone": 76,
+  "tone_why": {
+    "it": "Il miglior terzo trimestre della storia di ICE e il secondo trimestre di sempre. Utile per azione rettificato 2,02 $ (+18%), ricavi netti +15%, ricavi ricorrenti record (+7%) e ricavi da transazioni +23%; volumi di futures e opzioni +31% con open interest +13%. Le guidance sui ricavi ricorrenti salgono alla parte alta, l'acquisizione di MarketAxess è approvata dal Dipartimento di Giustizia e chiuderà prima del previsto, la restituzione di capitale ai soci è record. Il tono resta istituzionale e molto sicuro; l'unico punto debole è il Mortgage Technology (+4%, transazioni in calo nel T4 per i tassi alti), con una domanda diretta su un'eventuale cessione a cui il CEO dice di «non poter rispondere».",
+    "en": "ICE's best third quarter ever and its second-best quarter on record. Adjusted EPS $2.02 (+18%), net revenue +15%, record recurring revenue (+7%) and transaction revenue +23%; futures and options volume +31% with open interest +13%. Recurring revenue guidance moves to the high end, the MarketAxess deal is cleared by the Department of Justice and will close early, and capital returned to shareholders is a record. The tone stays institutional and very confident; the only soft spot is Mortgage Technology (+4%, Q4 transactions to fall on high rates), with a direct question about a possible sale that the CEO says he \"can't answer directly\"."
+  },
+  "guidance": [
+    {
+      "metric": {"it": "Spese operative rettificate T4", "en": "Q4 adjusted operating expenses"},
+      "value": {"it": "1.082-1.092 milioni $; spese annue alla parte alta della forchetta di luglio", "en": "$1,082-1,092m; full-year expenses at the top of the July range"},
+      "direction": "alzata"
+    },
+    {
+      "metric": {"it": "Ricavi ricorrenti Exchanges 2026", "en": "Exchange recurring revenue 2026"},
+      "value": {"it": "circa +9%, parte alta della forchetta «a una cifra alta»", "en": "about +9%, upper end of the high-single-digit range"},
+      "direction": "alzata"
+    },
+    {
+      "metric": {"it": "Ricavi ricorrenti Fixed Income and Data Services 2026", "en": "FIDS recurring revenue 2026"},
+      "value": {"it": "circa +8%, in cima alla forchetta precedente", "en": "about +8%, top of the prior range"},
+      "direction": "alzata"
+    },
+    {
+      "metric": {"it": "Investimenti 2026", "en": "2026 CapEx"},
+      "value": {"it": "circa 1,05 miliardi $, più del previsto per l'acquisto di un nuovo campus ad Atlanta", "en": "about $1.05bn, above July on a new Atlanta campus purchase"},
+      "direction": "alzata"
+    },
+    {
+      "metric": {"it": "Chiusura acquisizione MarketAxess", "en": "MarketAxess closing"},
+      "value": {"it": "primo trimestre 2027, prima del primo semestre indicato a luglio", "en": "first quarter 2027, ahead of the first-half timeline given in July"},
+      "direction": "alzata"
+    },
+    {
+      "metric": {"it": "Sinergie Black Knight", "en": "Black Knight synergies"},
+      "value": {"it": "circa 270 milioni $ annui a fine 2026, contro un obiettivo iniziale di 200 milioni in cinque anni", "en": "about $270m annualized at end-2026, vs an original $200m five-year target"},
+      "direction": "alzata"
+    },
+    {
+      "metric": {"it": "Mortgage Technology T4", "en": "Mortgage Technology Q4"},
+      "value": {"it": "ricorrenti in lieve crescita sul T3; transazioni in calo sia sul T3 sia sull'anno precedente", "en": "recurring up modestly from Q3; transactions down from both Q3 and the prior year"},
+      "direction": "prima"
+    }
+  ],
+  "qa": [
+    {
+      "question": {"it": "Come è cambiata la vostra idea sui perpetual su attività reali e quanto contava la licenza S&P 500 di Trade XYZ?", "en": "How has your view on real-world asset perpetuals evolved and how important was Trade XYZ's S&P 500 license?"},
+      "answer_summary": {"it": "Racconta la genesi (fino alla Casa Bianca); i perpetual sono complementari, ma quali prodotti offrire lo decide Trade XYZ e serve prima l'ok della CFTC. Sulla licenza nessuna risposta.", "en": "He tells the backstory (up to the White House); perps are complementary, but which products is up to Trade XYZ and CFTC approval comes first. No answer on the license."},
+      "directness": 2
+    },
+    {
+      "question": {"it": "Cosa ha cambiato la crescita dei dati di reddito fisso e quanto è duratura?", "en": "What changed the fixed income data growth trajectory and how durable is it?"},
+      "answer_summary": {"it": "I clienti vogliono meno fornitori con più scala; nessun numero sulla durata né sull'effetto dell'IA.", "en": "Clients want fewer vendors with more scale; no number on durability or on the AI effect."},
+      "directness": 2
+    },
+    {
+      "question": {"it": "Che impatto hanno hyperscaler e data center su energia, CDS e futures sul calcolo?", "en": "What impact do hyperscalers and data centers have on energy, CDS and compute futures?"},
+      "answer_summary": {"it": "Impatto diretto: gas e power nordamericani +15% con open interest record, hyperscaler che comprano dati e aprono desk di trading, futures sul calcolo in attesa della CFTC.", "en": "Direct impact: North American gas and power +15% with record open interest, hyperscalers buying data and setting up trading desks, compute futures awaiting the CFTC."},
+      "directness": 5
+    },
+    {
+      "question": {"it": "Il Mortgage Technology accelera ancora nel 2027 con tassi più alti?", "en": "Does Mortgage Technology still accelerate in 2027 with higher rates?"},
+      "answer_summary": {"it": "Guidance a gennaio-febbraio; i rinnovi migliorano e «possiamo continuare a crescere», senza numeri.", "en": "Guidance in January-February; renewals are improving and \"we can continue to grow\", no numbers."},
+      "directness": 2
+    },
+    {
+      "question": {"it": "Siete ancora i proprietari giusti per il business dei mutui o lo scorporereste?", "en": "Are you still the right owner of the mortgage business, or would you spin it off?"},
+      "answer_summary": {"it": "«Non posso rispondere direttamente»; poi «non siamo sposati con niente» e «se la somma delle parti non funziona troveremo altre parti».", "en": "\"I can't answer directly\"; then \"we're not married to anything\" and \"if the sum of the parts doesn't work, we'll find different parts\"."},
+      "directness": 2
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {"it": "Clientela retail", "en": "Retail customers"},
+      "from": {"it": "azienda business-to-business, oltre il 99% istituzionale", "en": "a business-to-business company, over 99% institutional"},
+      "to": {"it": "il retail globale come «espansione delle opportunità»: Trade XYZ, Hyperliquid, OKX, Polymarket", "en": "global retail as an \"expansion of our opportunity set\": Trade XYZ, Hyperliquid, OKX, Polymarket"},
+      "note": {"it": "Ricavi per ora piccoli e non separati; molto dipende dall'ok dei regolatori.", "en": "Revenue small for now and not broken out; much depends on regulatory approval."}
+    },
+    {
+      "topic": {"it": "Intelligenza artificiale", "en": "Artificial intelligence"},
+      "from": {"it": "dati come prodotto", "en": "data as a product"},
+      "to": {"it": "dati come «infrastruttura per la superintelligenza»: accesso via MCP, «i clienti pagano il valore dei dati, non il calcolo»", "en": "data as \"core infrastructure for superintelligence\": access via MCP, \"clients pay for the value of the data, not the compute\""},
+      "note": {"it": "Posizionamento difensivo contro il rischio che l'IA renda i dati una merce.", "en": "A defensive positioning against the risk of AI commoditizing data."}
+    },
+    {
+      "topic": {"it": "Energia", "en": "Energy"},
+      "from": {"it": "mercati di copertura del petrolio e del gas", "en": "oil and gas hedging markets"},
+      "to": {"it": "il «clean spark spread» completo per i data center, più futures sul prezzo dei chip", "en": "the full \"clean spark spread\" for data centers, plus futures on chip rental prices"},
+      "note": {"it": "La domanda di elettricità dell'IA diventa il racconto di crescita dell'energia.", "en": "AI power demand becomes the growth story for energy."}
+    },
+    {
+      "topic": {"it": "Mutui", "en": "Mortgages"},
+      "from": {"it": "crescita in arrivo con la fine dei minimi contrattuali", "en": "growth coming as contract minimums reset"},
+      "to": {"it": "«quando il mercato tornerà, e tornerà» saremo pronti; nessuna data", "en": "\"when that market does return, and it will\" we will be ready; no date"},
+      "note": {"it": "La ripresa del segmento slitta in avanti senza tempi.", "en": "The segment's recovery is pushed out with no timing."}
+    }
+  ],
+  "file": "ICE_2026Q3.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}

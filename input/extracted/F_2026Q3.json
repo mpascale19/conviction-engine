@@ -1,0 +1,98 @@
+{
+  "ticker": "F",
+  "quarter": "T3 '26",
+  "call_date": "2026-10-28",
+  "tone": 64,
+  "tone_why": {
+    "it": "Una call ordinata e moderatamente positiva, con molto entusiasmo per i prodotti futuri e prudenza sul 2027. EBIT rettificato 2,7 miliardi $ (+3%) nonostante ricavi in calo del 2%, flusso di cassa libero rettificato 4,7 miliardi, liquidità 46 miliardi; la parte bassa della guidance annuale sale (10,5-11 miliardi). Ford Credit, software e ricambi vanno bene, e le batterie per lo stoccaggio di energia hanno già contratti o trattative per oltre l'80% della capacità 2028. Ma Ford Blue (-10%) e Ford Pro (-16%) calano per materie prime e lanci, Model e perde ancora 1,1 miliardi nel trimestre, e il 2027 è indicato «più o meno in linea» con il 2026 per circa 2 miliardi di costi in più su materie prime, memorie e logistica. L'Europa resta il punto debole.",
+    "en": "An orderly, moderately positive call, with much enthusiasm for future products and caution on 2027. Adjusted EBIT $2.7bn (+3%) despite revenue down 2%, adjusted free cash flow $4.7bn, liquidity $46bn; the low end of full-year guidance rises ($10.5-11bn). Ford Credit, software and parts do well, and energy storage batteries already have contracts or talks covering over 80% of 2028 capacity. But Ford Blue (-10%) and Ford Pro (-16%) fall on commodities and launches, Model e still loses $1.1bn in the quarter, and 2027 is pointed \"roughly in line\" with 2026 on about $2bn of extra commodity, memory and logistics costs. Europe remains the weak spot."
+  },
+  "guidance": [
+    {
+      "metric": {"it": "EBIT rettificato 2026", "en": "2026 adjusted EBIT"},
+      "value": {"it": "10,5-11 miliardi $ (parte bassa alzata)", "en": "$10.5-11bn (low end raised)"},
+      "direction": "alzata"
+    },
+    {
+      "metric": {"it": "Flusso di cassa e investimenti 2026", "en": "2026 cash flow and capex"},
+      "value": {"it": "flusso di cassa libero rettificato 6-7 miliardi $; investimenti 9,5-10,5 miliardi", "en": "adjusted free cash flow $6-7bn; capex $9.5-10.5bn"},
+      "direction": "confermata"
+    },
+    {
+      "metric": {"it": "Segmenti 2026", "en": "2026 segments"},
+      "value": {"it": "Ford Blue circa 5,5 miliardi $, Ford Pro circa 7 miliardi, Model e perdita circa 4 miliardi, Ford Credit circa 2,8 miliardi", "en": "Ford Blue about $5.5bn, Ford Pro about $7bn, Model e loss about $4bn, Ford Credit about $2.8bn"},
+      "direction": "prima"
+    },
+    {
+      "metric": {"it": "Materie prime 2026", "en": "2026 commodities"},
+      "value": {"it": "costi in più per quasi 2,5 miliardi $ (+500 milioni rispetto a prima)", "en": "headwind approaching $2.5bn (+$500m vs prior)"},
+      "direction": "ridotta"
+    },
+    {
+      "metric": {"it": "Anno 2027", "en": "2027"},
+      "value": {"it": "redditività circa in linea con il 2026; circa 2 miliardi $ di costi esterni in più da compensare; Model e con più spese", "en": "profitability roughly in line with 2026; about $2bn of external cost headwinds to offset; higher Model e spending"},
+      "direction": "prima"
+    },
+    {
+      "metric": {"it": "Obiettivi di lungo periodo", "en": "Long-term targets"},
+      "value": {"it": "margine EBIT rettificato dell'8% nel 2029; Model e in pareggio nel 2029; Fathom sotto 30.000 $ nel T4 2027", "en": "8% adjusted EBIT margin in 2029; Model e breakeven in 2029; Fathom under $30,000 in Q4 2027"},
+      "direction": "confermata"
+    }
+  ],
+  "qa": [
+    {
+      "question": {"it": "Quanto delle compensazioni per il 2027 è sotto il vostro controllo?", "en": "How much of the 2027 offsets is within your control?"},
+      "answer_summary": {"it": "Prezzi e mix, software e ricambi, risparmi strutturali già pianificati; nessuna cifra per voce.", "en": "Pricing and mix, software and parts, structural savings already planned; no figure per item."},
+      "directness": 3
+    },
+    {
+      "question": {"it": "Cosa resta da ridurre come rischio prima del lancio della piattaforma elettrica?", "en": "What remains to be derisked before the EV platform launch?"},
+      "answer_summary": {"it": "Il 90% dei test è fatto; il rischio principale è che i fornitori producano a ritmo e con qualità.", "en": "90% of validation is done; the main risk is suppliers running at rate with quality."},
+      "directness": 5
+    },
+    {
+      "question": {"it": "Model e migliora nel 2027?", "en": "Does Model e improve in 2027?"},
+      "answer_summary": {"it": "No, più spese nel 2027; il salto arriva nel primo semestre 2028.", "en": "No, higher spending in 2027; the step-change comes in first-half 2028."},
+      "directness": 5
+    },
+    {
+      "question": {"it": "Quanto backlog avete davvero nelle batterie per lo stoccaggio?", "en": "How much storage battery backlog do you really have?"},
+      "answer_summary": {"it": "Non lo comunicano fino al prossimo anno; solo «avanti rispetto alle attese».", "en": "Not disclosed until next year; only \"ahead of expectations\"."},
+      "directness": 2
+    },
+    {
+      "question": {"it": "Le capacità in Europa sono sufficienti di fronte alle esportazioni cinesi?", "en": "Is European capacity right-sized against Chinese exports?"},
+      "answer_summary": {"it": "Le partnership con Renault e Geely sono la soluzione; sulla capacità «non voglio entrare nei dettagli».", "en": "The Renault and Geely partnerships are the fix; on capacity \"I don't want to get into the details\"."},
+      "directness": 2
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {"it": "Anno 2027", "en": "2027"},
+      "from": {"it": "crescita verso l'obiettivo dell'8%", "en": "growth toward the 8% target"},
+      "to": {"it": "«anno di fondamenta», utili circa piatti", "en": "a \"foundational year\", earnings roughly flat"},
+      "note": {"it": "L'8% resta fissato per il 2029.", "en": "The 8% stays set for 2029."}
+    },
+    {
+      "topic": {"it": "Energia", "en": "Energy"},
+      "from": {"it": "batterie per veicoli elettrici", "en": "EV batteries"},
+      "to": {"it": "Ford Energy: stoccaggio per reti e data center, con contratti oltre l'80% della capacità 2028", "en": "Ford Energy: storage for grids and data centers, with contracts above 80% of 2028 capacity"},
+      "note": {"it": "Nuova gamba di diversificazione.", "en": "A new diversification leg."}
+    },
+    {
+      "topic": {"it": "Veicoli elettrici", "en": "Electric vehicles"},
+      "from": {"it": "perdite da ridurre", "en": "losses to cut"},
+      "to": {"it": "Fathom come «svolta», sotto 30.000 $ e competitivo con i costi cinesi", "en": "Fathom as a \"breakthrough\", under $30,000 and competitive with Chinese costs"},
+      "note": {"it": "Molto entusiasmo del CEO su un prodotto non ancora lanciato.", "en": "Strong CEO enthusiasm for an unlaunched product."}
+    },
+    {
+      "topic": {"it": "Costi esterni", "en": "External costs"},
+      "from": {"it": "materie prime e dazi", "en": "commodities and tariffs"},
+      "to": {"it": "anche memorie, logistica e carburante per il conflitto in Medio Oriente", "en": "also memory, logistics and fuel from the Middle East conflict"},
+      "note": {"it": "La guidance esclude un'escalation o una recessione.", "en": "Guidance excludes an escalation or recession."}
+    }
+  ],
+  "file": "F_2026Q3.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}

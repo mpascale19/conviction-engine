@@ -1,0 +1,98 @@
+{
+  "ticker": "AVTR",
+  "quarter": "T3 '26",
+  "call_date": "2026-10-28",
+  "tone": 66,
+  "tone_why": {
+    "it": "Il ritorno alla crescita dopo un lungo periodo difficile, raccontato con sollievo e molta enfasi sul programma di rilancio «Revival». Ricavi 1,698 miliardi $ con crescita organica del 5,2%, sopra le attese; la distribuzione VWR accelera al +5,8% (metà grazie alle iniziative commerciali) e anche BMP torna a crescere (+3,6%). Alza la guidance di crescita organica, utile per azione (0,81-0,83 $) e flusso di cassa, e la leva scende a 3,1 volte. Il management dice che la domanda è «la più costruttiva da diversi anni». Restano però punti deboli: il margine operativo di VWR è in calo per mix e inflazione, i prezzi (+1-2%) non coprono ancora l'inflazione, l'Europa resta debole, e quasi ogni domanda sul 2027 o sui margini di lungo periodo è rimandata all'Investor Day dell'8 dicembre.",
+    "en": "A return to growth after a long difficult stretch, told with relief and heavy emphasis on the \"Revival\" turnaround program. Revenue $1.698bn with 5.2% organic growth, above expectations; VWR distribution accelerates to +5.8% (half from commercial initiatives) and BMP returns to growth too (+3.6%). It raises guidance on organic growth, EPS ($0.81-0.83) and cash flow, and leverage falls to 3.1x. Management calls demand \"the most constructive we have seen in several years\". Weak spots remain: VWR operating margin is down on mix and inflation, pricing (+1-2%) does not yet cover inflation, Europe stays weak, and nearly every question on 2027 or long-term margins is pushed to the 8 December Investor Day."
+  },
+  "guidance": [
+    {
+      "metric": {"it": "Crescita organica 2026", "en": "2026 organic growth"},
+      "value": {"it": "+0,75% a +1,25%; T4 implicito +2,5% a +4,5%", "en": "+0.75% to +1.25%; implied Q4 +2.5% to +4.5%"},
+      "direction": "alzata"
+    },
+    {
+      "metric": {"it": "Utile per azione rettificato 2026", "en": "2026 adjusted EPS"},
+      "value": {"it": "0,81-0,83 $", "en": "$0.81-0.83"},
+      "direction": "alzata"
+    },
+    {
+      "metric": {"it": "Flusso di cassa libero 2026", "en": "2026 free cash flow"},
+      "value": {"it": "520-550 milioni $", "en": "$520-550m"},
+      "direction": "alzata"
+    },
+    {
+      "metric": {"it": "Margine EBITDA rettificato 2026", "en": "2026 adjusted EBITDA margin"},
+      "value": {"it": "invariato, con lieve aumento dal T3 al T4", "en": "unchanged, with a modest Q3-to-Q4 increase"},
+      "direction": "confermata"
+    },
+    {
+      "metric": {"it": "Segmenti T4", "en": "Q4 segments"},
+      "value": {"it": "VWR crescita a una cifra media; BMP da piatto a leggermente positivo per circa 400 punti base di confronti sfavorevoli", "en": "VWR mid-single-digit growth; BMP flat to slightly positive on about 400bp of tough comparisons"},
+      "direction": "prima"
+    },
+    {
+      "metric": {"it": "Leva finanziaria netta", "en": "Net leverage"},
+      "value": {"it": "sotto 3 volte entro fine anno", "en": "below 3x by year end"},
+      "direction": "confermata"
+    }
+  ],
+  "qa": [
+    {
+      "question": {"it": "Quanto della crescita di VWR viene dai grandi contratti e quanto è sostenibile?", "en": "How much of VWR growth comes from large contracts and how sustainable is it?"},
+      "answer_summary": {"it": "Metà dalle iniziative (grandi contratti, clienti piccoli e medi, e-commerce); «sostenibile», T4 a una cifra media. Nessuna ripartizione tra le voci.", "en": "Half from initiatives (large contracts, small and mid customers, e-commerce); \"sustainable\", Q4 mid-single digits. No split between them."},
+      "directness": 3
+    },
+    {
+      "question": {"it": "Potete espandere i margini nel 2027?", "en": "Can you expand margins in 2027?"},
+      "answer_summary": {"it": "Rimanda a febbraio; la fiducia «aumenta mese dopo mese».", "en": "Deferred to February; confidence is \"increasing month after month\"."},
+      "directness": 1
+    },
+    {
+      "question": {"it": "Perché la crescita rallenta nel T4 se i confronti sono simili?", "en": "Why does growth slow in Q4 if comparisons are similar?"},
+      "answer_summary": {"it": "VWR stabile; BMP ha un vento contrario di 400 punti base per ordini più bassi nei materiali elettronici.", "en": "VWR steady; BMP has a 400bp headwind from lower electronic materials orders."},
+      "directness": 5
+    },
+    {
+      "question": {"it": "Cosa impedisce a VWR di tornare ai margini storici del 10-11%?", "en": "What prevents VWR from returning to its historical 10-11% margins?"},
+      "answer_summary": {"it": "«Parliamone all'Investor Day».", "en": "\"Why don't we talk about that at Investor Day?\""},
+      "directness": 1
+    },
+    {
+      "question": {"it": "Quanto valgono i prezzi nel 2026?", "en": "How much is pricing worth in 2026?"},
+      "answer_summary": {"it": "Tra l'1% e il 2% da inizio anno, meno dell'inflazione: «la stiamo inseguendo».", "en": "Between 1% and 2% year to date, less than inflation: \"we are chasing it a little bit\"."},
+      "directness": 5
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {"it": "Crescita", "en": "Growth"},
+      "from": {"it": "obiettivo del programma Revival", "en": "the goal of the Revival program"},
+      "to": {"it": "«siamo tornati a crescere», ma «solo l'inizio»", "en": "\"we have returned to growth\", but \"only the beginning\""},
+      "note": {"it": "Primo trimestre con crescita in entrambi i segmenti.", "en": "The first quarter with growth in both segments."}
+    },
+    {
+      "topic": {"it": "Mercati finali", "en": "End markets"},
+      "from": {"it": "ripresa tra le grandi farmaceutiche", "en": "a pickup among large pharma"},
+      "to": {"it": "ripresa che «si è allargata» a università e biotech piccole; domanda «la più costruttiva da anni»", "en": "a recovery that \"has broadened\" to academia and early biotech; demand \"the most constructive in several years\""},
+      "note": {"it": "L'Europa resta l'eccezione.", "en": "Europe remains the exception."}
+    },
+    {
+      "topic": {"it": "Credibilità", "en": "Credibility"},
+      "from": {"it": "promesse di ritorno alla crescita", "en": "promises of a return to growth"},
+      "to": {"it": "«riconquistare la fiducia» mantenendo ciò che si annuncia", "en": "\"regain the trust\" by delivering what is announced"},
+      "note": {"it": "Il CEO cita esplicitamente le promesse di aprile e luglio mantenute.", "en": "The CEO explicitly cites the April and July promises kept."}
+    },
+    {
+      "topic": {"it": "Prezzi", "en": "Pricing"},
+      "from": {"it": "costi assorbiti più di quanto trasferito", "en": "costs absorbed more than passed on"},
+      "to": {"it": "nuovo responsabile prezzi, aumenti di fine anno nei grandi contratti", "en": "a new pricing leader, year-end increases in large contracts"},
+      "note": {"it": "Ancora in ritardo sull'inflazione.", "en": "Still lagging inflation."}
+    }
+  ],
+  "file": "AVTR_2026Q3.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}

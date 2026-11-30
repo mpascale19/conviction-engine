@@ -1,0 +1,93 @@
+{
+  "ticker": "ARLO",
+  "quarter": "T3 '26",
+  "call_date": "2026-11-05",
+  "tone": 74,
+  "tone_why": {
+    "it": "Tono molto sicuro, con un messaggio nuovo: l'amministratore delegato Matthew McRae apre dicendo che l'annuncio di Apple (HomeView) segna l'ingresso della sicurezza domestica nel «mercato di massa», e che Arlo ne approfitterà. I numeri lo sostengono: abbonamenti e servizi +20% a 96 milioni $ (quasi due terzi dei ricavi), abbonati paganti +23% a 6,6 milioni, abbandoni sotto l'1% al mese, margine lordo +760 punti base, EBITDA rettificato +58%. Per il 2027 si punta a una crescita dei ricavi ricorrenti di circa il 30%, il doppio di quest'anno, e il consiglio ha approvato un riacquisto di azioni molto più grande. I punti deboli: ricavi da prodotti in calo per i prezzi più bassi in promozione, scorte più alte, e la crescita 2027 dipende da lanci (Comcast, Arlo Secure 7, Aloe Care) che devono ancora arrivare.",
+    "en": "A very confident tone with a new message: CEO Matthew McRae opens by saying Apple's HomeView announcement marks home security's entry into the \"mass market\", and that Arlo will benefit. The numbers support it: subscriptions and services +20% to $96m (almost two thirds of revenue), paid accounts +23% to 6.6m, churn below 1% a month, gross margin +760bp, adjusted EBITDA +58%. For 2027 the target is about 30% ARR growth, double this year's, and the board approved a much larger buyback. The weak spots: product revenue down on lower promotional prices, higher inventory, and 2027 growth depends on launches (Comcast, Arlo Secure 7, Aloe Care) still to come."
+  },
+  "guidance": [
+    {
+      "metric": {"it": "Quarto trimestre", "en": "Fourth quarter"},
+      "value": {"it": "ricavi 137-147 milioni $, oltre il 70% da abbonamenti e servizi; utile per azione rettificato 0,17-0,23 $", "en": "revenue $137-147m, over 70% from subscriptions and services; non-GAAP EPS $0.17-0.23"},
+      "direction": "prima"
+    },
+    {
+      "metric": {"it": "Ricavi ricorrenti (ARR) 2027", "en": "2027 ARR"},
+      "value": {"it": "obiettivo di crescita intorno al 30%, il doppio del 2026 (+14% oggi a 370 milioni $); senza nuovi partner non ancora annunciati", "en": "growth target around 30%, double 2026 (+14% now to $370m); excluding new partners not yet announced"},
+      "direction": "prima"
+    },
+    {
+      "metric": {"it": "Riacquisti di azioni", "en": "Share buybacks"},
+      "value": {"it": "programma «sostanzialmente più grande» approvato dal consiglio; importo non detto in call", "en": "a \"substantially larger\" programme approved by the board; amount not given on the call"},
+      "direction": "alzata"
+    },
+    {
+      "metric": {"it": "Partner strategici", "en": "Strategic partners"},
+      "value": {"it": "Comcast in lancio a metà 2027, effetto pieno nel 2028; altri partner annunciati nei prossimi 2-3 trimestri", "en": "Comcast launching mid-2027, full effect in 2028; more partners announced over the next 2-3 quarters"},
+      "direction": "confermata"
+    },
+    {
+      "metric": {"it": "EBITDA rettificato 2026", "en": "2026 adjusted EBITDA"},
+      "value": {"it": "verso oltre 100 milioni $ (88 milioni nei nove mesi, +71%)", "en": "approaching over $100m ($88m for nine months, +71%)"},
+      "direction": "prima"
+    }
+  ],
+  "qa": [
+    {
+      "question": {"it": "Come si passa da abbonati +23% a ricavi ricorrenti +30% nel 2027?", "en": "How do you bridge 23% paid account growth to 30% ARR growth in 2027?"},
+      "answer_summary": {"it": "Più abbonati dai partner strategici e ricavo medio più alto con il piano da 50 $ e Arlo Secure 7; nessuna scomposizione numerica.", "en": "More accounts through strategic partners and higher ARPU from the $50 plan and Arlo Secure 7; no numeric bridge."},
+      "directness": 3
+    },
+    {
+      "question": {"it": "Le promozioni con servizi inclusi spostano ricavi dai prodotti ai servizi?", "en": "Do promotions with bundled services shift revenue from product to services?"},
+      "answer_summary": {"it": "Meno di 100.000 $ a trimestre, lo 0,1% dei ricavi da servizi.", "en": "Less than $100,000 a quarter, 0.1% of services revenue."},
+      "directness": 5
+    },
+    {
+      "question": {"it": "Perché le settimane di scorte nei canali USA sono salite?", "en": "Why did US channel weeks of inventory rise?"},
+      "answer_summary": {"it": "Preparazione delle promozioni del T4 via nave invece che in aereo, dopo gli incidenti logistici dell'anno scorso.", "en": "Preparing Q4 promotions by ocean instead of air, after last year's logistics incidents."},
+      "directness": 4
+    },
+    {
+      "question": {"it": "La possibile uscita di ADT dalla borsa cambia la vostra partnership?", "en": "Does ADT's possible take-private change your partnership?"},
+      "answer_summary": {"it": "«Nessun aggiornamento»: se vogliono crescere, Arlo è una leva primaria.", "en": "\"No updates\": if they focus on growth, Arlo is a primary driver."},
+      "directness": 2
+    },
+    {
+      "question": {"it": "I nuovi partner contribuiranno al 30% del 2027?", "en": "Will new partners contribute to the 2027 30%?"},
+      "answer_summary": {"it": "No, l'effetto sarà quasi tutto nel 2028; il 30% poggia su partner esistenti, Arlo Secure 7 e Aloe Care.", "en": "No, the effect is mostly 2028; the 30% rests on existing partners, Arlo Secure 7 and Aloe Care."},
+      "directness": 5
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {"it": "Mercato", "en": "Market"},
+      "from": {"it": "un settore che inizia a passare al mercato di massa", "en": "a segment beginning a transition to the mass market"},
+      "to": {"it": "«fase di accelerazione» con l'ingresso di Apple: 30-50 milioni di famiglie nuove in arrivo", "en": "the \"mass market acceleration phase\" with Apple's entry: 30-50 million new households coming"},
+      "note": {"it": "Un concorrente gigante presentato come una spinta, non come una minaccia.", "en": "A giant competitor framed as a tailwind, not a threat."}
+    },
+    {
+      "topic": {"it": "Consolidamento", "en": "Consolidation"},
+      "from": {"it": "un mercato frammentato", "en": "a fragmented market"},
+      "to": {"it": "«i vincitori vincono di più»: Roku e piccoli concorrenti escono; «più discussioni strategiche» per il valore degli azionisti", "en": "\"winners tend to win more\": Roku and small competitors exit; \"increased activity in strategic discussions\" for shareholder value"},
+      "note": {"it": "Un accenno a possibili operazioni straordinarie, senza dettagli.", "en": "A hint at possible strategic deals, without detail."}
+    },
+    {
+      "topic": {"it": "Crescita 2027", "en": "2027 growth"},
+      "from": {"it": "visibilità sulla crescita fino al 2027", "en": "visibility into growth extending into 2027"},
+      "to": {"it": "«visibilità ancora più forte»: obiettivo esplicito di +30% dei ricavi ricorrenti", "en": "\"visibility is even stronger\": an explicit target of +30% ARR"},
+      "note": {"it": "Primo numero sul 2027, dato con mesi di anticipo sulla guidance di fine anno.", "en": "The first 2027 number, given months ahead of the year-end guidance."}
+    },
+    {
+      "topic": {"it": "Partner", "en": "Partners"},
+      "from": {"it": "accordi «a costo più margine» per crescere", "en": "\"cost-plus\" deals to scale"},
+      "to": {"it": "nuovi partner che comprano tutta la parte di IA: più servizi e ricavo medio più alto per abbonato", "en": "new partners buying the full AI stack: more services and higher ARPU per subscriber"},
+      "note": {"it": "I prezzi dei nuovi accordi non sono ancora pubblici.", "en": "New deal pricing is not public yet."}
+    }
+  ],
+  "file": "ARLO_2026Q3.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}

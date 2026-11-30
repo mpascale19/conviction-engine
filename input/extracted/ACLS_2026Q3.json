@@ -1,0 +1,93 @@
+{
+  "ticker": "ACLS",
+  "quarter": "T3 '26",
+  "call_date": "2026-11-05",
+  "tone": 70,
+  "tone_why": {
+    "it": "La ripresa del ciclo è chiaramente in corso. Ricavi 238 milioni $ e utile per azione 1,26 $ sopra le attese (1,11 $), servizi e ricambi (CS&I) a un nuovo record, ordini 222 milioni (i più alti dalla fine del 2023) con un rapporto ordini/fatturato di 1,5 e portafoglio salito a 531 milioni. Il T4 è guidato a circa 275 milioni e 1,50 $ per azione, il primo trimestre 2027 simile, e il 2027 è atteso in crescita in memoria, power e nodi maturi. Il DRAM avrà il miglior anno di sempre. Le ombre: margine lordo sotto le attese (41,2% contro 43%) per il won coreano, il 46% dei ricavi viene dalla Cina, la fusione con Veeco slitta in attesa dell'ok cinese e sulle domande sul 2027 non arrivano numeri.",
+    "en": "The cycle recovery is clearly under way. Revenue $238m and EPS $1.26 above expectations ($1.11), service and parts (CS&I) at another record, bookings $222m (the highest since late 2023) with a 1.5 book-to-bill and backlog up to $531m. Q4 is guided at about $275m and $1.50 per share, Q1 2027 similar, and 2027 is expected to grow in memory, power and mature nodes. DRAM will have its best year ever. The shadows: gross margin below plan (41.2% vs 43%) on the Korean won, 46% of revenue comes from China, the Veeco merger slips awaiting Chinese approval and questions on 2027 get no numbers."
+  },
+  "guidance": [
+    {
+      "metric": {"it": "Ricavi T4", "en": "Q4 revenue"},
+      "value": {"it": "circa 275 milioni $, spinti da power e nodi maturi", "en": "about $275m, driven by power and mature nodes"},
+      "direction": "prima"
+    },
+    {
+      "metric": {"it": "Margine e utile T4", "en": "Q4 margin and earnings"},
+      "value": {"it": "margine lordo circa 42,5%, spese operative circa 65 milioni $, utile per azione circa 1,50 $", "en": "gross margin about 42.5%, opex about $65m, EPS about $1.50"},
+      "direction": "prima"
+    },
+    {
+      "metric": {"it": "Primo trimestre 2027", "en": "First quarter 2027"},
+      "value": {"it": "ricavi simili al T4 nonostante CS&I stagionalmente più basso", "en": "revenue similar to Q4 despite seasonally lower CS&I"},
+      "direction": "prima"
+    },
+    {
+      "metric": {"it": "Anno 2027", "en": "Full year 2027"},
+      "value": {"it": "crescita in memoria, power, nodi maturi e CS&I; margine lordo più alto del 2026; numeri al prossimo trimestre", "en": "growth in memory, power, mature nodes and CS&I; higher gross margin than 2026; numbers next quarter"},
+      "direction": "prima"
+    },
+    {
+      "metric": {"it": "Chiusura fusione con Veeco", "en": "Veeco merger closing"},
+      "value": {"it": "entro fine T1 2027, in attesa dell'ok cinese e con una nuova richiesta antitrust negli Stati Uniti", "en": "by end of Q1 2027, awaiting Chinese approval and with a new US antitrust filing"},
+      "direction": "ridotta"
+    }
+  ],
+  "qa": [
+    {
+      "question": {"it": "Quanto pesava la memoria sulle vendite di sistemi?", "en": "How much did memory weigh on system sales?"},
+      "answer_summary": {"it": "Circa il 20%, quasi tutto DRAM, un solo sistema NAND.", "en": "About 20%, almost all DRAM, one NAND system."},
+      "directness": 5
+    },
+    {
+      "question": {"it": "Avete già un'aspettativa per il 2027?", "en": "Do you have an expectation for 2027 yet?"},
+      "answer_summary": {"it": "«Un po' presto»: T1 simile al T4 come punto di partenza, crescita in tutti i mercati, ma «quanta è troppo presto per dirlo».", "en": "\"A little early\": Q1 similar to Q4 as a starting point, growth in all markets, but \"how much is too early to tell\"."},
+      "directness": 3
+    },
+    {
+      "question": {"it": "Gli ordini del T4 proseguono al ritmo del T3?", "en": "Are Q4 orders continuing at the Q3 pace?"},
+      "answer_summary": {"it": "Sì, «è una tendenza», e gli ordini rifletteranno la crescita del 2027.", "en": "Yes, \"it is a trend\", and orders will reflect 2027 growth."},
+      "directness": 4
+    },
+    {
+      "question": {"it": "Quanto crescerà la memoria nel 2027 con le nuove mega fabbriche?", "en": "How much will memory grow in 2027 with the new mega fabs?"},
+      "answer_summary": {"it": "Nessuna cifra: il 2026 sarà il miglior anno di sempre nel DRAM (sopra i 90 milioni del 2023) e il 2027 lo supererà, ma la capacità arriva a fasi.", "en": "No figure: 2026 will be the best DRAM year ever (above 2023's $90m) and 2027 will top it, but capacity comes in phases."},
+      "directness": 3
+    },
+    {
+      "question": {"it": "Avete carenze di componenti come altri produttori di macchinari?", "en": "Are you seeing component shortages like other equipment makers?"},
+      "answer_summary": {"it": "La catena è tesa ma nel T4 non sono vincolati grazie alle scorte fatte prima; il 2027 è sotto osservazione.", "en": "The chain is tight but Q4 is not constrained thanks to earlier inventory; 2027 is being watched."},
+      "directness": 4
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {"it": "Ciclo della domanda", "en": "Demand cycle"},
+      "from": {"it": "periodo di «digestione»", "en": "a \"digestion\" period"},
+      "to": {"it": "«ripresa con domanda extra» in tutti i mercati e regioni", "en": "\"a recovery with extra demand\" across markets and regions"},
+      "note": {"it": "Primo trimestre con rapporto ordini/fatturato alto dopo anni deboli.", "en": "The first quarter with a high book-to-bill after weak years."}
+    },
+    {
+      "topic": {"it": "Nodi maturi", "en": "Mature nodes"},
+      "from": {"it": "mercato cinese stabile", "en": "a stable China market"},
+      "to": {"it": "«ricaduta» dei data center per IA: ordini anche da Stati Uniti ed Europa", "en": "AI data center \"spillover\": orders from the US and Europe too"},
+      "note": {"it": "L'IA entra nel racconto anche dei chip meno avanzati.", "en": "AI enters the story even for less advanced chips."}
+    },
+    {
+      "topic": {"it": "Carburo di silicio", "en": "Silicon carbide"},
+      "from": {"it": "mercato in calo legato alle auto elettriche", "en": "a declining EV-linked market"},
+      "to": {"it": "ripresa con nuove applicazioni: 800 volt nei data center, solare, consumo", "en": "a recovery with new uses: 800-volt data centers, solar, consumer"},
+      "note": {"it": "Il power resta però sotto il 2025 su base annua.", "en": "Power is still below 2025 year on year, though."}
+    },
+    {
+      "topic": {"it": "Informativa", "en": "Disclosure"},
+      "from": {"it": "ricavi e margini dei servizi separati", "en": "services revenue and margin shown separately"},
+      "to": {"it": "servizi inclusi in CS&I, non più separati", "en": "services folded into CS&I, no longer separate"},
+      "note": {"it": "Meno dettaglio su una parte poco rappresentativa, a detta dell'azienda.", "en": "Less detail on a part the company calls unrepresentative."}
+    }
+  ],
+  "file": "ACLS_2026Q3.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}

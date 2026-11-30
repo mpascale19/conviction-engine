@@ -1,0 +1,93 @@
+{
+  "ticker": "ACAD",
+  "quarter": "T3 '26",
+  "call_date": "2026-11-04",
+  "tone": 64,
+  "tone_why": {
+    "it": "Commercialmente un trimestre forte, scientificamente una call in difesa. Ricavi 342 milioni $ (+22%), DAYBUE a un record di 140 milioni (+39%, quasi tutto volume) con guidance alzata, nuovo brevetto che estende la protezione negli Stati Uniti fino al 2041, lancio in Germania. NUPLAZID cresce del 12%, ma la guidance viene ristretta verso il basso perché la nuova rete di vendita impiega più tempo a rendere. Il punto delicato è remlifanserin: la Fase II nella psicosi da Alzheimer ha mancato di poco l'obiettivo principale (p=0,06), e il management lo presenta come un successo nella scelta della dose. Per la Fase III annuncia «modifiche statistiche» in parte tenute riservate. Diverse risposte su dimensione dell'effetto ed esposizione non danno numeri.",
+    "en": "Commercially a strong quarter, scientifically a defensive call. Revenue $342m (+22%), DAYBUE at a record $140m (+39%, almost all volume) with guidance raised, a new patent extending US protection to 2041, a German launch. NUPLAZID grows 12%, but guidance is narrowed lower because the new sales force takes longer to ramp. The sensitive point is remlifanserin: the Phase II in Alzheimer's psychosis narrowly missed its primary endpoint (p=0.06), and management presents it as a success in choosing the dose. For Phase III it announces \"statistical modifications\", partly kept confidential. Several answers on effect size and exposure give no numbers."
+  },
+  "guidance": [
+    {
+      "metric": {"it": "Ricavi totali 2026", "en": "2026 total revenue"},
+      "value": {"it": "1,265-1,295 miliardi $", "en": "$1.265-1.295bn"},
+      "direction": "prima"
+    },
+    {
+      "metric": {"it": "DAYBUE 2026", "en": "2026 DAYBUE"},
+      "value": {"it": "505-520 milioni $; obiettivo 700 milioni entro il 2028; nuova stima di picco nel T1 2027", "en": "$505-520m; $700m target by 2028; new peak sales view in Q1 2027"},
+      "direction": "alzata"
+    },
+    {
+      "metric": {"it": "NUPLAZID 2026", "en": "2026 NUPLAZID"},
+      "value": {"it": "760-775 milioni $ (ristretta per i tempi della rete di vendita); obiettivo circa 1 miliardo entro il 2028", "en": "$760-775m (narrowed on sales force timing); about $1bn target by 2028"},
+      "direction": "ridotta"
+    },
+    {
+      "metric": {"it": "Spese 2026", "en": "2026 expenses"},
+      "value": {"it": "ricerca 325-340 milioni $ (più bassa); spese generali 665-685 milioni", "en": "R&D $325-340m (lower); SG&A $665-685m"},
+      "direction": "ridotta"
+    },
+    {
+      "metric": {"it": "Pipeline", "en": "Pipeline"},
+      "value": {"it": "Fase III remlifanserin solo a 60 mg, incontro con la FDA nel 2027; risultati ILLUMERA nel T4 2027; ACP-211 Fase II nel secondo semestre 2027; DAYBUE in Giappone nel 2028", "en": "remlifanserin Phase III at 60mg only, FDA meeting in 2027; ILLUMERA results Q4 2027; ACP-211 Phase II in 2H 2027; DAYBUE Japan launch in 2028"},
+      "direction": "prima"
+    }
+  ],
+  "qa": [
+    {
+      "question": {"it": "Cambierete i criteri d'ingresso della Fase III per includere pazienti più gravi?", "en": "Will you change Phase III inclusion criteria toward more severe patients?"},
+      "answer_summary": {"it": "No: la gravità entrerà nelle modifiche statistiche; più valutatori centrali e siti selezionati.", "en": "No: severity goes into the statistical modifications; more central raters and selected sites."},
+      "directness": 4
+    },
+    {
+      "question": {"it": "Quale sarebbe stata la dimensione dell'effetto con le ottimizzazioni?", "en": "What would the effect size have been with the optimizations?"},
+      "answer_summary": {"it": "Non la condividono «per proteggere l'integrità dello studio».", "en": "Not shared \"to ensure the integrity of the trial\"."},
+      "directness": 1
+    },
+    {
+      "question": {"it": "Cambierete l'obiettivo principale con la scala CGI-S, andata meglio?", "en": "Will you switch the primary endpoint to the better-performing CGI-S?"},
+      "answer_summary": {"it": "No, SAPS H+D resta l'obiettivo preferito; decisione dopo l'incontro con la FDA.", "en": "No, SAPS H+D remains preferred; decision after the FDA meeting."},
+      "directness": 4
+    },
+    {
+      "question": {"it": "Quanto siete fiduciosi nell'appello sul brevetto NUPLAZID?", "en": "How confident are you in the NUPLAZID patent appeal?"},
+      "answer_summary": {"it": "«Fiduciosi», senza entrare nei dettagli prima dell'udienza.", "en": "\"Confident\", without details before the hearing."},
+      "directness": 2
+    },
+    {
+      "question": {"it": "Quanti pazienti DAYBUE che avevano smesso possono tornare?", "en": "How many lapsed DAYBUE patients could return?"},
+      "answer_summary": {"it": "Oltre l'80% non ha ancora riprovato con STIX; penetrazione nelle cliniche territoriali circa 30%.", "en": "Over 80% have yet to retry with STIX; community penetration about 30%."},
+      "directness": 5
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {"it": "Remlifanserin", "en": "Remlifanserin"},
+      "from": {"it": "Fase II come primo test di efficacia", "en": "Phase II as a first efficacy test"},
+      "to": {"it": "Fase II che «ha raggiunto il suo scopo»: scelta della dose e ottimizzazione della Fase III", "en": "a Phase II that \"achieved our goal\": dose selection and Phase III optimization"},
+      "note": {"it": "Mancato l'obiettivo principale (p=0,06) ma raccontato come conferma.", "en": "Primary endpoint missed (p=0.06) but told as confirmation."}
+    },
+    {
+      "topic": {"it": "DAYBUE", "en": "DAYBUE"},
+      "from": {"it": "crescita da nuovi pazienti", "en": "growth from new patients"},
+      "to": {"it": "STIX apre tre fronti: passaggi, nuovi pazienti e ritorni; protezione fino al 2041", "en": "STIX opens three fronts: switches, new patients and restarts; protection to 2041"},
+      "note": {"it": "Stima di picco da rivedere al rialzo nel 2027.", "en": "Peak estimate to be revised up in 2027."}
+    },
+    {
+      "topic": {"it": "NUPLAZID", "en": "NUPLAZID"},
+      "from": {"it": "rete di vendita ampliata per accelerare", "en": "an expanded sales force to accelerate"},
+      "to": {"it": "servono «qualche visita in più»: pieno effetto tra fine anno e 2027", "en": "it \"takes a few more calls\": full effect late this year and into 2027"},
+      "note": {"it": "Guidance ristretta per il ritardo.", "en": "Guidance narrowed for the delay."}
+    },
+    {
+      "topic": {"it": "Informativa scientifica", "en": "Scientific disclosure"},
+      "from": {"it": "dati condivisi in dettaglio", "en": "data shared in detail"},
+      "to": {"it": "elementi del disegno della Fase III «riservati»", "en": "Phase III design elements kept \"confidential\""},
+      "note": {"it": "Meno trasparenza su un passaggio critico.", "en": "Less transparency at a critical step."}
+    }
+  ],
+  "file": "ACAD_2026Q3.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}
