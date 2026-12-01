@@ -2,32 +2,60 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Conviction Engine</title>
+<script>/* il tema scelto a mano si applica prima di disegnare, senza lampi */
+try { var ceT = localStorage.getItem('ce-theme'); if (ceT === 'dark' || ceT === 'light') document.documentElement.dataset.theme = ceT; } catch (e) {}</script>
 <link rel="alternate" type="application/rss+xml" title="Conviction Engine: acquisti degli insider" href="feed.xml">
 <link rel="alternate" type="application/rss+xml" title="Conviction Engine: insider buying" href="feed-en.xml" hreflang="en">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Public+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Spectral:wght@500;600&display=swap">
 <style>
-  :root{color-scheme:light dark;
+  :root{color-scheme:light;
     --bg:#e8ecf1;--card:#fff;--sunken:#f1f4f8;--ink:#10131a;--ink2:#4d5664;--ink3:#7d8694;
     --line:#dfe3e8;--axis:#c6ccd4;--blue:#1f6bb8;--bull:#1f6bb8;--bear:#b23b2e;--mid:#7d8694;
     --bull1:#6da7ec;--bull2:#2a78d6;--bull3:#1c5cab;
     --c1:#2a78d6;--c2:#eb6834;--c3:#1baf7a;--c4:#eda100;--c5:#e87ba4;--c6:#008300;
-    --lift:0 1px 2px rgba(16,19,26,.05),0 1px 1px rgba(16,19,26,.04);
+    --lift:0 1px 2px rgba(15,43,76,.06),0 6px 16px -8px rgba(15,43,76,.10);
     --bear1:#ef8d84;--bear2:#d04a3c;--bear3:#a32e23;
-    --good:#19714a;--goodbg:#e4f1ea;--warnbg:#fbf0dd;--warnink:#7d540f;--infobg:#e7eff8}
-  @media (prefers-color-scheme:dark){:root{
+    --good:#19714a;--goodbg:#e4f1ea;--warnbg:#fbf0dd;--warnink:#7d540f;--infobg:#e7eff8;
+    /* la testata: blu notte, come la copertina di un rapporto di ricerca */
+    --navy:#0f2b4c;--navy2:#1b3d63;--navyline:#2c4d73;--navyink:#f2f6fb;--navyink2:#a9bdd3;--gold:#e3a83c;
+    --primary:#1d5fa6;--primaryink:#fff;--thead:#f3f6fa;
+    /* le fasce del verdetto, come pastiglie: fondo chiaro, testo scuro della stessa tinta */
+    --vb3bg:#d6e6fb;--vb3:#0f4689;--vb2bg:#e0ecfb;--vb2:#1c5cab;--vb1bg:#eaf2fc;--vb1:#2a6bb8;
+    --vmbg:#eef0f3;--vm:#4d5664;
+    --vr1bg:#fcecea;--vr1:#a6382c;--vr2bg:#f9e0dc;--vr2:#922c21;--vr3bg:#f5d3cd;--vr3:#7a2119}
+  @media (prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;
     --bg:#0b0e13;--card:#161a21;--sunken:#1e232b;--ink:#edf0f4;--ink2:#b3bcc8;--ink3:#8a94a2;
     --line:#272d36;--axis:#39414c;--blue:#5fa3ea;--bull:#5fa3ea;--bear:#e8766a;--mid:#8a94a2;
     --bull1:#3987e5;--bull2:#5fa3ea;--bull3:#9ec5f4;
     --c1:#3987e5;--c2:#d95926;--c3:#199e70;--c4:#c98500;--c5:#d55181;--c6:#0ca30c;
     --lift:0 1px 2px rgba(0,0,0,.35);
     --bear1:#c0564a;--bear2:#e8766a;--bear3:#f4a79f;
-    --good:#56c08a;--goodbg:#10291d;--warnbg:#332512;--warnink:#edc073;--infobg:#121f2e}}
+    --good:#56c08a;--goodbg:#10291d;--warnbg:#332512;--warnink:#edc073;--infobg:#121f2e;
+    --navy:#0f1d31;--navy2:#182a43;--navyline:#243957;--navyink:#edf2f8;--navyink2:#93a8c1;--gold:#e9b65a;
+    --primary:#3b82d6;--primaryink:#fff;--thead:#1b2028;
+    --vb3bg:#16335a;--vb3:#b5d3f7;--vb2bg:#152c4b;--vb2:#9ec5f4;--vb1bg:#14253b;--vb1:#8bb7ec;
+    --vmbg:#232932;--vm:#b3bcc8;
+    --vr1bg:#3a1c19;--vr1:#f1a79f;--vr2bg:#45201c;--vr2:#f4b2aa;--vr3bg:#52221d;--vr3:#f8c2bb}}
+  :root[data-theme="dark"]{color-scheme:dark;
+    --bg:#0b0e13;--card:#161a21;--sunken:#1e232b;--ink:#edf0f4;--ink2:#b3bcc8;--ink3:#8a94a2;
+    --line:#272d36;--axis:#39414c;--blue:#5fa3ea;--bull:#5fa3ea;--bear:#e8766a;--mid:#8a94a2;
+    --bull1:#3987e5;--bull2:#5fa3ea;--bull3:#9ec5f4;
+    --c1:#3987e5;--c2:#d95926;--c3:#199e70;--c4:#c98500;--c5:#d55181;--c6:#0ca30c;
+    --lift:0 1px 2px rgba(0,0,0,.35);
+    --bear1:#c0564a;--bear2:#e8766a;--bear3:#f4a79f;
+    --good:#56c08a;--goodbg:#10291d;--warnbg:#332512;--warnink:#edc073;--infobg:#121f2e;
+    --navy:#0f1d31;--navy2:#182a43;--navyline:#243957;--navyink:#edf2f8;--navyink2:#93a8c1;--gold:#e9b65a;
+    --primary:#3b82d6;--primaryink:#fff;--thead:#1b2028;
+    --vb3bg:#16335a;--vb3:#b5d3f7;--vb2bg:#152c4b;--vb2:#9ec5f4;--vb1bg:#14253b;--vb1:#8bb7ec;
+    --vmbg:#232932;--vm:#b3bcc8;
+    --vr1bg:#3a1c19;--vr1:#f1a79f;--vr2bg:#45201c;--vr2:#f4b2aa;--vr3bg:#52221d;--vr3:#f8c2bb}
   *{box-sizing:border-box}
   :focus-visible{outline:2px solid var(--blue);outline-offset:2px;border-radius:4px}
   @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
-  body{margin:0;padding:24px 16px 56px;background:var(--bg);color:var(--ink);
+  body{margin:0;padding:0 0 56px;color:var(--ink);
+       background:linear-gradient(var(--navy) 0 var(--band),var(--bg) var(--band));--band:208px;
        font:15px/1.55 "Public Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
        font-variant-numeric:tabular-nums;-webkit-font-smoothing:antialiased}
   /* i titoli portano la voce del progetto, il resto resta neutro e leggibile */
@@ -38,7 +66,7 @@
   a{color:inherit;text-decoration:underline;text-decoration-color:var(--ink3);
     text-underline-offset:2px;text-decoration-thickness:1px}
   a:hover{text-decoration-color:var(--ink)}
-  .wrap{max-width:940px;margin:auto;display:grid;grid-template-columns:minmax(0,1fr);gap:16px;min-width:0}
+  .wrap{max-width:972px;margin:auto;padding-inline:max(16px,env(safe-area-inset-left,0px)) max(16px,env(safe-area-inset-right,0px));display:grid;grid-template-columns:minmax(0,1fr);gap:16px;min-width:0}
   .card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:20px;
         min-width:0;box-shadow:var(--lift)}
   h1{font-size:23px;margin:0;letter-spacing:-.005em;line-height:1.25}
@@ -49,14 +77,27 @@
          border-radius:8px;padding:8px 14px;font-family:inherit;font-size:13.5px;font-weight:600;cursor:pointer}
   button:hover{border-color:var(--ink3)}
   button[disabled]{opacity:.5;cursor:default}
-  .langbar{display:flex;justify-content:flex-end;margin:-6px 0 -6px}
-  .lang{display:inline-flex;border:1px solid var(--line);border-radius:99px;background:var(--card);overflow:hidden}
-  .lang button{border:0;border-radius:0;background:transparent;color:var(--ink2);
+  .mast{color:var(--navyink);padding-inline:max(16px,env(safe-area-inset-left,0px)) max(16px,env(safe-area-inset-right,0px))}
+  .mast-in{max-width:940px;margin:auto;display:flex;flex-wrap:wrap;align-items:center;gap:10px 20px;padding:18px 0 22px}
+  .brand{display:flex;align-items:center;gap:11px;color:var(--navyink);text-decoration:none;margin-right:auto}
+  .brand svg{flex:none;display:block}
+  .brand b{display:block;font-family:Spectral,Georgia,serif;font-size:20px;font-weight:600;letter-spacing:.005em;line-height:1.1}
+  .brand small{display:block;font-size:11.5px;color:var(--navyink2);margin-top:2px;font-weight:500}
+  .mast .nav{order:3;flex:1 1 100%;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;
+             border-top:1px solid var(--navyline);padding-top:10px;margin:0}
+  .mast .nav::-webkit-scrollbar{display:none}
+  .lang{display:inline-flex;border:1px solid var(--navyline);border-radius:99px;background:transparent;overflow:hidden}
+  .lang button{border:0;border-radius:0;background:transparent;color:var(--navyink2);
                padding:5px 13px;font-family:inherit;font-size:12px;font-weight:650;line-height:1.4;letter-spacing:.04em}
-  .lang button+button{border-left:1px solid var(--line)}
-  .lang button[aria-pressed="true"]{background:var(--sunken);color:var(--ink)}
+  .lang button+button{border-left:1px solid var(--navyline)}
+  .lang button[aria-pressed="true"]{background:var(--navy2);color:var(--navyink)}
+  .lang button:hover{color:var(--navyink)}
   table{width:100%;border-collapse:collapse;font-size:13.5px;min-width:440px}
-  th{font-size:12.5px;color:var(--ink2);text-align:left;padding:0 8px 9px;font-weight:600}
+  th{font-size:12.5px;color:var(--ink2);text-align:left;padding:8px;font-weight:600;background:var(--thead);
+     border-bottom:1px solid var(--line)}
+  th:first-child{border-radius:6px 0 0 6px}
+  th:last-child{border-radius:0 6px 6px 0}
+  thead tr+tr th{border-radius:0}
   .picks{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-top:14px}
   .pick{flex:1 1 240px;min-width:0;padding:9px 12px;border-radius:8px;
         border:1px solid var(--line);background:var(--card);color:var(--ink);
@@ -153,7 +194,8 @@
   /* la curva "dopo un acquisto" */
   .evr{margin:12px 0 0;font-size:14.5px;max-width:70ch}
   .evp{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
-  .evp .gf[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:var(--card)}
+  .gf:hover{border-color:var(--primary)}
+  .gf[aria-pressed="true"],.evp .gf[aria-pressed="true"]{background:var(--primary);border-color:var(--primary);color:var(--primaryink)}
   .evl{display:flex;flex-wrap:wrap;gap:6px 18px;margin-top:14px;font-size:13px;color:var(--ink2)}
   .evl i,.evtip i{display:inline-block;width:14px;height:3px;border-radius:2px;vertical-align:middle;margin-right:7px}
   .evsw{display:inline-block;width:12px;height:3px;border-radius:2px;vertical-align:middle;margin-right:6px}
@@ -221,15 +263,20 @@
   .dots{display:inline-flex;gap:3px;vertical-align:middle;margin-left:7px}
   .dots i{width:6px;height:6px;border-radius:50%;background:var(--line);display:block}
   .dots i.on{background:var(--blue)}
-  .nav{display:flex;gap:2px;flex-wrap:wrap;margin:0 0 2px}
-  .nav a{padding:8px 15px;border-radius:99px;font-family:inherit;font-size:13.5px;font-weight:600;
-         color:var(--ink2);text-decoration:none}
-  .nav a:hover{background:var(--sunken);color:var(--ink)}
-  .nav a.on{background:var(--ink);color:var(--bg)}
+  .nav{display:flex;gap:4px;flex-wrap:wrap;margin:0 0 2px}
+  .nav a{padding:7px 13px 8px;border-radius:6px;font-family:inherit;font-size:13.5px;font-weight:600;
+         color:var(--navyink2);text-decoration:none;white-space:nowrap;position:relative}
+  .nav a:hover{background:var(--navy2);color:var(--navyink)}
+  .nav a.on{color:var(--navyink);background:var(--navy2)}
+  .nav a.on::after{content:"";position:absolute;left:13px;right:13px;bottom:2px;height:2px;border-radius:2px;background:var(--gold)}
   .hero h1{font-size:28px;letter-spacing:-.02em;margin:0 0 10px;line-height:1.2}
   .lead{font-size:15.5px;line-height:1.6;color:var(--ink2);margin:0 0 4px;max-width:64ch}
   .tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(148px,1fr));gap:12px;margin:20px 0 14px}
-  .tile{background:var(--sunken);border:1px solid var(--line);border-radius:10px;padding:15px 16px}
+  .tile{background:var(--sunken);border:1px solid var(--line);border-left:4px solid var(--c1);
+        border-radius:8px;padding:14px 16px}
+  .tile:nth-child(4n+2){border-left-color:var(--c3)}
+  .tile:nth-child(4n+3){border-left-color:var(--c2)}
+  .tile:nth-child(4n+4){border-left-color:var(--c4)}
   /* provenienza: ogni dato con la sua etichetta, invece di una catena di puntini */
   .facts{display:flex;flex-wrap:wrap;gap:4px 20px;margin:8px 0 0;font-size:13px;color:var(--ink2)}
   .facts span{display:inline-flex;gap:6px;white-space:nowrap}
@@ -239,7 +286,7 @@
   .tile span{display:block;font-size:12.5px;color:var(--ink2);margin-top:6px}
   .tile em{display:block;font-style:normal;font-size:11.5px;color:var(--ink3);margin-top:2px}
   .cta{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
-  .btn{display:inline-block;background:var(--ink);color:var(--bg);border:1px solid var(--ink);
+  .btn{display:inline-block;background:var(--primary);color:var(--primaryink);border:1px solid var(--primary);
        border-radius:8px;padding:10px 18px;font-family:inherit;font-size:13.5px;font-weight:600;
        text-decoration:none;cursor:pointer}
   .btn.ghost{background:transparent;color:var(--ink);border-color:var(--axis)}
@@ -282,14 +329,107 @@
           padding:1px 5px;font-size:10.5px;font-weight:650;line-height:1.5;margin-left:3px;
           cursor:pointer;vertical-align:super;text-transform:none}
   sup.src:hover{background:var(--infobg);color:var(--blue)}
+  /* la prima scheda di ogni pagina ha una riga di colore in alto */
+  .hero{border-top:3px solid var(--gold)}
+  .hero h1{color:var(--ink)}
+  /* il verdetto come pastiglia, nel colore della sua fascia */
+  .vd{display:inline-block;border-radius:6px;padding:3px 9px;font-size:12.5px;font-weight:600;
+      line-height:1.4;white-space:nowrap;background:var(--vmbg);color:var(--vm)}
+  .vd.lg{font-size:14.5px;padding:5px 12px}
+  .vd.b3{background:var(--vb3bg);color:var(--vb3)} .vd.b2{background:var(--vb2bg);color:var(--vb2)}
+  .vd.b1{background:var(--vb1bg);color:var(--vb1)}
+  .vd.r1{background:var(--vr1bg);color:var(--vr1)} .vd.r2{background:var(--vr2bg);color:var(--vr2)}
+  .vd.r3{background:var(--vr3bg);color:var(--vr3)}
+  /* le sei voci del punteggio hanno sempre lo stesso colore: quello della guida */
+  .subs .swatch{margin-right:7px}
+  .co-head{border-top:4px solid var(--tone,var(--mid))}
+  h2::before{content:"";display:inline-block;width:4px;height:15px;border-radius:2px;background:var(--primary);
+             margin-right:9px;vertical-align:-1px}
+  .card.sub{background:var(--card)}
+  .card.foot{background:var(--navy);color:var(--navyink2);border-color:var(--navy)}
+  #app{display:grid;grid-template-columns:minmax(0,1fr);gap:14px;min-width:0}
+  .foot a{color:var(--navyink);text-decoration-color:var(--navyink2)}
+  @media (max-width:620px){
+    body{--band:196px}
+    .mast-in{padding:14px 0 16px}
+    .brand small{display:none}
+  }
+  /* stato dei dati, tema */
+  .tools{display:flex;align-items:center;gap:8px}
+  .live{display:inline-flex;align-items:center;gap:7px;font-size:12px;color:var(--navyink2);white-space:nowrap}
+  .live::before{content:"";width:7px;height:7px;border-radius:50%;background:#3cc78a;box-shadow:0 0 0 3px rgba(60,199,138,.18)}
+  .live b{color:var(--navyink);font-weight:600}
+  .themebtn{display:inline-flex;align-items:center;gap:7px;border:1px solid var(--navyline);border-radius:99px;
+            background:transparent;color:var(--navyink2);padding:5px 12px 5px 10px;font-size:12px;font-weight:650;line-height:1.4}
+  .themebtn:hover{color:var(--navyink);border-color:var(--navyink2)}
+  .themebtn .i-sun{display:none}
+  :root[data-dark] .themebtn .i-sun{display:block}
+  :root[data-dark] .themebtn .i-moon{display:none}
+  /* la testata della scheda: a sinistra l'azienda e il prezzo, a destra il punteggio */
+  .co-grid{display:grid;grid-template-columns:minmax(0,1fr) 272px;gap:24px;margin-top:14px;align-items:start}
+  .co-score{background:var(--sunken);border:1px solid var(--line);border-radius:10px;padding:14px 16px 14px;text-align:center}
+  .co-score .gauge{display:block;width:100%;max-width:236px;height:auto;margin:0 auto}
+  .co-score .facts{justify-content:center;gap:2px 14px;margin-top:10px;font-size:12.5px}
+  .gnum{font:650 44px/1 "Public Sans",system-ui,sans-serif;fill:var(--ink);letter-spacing:-.02em}
+  .gof{font:500 13px "Public Sans",system-ui,sans-serif;fill:var(--ink3)}
+  .gax{font:500 10px "Public Sans",system-ui,sans-serif;fill:var(--ink3)}
+  .pxhead{display:flex;justify-content:space-between;align-items:baseline;gap:12px;margin-top:18px;
+          font-size:12.5px;color:var(--ink2)}
+  .pxhead b{font-size:13.5px;color:var(--ink);font-variant-numeric:tabular-nums}
+  .pxax{display:flex;justify-content:space-between;font-size:11px;color:var(--ink3);margin-top:2px}
+  .spark{height:72px}
+  @media (min-width:721px){.co-main .spark{height:150px}}
+  @media (max-width:720px){.co-grid{grid-template-columns:minmax(0,1fr)}.co-score{order:-1}}
+  @media (max-width:520px){
+    .themebtn span{display:none}
+    .themebtn{padding:6px 9px}
+    .brand b{font-size:18px}
+    .mast .nav{-webkit-mask-image:linear-gradient(90deg,#000 82%,transparent);mask-image:linear-gradient(90deg,#000 82%,transparent)}
+  }
+  /* il piè di pagina */
+  .sitefoot{background:var(--navy);color:var(--navyink2);margin-top:40px;
+            padding-inline:max(16px,env(safe-area-inset-left,0px)) max(16px,env(safe-area-inset-right,0px))}
+  .sitefoot .fin{max-width:940px;margin:auto;padding:30px 0 34px;display:grid;
+                 grid-template-columns:minmax(0,1.4fr) minmax(0,1fr) minmax(0,1fr);gap:24px;font-size:13px;line-height:1.6}
+  .sitefoot h3{margin:0 0 8px;font-size:13px;color:var(--navyink);font-weight:650}
+  .sitefoot p{margin:0}
+  .sitefoot ul{margin:0;padding:0;list-style:none}
+  .sitefoot li{margin:2px 0}
+  .sitefoot a{color:var(--navyink);text-decoration-color:var(--navyline)}
+  .sitefoot a:hover{text-decoration-color:var(--navyink)}
+  .sitefoot .fb{font-family:Spectral,Georgia,serif;font-size:17px;color:var(--navyink);font-weight:600;margin-bottom:6px}
+  body{padding-bottom:0}
+  @media (max-width:720px){.sitefoot .fin{grid-template-columns:minmax(0,1fr)}.live{display:none}}
+  tbody tr:hover td{background:var(--infobg)}
 </style>
+<header class="mast"><div class="mast-in">
+  <a class="brand" href="#home">
+    <svg width="34" height="34" viewBox="0 0 34 34" aria-hidden="true">
+      <rect x="0.5" y="0.5" width="33" height="33" rx="7" fill="none" stroke="var(--navyline)"/>
+      <rect x="6" y="15" width="22" height="4" rx="2" fill="var(--navyline)"/>
+      <rect x="17" y="15" width="9" height="4" rx="2" fill="var(--gold)"/>
+      <rect x="16.4" y="10" width="1.2" height="14" rx=".6" fill="var(--navyink)"/>
+    </svg>
+    <span><b>Conviction Engine</b><small id="tagline"></small></span>
+  </a>
+  <span class="live" id="live" hidden></span>
+  <div class="tools">
+    <button type="button" class="themebtn" id="theme">
+      <svg class="i-moon" width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M13.2 10.3A5.6 5.6 0 0 1 5.7 2.8a5.6 5.6 0 1 0 7.5 7.5Z" fill="currentColor"/></svg>
+      <svg class="i-sun" width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="3.1" fill="currentColor"/><g stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M8 1.2v1.6M8 13.2v1.6M1.2 8h1.6M13.2 8h1.6M3.2 3.2l1.1 1.1M11.7 11.7l1.1 1.1M3.2 12.8l1.1-1.1M11.7 4.3l1.1-1.1"/></g></svg>
+      <span id="themelbl"></span>
+    </button>
+    <div class="lang" id="lang" role="group" aria-label="Lingua / Language">
+      <button type="button" data-l="it" aria-pressed="false">IT</button>
+      <button type="button" data-l="en" aria-pressed="false">EN</button>
+    </div>
+  </div>
+  <nav class="nav" id="mnav" aria-label="Sezioni / Sections"></nav>
+</div></header>
 <div class="wrap">
-  <div class="langbar"><div class="lang" id="lang" role="group" aria-label="Lingua / Language">
-    <button type="button" data-l="it" aria-pressed="false">IT</button>
-    <button type="button" data-l="en" aria-pressed="false">EN</button>
-  </div></div>
   <div id="app"><div class="card">…</div></div>
 </div>
+<footer class="sitefoot" id="foot"></footer>
 <script>
 /* ------------------------------------------------------------------ lingua */
 var LANGS = ['it', 'en'], LOCS = { it: 'it-IT', en: 'en-GB' }, LANG, LI, LOC;
@@ -310,7 +450,30 @@ function setLang(v){
   [].forEach.call(document.querySelectorAll('#lang button'), function(b){
     b.setAttribute('aria-pressed', String(b.dataset.l === LANG));
   });
+  paintTheme();
 }
+/* Il tema: quello del sistema finché non se ne sceglie uno; la scelta resta in questo browser. */
+function isDark(){
+  var t = document.documentElement.dataset.theme;
+  if (t === 'dark' || t === 'light') return t === 'dark';
+  return !!(window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches);
+}
+function paintTheme(){
+  var dark = isDark(), b = document.getElementById('theme'), l = document.getElementById('themelbl');
+  if (dark) document.documentElement.setAttribute('data-dark', ''); else document.documentElement.removeAttribute('data-dark');
+  if (!b) return;
+  var next = dark ? T('Giorno', 'Day') : T('Notte', 'Night');
+  l.textContent = next;
+  b.setAttribute('aria-label', dark ? T('Passa alla modalità giorno', 'Switch to day mode')
+                                    : T('Passa alla modalità notte', 'Switch to night mode'));
+}
+function toggleTheme(){
+  var t = isDark() ? 'light' : 'dark';
+  document.documentElement.dataset.theme = t;
+  try { localStorage.setItem('ce-theme', t); } catch (e) {}
+  paintTheme();
+}
+
 /* T('italiano','english') sceglie la stringa della lingua attiva */
 function T(){ return arguments[LI] !== undefined ? arguments[LI] : arguments[0]; }
 /* txt() accetta sia una stringa semplice sia {it:…, en:…} prodotto dalla pipeline */
@@ -426,14 +589,62 @@ function staleNote(){
 
 function spark(series){
   if (!series || series.length < 2) return '';
-  var w = 600, h = 56, cs = series.map(function(p){ return p[1]; });
+  var w = 600, h = 72, cs = series.map(function(p){ return p[1]; });
   var lo = Math.min.apply(null, cs), hi = Math.max.apply(null, cs), rg = (hi - lo) || 1;
-  var d = series.map(function(p, i){
-    return (i ? 'L' : 'M') + (i / (series.length - 1) * w).toFixed(1) + ',' +
-           (h - 4 - (p[1] - lo) / rg * (h - 8)).toFixed(1); }).join('');
+  var pts = series.map(function(p, i){
+    return (i / (series.length - 1) * w).toFixed(1) + ',' + (h - 4 - (p[1] - lo) / rg * (h - 10)).toFixed(1); });
+  var d = 'M' + pts.join('L');
   return '<svg class="spark" viewBox="0 0 ' + w + ' ' + h + '" preserveAspectRatio="none" ' +
-    'role="img" aria-label="' + T('Andamento del prezzo', 'Price trend') + '"><path d="' + d +
-    '" fill="none" stroke="var(--blue)" stroke-width="2" vector-effect="non-scaling-stroke"/></svg>';
+    'role="img" aria-label="' + T('Andamento del prezzo', 'Price trend') + '">' +
+    '<path d="' + d + 'L' + w + ',' + h + 'L0,' + h + 'Z" fill="var(--primary)" opacity=".08"/>' +
+    '<path d="' + d + '" fill="none" stroke="var(--blue)" stroke-width="2" vector-effect="non-scaling-stroke" stroke-linejoin="round"/></svg>';
+}
+
+/* Il prezzo nella testata della scheda: quanto ha fatto nel periodo, poi la linea. */
+function priceBlock(series){
+  if (!series || series.length < 2) return '';
+  var a = series[0], b = series[series.length - 1], ch = a[1] ? (b[1] / a[1] - 1) * 100 : null;
+  var yrs = Math.round((new Date(b[0]) - new Date(a[0])) / 3.15576e10);
+  var span = yrs >= 1 ? T(yrs === 1 ? 'ultimo anno' : 'ultimi ' + yrs + ' anni', yrs === 1 ? 'last year' : 'last ' + yrs + ' years')
+                      : T('ultimi mesi', 'recent months');
+  return '<div class="pxhead"><span>' + T('Prezzo, ', 'Price, ') + span + '</span><b>' + sg(ch, 1) + '%</b></div>' +
+    spark(series) + '<div class="pxax"><span>' + esc(day(a[0])) + '</span><span>' + esc(day(b[0])) + '</span></div>';
+}
+
+/* Il quadrante del punteggio: da 0 a 100 su mezzo cerchio. L'arco colorato parte da 50,
+   come le barre del sito; le tacche sono le soglie dei verdetti; l'arco sottile di fuori
+   è la fascia in cui il punteggio si muove cambiando i pesi. */
+function gauge(v, band){
+  var cx = 120, cy = 124, r = 92, sw = 14;
+  function pt(x, rr){ var a = Math.PI * (1 - x / 100); return [cx + rr * Math.cos(a), cy - rr * Math.sin(a)]; }
+  function arc(x0, x1, rr){
+    var p0 = pt(x0, rr), p1 = pt(x1, rr);
+    return 'M' + p0[0].toFixed(2) + ',' + p0[1].toFixed(2) + 'A' + rr + ',' + rr + ' 0 0 1 ' +
+           p1[0].toFixed(2) + ',' + p1[1].toFixed(2);
+  }
+  var g = '<path d="' + arc(0, 100, r) + '" fill="none" stroke="var(--line)" stroke-width="' + sw + '"/>';
+  if (v != null && v !== 50)
+    g += '<path d="' + arc(Math.min(v, 50), Math.max(v, 50), r) + '" fill="none" stroke="' + tone(v) +
+         '" stroke-width="' + sw + '"/>';
+  if (band && band.lo != null && band.hi != null && band.hi > band.lo)
+    g += '<path d="' + arc(Math.max(0, band.lo), Math.min(100, band.hi), r + 13) +
+         '" fill="none" stroke="var(--ink3)" stroke-width="3" stroke-linecap="round" opacity=".6"/>';
+  [20, 35, 45, 55, 65, 80].forEach(function(x){
+    var a = pt(x, r - sw / 2 - 1), b = pt(x, r + sw / 2 + 1);
+    g += '<line x1="' + a[0].toFixed(2) + '" y1="' + a[1].toFixed(2) + '" x2="' + b[0].toFixed(2) + '" y2="' +
+         b[1].toFixed(2) + '" stroke="var(--sunken)" stroke-width="2"/>';
+  });
+  if (v != null) {
+    var n0 = pt(v, r - sw / 2 - 4), n1 = pt(v, r + sw / 2 + 4);
+    g += '<line x1="' + n0[0].toFixed(2) + '" y1="' + n0[1].toFixed(2) + '" x2="' + n1[0].toFixed(2) + '" y2="' +
+         n1[1].toFixed(2) + '" stroke="var(--ink)" stroke-width="2.5" stroke-linecap="round"/>';
+  }
+  g += '<text class="gax" x="' + (cx - r) + '" y="' + (cy + 15) + '" text-anchor="middle">0</text>' +
+       '<text class="gax" x="' + (cx + r) + '" y="' + (cy + 15) + '" text-anchor="middle">100</text>' +
+       '<text class="gnum" x="' + cx + '" y="' + (cy - 6) + '" text-anchor="middle">' + (v == null ? '—' : v) + '</text>' +
+       '<text class="gof" x="' + cx + '" y="' + (cy + 13) + '" text-anchor="middle">' + T('su 100', 'out of 100') + '</text>';
+  return '<svg class="gauge" viewBox="0 0 240 144" role="img" aria-label="' +
+    esc(T('Punteggio ', 'Score ') + (v == null ? '—' : v) + T(' su 100', ' out of 100')) + '">' + g + '</svg>';
 }
 
 /* ------------------------------------------------------------------ pagine */
@@ -446,9 +657,51 @@ function navBar(cur){
                ['backtest', T('Backtest', 'Backtest')],
                ['guida', T('Come funziona', 'How it works')],
                ['richieste', T('Richieste', 'Requests')]];
-  return '<nav class="nav">' + items.map(function(p){
-    return '<a href="#' + p[0] + '"' + (p[0] === cur ? ' class="on"' : '') + '>' +
-      esc(p[1]) + '</a>'; }).join('') + '</nav>';
+  var nav = document.getElementById('mnav'), tg = document.getElementById('tagline');
+  if (nav) nav.innerHTML = items.map(function(p){
+    return '<a href="#' + p[0] + '"' + (p[0] === cur ? ' class="on" aria-current="page"' : '') + '>' +
+      esc(p[1]) + '</a>'; }).join('');
+  if (tg) tg.textContent = T('Gli acquisti degli insider, letti dai Form 4 della SEC',
+                             'Insider buying, read from SEC Form 4 filings');
+  var lv = document.getElementById('live'), at = IDX && (IDX.changed_at || IDX.generated_at);
+  if (lv) {
+    lv.hidden = !at;
+    if (at) lv.innerHTML = T('Dati aggiornati ', 'Data updated ') + '<b>' + esc(when(at)) + '</b>';
+  }
+  siteFoot();
+  return '';
+}
+
+function siteFoot(){
+  var f = document.getElementById('foot');
+  if (!f) return;
+  f.innerHTML = '<div class="fin"><div><div class="fb">Conviction Engine</div><p>' + T(
+      'Un punteggio da 0 a 100 per ' + ((IDX && IDX.companies || []).length || 400) + ' aziende americane, costruito ' +
+      'con una formula scritta a mano. Il modello linguistico estrae i fatti dai documenti, non decide. Strumento ' +
+      'didattico del corso AI for Finance: non è una raccomandazione di investimento.',
+      'A score from 0 to 100 for ' + ((IDX && IDX.companies || []).length || 400) + ' US companies, built with a ' +
+      'hand-written formula. The language model extracts facts from the documents; it does not decide. A teaching ' +
+      'tool for the AI for Finance course: not investment advice.') + '</p></div>' +
+    '<div><h3>' + T('Le fonti', 'Sources') + '</h3><ul>' +
+      '<li>SEC EDGAR: Form 4, 8-K, 13F, 13D</li>' +
+      '<li>FINRA: short interest</li>' +
+      '<li>Alpha Vantage: ' + T('utili e trascrizioni delle call', 'earnings and call transcripts') + '</li>' +
+      '<li>' + T('Prezzi di chiusura giornalieri', 'Daily closing prices') + '</li></ul></div>' +
+    '<div><h3>' + T('Il progetto', 'The project') + '</h3><ul>' +
+      '<li><a href="#guida">' + T('Come funziona', 'How it works') + '</a></li>' +
+      '<li><a href="#backtest">' + T('Le regole messe alla prova', 'The rules put to the test') + '</a></li>' +
+      '<li><a href="feed' + (LANG === 'en' ? '-en' : '') + '.xml">' + T('Feed RSS degli acquisti', 'RSS feed of purchases') + '</a></li>' +
+      '<li><a href="' + REPO + '" target="_blank" rel="noopener">' + T('Codice e dati su GitHub', 'Code and data on GitHub') + '</a></li>' +
+    '</ul></div></div>';
+}
+
+/* Il verdetto come pastiglia, nel colore della fascia del punteggio (le stesse soglie di tone()). */
+function vband(v){
+  if (v == null) return '';
+  return v > 80 ? 'b3' : v >= 65 ? 'b2' : v >= 55 ? 'b1' : v > 45 ? '' : v >= 35 ? 'r1' : v >= 20 ? 'r2' : 'r3';
+}
+function verdictPill(v, text, big){
+  return '<span class="vd' + (big ? ' lg' : '') + (vband(v) ? ' ' + vband(v) : '') + '">' + esc(text) + '</span>';
 }
 
 function statTile(n, label, note){
@@ -507,14 +760,9 @@ function renderHome(){
       return '<tr data-t="' + esc(c.ticker) + '"><td><span class="tk">' + esc(c.ticker) +
         '</span><div class="nm">' + esc(c.name) + '</div></td>' +
         '<td class="num">' + scoreCell(c.score) + '</td>' +
-        '<td class="hide-s">' + esc(txt(c.verdict)) + '</td>' +
+        '<td class="hide-s">' + verdictPill(c.score, txt(c.verdict)) + '</td>' +
         '<td class="num">' + (c.covered_pct || 0) + '%</td></tr>';
-    }).join('') + '</tbody></table></div></div>' + thHome() + radarHome() + alertsCard() +
-
-    '<div class="card sub">' + T(
-      'Strumento didattico, non una raccomandazione di investimento. Il codice, i dati e la ' +
-      'formula sono pubblici: ', 'A teaching tool, not investment advice. The code, the data and ' +
-      'the formula are public: ') + '<a href="' + REPO + '" target="_blank" rel="noopener">GitHub</a>.</div>';
+    }).join('') + '</tbody></table></div></div>' + thHome() + radarHome() + alertsCard();
   [].forEach.call(app.querySelectorAll('tbody tr'), function(tr){
     tr.addEventListener('click', function(){ location.hash = tr.dataset.t; });
   });
@@ -2662,7 +2910,7 @@ function renderList(){
       [''].concat(groups).map(function(g){
         var k = key(g);
         return '<button class="gf" data-g="' + esc(k) + '"' +
-          (k === GRP ? ' style="background:var(--sunken);border-color:var(--axis)"' : '') +
+          ' aria-pressed="' + (k === GRP) + '"' +
           '>' + esc(k ? txt(g) : T('Tutte', 'All')) + '</button>';
       }).join('') + '</div>'
     : '';
@@ -2701,8 +2949,8 @@ function renderList(){
             (c.cluster ? ' <span class="chip good">cluster</span>' : '') +
             '<div class="nm">' + esc(c.name) + '</div></td>' +
           '<td class="num">' + scoreCell(c.score) + '</td>' +
-          '<td class="hide-s">' + esc(txt(c.verdict)) +
-            (c.driver ? '<div class="nm">' +
+          '<td class="hide-s">' + verdictPill(c.score, txt(c.verdict)) +
+            (c.driver ? '<div class="nm" style="margin-top:3px">' +
               T(c.driver.up ? 'spinto da ' : 'tirato giù da ',
                 c.driver.up ? 'pushed up by ' : 'pulled down by ') +
               esc(txt(c.driver.name)) + '</div>'
@@ -3042,8 +3290,9 @@ function paneOverview(d){
   return '<div class="card"><h2>' + T('Come si compone', 'How it adds up') + '</h2><p class="sub">' +
     T('I pesi si ridistribuiscono sulle voci disponibili.',
       'The weights are redistributed over the inputs that are available.') + '</p>' +
-    '<ul class="subs">' + (s.subs || []).map(function(x){
-      return '<li><div><b>' + esc(txt(x.name)) + '</b>' +
+    '<ul class="subs">' + (s.subs || []).map(function(x, i){
+      return '<li><div><span class="swatch" style="background:var(--c' + (i + 1) + ')"></span><b>' +
+        esc(txt(x.name)) + '</b>' +
         (x.v == null ? ' <span class="chip">' + T('non disponibile', 'not available') + '</span>'
                      : '<div style="margin-top:7px">' + meterBar(x.v, 150) + '</div>') +
         '</div><div class="w">' + (x.v == null ? '—' : x.v) +
@@ -3291,10 +3540,11 @@ function renderDetail(d){
            : TAB === 'comunicati' ? paneStatements(d)
            : TAB === 'memo' ? paneMemo(d) : paneOverview(d);
 
+  navBar('aziende');
   app.innerHTML = problems(d.errors) +
-    '<div class="card"><button class="back" id="bk">← ' +
+    '<div class="card co-head" style="--tone:' + tone(s.value) + '"><button class="back" id="bk">← ' +
       T('Tutte le aziende', 'All companies') + '</button>' +
-      '<div class="top" style="margin-top:12px"><div>' +
+      '<div class="co-grid"><div class="co-main">' +
         '<h1>' + esc(co.name || co.ticker) + ' <span class="nm">' + esc(co.ticker) + '</span></h1>' +
         '<div class="facts">' + [
           [T('Ultima chiusura', 'Last close'), last
@@ -3308,13 +3558,10 @@ function renderDetail(d){
          .concat(d.activists && d.activists.first.length ? [['13D', esc(day(d.activists.first[0].date)) + ' · ' +
                   esc((d.activists.first[0].who || [])[0] || '—')]] : []).map(function(f){
           return '<span><em>' + f[0] + '</em>' + f[1] + '</span>';
-        }).join('') + '</div></div></div>' +
-      '<div class="big">' + (s.value == null ? '—' : s.value) +
-        '<span class="sub" style="font-size:17px"> / 100</span></div>' +
-      '<div style="margin:0 0 ' + (s.stress ? 17 : 8) + 'px">' +
-        meterBar(s.value, 232, 'lg', s.stress) + '</div>' +
-      '<div style="font-size:16px;font-weight:600">' + esc(txt(s.verdict)) + '</div>' +
-      '<div class="facts" style="margin-top:6px">' +
+        }).join('') + '</div>' + priceBlock((d.price || {}).series) + '</div>' +
+      '<div class="co-score">' + gauge(s.value, s.stress) +
+      '<div style="margin-top:4px">' + verdictPill(s.value, txt(s.verdict), true) + '</div>' +
+      '<div class="facts">' +
         (s.confidence ? '<span><em>' + T('Confidenza', 'Confidence') + '</em>' +
           esc(wd(s.confidence)) + '</span>' : '') +
         (s.covered_pct != null ? '<span><em>' + T('Copertura dei dati', 'Data coverage') +
@@ -3323,7 +3570,7 @@ function renderDetail(d){
           s.stress.lo + '–' + s.stress.hi + '</span>' +
           '<span><em>' + T('Verdetto invariato', 'Verdict unchanged') + '</em>' +
           s.stress.kept + '%</span>' : '') +
-      '</div>' + spark((d.price || {}).series) +
+      '</div></div></div>' +
       '<div class="tabs" role="tablist">' + tabs.map(function(t){
         return '<button role="tab" data-tab="' + t[0] + '" aria-selected="' +
           (t[0] === TAB) + '">' + esc(t[1]) + '</button>'; }).join('') + '</div></div>' +
@@ -3369,10 +3616,8 @@ function cmpHead(d){
   var s = d.score;
   return '<div class="cmp-head"><div class="tk" style="font-size:15px">' +
     esc(d.company.ticker) + '</div><div class="nm">' + esc(d.company.name) + '</div>' +
-    '<div class="big" style="font-size:40px;margin:8px 0 4px">' +
-      (s.value == null ? '—' : s.value) + '</div>' +
-    meterBar(s.value, 0, 'lg m-cmp') +
-    '<div style="margin-top:8px;font-weight:600">' + esc(txt(s.verdict)) + '</div>' +
+    '<div class="co-score" style="margin-top:6px;background:transparent;border:0;padding:0">' + gauge(s.value, s.stress) +
+    '<div style="margin-top:4px">' + verdictPill(s.value, txt(s.verdict)) + '</div></div>' +
     '<div class="nm">' + T('copertura ', 'coverage ') + (s.covered_pct || 0) + '%' + '</div></div>';
 }
 
@@ -3522,6 +3767,11 @@ document.getElementById('lang').addEventListener('click', function(ev){
   if (IDX) show();
 });
 setLang(readLang());
+document.getElementById('theme').addEventListener('click', toggleTheme);
+if (window.matchMedia) {
+  var mqDark = window.matchMedia('(prefers-color-scheme: dark)');
+  if (mqDark.addEventListener) mqDark.addEventListener('change', paintTheme);
+}
 window.addEventListener('hashchange', show);
 load();
 </script>
