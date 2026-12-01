@@ -1,0 +1,98 @@
+{
+  "ticker": "FNB",
+  "quarter": "T3 '26",
+  "call_date": "2026-10-20",
+  "tone": 68,
+  "tone_why": {
+    "it": "Una call sicura e un po' autocelebrativa, con una banca in buona salute. Utile netto 153 milioni $ (0,43 $ per azione; +13% da inizio anno), margine d'interesse record (377 milioni, margine +4 punti base al 3,29%), prestiti +8,5% e depositi +9% annualizzati, perdite su crediti molto basse (12 punti base), riacquisti quadruplicati rispetto al 2025. Il CEO insiste molto sulla tecnologia (Insight 360, IA) e dice che l'economia «sta correndo». Le ombre: guidance sul margine d'interesse rivista per la concorrenza sui depositi, spese verso la parte alta della forchetta, utile prima degli accantonamenti sotto le attese nel trimestre, aumento di ritardi e crediti problematici, e mutui frenati dai tassi in salita.",
+    "en": "A confident, somewhat self-congratulatory call from a bank in good health. Net income $153m ($0.43 per share; +13% year to date), record net interest income ($377m, margin +4bp to 3.29%), loans +8.5% and deposits +9% annualized, very low charge-offs (12bp), buybacks quadrupled vs 2025. The CEO leans hard on technology (Insight 360, AI) and says the economy \"seems to be ripping\". The shadows: net interest income guidance revised for deposit competition, expenses toward the top of the range, a pre-provision earnings miss in the quarter, rising delinquencies and criticized loans, and mortgages held back by higher rates."
+  },
+  "guidance": [
+    {
+      "metric": {"it": "Margine d'interesse 2026", "en": "2026 net interest income"},
+      "value": {"it": "1,485-1,5 miliardi $, rivisto per la maggiore concorrenza sui depositi", "en": "$1.485-1.5bn, revised for heightened deposit competition"},
+      "direction": "ridotta"
+    },
+    {
+      "metric": {"it": "Commissioni 2026", "en": "2026 non-interest income"},
+      "value": {"it": "370-380 milioni $ (forchetta ristretta)", "en": "$370-380m (range tightened)"},
+      "direction": "confermata"
+    },
+    {
+      "metric": {"it": "Spese 2026", "en": "2026 expenses"},
+      "value": {"it": "1,01-1,02 miliardi $, verso la parte alta", "en": "$1.01-1.02bn, toward the high end"},
+      "direction": "confermata"
+    },
+    {
+      "metric": {"it": "Accantonamenti 2026", "en": "2026 provision"},
+      "value": {"it": "80-90 milioni $ (-5 milioni nella parte alta)", "en": "$80-90m (-$5m at the high end)"},
+      "direction": "alzata"
+    },
+    {
+      "metric": {"it": "Prestiti e depositi 2026", "en": "2026 loans and deposits"},
+      "value": {"it": "crescita a una cifra media; depositi probabilmente nella parte bassa", "en": "mid-single-digit growth; deposits probably at the low end"},
+      "direction": "confermata"
+    },
+    {
+      "metric": {"it": "Margine d'interesse T4", "en": "Q4 net interest margin"},
+      "value": {"it": "in lieve aumento (pochi punti base) grazie a tassi più alti e reinvestimenti", "en": "up modestly (low-to-mid single bp) on higher rates and reinvestment"},
+      "direction": "prima"
+    }
+  ],
+  "qa": [
+    {
+      "question": {"it": "Gli investimenti tecnologici permetteranno una leva operativa positiva anche nel 2027?", "en": "Will tech investments allow positive operating leverage again in 2027?"},
+      "answer_summary": {"it": "Molto entusiasmo per Insight 360 e circa 100 iniziative di IA; «molto ottimisti», senza numeri sul 2027.", "en": "Much enthusiasm for Insight 360 and about 100 AI initiatives; \"very optimistic\", no 2027 numbers."},
+      "directness": 3
+    },
+    {
+      "question": {"it": "A che costo arriva la nuova raccolta?", "en": "What is the incremental cost of funding?"},
+      "answer_summary": {"it": "Depositi vincolati nuovi al 3,22% medio a settembre, miglior tasso 4,15% a 13 mesi; costo settembre 1,79% totale e 2,40% onerosi.", "en": "New CDs at 3.22% on average in September, best rate 4.15% on 13 months; September cost 1.79% total and 2.40% interest-bearing."},
+      "directness": 5
+    },
+    {
+      "question": {"it": "I tassi più alti frenano la crescita dei prestiti commerciali?", "en": "Do higher rates slow commercial loan growth?"},
+      "answer_summary": {"it": "No: pipeline ampia, clienti solidi, prove di stress a +300-400 punti base; il rischio è nel credito molto indebitato, in cui non operano.", "en": "No: strong pipeline, solid clients, stress tests at +300-400bp; the risk is in leveraged lending, where they don't play."},
+      "directness": 4
+    },
+    {
+      "question": {"it": "Perché sono saliti ritardi e sofferenze se le perdite sono così basse?", "en": "Why did delinquencies and NPLs rise if losses are so low?"},
+      "answer_summary": {"it": "Stagionalità e piccole variazioni a livelli minimi; nessun recupero straordinario nel trimestre.", "en": "Seasonality and small moves at record-low levels; no unusual recovery in the quarter."},
+      "directness": 4
+    },
+    {
+      "question": {"it": "Il riacquisto può accelerare e vi interessano acquisizioni?", "en": "Could buybacks accelerate and are you interested in M&A?"},
+      "answer_summary": {"it": "Riacquisti «molto interessanti» con il titolo più basso; acquisizioni solo se molto vantaggiose, «non c'è molto in giro».", "en": "Buybacks \"very attractive\" with the stock lower; M&A only if highly accretive, \"not as much out there\"."},
+      "directness": 4
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {"it": "Depositi", "en": "Deposits"},
+      "from": {"it": "costi dei depositi sotto controllo", "en": "deposit costs under control"},
+      "to": {"it": "«concorrenza accresciuta» sui depositi che riduce la guidance sul margine d'interesse", "en": "\"heightened deposit competition\" that lowers NII guidance"},
+      "note": {"it": "Primo effetto visibile del rialzo dei tassi.", "en": "The first visible effect of rising rates."}
+    },
+    {
+      "topic": {"it": "Tecnologia", "en": "Technology"},
+      "from": {"it": "IA per l'efficienza", "en": "AI for efficiency"},
+      "to": {"it": "IA per far crescere i ricavi: aggregazione dei conti con Insight 360 per spostare depositi e prestiti", "en": "AI to grow revenue: account aggregation via Insight 360 to move deposits and loans over"},
+      "note": {"it": "Raccontata come vantaggio rispetto ad altre banche regionali.", "en": "Framed as an edge over other regional banks."}
+    },
+    {
+      "topic": {"it": "Economia", "en": "Economy"},
+      "from": {"it": "incertezza geopolitica e dazi", "en": "geopolitical and tariff uncertainty"},
+      "to": {"it": "«l'economia sembra correre» con nuovi investimenti nella manifattura", "en": "\"the economy seems to be ripping\" with new manufacturing investment"},
+      "note": {"it": "Più ottimismo, ma riserve prudenziali mantenute.", "en": "More optimism, but prudential overlays kept."}
+    },
+    {
+      "topic": {"it": "Immobili commerciali", "en": "Commercial real estate"},
+      "from": {"it": "portafoglio in riduzione", "en": "a shrinking portfolio"},
+      "to": {"it": "«punto di svolta» a inizio 2027 con nuove opportunità", "en": "an \"inflection point\" in early 2027 with new opportunities"},
+      "note": {"it": "La svolta slitta di un trimestre.", "en": "The turn slips by a quarter."}
+    }
+  ],
+  "file": "FNB_2026Q3.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}

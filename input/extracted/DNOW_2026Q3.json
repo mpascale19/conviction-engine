@@ -1,0 +1,93 @@
+{
+  "ticker": "DNOW",
+  "quarter": "T3 '26",
+  "call_date": "2026-11-05",
+  "tone": 68,
+  "tone_why": {
+    "it": "Una call di ripresa dopo un anno di transizione legato all'integrazione di MRC Global e ai problemi del sistema gestionale. Ricavi 1,34 miliardi $ (+2,3% sul trimestre, dentro la guidance), EBITDA 76 milioni (+16 milioni, quasi il doppio del primo trimestre), cassa operativa 120 milioni (il miglior terzo trimestre dal 2015), debito netto ridotto di 95 milioni, sinergie a 32 milioni contro 17 previsti. Il CEO dà per il 2027 scenari di EBITDA tra 300 e 350 milioni. Ma i ricavi crescono poco, ci sono progetti internazionali rinviati, i costi di trasporto e carburante pesano sui margini e il T4 calerà a una cifra alta per stagionalità.",
+    "en": "A recovery call after a transition year tied to the MRC Global integration and ERP problems. Revenue $1.34bn (+2.3% sequentially, within guidance), EBITDA $76m (+$16m, nearly double Q1), operating cash $120m (the best Q3 since 2015), net debt cut by $95m, synergies at $32m vs $17m planned. The CEO frames 2027 EBITDA scenarios of $300-350m. But revenue grows little, international projects were delayed, freight and fuel costs weigh on margins and Q4 will fall high single digits on seasonality."
+  },
+  "guidance": [
+    {
+      "metric": {"it": "Ricavi T4", "en": "Q4 revenue"},
+      "value": {"it": "in calo sul trimestre a una cifra alta per stagionalità", "en": "down sequentially high single digits on seasonality"},
+      "direction": "prima"
+    },
+    {
+      "metric": {"it": "Margine EBITDA T4", "en": "Q4 EBITDA margin"},
+      "value": {"it": "obiettivo 4,5%", "en": "targeted at 4.5%"},
+      "direction": "prima"
+    },
+    {
+      "metric": {"it": "Cassa operativa 2026", "en": "2026 operating cash flow"},
+      "value": {"it": "vicino a 200 milioni $, parte alta della guidance precedente", "en": "approaching $200m, top of the prior guide"},
+      "direction": "alzata"
+    },
+    {
+      "metric": {"it": "Scenari EBITDA 2027", "en": "2027 EBITDA scenarios"},
+      "value": {"it": "da circa 300 milioni $ (T3 annualizzato) fino a 350 milioni se i mercati crescono; guidance ufficiale a febbraio", "en": "from about $300m (annualized Q3) up to $350m if markets grow; formal guidance in February"},
+      "direction": "prima"
+    },
+    {
+      "metric": {"it": "Sinergie MRC", "en": "MRC synergies"},
+      "value": {"it": "circa 32 milioni $ nel primo anno contro una stima iniziale di 17 milioni", "en": "about $32m in year one vs an original $17m estimate"},
+      "direction": "alzata"
+    }
+  ],
+  "qa": [
+    {
+      "question": {"it": "A che punto è il passaggio al nuovo sistema gestionale?", "en": "Where is the ERP transition?"},
+      "answer_summary": {"it": "Upstream e midstream già su SAP con risultati migliori; il resto pianificato per il nuovo anno.", "en": "Upstream and midstream already on SAP with better results; the rest planned for next year."},
+      "directness": 5
+    },
+    {
+      "question": {"it": "Dove vi collocherete nella forchetta di EBITDA 2027?", "en": "Where will you land in the 2027 EBITDA range?"},
+      "answer_summary": {"it": "Non si sbilancia: i clienti non hanno ancora i budget; si organizzano per «quadruplicare» il T3.", "en": "Won't commit: customers haven't set budgets; they're organizing to \"quadruple\" Q3."},
+      "directness": 2
+    },
+    {
+      "question": {"it": "Quando smetterete di parlare di ricavi da recuperare dopo il cambio di sistema?", "en": "When will you stop talking about recapturing revenue after the ERP change?"},
+      "answer_summary": {"it": "Midstream recuperato, gas quasi, downstream in progresso; ne parleranno fino a febbraio.", "en": "Midstream recovered, gas nearly, downstream progressing; they'll report through February."},
+      "directness": 5
+    },
+    {
+      "question": {"it": "Cosa aspettarsi per cassa e debito nel 2027?", "en": "What to expect for cash and debt in 2027?"},
+      "answer_summary": {"it": "Con crescita del 6-7% meno cassa per più scorte e crediti; possibile quasi cassa netta, dipende da riacquisti e acquisizioni.", "en": "With 6-7% growth, less cash from more inventory and receivables; possibly near net cash, depending on buybacks and M&A."},
+      "directness": 4
+    },
+    {
+      "question": {"it": "Cosa state facendo contro i costi di trasporto?", "en": "What are you doing about freight costs?"},
+      "answer_summary": {"it": "Gasolio caro e pochi autisti; li trasferiscono ai clienti con ritardo; nessuna stima di durata.", "en": "Expensive diesel and fewer drivers; passed to customers with a lag; no duration estimate."},
+      "directness": 3
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {"it": "Fase dell'azienda", "en": "Company phase"},
+      "from": {"it": "«anno di transizione» dopo la fusione", "en": "a \"transition year\" after the merger"},
+      "to": {"it": "da febbraio «un business normalizzato»", "en": "from February, \"a normalized business\""},
+      "note": {"it": "Fine annunciata del racconto sui problemi d'integrazione.", "en": "An announced end to the integration-problems story."}
+    },
+    {
+      "topic": {"it": "Ricavi", "en": "Revenue"},
+      "from": {"it": "recupero dei ricavi persi", "en": "recovering lost revenue"},
+      "to": {"it": "«sidestepping»: rinuncia volontaria a ricavi a basso margine", "en": "\"sidestepping\": deliberately ceding low-margin revenue"},
+      "note": {"it": "Spiega anche la crescita debole dei ricavi.", "en": "Also explains weak revenue growth."}
+    },
+    {
+      "topic": {"it": "Costi logistici", "en": "Logistics costs"},
+      "from": {"it": "non rilevanti", "en": "not significant"},
+      "to": {"it": "costi di trasporto che «esplodono», pressione sui margini", "en": "freight costs that \"balloon\", pressure on margins"},
+      "note": {"it": "Nuovo vento contrario legato a energia e manodopera.", "en": "A new headwind tied to energy and labour."}
+    },
+    {
+      "topic": {"it": "Prospettive 2027", "en": "2027 outlook"},
+      "from": {"it": "obiettivi indicativi di crescita", "en": "indicative growth goals"},
+      "to": {"it": "scenari espliciti di EBITDA 300-350 milioni", "en": "explicit EBITDA scenarios of $300-350m"},
+      "note": {"it": "Più concreto, ma condizionato ai budget dei clienti.", "en": "More concrete, but conditional on customer budgets."}
+    }
+  ],
+  "file": "DNOW_2026Q3.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}

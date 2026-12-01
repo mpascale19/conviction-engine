@@ -1,0 +1,93 @@
+{
+  "ticker": "MYRG",
+  "quarter": "T3 '26",
+  "call_date": "2026-10-28",
+  "tone": 72,
+  "tone_why": {
+    "it": "Un trimestre record raccontato in modo sobrio e senza enfasi. Ricavi record di 1,26 miliardi $ (+32%), utile netto record di 60 milioni (3,82 $ per azione, +86%), EBITDA record di 110 milioni, portafoglio ordini record di 3,68 miliardi (+38%). Il margine lordo sale al 13,6% grazie a produttività migliore e chiusure favorevoli dei progetti; le acquisizioni Valley e Comet vanno secondo i piani. Per il 2027 il CEO indica una crescita dei ricavi del 15-18%. Le ombre: il flusso di cassa libero crolla a 9 milioni (da 65), i clienti chiedono termini di pagamento più lunghi, ci sono inefficienze su alcuni progetti e i grandi progetti di trasmissione partiranno solo nel 2028.",
+    "en": "A record quarter told soberly, without hype. Record revenue of $1.26bn (+32%), record net income of $60m ($3.82 per share, +86%), record EBITDA of $110m, record backlog of $3.68bn (+38%). Gross margin rises to 13.6% on better productivity and favourable project closeouts; the Valley and Comet acquisitions are on plan. For 2027 the CEO points to 15-18% revenue growth. The shadows: free cash flow drops to $9m (from $65m), customers push for longer payment terms, some projects had inefficiencies and the large transmission projects only start in 2028."
+  },
+  "guidance": [
+    {
+      "metric": {"it": "Ricavi 2027", "en": "2027 revenue"},
+      "value": {"it": "crescita complessiva 15-18%: C&I +18-22% (incluse le acquisizioni), T&D +10-13% concentrata nel secondo semestre", "en": "overall growth 15-18%: C&I +18-22% (including acquisitions), T&D +10-13% weighted to the second half"},
+      "direction": "prima"
+    },
+    {
+      "metric": {"it": "Margini operativi", "en": "Operating margins"},
+      "value": {"it": "C&I nella parte alta del 6-9% anche nel 2027; T&D a metà dell'8-11%", "en": "C&I at the upper end of 6-9% through 2027; T&D in the middle of 8-11%"},
+      "direction": "prima"
+    },
+    {
+      "metric": {"it": "Investimenti", "en": "Capex"},
+      "value": {"it": "circa 3% dei ricavi nel 2026, in aumento nel T4; 3-3,5% nel 2027", "en": "about 3% of revenue in 2026, picking up in Q4; low-to-mid 3% in 2027"},
+      "direction": "prima"
+    },
+    {
+      "metric": {"it": "Riacquisto di azioni", "en": "Share buyback"},
+      "value": {"it": "nuovo programma da 100 milioni $ dal 4 novembre 2026 al 3 novembre 2027", "en": "new $100m program from 4 November 2026 to 3 November 2027"},
+      "direction": "prima"
+    },
+    {
+      "metric": {"it": "Grandi progetti di trasmissione", "en": "Large transmission projects"},
+      "value": {"it": "primi tra metà e fine 2027, la vera crescita dal 2028", "en": "first ones mid-to-late 2027, real growth from 2028"},
+      "direction": "confermata"
+    }
+  ],
+  "qa": [
+    {
+      "question": {"it": "Come crescono i mercati del C&I e i margini nel T4 e nel 2027?", "en": "How are C&I end markets and margins progressing into Q4 and 2027?"},
+      "answer_summary": {"it": "Crescita diffusa; margini nella parte alta del 6-9%; ricavi 2027 C&I +18-22%, T&D +10-13%, totale +15-18%.", "en": "Broad growth; margins at the upper end of 6-9%; 2027 revenue C&I +18-22%, T&D +10-13%, total +15-18%."},
+      "directness": 5
+    },
+    {
+      "question": {"it": "Quanto hanno contribuito Valley e Comet a ricavi e portafoglio?", "en": "How much did Valley and Comet contribute to revenue and backlog?"},
+      "answer_summary": {"it": "«In linea con il piano», ma non danno numeri per singola società.", "en": "\"Right on plan\", but no numbers by company."},
+      "directness": 2
+    },
+    {
+      "question": {"it": "Perché crescono crediti non fatturati e varianti non approvate?", "en": "Why are unbilled receivables and unapproved change orders rising?"},
+      "answer_summary": {"it": "Fluttuazioni normali; ma con tassi alti i clienti trattano termini di pagamento più lunghi, un vento contrario per la cassa.", "en": "Ordinary fluctuations; but with high rates customers negotiate longer payment terms, a cash headwind."},
+      "directness": 4
+    },
+    {
+      "question": {"it": "Fino a quando vedete i progetti dei clienti nel C&I?", "en": "How far out do you see customer projects in C&I?"},
+      "answer_summary": {"it": "Alcuni progetti arrivano fino al 2029-2030; i clienti vogliono assicurarsi manodopera e materiali.", "en": "Some projects reach 2029-2030; customers want to secure labour and materials."},
+      "directness": 4
+    },
+    {
+      "question": {"it": "Quali multipli si pagano oggi per acquisizioni private?", "en": "What multiples are private acquisitions trading at?"},
+      "answer_summary": {"it": "Nel C&I entro 8-10 volte, nel T&D un po' più alti; multipli scesi leggermente.", "en": "C&I within 8-10x, T&D a bit higher; multiples down slightly."},
+      "directness": 4
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {"it": "Margini C&I", "en": "C&I margins"},
+      "from": {"it": "fascia 6-9% senza indicazioni di posizione", "en": "a 6-9% range without positioning"},
+      "to": {"it": "«parte alta» della fascia anche per il 2027, grazie a condizioni contrattuali migliori", "en": "the \"upper end\" of the range through 2027, thanks to better contract terms"},
+      "note": {"it": "Parte del risultato viene da chiusure favorevoli una tantum.", "en": "Part of the result comes from one-off favourable closeouts."}
+    },
+    {
+      "topic": {"it": "Prospettive 2027", "en": "2027 outlook"},
+      "from": {"it": "nessuna indicazione numerica sull'anno successivo", "en": "no numeric view on the following year"},
+      "to": {"it": "crescita dei ricavi 15-18% per segmento", "en": "15-18% revenue growth by segment"},
+      "note": {"it": "Più trasparenza del solito per un'azienda prudente.", "en": "More transparency than usual for a cautious company."}
+    },
+    {
+      "topic": {"it": "Flusso di cassa", "en": "Cash flow"},
+      "from": {"it": "forte generazione di cassa", "en": "strong cash generation"},
+      "to": {"it": "«venti contrari» dal capitale circolante e termini di pagamento più lunghi", "en": "\"headwinds\" from working capital and longer payment terms"},
+      "note": {"it": "La crescita dell'utile non si traduce ancora in cassa.", "en": "Earnings growth not yet turning into cash."}
+    },
+    {
+      "topic": {"it": "Grandi progetti", "en": "Large projects"},
+      "from": {"it": "opportunità in arrivo", "en": "opportunities ahead"},
+      "to": {"it": "alcuni grandi contratti attesi in portafoglio entro fine anno o primo trimestre 2027", "en": "some large contracts expected in backlog by year end or Q1 2027"},
+      "note": {"it": "Segnale di nuovi ordini rilevanti a breve.", "en": "A signal of significant new orders soon."}
+    }
+  ],
+  "file": "MYRG_2026Q3.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}

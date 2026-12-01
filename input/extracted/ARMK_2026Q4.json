@@ -1,0 +1,93 @@
+{
+  "ticker": "ARMK",
+  "quarter": "T4 '26 (anno fiscale)",
+  "call_date": "2026-11-16",
+  "tone": 80,
+  "tone_why": {
+    "it": "Il CEO apre con «un anno fenomenale» e i numeri lo sostengono. Ricavi 20,1 miliardi $ con crescita organica del 10%, nuovi contratti record per 1,9 miliardi, mantenimento dei clienti record al 97%, utile operativo rettificato oltre 1 miliardo per la prima volta (+13%), utile per azione +21%, flusso di cassa libero record, leva al minimo da quasi vent'anni (2,7 volte). Nuovo riacquisto da 1 miliardo e dividendo +17%; la guidance 2027 prevede utile per azione +20-25%. Aramark Nexus (servizi nei data center per un grande hyperscaler) vale circa 500 milioni di ricavi nel 2027. Le uniche ombre: 26 milioni di compensi straordinari nel T4 e la domanda di un analista che i nuovi contratti, esclusi i data center, sembrano in calo.",
+    "en": "The CEO opens with \"a phenomenal year\" and the numbers back it. Revenue $20.1bn with 10% organic growth, record new wins of $1.9bn, record retention at 97%, adjusted operating income above $1bn for the first time (+13%), EPS +21%, record free cash flow, leverage at a near two-decade low (2.7x). A new $1bn buyback and a 17% dividend increase; 2027 guidance sees EPS +20-25%. Aramark Nexus (services at data centers for a large hyperscaler) is worth about $500m of 2027 revenue. The only shadows: $26m of extra incentive pay in Q4 and an analyst's point that new wins excluding data centers look lower."
+  },
+  "guidance": [
+    {
+      "metric": {"it": "Crescita organica anno fiscale 2027", "en": "Fiscal 2027 organic revenue growth"},
+      "value": {"it": "9-10% (base 3-4%, nuovi contratti netti circa 6%)", "en": "9-10% (base 3-4%, net new about 6%)"},
+      "direction": "prima"
+    },
+    {
+      "metric": {"it": "Utile operativo e per azione 2027", "en": "2027 AOI and EPS"},
+      "value": {"it": "utile operativo rettificato +15-19%; utile per azione rettificato +20-25%; margine +30-40 punti base", "en": "adjusted operating income +15-19%; adjusted EPS +20-25%; margin +30-40bp"},
+      "direction": "prima"
+    },
+    {
+      "metric": {"it": "Aramark Nexus 2027", "en": "Aramark Nexus 2027"},
+      "value": {"it": "circa 500 milioni $ di ricavi realizzati; due siti hyperscaler da oltre 150 milioni annui ciascuno", "en": "about $500m of realized revenue; two hyperscaler sites above $150m annualized each"},
+      "direction": "prima"
+    },
+    {
+      "metric": {"it": "Leva e cassa", "en": "Leverage and cash"},
+      "value": {"it": "leva pari o sotto 2,7 volte; conversione di cassa verso il 40%", "en": "leverage at or below 2.7x; cash conversion back toward 40%"},
+      "direction": "prima"
+    },
+    {
+      "metric": {"it": "Restituzione di capitale", "en": "Capital return"},
+      "value": {"it": "riacquisto da 1 miliardo $ senza scadenza (prima 500 milioni); dividendo +17%", "en": "$1bn buyback with no expiry (previously $500m); dividend +17%"},
+      "direction": "alzata"
+    }
+  ],
+  "qa": [
+    {
+      "question": {"it": "A che punto è Nexus e può andare all'estero?", "en": "Where does Nexus stand and can it go international?"},
+      "answer_summary": {"it": "Primo sito in crescita, secondo in avvio in primavera; circa 500 milioni nel 2027; struttura pronta anche all'estero.", "en": "First site ramping, second starting in spring; about $500m in 2027; organization ready internationally too."},
+      "directness": 4
+    },
+    {
+      "question": {"it": "I 500 milioni di Nexus sono già sotto contratto e c'è rischio?", "en": "Is the Nexus $500m under contract, and is there risk?"},
+      "answer_summary": {"it": "Sì, dai contratti attuali; l'unico rischio è la velocità di crescita delle operazioni.", "en": "Yes, from current contracts; the only risk is the pace of the ramp."},
+      "directness": 5
+    },
+    {
+      "question": {"it": "Come si scompone la crescita organica del 2026?", "en": "How does 2026 organic growth break down?"},
+      "answer_summary": {"it": "9,5% rettificato: base 4,5% (prezzi 3-3,5%, volumi 1%) e nuovi contratti netti 5%.", "en": "9.5% adjusted: base 4.5% (price 3-3.5%, volume 1%) and net new 5%."},
+      "directness": 5
+    },
+    {
+      "question": {"it": "Escludendo Nexus, i nuovi contratti principali sono in calo?", "en": "Excluding Nexus, are core new wins down?"},
+      "answer_summary": {"it": "Circa 300 milioni di Nexus nei 1,9 miliardi; l'anno prima era un record e alcune firme slittano a ottobre. Non nega il calo.", "en": "About $300m of Nexus in the $1.9bn; the prior year was a record and some signings slip into October. Doesn't deny the decline."},
+      "directness": 3
+    },
+    {
+      "question": {"it": "La guidance 9-10% è prudente?", "en": "Is the 9-10% guide conservative?"},
+      "answer_summary": {"it": "«Prudente»: potrebbe essere conservativa, dipende dalla velocità di Nexus.", "en": "\"Prudent\": it could be conservative, depending on the pace of Nexus."},
+      "directness": 4
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {"it": "Identità dell'azienda", "en": "Company identity"},
+      "from": {"it": "ristorazione e servizi per scuole, ospedali, stadi", "en": "food and services for schools, hospitals, stadiums"},
+      "to": {"it": "anche servizi per i lavoratori dei data center con Aramark Nexus", "en": "also services for data center workforces with Aramark Nexus"},
+      "note": {"it": "L'IA entra nel racconto di un'azienda di servizi.", "en": "AI enters the story of a services company."}
+    },
+    {
+      "topic": {"it": "Algoritmo di crescita", "en": "Growth algorithm"},
+      "from": {"it": "nuovi contratti netti 4-5% l'anno", "en": "net new business of 4-5% a year"},
+      "to": {"it": "circa 6% nel 2027, «ben sopra» l'obiettivo", "en": "about 6% in 2027, \"well above\" target"},
+      "note": {"it": "Il vecchio obiettivo diventa un minimo.", "en": "The old target becomes a floor."}
+    },
+    {
+      "topic": {"it": "Regolamentazione dei data center", "en": "Data center regulation"},
+      "from": {"it": "non citata", "en": "not mentioned"},
+      "to": {"it": "«consapevoli» del contesto regolatorio, ma nessun ritardo visto", "en": "\"cognizant\" of the regulatory environment, but no delays seen"},
+      "note": {"it": "Primo riferimento esplicito a un rischio politico.", "en": "The first explicit reference to a political risk."}
+    },
+    {
+      "topic": {"it": "Capitale", "en": "Capital"},
+      "from": {"it": "riduzione del debito come priorità", "en": "debt reduction as priority"},
+      "to": {"it": "più restituzione ai soci con la leva sotto l'obiettivo del 3", "en": "more returns to shareholders with leverage below the 3x target"},
+      "note": {"it": "Riacquisto raddoppiato.", "en": "Buyback doubled."}
+    }
+  ],
+  "file": "ARMK_2026Q4.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}

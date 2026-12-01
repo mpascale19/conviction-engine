@@ -1,0 +1,93 @@
+{
+  "ticker": "NOW",
+  "quarter": "T3 '26",
+  "call_date": "2026-10-28",
+  "tone": 76,
+  "tone_why": {
+    "it": "Una call euforica, quasi promozionale, del CEO Bill McDermott («one of one», «Super Intelligence Control Tower»), sopra un trimestre davvero forte. Abbonamenti +20,5% a cambi costanti (sopra la guidance), portafoglio a 12 mesi +21%, margine operativo 32,5% (+150 punti base sulla guidance), nuovi contratti IA +65% e obiettivo IA alzato per la seconda volta a 1,7 miliardi $. Ma il titolo scende dopo la chiusura: la guidance del T4 prevede il portafoglio a 12 mesi solo +18,5%, e la guidance sugli abbonamenti sale solo di metà del risultato sopra le attese, perché parte dei ricavi passa ai servizi per accelerare i progetti di IA. La CFO spende molte parole per spiegare che si tratta di effetti contabili.",
+    "en": "A euphoric, almost promotional call from CEO Bill McDermott (\"one of one\", \"Super Intelligence Control Tower\"), over a genuinely strong quarter. Subscriptions +20.5% in constant currency (above guidance), cRPO +21%, operating margin 32.5% (+150bp vs guidance), AI net new ACV +65% and the AI target raised for the second time to $1.7bn. But the stock falls after hours: Q4 guidance sees cRPO only +18.5%, and subscription guidance passes through only half the beat because part of revenue moves to services to speed up AI deployments. The CFO spends many words explaining these are accounting effects."
+  },
+  "guidance": [
+    {
+      "metric": {"it": "Ricavi da abbonamenti 2026", "en": "2026 subscription revenue"},
+      "value": {"it": "15,785 miliardi $ (+15 milioni al punto medio), +21% a cambi costanti", "en": "$15.785bn (+$15m at midpoint), +21% in constant currency"},
+      "direction": "alzata"
+    },
+    {
+      "metric": {"it": "Margine di flusso di cassa libero 2026", "en": "2026 free cash flow margin"},
+      "value": {"it": "36% (dal 35%) per minori investimenti; margine operativo 31,5%, margine lordo abbonamenti 81%", "en": "36% (from 35%) on lower capex; operating margin 31.5%, subscription gross margin 81%"},
+      "direction": "alzata"
+    },
+    {
+      "metric": {"it": "Quarto trimestre", "en": "Fourth quarter"},
+      "value": {"it": "abbonamenti 4,245-4,255 miliardi $ (+21,5%); portafoglio a 12 mesi +18,5% a cambi costanti; margine operativo 32%", "en": "subscriptions $4.245-4.255bn (+21.5%); cRPO +18.5% in constant currency; operating margin 32%"},
+      "direction": "prima"
+    },
+    {
+      "metric": {"it": "Obiettivo ricavi ricorrenti IA a fine 2026", "en": "AI ACV target, end of 2026"},
+      "value": {"it": "oltre 1,7 miliardi $ (inizio anno 1 miliardo, maggio 1,5 miliardi)", "en": "$1.7bn+ (start of year $1bn, May $1.5bn)"},
+      "direction": "alzata"
+    },
+    {
+      "metric": {"it": "IA al 2030", "en": "AI by 2030"},
+      "value": {"it": "30% dei ricavi ricorrenti, «se non in anticipo»", "en": "30% of ACV, \"if not ahead of schedule\""},
+      "direction": "confermata"
+    }
+  ],
+  "qa": [
+    {
+      "question": {"it": "I clienti chiedono prezzi legati ai risultati? Che effetto avrebbe sul modello?", "en": "Are customers asking for outcome-based pricing? What would it do to the model?"},
+      "answer_summary": {"it": "No, i clienti sono contenti del modello misto abbonamento più consumo; pronti se cambierà.", "en": "No, customers are happy with the hybrid seat-plus-consumption model; ready if that changes."},
+      "directness": 4
+    },
+    {
+      "question": {"it": "Il titolo scende sulla guidance del T4: quanto siete fiduciosi che la crescita resti alta nel 2027?", "en": "The stock is down on the Q4 guide: how confident are you growth stays high into 2027?"},
+      "answer_summary": {"it": "Lunga spiegazione: rinnovi anticipati nel T3, più contratti on-premise, servizi scorporati (25-50 punti base) e regole contabili; «più fiduciosi che mai». Nessun numero sul 2027.", "en": "A long explanation: early renewals in Q3, more on-prem deals, carved-out services (25-50bp) and accounting rules; \"more confident than ever\". No 2027 number."},
+      "directness": 3
+    },
+    {
+      "question": {"it": "Quando lo slancio dell'IA si vedrà nell'accelerazione dei ricavi totali?", "en": "When will AI momentum show up as overall top-line acceleration?"},
+      "answer_summary": {"it": "«L'azienda non è mai stata in forma migliore»; la vera accelerazione «nel 2027», senza cifre.", "en": "\"The business has never been in better shape\"; the true acceleration \"in 2027\", no figures."},
+      "directness": 2
+    },
+    {
+      "question": {"it": "Come pesa l'aiuto ai grandi clienti nei progetti di IA e per quanto durerà?", "en": "How big is the deployment help for large customers and how long will it last?"},
+      "answer_summary": {"it": "25 punti base nel T3, 50 nel T4, solo per alcuni grandi contratti e non di lungo periodo.", "en": "25bp in Q3, 50bp in Q4, only for select large deals and not long term."},
+      "directness": 5
+    },
+    {
+      "question": {"it": "Come cambia la spesa dei clienti che adottano l'IA: la cannibalizza o la aumenta?", "en": "How does spend change at AI-adopting customers: cannibalizing or accretive?"},
+      "answer_summary": {"it": "Il CEO parla di «rinascimento» e casi 10 volte migliori; il COO cita uso 3-4 volte più alto e rinnovi con più token. Nessun dato sulla spesa totale.", "en": "The CEO talks of a \"renaissance\" and 10x business cases; the COO cites 3-4x usage and renewals with more tokens. No data on total spend."},
+      "directness": 2
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {"it": "Posizionamento", "en": "Positioning"},
+      "from": {"it": "piattaforma di workflow con agenti di IA", "en": "a workflow platform with AI agents"},
+      "to": {"it": "«Super Intelligence Control Tower» e «livello di esecuzione dell'intera economia dell'IA»", "en": "\"Super Intelligence Control Tower\" and \"the execution layer for the entire AI economy\""},
+      "note": {"it": "Linguaggio sempre più grandioso.", "en": "Increasingly grandiose language."}
+    },
+    {
+      "topic": {"it": "Modello di ricavo", "en": "Revenue model"},
+      "from": {"it": "abbonamenti per utente", "en": "per-seat subscriptions"},
+      "to": {"it": "modello «ibrido» che si sposta verso il consumo, con ricavo per utente fino a 5 volte", "en": "a \"hybrid\" model shifting to consumption, with revenue per user up to 5x"},
+      "note": {"it": "Il consumo è presentato come crescita futura, non ancora nei numeri.", "en": "Consumption framed as future growth, not yet in the numbers."}
+    },
+    {
+      "topic": {"it": "Portafoglio a 12 mesi", "en": "cRPO"},
+      "from": {"it": "metrica principale di crescita", "en": "the main growth metric"},
+      "to": {"it": "«metrica contabile con molte sfumature» che «non cattura tutto lo slancio»", "en": "\"a very nuanced accounting metric\" that \"doesn't capture all the momentum\""},
+      "note": {"it": "Ridimensionata proprio quando rallenta.", "en": "Downplayed just as it slows."}
+    },
+    {
+      "topic": {"it": "Sicurezza informatica", "en": "Cybersecurity"},
+      "from": {"it": "un'area di prodotto", "en": "a product area"},
+      "to": {"it": "business che potrebbe diventare «più grande di tutta ServiceNow oggi», con Armis e Veza", "en": "a business that could become \"bigger than all of ServiceNow is today\", with Armis and Veza"},
+      "note": {"it": "Ambizione enorme senza numeri a sostegno.", "en": "A huge ambition with no supporting numbers."}
+    }
+  ],
+  "file": "NOW_2026Q3.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}

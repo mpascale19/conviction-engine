@@ -1,0 +1,103 @@
+{
+  "ticker": "MU",
+  "quarter": "T3 '26 (anno fiscale)",
+  "call_date": "2026-09-30",
+  "tone": 84,
+  "tone_why": {
+    "it": "Una call trionfale. Ricavi record di 41,5 miliardi $ (+74% sul trimestre, +346% sull'anno), margine lordo record dell'84,9%, utile per azione 25,11 $ (+106% sul trimestre), flusso di cassa libero record di 18,3 miliardi, cassa netta 24,4 miliardi. Per il T4 guida 50 miliardi di ricavi e 31 $ per azione. La novità strutturale sono 16 accordi pluriennali con i clienti («take-or-pay»), con prezzi minimi che garantiscono margini sopra i picchi di ogni ciclo precedente, circa 100 miliardi di ricavi minimi e 22 miliardi di depositi e garanzie. Il management prevede carenza di memoria oltre il 2027. Le poche cautele: rallentamento degli aumenti di prezzo nel T4, spese in forte aumento nel 2027 e nessun dettaglio sui prezzi minimi.",
+    "en": "A triumphant call. Record revenue of $41.5bn (+74% sequentially, +346% year on year), record gross margin of 84.9%, EPS $25.11 (+106% sequentially), record free cash flow of $18.3bn, net cash $24.4bn. Q4 guidance is $50bn of revenue and $31 per share. The structural novelty is 16 multi-year take-or-pay customer agreements, with floor prices that guarantee margins above every prior cycle peak, about $100bn of minimum revenue and $22bn of deposits and commitments. Management sees memory shortages lasting beyond 2027. The few caveats: slower price increases in Q4, sharply higher spending in 2027 and no detail on floor prices."
+  },
+  "guidance": [
+    {
+      "metric": {"it": "Ricavi T4 fiscale", "en": "Fiscal Q4 revenue"},
+      "value": {"it": "50 miliardi $ ± 1 miliardo (record)", "en": "$50bn ± $1bn (record)"},
+      "direction": "prima"
+    },
+    {
+      "metric": {"it": "Margine e utile T4 fiscale", "en": "Fiscal Q4 margin and EPS"},
+      "value": {"it": "margine lordo circa 86%, spese operative circa 1,65 miliardi $, utile per azione 31 $ ± 1", "en": "gross margin about 86%, opex about $1.65bn, EPS $31 ± $1"},
+      "direction": "prima"
+    },
+    {
+      "metric": {"it": "Investimenti", "en": "Capex"},
+      "value": {"it": "circa 10 miliardi $ nel T4, circa 27 miliardi nell'anno fiscale 2026; più alti ogni trimestre nel 2027", "en": "about $10bn in Q4, about $27bn in fiscal 2026; higher every quarter in fiscal 2027"},
+      "direction": "alzata"
+    },
+    {
+      "metric": {"it": "Spese operative anno fiscale 2027", "en": "Fiscal 2027 opex"},
+      "value": {"it": "+1 miliardo $, concentrato nel secondo semestre", "en": "+$1bn, weighted to the second half"},
+      "direction": "prima"
+    },
+    {
+      "metric": {"it": "Accordi strategici con i clienti", "en": "Strategic customer agreements"},
+      "value": {"it": "16 firmati (20% della DRAM, un terzo della NAND); circa 100 miliardi $ di ricavi minimi; a regime metà o più dei ricavi sotto accordo e circa 40% con prezzi fissi o con tetto", "en": "16 signed (20% of DRAM, a third of NAND); about $100bn of minimum revenue; eventually half or more of revenue under agreement and about 40% with fixed or capped prices"},
+      "direction": "prima"
+    },
+    {
+      "metric": {"it": "Domanda e offerta di memoria", "en": "Memory supply-demand"},
+      "value": {"it": "mercato teso oltre il 2027; bit DRAM del settore +20-25% nel 2026 (lievemente più alti), NAND circa +20%", "en": "tight beyond 2027; industry DRAM bits +low-to-mid 20s% in 2026 (slightly higher), NAND about +20%"},
+      "direction": "alzata"
+    },
+    {
+      "metric": {"it": "Restituzione di capitale", "en": "Capital return"},
+      "value": {"it": "aumento dal 9 dicembre 2026; nel tempo 100% della cassa in eccesso ai soci", "en": "increase from 9 December 2026; over time 100% of excess cash to shareholders"},
+      "direction": "alzata"
+    }
+  ],
+  "qa": [
+    {
+      "question": {"it": "Quanti ricavi all'anno sono garantiti al prezzo minimo?", "en": "How much revenue per year is guaranteed at the floor price?"},
+      "answer_summary": {"it": "100 miliardi al prezzo minimo sugli accordi firmati, circa il 25% dei ricavi; i ricavi saranno «molto più alti». Nessuna cifra annua.", "en": "$100bn at floor on signed agreements, about 25% of revenue; revenue will be \"much higher\". No annual figure."},
+      "directness": 3
+    },
+    {
+      "question": {"it": "A cosa servono i depositi in contanti se non sono ricavi?", "en": "What are the cash deposits for if they aren't revenue?"},
+      "answer_summary": {"it": "Impegno reciproco legato al take-or-pay: circa 18 miliardi in contanti, 10 nel T4, restituiti nella seconda metà dei contratti.", "en": "A mutual commitment tied to take-or-pay: about $18bn in cash, $10bn in Q4, returned in the back half of the contracts."},
+      "directness": 4
+    },
+    {
+      "question": {"it": "Userete i depositi per investimenti e riacquisti?", "en": "Will you use the deposits for capex and buybacks?"},
+      "answer_summary": {"it": "Sono liberi da vincoli, ma nel breve non cambiano la cassa minima che vogliono tenere.", "en": "They are unrestricted, but near term they don't change the cash they want to hold."},
+      "directness": 4
+    },
+    {
+      "question": {"it": "Margini normalizzati per il 2027-2028 intorno al 75%?", "en": "Normalized 2027-2028 margins around mid-70s?"},
+      "answer_summary": {"it": "Nessuna guidance oltre il T4; ulteriori aumenti di prezzo rendono meno sul margine; nuova capacità da metà 2027.", "en": "No guidance beyond Q4; further price gains add less to margin; new capacity from mid-2027."},
+      "directness": 2
+    },
+    {
+      "question": {"it": "Quali sono i prezzi minimi per gigabyte negli accordi?", "en": "What are the per-gigabyte floor prices in the agreements?"},
+      "answer_summary": {"it": "«Non entriamo nei prezzi specifici»: solo che i margini al minimo sono sopra i picchi passati.", "en": "\"We are not going to get into specific pricing\": only that floor margins exceed past peaks."},
+      "directness": 1
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {"it": "Modello di business", "en": "Business model"},
+      "from": {"it": "memoria come prodotto ciclico venduto a prezzo di mercato", "en": "memory as a cyclical product sold at market price"},
+      "to": {"it": "memoria come «bene strategico» con accordi take-or-pay pluriennali e prezzi minimi", "en": "memory as a \"strategic asset\" with multi-year take-or-pay deals and floor prices"},
+      "note": {"it": "Tentativo esplicito di ridurre la ciclicità del settore.", "en": "An explicit attempt to reduce the sector's cyclicality."}
+    },
+    {
+      "topic": {"it": "Offerta", "en": "Supply"},
+      "from": {"it": "mercato teso nel 2026-2027", "en": "tight market in 2026-2027"},
+      "to": {"it": "teso «oltre il 2027», e «nessuna visibilità» su quando l'offerta raggiungerà la domanda", "en": "tight \"beyond 2027\", with \"no line of sight\" on when supply catches up"},
+      "note": {"it": "Orizzonte della carenza allungato.", "en": "Shortage horizon extended."}
+    },
+    {
+      "topic": {"it": "Prezzi", "en": "Pricing"},
+      "from": {"it": "aumenti di prezzo molto forti", "en": "very strong price increases"},
+      "to": {"it": "«moderazione significativa» del ritmo degli aumenti nel T4", "en": "a \"meaningful moderation\" in the rate of price increases in Q4"},
+      "note": {"it": "Primo segnale di rallentamento della spinta sui prezzi.", "en": "The first sign of slowing price momentum."}
+    },
+    {
+      "topic": {"it": "Mercati finali", "en": "End markets"},
+      "from": {"it": "data center e IA", "en": "data center and AI"},
+      "to": {"it": "anche IA sui dispositivi, auto autonome e robot umanoidi come domanda per decenni", "en": "also on-device AI, autonomous cars and humanoid robots as multi-decade demand"},
+      "note": {"it": "Racconto di lungo periodo per giustificare gli investimenti.", "en": "A long-term story to justify the investment."}
+    }
+  ],
+  "file": "MU_2026Q3.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}

@@ -1,0 +1,93 @@
+{
+  "ticker": "SHAK",
+  "quarter": "T3 '26",
+  "call_date": "2026-11-05",
+  "tone": 66,
+  "tone_why": {
+    "it": "Una call positiva e sicura, in un contesto difficile per la ristorazione. Ricavi +15,2% a 423 milioni $, vendite a parità di ristoranti +2,5% con traffico +0,8% (quinto trimestre di fila positivo, ventitreesimo di vendite in crescita), EBITDA rettificato +16%, utile netto +32%, margine dei ristoranti stabile al 22,5%, apertura record di 21 nuovi locali. Il CEO sottolinea di aver superato un confronto difficile con meno marketing. Ma l'EBITDA annuale è indicato verso il basso della forchetta, le vendite medie settimanali per locale scendono, il costo del lavoro sale, i clienti a basso reddito sono in difficoltà e sul trimestre in corso non vengono dati dati.",
+    "en": "A positive, confident call in a tough restaurant backdrop. Revenue +15.2% to $423m, same-Shack sales +2.5% with traffic +0.8% (fifth straight positive quarter, 23rd of comp growth), adjusted EBITDA +16%, net income +32%, restaurant margin steady at 22.5%, a record 21 openings. The CEO stresses lapping a tough comparison with less marketing. But full-year EBITDA is pointed to the low end of the range, average weekly sales per Shack fall, labour costs rise, lower-income guests are under pressure and no quarter-to-date data is given."
+  },
+  "guidance": [
+    {
+      "metric": {"it": "EBITDA rettificato 2026", "en": "2026 adjusted EBITDA"},
+      "value": {"it": "verso il basso della forchetta 225-235 milioni $", "en": "toward the low end of $225-235m"},
+      "direction": "ridotta"
+    },
+    {
+      "metric": {"it": "Vendite e margini 2026", "en": "2026 comps and margins"},
+      "value": {"it": "vendite a parità di locali in crescita a una cifra bassa; margine dei ristoranti 22-23%", "en": "low single-digit same-Shack sales growth; restaurant margin 22-23%"},
+      "direction": "confermata"
+    },
+    {
+      "metric": {"it": "Aperture 2026", "en": "2026 openings"},
+      "value": {"it": "60-65 locali di proprietà; licenze nella parte alta di 40-45, con ingresso in Brasile, Panama e Vietnam", "en": "60-65 company Shacks; licensed at the high end of 40-45, entering Brazil, Panama and Vietnam"},
+      "direction": "alzata"
+    },
+    {
+      "metric": {"it": "Spese generali 2026", "en": "2026 G&A"},
+      "value": {"it": "verso il basso del 12-13% dei ricavi; T4 più alto per il marketing", "en": "toward the low end of 12-13% of revenue; Q4 higher on marketing"},
+      "direction": "confermata"
+    },
+    {
+      "metric": {"it": "Prezzi", "en": "Pricing"},
+      "value": {"it": "+1% a ottobre; circa 2% di aumento lordo a fine anno", "en": "+1% in October; about 2% gross at year end"},
+      "direction": "prima"
+    }
+  ],
+  "qa": [
+    {
+      "question": {"it": "Come vanno i nuovi locali e quanto cannibalizzano quelli esistenti?", "en": "How are new Shacks performing and how much do they cannibalize?"},
+      "answer_summary": {"it": "Aprono a 3-3,5 milioni con margini nella fascia alta dei 10%; obiettivo 30% di rendimento al terzo anno; cannibalizzazione soprattutto nelle consegne.", "en": "They open at $3-3.5m with high-teens margins; 30% cash-on-cash target in year three; cannibalization mostly in delivery."},
+      "directness": 5
+    },
+    {
+      "question": {"it": "Cosa guiderà le vendite nel 2027 senza un nuovo salto nel marketing?", "en": "What will drive 2027 sales without another marketing step-up?"},
+      "answer_summary": {"it": "Marketing che cresce con i ricavi, più efficienza, nuovi prodotti; risposta lunga e motivazionale, senza numeri.", "en": "Marketing growing with revenue, more efficiency, new products; a long motivational answer, no numbers."},
+      "directness": 3
+    },
+    {
+      "question": {"it": "I margini dei locali esistenti cresceranno dopo il 2026?", "en": "Will comp-base margins grow after 2026?"},
+      "answer_summary": {"it": "Non taglieranno il personale; obiettivo di lungo periodo in revisione, «più dettagli nel 2027».", "en": "They won't cut labour; long-term target under review, \"more to come in 2027\"."},
+      "directness": 2
+    },
+    {
+      "question": {"it": "Cosa vedete nel trimestre in corso?", "en": "What are you seeing quarter to date?"},
+      "answer_summary": {"it": "«Non commentiamo l'andamento del trimestre», solo la guidance annuale.", "en": "\"We're not going to comment on quarter-to-date trends\", only the annual guide."},
+      "directness": 1
+    },
+    {
+      "question": {"it": "Perché alzare i prezzi a ottobre con il consumatore in difficoltà?", "en": "Why raise prices in October with a pressured consumer?"},
+      "answer_summary": {"it": "Per coprire investimenti in personale, costi delle consegne e manutenzione; il prezzo netto è solo 1,7%.", "en": "To cover investment in staff, delivery costs and maintenance; net price is only 1.7%."},
+      "directness": 4
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {"it": "Canali digitali", "en": "Digital channels"},
+      "from": {"it": "digitale incluse le consegne", "en": "digital including delivery"},
+      "to": {"it": "«canali propri» (chioschi, app, web), circa 60% delle vendite; consegne separate", "en": "\"own channels\" (kiosk, app, web), about 60% of sales; delivery separate"},
+      "note": {"it": "Nuova definizione della metrica.", "en": "A new metric definition."}
+    },
+    {
+      "topic": {"it": "Personale", "en": "Labour"},
+      "from": {"it": "efficienza sul lavoro come leva dei margini", "en": "labour efficiency as a margin lever"},
+      "to": {"it": "«non continueremo a fare leva» sul lavoro: investimento nelle persone", "en": "\"we're not going to continue to try to leverage the labor line\": investing in people"},
+      "note": {"it": "Fine di una fonte di miglioramento dei margini.", "en": "The end of a source of margin improvement."}
+    },
+    {
+      "topic": {"it": "Consumatore", "en": "Consumer"},
+      "from": {"it": "esposizione limitata al reddito basso", "en": "limited low-income exposure"},
+      "to": {"it": "debolezza dei clienti a basso reddito nelle città, compensata da quelli ricchi", "en": "low-income weakness in urban markets, offset by higher-income guests"},
+      "note": {"it": "Prima ammissione esplicita della pressione.", "en": "The first explicit admission of pressure."}
+    },
+    {
+      "topic": {"it": "Programma fedeltà", "en": "Loyalty program"},
+      "from": {"it": "lancio previsto a fine 2026", "en": "launch planned for end-2026"},
+      "to": {"it": "versione beta «forse» nel T4 o T1, e nessun impatto finanziario atteso", "en": "a beta \"may still happen\" in Q4 or Q1, with no expected financial impact"},
+      "note": {"it": "Tempi più vaghi e aspettative ridimensionate.", "en": "Vaguer timing and lowered expectations."}
+    }
+  ],
+  "file": "SHAK_2026Q3.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}
