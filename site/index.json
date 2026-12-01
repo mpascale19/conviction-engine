@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-01T11:34:42+00:00",
- "changed_at": "2026-12-01T11:34:42+00:00",
+ "generated_at": "2026-12-01T13:52:48+00:00",
+ "changed_at": "2026-12-01T13:52:48+00:00",
  "groups": [
   {
    "nome": {
@@ -358,33 +358,33 @@
   "hi": 2.0,
   "top": 10,
   "equal": {
-   "rho": 0.951,
+   "rho": 0.952,
    "shift": 1.4,
    "top": 7
   },
   "drop": [
    {
     "id": "guid",
-    "n": 61,
-    "rho": 0.75,
+    "n": 68,
+    "rho": 0.718,
     "shift": 3.9
-   },
-   {
-    "id": "market",
-    "n": 400,
-    "rho": 0.793,
-    "shift": 2.7
    },
    {
     "id": "insider",
     "n": 400,
-    "rho": 0.801,
+    "rho": 0.805,
     "shift": 3.5
+   },
+   {
+    "id": "market",
+    "n": 400,
+    "rho": 0.808,
+    "shift": 2.6
    },
    {
     "id": "sector",
     "n": 400,
-    "rho": 0.968,
+    "rho": 0.969,
     "shift": 1.0
    },
    {
@@ -402,8 +402,8 @@
   ],
   "rho": {
    "med": 0.976,
-   "p5": 0.926,
-   "min": 0.875
+   "p5": 0.927,
+   "min": 0.876
   },
   "top_overlap": {
    "med": 8,
@@ -17576,7 +17576,7 @@
   "with_quotes": 16783,
   "from": "2016-11-29",
   "pending": 0,
-  "updated": "2026-12-01T09:21:49+00:00",
+  "updated": "2026-12-01T11:57:57+00:00",
   "now": {
    "up": 56,
    "down": 68,
@@ -18604,6 +18604,74 @@
    "next_report": null
   },
   {
+   "ticker": "MU",
+   "name": "MICRON TECHNOLOGY INC",
+   "group": {
+    "it": "Semiconduttori e apparecchiature",
+    "en": "Semiconductors and equipment"
+   },
+   "score": 60,
+   "verdict": {
+    "it": "Leggermente rialzista",
+    "en": "Mildly bullish"
+   },
+   "confidence": "Alta",
+   "covered_pct": 100,
+   "driver": {
+    "name": {
+     "it": "Guidance e tono",
+     "en": "Guidance and tone"
+    },
+    "up": true
+   },
+   "last": {
+    "d": "2026-11-30",
+    "c": 690.46,
+    "v": 41414300
+   },
+   "tx": 2032,
+   "buyers": 0,
+   "sellers": 0,
+   "net_musd": 0.0,
+   "cluster": false,
+   "errors": 0,
+   "next_report": "2026-12-17"
+  },
+  {
+   "ticker": "NOW",
+   "name": "ServiceNow, Inc.",
+   "group": {
+    "it": "Software",
+    "en": "Software"
+   },
+   "score": 60,
+   "verdict": {
+    "it": "Leggermente rialzista",
+    "en": "Mildly bullish"
+   },
+   "confidence": "Alta",
+   "covered_pct": 100,
+   "driver": {
+    "name": {
+     "it": "Guidance e tono",
+     "en": "Guidance and tone"
+    },
+    "up": true
+   },
+   "last": {
+    "d": "2026-11-30",
+    "c": 90.68,
+    "v": 20575400
+   },
+   "tx": 4757,
+   "buyers": 0,
+   "sellers": 0,
+   "net_musd": 0.0,
+   "cluster": false,
+   "errors": 0,
+   "next_report": null
+  },
+  {
    "ticker": "TEAM",
    "name": "Atlassian Corp",
    "group": {
@@ -19284,6 +19352,40 @@
    "next_report": "2027-02-10"
   },
   {
+   "ticker": "ARMK",
+   "name": "Aramark",
+   "group": {
+    "it": "Medie capitalizzazioni USA",
+    "en": "US mid caps"
+   },
+   "score": 58,
+   "verdict": {
+    "it": "Leggermente rialzista",
+    "en": "Mildly bullish"
+   },
+   "confidence": "Alta",
+   "covered_pct": 100,
+   "driver": {
+    "name": {
+     "it": "Guidance e tono",
+     "en": "Guidance and tone"
+    },
+    "up": true
+   },
+   "last": {
+    "d": "2026-11-30",
+    "c": 58.09,
+    "v": 3469100
+   },
+   "tx": 1323,
+   "buyers": 0,
+   "sellers": 1,
+   "net_musd": -0.547,
+   "cluster": false,
+   "errors": 0,
+   "next_report": null
+  },
+  {
    "ticker": "FWRD",
    "name": "FORWARD AIR CORP",
    "group": {
@@ -19590,6 +19692,74 @@
    "next_report": "2027-02-11"
   },
   {
+   "ticker": "DNOW",
+   "name": "DNOW Inc.",
+   "group": {
+    "it": "Piccole capitalizzazioni USA",
+    "en": "US small caps"
+   },
+   "score": 56,
+   "verdict": {
+    "it": "Leggermente rialzista",
+    "en": "Mildly bullish"
+   },
+   "confidence": "Alta",
+   "covered_pct": 100,
+   "driver": {
+    "name": {
+     "it": "Guidance e tono",
+     "en": "Guidance and tone"
+    },
+    "up": true
+   },
+   "last": {
+    "d": "2026-11-30",
+    "c": 13.54,
+    "v": 2463500
+   },
+   "tx": 275,
+   "buyers": 0,
+   "sellers": 0,
+   "net_musd": 0.0,
+   "cluster": false,
+   "errors": 0,
+   "next_report": null
+  },
+  {
+   "ticker": "MYRG",
+   "name": "MYR GROUP INC.",
+   "group": {
+    "it": "Piccole capitalizzazioni USA",
+    "en": "US small caps"
+   },
+   "score": 56,
+   "verdict": {
+    "it": "Leggermente rialzista",
+    "en": "Mildly bullish"
+   },
+   "confidence": "Alta",
+   "covered_pct": 100,
+   "driver": {
+    "name": {
+     "it": "Guidance e tono",
+     "en": "Guidance and tone"
+    },
+    "up": true
+   },
+   "last": {
+    "d": "2026-11-30",
+    "c": 279.53,
+    "v": 277100
+   },
+   "tx": 667,
+   "buyers": 0,
+   "sellers": 0,
+   "net_musd": 0.0,
+   "cluster": false,
+   "errors": 0,
+   "next_report": null
+  },
+  {
    "ticker": "RXO",
    "name": "RXO, Inc.",
    "group": {
@@ -19724,6 +19894,40 @@
    "cluster": false,
    "errors": 0,
    "next_report": "2027-01-15"
+  },
+  {
+   "ticker": "FNB",
+   "name": "FNB CORP/PA/",
+   "group": {
+    "it": "Banche regionali",
+    "en": "Regional banks"
+   },
+   "score": 55,
+   "verdict": {
+    "it": "Leggermente rialzista",
+    "en": "Mildly bullish"
+   },
+   "confidence": "Media",
+   "covered_pct": 100,
+   "driver": {
+    "name": {
+     "it": "Guidance e tono",
+     "en": "Guidance and tone"
+    },
+    "up": true
+   },
+   "last": {
+    "d": "2026-11-30",
+    "c": 17.17,
+    "v": 6142700
+   },
+   "tx": 581,
+   "buyers": 0,
+   "sellers": 0,
+   "net_musd": 0.0,
+   "cluster": false,
+   "errors": 0,
+   "next_report": "2027-01-19"
   },
   {
    "ticker": "LNTH",
@@ -19896,32 +20100,32 @@
    "next_report": null
   },
   {
-   "ticker": "NOW",
-   "name": "ServiceNow, Inc.",
+   "ticker": "SHAK",
+   "name": "Shake Shack Inc.",
    "group": {
-    "it": "Software",
-    "en": "Software"
+    "it": "Piccole capitalizzazioni USA",
+    "en": "US small caps"
    },
-   "score": 54,
+   "score": 55,
    "verdict": {
-    "it": "Nessuna convinzione chiara",
-    "en": "No clear conviction"
+    "it": "Leggermente rialzista",
+    "en": "Mildly bullish"
    },
    "confidence": "Media",
-   "covered_pct": 80,
+   "covered_pct": 100,
    "driver": {
     "name": {
-     "it": "Mercato",
-     "en": "Market"
+     "it": "Guidance e tono",
+     "en": "Guidance and tone"
     },
     "up": true
    },
    "last": {
     "d": "2026-11-30",
-    "c": 90.68,
-    "v": 20575400
+    "c": 80.44,
+    "v": 1576000
    },
-   "tx": 4757,
+   "tx": 1122,
    "buyers": 0,
    "sellers": 0,
    "net_musd": 0.0,
@@ -20372,40 +20576,6 @@
    "next_report": null
   },
   {
-   "ticker": "MU",
-   "name": "MICRON TECHNOLOGY INC",
-   "group": {
-    "it": "Semiconduttori e apparecchiature",
-    "en": "Semiconductors and equipment"
-   },
-   "score": 53,
-   "verdict": {
-    "it": "Nessuna convinzione chiara",
-    "en": "No clear conviction"
-   },
-   "confidence": "Media",
-   "covered_pct": 80,
-   "driver": {
-    "name": {
-     "it": "Mercato",
-     "en": "Market"
-    },
-    "up": true
-   },
-   "last": {
-    "d": "2026-11-30",
-    "c": 690.46,
-    "v": 41414300
-   },
-   "tx": 2032,
-   "buyers": 0,
-   "sellers": 0,
-   "net_musd": 0.0,
-   "cluster": false,
-   "errors": 0,
-   "next_report": "2026-12-17"
-  },
-  {
    "ticker": "INTU",
    "name": "INTUIT INC.",
    "group": {
@@ -20576,74 +20746,6 @@
    "next_report": "2027-01-14"
   },
   {
-   "ticker": "MYRG",
-   "name": "MYR GROUP INC.",
-   "group": {
-    "it": "Piccole capitalizzazioni USA",
-    "en": "US small caps"
-   },
-   "score": 53,
-   "verdict": {
-    "it": "Nessuna convinzione chiara",
-    "en": "No clear conviction"
-   },
-   "confidence": "Media",
-   "covered_pct": 80,
-   "driver": {
-    "name": {
-     "it": "Contesto di prezzo",
-     "en": "Price context"
-    },
-    "up": true
-   },
-   "last": {
-    "d": "2026-11-30",
-    "c": 279.53,
-    "v": 277100
-   },
-   "tx": 667,
-   "buyers": 0,
-   "sellers": 0,
-   "net_musd": 0.0,
-   "cluster": false,
-   "errors": 0,
-   "next_report": null
-  },
-  {
-   "ticker": "SHAK",
-   "name": "Shake Shack Inc.",
-   "group": {
-    "it": "Piccole capitalizzazioni USA",
-    "en": "US small caps"
-   },
-   "score": 53,
-   "verdict": {
-    "it": "Nessuna convinzione chiara",
-    "en": "No clear conviction"
-   },
-   "confidence": "Media",
-   "covered_pct": 80,
-   "driver": {
-    "name": {
-     "it": "Mercato",
-     "en": "Market"
-    },
-    "up": true
-   },
-   "last": {
-    "d": "2026-11-30",
-    "c": 80.44,
-    "v": 1576000
-   },
-   "tx": 1122,
-   "buyers": 0,
-   "sellers": 0,
-   "net_musd": 0.0,
-   "cluster": false,
-   "errors": 0,
-   "next_report": null
-  },
-  {
    "ticker": "VECO",
    "name": "VEECO INSTRUMENTS INC",
    "group": {
@@ -20744,40 +20846,6 @@
    "cluster": false,
    "errors": 0,
    "next_report": "2027-01-20"
-  },
-  {
-   "ticker": "FNB",
-   "name": "FNB CORP/PA/",
-   "group": {
-    "it": "Banche regionali",
-    "en": "Regional banks"
-   },
-   "score": 52,
-   "verdict": {
-    "it": "Nessuna convinzione chiara",
-    "en": "No clear conviction"
-   },
-   "confidence": "Media",
-   "covered_pct": 80,
-   "driver": {
-    "name": {
-     "it": "Settore",
-     "en": "Sector"
-    },
-    "up": true
-   },
-   "last": {
-    "d": "2026-11-30",
-    "c": 17.17,
-    "v": 6142700
-   },
-   "tx": 581,
-   "buyers": 0,
-   "sellers": 0,
-   "net_musd": 0.0,
-   "cluster": false,
-   "errors": 0,
-   "next_report": "2027-01-19"
   },
   {
    "ticker": "ISRG",
@@ -20984,40 +21052,6 @@
    "next_report": null
   },
   {
-   "ticker": "ARMK",
-   "name": "Aramark",
-   "group": {
-    "it": "Medie capitalizzazioni USA",
-    "en": "US mid caps"
-   },
-   "score": 52,
-   "verdict": {
-    "it": "Nessuna convinzione chiara",
-    "en": "No clear conviction"
-   },
-   "confidence": "Media",
-   "covered_pct": 80,
-   "driver": {
-    "name": {
-     "it": "Mercato",
-     "en": "Market"
-    },
-    "up": true
-   },
-   "last": {
-    "d": "2026-11-30",
-    "c": 58.09,
-    "v": 3469100
-   },
-   "tx": 1323,
-   "buyers": 0,
-   "sellers": 1,
-   "net_musd": -0.547,
-   "cluster": false,
-   "errors": 0,
-   "next_report": null
-  },
-  {
    "ticker": "LAD",
    "name": "LITHIA MOTORS INC",
    "group": {
@@ -21217,40 +21251,6 @@
    "buyers": 0,
    "sellers": 1,
    "net_musd": -0.711,
-   "cluster": false,
-   "errors": 0,
-   "next_report": null
-  },
-  {
-   "ticker": "DNOW",
-   "name": "DNOW Inc.",
-   "group": {
-    "it": "Piccole capitalizzazioni USA",
-    "en": "US small caps"
-   },
-   "score": 52,
-   "verdict": {
-    "it": "Nessuna convinzione chiara",
-    "en": "No clear conviction"
-   },
-   "confidence": "Media",
-   "covered_pct": 80,
-   "driver": {
-    "name": {
-     "it": "Mercato",
-     "en": "Market"
-    },
-    "up": true
-   },
-   "last": {
-    "d": "2026-11-30",
-    "c": 13.54,
-    "v": 2463500
-   },
-   "tx": 275,
-   "buyers": 0,
-   "sellers": 0,
-   "net_musd": 0.0,
    "cluster": false,
    "errors": 0,
    "next_report": null
