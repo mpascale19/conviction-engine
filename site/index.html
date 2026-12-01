@@ -21,6 +21,11 @@ try { var ceT = localStorage.getItem('ce-theme'); if (ceT === 'dark' || ceT === 
     /* la testata: blu notte, come la copertina di un rapporto di ricerca */
     --navy:#0f2b4c;--navy2:#1b3d63;--navyline:#2c4d73;--navyink:#f2f6fb;--navyink2:#a9bdd3;--gold:#e3a83c;
     --primary:#1d5fa6;--primaryink:#fff;--thead:#f3f6fa;
+    /* le operazioni degli insider sul grafico del prezzo */
+    --buy:#14915f;--sell:#c8402f;--plan:#9aa3af;
+    /* la mappa di calore: le fasce del verdetto, piene */
+    --h3:#174f94;--h3i:#fff;--h2:#2f74c9;--h2i:#fff;--h1:#a9cbf2;--h1i:#0f2b4c;--h0:#e2e6eb;--h0i:#3d4654;
+    --r1:#f3bdb5;--r1i:#5c1810;--r2:#d14d3e;--r2i:#fff;--r3:#9b2a1f;--r3i:#fff;
     /* le fasce del verdetto, come pastiglie: fondo chiaro, testo scuro della stessa tinta */
     --vb3bg:#d6e6fb;--vb3:#0f4689;--vb2bg:#e0ecfb;--vb2:#1c5cab;--vb1bg:#eaf2fc;--vb1:#2a6bb8;
     --vmbg:#eef0f3;--vm:#4d5664;
@@ -35,6 +40,9 @@ try { var ceT = localStorage.getItem('ce-theme'); if (ceT === 'dark' || ceT === 
     --good:#56c08a;--goodbg:#10291d;--warnbg:#332512;--warnink:#edc073;--infobg:#121f2e;
     --navy:#0f1d31;--navy2:#182a43;--navyline:#243957;--navyink:#edf2f8;--navyink2:#93a8c1;--gold:#e9b65a;
     --primary:#3b82d6;--primaryink:#fff;--thead:#1b2028;
+    --buy:#3cc78a;--sell:#ef7a6c;--plan:#6b7584;
+    --h3:#5fa3ea;--h3i:#08121f;--h2:#2f6fbf;--h2i:#fff;--h1:#1d3a5c;--h1i:#d5e6fa;--h0:#252b34;--h0i:#b3bcc8;
+    --r1:#4d2522;--r1i:#f6c9c3;--r2:#b44738;--r2i:#fff;--r3:#ec7d6e;--r3i:#1a0705;
     --vb3bg:#16335a;--vb3:#b5d3f7;--vb2bg:#152c4b;--vb2:#9ec5f4;--vb1bg:#14253b;--vb1:#8bb7ec;
     --vmbg:#232932;--vm:#b3bcc8;
     --vr1bg:#3a1c19;--vr1:#f1a79f;--vr2bg:#45201c;--vr2:#f4b2aa;--vr3bg:#52221d;--vr3:#f8c2bb}}
@@ -48,6 +56,9 @@ try { var ceT = localStorage.getItem('ce-theme'); if (ceT === 'dark' || ceT === 
     --good:#56c08a;--goodbg:#10291d;--warnbg:#332512;--warnink:#edc073;--infobg:#121f2e;
     --navy:#0f1d31;--navy2:#182a43;--navyline:#243957;--navyink:#edf2f8;--navyink2:#93a8c1;--gold:#e9b65a;
     --primary:#3b82d6;--primaryink:#fff;--thead:#1b2028;
+    --buy:#3cc78a;--sell:#ef7a6c;--plan:#6b7584;
+    --h3:#5fa3ea;--h3i:#08121f;--h2:#2f6fbf;--h2i:#fff;--h1:#1d3a5c;--h1i:#d5e6fa;--h0:#252b34;--h0i:#b3bcc8;
+    --r1:#4d2522;--r1i:#f6c9c3;--r2:#b44738;--r2i:#fff;--r3:#ec7d6e;--r3i:#1a0705;
     --vb3bg:#16335a;--vb3:#b5d3f7;--vb2bg:#152c4b;--vb2:#9ec5f4;--vb1bg:#14253b;--vb1:#8bb7ec;
     --vmbg:#232932;--vm:#b3bcc8;
     --vr1bg:#3a1c19;--vr1:#f1a79f;--vr2bg:#45201c;--vr2:#f4b2aa;--vr3bg:#52221d;--vr3:#f8c2bb}
@@ -401,6 +412,72 @@ try { var ceT = localStorage.getItem('ce-theme'); if (ceT === 'dark' || ceT === 
   body{padding-bottom:0}
   @media (max-width:720px){.sitefoot .fin{grid-template-columns:minmax(0,1fr)}.live{display:none}}
   tbody tr:hover td{background:var(--infobg)}
+  /* il prezzo con le operazioni degli insider */
+  .pxw{position:relative;margin-top:6px}
+  .pxw svg{display:block;width:100%;height:auto;touch-action:pan-y}
+  .pxgrid{stroke:var(--line);stroke-width:1}
+  @media (max-width:520px){.pxlab{font-size:17px}}
+  .pxlab{font:500 10.5px "Public Sans",system-ui,sans-serif;fill:var(--ink3);font-variant-numeric:tabular-nums}
+  .pxtip{position:absolute;z-index:3;pointer-events:none;background:var(--card);border:1px solid var(--line);
+         border-radius:8px;box-shadow:var(--lift);padding:8px 10px;font-size:12px;line-height:1.45;
+         min-width:150px;max-width:min(280px,80%)}
+  .pxtip .h{font-weight:650;margin-bottom:2px}
+  .pxtip .r{margin-top:5px;padding-top:5px;border-top:1px solid var(--line)}
+  .pxtip .k{font-weight:650}
+  .pxtip .w{color:var(--ink2)}
+  .pxleg{display:flex;flex-wrap:wrap;gap:4px 16px;margin-top:8px;font-size:12px;color:var(--ink2)}
+  .pxleg span{display:inline-flex;align-items:center;gap:6px}
+  .pxleg svg{flex:none}
+  /* la mappa di calore */
+  .hm{display:grid;grid-template-columns:repeat(auto-fill,minmax(272px,1fr));gap:18px 22px;margin-top:16px}
+  .hm .wide{grid-column:1/-1}
+  .hmg h3{display:flex;justify-content:space-between;align-items:baseline;gap:8px;margin:0 0 6px;
+          font-size:12.5px;font-weight:650;color:var(--ink)}
+  .hmg h3 span{font-weight:500;color:var(--ink3);font-size:11.5px;white-space:nowrap}
+  .hmt{display:grid;grid-template-columns:repeat(auto-fill,minmax(50px,1fr));gap:3px}
+  .hmt a{position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;
+         height:34px;border-radius:4px;text-decoration:none;font-size:10.5px;font-weight:650;line-height:1.15;
+         background:var(--h0);color:var(--h0i);letter-spacing:.01em}
+  .hmt a small{font-size:9.5px;font-weight:500;opacity:.85}
+  .hmt a:hover,.hmt a:focus-visible{outline:2px solid var(--ink);outline-offset:1px;z-index:1}
+  .hmt a.cl::after{content:"";position:absolute;top:3px;right:3px;width:5px;height:5px;border-radius:50%;
+                   background:var(--gold);box-shadow:0 0 0 1.5px var(--card)}
+  .hmt .b3{background:var(--h3);color:var(--h3i)} .hmt .b2{background:var(--h2);color:var(--h2i)}
+  .hmt .b1{background:var(--h1);color:var(--h1i)}
+  .hmt .r1{background:var(--r1);color:var(--r1i)} .hmt .r2{background:var(--r2);color:var(--r2i)}
+  .hmt .r3{background:var(--r3);color:var(--r3i)}
+  .hmleg{display:flex;flex-wrap:wrap;align-items:center;gap:6px 14px;margin-top:12px;font-size:12px;color:var(--ink2)}
+  .hmscale{display:inline-flex;gap:2px}
+  .hmscale i{display:block;width:30px;height:12px;border-radius:2px}
+  .hmscale + span{white-space:nowrap}
+  /* la stampa: una scheda pulita, in chiaro */
+  .ponly{display:none}
+  .co-tools{display:flex;flex-wrap:wrap;gap:8px;justify-content:space-between}
+  @media print{
+    @page{size:A4;margin:11mm 12mm}
+    *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+    body{background:#fff;font-size:11px}
+    .mast,.sitefoot,.tabs,.co-tools,.warn-card,.pxtip{display:none!important}
+    .wrap{max-width:none;padding:0;margin:0}
+    #app{gap:8px}
+    .card{box-shadow:none;border:1px solid #d5dbe3;padding:12px 14px;break-inside:avoid}
+    .ponly{display:block}
+    .phead{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;border-bottom:2px solid #0f2b4c;
+           padding-bottom:6px;margin-bottom:2px;font-size:10px;color:#4d5664}
+    .phead b{font-family:Spectral,Georgia,serif;font-size:15px;color:#0f2b4c;white-space:nowrap}
+    .phead span{text-align:right}
+    .wrap{zoom:.9}
+    .co-main .spark{height:120px}
+    .pxleg span:last-child{display:none}
+    .card .sub{font-size:10px}
+    .card.sub{font-size:9.5px;line-height:1.45}
+    h1{font-size:19px}
+    .co-grid{grid-template-columns:minmax(0,1fr) 230px;gap:14px;margin-top:6px}
+    .co-score{order:0}
+    .subs li{padding:6px 0;grid-template-columns:140px 46px minmax(0,1fr)}
+    .subs p{font-size:10px;grid-column:auto}
+    .pnote{font-size:9.5px;color:#4d5664;margin:2px 0 0}
+  }
 </style>
 <header class="mast"><div class="mast-in">
   <a class="brand" href="#home">
@@ -600,16 +677,183 @@ function spark(series){
     '<path d="' + d + '" fill="none" stroke="var(--blue)" stroke-width="2" vector-effect="non-scaling-stroke" stroke-linejoin="round"/></svg>';
 }
 
-/* Il prezzo nella testata della scheda: quanto ha fatto nel periodo, poi la linea. */
-function priceBlock(series){
+/* I segni del grafico. La pipeline li manda già raggruppati (d.marks, dal 1/12/2026);
+   per le schede di prima si ricavano dalle operazioni recenti. */
+function marksOf(d){
+  if (d.marks) return d.marks;
+  var by = {}, K = { BUY: 'B', SELL_D: 'S', SELL_P: 'P' };
+  (d.tx || []).forEach(function(t){
+    var k = K[t.kind]; if (!k) return;
+    var id = t.date.slice(0, 10) + k;
+    var m = by[id] || (by[id] = { d: t.date.slice(0, 10), k: k, v: 0, w: [], s: false });
+    m.v += t.value || 0; if (m.w.indexOf(t.who) < 0) m.w.push(t.who); m.s = m.s || !!t.is_senior;
+  });
+  return Object.keys(by).sort().map(function(id){
+    var m = by[id]; m.n = m.w.length; m.w = m.k === 'P' ? [] : m.w.slice(0, 3); return m; });
+}
+function mny(v){
+  if (typeof v !== 'number' || !isFinite(v)) return '—';
+  var a = Math.abs(v);
+  return a >= 1e9 ? '$' + nu((v / 1e9).toFixed(2)) + T(' mld', ' bn')
+       : a >= 1e6 ? '$' + nu((v / 1e6).toFixed(1)) + ' M'
+       : a >= 1e3 ? '$' + nu((v / 1e3).toFixed(0)) + T(' mila', 'k') : '$' + Math.round(v);
+}
+var PXC = null;   // il grafico disegnato: serve al passaggio del mouse
+
+/* Il prezzo con sopra le operazioni degli insider: triangoli verdi sotto la linea per gli
+   acquisti, rossi sopra per le vendite discrezionali, tacche grigie in basso per le
+   programmate. La grandezza cresce con il valore, su scala logaritmica. */
+function priceChart(d){
+  var series = (d.price || {}).series;
   if (!series || series.length < 2) return '';
-  var a = series[0], b = series[series.length - 1], ch = a[1] ? (b[1] / a[1] - 1) * 100 : null;
-  var yrs = Math.round((new Date(b[0]) - new Date(a[0])) / 3.15576e10);
+  var W = 640, H = 220, L = 4, R = 50, TOP = 26, BOT = 30, n = series.length;
+  var cs = series.map(function(p){ return p[1]; });
+  var lo = Math.min.apply(null, cs), hi = Math.max.apply(null, cs), pad = (hi - lo) * 0.08 || 1;
+  lo -= pad; hi += pad;
+  var X = function(i){ return L + i / (n - 1) * (W - L - R); };
+  var Y = function(c){ return TOP + (hi - c) / (hi - lo) * (H - TOP - BOT); };
+  var dates = series.map(function(p){ return p[0]; });
+  var at = function(day){                    // la prima seduta dal giorno dell'operazione
+    var a = 0, b = n; while (a < b) { var m = (a + b) >> 1; if (dates[m] < day) a = m + 1; else b = m; } return a;
+  };
+  var g = '';
+  for (var k = 0; k <= 3; k++) {
+    var v = lo + pad + (hi - lo - 2 * pad) * k / 3, y = Y(v).toFixed(1);
+    g += '<line class="pxgrid" x1="' + L + '" x2="' + (W - R) + '" y1="' + y + '" y2="' + y + '"/>' +
+         '<text class="pxlab" x="' + (W - R + 6) + '" y="' + (+y + 3.5) + '">$' + nu(v >= 100 ? v.toFixed(0) : v.toFixed(2)) + '</text>';
+  }
+  var pts = series.map(function(p, i){ return X(i).toFixed(1) + ',' + Y(p[1]).toFixed(1); });
+  var base = (H - BOT).toFixed(1);
+  g += '<path d="M' + pts.join('L') + 'L' + X(n - 1).toFixed(1) + ',' + base + 'L' + X(0).toFixed(1) + ',' + base +
+       'Z" fill="var(--primary)" opacity=".07"/>' +
+       '<path d="M' + pts.join('L') + '" fill="none" stroke="var(--blue)" stroke-width="1.6" stroke-linejoin="round"/>' +
+       '<line class="pxgrid" x1="' + L + '" x2="' + (W - R) + '" y1="' + base + '" y2="' + base + '"/>';
+  var byIdx = {}, cnt = { B: 0, S: 0, P: 0 }, marks = marksOf(d), tri = '', rug = '';
+  marks.forEach(function(m){
+    if (m.d < dates[0] || m.d > dates[n - 1]) return;
+    var i = at(m.d); if (i >= n) return;
+    (byIdx[i] = byIdx[i] || []).push(m); cnt[m.k]++;
+    var x = X(i), y = Y(cs[i]);
+    if (m.k === 'P') { rug += '<line x1="' + x.toFixed(1) + '" x2="' + x.toFixed(1) + '" y1="' + (H - BOT + 6) +
+                              '" y2="' + (H - BOT + 13) + '" stroke="var(--plan)" stroke-width="1.5"/>'; return; }
+    var r = Math.max(4, Math.min(9, 4 + 1.25 * Math.log10(Math.max(1, m.v) / 1e4)));
+    var up = m.k === 'B', yy = up ? y + r + 4 : y - r - 4;
+    var p = up ? [[x, yy - r], [x + r * .95, yy + r * .75], [x - r * .95, yy + r * .75]]
+               : [[x, yy + r], [x + r * .95, yy - r * .75], [x - r * .95, yy - r * .75]];
+    tri += '<path d="M' + p.map(function(q){ return q[0].toFixed(1) + ',' + q[1].toFixed(1); }).join('L') +
+           'Z" fill="var(--' + (up ? 'buy' : 'sell') + ')" stroke="var(--card)" stroke-width="1.5" stroke-linejoin="round"/>';
+  });
+  g += rug + tri +
+    '<text class="pxlab" x="' + L + '" y="' + (H - 4) + '">' + esc(day(dates[0])) + '</text>' +
+    '<text class="pxlab" x="' + (W - R) + '" y="' + (H - 4) + '" text-anchor="end">' + esc(day(dates[n - 1])) + '</text>' +
+    '<line id="pxx" x1="0" x2="0" y1="' + TOP + '" y2="' + base + '" stroke="var(--ink3)" stroke-dasharray="3 3" visibility="hidden"/>' +
+    '<circle id="pxo" r="3.5" fill="var(--blue)" stroke="var(--card)" stroke-width="1.5" visibility="hidden"/>';
+  PXC = { X: X, Y: Y, n: n, W: W, L: L, R: R, series: series, byIdx: byIdx };
+  var a = series[0][1], b = series[n - 1][1], ch = a ? (b / a - 1) * 100 : null;
+  var yrs = Math.round((new Date(dates[n - 1]) - new Date(dates[0])) / 3.15576e10);
   var span = yrs >= 1 ? T(yrs === 1 ? 'ultimo anno' : 'ultimi ' + yrs + ' anni', yrs === 1 ? 'last year' : 'last ' + yrs + ' years')
                       : T('ultimi mesi', 'recent months');
-  return '<div class="pxhead"><span>' + T('Prezzo, ', 'Price, ') + span + '</span><b>' + sg(ch, 1) + '%</b></div>' +
-    spark(series) + '<div class="pxax"><span>' + esc(day(a[0])) + '</span><span>' + esc(day(b[0])) + '</span></div>';
+  var leg = function(shape, label, c){
+    return '<span>' + shape + esc(label) + ' <b>' + c + '</b></span>'; };
+  var up = '<svg width="11" height="10" viewBox="0 0 11 10" aria-hidden="true"><path d="M5.5 1L10 9H1Z" fill="var(--buy)"/></svg>';
+  var dn = '<svg width="11" height="10" viewBox="0 0 11 10" aria-hidden="true"><path d="M5.5 9L10 1H1Z" fill="var(--sell)"/></svg>';
+  var tk = '<svg width="4" height="10" viewBox="0 0 4 10" aria-hidden="true"><path d="M2 1V9" stroke="var(--plan)" stroke-width="1.6"/></svg>';
+  return '<div class="pxhead"><span>' + T('Prezzo e operazioni degli insider, ', 'Price and insider trades, ') + span +
+      '</span><b>' + sg(ch, 1) + '%</b></div>' +
+    '<div class="pxw" id="pxw"><svg id="pxsvg" viewBox="0 0 ' + W + ' ' + H + '" role="img" aria-label="' + esc(T(
+      'Prezzo di chiusura con ' + cnt.B + ' giorni di acquisti, ' + cnt.S + ' di vendite discrezionali e ' + cnt.P +
+      ' di vendite programmate', 'Closing price with ' + cnt.B + ' days of purchases, ' + cnt.S +
+      ' of discretionary sales and ' + cnt.P + ' of planned sales')) + '">' + g + '</svg>' +
+      '<div class="pxtip" id="pxtip" hidden></div></div>' +
+    '<div class="pxleg">' + leg(up, T('Acquisti', 'Purchases'), cnt.B) +
+      leg(dn, T('Vendite discrezionali', 'Discretionary sales'), cnt.S) +
+      leg(tk, T('Vendite programmate', 'Planned sales'), cnt.P) +
+      '<span>' + T('Giorni con operazioni; più grande, più valore', 'Days with trades; bigger means more value') + '</span></div>';
 }
+
+function pxBind(){
+  var svg = document.getElementById('pxsvg'), tip = document.getElementById('pxtip'), w = document.getElementById('pxw');
+  if (!svg || !PXC) return;
+  var C = PXC, xl = document.getElementById('pxx'), dot = document.getElementById('pxo');
+  var kinds = { B: T('Acquisto', 'Purchase'), S: T('Vendita discrezionale', 'Discretionary sale'),
+                P: T('Vendita programmata', 'Planned sale') };
+  var idxs = Object.keys(C.byIdx).map(Number);
+  function hide(){ tip.hidden = true; xl.setAttribute('visibility', 'hidden'); dot.setAttribute('visibility', 'hidden'); }
+  function move(ev){
+    var rc = svg.getBoundingClientRect(), sc = rc.width / C.W, sx = (ev.clientX - rc.left) / sc;
+    var i = Math.round((sx - C.L) / (C.W - C.L - C.R) * (C.n - 1));
+    if (i < 0 || i >= C.n) return hide();
+    var best = null, bd = 9 / sc;                  // un segno vicino vince sulla seduta sotto il mouse
+    idxs.forEach(function(j){ var dd = Math.abs(C.X(j) - sx); if (dd <= bd) { bd = dd; best = j; } });
+    if (best != null) i = best;
+    var p = C.series[i], x = C.X(i), y = C.Y(p[1]);
+    xl.setAttribute('x1', x); xl.setAttribute('x2', x); xl.setAttribute('visibility', 'visible');
+    dot.setAttribute('cx', x); dot.setAttribute('cy', y); dot.setAttribute('visibility', 'visible');
+    var h = '<div class="h">' + esc(day(p[0])) + '</div><div>' + T('Chiusura ', 'Close ') + '$' + n2(p[1]) + '</div>';
+    (C.byIdx[i] || []).forEach(function(m){
+      h += '<div class="r"><span class="k" style="color:var(--' + (m.k === 'B' ? 'buy' : m.k === 'S' ? 'sell' : 'ink2') +
+        ')">' + esc(kinds[m.k]) + '</span> ' + esc(mny(m.v)) +
+        (m.d !== p[0] ? ' <span class="w">(' + esc(day(m.d)) + ')</span>' : '') +
+        '<div class="w">' + (m.w && m.w.length ? esc(m.w.join(', ')) + (m.n > m.w.length ? T(' e altri ', ' and ') +
+          (m.n - m.w.length) + (LANG === 'en' ? ' more' : '') : '')
+          : m.n + ' ' + (m.n === 1 ? T('persona', 'person') : T('persone', 'people'))) +
+        (m.s ? (m.n === 1 ? T(', dirigente apicale', ', top executive')
+                          : T('; c’è un dirigente apicale', '; a top executive among them')) : '') + '</div></div>';
+    });
+    tip.innerHTML = h; tip.hidden = false;
+    var px = x * sc, tw = tip.offsetWidth, ww = w.clientWidth;
+    tip.style.left = Math.max(0, Math.min(ww - tw, px + 14 > ww - tw ? px - tw - 14 : px + 14)) + 'px';
+    tip.style.top = Math.max(0, y * sc - 20) + 'px';
+  }
+  svg.addEventListener('pointermove', move);
+  svg.addEventListener('pointerdown', move);
+  svg.addEventListener('pointerleave', hide);
+}
+
+/* La mappa di calore: tutte le aziende, per universo, nel colore della fascia del verdetto. */
+function heatMap(){
+  var cs = IDX.companies || [], gs = IDX.groups || [];
+  if (cs.length < 10) return '';
+  var blocks = gs.map(function(g){
+    var k = key(g.nome || g.name || g);
+    var mine = cs.filter(function(c){ return key(c.group) === k; })
+                 .sort(function(a, b){ return (b.score == null ? -1 : b.score) - (a.score == null ? -1 : a.score); });
+    if (!mine.length) return '';
+    var sc = mine.map(function(c){ return c.score; }).filter(function(v){ return v != null; }).sort(function(a, b){ return a - b; });
+    var med = sc.length ? sc[Math.floor((sc.length - 1) / 2)] : null;
+    return '<div class="hmg' + (mine.length > 40 ? ' wide' : '') + '"><h3>' + esc(txt(g.nome || g.name || g)) +
+      '<span>' + T('mediana ', 'median ') + (med == null ? '—' : med) + '</span></h3><div class="hmt">' +
+      mine.map(function(c){
+        return '<a href="#' + esc(c.ticker) + '" class="' + (vband(c.score) || '') + (c.cluster ? ' cl' : '') +
+          '" title="' + esc(c.ticker + ' · ' + c.name + ' · ' + (c.score == null ? '—' : c.score) + ' · ' + txt(c.verdict)) +
+          '">' + esc(c.ticker) + '<small>' + (c.score == null ? '—' : c.score) + '</small></a>';
+      }).join('') + '</div></div>';
+  }).join('');
+  var sw = [['r3', '<20'], ['r2', '20–34'], ['r1', '35–45'], ['', '46–54'], ['b1', '55–64'], ['b2', '65–80'], ['b3', '>80']];
+  return '<div class="card"><h2>' + T('La mappa delle ' + cs.length + ' aziende', 'Map of the ' + cs.length + ' companies') +
+    '</h2><p class="sub">' + T(
+      'Ogni riquadro è un’azienda, nel colore del suo verdetto: blu le letture rialziste, rosso quelle ribassiste, ' +
+      'grigio nessuna convinzione chiara. Il punto dorato segna un cluster di acquisti. Tocca un riquadro per aprire la scheda.',
+      'Each tile is a company, in the colour of its verdict: blue for bullish readings, red for bearish ones, grey ' +
+      'for no clear conviction. The gold dot marks a buying cluster. Tap a tile to open the page.') + '</p>' +
+    '<div class="hmleg"><span class="hmscale">' + sw.map(function(x){
+      return '<i style="background:var(--' + (x[0] ? (x[0][0] === 'b' ? 'h' + x[0][1] : x[0]) : 'h0') + ')" title="' + x[1] + '"></i>';
+    }).join('') + '</span><span>' + T('da ribassista a rialzista: ', 'bearish to bullish: ') + '&lt;20 … &gt;80</span></div>' +
+    '<div class="hm">' + blocks + '</div></div>';
+}
+
+/* Stampa: sempre in chiaro, poi si torna al tema di prima. */
+var PRINT_THEME = null;
+window.addEventListener('beforeprint', function(){
+  PRINT_THEME = document.documentElement.getAttribute('data-theme');
+  document.documentElement.setAttribute('data-theme', 'light');
+});
+window.addEventListener('afterprint', function(){
+  if (PRINT_THEME == null) document.documentElement.removeAttribute('data-theme');
+  else document.documentElement.setAttribute('data-theme', PRINT_THEME);
+  paintTheme();
+});
+
 
 /* Il quadrante del punteggio: da 0 a 100 su mezzo cerchio. L'arco colorato parte da 50,
    come le barre del sito; le tacche sono le soglie dei verdetti; l'arco sottile di fuori
@@ -749,6 +993,7 @@ function renderHome(){
         T('Le regole messe alla prova', 'The rules put to the test') + '</a>' : '') + '</div>' +
     '</div>' +
 
+    heatMap() +
     '<div class="card"><h2>' + T('I punteggi più alti di oggi', 'Today’s highest scores') +
     '</h2><p class="sub">' +
     T('Un punteggio alto non è un consiglio: è un invito a guardare la scheda.',
@@ -3542,8 +3787,13 @@ function renderDetail(d){
 
   navBar('aziende');
   app.innerHTML = problems(d.errors) +
-    '<div class="card co-head" style="--tone:' + tone(s.value) + '"><button class="back" id="bk">← ' +
-      T('Tutte le aziende', 'All companies') + '</button>' +
+    '<div class="ponly phead"><b>Conviction Engine</b><span>' +
+      T('Scheda di ' + esc(co.ticker) + ', stampata il ', esc(co.ticker) + ' tear sheet, printed on ') +
+      esc(day(new Date().toISOString().slice(0, 10))) + '. ' +
+      T('Dati del ', 'Data as of ') + esc(when(d.generated_at)) + '. mpascale19.github.io/conviction-engine</span></div>' +
+    '<div class="card co-head" style="--tone:' + tone(s.value) + '"><div class="co-tools"><button class="back" id="bk">← ' +
+      T('Tutte le aziende', 'All companies') + '</button><button type="button" id="prt">' +
+      T('Stampa la scheda (PDF)', 'Print the page (PDF)') + '</button></div>' +
       '<div class="co-grid"><div class="co-main">' +
         '<h1>' + esc(co.name || co.ticker) + ' <span class="nm">' + esc(co.ticker) + '</span></h1>' +
         '<div class="facts">' + [
@@ -3558,7 +3808,7 @@ function renderDetail(d){
          .concat(d.activists && d.activists.first.length ? [['13D', esc(day(d.activists.first[0].date)) + ' · ' +
                   esc((d.activists.first[0].who || [])[0] || '—')]] : []).map(function(f){
           return '<span><em>' + f[0] + '</em>' + f[1] + '</span>';
-        }).join('') + '</div>' + priceBlock((d.price || {}).series) + '</div>' +
+        }).join('') + '</div>' + priceChart(d) + '</div>' +
       '<div class="co-score">' + gauge(s.value, s.stress) +
       '<div style="margin-top:4px">' + verdictPill(s.value, txt(s.verdict), true) + '</div>' +
       '<div class="facts">' +
@@ -3577,9 +3827,19 @@ function renderDetail(d){
     pane;
 
   document.getElementById('bk').addEventListener('click', function(){ location.hash = 'aziende'; });
+  pxBind();
+  document.getElementById('prt').addEventListener('click', function(){
+    if (TAB !== 'panoramica') { TAB = 'panoramica'; renderDetail(d); }
+    setTimeout(function(){ window.print(); }, 60);
+  });
   [].forEach.call(app.querySelectorAll('.tabs button'), function(b){
     b.addEventListener('click', function(){ TAB = b.dataset.tab; renderDetail(d); });
   });
+  app.insertAdjacentHTML('beforeend', '<p class="ponly pnote">' + T(
+    'Strumento didattico del corso AI for Finance, non una raccomandazione di investimento. Il punteggio è calcolato ' +
+    'da una formula scritta a mano; il modello linguistico estrae i fatti dai documenti, non decide.',
+    'A teaching tool for the AI for Finance course, not investment advice. The score comes from a hand-written ' +
+    'formula; the language model extracts facts from the documents, it does not decide.') + '</p>');
   var GOTO = { '1': 'insider', '3': 'mercato', '4': 'panoramica', '5': 'panoramica', '6': 'utili',
                'call': 'call' };
   [].forEach.call(app.querySelectorAll('sup.src'), function(e){

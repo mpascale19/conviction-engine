@@ -614,6 +614,41 @@ def card_view(d, months=CARD_TX_MONTHS, days=CARD_TX_DAYS, last_n=CARD_TX_LAST):
         # `two` è in ordine di data, quindi quelle recenti sono la coda
         out["tx"] = two[-max(len(keep), last_n, 1):]
         out["tx_n"] = len(two)
+        out["marks"] = tx_marks(two)
+    return out
+
+
+MARK_KIND = {"BUY": "B", "SELL_D": "S", "SELL_P": "P"}
+
+
+def tx_marks(tx):
+    """Le operazioni da segnare sul grafico del prezzo della scheda, una per giorno e tipo.
+
+    [{d, k, v, n, w, s}]: k è B (acquisto), S (vendita discrezionale) o P
+    (vendita programmata); v il valore in dollari; n quante persone; w fino a
+    tre nomi (non per le programmate, che sono tante e dicono poco); s se fra
+    loro c'è un dirigente apicale. Raggruppare per giorno tiene piccola la
+    scheda anche per le aziende con centinaia di vendite programmate.
+    """
+    by = {}
+    for t in tx:
+        k = MARK_KIND.get(t.get("kind"))
+        if not k:
+            continue
+        m = by.setdefault((t["date"][:10], k), {"d": t["date"][:10], "k": k, "v": 0.0, "_w": [], "s": False})
+        m["v"] += t.get("value") or 0.0
+        if t.get("who") and t["who"] not in m["_w"]:
+            m["_w"].append(t["who"])
+        m["s"] = m["s"] or bool(t.get("is_senior"))
+    out = []
+    for key in sorted(by):
+        m = by[key]
+        w = m.pop("_w")
+        m["v"] = round(m["v"])
+        m["n"] = len(w)
+        if m["k"] != "P":
+            m["w"] = w[:3]
+        out.append(m)
     return out
 
 

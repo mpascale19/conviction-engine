@@ -1004,6 +1004,21 @@ _cf = build.card_view({"price": {"last": {"d": _end.isoformat()}}, "tx": _few})
 check("con poche operazioni recenti porta le ultime 25", len(_cf["tx"]) == 25 and _cf["tx"][-1] == _few[-1],
       len(_cf["tx"]))
 
+# i segni sul grafico del prezzo: uno per giorno e tipo
+_mk = build.tx_marks([
+    {"date": "2026-03-02", "who": "A", "kind": "BUY", "value": 1000.0, "is_senior": True},
+    {"date": "2026-03-02", "who": "B", "kind": "BUY", "value": 500.0, "is_senior": False},
+    {"date": "2026-03-02", "who": "A", "kind": "BUY", "value": 100.0},
+    {"date": "2026-03-05", "who": "C", "kind": "SELL_D", "value": 2000.0},
+    {"date": "2026-03-05", "who": "D", "kind": "SELL_P", "value": 300.0},
+    {"date": "2026-03-06", "who": "E", "kind": "TAX", "value": 9.0}])
+check("i segni del grafico raggruppano per giorno e tipo",
+      [(m["d"], m["k"], m["v"], m["n"]) for m in _mk] ==
+      [("2026-03-02", "B", 1600, 2), ("2026-03-05", "P", 300, 1), ("2026-03-05", "S", 2000, 1)], _mk)
+check("con i nomi e il dirigente, ma senza nomi per le programmate",
+      _mk[0]["w"] == ["A", "B"] and _mk[0]["s"] is True and "w" not in _mk[1], _mk)
+check("le ritenute e gli esercizi non si segnano", all(m["k"] in "BSP" for m in _mk))
+
 # i prezzi: se Yahoo non risponde vale la copia dell'ultimo giro riuscito, ma solo se è fresca
 real_p, real_cache = sources.prices, build.CACHE
 try:
