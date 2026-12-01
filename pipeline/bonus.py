@@ -72,7 +72,8 @@ def episodes(rows, min_people=3):
     for r in rows:
         e = by.setdefault((r["t"], r["d"]), {"t": r["t"], "d": r["d"], "car": r["car"],
                                              "people": 0, "senior": False, "buys": 0,
-                                             "beat": r.get("beat"), "size": r.get("size")})
+                                             "beat": r.get("beat"), "size": r.get("size"),
+                                             "say": r.get("say")})
         e["people"] = max(e["people"], r.get("people") or 1)
         e["senior"] = e["senior"] or bool(r.get("senior"))
         e["buys"] += 1
@@ -102,6 +103,7 @@ def campaigns(rows, min_people=3, days=CAMPAIGN_DAYS):
         c["senior"] = any(e["senior"] for e in eps)
         c["beat"] = eps[0].get("beat")    # com'era andata l'ultima trimestrale prima del primo acquisto
         c["size"] = eps[0].get("size")    # grande, media o piccola capitalizzazione
+        c["say"] = eps[0].get("say")      # il tono dell'ultimo comunicato prima della prima vendita (eventstudy.py)
     return out
 
 

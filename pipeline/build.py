@@ -637,7 +637,7 @@ def same_but_for_the_clock(path, data):
 
 
 def write_all(results, cfg, outdir=OUTDIR, forward=None, si_status=None, av=None, mk=None, periods=None,
-              cm=None):
+              cm=None, ev_sell=False):
     ddir = os.path.join(outdir, "data")
     os.makedirs(ddir, exist_ok=True)
 
@@ -678,11 +678,13 @@ def write_all(results, cfg, outdir=OUTDIR, forward=None, si_status=None, av=None
         ev = None
 
     # La stessa curva dopo una vendita discrezionale, con le programmate come confronto.
-    try:
-        ev_sell = eventstudy.run_sell(results, cfg)
-    except Exception as e:
-        print(f"! curva dopo una vendita: {e}")
-        ev_sell = None
+    # (main la calcola già nella seconda passata: ev_sell=False vuol dire "non passata")
+    if ev_sell is False:
+        try:
+            ev_sell = eventstudy.run_sell(results, cfg)
+        except Exception as e:
+            print(f"! curva dopo una vendita: {e}")
+            ev_sell = None
 
     # Il termometro degli insider sul mercato: pipeline/thermometer.py. Con i
     # data set della SEC (pipeline/mercato.py) anche su tutto il mercato, dal 2006.
@@ -986,13 +988,23 @@ def main():
                                          cfg["rules"]["cluster_min_people"]))
     pts = bonus.points(est)
     print(f"\nBonus insider stimati dai dati: {pts} (a mano erano {bonus.HAND})")
+    # La curva dopo una vendita si calcola qui, una volta sola: dice se la
+    # vendita di un dirigente dopo un comunicato ottimista toglie punti
+    # (eventstudy.sell_rule). write_all la riusa per la pagina Backtest.
+    try:
+        ev_sell = eventstudy.run_sell(every, cfg)
+    except Exception as e:
+        print(f"! curva dopo una vendita: {e}")
+        ev_sell = None
+    rule = (ev_sell or {}).get("rule")
+    print(f"Regola delle vendite dei dirigenti: {rule}")
     for d in every:
         ins = d["_subs"].get("insider") or {}
         if ins.get("v") is None or "_ins" not in d:
             continue
         v, why, cov = score.insider_score(d["tx"], d["_ins"]["cluster"], d["tracks"], cfg,
                                           date.fromisoformat(d["_ins"]["today"]), bonus=pts,
-                                          beat=d["_ins"].get("beat"))
+                                          beat=d["_ins"].get("beat"), sell_rule=rule, rel=d.get("_rel"))
         d["_subs"]["insider"] = {"v": v, "why": why, "coverage": cov}
     for built in groups_built:
         universe = [d["insider_90d"] for d in built]
@@ -1019,7 +1031,7 @@ def main():
         print(f"! registro delle previsioni: {e}")
 
     index = write_all(results, cfg, a.out, forward=fwd, si_status=si_status, av=av, mk=mk, periods=periods,
-                      cm=CM_DIR)
+                      cm=CM_DIR, ev_sell=ev_sell)
     total = sum(len(g["tickers"]) for g in groups)
     print(f"\n{len(results)} aziende su {total}")
     for r in index["companies"][:12]:

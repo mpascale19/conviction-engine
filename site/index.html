@@ -1207,16 +1207,17 @@ function bonusCard(bt){
       'se i dati li giustificano. L’unica scelta fatta a mano è la prudenza: quanto ci si aspetta ' +
       'che valga, al massimo plausibile, un effetto vero (' + e.tau + ' punti). L’ultima colonna ' +
       'mostra che cosa darebbero 3 e 10. La penalità per la vendita di un dirigente apicale (−10) ' +
-      'resta scritta a mano, perché il backtest guarda solo gli acquisti: la curva «Dopo una vendita», ' +
-      'più sopra, mostra se i dati la giustificano.',
+      'ora la decidono i dati: vale solo se la vendita arriva entro 30 giorni da un comunicato ottimista ' +
+      'e la curva «Dopo una vendita», più sopra, mostra che in quel caso il titolo poi scende.',
       'An estimated bonus close to zero does not say the rule is wrong: it says that ' + e.camp +
       ' campaigns are not enough to know. I tested it on made-up data where the true effects are 10, 4 ' +
       'and 6 points: with 5,000 campaigns the estimator recovers them, with 26 it shrinks them to +2, ' +
       '−1 and +1. As the register accumulates campaigns, the bonuses can grow on their own if the ' +
       'data justifies it. The only hand-made choice is the prudence: how large a true effect can ' +
       'plausibly be at most (' + e.tau + ' points). The last column shows what 3 and 10 would give. The ' +
-      'penalty for a top executive selling (−10) stays hand-written, because the backtest only ' +
-      'looks at purchases: the «After a sale» curve further up shows whether the data justify it.') + '</p></div>';
+      'penalty for a top executive selling (−10) is now decided by the data: it applies only when the ' +
+      'sale comes within 30 days of an upbeat release and the «After a sale» curve further up shows ' +
+      'that in that case the stock then falls.') + '</p></div>';
 }
 
 /* Gli utili contro le attese arrivano a rate, dodici aziende al giorno: finché
@@ -1378,6 +1379,9 @@ function evSets(ev){
     if (ok('cluster') && ok('solo')) v.push({ id: 'cluster', label: T('Cluster o no', 'Cluster or not'), series: ['cluster', 'solo'] });
     var vz = ['large', 'mid', 'small'].filter(ok);
     if (vz.length > 1) v.push({ id: 'size', label: T('Per dimensione', 'By size'), series: vz });
+    if (ok('say_up') && ok('say_usual'))
+      v.push({ id: 'say', label: T('Dopo un comunicato', 'After a release'),
+               series: ['say_up', 'say_usual'].concat(ok('say_up_plan') ? ['say_up_plan'] : []) });
     return v;
   }
   var s = [{ id: 'all', label: T('Tutte le campagne', 'All campaigns'), series: ['all'] }];
@@ -1396,7 +1400,11 @@ function evName(id){
                cluster: T('Cluster (3 o più venditori)', 'Cluster (3 or more sellers)'),
                solo: T('Senza cluster', 'No cluster'),
                senior: T('Vende un dirigente apicale', 'A top executive sells'),
-               other: T('Vendono altri', 'Others sell') })[id];
+               other: T('Vendono altri', 'Others sell'),
+               say_up: T('Entro 30 giorni da un comunicato ottimista', 'Within 30 days of an upbeat release'),
+               say_usual: T('Entro 30 giorni da un comunicato nei toni soliti', 'Within 30 days of a usual-tone release'),
+               say_up_plan: T('Programmate, dopo un comunicato ottimista', 'Planned, after an upbeat release'),
+               say_up_senior: T('Un dirigente, dopo un comunicato ottimista', 'An executive, after an upbeat release') })[id];
     if (v) return v;
   }
   return ({ all: T('Tutte le campagne', 'All campaigns'),
@@ -1450,6 +1458,28 @@ function evReading(ev){
   return T(it, en);
 }
 
+/* Vendite: la regola dei −10 punti per un dirigente che vende, decisa dai dati (eventstudy.sell_rule). */
+function evRule(ev){
+  var r = evSell() && ev.rule;
+  if (!r) return '';
+  var nums = (r.mean != null && r.t != null)
+    ? T(' Dopo un comunicato ottimista: ' + sg(r.mean, 1) + '% fino a +60 (t = ' + sg(r.t, 1) + ', ' + r.n + ' campagne)' +
+        (r.usual_mean != null ? '; dopo uno nei toni soliti: ' + sg(r.usual_mean, 1) + '%' : '') + '.',
+        ' After an upbeat release: ' + sg(r.mean, 1) + '% up to +60 (t = ' + sg(r.t, 1) + ', ' + r.n + ' campaigns)' +
+        (r.usual_mean != null ? '; after a usual-tone one: ' + sg(r.usual_mean, 1) + '%' : '') + '.')
+    : T(' Le vendite dopo un comunicato ottimista sono ancora troppo poche per dirlo.',
+        ' There are still too few sales after an upbeat release to tell.');
+  return '<p class="evr">' + esc(r.apply
+    ? T('La vendita di un dirigente toglie 10 punti solo se arriva entro ' + r.say_days + ' giorni da un comunicato ' +
+        'ottimista: in quel caso il titolo poi scende più di quanto il caso spieghi.',
+        'An executive’s sale takes 10 points only when it comes within ' + r.say_days + ' days of an upbeat ' +
+        'release: in that case the stock then falls more than chance explains.')
+    : T('La vendita di un dirigente non toglie punti: nemmeno quando arriva entro ' + r.say_days + ' giorni da un ' +
+        'comunicato ottimista i dati mostrano un calo che il caso non spieghi.',
+        'An executive’s sale takes no points: even when it comes within ' + r.say_days + ' days of an upbeat ' +
+        'release the data show no fall beyond what chance explains.')) + esc(nums) + '</p>';
+}
+
 function evCard(){
   var ev = evData();
   if (!ev || !ev.groups || !ev.groups.all) return '';
@@ -1491,7 +1521,7 @@ function evCard(){
       'the stock did better or worse than its sector, adding up day after day from 20 trading days before ' +
       'to 120 after. The light band is the uncertainty: where it contains zero, chance is enough to ' +
       'explain the curve.')) + '</p>' +
-    '<p class="evr">' + esc(evReading(ev)) + '</p>' + pills + legend +
+    '<p class="evr">' + esc(evReading(ev)) + '</p>' + evRule(ev) + pills + legend +
     '<div class="evw" id="evw"><div class="evtip" id="evtip" hidden></div></div>' +
     evSegTable(ev, cur) +
     '<details class="evd"><summary>' + T('I numeri della curva', 'The numbers behind the curve') +

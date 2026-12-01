@@ -978,7 +978,26 @@ ritrova, con 26 li riduce a +2, −1 e +1, e senza effetti veri dà bonus fra �
 e +5 con media zero (i controlli sono in `tests/test_offline.py`). I bonus si
 ricalcolano a ogni giro: se le campagne crescono e i dati lo giustificano,
 cresceranno da soli. La penalità per la vendita di un dirigente apicale (−10)
-resta scritta a mano, perché il backtest guarda solo gli acquisti.
+era scritta a mano; dal 1° dicembre 2026 la decidono i dati (vedi sotto, «Vendere
+dopo aver parlato bene»).
+
+**Vendere dopo aver parlato bene (1° dicembre 2026).** La curva dopo una
+vendita discrezionale ha mostrato che la penalità andava nel verso sbagliato:
+dopo la vendita di un dirigente apicale il titolo ha fatto in media +1,3%
+rispetto al settore fino a +60 sedute (t 5,1), non peggio. L'idea del
+professore è che a contare sia un caso solo: chi vende poco dopo aver parlato
+molto bene dell'azienda. Lo studio di evento (`pipeline/eventstudy.py`) ora
+segna ogni vendita con il tono dell'ultimo comunicato dei 30 giorni prima (le
+frasi dei dirigenti, z rispetto alle trimestrali precedenti,
+`pipeline/comunicati.py`) e confronta quattro gruppi: le vendite discrezionali
+dopo un comunicato ottimista (z ≥ 1), quelle dopo un comunicato nei toni soliti
+(stesso momento del trimestre, quindi stessa finestra di trading e stessa
+deriva dopo i conti), le programmate dopo un comunicato ottimista e i soli
+dirigenti apicali. I −10 punti si tolgono solo se la vendita è di un dirigente
+apicale, arriva entro 30 giorni da un comunicato ottimista e nella prova le
+vendite di quel tipo sono seguite da un calo con t ≤ −2 su almeno 20 campagne
+(`eventstudy.sell_rule`). Altrimenti la vendita resta scritta fra le ragioni,
+con i numeri della prova, ma non toglie punti.
 
 **Che effetto ha oggi.** Quasi nessuno sulla classifica: correlazione di rango
 0,999 con quella di prima, verdetti tutti uguali, si muovono solo INTC (−4) e

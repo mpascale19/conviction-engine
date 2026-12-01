@@ -1701,6 +1701,63 @@ check("il blocco delle vendite si riconosce", _es["side"] == "sell")
 check("con meno di venti vendite discrezionali niente curva",
       EV.run_sell([c for c in _scos if c["company"]["ticker"].startswith("Q")] + _scos[:20:2], cfg) is None)
 
+# l'idea del professore: vendere entro 30 giorni da un comunicato ottimista
+print("\nVendere dopo aver parlato bene")
+from datetime import date as _dt, timedelta as _td
+def _before(day, n):
+    return (_dt.fromisoformat(day) - _td(days=n)).isoformat()
+_say = []
+for _c in _scos:
+    _t0 = _c["tx"][0]["date"]
+    _k = int(_c["company"]["ticker"][1:])
+    if _c["company"]["ticker"].startswith("V"):
+        # i primi 24 dopo un comunicato ottimista (z = 2), gli altri dopo uno nei toni soliti
+        _rel = [{"d": _before(_t0, 10), "qz": 2.0 if _k < 24 else 0.3, "rz": None}]
+    else:
+        _rel = [{"d": _before(_t0, 10), "qz": 2.0, "rz": None}]
+    _say.append(dict(_c, _rel=_rel))
+_es2 = EV.run_sell(_say, cfg)
+_g2 = _es2["groups"]
+check("la vendita sa il tono dell'ultimo comunicato", _g2["say_up"]["camp"] == 24 and _g2["say_usual"]["camp"] == 6,
+      {k: _g2[k]["camp"] for k in ("say_up", "say_usual", "say_up_plan", "say_up_senior")})
+check("le programmate dopo un comunicato ottimista sono il confronto", _g2["say_up_plan"]["camp"] == 30)
+check("e i dirigenti apicali si contano a parte", _g2["say_up_senior"]["camp"] == 12)
+check("un comunicato più vecchio di 30 giorni non conta",
+      EV.run_sell([dict(c, _rel=[{"d": _before(c["tx"][0]["date"], 45), "qz": 2.0}]) for c in _scos],
+                  cfg)["groups"]["say_up"]["camp"] == 0)
+_r2 = _es2["rule"]
+check("se dopo un comunicato ottimista il titolo scende, la penalità vale",
+      _r2["apply"] is True and _r2["n"] == 24 and _r2["mean"] < 0 and _r2["t"] <= EV.RULE_T, _r2)
+check("senza comunicati la regola non si accende", _es["rule"]["apply"] is False and _es["rule"]["n"] == 0, _es["rule"])
+check("e con un rialzo nemmeno",
+      EV.sell_rule({"groups": {"say_up": {"seg": {"to60": {"n": 40, "mean": 1.3, "t": 5.1}}}}})["apply"] is False)
+check("né con poche campagne",
+      EV.sell_rule({"groups": {"say_up": {"seg": {"to60": {"n": 10, "mean": -3.0, "t": -4.0}}}}})["apply"] is False)
+check("la campagna prende il tono del primo giorno di vendita",
+      BO.campaigns([{"car": 0, "t": "A", "d": "2025-01-10", "people": 1, "say": 2.0},
+                    {"car": 0, "t": "A", "d": "2025-02-10", "people": 1, "say": -1.0}])[0]["say"] == 2.0)
+
+# la voce insider: la vendita di un dirigente toglie punti solo in quel caso
+_sx = rules.enrich([{"date": "2026-04-10", "who": "Capo", "role": "Chief Executive Officer", "code": "S",
+                     "plan": False, "shares": 1, "price": 1.0, "value": 1.0, "ad": "D"}])
+_up = [{"d": "2026-03-25", "qz": 1.8}]
+_on = {"apply": True, "n": 30, "mean": -2.4, "t": -2.6}
+_off = {"apply": False, "n": 30, "mean": 1.3, "t": 5.1}
+_vb, _wb, _ = score.insider_score([], [], {}, cfg, date(2026, 4, 20))
+_va, _wa, _ = score.insider_score(_sx, [], {}, cfg, date(2026, 4, 20))
+check("senza la regola la vendita di un dirigente non toglie più 10 punti",
+      abs(_va - _vb) < 1 and any("Non toglie punti" in w["it"] for w in _wa), (_va, _vb, _wa))
+_vp, _wp, _ = score.insider_score(_sx, [], {}, cfg, date(2026, 4, 20), sell_rule=_on, rel=_up)
+check("dopo un comunicato ottimista, se i dati lo confermano, toglie 10 punti",
+      round(_va - _vp) == 10 and any("dice una cosa" in w["it"] and "−2,4%" not in w["it"] and "-2,4%" in w["it"]
+                                     for w in _wp), (_va, _vp, _wp))
+_vq, _wq, _ = score.insider_score(_sx, [], {}, cfg, date(2026, 4, 20), sell_rule=_off, rel=_up)
+check("se i dati non lo confermano non toglie niente, e lo dice con i numeri",
+      _vq == _va and any("+1,3%" in w["it"] and "molto ottimista" in w["it"] for w in _wq), _wq)
+_vo, _, _ = score.insider_score(_sx, [], {}, cfg, date(2026, 4, 20), sell_rule=_on,
+                                rel=[{"d": "2026-02-01", "qz": 1.8}])
+check("un comunicato di due mesi prima non basta", _vo == _va, (_vo, _va))
+
 # --------------------------------- abituali o opportunisti
 print("\nAbituali o opportunisti (Cohen, Malloy e Pomorski)")
 from pipeline import habits as HB

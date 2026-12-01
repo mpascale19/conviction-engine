@@ -36,11 +36,32 @@ vendite programmate da un piano 10b5-1 sono il confronto, perché la data la
 decide un piano firmato mesi prima e non dovrebbero dire niente. È anche la
 prova della penalità di −10 punti per un dirigente apicale che vende, che fino
 a qui era scritta a mano senza nessun dato dietro.
+
+**Vendere dopo aver parlato bene** (dal 1° dicembre 2026, l'idea del
+professore). Una vendita discrezionale fatta entro SAY_DAYS giorni da un
+comunicato in cui i dirigenti parlano molto meglio del solito (le loro frasi,
+z ≥ 1 rispetto alle trimestrali precedenti: pipeline/comunicati.py) potrebbe
+essere il caso in cui chi vende sa qualcosa: dice una cosa e ne fa un'altra.
+I gruppi `say_*` la isolano:
+
+- `say_up`: vendite discrezionali dopo un comunicato ottimista;
+- `say_usual`: vendite discrezionali con un comunicato nella stessa finestra ma
+  nei toni soliti, cioè lo stesso momento del trimestre (dopo i conti si può
+  vendere, prima no): è il confronto giusto, perché toglie l'effetto della
+  finestra di trading e quello della deriva dopo i conti;
+- `say_up_plan`: vendite programmate dopo un comunicato ottimista: se anche
+  loro scendono, il calo viene dal comunicato e non da chi vende;
+- `say_up_senior`: come `say_up`, ma vende un dirigente apicale.
+
+sell_rule() trasforma il risultato nella regola della voce insider: i −10
+punti valgono solo se le vendite dopo un comunicato ottimista sono seguite da
+un calo che il caso non spiega (t ≤ −2 sul tratto fino a +60, almeno
+MIN_EVENTS campagne). Altrimenti la vendita di un dirigente non toglie punti.
 """
-from bisect import bisect_left
+from bisect import bisect_left, bisect_right
 from datetime import date
 
-from . import alphavantage, bonus, rules
+from . import alphavantage, bonus, comunicati, rules
 
 PRE = 20                 # sedute prima del giorno zero
 POST = 120               # sedute dopo
@@ -48,6 +69,9 @@ BLOCK_DAYS = 87          # grappoli dell'errore standard: come la prova all'indi
 CAP = bonus.CAP          # ±50 punti per campagna
 MIN_EVENTS = 20          # sotto questo numero di campagne un punto della curva non si disegna
 PUBLIC_DAY = 2           # il Form 4 è pubblico al più tardi due giorni lavorativi dopo
+SAY_DAYS = 30            # una vendita "dopo un comunicato" se il comunicato è al più di 30 giorni prima
+SAY_UP = 1.0             # z delle frasi dei dirigenti da cui il comunicato è "ottimista" (comunicati.mood)
+RULE_T = -2.0            # la penalità vale se il tratto fino a +60 ha t sotto questa soglia
 
 # I gruppi che la pagina confronta: lo stesso significato del backtest.
 GROUPS = {
@@ -74,6 +98,11 @@ GROUPS_SELL = {
     "large": lambda c: not c["plan"] and (c.get("size") or "large") == "large",
     "mid": lambda c: not c["plan"] and c.get("size") == "mid",
     "small": lambda c: not c["plan"] and c.get("size") == "small",
+    # l'idea del professore: vendere dopo aver parlato bene
+    "say_up": lambda c: not c["plan"] and (c.get("say") is not None and c["say"] >= SAY_UP),
+    "say_usual": lambda c: not c["plan"] and (c.get("say") is not None and c["say"] < SAY_UP),
+    "say_up_plan": lambda c: c["plan"] and (c.get("say") is not None and c["say"] >= SAY_UP),
+    "say_up_senior": lambda c: not c["plan"] and c["senior"] and (c.get("say") is not None and c["say"] >= SAY_UP),
 }
 
 # I tratti della tabella: (id, da, a). "da" è la seduta il cui valore si toglie.
@@ -92,14 +121,26 @@ def campaigns(results, cfg, kind="BUY"):
     for d in results:
         tx = [t for t in (d.get("tx") or []) if t["kind"] == kind]
         earn = d.get("_earn_long") or []
+        rel = d.get("_rel") or []
+        rdays = [r["d"] for r in rel]
         for t in tx:
             day = date.fromisoformat(t["date"])
             near = {x["who"] for x in tx if abs((date.fromisoformat(x["date"]) - day).days) <= nd}
             ls = alphavantage.last_surprise(earn, t["date"]) if earn else None
             rows.append({"car": 0.0, "t": d["company"]["ticker"], "d": t["date"],
                          "people": len(near), "senior": rules.is_senior(t, titles),
-                         "beat": (ls["sp"] > 0) if ls else None, "size": d.get("size") or "large"})
+                         "beat": (ls["sp"] > 0) if ls else None, "size": d.get("size") or "large",
+                         "say": _say(rel, rdays, t["date"][:10])})
     return bonus.campaigns(rows, cfg["rules"]["cluster_min_people"])
+
+
+def _say(rel, rdays, day):
+    """Il tono dell'ultimo comunicato dei SAY_DAYS giorni prima di `day` (comunicati.as_of), senza
+    rileggere ogni volta tutti i comunicati dell'azienda: in 30 giorni ce ne stanno al più una ventina."""
+    if not rel:
+        return None
+    i = bisect_right(rdays, day)
+    return comunicati.as_of(rel[max(0, i - 40):i], day, "q", SAY_DAYS)
 
 
 def path(px, bench, day, pre=PRE, post=POST, dates=None, bmap=None):
@@ -215,7 +256,25 @@ def run_sell(results, cfg):
         return None
     out = _block_of(evs, GROUPS_SELL, count=lambda e: not e["plan"])
     out["side"] = "sell"
+    out["say_days"] = SAY_DAYS
+    out["rule"] = sell_rule(out)
     return out
+
+
+def sell_rule(ev):
+    """Il blocco delle vendite -> la regola della penalità per la vendita di un dirigente.
+
+    {"apply": True/False, "group", "mean", "t", "n", "usual_mean", "usual_t"}: la
+    penalità vale solo se le vendite discrezionali dopo un comunicato ottimista
+    sono seguite da un calo che il caso non spiega. Senza dati: apply False.
+    """
+    g = ((ev or {}).get("groups") or {})
+    seg = ((g.get("say_up") or {}).get("seg") or {}).get("to60") or {}
+    us = ((g.get("say_usual") or {}).get("seg") or {}).get("to60") or {}
+    n, m, t = seg.get("n") or 0, seg.get("mean"), seg.get("t")
+    ok = n >= MIN_EVENTS and m is not None and t is not None and m < 0 and t <= RULE_T
+    return {"apply": bool(ok), "group": "say_up", "n": n, "mean": m, "t": t,
+            "usual_mean": us.get("mean"), "usual_t": us.get("t"), "say_days": SAY_DAYS}
 
 
 def _block_of(evs, groups_def, count=lambda e: True):

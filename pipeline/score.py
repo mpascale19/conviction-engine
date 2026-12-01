@@ -25,6 +25,7 @@ def _clamp(v, lo=0, hi=100):
 
 
 HAND_BONUS = {"cluster": 18, "two": 8, "senior": 10, "beat": 0}   # i valori scritti a mano fino al 22/11/2026
+SELL_PENALTY = 10   # i punti che toglie la vendita di un dirigente, quando la regola delle vendite li toglie
 
 
 def _pts(p):
@@ -35,7 +36,7 @@ def _pct(x):
     return f"{x:+.1f}".replace(".", ",")
 
 
-def insider_score(rows, cluster, tracks, cfg, today=None, bonus=None, beat=None):
+def insider_score(rows, cluster, tracks, cfg, today=None, bonus=None, beat=None, sell_rule=None, rel=None):
     """Acquisti e vendite discrezionali degli ultimi 90 giorni.
 
     `bonus`: quanto valgono cluster, due compratori e dirigente apicale. Dalla
@@ -47,6 +48,15 @@ def insider_score(rows, cluster, tracks, cfg, today=None, bonus=None, beat=None)
     ultimi 90 giorni ({date, sp}, sp = sorpresa in percento), o None se non si
     sa. Se era sopra le attese vale il bonus `beat`, stimato dai dati come gli
     altri; a mano valeva zero.
+
+    `sell_rule` e `rel`: la vendita discrezionale di un dirigente apicale. Fino
+    al 1° dicembre 2026 toglieva sempre 10 punti, ma lo studio di evento ha
+    mostrato che dopo queste vendite il titolo fa in media meglio del settore,
+    non peggio. Ora i punti si tolgono solo nel caso dell'idea del professore:
+    la vendita arriva entro 30 giorni da un comunicato in cui i dirigenti
+    parlavano molto meglio del solito (`rel`, le righe di pipeline/comunicati.py)
+    e lo studio di evento (`sell_rule`, eventstudy.sell_rule) dice che in quel
+    caso il titolo poi scende davvero. Senza la regola non si toglie niente.
     """
     bonus = dict(HAND_BONUS, **(bonus or {}))
     estimated = bonus != HAND_BONUS
@@ -135,10 +145,38 @@ def insider_score(rows, cluster, tracks, cfg, today=None, bonus=None, beat=None)
                      f"precedenti.",
                      f"Routine sale: {en} also sold in the same month in each of the three previous years."))
 
-    if any(is_senior(t, titles) for t in sells):
-        v -= 10
-        why.append(L("Un dirigente apicale ha venduto in modo discrezionale.",
-                     "A top executive sold at their own discretion."))
+    senior_sells = [t for t in sells if is_senior(t, titles)]
+    if senior_sells:
+        from . import comunicati, eventstudy    # qui per non legare i moduli all'importazione
+        said = [t for t in senior_sells
+                if (comunicati.as_of(rel or [], t["date"][:10], "q", eventstudy.SAY_DAYS) or -99) >= eventstudy.SAY_UP]
+        r = sell_rule or {}
+        found = (L(f" Nella prova all'indietro, dopo un comunicato ottimista, le vendite discrezionali sono "
+                   f"seguite da {_pct(r['mean'])}% rispetto al settore fino a +60 sedute (t = {_pct(r['t'])}, "
+                   f"{r['n']} campagne).",
+                   f" In the backtest, after an upbeat release, discretionary sales are followed by "
+                   f"{r['mean']:+.1f}% against the sector up to day +60 (t = {r['t']:+.1f}, {r['n']} campaigns).")
+                 if r.get("mean") is not None and r.get("t") is not None and r.get("n") else L("", ""))
+        if said and r.get("apply"):
+            v -= SELL_PENALTY
+            why.append(L(f"Un dirigente apicale ha venduto in modo discrezionale entro {eventstudy.SAY_DAYS} giorni "
+                         f"da un comunicato in cui i dirigenti parlavano molto meglio del solito: dice una cosa e "
+                         f"ne fa un'altra. −{SELL_PENALTY} punti." + found["it"],
+                         f"A top executive sold at their own discretion within {eventstudy.SAY_DAYS} days of a "
+                         f"release in which executives sounded much more upbeat than usual: saying one thing and "
+                         f"doing another. −{SELL_PENALTY} points." + found["en"]))
+        elif said:
+            why.append(L(f"Un dirigente apicale ha venduto in modo discrezionale entro {eventstudy.SAY_DAYS} giorni "
+                         f"da un comunicato molto ottimista. Non toglie punti: la prova all'indietro non trova un "
+                         f"calo dopo vendite come questa." + found["it"],
+                         f"A top executive sold at their own discretion within {eventstudy.SAY_DAYS} days of a very "
+                         f"upbeat release. No points taken: the backtest finds no fall after sales like this."
+                         + found["en"]))
+        else:
+            why.append(L("Un dirigente apicale ha venduto in modo discrezionale. Non toglie punti: dopo queste "
+                         "vendite il titolo in media non fa peggio del settore (studio di evento, pagina Backtest).",
+                         "A top executive sold at their own discretion. No points taken: after such sales the "
+                         "stock does not, on average, lag its sector (event study, Backtest page)."))
 
     v += _clamp(net_musd / cap * 12, -12, 12)
     why.append(L(f"Flusso netto pesato sullo storico: {net_musd:+.2f} M$.",
