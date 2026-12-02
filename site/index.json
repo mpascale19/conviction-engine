@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-02T09:44:28+00:00",
- "changed_at": "2026-12-02T09:44:28+00:00",
+ "generated_at": "2026-12-02T11:34:53+00:00",
+ "changed_at": "2026-12-02T11:34:53+00:00",
  "groups": [
   {
    "nome": {
@@ -391,7 +391,7 @@
     "id": "events",
     "n": 400,
     "rho": 0.986,
-    "shift": 0.7
+    "shift": 0.8
    },
    {
     "id": "price",
@@ -403,7 +403,7 @@
   "rho": {
    "med": 0.976,
    "p5": 0.926,
-   "min": 0.898
+   "min": 0.897
   },
   "top_overlap": {
    "med": 8,
@@ -26705,40 +26705,6 @@
    "next_report": null
   },
   {
-   "ticker": "HAL",
-   "name": "HALLIBURTON CO",
-   "group": {
-    "it": "Energia",
-    "en": "Energy"
-   },
-   "score": 49,
-   "verdict": {
-    "it": "Nessuna convinzione chiara",
-    "en": "No clear conviction"
-   },
-   "confidence": "Media",
-   "covered_pct": 80,
-   "driver": {
-    "name": {
-     "it": "Settore",
-     "en": "Sector"
-    },
-    "up": false
-   },
-   "last": {
-    "d": "2026-12-01",
-    "c": 32.96,
-    "v": 9477700
-   },
-   "tx": 909,
-   "buyers": 0,
-   "sellers": 0,
-   "net_musd": 0.0,
-   "cluster": false,
-   "errors": 0,
-   "next_report": "2027-01-20"
-  },
-  {
    "ticker": "MCD",
    "name": "MCDONALDS CORP",
    "group": {
@@ -27689,6 +27655,40 @@
    "cluster": false,
    "errors": 0,
    "next_report": null
+  },
+  {
+   "ticker": "HAL",
+   "name": "HALLIBURTON CO",
+   "group": {
+    "it": "Energia",
+    "en": "Energy"
+   },
+   "score": 48,
+   "verdict": {
+    "it": "Nessuna convinzione chiara",
+    "en": "No clear conviction"
+   },
+   "confidence": "Media",
+   "covered_pct": 80,
+   "driver": {
+    "name": {
+     "it": "Fatti rilevanti (8-K)",
+     "en": "Material events (8-K)"
+    },
+    "up": false
+   },
+   "last": {
+    "d": "2026-12-01",
+    "c": 32.96,
+    "v": 9477700
+   },
+   "tx": 909,
+   "buyers": 0,
+   "sellers": 0,
+   "net_musd": 0.0,
+   "cluster": false,
+   "errors": 0,
+   "next_report": "2027-01-20"
   },
   {
    "ticker": "DHI",
