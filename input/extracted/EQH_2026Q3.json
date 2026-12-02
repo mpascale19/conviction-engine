@@ -1,0 +1,98 @@
+{
+  "ticker": "EQH",
+  "quarter": "T3 '26",
+  "call_date": "2026-11-02",
+  "tone": 70,
+  "tone_why": {
+    "it": "Una call positiva, l'ultima prima della fusione con Corebridge. Utile operativo per azione 2,13 $, 1,98 $ escluse le voci straordinarie (+19%); dall'inizio dell'anno +22%, sopra l'obiettivo di oltre il 15%. Flussi netti positivi in tutti i business: 1,1 miliardi nella previdenza con vendite record di rendite protette, record di 2,7 miliardi nella gestione patrimoniale, 6,6 miliardi in AllianceBernstein. Restituiti 320 milioni ai soci e già individuati 100 milioni di risparmi annui dalla fusione. Le ombre: rendimenti degli investimenti alternativi sotto le attese per l'immobiliare, previsti bassi nel T4; margini da spread in lieve calo; più riscatti con i tassi alti; un beneficio contabile una tantum di 37 milioni che aiuta il trimestre.",
+    "en": "A positive call, the last before the Corebridge merger. Operating EPS $2.13, $1.98 excluding notable items (+19%); year to date +22%, ahead of the 15%-plus target. Positive net flows in every business: $1.1bn in retirement with record protected-annuity sales, a record $2.7bn in wealth management, $6.6bn at AllianceBernstein. $320m returned to shareholders and $100m of annual merger savings already identified. The shadows: alternative-investment returns below plan on real estate, guided low for Q4; core spreads slightly down; more lapses with high rates; and a one-off $37m accounting benefit helping the quarter."
+  },
+  "guidance": [
+    {
+      "metric": {"it": "Crescita dell'utile per azione 2026", "en": "2026 EPS growth"},
+      "value": {"it": "oltre il 15%, escluse le voci straordinarie (+22% dall'inizio dell'anno)", "en": "above 15%, excluding notable items (+22% year to date)"},
+      "direction": "confermata"
+    },
+    {
+      "metric": {"it": "Restituzione di capitale e cassa", "en": "Capital return and cash"},
+      "value": {"it": "60-70% degli utili ai soci; 1,8 miliardi $ di cassa generata nel 2026, esclusa la vendita a The Hartford", "en": "60-70% payout; $1.8bn of 2026 cash generation, excluding the Hartford sale"},
+      "direction": "confermata"
+    },
+    {
+      "metric": {"it": "Rendimento degli investimenti alternativi T4", "en": "Q4 alternatives return"},
+      "value": {"it": "basso a una cifra, per il peso dell'immobiliare con i tassi alti (5% nel T3, 8-12% nel lungo periodo)", "en": "low single digits, as real estate suffers from high rates (5% in Q3, 8-12% long term)"},
+      "direction": "ridotta"
+    },
+    {
+      "metric": {"it": "Spread e segmenti nel T4", "en": "Q4 spreads and segments"},
+      "value": {"it": "spread di nuovo ai livelli del primo semestre; gestione patrimoniale circa 70 milioni $; commissioni di performance di AB 135-150 milioni nell'anno (alzate)", "en": "spreads back to first-half levels; wealth management about $70m; AB performance fees $135-150m for the year (raised)"},
+      "direction": "alzata"
+    },
+    {
+      "metric": {"it": "Corporate e altro 2026", "en": "2026 Corporate and Other"},
+      "value": {"it": "perdita di 350-400 milioni $", "en": "loss of $350-400m"},
+      "direction": "confermata"
+    },
+    {
+      "metric": {"it": "Fusione con Corebridge", "en": "Corebridge merger"},
+      "value": {"it": "chiusura a fine anno; 100 milioni $ di risparmi annui nel primo semestre 2027, 150 milioni nel primo anno, almeno 500 milioni entro fine 2028", "en": "close at year-end; $100m of run-rate savings in H1 2027, $150m in year one, at least $500m by end-2028"},
+      "direction": "confermata"
+    }
+  ],
+  "qa": [
+    {
+      "question": {"it": "Il rialzo rapido dei tassi sta cambiando il comportamento degli assicurati, per esempio i riscatti?", "en": "Is the rapid rise in rates changing policyholder behaviour, such as lapses?"},
+      "answer_summary": {"it": "I tassi alti sono un bene: flussi positivi e vendite record, ma anche più riscatti; nessuna preoccupazione. Pesano solo sull'immobiliare e sul reddito fisso di AB.", "en": "High rates are good: positive flows and record sales, but also more lapses; no concern. They weigh only on real estate and AB's fixed income."},
+      "directness": 4
+    },
+    {
+      "question": {"it": "Perché i flussi della previdenza sono scesi da 1,7 a 1,1 miliardi?", "en": "Why did retirement flows fall from $1.7bn to $1.1bn?"},
+      "answer_summary": {"it": "Stagionalità degli insegnanti d'estate, un solo piano istituzionale nel trimestre e uscite dal vecchio blocco 401(k); la previdenza individuale ha fatto vendite record.", "en": "Teachers' summer seasonality, only one institutional plan in the quarter and outflows from the old 401(k) block; individual retirement had record sales."},
+      "directness": 5
+    },
+    {
+      "question": {"it": "Il beneficio di 37 milioni sulla riassicurazione è economico o solo contabile?", "en": "Is the $37m reinsurance benefit economic or accounting only?"},
+      "answer_summary": {"it": "Solo contabile: una correzione di periodi passati legata a RGA, senza flussi di cassa.", "en": "Accounting only: a catch-up for prior periods tied to RGA, with no cash flow."},
+      "directness": 5
+    },
+    {
+      "question": {"it": "Se i tassi restano alti, i rendimenti degli alternativi saranno più bassi nel 2027?", "en": "If rates stay high, will alternatives returns be lower in 2027?"},
+      "answer_summary": {"it": "Nessuna previsione sul 2027: solo la guidance del T4; l'immobiliare è circa il 20% degli alternativi e resterà un freno.", "en": "No 2027 forecast: only the Q4 guide; real estate is about 20% of alternatives and will remain a headwind."},
+      "directness": 2
+    },
+    {
+      "question": {"it": "Da dove vengono i 100 milioni di risparmi dalla fusione, e quando arrivano?", "en": "Where do the $100m of merger savings come from, and when?"},
+      "answer_summary": {"it": "Soprattutto dal personale, con le nomine dei primi 500 dirigenti; arrivano nel primo semestre 2027, in linea con i 500 milioni totali.", "en": "Mostly headcount, with the first 500 leadership appointments; they arrive in H1 2027, on track for $500m in total."},
+      "directness": 4
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {"it": "Identità dell'azienda", "en": "Company identity"},
+      "from": {"it": "Equitable come gruppo a sé", "en": "Equitable on its own"},
+      "to": {"it": "la «nuova Equitable» con Corebridge: circa il 10% delle vendite di rendite USA e prima nella previdenza", "en": "the \"new Equitable\" with Corebridge: about 10% of US annuity sales and leader in retirement"},
+      "note": {"it": "Il racconto si sposta già sulla società dopo la fusione.", "en": "The story already shifts to the post-merger company."}
+    },
+    {
+      "topic": {"it": "Tassi d'interesse", "en": "Interest rates"},
+      "from": {"it": "sensibilità ai tassi come rischio", "en": "rate sensitivity as a risk"},
+      "to": {"it": "«i tassi alti sono un bene per il nostro business», con la sola eccezione dell'immobiliare", "en": "\"high interest rates are good for our business\", with real estate the only exception"},
+      "note": {"it": "Lettura ottimista che mette in secondo piano più riscatti e spread in calo.", "en": "An upbeat reading that plays down higher lapses and lower spreads."}
+    },
+    {
+      "topic": {"it": "Portafoglio di attività", "en": "Business portfolio"},
+      "from": {"it": "presenza nei benefici per i dipendenti", "en": "presence in employee benefits"},
+      "to": {"it": "uscita da quel mercato, venduto a The Hartford per mancanza di scala", "en": "exit from that market, sold to The Hartford for lack of scale"},
+      "note": {"it": "Concentrazione su previdenza, gestione patrimoniale e AB.", "en": "Focus on retirement, wealth management and AB."}
+    },
+    {
+      "topic": {"it": "Guida dell'azienda", "en": "Leadership"},
+      "from": {"it": "Mark Pearson amministratore delegato dal 2011", "en": "Mark Pearson CEO since 2011"},
+      "to": {"it": "Pearson presidente esecutivo, Marc Costantini amministratore delegato della nuova Equitable", "en": "Pearson executive chair, Marc Costantini CEO of the new Equitable"},
+      "note": {"it": "Passaggio di consegne insieme alla fusione.", "en": "Handover alongside the merger."}
+    }
+  ],
+  "file": "EQH_2026Q3.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}

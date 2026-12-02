@@ -1019,6 +1019,17 @@ check("con i nomi e il dirigente, ma senza nomi per le programmate",
       _mk[0]["w"] == ["A", "B"] and _mk[0]["s"] is True and "w" not in _mk[1], _mk)
 check("le ritenute e gli esercizi non si segnano", all(m["k"] in "BSP" for m in _mk))
 
+# le schede delle aziende uscite dall'elenco si tolgono, le altre restano
+import tempfile as _tf
+with _tf.TemporaryDirectory() as _dd:
+    for _n in ("AAA.json", "OLD.json", "ONE.json", "BRK.B.json"):
+        open(os.path.join(_dd, _n), "w").write("{}")
+    _gone = build.prune_cards(_dd, {"universi": [{"tickers": ["AAA", "BRK.B"]}]},
+                              [{"company": {"ticker": "ONE"}}])
+    check("si tolgono solo le schede fuori elenco",
+          _gone == ["OLD"] and sorted(os.listdir(_dd)) == ["AAA.json", "BRK.B.json", "ONE.json"],
+          (_gone, sorted(os.listdir(_dd))))
+
 # i prezzi: se Yahoo non risponde vale la copia dell'ultimo giro riuscito, ma solo se è fresca
 real_p, real_cache = sources.prices, build.CACHE
 try:

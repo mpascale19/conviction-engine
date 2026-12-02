@@ -671,6 +671,25 @@ def same_but_for_the_clock(path, data):
     return a == b
 
 
+def prune_cards(ddir, cfg, results):
+    """Toglie da site/data le schede delle aziende uscite dall'elenco di config.json.
+
+    Restano le schede di tutte le aziende dell'elenco (anche quelle che in
+    questo giro non si sono potute calcolare) e quelle calcolate in questo giro
+    (anche un --ticker fuori elenco). Il workflow salva con "git add -A", quindi
+    il file tolto qui sparisce anche dal repository.
+    """
+    keep = {t.upper() for g in cfg.get("universi") or [] for t in g.get("tickers") or []}
+    keep |= {d["company"]["ticker"].upper() for d in results}
+    out = []
+    for name in sorted(os.listdir(ddir)):
+        stem, ext = os.path.splitext(name)
+        if ext == ".json" and stem.upper() not in keep:
+            os.remove(os.path.join(ddir, name))
+            out.append(stem)
+    return out
+
+
 def write_all(results, cfg, outdir=OUTDIR, forward=None, si_status=None, av=None, mk=None, periods=None,
               cm=None, ev_sell=False):
     ddir = os.path.join(outdir, "data")
@@ -793,6 +812,9 @@ def write_all(results, cfg, outdir=OUTDIR, forward=None, si_status=None, av=None
         fd = None
 
     rows, touched = [], 0
+    pruned = prune_cards(ddir, cfg, results)
+    if pruned:
+        print(f"Schede tolte, aziende non più nell'elenco: {', '.join(pruned)}")
     for d in results:
         t = d["company"]["ticker"]
         if t in per:

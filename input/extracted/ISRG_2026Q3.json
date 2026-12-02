@@ -1,0 +1,93 @@
+{
+  "ticker": "ISRG",
+  "quarter": "T3 '26",
+  "call_date": "2026-10-20",
+  "tone": 72,
+  "tone_why": {
+    "it": "Una call forte, con un taglio di prezzo voluto. Ricavi poco sopra i 3 miliardi $ (+22%, 84% ricorrenti), procedure totali +15% (da Vinci +14%, Ion +31%), sistemi da Vinci installati +28% a 546, margine operativo 42% e utile per azione 3 $ (+25%); riacquisti record per 2,9 miliardi. La guidance sulle procedure 2026 viene ristretta al 14-15%. Le cautele: la crescita delle procedure da Vinci negli USA è al 10%, la più bassa dal Covid; dal 2027 tagli di prezzo sugli strumenti ridurranno i ricavi per procedura del 3-5%, con in più una forte riduzione in Cina da novembre; un accordo legale da 450 milioni pesa sull'utile GAAP; l'azienda segue con attenzione i cambiamenti a ACA, Medicaid e 340B.",
+    "en": "A strong call, with a deliberate price cut. Revenue just over $3bn (+22%, 84% recurring), total procedures +15% (da Vinci +14%, Ion +31%), da Vinci placements +28% to 546, operating margin 42% and EPS $3 (+25%); record buybacks of $2.9bn. 2026 procedure guidance is narrowed to 14-15%. Caveats: US da Vinci procedure growth is 10%, the lowest since Covid; from 2027 instrument price cuts will lower revenue per procedure by 3-5%, plus a sharp cut in China from November; a $450m legal settlement weighs on GAAP earnings; the company is watching changes to ACA, Medicaid and 340B."
+  },
+  "guidance": [
+    {
+      "metric": {"it": "Crescita delle procedure da Vinci 2026", "en": "2026 da Vinci procedure growth"},
+      "value": {"it": "14-15%, vicino al centro (prima 13,5-15,5%)", "en": "14-15%, near the midpoint (previously 13.5-15.5%)"},
+      "direction": "confermata"
+    },
+    {
+      "metric": {"it": "Margine lordo 2026", "en": "2026 gross margin"},
+      "value": {"it": "68,7-69,3% dei ricavi, con circa 90 punti base di effetto dei dazi (prima 68-69%)", "en": "68.7-69.3% of revenue, including about 90 bp of tariff impact (previously 68-69%)"},
+      "direction": "alzata"
+    },
+    {
+      "metric": {"it": "Spese operative 2026", "en": "2026 operating expenses"},
+      "value": {"it": "+11-13%; compensi in azioni 860-870 milioni $; altri proventi 300-310 milioni; aliquota fiscale T4 circa 22%", "en": "+11-13%; stock compensation $860-870m; other income $300-310m; Q4 tax rate about 22%"},
+      "direction": "confermata"
+    },
+    {
+      "metric": {"it": "Ricavi da strumenti per procedura", "en": "Instruments revenue per procedure"},
+      "value": {"it": "−3-5% a mix costante a regime, per strumenti a vita più lunga, prezzi a volume dal primo semestre 2027 e tagli in Cina da novembre", "en": "−3-5% at constant mix once fully in place, from longer-life instruments, volume pricing from H1 2027 and China cuts from November"},
+      "direction": "ridotta"
+    },
+    {
+      "metric": {"it": "Margine operativo di lungo periodo", "en": "Long-term operating margin"},
+      "value": {"it": "35-40%; ora al 41-42%, con spazio per investire; guidance 2027 a gennaio", "en": "35-40%; now 41-42%, leaving room to invest; 2027 guidance in January"},
+      "direction": "confermata"
+    }
+  ],
+  "qa": [
+    {
+      "question": {"it": "La crescita USA al 10%, la più bassa dal Covid, è una pausa temporanea?", "en": "Is 10% US growth, the lowest since Covid, a temporary lull?"},
+      "answer_summary": {"it": "Si parla di opportunità ampia, più sistemi (+41% netti negli USA), centri ambulatoriali e nuove indicazioni; nessuna previsione di riaccelerazione.", "en": "They cite a large opportunity, more systems (+41% net in the US), ambulatory centres and new indications; no forecast of re-acceleration."},
+      "directness": 2
+    },
+    {
+      "question": {"it": "Che effetti avranno i tagli di prezzo sui margini e sui volumi?", "en": "How will the price cuts affect margins and volumes?"},
+      "answer_summary": {"it": "Effetto modesto sul margine lordo, compensato dai tagli di costo nel 2027; ci si aspetta più procedure, come dopo il programma del 2020, ma non subito.", "en": "Modest gross-margin effect, offset by cost cuts in 2027; more procedures are expected, as after the 2020 programme, but not immediately."},
+      "directness": 4
+    },
+    {
+      "question": {"it": "Serve un sistema modulare per competere nei centri ambulatoriali con Stryker e altri?", "en": "Do you need a modular system to compete in ambulatory centres against Stryker and others?"},
+      "answer_summary": {"it": "No: dopo 30 anni di prove il carrello resta la soluzione migliore; i centri ambulatoriali sono meno del 10% della chirurgia e la penetrazione è bassa.", "en": "No: after 30 years of testing the cart remains the best design; ambulatory centres are under 10% of surgery and penetration is low."},
+      "directness": 4
+    },
+    {
+      "question": {"it": "Quando si vedrà tutto l'effetto del 3-5% sui ricavi per procedura?", "en": "When will the full 3-5% effect on revenue per procedure show?"},
+      "answer_summary": {"it": "Paese per paese: USA da fine T1 2027 dopo il via libera dell'FDA, Europa nel secondo semestre; effetto pieno solo a fine 2027.", "en": "Country by country: US from late Q1 2027 after FDA clearance, Europe in the second half; full effect only by end-2027."},
+      "directness": 5
+    },
+    {
+      "question": {"it": "I margini possono crescere ancora nel 2027?", "en": "Can margins keep expanding in 2027?"},
+      "answer_summary": {"it": "L'obiettivo resta 35-40%; al 41-42% c'è spazio per investire, la scelta si farà a gennaio.", "en": "The target remains 35-40%; at 41-42% there is room to invest, with the decision in January."},
+      "directness": 2
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {"it": "Prezzi", "en": "Pricing"},
+      "from": {"it": "prezzi degli strumenti stabili o in aumento con l'innovazione", "en": "instrument prices stable or rising with innovation"},
+      "to": {"it": "tagli voluti del 3-5% sugli interventi benigni ad alto volume: «la diffusione vale più dei ricavi per procedura»", "en": "deliberate 3-5% cuts on high-volume benign procedures: \"broader adoption creates more value than revenue per procedure\""},
+      "note": {"it": "Scelta strategica di scambiare prezzo con volumi.", "en": "A strategic choice to trade price for volume."}
+    },
+    {
+      "topic": {"it": "Clienti", "en": "Customers"},
+      "from": {"it": "un'offerta per tutti gli ospedali", "en": "one offer for all hospitals"},
+      "to": {"it": "«segmentazione» crescente: da Vinci 5 per i casi complessi, XiR e prezzi più bassi per centri ambulatoriali ed estero", "en": "growing \"segmentation\": da Vinci 5 for complex cases, XiR and lower prices for ambulatory centres and abroad"},
+      "note": {"it": "Gamma a più livelli per rispondere alla concorrenza sul prezzo.", "en": "A tiered range to answer price competition."}
+    },
+    {
+      "topic": {"it": "Crescita USA", "en": "US growth"},
+      "from": {"it": "crescita delle procedure a due cifre medie", "en": "procedure growth in the mid-teens"},
+      "to": {"it": "10%, con attenzione a ACA, Medicaid e 340B", "en": "10%, with an eye on ACA, Medicaid and 340B"},
+      "note": {"it": "La crescita si sposta fuori dagli USA (+20%).", "en": "Growth shifts outside the US (+20%)."}
+    },
+    {
+      "topic": {"it": "Contenziosi", "en": "Litigation"},
+      "from": {"it": "causa collettiva aperta sui rigeneratori di strumenti e sull'assistenza di terzi", "en": "open class action over third-party instrument remanufacturing and servicing"},
+      "to": {"it": "accordo da 450 milioni $ «senza ammissione di colpa», in attesa del via libera del tribunale", "en": "$450m \"no-fault\" settlement, pending court approval"},
+      "note": {"it": "Toglie un'incertezza, ma a un costo rilevante.", "en": "Removes an uncertainty, but at a meaningful cost."}
+    }
+  ],
+  "file": "ISRG_2026Q3.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}

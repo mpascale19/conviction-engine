@@ -1,0 +1,98 @@
+{
+  "ticker": "FCN",
+  "quarter": "T3 '26",
+  "call_date": "2026-10-30",
+  "tone": 74,
+  "tone_why": {
+    "it": "Una call molto soddisfatta, ma onesta sui fattori una tantum. Ricavi oltre 1 miliardo $ per la prima volta (+6%, crescita in tutti i segmenti), EBITDA rettificato 153,7 milioni (+18%), margine al 15,2%, utile rettificato per azione record di 3,84 $ (+48%). La guidance di utile rettificato 2026 sale a 9,50-10 $ e il debito scende a 852 milioni. Il CEO però stima che, togliendo commissioni di successo eccezionali, l'aliquota fiscale bassa e altre voci una tantum, l'utile normale sia circa 2,90 $. Pesano anche un onere straordinario di 46 milioni per tagliare circa il 4% del personale, volumi in calo in ristrutturazioni, fusioni e indagini regolamentari, e un T4 implicitamente molto più debole.",
+    "en": "A very pleased call, but candid about one-offs. Revenue above $1bn for the first time (+6%, growth in every segment), adjusted EBITDA $153.7m (+18%), 15.2% margin, record adjusted EPS of $3.84 (+48%). 2026 adjusted EPS guidance rises to $9.50-10 and debt falls to $852m. Yet the CEO reckons that, stripping out exceptional success fees, the low tax rate and other one-offs, normal earnings are about $2.90. Also weighing: a $46m special charge to cut about 4% of staff, lower volumes in restructuring, M&A and regulatory work, and an implied much weaker Q4."
+  },
+  "guidance": [
+    {
+      "metric": {"it": "Ricavi 2026", "en": "2026 revenue"},
+      "value": {"it": "3,94-4,1 miliardi $", "en": "$3.94-4.1bn"},
+      "direction": "confermata"
+    },
+    {
+      "metric": {"it": "Utile rettificato per azione 2026", "en": "2026 adjusted EPS"},
+      "value": {"it": "9,50-10 $ (prima 9,10-9,70 $)", "en": "$9.50-10 (previously $9.10-9.70)"},
+      "direction": "alzata"
+    },
+    {
+      "metric": {"it": "Utile GAAP per azione 2026", "en": "2026 GAAP EPS"},
+      "value": {"it": "7,55-8,05 $, con 1,55 $ di oneri straordinari e 0,40 $ di spese legali", "en": "$7.55-8.05, including $1.55 of special charges and $0.40 of litigation costs"},
+      "direction": "prima"
+    },
+    {
+      "metric": {"it": "Tagli al personale", "en": "Headcount actions"},
+      "value": {"it": "risparmi di circa 80 milioni $ l'anno, circa 15 milioni nel T4; altro onere di 7 milioni nel T4", "en": "savings of about $80m a year, about $15m in Q4; further $7m charge in Q4"},
+      "direction": "prima"
+    },
+    {
+      "metric": {"it": "Segmento Economia (Compass Lexecon)", "en": "Economics segment (Compass Lexecon)"},
+      "value": {"it": "EBITDA del T4 più vicino al livello del T2; ripresa modesta nei prossimi anni, non un ritorno ai livelli passati", "en": "Q4 EBITDA closer to the Q2 level; modest recovery over the next few years, not a return to past levels"},
+      "direction": "prima"
+    },
+    {
+      "metric": {"it": "Spese generali e imposte", "en": "SG&A and tax"},
+      "value": {"it": "spese generali 2026 circa 70 milioni $ sopra il 2025; aliquota fiscale circa 23% nel T4 e 22% nell'anno", "en": "2026 SG&A about $70m above 2025; tax rate about 23% in Q4 and 22% for the year"},
+      "direction": "confermata"
+    }
+  ],
+  "qa": [
+    {
+      "question": {"it": "Quanto sono duraturi questi utili, visto il peso di commissioni, imposte e voci escluse?", "en": "How durable are these earnings, given fees, tax and the excluded items?"},
+      "answer_summary": {"it": "Gli oneri di ristrutturazione e le spese legali non sono ricorrenti; dal prossimo anno l'utile GAAP dovrebbe coincidere con quello rettificato.", "en": "Restructuring charges and litigation costs are not recurring; from next year GAAP and adjusted earnings should match."},
+      "directness": 3
+    },
+    {
+      "question": {"it": "Quanto EBITDA ci si può aspettare a medio termine dal segmento Economia?", "en": "What medium-term EBITDA should we expect from the Economics segment?"},
+      "answer_summary": {"it": "Nessun ritorno immediato ai 100-110 milioni l'anno: molti prestiti condonabili, ripresa modesta, si parla di anni, fino a cinque.", "en": "No immediate return to $100-110m a year: many forgivable loans, a modest recovery over years, up to five."},
+      "directness": 3
+    },
+    {
+      "question": {"it": "Cosa ha spinto i margini del T3 oltre alle commissioni di successo?", "en": "What drove Q3 margins besides success fees?"},
+      "answer_summary": {"it": "Voci una tantum nel segmento Economia (ferie, crediti inesigibili) e altre piccole; i tagli al personale non hanno ancora dato benefici.", "en": "One-offs in Economics (paid-leave true-up, bad debt) and other small items; headcount cuts have not yet paid off."},
+      "directness": 4
+    },
+    {
+      "question": {"it": "I tagli al personale sono strutturali o ciclici?", "en": "Are the headcount cuts structural or cyclical?"},
+      "answer_summary": {"it": "Strutturali: si chiudono scommesse e mercati che non funzionano, non si licenzia per un ciclo debole.", "en": "Structural: closing bets and markets that are not working, not firing for a weak cycle."},
+      "directness": 4
+    },
+    {
+      "question": {"it": "Perché la guidance implica un utile del T4 inferiore di circa il 52% al T3?", "en": "Why does guidance imply Q4 EPS about 52% lower than Q3?"},
+      "answer_summary": {"it": "Molte voci del T3 sono una tantum: il confronto va fatto dai 2,90 $ normalizzati; il T4 è di solito il trimestre più debole.", "en": "Much of Q3 was one-off: compare from the normalised $2.90; Q4 is usually the weakest quarter."},
+      "directness": 4
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {"it": "Lettura dei risultati", "en": "Reading the results"},
+      "from": {"it": "cinque o sei trimestri deboli", "en": "five or six weak quarters"},
+      "to": {"it": "«ripresa della traiettoria di crescita» del 2017-2024, finora nascosta dai problemi di Compass Lexecon", "en": "\"resumption of the growth trajectory\" of 2017-2024, until now obscured by the Compass Lexecon problems"},
+      "note": {"it": "Il calo viene ricondotto a un solo segmento, ora non più in perdita sull'anno.", "en": "The decline is pinned on a single segment, no longer a year-on-year drag."}
+    },
+    {
+      "topic": {"it": "Compass Lexecon", "en": "Compass Lexecon"},
+      "from": {"it": "accenni generici alla perdita di professionisti", "en": "generic hints about the loss of professionals"},
+      "to": {"it": "cifre esplicite: da 25-30 milioni di EBITDA a trimestre a zero sugli ultimi quattro, e prestiti condonabili «senza precedenti»", "en": "explicit figures: from $25-30m of EBITDA a quarter to zero over the last four, and \"unprecedented\" forgivable loans"},
+      "note": {"it": "Più trasparenza sul danno, ora che è alle spalle.", "en": "More transparency on the damage, now that it is behind them."}
+    },
+    {
+      "topic": {"it": "Costi", "en": "Costs"},
+      "from": {"it": "investimenti in nuove aree e mercati", "en": "investment in new areas and markets"},
+      "to": {"it": "tagli mirati a circa il 4% del personale su scommesse che non hanno funzionato (Medio Oriente, Regno Unito, costruzioni fuori dagli USA)", "en": "targeted cuts of about 4% of staff on bets that did not work (Middle East, UK, construction outside the US)"},
+      "note": {"it": "Prima ristrutturazione rilevante dopo anni di espansione.", "en": "First significant restructuring after years of expansion."}
+    },
+    {
+      "topic": {"it": "Domanda", "en": "Demand"},
+      "from": {"it": "crescita in tutti i mercati", "en": "growth across markets"},
+      "to": {"it": "volumi in calo in ristrutturazioni, fusioni e indagini regolamentari; crescita da prezzi e commissioni di successo", "en": "volumes down in restructuring, M&A and regulatory work; growth from pricing and success fees"},
+      "note": {"it": "La crescita del trimestre poggia su prezzi più che sui volumi.", "en": "The quarter's growth rests on pricing more than volume."}
+    }
+  ],
+  "file": "FCN_2026Q3.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}

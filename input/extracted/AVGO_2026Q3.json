@@ -1,0 +1,98 @@
+{
+  "ticker": "AVGO",
+  "quarter": "T3 '26 (anno fiscale)",
+  "call_date": "2026-09-02",
+  "tone": 86,
+  "tone_why": {
+    "it": "Una call trionfale. Ricavi record di 29,6 miliardi $ (+86% sull'anno), margine operativo record del 68%, utile per azione 3,32 $ (+96%), flusso di cassa libero record di 13,7 miliardi. I ricavi dei chip per l'IA sono triplicati a 16,7 miliardi. La guidance per l'anno fiscale 2026 sull'IA sale da 56 a 58 miliardi; per il 2027 l'azienda dice di avere le forniture per raddoppiare a circa 115 miliardi e per il 2028 vede un nuovo raddoppio a 230 miliardi, con un utile per azione oltre i 30 $. Anthropic diventerà il primo cliente per i chip su misura nel 2027. Le cautele: margine lordo in calo per il peso della memoria, rischi fuori bilancio sui finanziamenti ai laboratori di IA senza un massimo dichiarato, consegne legate alla disponibilità di terreni, energia e edifici dei clienti.",
+    "en": "A triumphant call. Record revenue of $29.6bn (+86% year on year), record operating margin of 68%, EPS $3.32 (+96%), record free cash flow of $13.7bn. AI chip revenue tripled to $16.7bn. Fiscal 2026 AI guidance rises from $56bn to $58bn; for 2027 the company says it has secured supply to double to about $115bn, and for 2028 it sees another doubling to $230bn, with EPS above $30. Anthropic will become the largest custom-chip customer in 2027. Caveats: gross margin falling as memory content grows, off-balance-sheet exposure to AI-lab financing with no stated maximum, and deliveries tied to customers' land, power and data-centre shells."
+  },
+  "guidance": [
+    {
+      "metric": {"it": "Ricavi T4 fiscale", "en": "Fiscal Q4 revenue"},
+      "value": {"it": "34,8 miliardi $ (+93% sull'anno); IA 21,7 miliardi (+236%), software 8,7 miliardi, altri semiconduttori 4,3 miliardi", "en": "$34.8bn (+93% YoY); AI $21.7bn (+236%), software $8.7bn, non-AI semiconductors $4.3bn"},
+      "direction": "prima"
+    },
+    {
+      "metric": {"it": "Margini T4 fiscale", "en": "Fiscal Q4 margins"},
+      "value": {"it": "margine lordo circa 73% (78% un anno prima), margine operativo circa 66%", "en": "gross margin about 73% (78% a year ago), operating margin about 66%"},
+      "direction": "prima"
+    },
+    {
+      "metric": {"it": "Ricavi IA anno fiscale 2026", "en": "Fiscal 2026 AI revenue"},
+      "value": {"it": "58 miliardi $ (+186%), contro i 56 della guidance precedente", "en": "$58bn (+186%), versus prior guidance of $56bn"},
+      "direction": "alzata"
+    },
+    {
+      "metric": {"it": "Ricavi IA 2027 e 2028", "en": "2027 and 2028 AI revenue"},
+      "value": {"it": "circa 115 miliardi $ nel 2027 (forniture già assicurate) e 230 miliardi nel 2028; non sarà aggiornata ogni trimestre", "en": "about $115bn in 2027 (supply secured) and $230bn in 2028; not to be updated quarterly"},
+      "direction": "alzata"
+    },
+    {
+      "metric": {"it": "Utile per azione anno fiscale 2028", "en": "Fiscal 2028 EPS"},
+      "value": {"it": "oltre 30 $", "en": "above $30"},
+      "direction": "confermata"
+    },
+    {
+      "metric": {"it": "Investimenti e imposte", "en": "Capex and tax"},
+      "value": {"it": "investimenti 1,4 miliardi $ nel T4 (532 milioni nel T3); aliquota fiscale circa 16%", "en": "capex $1.4bn in Q4 ($532m in Q3); tax rate about 16%"},
+      "direction": "alzata"
+    }
+  ],
+  "qa": [
+    {
+      "question": {"it": "Quali strozzature di fornitura limitano i ricavi IA del 2027, e cosa potrebbe alzarli?", "en": "Which supply bottlenecks cap 2027 AI revenue, and what could raise it?"},
+      "answer_summary": {"it": "La domanda è più alta; 115 miliardi è una stima prudente legata alle forniture assicurate e a quando i clienti riusciranno a installare i chip. Se le forniture crescono, alzeranno.", "en": "Demand is higher; $115bn is a conservative figure tied to secured supply and to when customers can deploy the chips. If supply grows, they will raise it."},
+      "directness": 3
+    },
+    {
+      "question": {"it": "Sommando i gigawatt esce circa 11-12 miliardi per gigawatt, contro i 40 dei concorrenti: è il contenuto giusto?", "en": "Adding up the gigawatts gives about $11-12bn per gigawatt, versus 40 for competitors: is that the right content?"},
+      "answer_summary": {"it": "Non tutti i 30 gigawatt entreranno in produzione nei due anni: la cifra giusta è circa 350 miliardi di chip spediti nel 2027-2028. I chip su misura costano meno della metà delle GPU.", "en": "Not all 30 gigawatts will go into production within the two years: the right figure is about $350bn of chips shipped in 2027-2028. Custom chips cost less than half of GPUs."},
+      "directness": 3
+    },
+    {
+      "question": {"it": "Qual è il rischio massimo fuori bilancio delle garanzie sui finanziamenti ai laboratori di IA?", "en": "What is the maximum off-balance-sheet exposure from guarantees on AI-lab financing?"},
+      "answer_summary": {"it": "«Niente di nuovo da annunciare»: ogni operazione sarà valutata caso per caso, senza un tetto complessivo.", "en": "\"Nothing new to announce\": each deal will be evaluated case by case, with no overall cap."},
+      "directness": 1
+    },
+    {
+      "question": {"it": "Che effetto hanno i chip su misura e il costo della memoria sul margine lordo 2027-2028?", "en": "What do the custom-chip mix and memory costs do to 2027-2028 gross margin?"},
+      "answer_summary": {"it": "La guidance è solo trimestre per trimestre; il margine lordo scende con il mix, ma va guardato il margine operativo, che reggerà.", "en": "Guidance is one quarter at a time; gross margin falls with the mix, but the focus should be operating margin, which will hold."},
+      "directness": 2
+    },
+    {
+      "question": {"it": "Come cambierà il contenuto in dollari per gigawatt nelle prossime generazioni?", "en": "How will dollars per gigawatt change in future generations?"},
+      "answer_summary": {"it": "Fra circa 20 e 30 miliardi $ per gigawatt, stabile: i prezzi dei chip salgono, ma servono meno chip per gigawatt.", "en": "About $20-30bn per gigawatt and stable: chip prices rise, but fewer chips are needed per gigawatt."},
+      "directness": 5
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {"it": "Orizzonte della guidance", "en": "Guidance horizon"},
+      "from": {"it": "guidance un trimestre alla volta", "en": "guidance one quarter at a time"},
+      "to": {"it": "cifre esplicite sui ricavi IA per il 2027 e il 2028 e un obiettivo di utile per azione 2028", "en": "explicit AI revenue figures for 2027 and 2028 and a 2028 EPS target"},
+      "note": {"it": "Insolito per Broadcom: una traiettoria pluriennale che poi non sarà aggiornata.", "en": "Unusual for Broadcom: a multi-year trajectory that will not then be updated."}
+    },
+    {
+      "topic": {"it": "Clienti", "en": "Customers"},
+      "from": {"it": "Google come cliente principale dei chip su misura", "en": "Google as the main custom-chip customer"},
+      "to": {"it": "Anthropic primo cliente nel 2027 e OpenAI secondo nel 2028, misurati in gigawatt", "en": "Anthropic largest customer in 2027 and OpenAI second in 2028, measured in gigawatts"},
+      "note": {"it": "Più concentrazione su laboratori che non hanno ancora i flussi di cassa per pagare da soli.", "en": "More concentration on labs that do not yet have the cash flow to pay on their own."}
+    },
+    {
+      "topic": {"it": "Finanziamento dei clienti", "en": "Customer financing"},
+      "from": {"it": "venditore di chip", "en": "chip vendor"},
+      "to": {"it": "piattaforma XPV con Apollo e Blackstone per finanziare oltre 20 gigawatt, con possibili garanzie sul valore residuo", "en": "XPV platform with Apollo and Blackstone to finance over 20 gigawatts, with possible residual-value guarantees"},
+      "note": {"it": "L'azienda aiuta a finanziare la domanda che poi incassa: un rischio nuovo.", "en": "The company helps finance the demand it then books: a new risk."}
+    },
+    {
+      "topic": {"it": "Margini", "en": "Margins"},
+      "from": {"it": "attenzione al margine lordo", "en": "focus on gross margin"},
+      "to": {"it": "«guardate il margine operativo», mentre il margine lordo scende verso il 73%", "en": "\"focus on operating margin\", as gross margin falls toward 73%"},
+      "note": {"it": "Cambia la misura proposta proprio quando quella vecchia peggiora.", "en": "The suggested yardstick changes just as the old one worsens."}
+    }
+  ],
+  "file": "AVGO_2026Q3.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}

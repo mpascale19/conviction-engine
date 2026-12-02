@@ -1,0 +1,93 @@
+{
+  "ticker": "QLYS",
+  "quarter": "T3 '26",
+  "call_date": "2026-11-09",
+  "tone": 70,
+  "tone_why": {
+    "it": "Una call fiduciosa sul prodotto e prudente sui numeri. Ricavi 188 milioni $ (+11%), margine EBITDA 48%, utile per azione 2,12 $, flusso di cassa libero 100 milioni (53% dei ricavi), riacquisti per 53,6 milioni. Guidance 2026 alzata: ricavi 736,9-738,9 milioni (+10%) e utile per azione 8,07-8,14 $. Il CEO insiste sull'IA che moltiplica le vulnerabilità (15 volte in sette mesi) e sulla correzione automatica come risposta. Ma la CFO frena: il risultato viene soprattutto da contratti federali difficili da ripetere, il tasso di espansione dei clienti resta al 105% e la fatturazione corrente del T4 è prevista all'8%, contro il 14% del T3.",
+    "en": "A call confident on product and cautious on numbers. Revenue $188m (+11%), EBITDA margin 48%, EPS $2.12, free cash flow $100m (53% of revenue), buybacks of $53.6m. 2026 guidance raised: revenue $736.9-738.9m (+10%) and EPS $8.07-8.14. The CEO stresses AI multiplying vulnerabilities (15-fold in seven months) and autonomous remediation as the answer. But the CFO tempers it: the beat came mainly from federal deals that are hard to repeat, net dollar expansion stays at 105% and Q4 current billings are guided at 8%, against 14% in Q3."
+  },
+  "guidance": [
+    {
+      "metric": {"it": "Ricavi 2026", "en": "2026 revenue"},
+      "value": {"it": "736,9-738,9 milioni $ (+10%), prima 732-738 milioni", "en": "$736.9-738.9m (+10%), previously $732-738m"},
+      "direction": "alzata"
+    },
+    {
+      "metric": {"it": "Utile per azione 2026", "en": "2026 EPS"},
+      "value": {"it": "8,07-8,14 $, prima 7,74-7,88 $", "en": "$8.07-8.14, previously $7.74-7.88"},
+      "direction": "alzata"
+    },
+    {
+      "metric": {"it": "Ricavi e utile T4", "en": "Q4 revenue and EPS"},
+      "value": {"it": "ricavi 191-193 milioni $ (+9-10%), utile per azione 2,05-2,12 $", "en": "revenue $191-193m (+9-10%), EPS $2.05-2.12"},
+      "direction": "prima"
+    },
+    {
+      "metric": {"it": "Margini 2026", "en": "2026 margins"},
+      "value": {"it": "margine EBITDA 46%, flusso di cassa libero intorno al 40-45% dei ricavi, spese in crescita a due cifre basse", "en": "EBITDA margin 46%, free cash flow margin in the low 40s, opex up low double digits"},
+      "direction": "confermata"
+    },
+    {
+      "metric": {"it": "Fatturazione corrente", "en": "Current billings"},
+      "value": {"it": "circa +8% nel T4 come ipotesi base (14% nel T3), +11% nell'anno", "en": "about +8% in Q4 as base case (14% in Q3), +11% for the year"},
+      "direction": "prima"
+    }
+  ],
+  "qa": [
+    {
+      "question": {"it": "Come si convincono i clienti alla correzione automatica, e cosa vale in ricavi e fidelizzazione?", "en": "How do customers get comfortable with autonomous remediation, and what is it worth in revenue and retention?"},
+      "answer_summary": {"it": "Le nuove regole federali chiedono correzioni in 72 ore; con TruConfidence i clienti si fidano a correggere senza fermi. Nessuna cifra su ricavi o fidelizzazione.", "en": "New federal rules require fixes within 72 hours; TruConfidence gives customers confidence to patch without outages. No figure on revenue or retention."},
+      "directness": 2
+    },
+    {
+      "question": {"it": "Da dove viene il risultato sopra le attese, e com'è andato il resto del business?", "en": "Where did the beat come from, and how did the rest of the business do?"},
+      "answer_summary": {"it": "Soprattutto dal settore federale, con una forza mai vista; l'espansione dei clienti è ferma al 105%, quindi il resto viene da nuovi clienti federali.", "en": "Mainly federal, with unprecedented strength; net expansion is flat at 105%, so the rest came from new federal customers."},
+      "directness": 5
+    },
+    {
+      "question": {"it": "Due trimestri di fatturazione al 14-16% annunciano un'accelerazione dei ricavi?", "en": "Do two quarters of 14-16% billings signal revenue acceleration?"},
+      "answer_summary": {"it": "No: va guardato il dato annuale; i picchi vengono da pochi clienti e dal settore federale, che è irregolare. Ipotesi base 8% nel T4.", "en": "No: look at the trailing twelve months; the spikes came from a few customers and federal, which is lumpy. Base case 8% in Q4."},
+      "directness": 5
+    },
+    {
+      "question": {"it": "Perché i ricavi sono andati sopra le attese meno della fatturazione?", "en": "Why did revenue beat by less than billings?"},
+      "answer_summary": {"it": "I contratti sono arrivati a fine trimestre, quindi si riconoscono più tardi; l'effetto è di qualche centinaio di migliaia di dollari.", "en": "Deals closed late in the quarter, so revenue is recognised later; the effect is a few hundred thousand dollars."},
+      "directness": 4
+    },
+    {
+      "question": {"it": "Eventi come la vulnerabilità PHP2Shell accelerano gli acquisti?", "en": "Do events like the PHP2Shell vulnerability pull purchases forward?"},
+      "answer_summary": {"it": "Non nello stesso trimestre: aumentano le conversazioni, ma cambiare processi e coinvolgere l'IT richiede tempo.", "en": "Not in the same quarter: conversations increase, but changing processes and bringing IT along takes time."},
+      "directness": 4
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {"it": "Minaccia", "en": "Threat"},
+      "from": {"it": "l'IA accelera le tecniche d'attacco esistenti", "en": "AI accelerates existing attack techniques"},
+      "to": {"it": "l'IA opera in autonomia negli ambienti dei clienti; vulnerabilità di Microsoft passate da 93 a 1.414 per rilascio", "en": "AI operates autonomously inside customer environments; Microsoft vulnerabilities up from 93 to 1,414 per release"},
+      "note": {"it": "Racconto più allarmato, usato per spingere la correzione automatica.", "en": "A more alarmed story, used to push autonomous remediation."}
+    },
+    {
+      "topic": {"it": "Posizionamento", "en": "Positioning"},
+      "from": {"it": "gestione delle vulnerabilità e rilevazione", "en": "vulnerability management and detection"},
+      "to": {"it": "«correzioni operative autonome» con TruRisk Eliminate 2.0: «non diciamo solo cosa non va, dimostriamo che è risolto»", "en": "\"autonomous RemOps\" with TruRisk Eliminate 2.0: \"we don't just tell them what is wrong, we prove it's fixed\""},
+      "note": {"it": "Lo spostamento dalla rilevazione alla correzione diventa il messaggio centrale.", "en": "The shift from detection to remediation becomes the central message."}
+    },
+    {
+      "topic": {"it": "Clienti", "en": "Customers"},
+      "from": {"it": "crescita trainata dalle aziende", "en": "growth driven by enterprises"},
+      "to": {"it": "trimestre trainato dal settore federale, spinto dalle nuove regole della CISA", "en": "quarter driven by federal, pushed by new CISA rules"},
+      "note": {"it": "La CFO lo presenta come forza difficile da ripetere.", "en": "The CFO frames it as strength that is hard to repeat."}
+    },
+    {
+      "topic": {"it": "Vendita", "en": "Go-to-market"},
+      "from": {"it": "vendita diretta e moduli singoli", "en": "direct sales and individual modules"},
+      "to": {"it": "canale al 55% dei ricavi e contratti QFlex che permettono di cambiare moduli", "en": "channel at 55% of revenue and QFlex contracts that let customers switch modules"},
+      "note": {"it": "Vendite dirette in calo del 2%, compensate dai partner.", "en": "Direct sales down 2%, offset by partners."}
+    }
+  ],
+  "file": "QLYS_2026Q3.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}

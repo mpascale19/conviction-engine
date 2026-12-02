@@ -1,0 +1,98 @@
+{
+  "ticker": "ZWS",
+  "quarter": "T3 '26",
+  "call_date": "2026-10-27",
+  "tone": 68,
+  "tone_why": {
+    "it": "Una call solida ma prudente sul 2027. Vendite 495 milioni $ (+9%, +7% organico, in cima alla guidance), EBITDA rettificato 140 milioni (+15%) con margine al 28,3% (+150 punti base), flusso di cassa libero 110 milioni, riacquisti per 35 milioni e dividendo annuo +18%. La guidance di EBITDA 2026 sale a 512-515 milioni e l'azienda indica margini incrementali del 40% e oltre per il 2027. Il freno: il management dice che l'economia e parte dei mercati finali non saranno un vento a favore nel 2027 e vede il mercato in calo di un paio di punti, con l'edilizia residenziale debole e l'effetto dei rincari legati ai dazi ormai finito.",
+    "en": "A solid call that is cautious on 2027. Sales of $495m (+9%, +7% organic, top of the guide), adjusted EBITDA $140m (+15%) with a 28.3% margin (+150 bp), free cash flow $110m, $35m of buybacks and an 18% higher annual dividend. 2026 EBITDA guidance rises to $512-515m and the company points to 40%-plus incremental margins in 2027. The brake: management says the economy and parts of its end markets will not be a tailwind in 2027 and sees the market down a couple of points, with weak residential construction and the tariff-driven price boost now fully lapped."
+  },
+  "guidance": [
+    {
+      "metric": {"it": "Vendite T4", "en": "Q4 sales"},
+      "value": {"it": "430-437 milioni $", "en": "$430-437m"},
+      "direction": "prima"
+    },
+    {
+      "metric": {"it": "EBITDA rettificato T4", "en": "Q4 adjusted EBITDA"},
+      "value": {"it": "120-123 milioni $", "en": "$120-123m"},
+      "direction": "prima"
+    },
+    {
+      "metric": {"it": "EBITDA rettificato 2026", "en": "2026 adjusted EBITDA"},
+      "value": {"it": "512-515 milioni $", "en": "$512-515m"},
+      "direction": "alzata"
+    },
+    {
+      "metric": {"it": "Flusso di cassa libero 2026", "en": "2026 free cash flow"},
+      "value": {"it": "oltre 350 milioni $, esclusi rimborsi dei dazi e imposte", "en": "above $350m, excluding tariff refunds and taxes"},
+      "direction": "confermata"
+    },
+    {
+      "metric": {"it": "Margini incrementali 2027", "en": "2027 incremental margins"},
+      "value": {"it": "40% e oltre, più circa 5 milioni $ di EBITDA dalla semplificazione dei codici prodotto; guidance completa a febbraio", "en": "40%-plus, plus about $5m of EBITDA from SKU simplification; full guidance in February"},
+      "direction": "alzata"
+    },
+    {
+      "metric": {"it": "Mercato e prezzi 2027", "en": "2027 market and pricing"},
+      "value": {"it": "mercato in calo di un paio di punti, ma crescita organica attesa; prezzi su di un paio di punti, come di norma", "en": "market down a couple of points but organic growth expected; prices up a couple of points, as usual"},
+      "direction": "prima"
+    }
+  ],
+  "qa": [
+    {
+      "question": {"it": "Il rallentamento al 7% di crescita organica viene solo dai prezzi o anche dai volumi?", "en": "Is the slowdown to 7% organic growth just pricing, or volumes too?"},
+      "answer_summary": {"it": "Soprattutto dai prezzi, ora che i rincari per i dazi sono superati; il mercato si sta indebolendo come previsto.", "en": "Mostly pricing, now that tariff-driven increases have been lapped; the market is softening as expected."},
+      "directness": 4
+    },
+    {
+      "question": {"it": "L'ingresso nell'acqua calda ha influito sull'obiettivo del 40% di margini incrementali?", "en": "Did the hot-water entry influence the 40% incremental-margin target?"},
+      "answer_summary": {"it": "No: il 40% viene dal business attuale; l'acqua calda ha margini pari o superiori alla media ma non è inclusa nelle stime.", "en": "No: the 40% comes from the current business; hot water carries margins at or above average but is not in the estimates."},
+      "directness": 4
+    },
+    {
+      "question": {"it": "Se istruzione e sanità tornano a crescere, la crescita può superare quella degli ultimi cinque anni?", "en": "If education and healthcare return to growth, can growth beat the last five years?"},
+      "answer_summary": {"it": "Dipende dalle ipotesi; oltre il 2027 il mercato dovrebbe migliorare e la crescita salirebbe, ma è presto per dirlo.", "en": "It is assumption-based; beyond 2027 the market should improve and growth would rise, but it is too early to call."},
+      "directness": 2
+    },
+    {
+      "question": {"it": "Quanti nuovi mercati adiacenti arriveranno nel 2027 e con quale strada, sviluppo interno o acquisizioni?", "en": "How many new adjacencies come in 2027, and by which route, in-house or M&A?"},
+      "answer_summary": {"it": "Altre categorie da 100-200 milioni $ di mercato; si valutano sempre entrambe le strade, caso per caso. Nessun numero.", "en": "More categories with $100-200m markets; both routes are always considered, case by case. No number."},
+      "directness": 2
+    },
+    {
+      "question": {"it": "Vedete rinvii o ritardi nei progetti per il rialzo dei tassi?", "en": "Are you seeing project deferrals or delays from rising rates?"},
+      "answer_summary": {"it": "No: acqua potabile e sicurezza idrica vanno bene; solo il residenziale è più debole; i ritardi sono in linea con quanto previsto.", "en": "No: drinking water and water safety are doing well; only residential is weaker; delays are in line with what was planned."},
+      "directness": 4
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {"it": "Mercati finali", "en": "End markets"},
+      "from": {"it": "mercato da appiattito a leggermente in calo", "en": "market flat to slightly down"},
+      "to": {"it": "«l'economia e parte dei mercati non saranno un vento a favore nel 2027», mercato giù di un paio di punti", "en": "\"the economy and parts of our end markets will not be a tailwind in 2027\", market down a couple of points"},
+      "note": {"it": "Prima ammissione esplicita di un 2027 più difficile, anticipata prima della guidance di febbraio.", "en": "First explicit admission of a tougher 2027, ahead of the February guidance."}
+    },
+    {
+      "topic": {"it": "Margini incrementali", "en": "Incremental margins"},
+      "from": {"it": "35% a inizio anno, poi 40% nel T2", "en": "35% at the start of the year, then 40% in Q2"},
+      "to": {"it": "«40% e oltre» come parte stabile dell'algoritmo di crescita", "en": "\"40%-plus\" as a standing part of the growth algorithm"},
+      "note": {"it": "L'obiettivo sale per la terza volta, mentre i ricavi rallentano.", "en": "The target rises for the third time while sales slow."}
+    },
+    {
+      "topic": {"it": "Mercati adiacenti", "en": "Adjacencies"},
+      "from": {"it": "acquisizione di Intellihot per entrare nell'acqua calda", "en": "Intellihot acquisition to enter hot water"},
+      "to": {"it": "il «circuito dell'acqua calda» con la valvola digitale Runpoint, sviluppata in casa, e altri prodotti nel 2027", "en": "the \"hot-water loop\" with the in-house Runpoint digital valve, and more products in 2027"},
+      "note": {"it": "La crescita futura passa sempre più da nuove categorie.", "en": "Future growth increasingly relies on new categories."}
+    },
+    {
+      "topic": {"it": "Prezzi", "en": "Pricing"},
+      "from": {"it": "rincari straordinari legati ai dazi", "en": "extraordinary tariff-driven increases"},
+      "to": {"it": "prezzi «come di norma», un paio di punti nel 2027", "en": "pricing \"regular way\", a couple of points in 2027"},
+      "note": {"it": "Si chiude il sostegno dei prezzi alla crescita.", "en": "The price support to growth comes to an end."}
+    }
+  ],
+  "file": "ZWS_2026Q3.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}
