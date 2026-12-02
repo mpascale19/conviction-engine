@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-02T11:34:53+00:00",
- "changed_at": "2026-12-02T11:34:53+00:00",
+ "generated_at": "2026-12-02T14:34:31+00:00",
+ "changed_at": "2026-12-02T14:34:31+00:00",
  "groups": [
   {
    "nome": {
@@ -366,7 +366,7 @@
    {
     "id": "guid",
     "n": 75,
-    "rho": 0.64,
+    "rho": 0.634,
     "shift": 3.9
    },
    {
@@ -403,7 +403,7 @@
   "rho": {
    "med": 0.976,
    "p5": 0.926,
-   "min": 0.897
+   "min": 0.899
   },
   "top_overlap": {
    "med": 8,
@@ -20027,21 +20027,22 @@
  },
  "statements": {
   "companies": 399,
-  "releases": 27124,
-  "with_quotes": 16785,
+  "releases": 27126,
+  "with_quotes": 16787,
   "from": "2016-11-29",
   "pending": 0,
-  "updated": "2026-12-02T09:20:19+00:00",
+  "updated": "2026-12-02T12:01:32+00:00",
   "now": {
-   "up": 55,
+   "up": 56,
    "down": 67,
-   "usual": 180,
+   "usual": 179,
    "clash": [
     "ABT",
     "AR",
     "ATI",
     "CME",
     "DAR",
+    "DCI",
     "EBAY",
     "EL",
     "EMR",
@@ -20831,7 +20832,7 @@
  "history": {
   "complete": 400,
   "total": 400,
-  "tx_from": "2016-09-24",
+  "tx_from": "2016-09-25",
   "missing": 0
  },
  "short_interest": {
@@ -21354,9 +21355,9 @@
     "up": true
    },
    "last": {
-    "d": "2026-12-01",
-    "c": 101.33,
-    "v": 433000
+    "d": "2026-12-02",
+    "c": 101.27,
+    "v": 3819
    },
    "tx": 524,
    "buyers": 0,
@@ -21467,40 +21468,6 @@
    "cluster": false,
    "errors": 0,
    "next_report": "2027-02-17"
-  },
-  {
-   "ticker": "FWRD",
-   "name": "FORWARD AIR CORP",
-   "group": {
-    "it": "Piccole capitalizzazioni USA",
-    "en": "US small caps"
-   },
-   "score": 59,
-   "verdict": {
-    "it": "Leggermente rialzista",
-    "en": "Mildly bullish"
-   },
-   "confidence": "Alta",
-   "covered_pct": 100,
-   "driver": {
-    "name": {
-     "it": "Mercato",
-     "en": "Market"
-    },
-    "up": true
-   },
-   "last": {
-    "d": "2026-12-01",
-    "c": 22.45,
-    "v": 897600
-   },
-   "tx": 647,
-   "buyers": 0,
-   "sellers": 0,
-   "net_musd": 0.0,
-   "cluster": false,
-   "errors": 0,
-   "next_report": "2027-02-22"
   },
   {
    "ticker": "ZWS",
@@ -21945,6 +21912,40 @@
    "next_report": null
   },
   {
+   "ticker": "FWRD",
+   "name": "FORWARD AIR CORP",
+   "group": {
+    "it": "Piccole capitalizzazioni USA",
+    "en": "US small caps"
+   },
+   "score": 58,
+   "verdict": {
+    "it": "Leggermente rialzista",
+    "en": "Mildly bullish"
+   },
+   "confidence": "Alta",
+   "covered_pct": 100,
+   "driver": {
+    "name": {
+     "it": "Mercato",
+     "en": "Market"
+    },
+    "up": true
+   },
+   "last": {
+    "d": "2026-12-02",
+    "c": 22.49,
+    "v": 8196
+   },
+   "tx": 647,
+   "buyers": 0,
+   "sellers": 0,
+   "net_musd": 0.0,
+   "cluster": false,
+   "errors": 0,
+   "next_report": "2027-02-22"
+  },
+  {
    "ticker": "ACLS",
    "name": "AXCELIS TECHNOLOGIES INC",
    "group": {
@@ -22136,9 +22137,9 @@
     "up": true
    },
    "last": {
-    "d": "2026-12-01",
-    "c": 300.96,
-    "v": 226000
+    "d": "2026-12-02",
+    "c": 300.06,
+    "v": 5211
    },
    "tx": 667,
    "buyers": 0,
@@ -22147,6 +22148,40 @@
    "cluster": false,
    "errors": 0,
    "next_report": null
+  },
+  {
+   "ticker": "GIII",
+   "name": "G III APPAREL GROUP LTD /DE/",
+   "group": {
+    "it": "Piccole capitalizzazioni USA",
+    "en": "US small caps"
+   },
+   "score": 57,
+   "verdict": {
+    "it": "Leggermente rialzista",
+    "en": "Mildly bullish"
+   },
+   "confidence": "Media",
+   "covered_pct": 80,
+   "driver": {
+    "name": {
+     "it": "Settore",
+     "en": "Sector"
+    },
+    "up": true
+   },
+   "last": {
+    "d": "2026-12-02",
+    "c": 30.9,
+    "v": 2107
+   },
+   "tx": 348,
+   "buyers": 1,
+   "sellers": 0,
+   "net_musd": 1.118,
+   "cluster": false,
+   "errors": 0,
+   "next_report": "2026-12-08"
   },
   {
    "ticker": "BAC",
@@ -22340,9 +22375,9 @@
     "up": true
    },
    "last": {
-    "d": "2026-12-01",
-    "c": 14.01,
-    "v": 2338400
+    "d": "2026-12-02",
+    "c": 14.1,
+    "v": 7002
    },
    "tx": 275,
    "buyers": 0,
@@ -22374,9 +22409,9 @@
     "up": true
    },
    "last": {
-    "d": "2026-12-01",
-    "c": 29.38,
-    "v": 4108500
+    "d": "2026-12-02",
+    "c": 29.4,
+    "v": 2797
    },
    "tx": 179,
    "buyers": 0,
@@ -22385,40 +22420,6 @@
    "cluster": false,
    "errors": 0,
    "next_report": null
-  },
-  {
-   "ticker": "GIII",
-   "name": "G III APPAREL GROUP LTD /DE/",
-   "group": {
-    "it": "Piccole capitalizzazioni USA",
-    "en": "US small caps"
-   },
-   "score": 56,
-   "verdict": {
-    "it": "Leggermente rialzista",
-    "en": "Mildly bullish"
-   },
-   "confidence": "Media",
-   "covered_pct": 80,
-   "driver": {
-    "name": {
-     "it": "Settore",
-     "en": "Sector"
-    },
-    "up": true
-   },
-   "last": {
-    "d": "2026-12-01",
-    "c": 30.83,
-    "v": 419700
-   },
-   "tx": 348,
-   "buyers": 1,
-   "sellers": 0,
-   "net_musd": 1.118,
-   "cluster": false,
-   "errors": 0,
-   "next_report": "2026-12-08"
   },
   {
    "ticker": "INTC",
@@ -22850,9 +22851,9 @@
     "up": true
    },
    "last": {
-    "d": "2026-12-01",
-    "c": 17.79,
-    "v": 1934200
+    "d": "2026-12-02",
+    "c": 17.98,
+    "v": 7141
    },
    "tx": 543,
    "buyers": 0,
@@ -22884,9 +22885,9 @@
     "up": true
    },
    "last": {
-    "d": "2026-12-01",
-    "c": 48.34,
-    "v": 316900
+    "d": "2026-12-02",
+    "c": 48.14,
+    "v": 7005
    },
    "tx": 1005,
    "buyers": 0,
@@ -22918,9 +22919,9 @@
     "up": true
    },
    "last": {
-    "d": "2026-12-01",
-    "c": 78.53,
-    "v": 1302200
+    "d": "2026-12-02",
+    "c": 77.57,
+    "v": 9770
    },
    "tx": 1117,
    "buyers": 0,
@@ -23237,40 +23238,6 @@
    "next_report": null
   },
   {
-   "ticker": "UFCS",
-   "name": "UNITED FIRE GROUP INC",
-   "group": {
-    "it": "Piccole capitalizzazioni USA",
-    "en": "US small caps"
-   },
-   "score": 54,
-   "verdict": {
-    "it": "Nessuna convinzione chiara",
-    "en": "No clear conviction"
-   },
-   "confidence": "Media",
-   "covered_pct": 80,
-   "driver": {
-    "name": {
-     "it": "Mercato",
-     "en": "Market"
-    },
-    "up": true
-   },
-   "last": {
-    "d": "2026-12-01",
-    "c": 48.65,
-    "v": 219800
-   },
-   "tx": 590,
-   "buyers": 1,
-   "sellers": 1,
-   "net_musd": -0.306,
-   "cluster": false,
-   "errors": 0,
-   "next_report": null
-  },
-  {
    "ticker": "CRC",
    "name": "California Resources Corp",
    "group": {
@@ -23326,9 +23293,9 @@
     "up": true
    },
    "last": {
-    "d": "2026-12-01",
-    "c": 97.96,
-    "v": 1017700
+    "d": "2026-12-02",
+    "c": 98.5,
+    "v": 3077
    },
    "tx": 617,
    "buyers": 0,
@@ -23645,6 +23612,40 @@
    "next_report": null
   },
   {
+   "ticker": "UFCS",
+   "name": "UNITED FIRE GROUP INC",
+   "group": {
+    "it": "Piccole capitalizzazioni USA",
+    "en": "US small caps"
+   },
+   "score": 53,
+   "verdict": {
+    "it": "Nessuna convinzione chiara",
+    "en": "No clear conviction"
+   },
+   "confidence": "Media",
+   "covered_pct": 80,
+   "driver": {
+    "name": {
+     "it": "Mercato",
+     "en": "Market"
+    },
+    "up": true
+   },
+   "last": {
+    "d": "2026-12-02",
+    "c": 48.87,
+    "v": 438
+   },
+   "tx": 590,
+   "buyers": 1,
+   "sellers": 1,
+   "net_musd": -0.306,
+   "cluster": false,
+   "errors": 0,
+   "next_report": null
+  },
+  {
    "ticker": "NEOG",
    "name": "NEOGEN CORP",
    "group": {
@@ -23666,9 +23667,9 @@
     "up": true
    },
    "last": {
-    "d": "2026-12-01",
-    "c": 10.33,
-    "v": 2771300
+    "d": "2026-12-02",
+    "c": 10.515,
+    "v": 10806
    },
    "tx": 636,
    "buyers": 1,
@@ -24074,9 +24075,9 @@
     "up": true
    },
    "last": {
-    "d": "2026-12-01",
-    "c": 1.05,
-    "v": 5247700
+    "d": "2026-12-02",
+    "c": 1.0482,
+    "v": 72410
    },
    "tx": 583,
    "buyers": 0,
@@ -24176,14 +24177,14 @@
     "up": true
    },
    "last": {
-    "d": "2026-12-01",
+    "d": "2026-12-02",
     "c": 44.14,
-    "v": 345500
+    "v": 2077
    },
    "tx": 598,
    "buyers": 0,
-   "sellers": 1,
-   "net_musd": -0.024,
+   "sellers": 0,
+   "net_musd": 0.0,
    "cluster": false,
    "errors": 0,
    "next_report": null
@@ -24244,9 +24245,9 @@
     "up": false
    },
    "last": {
-    "d": "2026-12-01",
-    "c": 23.9,
-    "v": 1254000
+    "d": "2026-12-02",
+    "c": 23.89,
+    "v": 6812
    },
    "tx": 729,
    "buyers": 1,
@@ -25039,6 +25040,40 @@
    "next_report": null
   },
   {
+   "ticker": "FBP",
+   "name": "FIRST BANCORP /PR/",
+   "group": {
+    "it": "Piccole capitalizzazioni USA",
+    "en": "US small caps"
+   },
+   "score": 51,
+   "verdict": {
+    "it": "Nessuna convinzione chiara",
+    "en": "No clear conviction"
+   },
+   "confidence": "Media",
+   "covered_pct": 80,
+   "driver": {
+    "name": {
+     "it": "Mercato",
+     "en": "Market"
+    },
+    "up": true
+   },
+   "last": {
+    "d": "2026-12-02",
+    "c": 23.94,
+    "v": 6077
+   },
+   "tx": 1838,
+   "buyers": 0,
+   "sellers": 0,
+   "net_musd": 0.0,
+   "cluster": false,
+   "errors": 0,
+   "next_report": "2027-01-27"
+  },
+  {
    "ticker": "MC",
    "name": "Moelis & Co",
    "group": {
@@ -25054,15 +25089,15 @@
    "covered_pct": 80,
    "driver": {
     "name": {
-     "it": "Contesto di prezzo",
-     "en": "Price context"
+     "it": "Mercato",
+     "en": "Market"
     },
     "up": true
    },
    "last": {
-    "d": "2026-12-01",
-    "c": 52.79,
-    "v": 830100
+    "d": "2026-12-02",
+    "c": 52.8,
+    "v": 5407
    },
    "tx": 1068,
    "buyers": 0,
@@ -25094,9 +25129,9 @@
     "up": true
    },
    "last": {
-    "d": "2026-12-01",
-    "c": 25.62,
-    "v": 893600
+    "d": "2026-12-02",
+    "c": 25.87,
+    "v": 11550
    },
    "tx": 597,
    "buyers": 0,
@@ -25128,9 +25163,9 @@
     "up": true
    },
    "last": {
-    "d": "2026-12-01",
-    "c": 27.32,
-    "v": 2211600
+    "d": "2026-12-02",
+    "c": 27.0215,
+    "v": 26936
    },
    "tx": 927,
    "buyers": 0,
@@ -25162,9 +25197,9 @@
     "up": true
    },
    "last": {
-    "d": "2026-12-01",
-    "c": 304.76,
-    "v": 70900
+    "d": "2026-12-02",
+    "c": 303.33,
+    "v": 475
    },
    "tx": 622,
    "buyers": 0,
@@ -25230,9 +25265,9 @@
     "up": true
    },
    "last": {
-    "d": "2026-12-01",
-    "c": 43.54,
-    "v": 1558800
+    "d": "2026-12-02",
+    "c": 43.445,
+    "v": 13481
    },
    "tx": 993,
    "buyers": 0,
@@ -25264,9 +25299,9 @@
     "up": false
    },
    "last": {
-    "d": "2026-12-01",
-    "c": 21.65,
-    "v": 4116500
+    "d": "2026-12-02",
+    "c": 20.775,
+    "v": 125854
    },
    "tx": 1294,
    "buyers": 0,
@@ -26195,40 +26230,6 @@
    "next_report": null
   },
   {
-   "ticker": "FBP",
-   "name": "FIRST BANCORP /PR/",
-   "group": {
-    "it": "Piccole capitalizzazioni USA",
-    "en": "US small caps"
-   },
-   "score": 50,
-   "verdict": {
-    "it": "Nessuna convinzione chiara",
-    "en": "No clear conviction"
-   },
-   "confidence": "Media",
-   "covered_pct": 80,
-   "driver": {
-    "name": {
-     "it": "Mercato",
-     "en": "Market"
-    },
-    "up": true
-   },
-   "last": {
-    "d": "2026-12-01",
-    "c": 23.91,
-    "v": 1333100
-   },
-   "tx": 1841,
-   "buyers": 0,
-   "sellers": 1,
-   "net_musd": -0.75,
-   "cluster": false,
-   "errors": 0,
-   "next_report": "2027-01-27"
-  },
-  {
    "ticker": "PFS",
    "name": "PROVIDENT FINANCIAL SERVICES INC",
    "group": {
@@ -26250,9 +26251,9 @@
     "up": false
    },
    "last": {
-    "d": "2026-12-01",
-    "c": 21.71,
-    "v": 1251500
+    "d": "2026-12-02",
+    "c": 21.83,
+    "v": 10917
    },
    "tx": 1079,
    "buyers": 0,
@@ -26318,9 +26319,9 @@
     "up": true
    },
    "last": {
-    "d": "2026-12-01",
-    "c": 21.78,
-    "v": 1424800
+    "d": "2026-12-02",
+    "c": 22.065,
+    "v": 12335
    },
    "tx": 143,
    "buyers": 0,
@@ -26386,9 +26387,9 @@
     "up": false
    },
    "last": {
-    "d": "2026-12-01",
-    "c": 19.87,
-    "v": 1253400
+    "d": "2026-12-02",
+    "c": 19.852,
+    "v": 10336
    },
    "tx": 642,
    "buyers": 1,
@@ -26420,9 +26421,9 @@
     "up": true
    },
    "last": {
-    "d": "2026-12-01",
-    "c": 63.64,
-    "v": 1061800
+    "d": "2026-12-02",
+    "c": 64.46,
+    "v": 6122
    },
    "tx": 766,
    "buyers": 1,
@@ -27066,9 +27067,9 @@
     "up": false
    },
    "last": {
-    "d": "2026-12-01",
-    "c": 68.46,
-    "v": 1959000
+    "d": "2026-12-02",
+    "c": 68.365,
+    "v": 24345
    },
    "tx": 127,
    "buyers": 0,
@@ -27134,9 +27135,9 @@
     "up": false
    },
    "last": {
-    "d": "2026-12-01",
-    "c": 24.81,
-    "v": 664600
+    "d": "2026-12-02",
+    "c": 24.835,
+    "v": 5077
    },
    "tx": 572,
    "buyers": 0,
@@ -27168,9 +27169,9 @@
     "up": false
    },
    "last": {
-    "d": "2026-12-01",
-    "c": 188.19,
-    "v": 353700
+    "d": "2026-12-02",
+    "c": 188.515,
+    "v": 1666
    },
    "tx": 474,
    "buyers": 0,
@@ -27202,11 +27203,45 @@
     "up": false
    },
    "last": {
-    "d": "2026-12-01",
-    "c": 39.9,
-    "v": 1105100
+    "d": "2026-12-02",
+    "c": 39.88,
+    "v": 6722
    },
    "tx": 307,
+   "buyers": 0,
+   "sellers": 0,
+   "net_musd": 0.0,
+   "cluster": false,
+   "errors": 0,
+   "next_report": null
+  },
+  {
+   "ticker": "NOG",
+   "name": "NORTHERN OIL & GAS, INC.",
+   "group": {
+    "it": "Piccole capitalizzazioni USA",
+    "en": "US small caps"
+   },
+   "score": 49,
+   "verdict": {
+    "it": "Nessuna convinzione chiara",
+    "en": "No clear conviction"
+   },
+   "confidence": "Media",
+   "covered_pct": 80,
+   "driver": {
+    "name": {
+     "it": "Mercato",
+     "en": "Market"
+    },
+    "up": false
+   },
+   "last": {
+    "d": "2026-12-02",
+    "c": 23.9575,
+    "v": 9998
+   },
+   "tx": 733,
    "buyers": 0,
    "sellers": 0,
    "net_musd": 0.0,
@@ -27236,9 +27271,9 @@
     "up": false
    },
    "last": {
-    "d": "2026-12-01",
-    "c": 42.95,
-    "v": 526700
+    "d": "2026-12-02",
+    "c": 42.99,
+    "v": 1999
    },
    "tx": 404,
    "buyers": 0,
@@ -27270,9 +27305,9 @@
     "up": false
    },
    "last": {
-    "d": "2026-12-01",
-    "c": 27.78,
-    "v": 1755500
+    "d": "2026-12-02",
+    "c": 27.56,
+    "v": 7364
    },
    "tx": 531,
    "buyers": 0,
@@ -28222,9 +28257,9 @@
     "up": false
    },
    "last": {
-    "d": "2026-12-01",
-    "c": 181.48,
-    "v": 646500
+    "d": "2026-12-02",
+    "c": 182.9,
+    "v": 3482
    },
    "tx": 340,
    "buyers": 0,
@@ -28256,9 +28291,9 @@
     "up": false
    },
    "last": {
-    "d": "2026-12-01",
-    "c": 97.41,
-    "v": 477300
+    "d": "2026-12-02",
+    "c": 97.99,
+    "v": 6888
    },
    "tx": 719,
    "buyers": 0,
@@ -28290,48 +28325,14 @@
     "up": false
    },
    "last": {
-    "d": "2026-12-01",
-    "c": 81.95,
-    "v": 729500
+    "d": "2026-12-02",
+    "c": 81.915,
+    "v": 11339
    },
    "tx": 690,
    "buyers": 0,
    "sellers": 1,
    "net_musd": -0.338,
-   "cluster": false,
-   "errors": 0,
-   "next_report": null
-  },
-  {
-   "ticker": "NOG",
-   "name": "NORTHERN OIL & GAS, INC.",
-   "group": {
-    "it": "Piccole capitalizzazioni USA",
-    "en": "US small caps"
-   },
-   "score": 48,
-   "verdict": {
-    "it": "Nessuna convinzione chiara",
-    "en": "No clear conviction"
-   },
-   "confidence": "Media",
-   "covered_pct": 80,
-   "driver": {
-    "name": {
-     "it": "Mercato",
-     "en": "Market"
-    },
-    "up": false
-   },
-   "last": {
-    "d": "2026-12-01",
-    "c": 23.78,
-    "v": 1815600
-   },
-   "tx": 733,
-   "buyers": 0,
-   "sellers": 0,
-   "net_musd": 0.0,
    "cluster": false,
    "errors": 0,
    "next_report": null
@@ -28358,9 +28359,9 @@
     "up": false
    },
    "last": {
-    "d": "2026-12-01",
-    "c": 40.7,
-    "v": 263600
+    "d": "2026-12-02",
+    "c": 40.77,
+    "v": 4001
    },
    "tx": 459,
    "buyers": 0,
@@ -28392,9 +28393,9 @@
     "up": false
    },
    "last": {
-    "d": "2026-12-01",
-    "c": 4.55,
-    "v": 10410800
+    "d": "2026-12-02",
+    "c": 4.5201,
+    "v": 106272
    },
    "tx": 851,
    "buyers": 0,
@@ -28426,9 +28427,9 @@
     "up": false
    },
    "last": {
-    "d": "2026-12-01",
-    "c": 28.76,
-    "v": 774300
+    "d": "2026-12-02",
+    "c": 28.748,
+    "v": 6052
    },
    "tx": 610,
    "buyers": 0,
@@ -28460,9 +28461,9 @@
     "up": false
    },
    "last": {
-    "d": "2026-12-01",
-    "c": 33.45,
-    "v": 549300
+    "d": "2026-12-02",
+    "c": 34.92,
+    "v": 40786
    },
    "tx": 543,
    "buyers": 1,
@@ -29208,9 +29209,9 @@
     "up": false
    },
    "last": {
-    "d": "2026-12-01",
-    "c": 38.31,
-    "v": 550200
+    "d": "2026-12-02",
+    "c": 38.32,
+    "v": 4139
    },
    "tx": 358,
    "buyers": 0,
@@ -29242,9 +29243,9 @@
     "up": false
    },
    "last": {
-    "d": "2026-12-01",
-    "c": 171.18,
-    "v": 504000
+    "d": "2026-12-02",
+    "c": 171.33,
+    "v": 1494
    },
    "tx": 1071,
    "buyers": 0,
@@ -29276,9 +29277,9 @@
     "up": false
    },
    "last": {
-    "d": "2026-12-01",
-    "c": 18.47,
-    "v": 844800
+    "d": "2026-12-02",
+    "c": 18.535,
+    "v": 6312
    },
    "tx": 229,
    "buyers": 0,
@@ -29310,14 +29311,14 @@
     "up": false
    },
    "last": {
-    "d": "2026-12-01",
-    "c": 15.24,
-    "v": 1654700
+    "d": "2026-12-02",
+    "c": 15.185,
+    "v": 3377
    },
    "tx": 578,
    "buyers": 0,
-   "sellers": 1,
-   "net_musd": -0.151,
+   "sellers": 0,
+   "net_musd": 0.0,
    "cluster": false,
    "errors": 0,
    "next_report": "2027-02-03"
@@ -29344,9 +29345,9 @@
     "up": false
    },
    "last": {
-    "d": "2026-12-01",
-    "c": 22.06,
-    "v": 5858600
+    "d": "2026-12-02",
+    "c": 21.855,
+    "v": 76772
    },
    "tx": 806,
    "buyers": 0,
@@ -29378,9 +29379,9 @@
     "up": false
    },
    "last": {
-    "d": "2026-12-01",
-    "c": 7.09,
-    "v": 1849500
+    "d": "2026-12-02",
+    "c": 7.055,
+    "v": 23372
    },
    "tx": 447,
    "buyers": 0,
@@ -29412,9 +29413,9 @@
     "up": false
    },
    "last": {
-    "d": "2026-12-01",
-    "c": 27.69,
-    "v": 845200
+    "d": "2026-12-02",
+    "c": 27.73,
+    "v": 7433
    },
    "tx": 1142,
    "buyers": 0,
@@ -29446,9 +29447,9 @@
     "up": false
    },
    "last": {
-    "d": "2026-12-01",
+    "d": "2026-12-02",
     "c": 36.35,
-    "v": 2584800
+    "v": 29568
    },
    "tx": 435,
    "buyers": 0,
@@ -30432,9 +30433,9 @@
     "up": false
    },
    "last": {
-    "d": "2026-12-01",
-    "c": 26.03,
-    "v": 913600
+    "d": "2026-12-02",
+    "c": 26.1203,
+    "v": 3657
    },
    "tx": 436,
    "buyers": 0,
@@ -30466,14 +30467,14 @@
     "up": false
    },
    "last": {
-    "d": "2026-12-01",
-    "c": 55.88,
-    "v": 146400
+    "d": "2026-12-02",
+    "c": 55.94,
+    "v": 3017
    },
    "tx": 844,
-   "buyers": 3,
+   "buyers": 2,
    "sellers": 0,
-   "net_musd": 0.032,
+   "net_musd": 0.007,
    "cluster": false,
    "errors": 0,
    "next_report": "2027-01-20"
@@ -30500,9 +30501,9 @@
     "up": false
    },
    "last": {
-    "d": "2026-12-01",
-    "c": 17.23,
-    "v": 3013800
+    "d": "2026-12-02",
+    "c": 17.16,
+    "v": 14310
    },
    "tx": 551,
    "buyers": 0,
@@ -30534,9 +30535,9 @@
     "up": false
    },
    "last": {
-    "d": "2026-12-01",
-    "c": 33.55,
-    "v": 575400
+    "d": "2026-12-02",
+    "c": 33.3125,
+    "v": 17918
    },
    "tx": 826,
    "buyers": 0,
@@ -30581,6 +30582,40 @@
    "next_report": "2026-12-16"
   },
   {
+   "ticker": "BFAM",
+   "name": "BRIGHT HORIZONS FAMILY SOLUTIONS INC.",
+   "group": {
+    "it": "Piccole capitalizzazioni USA",
+    "en": "US small caps"
+   },
+   "score": 46,
+   "verdict": {
+    "it": "Nessuna convinzione chiara",
+    "en": "No clear conviction"
+   },
+   "confidence": "Media",
+   "covered_pct": 80,
+   "driver": {
+    "name": {
+     "it": "Mercato",
+     "en": "Market"
+    },
+    "up": false
+   },
+   "last": {
+    "d": "2026-12-02",
+    "c": 50.24,
+    "v": 7357
+   },
+   "tx": 882,
+   "buyers": 0,
+   "sellers": 1,
+   "net_musd": -0.287,
+   "cluster": false,
+   "errors": 0,
+   "next_report": null
+  },
+  {
    "ticker": "CBRL",
    "name": "CRACKER BARREL OLD COUNTRY STORE, INC",
    "group": {
@@ -30602,9 +30637,9 @@
     "up": false
    },
    "last": {
-    "d": "2026-12-01",
-    "c": 76.7,
-    "v": 1047800
+    "d": "2026-12-02",
+    "c": 75.853,
+    "v": 72733
    },
    "tx": 568,
    "buyers": 0,
@@ -30636,9 +30671,9 @@
     "up": false
    },
    "last": {
-    "d": "2026-12-01",
-    "c": 16.48,
-    "v": 1620600
+    "d": "2026-12-02",
+    "c": 16.675,
+    "v": 52169
    },
    "tx": 571,
    "buyers": 0,
@@ -31180,9 +31215,9 @@
     "up": false
    },
    "last": {
-    "d": "2026-12-01",
-    "c": 14.33,
-    "v": 1236400
+    "d": "2026-12-02",
+    "c": 14.34,
+    "v": 7755
    },
    "tx": 727,
    "buyers": 0,
@@ -31214,9 +31249,9 @@
     "up": false
    },
    "last": {
-    "d": "2026-12-01",
-    "c": 13.91,
-    "v": 2314800
+    "d": "2026-12-02",
+    "c": 13.94,
+    "v": 478569
    },
    "tx": 455,
    "buyers": 0,
@@ -31248,9 +31283,9 @@
     "up": false
    },
    "last": {
-    "d": "2026-12-01",
-    "c": 55.6,
-    "v": 614900
+    "d": "2026-12-02",
+    "c": 55.9,
+    "v": 12073
    },
    "tx": 123,
    "buyers": 0,
@@ -31282,9 +31317,9 @@
     "up": false
    },
    "last": {
-    "d": "2026-12-01",
-    "c": 193.46,
-    "v": 546500
+    "d": "2026-12-02",
+    "c": 192.07,
+    "v": 6805
    },
    "tx": 1325,
    "buyers": 0,
@@ -31324,40 +31359,6 @@
    "buyers": 0,
    "sellers": 0,
    "net_musd": 0.0,
-   "cluster": false,
-   "errors": 0,
-   "next_report": null
-  },
-  {
-   "ticker": "BFAM",
-   "name": "BRIGHT HORIZONS FAMILY SOLUTIONS INC.",
-   "group": {
-    "it": "Piccole capitalizzazioni USA",
-    "en": "US small caps"
-   },
-   "score": 45,
-   "verdict": {
-    "it": "Leggermente ribassista",
-    "en": "Mildly bearish"
-   },
-   "confidence": "Media",
-   "covered_pct": 80,
-   "driver": {
-    "name": {
-     "it": "Mercato",
-     "en": "Market"
-    },
-    "up": false
-   },
-   "last": {
-    "d": "2026-12-01",
-    "c": 49.54,
-    "v": 1041300
-   },
-   "tx": 882,
-   "buyers": 0,
-   "sellers": 1,
-   "net_musd": -0.723,
    "cluster": false,
    "errors": 0,
    "next_report": null
@@ -32472,9 +32473,9 @@
     "up": false
    },
    "last": {
-    "d": "2026-12-01",
-    "c": 47.12,
-    "v": 515800
+    "d": "2026-12-02",
+    "c": 46.91,
+    "v": 14574
    },
    "tx": 655,
    "buyers": 0,
@@ -32506,9 +32507,9 @@
     "up": false
    },
    "last": {
-    "d": "2026-12-01",
-    "c": 76.55,
-    "v": 417700
+    "d": "2026-12-02",
+    "c": 78.105,
+    "v": 4505
    },
    "tx": 838,
    "buyers": 0,
@@ -32540,9 +32541,9 @@
     "up": false
    },
    "last": {
-    "d": "2026-12-01",
-    "c": 31.87,
-    "v": 1122000
+    "d": "2026-12-02",
+    "c": 32.27,
+    "v": 12762
    },
    "tx": 663,
    "buyers": 0,
@@ -33186,9 +33187,9 @@
     "up": false
    },
    "last": {
-    "d": "2026-12-01",
-    "c": 30.35,
-    "v": 2351200
+    "d": "2026-12-02",
+    "c": 30.42,
+    "v": 12056
    },
    "tx": 56,
    "buyers": 0,
@@ -33560,9 +33561,9 @@
     "up": false
    },
    "last": {
-    "d": "2026-12-01",
-    "c": 36.23,
-    "v": 1074000
+    "d": "2026-12-02",
+    "c": 36.61,
+    "v": 4388
    },
    "tx": 620,
    "buyers": 0,
@@ -34172,14 +34173,14 @@
     "up": false
    },
    "last": {
-    "d": "2026-12-01",
-    "c": 13.87,
-    "v": 23552100
+    "d": "2026-12-02",
+    "c": 13.97,
+    "v": 106150
    },
    "tx": 330,
    "buyers": 0,
-   "sellers": 3,
-   "net_musd": -721.811,
+   "sellers": 2,
+   "net_musd": -721.27,
    "cluster": false,
    "errors": 0,
    "next_report": null
@@ -34206,9 +34207,9 @@
     "up": false
    },
    "last": {
-    "d": "2026-12-01",
-    "c": 5.77,
-    "v": 4838900
+    "d": "2026-12-02",
+    "c": 6.02,
+    "v": 104495
    },
    "tx": 165,
    "buyers": 0,
