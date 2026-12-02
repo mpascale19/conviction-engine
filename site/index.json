@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-02T08:47:02+00:00",
- "changed_at": "2026-12-02T08:47:02+00:00",
+ "generated_at": "2026-12-02T09:44:28+00:00",
+ "changed_at": "2026-12-02T09:44:28+00:00",
  "groups": [
   {
    "nome": {
@@ -365,26 +365,26 @@
   "drop": [
    {
     "id": "guid",
-    "n": 68,
-    "rho": 0.648,
+    "n": 75,
+    "rho": 0.64,
     "shift": 3.9
    },
    {
     "id": "market",
     "n": 400,
-    "rho": 0.747,
+    "rho": 0.766,
     "shift": 2.6
    },
    {
     "id": "insider",
     "n": 400,
-    "rho": 0.886,
-    "shift": 2.8
+    "rho": 0.888,
+    "shift": 2.9
    },
    {
     "id": "sector",
     "n": 400,
-    "rho": 0.966,
+    "rho": 0.967,
     "shift": 0.9
    },
    {
@@ -401,13 +401,13 @@
    }
   ],
   "rho": {
-   "med": 0.975,
-   "p5": 0.923,
-   "min": 0.894
+   "med": 0.976,
+   "p5": 0.926,
+   "min": 0.898
   },
   "top_overlap": {
    "med": 8,
-   "min": 5
+   "min": 4
   },
   "width_med": 4,
   "kept_avg": 88
@@ -20031,7 +20031,7 @@
   "with_quotes": 16785,
   "from": "2016-11-29",
   "pending": 0,
-  "updated": "2026-12-02T05:55:53+00:00",
+  "updated": "2026-12-02T09:20:19+00:00",
   "now": {
    "up": 55,
    "down": 67,
@@ -21129,6 +21129,40 @@
    "next_report": "2026-12-17"
   },
   {
+   "ticker": "AVGO",
+   "name": "Broadcom Inc.",
+   "group": {
+    "it": "Semiconduttori e apparecchiature",
+    "en": "Semiconductors and equipment"
+   },
+   "score": 60,
+   "verdict": {
+    "it": "Leggermente rialzista",
+    "en": "Mildly bullish"
+   },
+   "confidence": "Alta",
+   "covered_pct": 100,
+   "driver": {
+    "name": {
+     "it": "Guidance e tono",
+     "en": "Guidance and tone"
+    },
+    "up": true
+   },
+   "last": {
+    "d": "2026-12-01",
+    "c": 341.86,
+    "v": 26325400
+   },
+   "tx": 1507,
+   "buyers": 0,
+   "sellers": 0,
+   "net_musd": 0.0,
+   "cluster": false,
+   "errors": 0,
+   "next_report": "2026-12-09"
+  },
+  {
    "ticker": "NOW",
    "name": "ServiceNow, Inc.",
    "group": {
@@ -21467,6 +21501,40 @@
    "cluster": false,
    "errors": 0,
    "next_report": "2027-02-22"
+  },
+  {
+   "ticker": "ZWS",
+   "name": "Zurn Elkay Water Solutions Corp",
+   "group": {
+    "it": "Piccole capitalizzazioni USA",
+    "en": "US small caps"
+   },
+   "score": 59,
+   "verdict": {
+    "it": "Leggermente rialzista",
+    "en": "Mildly bullish"
+   },
+   "confidence": "Alta",
+   "covered_pct": 100,
+   "driver": {
+    "name": {
+     "it": "Mercato",
+     "en": "Market"
+    },
+    "up": true
+   },
+   "last": {
+    "d": "2026-12-01",
+    "c": 46.41,
+    "v": 1055300
+   },
+   "tx": 872,
+   "buyers": 0,
+   "sellers": 2,
+   "net_musd": -0.443,
+   "cluster": false,
+   "errors": 0,
+   "next_report": null
   },
   {
    "ticker": "ORCL",
@@ -22013,6 +22081,40 @@
    "next_report": null
   },
   {
+   "ticker": "QLYS",
+   "name": "QUALYS, INC.",
+   "group": {
+    "it": "Medie capitalizzazioni USA",
+    "en": "US mid caps"
+   },
+   "score": 57,
+   "verdict": {
+    "it": "Leggermente rialzista",
+    "en": "Mildly bullish"
+   },
+   "confidence": "Alta",
+   "covered_pct": 100,
+   "driver": {
+    "name": {
+     "it": "Guidance e tono",
+     "en": "Guidance and tone"
+    },
+    "up": true
+   },
+   "last": {
+    "d": "2026-12-01",
+    "c": 207.39,
+    "v": 705100
+   },
+   "tx": 2004,
+   "buyers": 0,
+   "sellers": 0,
+   "net_musd": 0.0,
+   "cluster": false,
+   "errors": 0,
+   "next_report": null
+  },
+  {
    "ticker": "MYRG",
    "name": "MYR GROUP INC.",
    "group": {
@@ -22115,6 +22217,40 @@
    "next_report": "2026-12-02"
   },
   {
+   "ticker": "ISRG",
+   "name": "INTUITIVE SURGICAL INC",
+   "group": {
+    "it": "Sanità",
+    "en": "Health care"
+   },
+   "score": 56,
+   "verdict": {
+    "it": "Leggermente rialzista",
+    "en": "Mildly bullish"
+   },
+   "confidence": "Alta",
+   "covered_pct": 100,
+   "driver": {
+    "name": {
+     "it": "Guidance e tono",
+     "en": "Guidance and tone"
+    },
+    "up": true
+   },
+   "last": {
+    "d": "2026-12-01",
+    "c": 416.49,
+    "v": 2136200
+   },
+   "tx": 2655,
+   "buyers": 0,
+   "sellers": 0,
+   "net_musd": 0.0,
+   "cluster": false,
+   "errors": 0,
+   "next_report": null
+  },
+  {
    "ticker": "AMG",
    "name": "AFFILIATED MANAGERS GROUP, INC.",
    "group": {
@@ -22147,6 +22283,40 @@
    "cluster": false,
    "errors": 0,
    "next_report": "2027-02-11"
+  },
+  {
+   "ticker": "FCN",
+   "name": "FTI CONSULTING, INC",
+   "group": {
+    "it": "Medie capitalizzazioni USA",
+    "en": "US mid caps"
+   },
+   "score": 56,
+   "verdict": {
+    "it": "Leggermente rialzista",
+    "en": "Mildly bullish"
+   },
+   "confidence": "Alta",
+   "covered_pct": 100,
+   "driver": {
+    "name": {
+     "it": "Guidance e tono",
+     "en": "Guidance and tone"
+    },
+    "up": true
+   },
+   "last": {
+    "d": "2026-12-01",
+    "c": 206.46,
+    "v": 413900
+   },
+   "tx": 582,
+   "buyers": 0,
+   "sellers": 1,
+   "net_musd": -1.349,
+   "cluster": false,
+   "errors": 0,
+   "next_report": null
   },
   {
    "ticker": "DNOW",
@@ -22212,40 +22382,6 @@
    "buyers": 0,
    "sellers": 0,
    "net_musd": 0.0,
-   "cluster": false,
-   "errors": 0,
-   "next_report": null
-  },
-  {
-   "ticker": "ZWS",
-   "name": "Zurn Elkay Water Solutions Corp",
-   "group": {
-    "it": "Piccole capitalizzazioni USA",
-    "en": "US small caps"
-   },
-   "score": 56,
-   "verdict": {
-    "it": "Leggermente rialzista",
-    "en": "Mildly bullish"
-   },
-   "confidence": "Media",
-   "covered_pct": 80,
-   "driver": {
-    "name": {
-     "it": "Mercato",
-     "en": "Market"
-    },
-    "up": true
-   },
-   "last": {
-    "d": "2026-12-01",
-    "c": 46.41,
-    "v": 1055300
-   },
-   "tx": 872,
-   "buyers": 0,
-   "sellers": 2,
-   "net_musd": -0.443,
    "cluster": false,
    "errors": 0,
    "next_report": null
@@ -22455,6 +22591,40 @@
    "next_report": null
   },
   {
+   "ticker": "EQH",
+   "name": "Equitable Holdings, Inc.",
+   "group": {
+    "it": "Medie capitalizzazioni USA",
+    "en": "US mid caps"
+   },
+   "score": 55,
+   "verdict": {
+    "it": "Leggermente rialzista",
+    "en": "Mildly bullish"
+   },
+   "confidence": "Alta",
+   "covered_pct": 100,
+   "driver": {
+    "name": {
+     "it": "Guidance e tono",
+     "en": "Guidance and tone"
+    },
+    "up": true
+   },
+   "last": {
+    "d": "2026-12-01",
+    "c": 54.86,
+    "v": 2022600
+   },
+   "tx": 873,
+   "buyers": 0,
+   "sellers": 5,
+   "net_musd": -2.152,
+   "cluster": false,
+   "errors": 0,
+   "next_report": null
+  },
+  {
    "ticker": "LNTH",
    "name": "Lantheus Holdings, Inc.",
    "group": {
@@ -22552,6 +22722,40 @@
    "buyers": 1,
    "sellers": 1,
    "net_musd": 0.395,
+   "cluster": false,
+   "errors": 0,
+   "next_report": null
+  },
+  {
+   "ticker": "LAD",
+   "name": "LITHIA MOTORS INC",
+   "group": {
+    "it": "Medie capitalizzazioni USA",
+    "en": "US mid caps"
+   },
+   "score": 55,
+   "verdict": {
+    "it": "Leggermente rialzista",
+    "en": "Mildly bullish"
+   },
+   "confidence": "Alta",
+   "covered_pct": 100,
+   "driver": {
+    "name": {
+     "it": "Guidance e tono",
+     "en": "Guidance and tone"
+    },
+    "up": true
+   },
+   "last": {
+    "d": "2026-12-01",
+    "c": 297.06,
+    "v": 190900
+   },
+   "tx": 648,
+   "buyers": 0,
+   "sellers": 2,
+   "net_musd": -0.147,
    "cluster": false,
    "errors": 0,
    "next_report": null
@@ -23305,40 +23509,6 @@
    "next_report": null
   },
   {
-   "ticker": "QLYS",
-   "name": "QUALYS, INC.",
-   "group": {
-    "it": "Medie capitalizzazioni USA",
-    "en": "US mid caps"
-   },
-   "score": 53,
-   "verdict": {
-    "it": "Nessuna convinzione chiara",
-    "en": "No clear conviction"
-   },
-   "confidence": "Media",
-   "covered_pct": 80,
-   "driver": {
-    "name": {
-     "it": "Mercato",
-     "en": "Market"
-    },
-    "up": true
-   },
-   "last": {
-    "d": "2026-12-01",
-    "c": 207.39,
-    "v": 705100
-   },
-   "tx": 2004,
-   "buyers": 0,
-   "sellers": 0,
-   "net_musd": 0.0,
-   "cluster": false,
-   "errors": 0,
-   "next_report": null
-  },
-  {
    "ticker": "FFIN",
    "name": "FIRST FINANCIAL BANKSHARES INC",
    "group": {
@@ -23509,40 +23679,6 @@
    "next_report": "2027-01-14"
   },
   {
-   "ticker": "AVGO",
-   "name": "Broadcom Inc.",
-   "group": {
-    "it": "Semiconduttori e apparecchiature",
-    "en": "Semiconductors and equipment"
-   },
-   "score": 52,
-   "verdict": {
-    "it": "Nessuna convinzione chiara",
-    "en": "No clear conviction"
-   },
-   "confidence": "Media",
-   "covered_pct": 80,
-   "driver": {
-    "name": {
-     "it": "Contesto di prezzo",
-     "en": "Price context"
-    },
-    "up": true
-   },
-   "last": {
-    "d": "2026-12-01",
-    "c": 341.86,
-    "v": 26325400
-   },
-   "tx": 1507,
-   "buyers": 0,
-   "sellers": 0,
-   "net_musd": 0.0,
-   "cluster": false,
-   "errors": 0,
-   "next_report": "2026-12-09"
-  },
-  {
    "ticker": "VECO",
    "name": "VEECO INSTRUMENTS INC",
    "group": {
@@ -23677,40 +23813,6 @@
    "cluster": false,
    "errors": 0,
    "next_report": "2027-01-20"
-  },
-  {
-   "ticker": "ISRG",
-   "name": "INTUITIVE SURGICAL INC",
-   "group": {
-    "it": "Sanità",
-    "en": "Health care"
-   },
-   "score": 52,
-   "verdict": {
-    "it": "Nessuna convinzione chiara",
-    "en": "No clear conviction"
-   },
-   "confidence": "Media",
-   "covered_pct": 80,
-   "driver": {
-    "name": {
-     "it": "Contesto di prezzo",
-     "en": "Price context"
-    },
-    "up": true
-   },
-   "last": {
-    "d": "2026-12-01",
-    "c": 416.49,
-    "v": 2136200
-   },
-   "tx": 2655,
-   "buyers": 0,
-   "sellers": 0,
-   "net_musd": 0.0,
-   "cluster": false,
-   "errors": 0,
-   "next_report": null
   },
   {
    "ticker": "LMT",
@@ -23883,40 +23985,6 @@
    "next_report": "2026-12-03"
   },
   {
-   "ticker": "EQH",
-   "name": "Equitable Holdings, Inc.",
-   "group": {
-    "it": "Medie capitalizzazioni USA",
-    "en": "US mid caps"
-   },
-   "score": 52,
-   "verdict": {
-    "it": "Nessuna convinzione chiara",
-    "en": "No clear conviction"
-   },
-   "confidence": "Media",
-   "covered_pct": 80,
-   "driver": {
-    "name": {
-     "it": "Mercato",
-     "en": "Market"
-    },
-    "up": true
-   },
-   "last": {
-    "d": "2026-12-01",
-    "c": 54.86,
-    "v": 2022600
-   },
-   "tx": 873,
-   "buyers": 0,
-   "sellers": 5,
-   "net_musd": -2.152,
-   "cluster": false,
-   "errors": 0,
-   "next_report": null
-  },
-  {
    "ticker": "THC",
    "name": "TENET HEALTHCARE CORP",
    "group": {
@@ -23946,74 +24014,6 @@
    "buyers": 0,
    "sellers": 4,
    "net_musd": -6.393,
-   "cluster": false,
-   "errors": 0,
-   "next_report": null
-  },
-  {
-   "ticker": "FCN",
-   "name": "FTI CONSULTING, INC",
-   "group": {
-    "it": "Medie capitalizzazioni USA",
-    "en": "US mid caps"
-   },
-   "score": 52,
-   "verdict": {
-    "it": "Nessuna convinzione chiara",
-    "en": "No clear conviction"
-   },
-   "confidence": "Media",
-   "covered_pct": 80,
-   "driver": {
-    "name": {
-     "it": "Contesto di prezzo",
-     "en": "Price context"
-    },
-    "up": true
-   },
-   "last": {
-    "d": "2026-12-01",
-    "c": 206.46,
-    "v": 413900
-   },
-   "tx": 582,
-   "buyers": 0,
-   "sellers": 1,
-   "net_musd": -1.349,
-   "cluster": false,
-   "errors": 0,
-   "next_report": null
-  },
-  {
-   "ticker": "LAD",
-   "name": "LITHIA MOTORS INC",
-   "group": {
-    "it": "Medie capitalizzazioni USA",
-    "en": "US mid caps"
-   },
-   "score": 52,
-   "verdict": {
-    "it": "Nessuna convinzione chiara",
-    "en": "No clear conviction"
-   },
-   "confidence": "Media",
-   "covered_pct": 80,
-   "driver": {
-    "name": {
-     "it": "Mercato",
-     "en": "Market"
-    },
-    "up": true
-   },
-   "last": {
-    "d": "2026-12-01",
-    "c": 297.06,
-    "v": 190900
-   },
-   "tx": 648,
-   "buyers": 0,
-   "sellers": 2,
-   "net_musd": -0.147,
    "cluster": false,
    "errors": 0,
    "next_report": null
