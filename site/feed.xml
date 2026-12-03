@@ -5,8 +5,144 @@
   <link>https://mpascale19.github.io/conviction-engine/?lang=it</link>
   <description>Gli acquisti sul mercato degli insider delle aziende americane seguite dal sito, dai Form 4 depositati alla SEC, con il punteggio di convinzione del momento. Strumento didattico, non una raccomandazione di investimento.</description>
   <language>it</language>
-  <lastBuildDate>Thu, 03 Dec 2026 17:24:13 GMT</lastBuildDate>
+  <lastBuildDate>Thu, 03 Dec 2026 19:19:52 GMT</lastBuildDate>
   <atom:link href="https://mpascale19.github.io/conviction-engine/feed.xml" rel="self" type="application/rss+xml" />
+  <item>
+   <title>UVV: Diel Steven S. (See Remarks) compra per 330.622 $</title>
+   <link>https://mpascale19.github.io/conviction-engine/?lang=it#UVV</link>
+   <description>UNIVERSAL CORP. Acquisto sul mercato del 30 novembre 2026: 10.000 azioni a 33,06 $ in media, 330.622 $ in tutto. Punteggio dell'azienda in quel momento: 48/100, nessuna convinzione chiara.</description>
+   <category>acquisto</category>
+   <guid isPermaLink="false">UVV-2026-11-30-diel-steven-s-buy</guid>
+   <pubDate>Thu, 03 Dec 2026 19:19:52 GMT</pubDate>
+  </item>
+  <item>
+   <title>UFCS: MILLIGAN GEORGE D (Director) compra per 237.050 $</title>
+   <link>https://mpascale19.github.io/conviction-engine/?lang=it#UFCS</link>
+   <description>UNITED FIRE GROUP INC. Acquisto sul mercato del 6 novembre 2026: 5.000 azioni a 47,41 $ in media, 237.050 $ in tutto. Punteggio dell'azienda in quel momento: 56/100, leggermente rialzista.</description>
+   <category>acquisto</category>
+   <guid isPermaLink="false">UFCS-2026-11-06-milligan-george-d-buy</guid>
+   <pubDate>Thu, 03 Dec 2026 19:19:52 GMT</pubDate>
+  </item>
+  <item>
+   <title>TFC: Lyons Michael P. (President &amp; CEO) compra per 1,2 milioni $</title>
+   <link>https://mpascale19.github.io/conviction-engine/?lang=it#TFC</link>
+   <description>TRUIST FINANCIAL CORP. Acquisto sul mercato del 28 ottobre 2026: 25.000 azioni a 48,36 $ in media, 1,2 milioni $ in tutto. Punteggio dell'azienda in quel momento: 52/100, nessuna convinzione chiara.</description>
+   <category>acquisto</category>
+   <guid isPermaLink="false">TFC-2026-10-28-lyons-michael-p-buy</guid>
+   <pubDate>Thu, 03 Dec 2026 19:19:52 GMT</pubDate>
+  </item>
+  <item>
+   <title>TEAM: Cannon-Brookes Michael (CEO, Co-Founder) compra per 1,9 milioni $</title>
+   <link>https://mpascale19.github.io/conviction-engine/?lang=it#TEAM</link>
+   <description>Atlassian Corp. Acquisto sul mercato del 1 dicembre 2026: 13.400 azioni a 144,27 $ in media, 1,9 milioni $ in tutto. Punteggio dell'azienda in quel momento: 64/100, leggermente rialzista.</description>
+   <category>acquisto</category>
+   <guid isPermaLink="false">TEAM-2026-12-01-cannon-brookes-michael-buy</guid>
+   <pubDate>Thu, 03 Dec 2026 19:19:52 GMT</pubDate>
+  </item>
+  <item>
+   <title>TEAM: Cannon-Brookes Michael (CEO, Co-Founder) compra per 2,0 milioni $</title>
+   <link>https://mpascale19.github.io/conviction-engine/?lang=it#TEAM</link>
+   <description>Atlassian Corp. Acquisto sul mercato del 30 novembre 2026: 13.400 azioni a 145,74 $ in media, 2,0 milioni $ in tutto. Punteggio dell'azienda in quel momento: 64/100, leggermente rialzista.</description>
+   <category>acquisto</category>
+   <guid isPermaLink="false">TEAM-2026-11-30-cannon-brookes-michael-buy</guid>
+   <pubDate>Thu, 03 Dec 2026 19:19:52 GMT</pubDate>
+  </item>
+  <item>
+   <title>TEAM: Cannon-Brookes Michael (CEO, Co-Founder) compra per 1,9 milioni $</title>
+   <link>https://mpascale19.github.io/conviction-engine/?lang=it#TEAM</link>
+   <description>Atlassian Corp. Acquisto sul mercato del 25 novembre 2026: 13.400 azioni a 138,85 $ in media, 1,9 milioni $ in tutto. Punteggio dell'azienda in quel momento: 64/100, leggermente rialzista.</description>
+   <category>acquisto</category>
+   <guid isPermaLink="false">TEAM-2026-11-25-cannon-brookes-michael-buy</guid>
+   <pubDate>Thu, 03 Dec 2026 19:19:52 GMT</pubDate>
+  </item>
+  <item>
+   <title>ITT: Berryman Kevin C (Director) compra per 501.561 $</title>
+   <link>https://mpascale19.github.io/conviction-engine/?lang=it#ITT</link>
+   <description>ITT INC. Acquisto sul mercato del 18 novembre 2026: 2.390 azioni a 209,86 $ in media, 501.561 $ in tutto. Punteggio dell'azienda in quel momento: 55/100, leggermente rialzista.</description>
+   <category>acquisto</category>
+   <guid isPermaLink="false">ITT-2026-11-18-berryman-kevin-c-buy</guid>
+   <pubDate>Thu, 03 Dec 2026 19:19:52 GMT</pubDate>
+  </item>
+  <item>
+   <title>GME: Cohen Ryan (President, CEO and Chairman) compra per 22,8 milioni $</title>
+   <link>https://mpascale19.github.io/conviction-engine/?lang=it#GME</link>
+   <description>GameStop Corp. Acquisto sul mercato del 13 ottobre 2026: 844.130 azioni a 26,98 $ in media, 22,8 milioni $ in tutto. Fa parte di un cluster di acquisti. Punteggio dell'azienda in quel momento: 65/100, convinzione rialzista moderata.</description>
+   <category>acquisto</category>
+   <guid isPermaLink="false">GME-2026-10-13-cohen-ryan-buy</guid>
+   <pubDate>Thu, 03 Dec 2026 19:19:52 GMT</pubDate>
+  </item>
+  <item>
+   <title>FFIN: Davis Sally Pope (Director) compra per 50.796 $</title>
+   <link>https://mpascale19.github.io/conviction-engine/?lang=it#FFIN</link>
+   <description>FIRST FINANCIAL BANKSHARES INC. Acquisto sul mercato del 17 novembre 2026: 1.700 azioni a 29,88 $ in media, 50.796 $ in tutto. Fa parte di un cluster di acquisti. Punteggio dell'azienda in quel momento: 53/100, nessuna convinzione chiara.</description>
+   <category>acquisto</category>
+   <guid isPermaLink="false">FFIN-2026-11-17-davis-sally-pope-buy</guid>
+   <pubDate>Thu, 03 Dec 2026 19:19:52 GMT</pubDate>
+  </item>
+  <item>
+   <title>FFIN: Edwards Murray Hamilton (Director) compra per 24.423 $</title>
+   <link>https://mpascale19.github.io/conviction-engine/?lang=it#FFIN</link>
+   <description>FIRST FINANCIAL BANKSHARES INC. Acquisto sul mercato del 30 ottobre 2026: 800 azioni a 30,53 $ in media, 24.423 $ in tutto. Fa parte di un cluster di acquisti. Punteggio dell'azienda in quel momento: 53/100, nessuna convinzione chiara.</description>
+   <category>acquisto</category>
+   <guid isPermaLink="false">FFIN-2026-10-30-edwards-murray-hamilton-buy</guid>
+   <pubDate>Thu, 03 Dec 2026 19:19:52 GMT</pubDate>
+  </item>
+  <item>
+   <title>FFIN: Denny Michael B. (Director) compra per 99.816 $</title>
+   <link>https://mpascale19.github.io/conviction-engine/?lang=it#FFIN</link>
+   <description>FIRST FINANCIAL BANKSHARES INC. Acquisto sul mercato del 29 ottobre 2026: 3.245 azioni a 30,76 $ in media, 99.816 $ in tutto. Fa parte di un cluster di acquisti. Punteggio dell'azienda in quel momento: 53/100, nessuna convinzione chiara.</description>
+   <category>acquisto</category>
+   <guid isPermaLink="false">FFIN-2026-10-29-denny-michael-b-buy</guid>
+   <pubDate>Thu, 03 Dec 2026 19:19:52 GMT</pubDate>
+  </item>
+  <item>
+   <title>FFIN: Nickles Robert Clark Jr (Director) compra per 24.698 $</title>
+   <link>https://mpascale19.github.io/conviction-engine/?lang=it#FFIN</link>
+   <description>FIRST FINANCIAL BANKSHARES INC. Acquisto sul mercato del 23 ottobre 2026: 820 azioni a 30,12 $ in media, 24.698 $ in tutto. Fa parte di un cluster di acquisti. Punteggio dell'azienda in quel momento: 53/100, nessuna convinzione chiara.</description>
+   <category>acquisto</category>
+   <guid isPermaLink="false">FFIN-2026-10-23-nickles-robert-clark-jr-buy</guid>
+   <pubDate>Thu, 03 Dec 2026 19:19:52 GMT</pubDate>
+  </item>
+  <item>
+   <title>FFIN: 4 insider comprano entro 30 giorni</title>
+   <link>https://mpascale19.github.io/conviction-engine/?lang=it#FFIN</link>
+   <description>FIRST FINANCIAL BANKSHARES INC. Dal 23 ottobre 2026 hanno comprato azioni sul mercato: Nickles Robert Clark Jr, Denny Michael B., Edwards Murray Hamilton, Davis Sally Pope. Più persone che comprano insieme sono il segnale che il punteggio chiama cluster. Punteggio dell'azienda in quel momento: 53/100, nessuna convinzione chiara.</description>
+   <category>cluster</category>
+   <guid isPermaLink="false">FFIN-2026-10-23-cluster</guid>
+   <pubDate>Thu, 03 Dec 2026 19:19:52 GMT</pubDate>
+  </item>
+  <item>
+   <title>DAR: Adair Charles L (Director) compra per 25.595 $</title>
+   <link>https://mpascale19.github.io/conviction-engine/?lang=it#DAR</link>
+   <description>DARLING INGREDIENTS INC. Acquisto sul mercato del 10 novembre 2026: 500 azioni a 51,19 $ in media, 25.595 $ in tutto. Punteggio dell'azienda in quel momento: 55/100, leggermente rialzista.</description>
+   <category>acquisto</category>
+   <guid isPermaLink="false">DAR-2026-11-10-adair-charles-l-buy</guid>
+   <pubDate>Thu, 03 Dec 2026 19:19:52 GMT</pubDate>
+  </item>
+  <item>
+   <title>CRC: Bremner Andrew B. (Director) compra per 99.682 $</title>
+   <link>https://mpascale19.github.io/conviction-engine/?lang=it#CRC</link>
+   <description>California Resources Corp. Acquisto sul mercato del 18 novembre 2026: 2.200 azioni a 45,31 $ in media, 99.682 $ in tutto. Punteggio dell'azienda in quel momento: 54/100, nessuna convinzione chiara.</description>
+   <category>acquisto</category>
+   <guid isPermaLink="false">CRC-2026-11-18-bremner-andrew-b-buy</guid>
+   <pubDate>Thu, 03 Dec 2026 19:19:52 GMT</pubDate>
+  </item>
+  <item>
+   <title>CRC: Leon Francisco (President and CEO) compra per 37.308 $</title>
+   <link>https://mpascale19.github.io/conviction-engine/?lang=it#CRC</link>
+   <description>California Resources Corp. Acquisto sul mercato del 6 novembre 2026: 800 azioni a 46,63 $ in media, 37.308 $ in tutto. Punteggio dell'azienda in quel momento: 54/100, nessuna convinzione chiara.</description>
+   <category>acquisto</category>
+   <guid isPermaLink="false">CRC-2026-11-06-leon-francisco-buy</guid>
+   <pubDate>Thu, 03 Dec 2026 19:19:52 GMT</pubDate>
+  </item>
+  <item>
+   <title>CNXN: Zafirovski Matthew David (President &amp; COO) compra per 199.698 $</title>
+   <link>https://mpascale19.github.io/conviction-engine/?lang=it#CNXN</link>
+   <description>PC CONNECTION INC. Acquisto sul mercato del 9 novembre 2026: 2.490 azioni a 80,20 $ in media, 199.698 $ in tutto. Punteggio dell'azienda in quel momento: 50/100, nessuna convinzione chiara.</description>
+   <category>acquisto</category>
+   <guid isPermaLink="false">CNXN-2026-11-09-zafirovski-matthew-david-buy</guid>
+   <pubDate>Thu, 03 Dec 2026 19:19:52 GMT</pubDate>
+  </item>
   <item>
    <title>TRST: Silverman Frank B (Director) compra per 1.730 $</title>
    <link>https://mpascale19.github.io/conviction-engine/?lang=it#TRST</link>
@@ -670,142 +806,6 @@
    <category>acquisto</category>
    <guid isPermaLink="false">BA-2026-10-30-buckley-mortimer-j-buy</guid>
    <pubDate>Thu, 03 Dec 2026 01:21:53 GMT</pubDate>
-  </item>
-  <item>
-   <title>AIG: Inglis John C (Director) compra per 10.000 $</title>
-   <link>https://mpascale19.github.io/conviction-engine/?lang=it#AIG</link>
-   <description>AMERICAN INTERNATIONAL GROUP, INC. Acquisto sul mercato del 9 novembre 2026: 128 azioni a 78,41 $ in media, 10.000 $ in tutto. Punteggio dell'azienda in quel momento: 49/100, nessuna convinzione chiara.</description>
-   <category>acquisto</category>
-   <guid isPermaLink="false">AIG-2026-11-09-inglis-john-c-buy</guid>
-   <pubDate>Thu, 03 Dec 2026 01:21:53 GMT</pubDate>
-  </item>
-  <item>
-   <title>ADM: McAtee David R II (Director) compra per 196.756 $</title>
-   <link>https://mpascale19.github.io/conviction-engine/?lang=it#ADM</link>
-   <description>Archer-Daniels-Midland Co. Acquisto sul mercato del 5 novembre 2026: 2.800 azioni a 70,27 $ in media, 196.756 $ in tutto. Punteggio dell'azienda in quel momento: 58/100, leggermente rialzista.</description>
-   <category>acquisto</category>
-   <guid isPermaLink="false">ADM-2026-11-05-mcatee-david-r-ii-buy</guid>
-   <pubDate>Thu, 03 Dec 2026 01:21:53 GMT</pubDate>
-  </item>
-  <item>
-   <title>UVV: Wigner Preston Douglas (Chairman, President &amp; CEO) compra per 200.861 $</title>
-   <link>https://mpascale19.github.io/conviction-engine/?lang=it#UVV</link>
-   <description>UNIVERSAL CORP. Acquisto sul mercato del 27 novembre 2026: 6.114 azioni a 32,85 $ in media, 200.861 $ in tutto. Punteggio dell'azienda in quel momento: 48/100, nessuna convinzione chiara.</description>
-   <category>acquisto</category>
-   <guid isPermaLink="false">UVV-2026-11-27-wigner-preston-douglas-buy</guid>
-   <pubDate>Wed, 02 Dec 2026 23:11:29 GMT</pubDate>
-  </item>
-  <item>
-   <title>UMBF: Peterman Tamara (Director) compra per 27.500 $</title>
-   <link>https://mpascale19.github.io/conviction-engine/?lang=it#UMBF</link>
-   <description>UMB FINANCIAL CORP. Acquisto sul mercato del 2 novembre 2026: 201 azioni a 137,02 $ in media, 27.500 $ in tutto. Punteggio dell'azienda in quel momento: 54/100, nessuna convinzione chiara.</description>
-   <category>acquisto</category>
-   <guid isPermaLink="false">UMBF-2026-11-02-peterman-tamara-buy</guid>
-   <pubDate>Wed, 02 Dec 2026 23:11:29 GMT</pubDate>
-  </item>
-  <item>
-   <title>UMBF: GRAVES GREG M (Director) compra per 40.000 $</title>
-   <link>https://mpascale19.github.io/conviction-engine/?lang=it#UMBF</link>
-   <description>UMB FINANCIAL CORP. Acquisto sul mercato del 2 novembre 2026: 292 azioni a 137,02 $ in media, 40.000 $ in tutto. Punteggio dell'azienda in quel momento: 54/100, nessuna convinzione chiara.</description>
-   <category>acquisto</category>
-   <guid isPermaLink="false">UMBF-2026-11-02-graves-greg-m-buy</guid>
-   <pubDate>Wed, 02 Dec 2026 23:11:29 GMT</pubDate>
-  </item>
-  <item>
-   <title>TEAM: Cannon-Brookes Michael (CEO, Co-Founder) compra per 1,9 milioni $</title>
-   <link>https://mpascale19.github.io/conviction-engine/?lang=it#TEAM</link>
-   <description>Atlassian Corp. Acquisto sul mercato del 23 novembre 2026: 13.400 azioni a 139,62 $ in media, 1,9 milioni $ in tutto. Punteggio dell'azienda in quel momento: 64/100, leggermente rialzista.</description>
-   <category>acquisto</category>
-   <guid isPermaLink="false">TEAM-2026-11-23-cannon-brookes-michael-buy</guid>
-   <pubDate>Wed, 02 Dec 2026 23:11:29 GMT</pubDate>
-  </item>
-  <item>
-   <title>TEAM: Cannon-Brookes Michael (CEO, Co-Founder) compra per 1,8 milioni $</title>
-   <link>https://mpascale19.github.io/conviction-engine/?lang=it#TEAM</link>
-   <description>Atlassian Corp. Acquisto sul mercato del 20 novembre 2026: 13.400 azioni a 136,14 $ in media, 1,8 milioni $ in tutto. Punteggio dell'azienda in quel momento: 64/100, leggermente rialzista.</description>
-   <category>acquisto</category>
-   <guid isPermaLink="false">TEAM-2026-11-20-cannon-brookes-michael-buy</guid>
-   <pubDate>Wed, 02 Dec 2026 23:11:29 GMT</pubDate>
-  </item>
-  <item>
-   <title>TEAM: Cannon-Brookes Michael (CEO, Co-Founder) compra per 1,8 milioni $</title>
-   <link>https://mpascale19.github.io/conviction-engine/?lang=it#TEAM</link>
-   <description>Atlassian Corp. Acquisto sul mercato del 19 novembre 2026: 13.400 azioni a 137,74 $ in media, 1,8 milioni $ in tutto. Punteggio dell'azienda in quel momento: 64/100, leggermente rialzista.</description>
-   <category>acquisto</category>
-   <guid isPermaLink="false">TEAM-2026-11-19-cannon-brookes-michael-buy</guid>
-   <pubDate>Wed, 02 Dec 2026 23:11:29 GMT</pubDate>
-  </item>
-  <item>
-   <title>TEAM: Cannon-Brookes Michael (CEO, Co-Founder) compra per 1,9 milioni $</title>
-   <link>https://mpascale19.github.io/conviction-engine/?lang=it#TEAM</link>
-   <description>Atlassian Corp. Acquisto sul mercato del 18 novembre 2026: 13.400 azioni a 140,44 $ in media, 1,9 milioni $ in tutto. Punteggio dell'azienda in quel momento: 64/100, leggermente rialzista.</description>
-   <category>acquisto</category>
-   <guid isPermaLink="false">TEAM-2026-11-18-cannon-brookes-michael-buy</guid>
-   <pubDate>Wed, 02 Dec 2026 23:11:29 GMT</pubDate>
-  </item>
-  <item>
-   <title>MTDR: Foran Joseph Wm (Chairman and CEO) compra per 115.066 $</title>
-   <link>https://mpascale19.github.io/conviction-engine/?lang=it#MTDR</link>
-   <description>Matador Resources Co. Acquisto sul mercato del 1 dicembre 2026: 2.270 azioni a 50,69 $ in media, 115.066 $ in tutto. Fa parte di un cluster di acquisti. Punteggio dell'azienda in quel momento: 55/100, leggermente rialzista.</description>
-   <category>acquisto</category>
-   <guid isPermaLink="false">MTDR-2026-12-01-foran-joseph-wm-buy</guid>
-   <pubDate>Wed, 02 Dec 2026 23:11:29 GMT</pubDate>
-  </item>
-  <item>
-   <title>MTDR: Harvey Paul W (Director) compra per 26.360 $</title>
-   <link>https://mpascale19.github.io/conviction-engine/?lang=it#MTDR</link>
-   <description>Matador Resources Co. Acquisto sul mercato del 5 novembre 2026: 500 azioni a 52,72 $ in media, 26.360 $ in tutto. Fa parte di un cluster di acquisti. Punteggio dell'azienda in quel momento: 55/100, leggermente rialzista.</description>
-   <category>acquisto</category>
-   <guid isPermaLink="false">MTDR-2026-11-05-harvey-paul-w-buy</guid>
-   <pubDate>Wed, 02 Dec 2026 23:11:29 GMT</pubDate>
-  </item>
-  <item>
-   <title>MTDR: Foran Joseph Wm (Chairman and CEO) compra per 256.800 $</title>
-   <link>https://mpascale19.github.io/conviction-engine/?lang=it#MTDR</link>
-   <description>Matador Resources Co. Acquisto sul mercato del 5 novembre 2026: 5.000 azioni a 51,36 $ in media, 256.800 $ in tutto. Fa parte di un cluster di acquisti. Punteggio dell'azienda in quel momento: 55/100, leggermente rialzista.</description>
-   <category>acquisto</category>
-   <guid isPermaLink="false">MTDR-2026-11-05-foran-joseph-wm-buy</guid>
-   <pubDate>Wed, 02 Dec 2026 23:11:29 GMT</pubDate>
-  </item>
-  <item>
-   <title>MTDR: Erman Bryan A (President) compra per 46.473 $</title>
-   <link>https://mpascale19.github.io/conviction-engine/?lang=it#MTDR</link>
-   <description>Matador Resources Co. Acquisto sul mercato del 5 novembre 2026: 915 azioni a 50,79 $ in media, 46.473 $ in tutto. Fa parte di un cluster di acquisti. Punteggio dell'azienda in quel momento: 55/100, leggermente rialzista.</description>
-   <category>acquisto</category>
-   <guid isPermaLink="false">MTDR-2026-11-05-erman-bryan-a-buy</guid>
-   <pubDate>Wed, 02 Dec 2026 23:11:29 GMT</pubDate>
-  </item>
-  <item>
-   <title>MTDR: Elsener William Thomas (EVP, Reservoir Engineering) compra per 46.332 $</title>
-   <link>https://mpascale19.github.io/conviction-engine/?lang=it#MTDR</link>
-   <description>Matador Resources Co. Acquisto sul mercato del 5 novembre 2026: 900 azioni a 51,48 $ in media, 46.332 $ in tutto. Fa parte di un cluster di acquisti. Punteggio dell'azienda in quel momento: 55/100, leggermente rialzista.</description>
-   <category>acquisto</category>
-   <guid isPermaLink="false">MTDR-2026-11-05-elsener-william-thomas-buy</guid>
-   <pubDate>Wed, 02 Dec 2026 23:11:29 GMT</pubDate>
-  </item>
-  <item>
-   <title>MTDR: Colodney Benjamin T (SVP &amp; Chief Accounting Officer) compra per 25.760 $</title>
-   <link>https://mpascale19.github.io/conviction-engine/?lang=it#MTDR</link>
-   <description>Matador Resources Co. Acquisto sul mercato del 5 novembre 2026: 500 azioni a 51,52 $ in media, 25.760 $ in tutto. Fa parte di un cluster di acquisti. Punteggio dell'azienda in quel momento: 55/100, leggermente rialzista.</description>
-   <category>acquisto</category>
-   <guid isPermaLink="false">MTDR-2026-11-05-colodney-benjamin-t-buy</guid>
-   <pubDate>Wed, 02 Dec 2026 23:11:29 GMT</pubDate>
-  </item>
-  <item>
-   <title>MTDR: 9 insider comprano entro 30 giorni</title>
-   <link>https://mpascale19.github.io/conviction-engine/?lang=it#MTDR</link>
-   <description>Matador Resources Co. Dal 5 novembre 2026 hanno comprato azioni sul mercato: Harvey Paul W, Foran Joseph Wm, Elsener William Thomas, Erman Bryan A, Colodney Benjamin T, Calvert Christopher P, Stetson Glenn W, Appel Shelley F, Ehrman Monika U. Più persone che comprano insieme sono il segnale che il punteggio chiama cluster. Punteggio dell'azienda in quel momento: 55/100, leggermente rialzista.</description>
-   <category>cluster</category>
-   <guid isPermaLink="false">MTDR-2026-11-05-cluster</guid>
-   <pubDate>Wed, 02 Dec 2026 23:11:29 GMT</pubDate>
-  </item>
-  <item>
-   <title>MTDR: Calvert Christopher P (EVP and CFO) compra per 105.140 $</title>
-   <link>https://mpascale19.github.io/conviction-engine/?lang=it#MTDR</link>
-   <description>Matador Resources Co. Acquisto sul mercato del 5 novembre 2026: 2.000 azioni a 52,57 $ in media, 105.140 $ in tutto. Fa parte di un cluster di acquisti. Punteggio dell'azienda in quel momento: 55/100, leggermente rialzista.</description>
-   <category>acquisto</category>
-   <guid isPermaLink="false">MTDR-2026-11-05-calvert-christopher-p-buy</guid>
-   <pubDate>Wed, 02 Dec 2026 23:11:29 GMT</pubDate>
   </item>
  </channel>
 </rss>
