@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-04T09:33:28+00:00",
- "changed_at": "2026-12-04T09:33:28+00:00",
+ "generated_at": "2026-12-04T11:13:42+00:00",
+ "changed_at": "2026-12-04T11:13:42+00:00",
  "groups": [
   {
    "nome": {
@@ -358,39 +358,39 @@
   "hi": 2.0,
   "top": 10,
   "equal": {
-   "rho": 0.967,
+   "rho": 0.968,
    "shift": 0.9,
    "top": 8
   },
   "drop": [
    {
     "id": "guid",
-    "n": 75,
-    "rho": 0.636,
-    "shift": 4.0
+    "n": 86,
+    "rho": 0.61,
+    "shift": 4.1
    },
    {
     "id": "market",
     "n": 400,
-    "rho": 0.763,
+    "rho": 0.784,
     "shift": 2.6
    },
    {
     "id": "insider",
     "n": 400,
-    "rho": 0.889,
+    "rho": 0.893,
     "shift": 2.9
    },
    {
     "id": "sector",
     "n": 400,
-    "rho": 0.967,
+    "rho": 0.969,
     "shift": 0.9
    },
    {
     "id": "events",
     "n": 400,
-    "rho": 0.986,
+    "rho": 0.987,
     "shift": 0.7
    },
    {
@@ -401,16 +401,16 @@
    }
   ],
   "rho": {
-   "med": 0.976,
-   "p5": 0.926,
-   "min": 0.9
+   "med": 0.977,
+   "p5": 0.931,
+   "min": 0.905
   },
   "top_overlap": {
-   "med": 8,
-   "min": 6
+   "med": 7,
+   "min": 4
   },
   "width_med": 4,
-  "kept_avg": 88
+  "kept_avg": 87
  },
  "ic": {
   "horizon": 60,
@@ -20031,7 +20031,7 @@
   "with_quotes": 16797,
   "from": "2016-11-29",
   "pending": 0,
-  "updated": "2026-12-04T08:19:37+00:00",
+  "updated": "2026-12-04T10:44:51+00:00",
   "now": {
    "up": 56,
    "down": 66,
@@ -21195,6 +21195,40 @@
    "next_report": "2026-12-17"
   },
   {
+   "ticker": "LLY",
+   "name": "ELI LILLY & Co",
+   "group": {
+    "it": "Grandi capitalizzazioni USA",
+    "en": "US large caps"
+   },
+   "score": 60,
+   "verdict": {
+    "it": "Leggermente rialzista",
+    "en": "Mildly bullish"
+   },
+   "confidence": "Alta",
+   "covered_pct": 100,
+   "driver": {
+    "name": {
+     "it": "Guidance e tono",
+     "en": "Guidance and tone"
+    },
+    "up": true
+   },
+   "last": {
+    "d": "2026-12-03",
+    "c": 1390.95,
+    "v": 2649500
+   },
+   "tx": 2509,
+   "buyers": 0,
+   "sellers": 0,
+   "net_musd": 0.0,
+   "cluster": false,
+   "errors": 0,
+   "next_report": null
+  },
+  {
    "ticker": "NOW",
    "name": "ServiceNow, Inc.",
    "group": {
@@ -21393,6 +21427,40 @@
    "tx": 1156,
    "buyers": 0,
    "sellers": 0,
+   "net_musd": 0.0,
+   "cluster": false,
+   "errors": 0,
+   "next_report": null
+  },
+  {
+   "ticker": "LMT",
+   "name": "LOCKHEED MARTIN CORP",
+   "group": {
+    "it": "Industria",
+    "en": "Industrials"
+   },
+   "score": 59,
+   "verdict": {
+    "it": "Leggermente rialzista",
+    "en": "Mildly bullish"
+   },
+   "confidence": "Alta",
+   "covered_pct": 100,
+   "driver": {
+    "name": {
+     "it": "Guidance e tono",
+     "en": "Guidance and tone"
+    },
+    "up": true
+   },
+   "last": {
+    "d": "2026-12-03",
+    "c": 618.28,
+    "v": 1425600
+   },
+   "tx": 683,
+   "buyers": 0,
+   "sellers": 1,
    "net_musd": 0.0,
    "cluster": false,
    "errors": 0,
@@ -21875,6 +21943,40 @@
    "next_report": "2027-02-10"
   },
   {
+   "ticker": "AR",
+   "name": "ANTERO RESOURCES Corp",
+   "group": {
+    "it": "Medie capitalizzazioni USA",
+    "en": "US mid caps"
+   },
+   "score": 58,
+   "verdict": {
+    "it": "Leggermente rialzista",
+    "en": "Mildly bullish"
+   },
+   "confidence": "Alta",
+   "covered_pct": 100,
+   "driver": {
+    "name": {
+     "it": "Guidance e tono",
+     "en": "Guidance and tone"
+    },
+    "up": true
+   },
+   "last": {
+    "d": "2026-12-03",
+    "c": 37.6,
+    "v": 2617700
+   },
+   "tx": 712,
+   "buyers": 0,
+   "sellers": 1,
+   "net_musd": -1.111,
+   "cluster": false,
+   "errors": 0,
+   "next_report": null
+  },
+  {
    "ticker": "ARMK",
    "name": "Aramark",
    "group": {
@@ -22045,6 +22147,40 @@
    "next_report": null
   },
   {
+   "ticker": "OXY",
+   "name": "OCCIDENTAL PETROLEUM CORP /DE/",
+   "group": {
+    "it": "Energia",
+    "en": "Energy"
+   },
+   "score": 57,
+   "verdict": {
+    "it": "Leggermente rialzista",
+    "en": "Mildly bullish"
+   },
+   "confidence": "Alta",
+   "covered_pct": 100,
+   "driver": {
+    "name": {
+     "it": "Guidance e tono",
+     "en": "Guidance and tone"
+    },
+    "up": true
+   },
+   "last": {
+    "d": "2026-12-03",
+    "c": 55.0,
+    "v": 5958700
+   },
+   "tx": 798,
+   "buyers": 0,
+   "sellers": 0,
+   "net_musd": 0.0,
+   "cluster": false,
+   "errors": 0,
+   "next_report": "2027-02-17"
+  },
+  {
    "ticker": "DVN",
    "name": "DEVON ENERGY CORP/DE",
    "group": {
@@ -22074,6 +22210,40 @@
    "buyers": 1,
    "sellers": 1,
    "net_musd": -0.144,
+   "cluster": false,
+   "errors": 0,
+   "next_report": null
+  },
+  {
+   "ticker": "BSY",
+   "name": "BENTLEY SYSTEMS INC",
+   "group": {
+    "it": "Medie capitalizzazioni USA",
+    "en": "US mid caps"
+   },
+   "score": 57,
+   "verdict": {
+    "it": "Leggermente rialzista",
+    "en": "Mildly bullish"
+   },
+   "confidence": "Alta",
+   "covered_pct": 100,
+   "driver": {
+    "name": {
+     "it": "Guidance e tono",
+     "en": "Guidance and tone"
+    },
+    "up": true
+   },
+   "last": {
+    "d": "2026-12-03",
+    "c": 42.43,
+    "v": 1719400
+   },
+   "tx": 954,
+   "buyers": 0,
+   "sellers": 1,
+   "net_musd": -0.45,
    "cluster": false,
    "errors": 0,
    "next_report": null
@@ -22283,6 +22453,40 @@
    "next_report": "2027-02-11"
   },
   {
+   "ticker": "THC",
+   "name": "TENET HEALTHCARE CORP",
+   "group": {
+    "it": "Medie capitalizzazioni USA",
+    "en": "US mid caps"
+   },
+   "score": 56,
+   "verdict": {
+    "it": "Leggermente rialzista",
+    "en": "Mildly bullish"
+   },
+   "confidence": "Alta",
+   "covered_pct": 100,
+   "driver": {
+    "name": {
+     "it": "Mercato",
+     "en": "Market"
+    },
+    "up": true
+   },
+   "last": {
+    "d": "2026-12-03",
+    "c": 273.97,
+    "v": 642400
+   },
+   "tx": 868,
+   "buyers": 0,
+   "sellers": 3,
+   "net_musd": -6.095,
+   "cluster": false,
+   "errors": 0,
+   "next_report": null
+  },
+  {
    "ticker": "FCN",
    "name": "FTI CONSULTING, INC",
    "group": {
@@ -22346,6 +22550,40 @@
    "buyers": 1,
    "sellers": 0,
    "net_musd": 0.237,
+   "cluster": false,
+   "errors": 0,
+   "next_report": null
+  },
+  {
+   "ticker": "PTCT",
+   "name": "PTC THERAPEUTICS, INC.",
+   "group": {
+    "it": "Piccole capitalizzazioni USA",
+    "en": "US small caps"
+   },
+   "score": 56,
+   "verdict": {
+    "it": "Leggermente rialzista",
+    "en": "Mildly bullish"
+   },
+   "confidence": "Alta",
+   "covered_pct": 100,
+   "driver": {
+    "name": {
+     "it": "Guidance e tono",
+     "en": "Guidance and tone"
+    },
+    "up": true
+   },
+   "last": {
+    "d": "2026-12-03",
+    "c": 61.32,
+    "v": 549600
+   },
+   "tx": 1246,
+   "buyers": 0,
+   "sellers": 2,
+   "net_musd": -2.177,
    "cluster": false,
    "errors": 0,
    "next_report": null
@@ -22689,6 +22927,40 @@
    "cluster": false,
    "errors": 0,
    "next_report": "2027-03-01"
+  },
+  {
+   "ticker": "ACM",
+   "name": "AECOM",
+   "group": {
+    "it": "Medie capitalizzazioni USA",
+    "en": "US mid caps"
+   },
+   "score": 55,
+   "verdict": {
+    "it": "Leggermente rialzista",
+    "en": "Mildly bullish"
+   },
+   "confidence": "Media",
+   "covered_pct": 100,
+   "driver": {
+    "name": {
+     "it": "Guidance e tono",
+     "en": "Guidance and tone"
+    },
+    "up": true
+   },
+   "last": {
+    "d": "2026-12-03",
+    "c": 83.67,
+    "v": 1558800
+   },
+   "tx": 442,
+   "buyers": 0,
+   "sellers": 0,
+   "net_musd": 0.0,
+   "cluster": false,
+   "errors": 0,
+   "next_report": null
   },
   {
    "ticker": "ITT",
@@ -23269,6 +23541,40 @@
    "next_report": "2027-01-22"
   },
   {
+   "ticker": "CHH",
+   "name": "CHOICE HOTELS INTERNATIONAL INC /DE",
+   "group": {
+    "it": "Medie capitalizzazioni USA",
+    "en": "US mid caps"
+   },
+   "score": 54,
+   "verdict": {
+    "it": "Nessuna convinzione chiara",
+    "en": "No clear conviction"
+   },
+   "confidence": "Alta",
+   "covered_pct": 100,
+   "driver": {
+    "name": {
+     "it": "Guidance e tono",
+     "en": "Guidance and tone"
+    },
+    "up": true
+   },
+   "last": {
+    "d": "2026-12-03",
+    "c": 124.97,
+    "v": 483200
+   },
+   "tx": 1297,
+   "buyers": 0,
+   "sellers": 0,
+   "net_musd": 0.0,
+   "cluster": false,
+   "errors": 0,
+   "next_report": null
+  },
+  {
    "ticker": "CELH",
    "name": "Celsius Holdings, Inc.",
    "group": {
@@ -23366,6 +23672,40 @@
    "buyers": 2,
    "sellers": 0,
    "net_musd": 0.137,
+   "cluster": false,
+   "errors": 0,
+   "next_report": null
+  },
+  {
+   "ticker": "DAN",
+   "name": "DANA Inc",
+   "group": {
+    "it": "Piccole capitalizzazioni USA",
+    "en": "US small caps"
+   },
+   "score": 54,
+   "verdict": {
+    "it": "Nessuna convinzione chiara",
+    "en": "No clear conviction"
+   },
+   "confidence": "Alta",
+   "covered_pct": 100,
+   "driver": {
+    "name": {
+     "it": "Guidance e tono",
+     "en": "Guidance and tone"
+    },
+    "up": true
+   },
+   "last": {
+    "d": "2026-12-03",
+    "c": 21.26,
+    "v": 2154800
+   },
+   "tx": 1294,
+   "buyers": 0,
+   "sellers": 0,
+   "net_musd": 0.0,
    "cluster": false,
    "errors": 0,
    "next_report": null
@@ -23677,40 +24017,6 @@
    "next_report": "2027-01-27"
   },
   {
-   "ticker": "LLY",
-   "name": "ELI LILLY & Co",
-   "group": {
-    "it": "Grandi capitalizzazioni USA",
-    "en": "US large caps"
-   },
-   "score": 52,
-   "verdict": {
-    "it": "Nessuna convinzione chiara",
-    "en": "No clear conviction"
-   },
-   "confidence": "Media",
-   "covered_pct": 80,
-   "driver": {
-    "name": {
-     "it": "Contesto di prezzo",
-     "en": "Price context"
-    },
-    "up": true
-   },
-   "last": {
-    "d": "2026-12-03",
-    "c": 1390.95,
-    "v": 2649500
-   },
-   "tx": 2509,
-   "buyers": 0,
-   "sellers": 0,
-   "net_musd": 0.0,
-   "cluster": false,
-   "errors": 0,
-   "next_report": null
-  },
-  {
    "ticker": "TFC",
    "name": "TRUIST FINANCIAL CORP",
    "group": {
@@ -23743,40 +24049,6 @@
    "cluster": false,
    "errors": 0,
    "next_report": "2027-01-20"
-  },
-  {
-   "ticker": "LMT",
-   "name": "LOCKHEED MARTIN CORP",
-   "group": {
-    "it": "Industria",
-    "en": "Industrials"
-   },
-   "score": 52,
-   "verdict": {
-    "it": "Nessuna convinzione chiara",
-    "en": "No clear conviction"
-   },
-   "confidence": "Media",
-   "covered_pct": 80,
-   "driver": {
-    "name": {
-     "it": "Contesto di prezzo",
-     "en": "Price context"
-    },
-    "up": true
-   },
-   "last": {
-    "d": "2026-12-03",
-    "c": 618.28,
-    "v": 1425600
-   },
-   "tx": 683,
-   "buyers": 0,
-   "sellers": 1,
-   "net_musd": 0.0,
-   "cluster": false,
-   "errors": 0,
-   "next_report": null
   },
   {
    "ticker": "MPC",
@@ -23813,40 +24085,6 @@
    "next_report": null
   },
   {
-   "ticker": "OXY",
-   "name": "OCCIDENTAL PETROLEUM CORP /DE/",
-   "group": {
-    "it": "Energia",
-    "en": "Energy"
-   },
-   "score": 52,
-   "verdict": {
-    "it": "Nessuna convinzione chiara",
-    "en": "No clear conviction"
-   },
-   "confidence": "Media",
-   "covered_pct": 80,
-   "driver": {
-    "name": {
-     "it": "Mercato",
-     "en": "Market"
-    },
-    "up": true
-   },
-   "last": {
-    "d": "2026-12-03",
-    "c": 55.0,
-    "v": 5958700
-   },
-   "tx": 798,
-   "buyers": 0,
-   "sellers": 0,
-   "net_musd": 0.0,
-   "cluster": false,
-   "errors": 0,
-   "next_report": "2027-02-17"
-  },
-  {
    "ticker": "CLX",
    "name": "CLOROX CO /DE/",
    "group": {
@@ -23876,40 +24114,6 @@
    "buyers": 1,
    "sellers": 0,
    "net_musd": 0.4,
-   "cluster": false,
-   "errors": 0,
-   "next_report": null
-  },
-  {
-   "ticker": "BSY",
-   "name": "BENTLEY SYSTEMS INC",
-   "group": {
-    "it": "Medie capitalizzazioni USA",
-    "en": "US mid caps"
-   },
-   "score": 52,
-   "verdict": {
-    "it": "Nessuna convinzione chiara",
-    "en": "No clear conviction"
-   },
-   "confidence": "Media",
-   "covered_pct": 80,
-   "driver": {
-    "name": {
-     "it": "Contesto di prezzo",
-     "en": "Price context"
-    },
-    "up": true
-   },
-   "last": {
-    "d": "2026-12-03",
-    "c": 42.43,
-    "v": 1719400
-   },
-   "tx": 954,
-   "buyers": 0,
-   "sellers": 1,
-   "net_musd": -0.45,
    "cluster": false,
    "errors": 0,
    "next_report": null
@@ -24436,8 +24640,8 @@
     "it": "Nessuna convinzione chiara",
     "en": "No clear conviction"
    },
-   "confidence": "Media",
-   "covered_pct": 80,
+   "confidence": "Alta",
+   "covered_pct": 100,
    "driver": {
     "name": {
      "it": "Mercato",
@@ -24697,74 +24901,6 @@
    "next_report": "2027-03-01"
   },
   {
-   "ticker": "THC",
-   "name": "TENET HEALTHCARE CORP",
-   "group": {
-    "it": "Medie capitalizzazioni USA",
-    "en": "US mid caps"
-   },
-   "score": 51,
-   "verdict": {
-    "it": "Nessuna convinzione chiara",
-    "en": "No clear conviction"
-   },
-   "confidence": "Media",
-   "covered_pct": 80,
-   "driver": {
-    "name": {
-     "it": "Mercato",
-     "en": "Market"
-    },
-    "up": true
-   },
-   "last": {
-    "d": "2026-12-03",
-    "c": 273.97,
-    "v": 642400
-   },
-   "tx": 868,
-   "buyers": 0,
-   "sellers": 3,
-   "net_musd": -6.095,
-   "cluster": false,
-   "errors": 0,
-   "next_report": null
-  },
-  {
-   "ticker": "ACM",
-   "name": "AECOM",
-   "group": {
-    "it": "Medie capitalizzazioni USA",
-    "en": "US mid caps"
-   },
-   "score": 51,
-   "verdict": {
-    "it": "Nessuna convinzione chiara",
-    "en": "No clear conviction"
-   },
-   "confidence": "Media",
-   "covered_pct": 80,
-   "driver": {
-    "name": {
-     "it": "Contesto di prezzo",
-     "en": "Price context"
-    },
-    "up": true
-   },
-   "last": {
-    "d": "2026-12-03",
-    "c": 83.67,
-    "v": 1558800
-   },
-   "tx": 442,
-   "buyers": 0,
-   "sellers": 0,
-   "net_musd": 0.0,
-   "cluster": false,
-   "errors": 0,
-   "next_report": null
-  },
-  {
    "ticker": "OC",
    "name": "Owens Corning",
    "group": {
@@ -24896,40 +25032,6 @@
    "buyers": 0,
    "sellers": 3,
    "net_musd": -0.215,
-   "cluster": false,
-   "errors": 0,
-   "next_report": null
-  },
-  {
-   "ticker": "AR",
-   "name": "ANTERO RESOURCES Corp",
-   "group": {
-    "it": "Medie capitalizzazioni USA",
-    "en": "US mid caps"
-   },
-   "score": 51,
-   "verdict": {
-    "it": "Nessuna convinzione chiara",
-    "en": "No clear conviction"
-   },
-   "confidence": "Media",
-   "covered_pct": 80,
-   "driver": {
-    "name": {
-     "it": "Mercato",
-     "en": "Market"
-    },
-    "up": true
-   },
-   "last": {
-    "d": "2026-12-03",
-    "c": 37.6,
-    "v": 2617700
-   },
-   "tx": 712,
-   "buyers": 0,
-   "sellers": 1,
-   "net_musd": -1.111,
    "cluster": false,
    "errors": 0,
    "next_report": null
@@ -25071,40 +25173,6 @@
    "next_report": null
   },
   {
-   "ticker": "PTCT",
-   "name": "PTC THERAPEUTICS, INC.",
-   "group": {
-    "it": "Piccole capitalizzazioni USA",
-    "en": "US small caps"
-   },
-   "score": 51,
-   "verdict": {
-    "it": "Nessuna convinzione chiara",
-    "en": "No clear conviction"
-   },
-   "confidence": "Media",
-   "covered_pct": 80,
-   "driver": {
-    "name": {
-     "it": "Insider",
-     "en": "Insiders"
-    },
-    "up": false
-   },
-   "last": {
-    "d": "2026-12-03",
-    "c": 61.32,
-    "v": 549600
-   },
-   "tx": 1246,
-   "buyers": 0,
-   "sellers": 2,
-   "net_musd": -2.177,
-   "cluster": false,
-   "errors": 0,
-   "next_report": null
-  },
-  {
    "ticker": "UFPT",
    "name": "UFP TECHNOLOGIES INC",
    "group": {
@@ -25199,40 +25267,6 @@
     "v": 1216100
    },
    "tx": 993,
-   "buyers": 0,
-   "sellers": 0,
-   "net_musd": 0.0,
-   "cluster": false,
-   "errors": 0,
-   "next_report": null
-  },
-  {
-   "ticker": "DAN",
-   "name": "DANA Inc",
-   "group": {
-    "it": "Piccole capitalizzazioni USA",
-    "en": "US small caps"
-   },
-   "score": 51,
-   "verdict": {
-    "it": "Nessuna convinzione chiara",
-    "en": "No clear conviction"
-   },
-   "confidence": "Media",
-   "covered_pct": 80,
-   "driver": {
-    "name": {
-     "it": "Settore",
-     "en": "Sector"
-    },
-    "up": false
-   },
-   "last": {
-    "d": "2026-12-03",
-    "c": 21.26,
-    "v": 2154800
-   },
-   "tx": 1294,
    "buyers": 0,
    "sellers": 0,
    "net_musd": 0.0,
@@ -26087,40 +26121,6 @@
    "sellers": 1,
    "net_musd": 0.237,
    "cluster": true,
-   "errors": 0,
-   "next_report": null
-  },
-  {
-   "ticker": "CHH",
-   "name": "CHOICE HOTELS INTERNATIONAL INC /DE",
-   "group": {
-    "it": "Medie capitalizzazioni USA",
-    "en": "US mid caps"
-   },
-   "score": 50,
-   "verdict": {
-    "it": "Nessuna convinzione chiara",
-    "en": "No clear conviction"
-   },
-   "confidence": "Media",
-   "covered_pct": 80,
-   "driver": {
-    "name": {
-     "it": "Mercato",
-     "en": "Market"
-    },
-    "up": true
-   },
-   "last": {
-    "d": "2026-12-03",
-    "c": 124.97,
-    "v": 483200
-   },
-   "tx": 1297,
-   "buyers": 0,
-   "sellers": 0,
-   "net_musd": 0.0,
-   "cluster": false,
    "errors": 0,
    "next_report": null
   },
