@@ -18,7 +18,7 @@ import time
 from datetime import date, datetime, timedelta, timezone
 
 from . import (alphavantage, attivisti, bonus, comunicati, eventstudy, feed, finra, fondi, habits, history, market,
-               mercato, predict, rules, score, strategia, stress, thermometer)
+               mercato, persone, predict, rules, score, strategia, stress, thermometer)
 from .rules import L
 from .extract import extract_all
 
@@ -691,7 +691,7 @@ def prune_cards(ddir, cfg, results):
 
 
 def write_all(results, cfg, outdir=OUTDIR, forward=None, si_status=None, av=None, mk=None, periods=None,
-              cm=None, ev_sell=False):
+              cm=None, ev_sell=False, insiders=None):
     ddir = os.path.join(outdir, "data")
     os.makedirs(ddir, exist_ok=True)
 
@@ -739,6 +739,18 @@ def write_all(results, cfg, outdir=OUTDIR, forward=None, si_status=None, av=None
         except Exception as e:
             print(f"! curva dopo una vendita: {e}")
             ev_sell = None
+
+    # Gli insider come persone: site/insiders.json per la pagina Insider, e nell'indice
+    # il riassunto con la prova (chi ha comprato bene continua?). Vedi pipeline/persone.py.
+    try:
+        if insiders is None:
+            insiders = persone.site_file(persone.people(results, cfg))
+        with open(os.path.join(outdir, "insiders.json"), "w") as f:
+            json.dump(insiders, f, ensure_ascii=False, separators=(",", ":"))
+        ins_sum = persone.summary(insiders)
+    except Exception as e:
+        print(f"! gli insider: {e}")
+        ins_sum = None
 
     # Il portafoglio degli insider: la regola seguita giorno per giorno, contro lo
     # SPY (pipeline/strategia.py). I trent'anni dello SPY di mercato.yml, se ci
@@ -868,6 +880,8 @@ def write_all(results, cfg, outdir=OUTDIR, forward=None, si_status=None, av=None
         "event_sell": ev_sell,
         # se avessi comprato ogni volta che un insider compra: la curva contro lo SPY
         "strategy": sg,
+        # le persone: quante, la prova della bravura che dura, chi compra adesso
+        "insiders": ins_sum,
         # insider abituali o opportunisti (Cohen, Malloy e Pomorski 2012), alla prova
         "habits": hb,
         # quanti insider comprano e quanti vendono, tutte le aziende insieme, e che cosa
@@ -1067,13 +1081,22 @@ def main():
         ev_sell = None
     rule = (ev_sell or {}).get("rule")
     print(f"Regola delle vendite dei dirigenti: {rule}")
+    # Lo storico di chi compra conta solo se la bravura dura: pipeline/persone.py.
+    try:
+        ins_file = persone.site_file(persone.people(every, cfg))
+        trule = persone.track_rule(ins_file["test"])
+    except Exception as e:
+        print(f"! la prova degli insider: {e}")
+        ins_file, trule = None, None
+    print(f"Regola dello storico di chi compra: {trule}")
     for d in every:
         ins = d["_subs"].get("insider") or {}
         if ins.get("v") is None or "_ins" not in d:
             continue
         v, why, cov = score.insider_score(d["tx"], d["_ins"]["cluster"], d["tracks"], cfg,
                                           date.fromisoformat(d["_ins"]["today"]), bonus=pts,
-                                          beat=d["_ins"].get("beat"), sell_rule=rule, rel=d.get("_rel"))
+                                          beat=d["_ins"].get("beat"), sell_rule=rule, rel=d.get("_rel"),
+                                          track_rule=trule)
         d["_subs"]["insider"] = {"v": v, "why": why, "coverage": cov}
     for built in groups_built:
         universe = [d["insider_90d"] for d in built]
@@ -1100,6 +1123,7 @@ def main():
         print(f"! registro delle previsioni: {e}")
 
     index = write_all(results, cfg, a.out, forward=fwd, si_status=si_status, av=av, mk=mk, periods=periods,
+                      insiders=ins_file,
                       cm=CM_DIR, ev_sell=ev_sell)
     total = sum(len(g["tickers"]) for g in groups)
     print(f"\n{len(results)} aziende su {total}")

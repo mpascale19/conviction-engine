@@ -2552,6 +2552,82 @@ _ixg = write_all([finish(cfg, _bs3, [_bs3["insider_90d"]])], cfg, tempfile.mkdte
 check("l'indice ha il posto per il portafoglio, vuoto se mancano le operazioni", "strategy" in _ixg
       and _ixg["strategy"] is None, _ixg.get("strategy"))
 
+print("\nGli insider come persone (persone.py)")
+from pipeline import persone as PE
+check("lo stesso nome scritto in due modi è la stessa persona",
+      PE.key("COXE  TENCH") == PE.key("Coxe Tench") == "coxe-tench" and PE.key("Müller, José Jr.") == "muller-jose-jr")
+check("i nomi tutti maiuscoli diventano leggibili, quelli misti restano",
+      PE.pretty("MCDONALD JOHN W JR") == "McDonald John W JR" and PE.pretty("Neal Stephen C") == "Neal Stephen C",
+      PE.pretty("MCDONALD JOHN W JR"))
+_cps = PE.campaigns([{"date": "2020-01-01", "car": 10, "t": "A"}, {"date": "2020-03-01", "car": 20, "t": "A"},
+                     {"date": "2020-06-01", "car": -5, "t": "B"}])
+check("acquisti entro 90 giorni dal primo sono una campagna, con la media",
+      [(c["d"], c["car"], c["n"]) for c in _cps] == [("2020-01-01", 15.0, 2), ("2020-06-01", -5.0, 1)], _cps)
+check("una campagna è misurata 91 giorni dopo il suo ultimo acquisto",
+      PE.known(_cps[0], "2020-05-31") and not PE.known(_cps[0], "2020-05-30"))
+check("la media prudente va verso zero con pochi casi", PE.shrunk([40]) == 10.0 and PE.shrunk([]) == 0.0)
+
+
+def _pco(t, tracks, tx=()):
+    return {"company": {"ticker": t}, "tracks": {w: {"buys": b} for w, b in tracks.items()}, "tx": list(tx)}
+
+
+# la stessa persona in due aziende, con un acquisto ancora da misurare
+_ppl = PE.people([_pco("AAA", {"ROSSI MARIO": [{"date": "2019-01-10", "car": 12.0}]},
+                       [{"date": "2019-01-10", "who": "ROSSI MARIO", "kind": "BUY", "value": 5e5, "role": "Director"}]),
+                  _pco("BBB", {"Rossi Mario": [{"date": "2021-05-03", "car": -4.0}]},
+                       [{"date": "2026-11-20", "who": "Rossi Mario", "kind": "BUY", "value": 1e5, "role": "CEO"}])],
+                 _scfg, "2026-12-04")
+_rm = _ppl["rossi-mario"]
+check("una persona, due aziende, il ruolo di ciascuna", set(_rm["co"]) == {"AAA", "BBB"} and _rm["co"]["BBB"]["senior"]
+      and len(_ppl) == 1, _rm["co"])
+check("l'acquisto recente non è misurato ma conta come recente", len(_rm["pending"]) == 1 and _rm["now"]
+      and _rm["nc"] == 2 and _rm["total"] == 600000, (_rm["pending"], _rm["nc"], _rm["total"]))
+
+# la prova: chi ha un passato positivo continua? Qui sì, per costruzione
+_good = {f"G{i}": [{"date": (date(2016, 1, 1) + timedelta(days=200 * j)).isoformat(), "car": 5.0 + (i + j) % 3}
+                    for j in range(4)] for i in range(40)}
+_bad = {f"B{i}": [{"date": (date(2016, 1, 1) + timedelta(days=200 * j)).isoformat(), "car": -5.0 - j % 3} for j in range(4)]
+        for i in range(40)}
+_pt = PE.persistence(PE.people([_pco("X", dict(_good, **_bad))], _scfg, "2026-12-04"))
+check("chi ha il passato positivo va nel gruppo positivo, e fa meglio",
+      _pt["good"]["n"] == 80 and _pt["bad"]["n"] == 80 and _pt["first"]["n"] == 160 and _pt["diff"]["mean"] > 9, _pt)
+_tr = PE.track_rule(_pt)
+check("con una differenza netta il moltiplicatore storico si applica", _tr["apply"] and _tr["t"] >= 2, _tr)
+check("con una differenza negativa no", not PE.track_rule({"good": {"mean": 3.8, "n": 694}, "bad": {"mean": 4.8, "n": 507},
+                                                          "diff": {"mean": -1.0, "t": -0.68}})["apply"])
+check("senza la prova niente moltiplicatore applicato a caso", not PE.track_rule(None)["apply"])
+# il campione di una persona sola non è indipendente: l'errore standard raggruppato lo sa
+_one = PE._clustered([("A", 10.0)] * 30 + [("B", -10.0)] * 30)
+check("l'errore standard raggruppato conta le persone, non le campagne", _one[3] == 2 and _one[1] > 9, _one)
+
+# la voce insider: senza la regola lo storico conta come prima, con la regola spenta no
+_txr = rules.enrich([{"date": "2026-04-01", "who": "U", "role": "Director", "code": "P", "plan": False,
+                      "shares": 1, "price": 1e6, "value": 1e6, "ad": "A"}])
+_trk = {"U": {"mult": 1.5, "n": 4, "avg": 20.0}}
+_va, _wa, _ = score.insider_score(_txr, [], _trk, cfg, date(2026, 4, 10))
+_vb, _wb, _ = score.insider_score(_txr, [], _trk, cfg, date(2026, 4, 10),
+                                  track_rule={"apply": False, "good": 3.8, "bad": 4.8})
+_vc, _, _ = score.insider_score(_txr, [], {}, cfg, date(2026, 4, 10))
+check("con la regola spenta l'acquisto pesa come quello di chi non ha storia", _vb == _vc and _va >= _vb, (_va, _vb, _vc))
+check("e il perché lo dice, con i numeri della prova",
+      any("non ha fatto meglio dopo" in w["it"] and "+3.8%" in w["it"] for w in _wb), [w["it"] for w in _wb])
+check("con la regola spenta niente «moltiplicatori applicati»", not any("Moltiplicatori storici" in w["it"] for w in _wb))
+_vd, _, _ = score.insider_score(_txr, [], _trk, cfg, date(2026, 4, 10), track_rule={"apply": True})
+check("con la regola accesa il moltiplicatore vale", _vd == _va)
+
+# il file del sito e il riassunto nell'indice
+_sf = PE.site_file(_ppl, "2026-12-04")
+check("il file del sito: una riga per persona, acquisti compatti",
+      _sf["people"][0]["k"] == "rossi-mario" and _sf["people"][0]["b"][0] == ["2019-01-10", "AAA", 12.0, 500000]
+      and _sf["people"][0]["p"] == [["2026-11-20", "BBB", 100000]], _sf["people"][0])
+_dir = tempfile.mkdtemp()
+_bs4 = build_one(cfg, dict(raws[0], ticker="BA"))
+_ixp = write_all([finish(cfg, _bs4, [_bs4["insider_90d"]])], cfg, _dir)
+check("write_all scrive insiders.json e il riassunto nell'indice",
+      os.path.exists(os.path.join(_dir, "insiders.json")) and "insiders" in _ixp and "rule" in (_ixp["insiders"] or {}),
+      _ixp.get("insiders"))
+
 # il riepilogo deve contare ogni fallimento: l'elenco non va mai sostituito
 check("l'elenco dei fallimenti è ancora quello di partenza", bad is _BAD0)
 print(f"\n{ok} controlli passati, {len(bad)} falliti")

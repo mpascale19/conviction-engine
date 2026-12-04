@@ -981,6 +981,27 @@ cresceranno da soli. La penalità per la vendita di un dirigente apicale (−10)
 era scritta a mano; dal 1° dicembre 2026 la decidono i dati (vedi sotto, «Vendere
 dopo aver parlato bene»).
 
+**Gli insider, e la bravura che non dura (4 dicembre 2026).** La formula
+pesava ogni acquisto con lo storico di chi lo fa: chi in passato aveva
+comprato prima di un rialzo contava fino a una volta e mezza. Era un'ipotesi
+mai messa alla prova. `pipeline/persone.py` la mette alla prova: per ogni
+campagna di una persona guarda solo le sue campagne già misurate quel giorno
+(finite da almeno 91 giorni) e la mette in uno di tre gruppi, senza passato,
+passato positivo, passato negativo. Poi confronta come vanno le campagne
+nuove, con l'errore standard raggruppato per persona. Sui dati del 4
+dicembre: passato positivo +3,8% a 60 sedute contro il settore, passato
+negativo +4,8%, senza passato +4,0%; la differenza (−1,0 punti, t −0,68)
+non si distingue dal caso. Il moltiplicatore ora si applica solo se la prova
+dà una differenza positiva con t di almeno 2 (`persone.track_rule`), come la
+penalità delle vendite dei dirigenti; oggi è spento, e ogni acquisto pesa
+per il suo importo. La nuova pagina *Insider* mostra la prova, un grafico
+"fortuna o bravura" (ogni persona un punto, con l'imbuto di quello che il caso
+da solo può fare dato il numero di campagne), chi ha comprato negli ultimi 90
+giorni e l'elenco di tutti, con una pagina per persona (`#chi-nome`): i suoi
+acquisti nel tempo e come sono andati. Lo stesso nome in due aziende è la
+stessa persona. I dati per la pagina stanno in `site/insiders.json`, che il
+sito scarica solo quando la si apre.
+
 **Il portafoglio degli insider (4 dicembre 2026).** Il backtest e la curva
 dopo un acquisto misurano un effetto medio. La pagina *Portafoglio* fa la
 domanda di chi investe: se avessi seguito la regola giorno per giorno, con i
@@ -1574,6 +1595,7 @@ pipeline/extract.py    il passo dell'LLM sulle trascrizioni, con cache su disco
 pipeline/trascrizioni.py  il giro giornaliero di Alpha Vantage: trascrizioni in Word
 pipeline/alphavantage.py  utili contro attese, calendario e titoli quotati
 pipeline/eventstudy.py    la curva "dopo un acquisto" della pagina Backtest
+pipeline/persone.py       gli insider come persone, e la prova: chi ha comprato bene continua?
 pipeline/strategia.py     il portafoglio degli insider: la regola giorno per giorno contro lo SPY
 pipeline/habits.py        insider abituali o opportunisti (Cohen, Malloy e Pomorski)
 pipeline/thermometer.py   il termometro degli insider sul mercato, e la sua prova

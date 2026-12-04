@@ -417,7 +417,7 @@ try { var ceT = localStorage.getItem('ce-theme'); if (ceT === 'dark' || ceT === 
   .pxw svg{display:block;width:100%;height:auto;touch-action:pan-y}
   .pxgrid{stroke:var(--line);stroke-width:1}
   .pxlab{font:500 10.5px "Public Sans",system-ui,sans-serif;fill:var(--ink3);font-variant-numeric:tabular-nums}
-  @media (max-width:520px){.pxlab{font-size:17px}#pfsvg .pxlab{font-size:13.5px}}
+  @media (max-width:520px){.pxlab{font-size:17px}#pfsvg .pxlab,#pssvg .pxlab,#fsvg .pxlab,#ppsvg .pxlab{font-size:13.5px}}
   .pxtip{position:absolute;z-index:3;pointer-events:none;background:var(--card);border:1px solid var(--line);
          border-radius:8px;box-shadow:var(--lift);padding:8px 10px;font-size:12px;line-height:1.45;
          min-width:150px;max-width:min(280px,80%)}
@@ -425,6 +425,31 @@ try { var ceT = localStorage.getItem('ce-theme'); if (ceT === 'dark' || ceT === 
   .pxtip .r{margin-top:5px;padding-top:5px;border-top:1px solid var(--line)}
   .pxtip .k{font-weight:650}
   .pxtip .w{color:var(--ink2)}
+  /* gli insider */
+  .pslab{font:600 13px "Public Sans",system-ui,sans-serif;fill:var(--ink)}
+  .pssub{font-weight:500;fill:var(--ink3);font-size:12px}
+  @media (max-width:520px){.pslab{font-size:15px}.pssub{font-size:13px}}
+  .fdot{fill:var(--c1);opacity:.32;cursor:pointer}
+  .fdot.far{opacity:.85}
+  .fdot.hot{opacity:1;stroke:var(--ink);stroke-width:1.5}
+  .pnew{display:inline-block;font-size:11px;font-weight:600;padding:1px 7px;border-radius:99px;background:var(--infobg);color:var(--primary);vertical-align:1px}
+  .pnow{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:10px}
+  .pcard{display:block;padding:12px 14px;border:1px solid var(--line);border-radius:10px;color:inherit;text-decoration:none;background:var(--card)}
+  .pcard:hover{border-color:var(--primary)}
+  .pcard:focus-visible{outline:2px solid var(--primary);outline-offset:2px}
+  .pcard b{display:block;font-size:14.5px}
+  .pcard span{display:block;font-size:12.5px;color:var(--ink2);margin-top:2px}
+  .pcard em{display:block;font-style:normal;font-size:12px;color:var(--ink3);margin-top:6px}
+  .ptools{display:flex;flex-wrap:wrap;gap:10px 16px;align-items:center;margin:4px 0 12px}
+  .ptools .find{margin-top:0}
+  .ptools .evp{margin:0}
+  .srt{all:unset;cursor:pointer;font:inherit;color:inherit}
+  .srt.on{color:var(--primary)}
+  .srt:focus-visible{outline:2px solid var(--primary);outline-offset:2px;border-radius:3px}
+  table.ppl tbody tr{cursor:pointer}
+  table.ptx{min-width:0}
+  table.ptx tbody tr{cursor:pointer}
+  table.ptx td:first-child{white-space:nowrap}
   /* il portafoglio degli insider */
   .pfwarn{margin:16px 0 4px;padding:12px 14px;border-radius:8px;background:var(--warnbg);color:var(--warnink);
           font-size:13.5px;line-height:1.55;max-width:80ch}
@@ -910,13 +935,14 @@ function gauge(v, band){
 
 /* ------------------------------------------------------------------ pagine */
 var REPO = 'https://github.com/mpascale19/conviction-engine';
-var PAGES = ['home', 'aziende', 'radar', 'confronto', 'backtest', 'guida', 'richieste'];
+var PAGES = ['home', 'aziende', 'radar', 'confronto', 'backtest', 'portafoglio', 'insider', 'guida', 'richieste'];
 
 function navBar(cur){
   var items = [['home', T('Home', 'Home')], ['aziende', T('Aziende', 'Companies')], ['radar', T('Radar', 'Radar')],
                ['confronto', T('Confronta', 'Compare')],
                ['backtest', T('Backtest', 'Backtest')],
                ['portafoglio', T('Portafoglio', 'Portfolio')],
+               ['insider', T('Insider', 'Insiders')],
                ['guida', T('Come funziona', 'How it works')],
                ['richieste', T('Richieste', 'Requests')]];
   var nav = document.getElementById('mnav'), tg = document.getElementById('tagline');
@@ -3297,7 +3323,13 @@ function memoInsider(d){
       ') on ' + day(big.date) + ' for ' + money(big.value) + '.') + src(1));
     if (big.is_senior) p.push(T(' È un dirigente apicale, e la formula lo conta come tale.',
                                 ' They are a top executive, and the formula counts that.'));
-    if (tr && tr.n) {
+    if (tr && tr.n && !trackOn()) {
+      p.push(' ' + T('I suoi acquisti passati rendono in media ' + sg(tr.avg, 1) + '% a 60 giorni contro il settore, su ' + tr.n +
+        (tr.n === 1 ? ' caso' : ' casi') + '. Non cambia il peso di questo acquisto: chi ha comprato bene in passato non fa meglio dopo ' +
+        '(pagina <a href="#insider">Insider</a>).', 'Their past purchases return ' + sg(tr.avg, 1) + '% on average over 60 days against the ' +
+        'sector, across ' + tr.n + (tr.n === 1 ? ' case' : ' cases') + '. It does not change the weight of this purchase: those who bought ' +
+        'well before do no better afterwards (<a href="#insider">Insiders</a> page).') + src(1));
+    } else if (tr && tr.n) {
       var worse = tr.mult < 1;
       p.push(' ' + T('I suoi acquisti passati rendono in media ' + sg(tr.avg, 1) +
         '% a 60 giorni contro il settore, su ' + tr.n + (tr.n === 1 ? ' caso' : ' casi') +
@@ -3598,10 +3630,13 @@ function paneInsider(d){
       '<th class="num">' + T('Medio', 'Average') + '</th>' +
       '<th class="num">' + T('Moltiplicatore', 'Multiplier') + '</th></tr></thead><tbody>' +
       Object.keys(tracks).map(function(k){ var t = tracks[k];
-        return '<tr style="cursor:default"><td>' + esc(k) + '</td><td class="num">' + t.n +
+        return '<tr style="cursor:default"><td><a href="#chi-' + esc(pkey(k)) + '">' + esc(k) + '</a></td><td class="num">' + t.n +
           '</td><td class="num">' + t.pos + '</td><td class="num">' + sg(t.avg, 1) +
-          '%</td><td class="num">×' + nu(t.mult) + '</td></tr>';
-      }).join('') + '</tbody></table></div></div>'
+          '%</td><td class="num">' + (trackOn() ? '×' + nu(t.mult) : '<span class="nm">' + T('non si usa', 'not used') + '</span>') + '</td></tr>';
+      }).join('') + '</tbody></table></div>' + (trackOn() ? '' : '<p class="sub" style="margin-top:10px">' + T('Dal 4 dicembre 2026 il ' +
+        'moltiplicatore non si usa: chi ha comprato bene in passato non fa meglio dopo (pagina <a href="#insider">Insider</a>).',
+        'Since 4 December 2026 the multiplier is not used: those who bought well before do no better afterwards (<a href="#insider">Insiders</a> ' +
+        'page).') + '</p>') + '</div>'
     : '') +
   '<div class="card"><h2>' + T('Operazioni degli insider', 'Insider transactions') + '</h2>' +
     '<p class="sub">' +
@@ -3616,7 +3651,8 @@ function paneInsider(d){
       '<th>' + T('Lettura', 'Reading') + '</th></tr></thead><tbody>' +
       tx.map(function(t){
         return '<tr style="cursor:default"><td class="num">' + esc(day(t.date)) + '</td>' +
-          '<td>' + esc(t.who) + '<div class="nm">' + esc(t.role) + '</div></td>' +
+          '<td>' + (t.kind === 'BUY' ? '<a href="#chi-' + esc(pkey(t.who)) + '">' + esc(t.who) + '</a>' : esc(t.who)) +
+          '<div class="nm">' + esc(t.role) + '</div></td>' +
           '<td class="num">' + money(t.value) + '</td>' +
           '<td><span class="chip ' + (t.kind === 'BUY' ? 'good' : t.weight ? 'warn' : '') + '">' +
           esc(t.kind) + '</span>' + (t.habit ? ' <span class="chip">' + esc(t.habit === 'routine'
@@ -4257,6 +4293,393 @@ function renderPortfolio(){
   });
 }
 
+/* ------------------------------------------------------------ insider */
+// Le persone: site/insiders.json, scritto da pipeline/persone.py. Si carica solo qui.
+var PPL = null, PPLQ = { q: '', min: 3, sort: 'score', lim: 50 };
+
+function pkey(n){
+  return String(n || '').normalize('NFKD').replace(/[̀-ͯ]/g, '').toLowerCase()
+    .replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '');
+}
+function trackOn(){ var r = (IDX.insiders || {}).rule; return !r || r.apply; }
+
+function withPeople(fn){
+  if (PPL) return fn();
+  app.innerHTML = navBar('insider') + '<div class="card">' + T('Carico gli insider…', 'Loading the insiders…') + '</div>';
+  fetch('insiders.json?' + Date.now())
+    .then(function(r){ if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
+    .then(function(d){
+      PPL = d; PPL.by = {};
+      d.people.forEach(function(p){ PPL.by[p.k] = p; });
+      var all = [];                         // la dispersione di tutte le campagne, per l'imbuto del caso
+      d.people.forEach(function(p){ (p.cv || pCamps(p)).forEach(function(c){ all.push(c); }); });
+      var m = all.reduce(function(a, b){ return a + b; }, 0) / (all.length || 1);
+      PPL.mean = m;
+      PPL.sd = Math.sqrt(all.reduce(function(a, b){ return a + (b - m) * (b - m); }, 0) / Math.max(1, all.length - 1));
+      fn();
+    })
+    .catch(function(e){
+      app.innerHTML = navBar('insider') + '<div class="card">' + T('Gli insider non ci sono ancora: arrivano con il prossimo ' +
+        'aggiornamento dei dati.', 'The insiders are not here yet: they arrive with the next data update.') +
+        '<div class="sub">' + esc(e) + '</div></div>';
+    });
+}
+
+// le campagne di una persona (acquisti entro 90 giorni dal primo: una prova sola), come persone.campaigns
+function pCamps(p){
+  if (p.cv) return p.cv;
+  var out = [], first = null, cur = null;
+  p.b.forEach(function(b){
+    if (first && (new Date(b[0]) - new Date(first)) / 864e5 <= 90) cur.push(b[2]);
+    else { cur = [b[2]]; out.push(cur); first = b[0]; }
+  });
+  p.cv = out.map(function(c){ return c.reduce(function(a, b){ return a + b; }, 0) / c.length; });
+  return p.cv;
+}
+function pRole(p){
+  var r = p.co.map(function(c){ return c[1]; }).filter(function(x){ return x && !/^see remarks/i.test(x); })[0] || '';
+  return r.length > 48 ? r.slice(0, 46) + '…' : r;
+}
+function pCos(p, link){
+  return p.co.map(function(c){
+    return link ? '<a class="tk" href="#' + esc(c[0]) + '">' + esc(c[0]) + '</a>' : '<span class="tk">' + esc(c[0]) + '</span>'; }).join(' ');
+}
+
+// la prova: tre gruppi, media e intervallo al 95%
+function persistChart(t){
+  var gs = [['first', T('Senza un passato', 'No track record'), T('meno di ' + t.rules.min_prior + ' campagne già misurate',
+              'fewer than ' + t.rules.min_prior + ' campaigns already measured'), 'var(--ink3)'],
+            ['good', T('Passato positivo', 'Good track record'), T('in media sopra il settore', 'above the sector on average'), 'var(--c1)'],
+            ['bad', T('Passato negativo', 'Bad track record'), T('in media sotto il settore', 'below the sector on average'), 'var(--c2)']]
+    .filter(function(g){ return t[g[0]]; });
+  var lo = 0, hi = 0;
+  gs.forEach(function(g){ var x = t[g[0]]; lo = Math.min(lo, x.mean - 1.96 * x.se); hi = Math.max(hi, x.mean + 1.96 * x.se); });
+  lo = Math.floor(lo - 1); hi = Math.ceil(hi + 1);
+  var nar = window.innerWidth < 560;
+  var W = nar ? 400 : 640, L = nar ? 8 : 190, R = nar ? 58 : 64, RH = nar ? 64 : 46, TOP = nar ? 4 : 8, H = TOP + gs.length * RH + 26;
+  var X = function(v){ return L + (v - lo) / (hi - lo) * (W - L - R); };
+  var g = '';
+  for (var v = Math.ceil(lo / 2) * 2; v <= hi; v += 2) {
+    var x = X(v).toFixed(1);
+    g += '<line class="pxgrid" x1="' + x + '" x2="' + x + '" y1="' + TOP + '" y2="' + (H - 22) + '"' +
+         (v === 0 ? ' style="stroke:var(--axis)"' : '') + '/>' +
+         '<text class="pxlab" x="' + x + '" y="' + (H - 6) + '" text-anchor="middle">' + (v > 0 ? '+' : v < 0 ? '−' : '') + Math.abs(v) + '%</text>';
+  }
+  gs.forEach(function(r, i){
+    var x = t[r[0]], y = TOP + i * RH + RH / 2 + (nar ? 12 : 0), a = X(x.mean - 1.96 * x.se), b = X(x.mean + 1.96 * x.se);
+    var sub = esc(T(x.n + ' campagne, ' + x.people + ' persone', x.n + ' campaigns, ' + x.people + ' people'));
+    g += (nar ? '<text class="pslab" x="0" y="' + (y - 18) + '">' + esc(r[1]) + ' <tspan class="pssub">' + sub + '</tspan></text>'
+              : '<text class="pslab" x="0" y="' + (y - 3) + '">' + esc(r[1]) + '</text>' +
+                '<text class="pxlab" x="0" y="' + (y + 12) + '">' + sub + '</text>') +
+         '<line x1="' + a.toFixed(1) + '" x2="' + b.toFixed(1) + '" y1="' + y + '" y2="' + y + '" stroke="' + r[3] + '" stroke-width="2.5" stroke-linecap="round"/>' +
+         '<circle cx="' + X(x.mean).toFixed(1) + '" cy="' + y + '" r="6" fill="' + r[3] + '" stroke="var(--card)" stroke-width="2"/>' +
+         '<text class="pxlab pfend" x="' + (W - R + 8) + '" y="' + (y + 4) + '" style="fill:' + r[3] + '">' + pfPct(x.mean) + '</text>';
+  });
+  return '<div class="pxw"><svg id="pssvg" viewBox="0 0 ' + W + ' ' + H + '" role="img" aria-label="' + esc(gs.map(function(r){
+    return r[1] + ' ' + pfPct(t[r[0]].mean); }).join('; ')) + '">' + g + '</svg></div>' +
+    '<div class="pxleg"><span>' + T('Il punto è la media delle campagne nuove, a 60 sedute contro il settore; la linea è l’intervallo al 95%.',
+      'The dot is the average new campaign, over 60 sessions against the sector; the line is the 95% interval.') + '</span></div>';
+}
+
+// fortuna o bravura: ogni punto una persona, l'imbuto è quello che il caso da solo può fare
+function funnelChart(ps){
+  var nar = window.innerWidth < 560;
+  var W = nar ? 420 : 640, H = nar ? 340 : 300, L = nar ? 58 : 52, R = 16, TOP = 12, BOT = 36, YLO = -60, YHI = 100, NMAX = 30, P0 = 14;
+  var X = function(n){ return L + P0 + Math.log(Math.min(n, NMAX)) / Math.log(NMAX) * (W - L - R - P0); };
+  var Y = function(v){ return TOP + (YHI - Math.max(YLO, Math.min(YHI, v))) / (YHI - YLO) * (H - TOP - BOT); };
+  var g = '', up = '', dn = '';
+  [-50, -25, 0, 25, 50, 75, 100].forEach(function(v){
+    var y = Y(v).toFixed(1);
+    g += '<line class="pxgrid" x1="' + L + '" x2="' + (W - R) + '" y1="' + y + '" y2="' + y + '"' + (v === 0 ? ' style="stroke:var(--axis)"' : '') + '/>' +
+         '<text class="pxlab" x="' + (L - 6) + '" y="' + (+y + 3.5) + '" text-anchor="end">' + (v > 0 ? '+' : v < 0 ? '−' : '') + Math.abs(v) + '%</text>';
+  });
+  (nar ? [1, 2, 3, 5, 10, 30] : [1, 2, 3, 5, 10, 20, 30]).forEach(function(n){
+    g += '<text class="pxlab" x="' + X(n).toFixed(1) + '" y="' + (H - BOT + 16) + '" text-anchor="middle">' + n + (n === NMAX ? '+' : '') + '</text>';
+  });
+  g += '<text class="pxlab" x="' + ((L + W - R) / 2) + '" y="' + (H - 4) + '" text-anchor="middle">' +
+       T('campagne misurate (scala logaritmica)', 'measured campaigns (log scale)') + '</text>';
+  for (var n = 1; n <= NMAX; n += 0.25) {
+    var e = 1.96 * PPL.sd / Math.sqrt(n);
+    up += (up ? 'L' : 'M') + X(n).toFixed(1) + ',' + Y(PPL.mean + e).toFixed(1);
+    dn = 'L' + X(n).toFixed(1) + ',' + Y(PPL.mean - e).toFixed(1) + dn;
+  }
+  g += '<path d="' + up + dn.replace(/^L/, 'L') + 'Z" fill="var(--c1)" opacity=".08"/>' +
+       '<path d="' + up + '" fill="none" stroke="var(--c1)" stroke-width="1" stroke-dasharray="3 3" opacity=".7"/>' +
+       '<path d="M' + dn.slice(1).split('L').reverse().join('L') + '" fill="none" stroke="var(--c1)" stroke-width="1" stroke-dasharray="3 3" opacity=".7"/>';
+  var pts = ps.filter(function(p){ return p.nc; });
+  // un po' di scostamento orizzontale fisso per persona, così i punti con lo stesso numero non si coprono
+  pts.forEach(function(p, i){
+    var j = ((i * 37) % 17 - 8) / 8 * (p.nc === 1 ? 9 : p.nc < 5 ? 5 : 2);
+    var out = p.avg > YHI || p.avg < YLO, e = 1.96 * PPL.sd / Math.sqrt(p.nc), far = Math.abs(p.avg - PPL.mean) > e;
+    g += '<circle data-k="' + esc(p.k) + '" cx="' + (X(p.nc) + j).toFixed(1) + '" cy="' + Y(p.avg).toFixed(1) + '" r="' + (out ? 3.2 : 2.6) +
+         '" class="fdot' + (far ? ' far' : '') + (p.now ? ' now' : '') + '"/>';
+  });
+  return '<div class="pxw" id="fw"><svg id="fsvg" viewBox="0 0 ' + W + ' ' + H + '" role="img" aria-label="' +
+    esc(T(pts.length + ' insider: rendimento medio delle campagne contro il numero di campagne',
+          pts.length + ' insiders: average campaign return against number of campaigns')) + '">' + g + '</svg>' +
+    '<div class="pxtip" id="ftip" hidden></div></div>' +
+    '<div class="pxleg"><span><svg width="10" height="10" aria-hidden="true"><circle cx="5" cy="5" r="3.5" class="fdot"/></svg>' +
+      T('una persona', 'one person') + '</span><span><svg width="10" height="10" aria-hidden="true"><circle cx="5" cy="5" r="3.5" class="fdot far"/></svg>' +
+      T('fuori da quello che il caso spiega', 'beyond what chance explains') + '</span><span><svg width="18" height="10" aria-hidden="true">' +
+      '<rect x="0" y="1" width="18" height="8" fill="var(--c1)" opacity=".15"/></svg>' + T('quello che il caso da solo può fare (95%)',
+      'what chance alone can do (95%)') + '</span><span>' + T('valori oltre ±60/100% sul bordo', 'values beyond ±60/100% on the edge') + '</span></div>';
+}
+
+function funnelBind(){
+  var svg = document.getElementById('fsvg'), tip = document.getElementById('ftip'), w = document.getElementById('fw');
+  if (!svg) return;
+  var last = null;
+  function show(ev){
+    var el = ev.target.closest && ev.target.closest('circle[data-k]');
+    if (!el) { tip.hidden = true; if (last) last.classList.remove('hot'); last = null; return; }
+    var p = PPL.by[el.getAttribute('data-k')];
+    if (last) last.classList.remove('hot');
+    el.classList.add('hot'); last = el;
+    tip.innerHTML = '<div class="h">' + esc(p.name) + '</div><div>' + p.co.map(function(c){ return esc(c[0]); }).join(', ') +
+      '</div><div><b>' + pfPct(p.avg) + '</b> ' + T('in media su ' + p.nc + (p.nc === 1 ? ' campagna' : ' campagne'),
+      'on average over ' + p.nc + (p.nc === 1 ? ' campaign' : ' campaigns')) + '</div>';
+    tip.hidden = false;
+    var rc = svg.getBoundingClientRect(), wr = w.getBoundingClientRect(), er = el.getBoundingClientRect();
+    var x = er.left - wr.left, tw = tip.offsetWidth;
+    tip.style.left = Math.max(0, Math.min(w.clientWidth - tw, x + 12 > w.clientWidth - tw ? x - tw - 12 : x + 12)) + 'px';
+    tip.style.top = Math.max(0, er.top - wr.top - 20) + 'px';
+  }
+  svg.addEventListener('pointermove', show);
+  svg.addEventListener('pointerleave', function(){ tip.hidden = true; if (last) last.classList.remove('hot'); last = null; });
+  svg.addEventListener('click', function(ev){
+    var el = ev.target.closest && ev.target.closest('circle[data-k]');
+    if (el) location.hash = 'chi-' + el.getAttribute('data-k');
+  });
+}
+
+function pplRows(){
+  var q = pkey(PPLQ.q), ps = PPL.people.filter(function(p){
+    return p.nc >= PPLQ.min && (!q || p.k.indexOf(q) >= 0 || p.co.some(function(c){ return c[0].toLowerCase() === q; }));
+  });
+  var by = { score: function(p){ return p.score; }, nc: function(p){ return p.nc; }, avg: function(p){ return p.avg; },
+             last: function(p){ return p.last || ''; }, total: function(p){ return p.total; } }[PPLQ.sort];
+  ps.sort(function(a, b){ var x = by(a), y = by(b); return x < y ? 1 : x > y ? -1 : a.name < b.name ? -1 : 1; });
+  return ps;
+}
+
+function pplTable(){
+  var ps = pplRows(), sh = ps.slice(0, PPLQ.lim);
+  var th = function(k, lab, cls){ return '<th class="' + (cls || '') + '"><button class="srt' + (PPLQ.sort === k ? ' on' : '') +
+    '" data-s="' + k + '">' + lab + (PPLQ.sort === k ? ' ↓' : '') + '</button></th>'; };
+  return '<p class="sub">' + T(ps.length + ' persone', ps.length + ' people') + '</p>' +
+    '<div class="scroll"><table class="ppl"><thead><tr><th>' + T('Insider', 'Insider') + '</th><th class="hide-s">' + T('Aziende', 'Companies') + '</th>' +
+    th('nc', T('Campagne', 'Campaigns'), 'num') + th('avg', T('Media', 'Average'), 'num') +
+    th('score', T('Prudente', 'Shrunk'), 'num') + th('total', T('Comprato', 'Bought'), 'num hide-s') +
+    th('last', T('Ultimo', 'Latest'), 'hide-s') + '</tr></thead><tbody>' +
+    sh.map(function(p){
+      return '<tr data-k="' + esc(p.k) + '"><td><b>' + esc(p.name) + '</b><div class="nm">' + esc(pRole(p)) + '</div></td><td class="hide-s">' +
+        pCos(p) + '</td><td class="num">' + p.nc + '</td><td class="num">' + pfPct(p.avg) + '</td><td class="num"><b>' + pfPct(p.score) +
+        '</b></td><td class="num hide-s">' + (p.total ? money(p.total) : '—') + '</td><td class="hide-s">' + (p.last ? esc(day(p.last)) : '—') +
+        (p.now ? ' <span class="pnew">' + T('recente', 'recent') + '</span>' : '') + '</td></tr>';
+    }).join('') + '</tbody></table></div>' +
+    (ps.length > sh.length ? '<button class="gf" id="pmore" style="margin-top:10px">' + T('Mostra altre 50', 'Show 50 more') + '</button>' : '');
+}
+
+function pplBindTable(){
+  var box = document.getElementById('pplt');
+  box.innerHTML = pplTable();
+  [].forEach.call(box.querySelectorAll('tr[data-k]'), function(r){
+    r.addEventListener('click', function(){ location.hash = 'chi-' + r.dataset.k; }); });
+  [].forEach.call(box.querySelectorAll('.srt'), function(b){
+    b.addEventListener('click', function(){ PPLQ.sort = b.dataset.s; PPLQ.lim = 50; pplBindTable(); }); });
+  var m = document.getElementById('pmore');
+  if (m) m.addEventListener('click', function(){ PPLQ.lim += 50; pplBindTable(); });
+}
+
+function renderInsiders(){
+  withPeople(function(){
+    var S = IDX.insiders || {}, t = PPL.test, r = S.rule || {};
+    var good = t.good, bad = t.bad, d = t.diff;
+    var now = PPL.people.filter(function(p){ return p.now; }).sort(function(a, b){ return a.last < b.last ? 1 : -1; });
+    app.innerHTML = navBar('insider') +
+      '<div class="card hero"><h1>' + T('Gli insider', 'The insiders') + '</h1><p class="lead">' + T(
+        'Le ' + nu(PPL.people.length.toLocaleString('it-IT')) + ' persone che dal 2016 hanno comprato azioni della propria azienda, e come sono andati i ' +
+        'loro acquisti: il titolo contro il suo settore nelle 60 sedute dopo. Un acquisto ripetuto entro 90 giorni conta come una campagna sola.',
+        'The ' + PPL.people.length.toLocaleString('en-US') + ' people who have bought shares of their own company since 2016, and how their purchases ' +
+        'went: the stock against its sector over the following 60 sessions. Purchases repeated within 90 days count as one campaign.') + '</p>' +
+      '<div class="tiles">' +
+        statTile(PPL.people.filter(function(p){ return p.nc; }).length.toLocaleString(LANG === 'it' ? 'it-IT' : 'en-US'),
+                 T('persone con almeno un acquisto misurato', 'people with at least one measured purchase')) +
+        statTile(PPL.people.filter(function(p){ return p.co.length > 1; }).length, T('siedono in più di un’azienda', 'sit at more than one company')) +
+        statTile(now.length, T('hanno comprato negli ultimi 90 giorni', 'bought in the last 90 days')) +
+        statTile(good && bad ? pfPct(d.mean) : '—', T('passato positivo meno negativo', 'good minus bad track record'),
+                 d ? 't ' + n2(d.t) : '') +
+      '</div></div>' +
+      '<div class="card"><h2>' + T('Chi ha comprato bene continua?', 'Do good buyers keep it up?') + '</h2>' +
+        '<p class="pfsay">' + (good && bad ? T(
+          'Per ogni campagna si guarda solo il passato che quel giorno si conosceva. Chi aveva comprato bene fa poi ' + pfPct(good.mean) +
+          ', chi aveva comprato male ' + pfPct(bad.mean) + ': ' + (r.apply ? 'la differenza è più grande del caso (t ' + n2(d.t) +
+          '), e la formula pesa di più gli acquisti di chi ha un passato buono.' : 'la differenza non si distingue dal caso (t ' + n2(d.t) +
+          '). Dal 4 dicembre 2026 la formula non pesa più gli acquisti con lo storico di chi compra: ogni acquisto vale il suo importo.'),
+          'For each campaign only the record known on that day counts. Those who had bought well then make ' + pfPct(good.mean) +
+          ', those who had bought badly ' + pfPct(bad.mean) + ': ' + (r.apply ? 'the gap is larger than chance (t ' + n2(d.t) +
+          '), and the formula weighs purchases by people with a good record more.' : 'the gap cannot be told apart from chance (t ' + n2(d.t) +
+          '). Since 4 December 2026 the formula no longer weighs purchases by the buyer’s track record: each purchase counts for its amount.'))
+          : T('Servono più campagne per la prova.', 'More campaigns are needed for the test.')) + '</p>' +
+        persistChart(t) +
+        '<p class="sub" style="margin-top:10px">' + T('Errore standard raggruppato per persona: le campagne della stessa persona non sono ' +
+          'indipendenti. Una campagna è misurata ' + t.rules.horizon_days + ' giorni dopo il suo ultimo acquisto; «un passato» vuol dire almeno ' +
+          t.rules.min_prior + ' campagne già misurate.', 'Standard errors clustered by person: one person’s campaigns are not independent. A ' +
+          'campaign is measured ' + t.rules.horizon_days + ' days after its last purchase; “a track record” means at least ' + t.rules.min_prior +
+          ' campaigns already measured.') + '</p></div>' +
+      '<div class="card"><h2>' + T('Fortuna o bravura', 'Luck or skill') + '</h2><p class="pfsay">' + T(
+        'Ogni punto è una persona. Con una o due campagne le medie vanno da −50% a +100%: è il caso, non il talento. L’area azzurra è quello ' +
+        'che il caso da solo può fare con quel numero di campagne; chi ne esce è segnato più scuro. Con tante persone, qualcuna esce comunque.',
+        'Each dot is a person. With one or two campaigns the averages run from −50% to +100%: that is chance, not talent. The blue area is what ' +
+        'chance alone can do with that many campaigns; those outside it are darker. With so many people, some fall outside anyway.') + '</p>' +
+        funnelChart(PPL.people) + '</div>' +
+      (now.length ? '<div class="card"><h2>' + T('Chi ha comprato negli ultimi 90 giorni', 'Who bought in the last 90 days') + '</h2>' +
+        '<div class="pnow">' + now.slice(0, 12).map(function(p){
+          var pend = p.p.length ? p.p[p.p.length - 1] : null;
+          return '<a class="pcard" href="#chi-' + esc(p.k) + '"><b>' + esc(p.name) + '</b><span>' + esc(pRole(p) || '—') + '</span>' +
+            '<span>' + p.co.map(function(c){ return esc(c[0]); }).join(', ') + T(', il ', ', on ') + esc(day(p.last)) +
+            (pend && pend[2] ? T(' per ', ' for ') + money(pend[2]) : '') + '</span><em>' +
+            (p.nc ? T('passato: ' + pfPct(p.avg) + ' su ' + p.nc + (p.nc === 1 ? ' campagna' : ' campagne'),
+                      'record: ' + pfPct(p.avg) + ' over ' + p.nc + (p.nc === 1 ? ' campaign' : ' campaigns'))
+                  : T('primo acquisto', 'first purchase')) + '</em></a>';
+        }).join('') + '</div>' + (now.length > 12 ? '<p class="sub" style="margin-top:10px">' + T('I 12 più recenti su ' + now.length +
+        '; gli altri sono nell’elenco qui sotto.', 'The 12 most recent of ' + now.length + '; the rest are in the list below.') + '</p>' : '') + '</div>' : '') +
+      '<div class="card"><h2>' + T('Tutti gli insider', 'All insiders') + '</h2>' +
+        '<p class="sub">' + T('«Prudente» è la media spinta verso zero per chi ha poche campagne (somma diviso campagne più 3): mette in fondo ' +
+          'i colpi di fortuna. È la stessa prudenza del moltiplicatore della formula.', '“Shrunk” is the average pulled toward zero for ' +
+          'people with few campaigns (sum divided by campaigns plus 3): it pushes lucky one-offs down. It is the same caution as the ' +
+          'formula’s multiplier.') + '</p>' +
+        '<div class="ptools"><input id="pq" class="find" type="search" value="' + esc(PPLQ.q) + '" placeholder="' +
+          esc(T('Cerca un nome o un ticker', 'Search a name or a ticker')) + '" aria-label="' + esc(T('Cerca un insider', 'Search an insider')) + '">' +
+          '<div class="evp" role="group" aria-label="' + esc(T('Campagne minime', 'Minimum campaigns')) + '">' + [1, 3, 5].map(function(n){
+            return '<button class="gf" data-m="' + n + '" aria-pressed="' + (PPLQ.min === n) + '">' + T(n === 1 ? 'Tutti' : 'Almeno ' + n + ' campagne',
+              n === 1 ? 'All' : 'At least ' + n + ' campaigns') + '</button>'; }).join('') + '</div></div>' +
+        '<div id="pplt"></div></div>';
+    funnelBind();
+    pplBindTable();
+    var q = document.getElementById('pq');
+    q.addEventListener('input', function(){ PPLQ.q = q.value; PPLQ.lim = 50; pplBindTable(); });
+    [].forEach.call(app.querySelectorAll('.ptools .gf'), function(b){
+      b.addEventListener('click', function(){
+        PPLQ.min = +b.dataset.m; PPLQ.lim = 50;
+        [].forEach.call(app.querySelectorAll('.ptools .gf'), function(x){ x.setAttribute('aria-pressed', x === b); });
+        pplBindTable();
+      });
+    });
+  });
+}
+
+// una persona: i suoi acquisti nel tempo
+function personChart(p){
+  var b = p.b, pend = p.p;
+  if (!b.length && !pend.length) return '';
+  var nar = window.innerWidth < 560;
+  var W = nar ? 420 : 640, H = nar ? 280 : 230, L = nar ? 74 : 58, R = 14, TOP = 12, BOT = 26;
+  var t0 = new Date((b[0] || pend[0])[0].slice(0, 4) + '-01-01'), t1 = new Date();
+  var X = function(d){ return L + (new Date(d) - t0) / (t1 - t0) * (W - L - R); };
+  var cars = b.map(function(x){ return x[2]; }), lo = Math.min(-20, Math.min.apply(null, cars.concat([0]))), hi = Math.max(20, Math.max.apply(null, cars.concat([0])));
+  var pad = (hi - lo) * 0.08; lo -= pad; hi += pad;
+  var Y = function(v){ return TOP + (hi - v) / (hi - lo) * (H - TOP - BOT); };
+  var step = [10, 20, 25, 50, 100, 200, 250, 500, 1000, 2000].filter(function(x){ return (hi - lo) / x <= (nar ? 5 : 7); })[0] || 5000, g = '';
+  for (var v = Math.ceil(lo / step) * step; v <= hi; v += step) {
+    var y = Y(v).toFixed(1);
+    g += '<line class="pxgrid" x1="' + L + '" x2="' + (W - R) + '" y1="' + y + '" y2="' + y + '"' + (v === 0 ? ' style="stroke:var(--axis)"' : '') + '/>' +
+         '<text class="pxlab" x="' + (L - 6) + '" y="' + (+y + 3.5) + '" text-anchor="end">' + (v > 0 ? '+' : v < 0 ? '−' : '') + Math.abs(v) + '%</text>';
+  }
+  for (var yr = t0.getFullYear() + 1; yr <= t1.getFullYear(); yr++) {
+    var x = X(yr + '-01-01');
+    if ((t1.getFullYear() - t0.getFullYear() > (nar ? 3 : 6)) && yr % 2) continue;
+    g += '<text class="pxlab" x="' + x.toFixed(1) + '" y="' + (H - 8) + '" text-anchor="middle">' + yr + '</text>';
+  }
+  var cols = ['var(--c1)', 'var(--c3)', 'var(--c2)', 'var(--c4)'], ci = {};
+  p.co.forEach(function(c, i){ ci[c[0]] = cols[i % 4]; });
+  var mx = Math.max.apply(null, b.map(function(x){ return x[3] || 0; }).concat(pend.map(function(x){ return x[2] || 0; }), [1]));
+  var rad = function(v){ return 3.5 + 7 * Math.sqrt((v || 0) / mx); };
+  b.forEach(function(x, i){
+    g += '<circle data-i="' + i + '" cx="' + X(x[0]).toFixed(1) + '" cy="' + Y(x[2]).toFixed(1) + '" r="' + rad(x[3]).toFixed(1) + '" fill="' + ci[x[1]] +
+         '" fill-opacity=".75" stroke="var(--card)" stroke-width="1.5"/>';
+  });
+  pend.forEach(function(x, i){
+    g += '<circle data-j="' + i + '" cx="' + X(x[0]).toFixed(1) + '" cy="' + Y(0).toFixed(1) + '" r="' + rad(x[2]).toFixed(1) + '" fill="var(--card)" stroke="' +
+         ci[x[1]] + '" stroke-width="1.8" stroke-dasharray="2.5 2"/>';
+  });
+  return '<div class="pxw" id="ppw"><svg id="ppsvg" viewBox="0 0 ' + W + ' ' + H + '" role="img" aria-label="' + esc(T(b.length + ' acquisti misurati',
+      b.length + ' measured purchases')) + '">' + g + '</svg><div class="pxtip" id="pptip" hidden></div></div>' +
+    '<div class="pxleg">' + (p.co.length > 1 ? p.co.map(function(c){ return '<span><svg width="10" height="10" aria-hidden="true"><circle cx="5" cy="5" r="4.5" fill="' +
+      ci[c[0]] + '"/></svg>' + esc(c[0]) + '</span>'; }).join('') : '') +
+    '<span>' + T('ogni punto un acquisto: il titolo contro il settore nelle 60 sedute dopo; più grande, più soldi', 'each dot a purchase: the stock against ' +
+      'its sector over the next 60 sessions; bigger, more money') + '</span>' + (pend.length ? '<span><svg width="12" height="12" aria-hidden="true">' +
+      '<circle cx="6" cy="6" r="4.5" fill="none" stroke="var(--ink3)" stroke-width="1.6" stroke-dasharray="2.5 2"/></svg>' +
+      T('troppo recente per essere misurato', 'too recent to be measured') + '</span>' : '') + '</div>';
+}
+
+function personBind(p){
+  var svg = document.getElementById('ppsvg'), tip = document.getElementById('pptip'), w = document.getElementById('ppw');
+  if (!svg) return;
+  svg.addEventListener('pointermove', function(ev){
+    var el = ev.target.closest && ev.target.closest('circle');
+    if (!el) { tip.hidden = true; return; }
+    var i = el.getAttribute('data-i'), j = el.getAttribute('data-j');
+    var x = i != null ? p.b[+i] : p.p[+j];
+    tip.innerHTML = '<div class="h">' + esc(day(x[0])) + ' · ' + esc(x[1]) + '</div>' +
+      (i != null ? '<div>' + (x[3] ? money(x[3]) + ', ' : '') + T('60 sedute dopo ', '60 sessions later ') + '<b>' + pfPct(x[2]) + '</b> ' +
+        T('contro il settore', 'against the sector') + '</div>' : '<div>' + (x[2] ? money(x[2]) + ', ' : '') +
+        T('ancora da misurare', 'not measured yet') + '</div>');
+    tip.hidden = false;
+    var wr = w.getBoundingClientRect(), er = el.getBoundingClientRect(), xx = er.left - wr.left, tw = tip.offsetWidth;
+    tip.style.left = Math.max(0, Math.min(w.clientWidth - tw, xx + 16 > w.clientWidth - tw ? xx - tw - 12 : xx + 16)) + 'px';
+    tip.style.top = Math.max(0, er.top - wr.top - 24) + 'px';
+  });
+  svg.addEventListener('pointerleave', function(){ tip.hidden = true; });
+}
+
+function renderPerson(k){
+  withPeople(function(){
+    var p = PPL.by[k];
+    if (!p) {
+      app.innerHTML = navBar('insider') + '<div class="card">' + T('Non trovo questo insider.', 'This insider was not found.') +
+        '<div style="margin-top:12px"><a href="#insider">' + T('Torna agli insider', 'Back to the insiders') + '</a></div></div>';
+      return;
+    }
+    var e = p.nc ? 1.96 * PPL.sd / Math.sqrt(p.nc) : null, far = p.nc && Math.abs(p.avg - PPL.mean) > e;
+    var rows = p.b.map(function(x){ return [x[0], x[1], x[3], x[2]]; }).concat(p.p.map(function(x){ return [x[0], x[1], x[2], null]; }))
+      .sort(function(a, b){ return a[0] < b[0] ? 1 : -1; });
+    app.innerHTML = navBar('insider') +
+      '<div class="card hero"><div class="co-tools"><a class="gf" href="#insider">' + T('← Gli insider', '← The insiders') + '</a></div>' +
+      '<h1>' + esc(p.name) + '</h1><p class="lead">' + p.co.map(function(c){
+        return '<a class="tk" href="#' + esc(c[0]) + '">' + esc(c[0]) + '</a> ' + esc((/^see remarks/i.test(c[1] || '') ? '' : c[1]) || T('insider', 'insider')) +
+          (c[2] ? ' <span class="pnew">' + T('apicale', 'top executive') + '</span>' : ''); }).join('<br>') + '</p>' +
+      '<div class="tiles">' +
+        statTile(p.n + p.p.length, T('acquisti sul mercato', 'open-market purchases'), T(p.nc + (p.nc === 1 ? ' campagna misurata' : ' campagne misurate'),
+                 p.nc + (p.nc === 1 ? ' measured campaign' : ' measured campaigns'))) +
+        statTile(pfPct(p.avg), T('in media, contro il settore', 'on average, against the sector'), T('a 60 sedute, per campagna', 'over 60 sessions, per campaign')) +
+        statTile(p.hit == null ? '—' : p.hit + '%', T('campagne sopra il settore', 'campaigns above the sector')) +
+        statTile(p.total ? money(p.total) : '—', T('comprato in tutto', 'bought in all'), p.last ? T('l’ultima volta il ', 'last on ') + day(p.last) : '') +
+      '</div>' +
+      (p.nc ? '<p class="pfsay">' + T('Con ' + p.nc + (p.nc === 1 ? ' campagna' : ' campagne') + ' il caso da solo porta la media fra ' +
+        pfPct(PPL.mean - e, 0) + ' e ' + pfPct(PPL.mean + e, 0) + '. ' + (far ? 'Questa ne esce: ' + (p.avg > PPL.mean ? 'ha comprato meglio' :
+        'ha comprato peggio') + ' di quanto il caso spieghi, anche se fra tante persone qualcuna ne esce sempre.' :
+        'Questa ci sta dentro: da qui non si distingue la bravura dalla fortuna.'),
+        'With ' + p.nc + (p.nc === 1 ? ' campaign' : ' campaigns') + ' chance alone puts the average between ' + pfPct(PPL.mean - e, 0) + ' and ' +
+        pfPct(PPL.mean + e, 0) + '. ' + (far ? 'This one is outside: they bought ' + (p.avg > PPL.mean ? 'better' : 'worse') + ' than chance ' +
+        'explains, though among so many people some always are.' : 'This one is inside: skill cannot be told from luck here.')) + '</p>' : '') +
+      personChart(p) + '</div>' +
+      '<div class="card"><h2>' + T('Gli acquisti', 'The purchases') + '</h2><p class="sub">' + T('«Dopo 60 sedute» è il titolo meno il suo ' +
+        'settore nelle 60 sedute dopo l’acquisto.', '“After 60 sessions” is the stock minus its sector over the 60 sessions after the purchase.') +
+        '</p><div class="scroll"><table class="ptx"><thead><tr><th>' + T('Data', 'Date') +
+        '</th><th' + (p.co.length === 1 ? ' class="hide-s"' : '') + '>' + T('Azienda', 'Company') + '</th><th class="num">' + T('Importo', 'Amount') + '</th><th class="num">' +
+        T('Dopo 60 sedute', 'After 60 sessions') + '</th></tr></thead><tbody>' +
+        rows.map(function(r){
+          return '<tr data-t="' + esc(r[1]) + '"><td>' + esc(day(r[0])) + '</td><td' + (p.co.length === 1 ? ' class="hide-s"' : '') + '><span class="tk">' + esc(r[1]) + '</span></td><td class="num">' +
+            (r[2] ? money(r[2]) : '—') + '</td><td class="num">' + (r[3] == null ? '<span class="nm">' + T('da misurare', 'not yet') + '</span>' :
+            '<b>' + pfPct(r[3]) + '</b>') + '</td></tr>';
+        }).join('') + '</tbody></table></div></div>';
+    personBind(p);
+    [].forEach.call(app.querySelectorAll('tr[data-t]'), function(r){
+      r.addEventListener('click', function(){ location.hash = r.dataset.t; }); });
+  });
+}
+
 /* ------------------------------------------------------------------ rotta */
 function show(){
   var raw = (location.hash || '').replace('#', '');
@@ -4266,6 +4689,8 @@ function show(){
   if (p === 'aziende') return renderList();
   if (p === 'backtest') return renderBacktest();
   if (p === 'portafoglio') return renderPortfolio();
+  if (p === 'insider') return renderInsiders();
+  if (p.indexOf('chi-') === 0) return renderPerson(p.slice(4));
   if (p === 'radar') return renderRadar();
   if (p === 'termometro') {                  // il termometro sta nella pagina Backtest
     renderBacktest();

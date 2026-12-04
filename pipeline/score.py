@@ -36,7 +36,8 @@ def _pct(x):
     return f"{x:+.1f}".replace(".", ",")
 
 
-def insider_score(rows, cluster, tracks, cfg, today=None, bonus=None, beat=None, sell_rule=None, rel=None):
+def insider_score(rows, cluster, tracks, cfg, today=None, bonus=None, beat=None, sell_rule=None, rel=None,
+                  track_rule=None):
     """Acquisti e vendite discrezionali degli ultimi 90 giorni.
 
     `bonus`: quanto valgono cluster, due compratori e dirigente apicale. Dalla
@@ -57,6 +58,12 @@ def insider_score(rows, cluster, tracks, cfg, today=None, bonus=None, beat=None,
     parlavano molto meglio del solito (`rel`, le righe di pipeline/comunicati.py)
     e lo studio di evento (`sell_rule`, eventstudy.sell_rule) dice che in quel
     caso il titolo poi scende davvero. Senza la regola non si toglie niente.
+
+    `track_rule`: se lo storico di chi compra cambia il peso dell'acquisto
+    (persone.track_rule). Fino al 4 dicembre 2026 il moltiplicatore valeva
+    sempre; la prova della pagina Insider guarda se chi aveva comprato bene
+    continua a farlo. Se la prova non lo mostra, ogni acquisto pesa per il suo
+    importo e basta. Senza la regola (None) vale il moltiplicatore, come prima.
     """
     bonus = dict(HAND_BONUS, **(bonus or {}))
     estimated = bonus != HAND_BONUS
@@ -69,7 +76,9 @@ def insider_score(rows, cluster, tracks, cfg, today=None, bonus=None, beat=None,
     sells = [t for t in win if t["kind"] == "SELL_D"]
     titles = cfg["rules"]["senior_titles"]
 
-    weighted_buy = sum(t["value"] * tracks.get(t["who"], {}).get("mult", 1.0) for t in buys)
+    use_track = track_rule is None or track_rule.get("apply")
+    mult = (lambda w: tracks.get(w, {}).get("mult", 1.0)) if use_track else (lambda w: 1.0)
+    weighted_buy = sum(t["value"] * mult(t["who"]) for t in buys)
     sell_val = sum(t["value"] for t in sells)
     net_musd = (weighted_buy - sell_val) / 1e6
     cap = cfg["rules"]["net_flow_cap_musd"]
@@ -179,8 +188,11 @@ def insider_score(rows, cluster, tracks, cfg, today=None, bonus=None, beat=None,
                          "stock does not, on average, lag its sector (event study, Backtest page)."))
 
     v += _clamp(net_musd / cap * 12, -12, 12)
-    why.append(L(f"Flusso netto pesato sullo storico: {net_musd:+.2f} M$.",
-                 f"Net flow weighted by track record: {net_musd:+.2f} M$."))
+    if use_track:
+        why.append(L(f"Flusso netto pesato sullo storico: {net_musd:+.2f} M$.",
+                     f"Net flow weighted by track record: {net_musd:+.2f} M$."))
+    else:
+        why.append(L(f"Flusso netto: {net_musd:+.2f} M$.", f"Net flow: {net_musd:+.2f} M$."))
 
     excluded = [t for t in win if t["weight"] == 0]
     if excluded:
@@ -189,7 +201,15 @@ def insider_score(rows, cluster, tracks, cfg, today=None, bonus=None, beat=None,
                      f"{len(excluded)} transactions excluded as uninformative "
                      "(10b5-1 plans, tax withholding, exercises and awards)."))
     mults = {w: tr["mult"] for w, tr in tracks.items() if w in {t["who"] for t in buys}}
-    if mults:
+    if mults and not use_track:
+        g, b = track_rule.get("good"), track_rule.get("bad")
+        nums = (f" ({g:+.1f}% contro {b:+.1f}% a 60 sedute)" if g is not None and b is not None else "")
+        nums_en = (f" ({g:+.1f}% vs {b:+.1f}% over 60 sessions)" if g is not None and b is not None else "")
+        why.append(L("Lo storico di chi compra non cambia il peso: chi aveva comprato bene in passato non ha fatto "
+                     "meglio dopo di chi aveva comprato male" + nums + " (pagina Insider).",
+                     "The buyer's track record does not change the weight: those who had bought well before did "
+                     "no better afterwards than those who had bought badly" + nums_en + " (Insiders page)."))
+    elif mults:
         lst = ", ".join(f"{w} x{m}" for w, m in sorted(mults.items()))
         why.append(L("Moltiplicatori storici applicati: " + lst + ".",
                      "Track-record multipliers applied: " + lst + "."))
