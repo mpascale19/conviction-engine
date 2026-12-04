@@ -2448,6 +2448,110 @@ _bs2 = build_one(cfg, dict(raws[0], ticker="BA"))
 check("senza la cartella dei comunicati l'indice ha il posto vuoto",
       write_all([finish(cfg, _bs2, [_bs2["insider_90d"]])], cfg, tempfile.mkdtemp())["statements"] is None)
 
+print("\nIl portafoglio degli insider (strategia.py)")
+from pipeline import strategia as SG
+_sd = _sessions(300, start=date(2021, 1, 4))
+_scfg = {"rules": {"senior_titles": ["chief executive", "ceo"], "cluster_min_people": 3}}
+
+
+def _sbuy(day, who, role="Director"):
+    return {"date": day, "who": who, "role": role, "kind": "BUY"}
+
+
+def _sco(t, tx, daily=0.0, bench_daily=0.0, start=0):
+    """Un titolo che dal giorno `start` fa `daily` al giorno; il settore fa `bench_daily`."""
+    px, bx, c, b = [], [], 100.0, 50.0
+    for i, d in enumerate(_sd):
+        if i > start:
+            c *= 1 + daily
+            b *= 1 + bench_daily
+        px.append([d, c])
+        bx.append({"d": d, "c": b})
+    return {"company": {"ticker": t}, "tx": tx, "_px_long": px, "_bench_long": bx}
+
+
+# le persone si contano solo con i moduli già pubblici quel giorno
+_sx = [_sbuy(_sd[10], "A"), _sbuy(_sd[11], "B"), _sbuy(_sd[12], "C", "CEO"), _sbuy(_sd[40], "D")]
+check("«più persone» scatta alla terza persona, non prima",
+      [s[0] for s in SG.signals(_sx, _scfg, "cluster")] == [_sd[12]], SG.signals(_sx, _scfg, "cluster"))
+check("chi compra dopo non rende «più persone» un acquisto di prima",
+      SG.signals(_sx, _scfg, "cluster")[0][1] == 3)
+check("«dirigente» solo per il CEO", [s[0] for s in SG.signals(_sx, _scfg, "senior")] == [_sd[12]])
+_tr = SG.trades(_sco("AAA", _sx), _scfg, "all")
+check("si compra tre sedute dopo l'acquisto e si tiene 60 sedute",
+      _tr[0]["entry"] == _sd[13] and _tr[0]["exit"] == _sd[73], _tr[:1])
+check("un nuovo segnale con il titolo già in portafoglio non raddoppia né allunga",
+      [t["entry"] for t in _tr] == [_sd[13]], [t["entry"] for t in _tr])
+_late = SG.trades(_sco("AAA", [_sbuy(_sd[280], "A")]), _scfg, "all")
+check("un'operazione senza 60 sedute davanti resta aperta fino all'ultimo giorno",
+      _late[0]["open"] and _late[0]["exit"] == _sd[-1], _late)
+
+# un titolo solo che sale dell'1% al giorno, mercato e settore piatti
+_mk = [{"d": d, "c": 400.0} for d in _sd]
+_p = SG.portfolio([_sco("AAA", [_sbuy(_sd[10], "A")], daily=0.01)], _scfg, "all", _mk)
+_v = 1.0
+for _r in _p["r"]:
+    _v *= 1 + _r
+check("la curva è il titolo meno i costi d'ingresso e d'uscita",
+      abs(_v - (1 - SG.COST) * 1.01 ** 59 * (1.01 - SG.COST)) < 1e-9, (_v, 1.01 ** 60))
+check("il primo giorno della curva è il giorno dell'ingresso, a zero",
+      _p["days"][0] == _sd[13] and _p["n"][0] == 0)
+check("fuori dal portafoglio i soldi non rendono niente",
+      all(r == 0 for r, n in zip(_p["r"], _p["n"]) if n == 0 and r == 0) and _p["n"].count(0) > 100)
+
+# due titoli insieme: pesi uguali; la versione coperta toglie il settore
+_two = [_sco("AAA", [_sbuy(_sd[10], "A")], daily=0.01, bench_daily=0.01),
+        _sco("BBB", [_sbuy(_sd[10], "B")], daily=-0.01, bench_daily=0.0)]
+_p2 = SG.portfolio(_two, _scfg, "all", _mk)
+_k = _p2["days"].index(_sd[20])
+check("due posizioni aperte, metà e metà", _p2["n"][_k] == 2 and abs(_p2["r"][_k] - 0.0) < 1e-12, _p2["r"][_k])
+check("coperta: AAA fa come il settore (zero), BBB perde l'1%: -0,5% al giorno",
+      abs(_p2["h"][_k] - (-0.005)) < 1e-12, _p2["h"][_k])
+
+# una chiusura sbagliata che va e torna non sposta la curva
+_bad = _sco("BAD", [_sbuy(_sd[10], "A")])
+_bad["_px_long"][30][1] = 16.0               # -84% in un giorno, e il giorno dopo di nuovo a 100
+_pb = SG.portfolio([_bad], _scfg, "all", _mk)
+_vb = 1.0
+for _r in _pb["r"]:
+    _vb *= 1 + _r
+check("una chiusura sbagliata (-84% e ritorno) si annulla: restano i costi",
+      abs(_vb - (1 - SG.COST) ** 2) < 1e-9 and len(_pb["capped"]) == 2, (_vb, _pb["capped"]))
+
+# le misure
+check("la perdita massima dal picco", SG.max_drawdown([1, 1.2, 0.9, 1.3, 1.0])[0] == 0.9 / 1.2 - 1)
+_xs = [0.01, -0.02, 0.03, 0.0, 0.015, -0.005]
+check("Newey-West con ritardo zero è l'errore standard classico (con n al denominatore)",
+      abs(SG.nw_se(_xs, 0) - (sum((x - sum(_xs) / 6) ** 2 for x in _xs) / 6 / 6) ** 0.5) < 1e-15)
+_st = SG.stats([0.001] * 252, [0.0005] * 126 + [0.0015] * 126, _sd[:252])
+check("un anno all'0,1% al giorno fa il 28,6%", _st["total"] == 28.6 and _st["cagr"] == 28.6, _st)
+_y = SG.yearly(["2021-12-30", "2021-12-31", "2022-01-03"], {"s": [0.1, 0.1, -0.5]})
+check("i rendimenti dell'anno si compongono dentro l'anno", _y == [{"y": "2021", "days": 2, "s": 21.0},
+                                                                   {"y": "2022", "days": 1, "s": -50.0}], _y)
+_w = SG.weekly(_sd[:10], {"s": [1 + i / 100 for i in range(10)]})
+check("un punto per settimana, sul venerdì", _w["d"] == [_sd[4], _sd[9]] and _w["s"] == [104.0, 109.0], _w)
+
+# tutto insieme: 25 aziende che salgono dopo l'acquisto, il mercato piatto
+_many = [_sco(f"T{i:02d}", [_sbuy(_sd[5 + i * 3], "A"), _sbuy(_sd[6 + i * 3], "B"), _sbuy(_sd[7 + i * 3], "C", "CEO")],
+              daily=0.002, start=5 + i * 3) for i in range(25)]
+_sg = SG.run(_many, _scfg, _mk)
+_va = _sg["variants"]["all"]
+check("il blocco ha le tre varianti e le regole", set(_sg["variants"]) == {"all", "cluster", "senior"}
+      and _sg["rules"]["hold"] == 60 and _sg["rules"]["cost_bp"] == 10, _sg["rules"])
+check("tutte le operazioni chiuse sono andate bene", _va["trades"]["closed"] == 25 and _va["trades"]["hit"] == 100,
+      _va["trades"])
+check("il portafoglio batte il mercato piatto, con beta zero",
+      _va["strat"]["total"] > 0 and _va["market"]["total"] == 0 and _va["strat"]["beta"] == 0, _va["strat"])
+check("la curva della settimana parte da 100 o giù di lì e finisce sul totale",
+      abs(_va["curve"]["s"][-1] - (100 + _va["strat"]["total"])) < 0.1, (_va["curve"]["s"][-1], _va["strat"]["total"]))
+check("con meno di 20 operazioni chiuse la variante non si mostra",
+      SG.run(_many[:5], _scfg, _mk) is None)
+check("senza i prezzi del mercato niente blocco", SG.run(_many, _scfg, []) is None)
+_bs3 = build_one(cfg, dict(raws[0], ticker="BA"))
+_ixg = write_all([finish(cfg, _bs3, [_bs3["insider_90d"]])], cfg, tempfile.mkdtemp())
+check("l'indice ha il posto per il portafoglio, vuoto se mancano le operazioni", "strategy" in _ixg
+      and _ixg["strategy"] is None, _ixg.get("strategy"))
+
 # il riepilogo deve contare ogni fallimento: l'elenco non va mai sostituito
 check("l'elenco dei fallimenti è ancora quello di partenza", bad is _BAD0)
 print(f"\n{ok} controlli passati, {len(bad)} falliti")

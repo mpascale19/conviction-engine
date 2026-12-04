@@ -981,6 +981,25 @@ cresceranno da soli. La penalità per la vendita di un dirigente apicale (−10)
 era scritta a mano; dal 1° dicembre 2026 la decidono i dati (vedi sotto, «Vendere
 dopo aver parlato bene»).
 
+**Il portafoglio degli insider (4 dicembre 2026).** Il backtest e la curva
+dopo un acquisto misurano un effetto medio. La pagina *Portafoglio* fa la
+domanda di chi investe: se avessi seguito la regola giorno per giorno, con i
+soldi veri, quanto avrei oggi rispetto allo S&P 500? La regola
+(`pipeline/strategia.py`) si compra alla chiusura della terza seduta dopo
+l'acquisto dell'insider (il Form 4 può arrivare alle 22 del secondo giorno
+lavorativo), si tiene 60 sedute, pesi uguali fra i titoli in portafoglio,
+10 punti base a ogni acquisto e a ogni vendita, contanti a zero quando non
+c'è niente da tenere. Tre varianti: tutti gli acquisti, almeno tre persone in
+30 giorni, un dirigente apicale. A differenza del backtest, "tre persone"
+conta solo chi ha già comprato quel giorno: niente informazioni dal futuro.
+Accanto c'è la versione coperta (ogni titolo contro l'ETF del suo settore),
+che lascia solo la scelta dei titoli. La pagina mostra rendimento annuo,
+alfa e beta contro lo SPY (con un t di Newey-West a 10 sedute, perché le
+posizioni si sovrappongono), Sharpe, perdita massima, anno per anno e i
+titoli che la regola terrebbe oggi. Il limite principale sta scritto prima
+dei numeri: le 400 aziende sono quelle di oggi (survivorship bias), quindi
+conta la differenza contro lo SPY e la versione coperta, non il totale.
+
 **Vendere dopo aver parlato bene (1° dicembre 2026).** La curva dopo una
 vendita discrezionale ha mostrato che la penalità andava nel verso sbagliato:
 dopo la vendita di un dirigente apicale il titolo ha fatto in media +1,3%
@@ -1555,6 +1574,7 @@ pipeline/extract.py    il passo dell'LLM sulle trascrizioni, con cache su disco
 pipeline/trascrizioni.py  il giro giornaliero di Alpha Vantage: trascrizioni in Word
 pipeline/alphavantage.py  utili contro attese, calendario e titoli quotati
 pipeline/eventstudy.py    la curva "dopo un acquisto" della pagina Backtest
+pipeline/strategia.py     il portafoglio degli insider: la regola giorno per giorno contro lo SPY
 pipeline/habits.py        insider abituali o opportunisti (Cohen, Malloy e Pomorski)
 pipeline/thermometer.py   il termometro degli insider sul mercato, e la sua prova
 pipeline/feed.py          gli avvisi: il feed RSS degli acquisti (site/feed.xml)

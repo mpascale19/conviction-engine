@@ -416,8 +416,8 @@ try { var ceT = localStorage.getItem('ce-theme'); if (ceT === 'dark' || ceT === 
   .pxw{position:relative;margin-top:6px}
   .pxw svg{display:block;width:100%;height:auto;touch-action:pan-y}
   .pxgrid{stroke:var(--line);stroke-width:1}
-  @media (max-width:520px){.pxlab{font-size:17px}}
   .pxlab{font:500 10.5px "Public Sans",system-ui,sans-serif;fill:var(--ink3);font-variant-numeric:tabular-nums}
+  @media (max-width:520px){.pxlab{font-size:17px}#pfsvg .pxlab{font-size:13.5px}}
   .pxtip{position:absolute;z-index:3;pointer-events:none;background:var(--card);border:1px solid var(--line);
          border-radius:8px;box-shadow:var(--lift);padding:8px 10px;font-size:12px;line-height:1.45;
          min-width:150px;max-width:min(280px,80%)}
@@ -425,6 +425,23 @@ try { var ceT = localStorage.getItem('ce-theme'); if (ceT === 'dark' || ceT === 
   .pxtip .r{margin-top:5px;padding-top:5px;border-top:1px solid var(--line)}
   .pxtip .k{font-weight:650}
   .pxtip .w{color:var(--ink2)}
+  /* il portafoglio degli insider */
+  .pfwarn{margin:16px 0 4px;padding:12px 14px;border-radius:8px;background:var(--warnbg);color:var(--warnink);
+          font-size:13.5px;line-height:1.55;max-width:80ch}
+  .pfsay{font-size:14.5px;line-height:1.6;max-width:72ch;margin:4px 0 0}
+  .pfend{font-weight:650}
+  .pxtip .r1{display:flex;align-items:baseline;gap:6px;margin-top:3px;white-space:nowrap}
+  .pxtip .r1 i{width:8px;height:8px;border-radius:2px;flex:none;align-self:center}
+  .pfbar{position:relative;display:block;height:10px;background:var(--sunken);border-radius:3px}
+  .pfbar i{position:absolute;top:0;bottom:0;border-radius:3px}
+  .pfbar::after{content:"";position:absolute;left:50%;top:-2px;bottom:-2px;border-left:1px solid var(--axis)}
+  .pfst{display:grid;grid-template-columns:repeat(auto-fit,minmax(132px,1fr));gap:16px 20px;margin:6px 0 18px}
+  .pfst b{display:block;font-size:22px;font-weight:650;letter-spacing:-.01em;line-height:1.1}
+  .pfst span{display:block;font-size:12.5px;color:var(--ink2);margin-top:4px}
+  .pfst em{display:block;font-style:normal;font-size:11.5px;color:var(--ink3)}
+  .pfrules{margin:6px 0 0;padding-left:18px;max-width:78ch}
+  .pfrules li{margin:6px 0;font-size:14px;line-height:1.55}
+  table.pfo tbody tr{cursor:pointer}
   .pxleg{display:flex;flex-wrap:wrap;gap:4px 16px;margin-top:8px;font-size:12px;color:var(--ink2)}
   .pxleg span{display:inline-flex;align-items:center;gap:6px}
   .pxleg svg{flex:none}
@@ -899,6 +916,7 @@ function navBar(cur){
   var items = [['home', T('Home', 'Home')], ['aziende', T('Aziende', 'Companies')], ['radar', T('Radar', 'Radar')],
                ['confronto', T('Confronta', 'Compare')],
                ['backtest', T('Backtest', 'Backtest')],
+               ['portafoglio', T('Portafoglio', 'Portfolio')],
                ['guida', T('Come funziona', 'How it works')],
                ['richieste', T('Richieste', 'Requests')]];
   var nav = document.getElementById('mnav'), tg = document.getElementById('tagline');
@@ -3965,6 +3983,280 @@ function renderCompare(){
   });
 }
 
+/* ------------------------------------------------------------ portafoglio */
+// Se avessi comprato ogni volta che un insider compra: pipeline/strategia.py.
+var PFV = 'all', PFC = null;
+var PFN = { all: ['Tutti gli acquisti', 'All purchases'], cluster: ['Almeno tre persone', 'Three or more people'],
+            senior: ['Un dirigente apicale', 'A top executive'] };
+
+function pfPct(v, d){ return v == null ? '—' : sg(v, d == null ? 1 : d) + '%'; }
+
+function pfChart(v){
+  var c = v.curve, n = c.d.length;
+  if (n < 2) return '';
+  var nar = window.innerWidth < 560;
+  var W = nar ? 420 : 640, H = nar ? 270 : 250, L = 4, R = nar ? 62 : 64, TOP = 12, BOT = 26, DH = 78, DG = 34;
+  var all = c.s.concat(c.h, c.m), lo = Math.min.apply(null, all), hi = Math.max.apply(null, all);
+  lo = Math.min(lo, 100) * 0.94; hi = Math.max(hi, 100) * 1.04;
+  var lg = Math.log, X = function(i){ return L + i / (n - 1) * (W - L - R); };
+  var Y = function(x){ return TOP + (lg(hi) - lg(x)) / (lg(hi) - lg(lo)) * (H - TOP - BOT); };
+  var dd = function(s){ var pk = -1; return s.map(function(x){ pk = Math.max(pk, x); return (x / pk - 1) * 100; }); };
+  var ds = dd(c.s), dm = dd(c.m), dmin = Math.min(-10, Math.min.apply(null, ds.concat(dm)) * 1.08);
+  var D0 = H + DG, YD = function(x){ return D0 + x / dmin * DH; };
+  var g = '', steps = [10, 20, 25, 50, 75, 100, 150, 200, 300, 400, 600, 800, 1000, 1500, 2000, 3000, 4000, 6000, 8000, 10000];
+  var tk = steps.filter(function(s){ return s >= lo && s <= hi; });
+  while (tk.length > 6) tk = tk.filter(function(s, i){ return s === 100 || i % 2 === 0; });
+  var endY = [c.s[n - 1], c.h[n - 1], c.m[n - 1]].map(Y);
+  tk.forEach(function(s){
+    var y = Y(s).toFixed(1);
+    if (endY.some(function(e){ return Math.abs(e - y) < (nar ? 16 : 13); })) return;   // l'etichetta della linea vince
+    g += '<line class="pxgrid" x1="' + L + '" x2="' + (W - R) + '" y1="' + y + '" y2="' + y + '"' +
+         (s === 100 ? ' style="stroke:var(--axis)"' : '') + '/>' +
+         '<text class="pxlab" x="' + (W - R + 6) + '" y="' + (+y + 3.5) + '">' + nu(String(s)) + '</text>';
+  });
+  var yr = '';                                   // un segno all'inizio di ogni anno
+  c.d.forEach(function(d, i){
+    if (i && d.slice(0, 4) !== c.d[i - 1].slice(0, 4)) {
+      var x = X(i).toFixed(1), y = +d.slice(0, 4);
+      g += '<line class="pxgrid" x1="' + x + '" x2="' + x + '" y1="' + (H - BOT) + '" y2="' + (H - BOT + 4) + '"/>';
+      yr += '<line class="pxgrid" x1="' + x + '" x2="' + x + '" y1="' + D0 + '" y2="' + (D0 + DH) + '" opacity=".6"/>';
+      if ((n < 300 && !nar) || y % 2 === 0)
+        g += '<text class="pxlab" x="' + x + '" y="' + (H - 8) + '" text-anchor="middle">' + y + '</text>';
+    }
+  });
+  var line = function(s, f){ return s.map(function(x, i){ return X(i).toFixed(1) + ',' + f(x).toFixed(1); }).join('L'); };
+  g += '<path d="M' + line(c.m, Y) + '" fill="none" stroke="var(--ink3)" stroke-width="1.5" stroke-dasharray="4 3"/>' +
+       '<path d="M' + line(c.h, Y) + '" fill="none" stroke="var(--c3)" stroke-width="1.6" stroke-linejoin="round"/>' +
+       '<path d="M' + line(c.s, Y) + '" fill="none" stroke="var(--c1)" stroke-width="2.2" stroke-linejoin="round"/>';
+  // le etichette in fondo alle linee, scostate se si toccano
+  var ends = [['s', c.s[n - 1], 'var(--c1)'], ['h', c.h[n - 1], 'var(--c3)'], ['m', c.m[n - 1], 'var(--ink2)']]
+    .map(function(e){ return { k: e[0], v: e[1], c: e[2], y: Y(e[1]) }; }).sort(function(a, b){ return a.y - b.y; });
+  var gap = nar ? 16 : 13;
+  for (var k = 1; k < ends.length; k++) if (ends[k].y - ends[k - 1].y < gap) ends[k].y = ends[k - 1].y + gap;
+  ends.forEach(function(e){
+    g += '<text class="pxlab pfend" x="' + (W - R + 6) + '" y="' + (e.y + 3.5).toFixed(1) + '" style="fill:' + e.c +
+         '">' + pfPct(e.v - 100, 0) + '</text>';
+  });
+  // la perdita dal picco, sotto
+  g += '<text class="pxlab" x="' + L + '" y="' + (D0 - 10) + '">' + T('Sotto il massimo precedente', 'Below the previous peak') + '</text>' +
+       yr + '<line class="pxgrid" x1="' + L + '" x2="' + (W - R) + '" y1="' + D0 + '" y2="' + D0 + '" style="stroke:var(--axis)"/>';
+  [-20, -40, -60].forEach(function(s){
+    if (s < dmin) return;
+    var y = YD(s).toFixed(1);
+    g += '<line class="pxgrid" x1="' + L + '" x2="' + (W - R) + '" y1="' + y + '" y2="' + y + '"/>' +
+         '<text class="pxlab" x="' + (W - R + 6) + '" y="' + (+y + 3.5) + '">' + nu(String(s).replace('-', '−')) + '%</text>';
+  });
+  g += '<path d="M' + X(0).toFixed(1) + ',' + D0 + 'L' + line(ds, YD) + 'L' + X(n - 1).toFixed(1) + ',' + D0 +
+       'Z" fill="var(--bear)" opacity=".16"/>' +
+       '<path d="M' + line(ds, YD) + '" fill="none" stroke="var(--bear)" stroke-width="1.3" stroke-linejoin="round"/>' +
+       '<path d="M' + line(dm, YD) + '" fill="none" stroke="var(--ink3)" stroke-width="1.3" stroke-dasharray="4 3"/>';
+  g += '<line id="pfx" x1="0" x2="0" y1="' + TOP + '" y2="' + (D0 + DH) + '" stroke="var(--ink3)" stroke-dasharray="3 3" visibility="hidden"/>' +
+       ['s', 'h', 'm'].map(function(k){ return '<circle id="pfo' + k + '" r="3.5" fill="' + (k === 's' ? 'var(--c1)' : k === 'h' ? 'var(--c3)' : 'var(--ink3)') +
+         '" stroke="var(--card)" stroke-width="1.5" visibility="hidden"/>'; }).join('');
+  var HT = D0 + DH + 6;
+  PFC = { X: X, Y: Y, n: n, W: W, L: L, R: R, c: c, ds: ds, dm: dm };
+  var sw = function(col, dash){ return '<svg width="18" height="8" viewBox="0 0 18 8" aria-hidden="true"><path d="M1 4H17" stroke="' + col +
+    '" stroke-width="2.2"' + (dash ? ' stroke-dasharray="4 3"' : '') + '/></svg>'; };
+  return '<div class="pxw" id="pfw"><svg id="pfsvg" viewBox="0 0 ' + W + ' ' + HT + '" role="img" aria-label="' + esc(T(
+      '100 dollari investiti il ' + day(c.d[0]) + ': portafoglio ' + nu(c.s[n - 1].toFixed(0)) + ', coperto ' + nu(c.h[n - 1].toFixed(0)) +
+      ', S&P 500 ' + nu(c.m[n - 1].toFixed(0)), '100 dollars invested on ' + day(c.d[0]) + ': portfolio ' + c.s[n - 1].toFixed(0) +
+      ', hedged ' + c.h[n - 1].toFixed(0) + ', S&P 500 ' + c.m[n - 1].toFixed(0))) + '">' + g + '</svg>' +
+      '<div class="pxtip" id="pftip" hidden></div></div>' +
+    '<div class="pxleg"><span>' + sw('var(--c1)') + T('Portafoglio', 'Portfolio') + '</span>' +
+      '<span>' + sw('var(--c3)') + T('Coperto dal settore', 'Sector-hedged') + '</span>' +
+      '<span>' + sw('var(--ink3)', true) + 'S&amp;P 500 (SPY)</span>' +
+      '<span>' + T('100 dollari all’inizio; scala logaritmica', '100 dollars at the start; log scale') + '</span></div>';
+}
+
+function pfBind(){
+  var svg = document.getElementById('pfsvg'), tip = document.getElementById('pftip'), w = document.getElementById('pfw');
+  if (!svg || !PFC) return;
+  var C = PFC, xl = document.getElementById('pfx');
+  var dots = { s: document.getElementById('pfos'), h: document.getElementById('pfoh'), m: document.getElementById('pfom') };
+  function hide(){ tip.hidden = true; xl.setAttribute('visibility', 'hidden');
+    Object.keys(dots).forEach(function(k){ dots[k].setAttribute('visibility', 'hidden'); }); }
+  function move(ev){
+    var rc = svg.getBoundingClientRect(), sc = rc.width / C.W, sx = (ev.clientX - rc.left) / sc;
+    var i = Math.round((sx - C.L) / (C.W - C.L - C.R) * (C.n - 1));
+    if (i < 0 || i >= C.n) return hide();
+    var x = C.X(i);
+    xl.setAttribute('x1', x); xl.setAttribute('x2', x); xl.setAttribute('visibility', 'visible');
+    Object.keys(dots).forEach(function(k){
+      dots[k].setAttribute('cx', x); dots[k].setAttribute('cy', C.Y(C.c[k][i])); dots[k].setAttribute('visibility', 'visible'); });
+    var row = function(col, lab, v, d){ return '<div class="r1"><i style="background:' + col + '"></i>' + lab + ' <b>' +
+      nu(v.toFixed(0)) + '</b> <span class="w">' + pfPct(v - 100, 0) + (d < -0.5 ? T(', dal picco ', ', from peak ') + pfPct(d, 0) : '') + '</span></div>'; };
+    tip.innerHTML = '<div class="h">' + T('Settimana del ', 'Week of ') + esc(day(C.c.d[i])) + '</div>' +
+      row('var(--c1)', T('Portafoglio', 'Portfolio'), C.c.s[i], C.ds[i]) +
+      row('var(--c3)', T('Coperto', 'Hedged'), C.c.h[i], 0) +
+      row('var(--ink3)', 'S&amp;P 500', C.c.m[i], C.dm[i]);
+    tip.hidden = false;
+    var px = x * sc, tw = tip.offsetWidth, ww = w.clientWidth;
+    tip.style.left = Math.max(0, Math.min(ww - tw, px + 14 > ww - tw ? px - tw - 14 : px + 14)) + 'px';
+    tip.style.top = Math.max(0, C.Y(C.c.s[i]) * sc - 30) + 'px';
+  }
+  svg.addEventListener('pointermove', move);
+  svg.addEventListener('pointerdown', move);
+  svg.addEventListener('pointerleave', hide);
+}
+
+function pfYears(v){
+  var ys = v.years || [], mx = 1;
+  ys.forEach(function(y){ mx = Math.max(mx, Math.abs(y.s - y.m)); });
+  var bar = function(x){
+    var wd = Math.min(50, Math.abs(x) / mx * 50);
+    return '<span class="pfbar"><i style="' + (x >= 0 ? 'left:50%;background:var(--bull)' : 'right:50%;background:var(--bear)') +
+      ';width:' + wd.toFixed(1) + '%"></i></span>'; };
+  return '<div class="scroll"><table class="pfy"><thead><tr><th>' + T('Anno', 'Year') + '</th><th class="num">' +
+    T('Portafoglio', 'Portfolio') + '</th><th class="num hide-s">' + T('Coperto', 'Hedged') + '</th><th class="num">S&amp;P 500</th>' +
+    '<th class="num">' + T('Differenza', 'Difference') + '</th><th class="hide-s" style="width:28%"></th></tr></thead><tbody>' +
+    ys.map(function(y){
+      var part = y.days < 200;
+      return '<tr><td>' + y.y + (part ? '<div class="nm">' + T(y.days + ' sedute', y.days + ' sessions') + '</div>' : '') +
+        '</td><td class="num"><b>' + pfPct(y.s) + '</b></td><td class="num hide-s">' + pfPct(y.h) + '</td><td class="num">' +
+        pfPct(y.m) + '</td><td class="num">' + pfPct(y.s - y.m) + '</td><td class="hide-s">' + bar(y.s - y.m) + '</td></tr>';
+    }).join('') + '</tbody></table></div>';
+}
+
+function pfOpen(v){
+  var o = (v.now || {}).open || [];
+  if (!o.length) return '<p class="sub">' + T('Oggi la regola non ha titoli in portafoglio: i soldi sono fermi.',
+    'Today the rule holds no stocks: the money sits idle.') + '</p>';
+  return '<div class="scroll"><table class="pfo"><thead><tr><th>' + T('Titolo', 'Stock') + '</th><th>' + T('Comprato', 'Bought') +
+    '</th><th class="num">' + T('Mancano', 'Left') + '</th><th class="num">' + T('Finora', 'So far') + '</th><th class="num hide-s">' +
+    T('Contro il settore', 'Vs sector') + '</th><th class="hide-s">' + T('Il segnale', 'The signal') + '</th></tr></thead><tbody>' +
+    o.map(function(p, i){
+      return '<tr data-t="' + esc(p.t) + '"' + (i >= 12 ? ' class="pfmore" hidden' : '') + '><td><span class="tk">' + esc(p.t) + '</span></td><td>' + esc(day(p.entry)) +
+        '</td><td class="num">' + T(p.left + ' sedute', p.left + ' sessions') + '</td><td class="num"><b>' + pfPct(p.ret) +
+        '</b></td><td class="num hide-s">' + pfPct(p.hedge) + '</td><td class="hide-s nm">' +
+        (p.people > 1 ? T(p.people + ' persone in 30 giorni', p.people + ' people in 30 days') : T('una persona', 'one person')) +
+        (p.senior ? T(', dirigente apicale', ', top executive') : '') + '</td></tr>';
+    }).join('') + '</tbody></table></div>' +
+    (o.length > 12 ? '<button class="gf" id="pfall" style="margin-top:10px">' + T('Mostra tutte le ' + o.length, 'Show all ' + o.length) +
+      '</button>' : '') +
+    (v.now.n > o.length ? '<p class="sub" style="margin-top:8px">' + T('Le ' + o.length + ' più recenti su ' + v.now.n + '.',
+      'The ' + o.length + ' most recent of ' + v.now.n + '.') + '</p>' : '');
+}
+
+function renderPortfolio(){
+  var S = IDX.strategy, vs = (S && S.variants) || {};
+  if (!vs[PFV]) PFV = ['all', 'cluster', 'senior'].filter(function(k){ return vs[k]; })[0] || 'all';
+  var v = vs[PFV];
+  var head = '<div class="card hero"><h1>' + T('Il portafoglio degli insider', 'The insider portfolio') + '</h1><p class="lead">' + T(
+    'Che cosa sarebbe successo seguendo una regola semplice: comprare ogni volta che un insider compra, tenere tre mesi, ' +
+    'vendere. Giorno per giorno, con i costi, contro chi ha comprato l’S&amp;P 500 e l’ha tenuto.',
+    'What would have happened following a simple rule: buy every time an insider buys, hold for three months, sell. ' +
+    'Day by day, with costs, against someone who bought the S&amp;P 500 and held it.') + '</p>';
+  if (!v) {
+    app.innerHTML = navBar('portafoglio') + head + '<p class="sub" style="margin-top:12px">' + T(
+      'Il portafoglio si calcola al prossimo aggiornamento dei dati, quando ci sono i prezzi dello S&amp;P 500 e almeno ' +
+      'venti operazioni chiuse.', 'The portfolio is computed at the next data update, once the S&amp;P 500 prices and at ' +
+      'least twenty closed trades are in.') + '</p></div>';
+    return;
+  }
+  var R = S.rules, s = v.strat, h = v.hedged, m = v.market, tr = v.trades, c = v.curve, n = c.d.length;
+  var sig = s.alpha_t != null && Math.abs(s.alpha_t) >= 2;
+  var hsig = h.alpha_t != null && Math.abs(h.alpha_t) >= 2;
+  app.innerHTML = navBar('portafoglio') + head +
+    '<div class="pfwarn"><b>' + T('Prima dei numeri, il limite più grande.', 'Before the numbers, the biggest caveat.') + '</b> ' + T(
+      'Le ' + R.companies + ' aziende sono quelle di oggi. Chi in questi anni è fallito o è stato comprato non c’è, e così il ' +
+      'passato sembra migliore di com’era (survivorship bias). Il confronto giusto è con la versione coperta e con la ' +
+      'differenza contro lo S&amp;P 500, non con il rendimento totale.',
+      'The ' + R.companies + ' companies are today’s. Those that went bankrupt or were bought out over these years are missing, ' +
+      'which makes the past look better than it was (survivorship bias). The fair comparison is the hedged version and the ' +
+      'gap against the S&amp;P 500, not the total return.') + '</div>' +
+    '<div class="evp" role="group" aria-label="' + esc(T('Quale regola', 'Which rule')) + '">' +
+      ['all', 'cluster', 'senior'].filter(function(k){ return vs[k]; }).map(function(k){
+        return '<button class="gf" data-v="' + k + '" aria-pressed="' + (k === PFV) + '">' + esc(T(PFN[k][0], PFN[k][1])) + '</button>';
+      }).join('') + '</div>' +
+    '<div class="tiles">' +
+      statTile(pfPct(s.cagr), T('all’anno, il portafoglio', 'a year, the portfolio'), T('S&P 500: ', 'S&P 500: ') + pfPct(m.cagr)) +
+      statTile(pfPct(s.alpha), T('alfa all’anno contro lo S&P 500', 'alpha a year against the S&P 500'),
+               't ' + n2(s.alpha_t) + T(', beta ', ', beta ') + n2(s.beta)) +
+      statTile(pfPct(h.cagr), T('all’anno, coperto dal settore', 'a year, sector-hedged'),
+               T('solo la scelta dei titoli', 'stock picking alone')) +
+      statTile(pfPct(s.mdd, 0), T('la perdita più grande dal picco', 'the largest fall from a peak'),
+               T('S&P 500: ', 'S&P 500: ') + pfPct(m.mdd, 0)) +
+      statTile(n2(s.sharpe), T('indice di Sharpe', 'Sharpe ratio'), T('S&P 500: ', 'S&P 500: ') + n2(m.sharpe)) +
+    '</div>' +
+    '<p class="pfsay">' + T(
+      '100 dollari messi in questa regola il ' + day(v.from) + ' oggi sarebbero ' + nu(c.s[n - 1].toFixed(0)) +
+      '; nello S&amp;P 500 ' + nu(c.m[n - 1].toFixed(0)) + '. ' +
+      (sig ? (s.alpha > 0 ? 'Tolto quello che spiega la borsa, resta un alfa di ' + pfPct(s.alpha) + ' all’anno, più grande di quanto il ' +
+             'caso spiegherebbe (t ' + n2(s.alpha_t) + ').' : 'Tolto quello che spiega la borsa, la regola perde ' + pfPct(s.alpha) +
+             ' all’anno, e non per caso (t ' + n2(s.alpha_t) + ').')
+           : 'Tolto quello che spiega la borsa, l’alfa (' + pfPct(s.alpha) + ' all’anno) non si distingue dal caso: t ' + n2(s.alpha_t) +
+             ', sotto 2.') +
+      (hsig ? ' Anche la versione coperta, che toglie mercato e settore, ' + (h.alpha > 0 ? 'guadagna' : 'perde') + ' più del caso.'
+            : ' La versione coperta, che toglie mercato e settore, non si distingue dal caso.'),
+      '100 dollars put into this rule on ' + day(v.from) + ' would be ' + c.s[n - 1].toFixed(0) + ' today; in the S&amp;P 500, ' +
+      c.m[n - 1].toFixed(0) + '. ' +
+      (sig ? (s.alpha > 0 ? 'Net of what the market explains, an alpha of ' + pfPct(s.alpha) + ' a year remains, larger than chance would ' +
+             'explain (t ' + n2(s.alpha_t) + ').' : 'Net of what the market explains, the rule loses ' + pfPct(s.alpha) +
+             ' a year, and not by chance (t ' + n2(s.alpha_t) + ').')
+           : 'Net of what the market explains, the alpha (' + pfPct(s.alpha) + ' a year) cannot be told apart from chance: t ' +
+             n2(s.alpha_t) + ', below 2.') +
+      (hsig ? ' The hedged version, which strips out market and sector, also ' + (h.alpha > 0 ? 'earns' : 'loses') + ' more than chance.'
+            : ' The hedged version, which strips out market and sector, cannot be told apart from chance.')) + '</p>' +
+    pfChart(v) + '</div>' +
+    '<div class="card"><h2>' + T('Anno per anno', 'Year by year') + '</h2>' + pfYears(v) +
+      '<p class="sub" style="margin-top:10px">' + T('La differenza è il portafoglio meno lo S&amp;P 500, in punti percentuali. ' +
+      'Il primo e l’ultimo anno sono parziali.', 'The difference is the portfolio minus the S&amp;P 500, in percentage points. ' +
+      'The first and last years are partial.') + '</p></div>' +
+    '<div class="card"><h2>' + T('Le operazioni', 'The trades') + '</h2><div class="pfst">' +
+      [[tr.closed, T('operazioni chiuse', 'closed trades'), T('più ' + (tr.n - tr.closed) + ' aperte', 'plus ' + (tr.n - tr.closed) + ' open')],
+       [tr.hit + '%', T('chiuse in guadagno', 'closed at a gain'), T('al netto dei costi', 'net of costs')],
+       [pfPct(tr.avg, 2), T('in media per operazione', 'per trade, on average'), T('in ' + R.hold + ' sedute', 'over ' + R.hold + ' sessions')],
+       [pfPct(tr.hedge_avg, 2), T('contro il settore', 'against the sector'), T('in media per operazione', 'per trade, on average')],
+       [nu(String(tr.avg_pos)), T('titoli in portafoglio', 'stocks held'), T('in media, al massimo ', 'on average, at most ') + tr.max_pos],
+       [tr.exposure + '%', T('dei giorni investiti', 'of days invested'), T('gli altri in contanti', 'the rest in cash')]
+      ].map(function(x){ return '<div><b>' + x[0] + '</b><span>' + esc(x[1]) + '</span><em>' + esc(x[2]) + '</em></div>'; }).join('') +
+    '</div><h3 class="thh3">' + T('Che cosa tiene oggi', 'What it holds today') + '</h3>' + pfOpen(v) + '</div>' +
+    '<div class="card"><h2>' + T('La regola', 'The rule') + '</h2><ul class="pfrules">' +
+      '<li>' + T('<b>Quando si compra.</b> Alla chiusura della ' + R.entry + 'ª seduta dopo il giorno dell’acquisto dell’insider. Il Form 4 ' +
+        'è pubblico entro due giorni lavorativi, anche alle 22: così è noto da una seduta intera.',
+        '<b>When to buy.</b> At the close of the ' + R.entry + 'rd session after the insider’s purchase. The Form 4 is public within two ' +
+        'business days, even at 10 pm: this way it has been known for a full session.') + '</li>' +
+      '<li>' + T('<b>Solo quello che allora si sapeva.</b> «Almeno tre persone» conta chi ha comprato negli ultimi ' + R.lookback +
+        ' giorni fino a quel giorno, non chi compra dopo.',
+        '<b>Only what was known then.</b> “Three or more people” counts those who bought in the previous ' + R.lookback +
+        ' days up to that day, not those who buy later.') + '</li>' +
+      '<li>' + T('<b>Quanto si tiene.</b> ' + R.hold + ' sedute, circa tre mesi. Un nuovo segnale sullo stesso titolo non raddoppia la ' +
+        'posizione e non la allunga.', '<b>How long.</b> ' + R.hold + ' sessions, about three months. A new signal on the same stock ' +
+        'neither doubles the position nor extends it.') + '</li>' +
+      '<li>' + T('<b>Quanto si mette.</b> Pesi uguali fra i titoli in portafoglio. Senza titoli i soldi restano fermi e non rendono niente.',
+        '<b>How much.</b> Equal weights across the stocks held. With no stocks the money sits idle and earns nothing.') + '</li>' +
+      '<li>' + T('<b>Costi.</b> ' + R.cost_bp + ' punti base a ogni acquisto e a ogni vendita. Il ribilanciamento verso pesi uguali ' +
+        'non si paga: è la semplificazione più generosa.', '<b>Costs.</b> ' + R.cost_bp + ' basis points on every purchase and every ' +
+        'sale. Rebalancing to equal weights is free: the most generous simplification.') + '</li>' +
+      '<li>' + T('<b>Coperto.</b> Ogni titolo insieme a una vendita della stessa somma sull’ETF del suo settore: resta solo la ' +
+        'scelta dei titoli.', '<b>Hedged.</b> Each stock paired with a short of the same amount in its sector ETF: only the stock ' +
+        'picking is left.') + '</li>' +
+      (R.day_lo != null ? '<li>' + T('<b>Chiusure sbagliate.</b> Il rendimento di un giorno di un titolo si ferma fra ' + R.day_lo +
+        '% e +' + R.day_hi + '%: una chiusura sbagliata che va e torna così si annulla. Con questa regola è successo ' +
+        (v.capped_n || 0) + ' volte.', '<b>Bad closes.</b> A stock’s one-day return is held between ' + R.day_lo + '% and +' + R.day_hi +
+        '%: a bad close that comes and goes then cancels out. Under this rule it happened ' + (v.capped_n || 0) + ' times.') + '</li>' : '') +
+      '<li>' + T('<b>Alfa e t.</b> Alfa e beta dalla regressione dei rendimenti giornalieri su quelli dello SPY; il t usa l’errore ' +
+        'standard di Newey-West con ' + R.nw_lag + ' sedute, perché le posizioni durano tre mesi e i giorni vicini si somigliano. ' +
+        'Lo Sharpe è senza tasso privo di rischio.', '<b>Alpha and t.</b> Alpha and beta from regressing daily returns on the SPY’s; ' +
+        'the t uses a Newey-West standard error with ' + R.nw_lag + ' sessions, because positions last three months and nearby days ' +
+        'look alike. The Sharpe ratio has no risk-free rate.') + '</li>' +
+    '</ul><p class="sub" style="margin-top:10px">' + T('Dal ' + day(v.from) + ' al ' + day(v.to) + '. Non è una raccomandazione di ' +
+      'investimento: è la prova di una regola sul passato, con i limiti scritti qui sopra.', 'From ' + day(v.from) + ' to ' + day(v.to) +
+      '. Not investment advice: it tests a rule on the past, with the limits written above.') + '</p></div>';
+  pfBind();
+  var more = document.getElementById('pfall');
+  if (more) more.addEventListener('click', function(){
+    [].forEach.call(app.querySelectorAll('tr.pfmore'), function(r){ r.hidden = false; });
+    more.hidden = true;
+  });
+  [].forEach.call(app.querySelectorAll('.evp .gf'), function(b){
+    b.addEventListener('click', function(){ PFV = b.dataset.v; renderPortfolio(); });
+  });
+  [].forEach.call(app.querySelectorAll('tr[data-t]'), function(r){
+    r.addEventListener('click', function(){ location.hash = r.dataset.t; });
+  });
+}
+
 /* ------------------------------------------------------------------ rotta */
 function show(){
   var raw = (location.hash || '').replace('#', '');
@@ -3973,6 +4265,7 @@ function show(){
   if (!raw || p === 'home') return renderHome();
   if (p === 'aziende') return renderList();
   if (p === 'backtest') return renderBacktest();
+  if (p === 'portafoglio') return renderPortfolio();
   if (p === 'radar') return renderRadar();
   if (p === 'termometro') {                  // il termometro sta nella pagina Backtest
     renderBacktest();

@@ -18,7 +18,7 @@ import time
 from datetime import date, datetime, timedelta, timezone
 
 from . import (alphavantage, attivisti, bonus, comunicati, eventstudy, feed, finra, fondi, habits, history, market,
-               mercato, predict, rules, score, stress, thermometer)
+               mercato, predict, rules, score, strategia, stress, thermometer)
 from .rules import L
 from .extract import extract_all
 
@@ -740,6 +740,16 @@ def write_all(results, cfg, outdir=OUTDIR, forward=None, si_status=None, av=None
             print(f"! curva dopo una vendita: {e}")
             ev_sell = None
 
+    # Il portafoglio degli insider: la regola seguita giorno per giorno, contro lo
+    # SPY (pipeline/strategia.py). I trent'anni dello SPY di mercato.yml, se ci
+    # sono; se no le chiusure del gruppo che ha lo SPY come riferimento.
+    try:
+        spy = (mk or {}).get("spy") or thermometer.market_prices(results)
+        sg = strategia.run(results, cfg, spy)
+    except Exception as e:
+        print(f"! portafoglio degli insider: {e}")
+        sg = None
+
     # Il termometro degli insider sul mercato: pipeline/thermometer.py. Con i
     # data set della SEC (pipeline/mercato.py) anche su tutto il mercato, dal 2006.
     try:
@@ -856,6 +866,8 @@ def write_all(results, cfg, outdir=OUTDIR, forward=None, si_status=None, av=None
         # la curva media dopo un acquisto, dai 20 giorni prima ai 120 dopo
         "event": ev,
         "event_sell": ev_sell,
+        # se avessi comprato ogni volta che un insider compra: la curva contro lo SPY
+        "strategy": sg,
         # insider abituali o opportunisti (Cohen, Malloy e Pomorski 2012), alla prova
         "habits": hb,
         # quanti insider comprano e quanti vendono, tutte le aziende insieme, e che cosa
