@@ -1,0 +1,212 @@
+{
+  "ticker": "AR",
+  "quarter": "T3 '26",
+  "call_date": "2026-10-28",
+  "tone": 80,
+  "tone_why": {
+    "it": "Una call molto ottimista. Produzione record di 4,2 Bcfe al giorno (+23%) nonostante i tagli, costi di cassa al minimo storico (−16%), margine EBITDAX senza coperture +27% con il gas in calo del 4%, flusso di cassa libero per azione +139% sull'anno e 5 milioni di azioni riacquistate dal 2025. Il programma di miglioramento dei margini da 300 milioni $ è a metà (140 milioni entro metà 2027) e potrebbe raddoppiare dopo il 2028. Con i liquidi del gas oltre i 60 $ al barile e nessuna copertura, il flusso di cassa del T4 dovrebbe raddoppiare e l'EBITDA 2027 superare i 3 miliardi. Le ombre: prezzi locali del gas ai minimi storici a settembre-ottobre, differenziali più ampi, produzione 2027 cresciuta poco e prezzi dei liquidi legati alla guerra in Medio Oriente.",
+    "en": "A very upbeat call. Record production of 4.2 Bcfe/d (+23%) despite curtailments, record-low cash costs (−16%), unhedged EBITDAX margin +27% with gas prices down 4%, free cash flow per share +139% year on year and 5m shares bought back since 2025. The $300m margin-enhancement programme is halfway ($140m by mid-2027) and could double after 2028. With NGLs above $60 a barrel and fully unhedged, Q4 free cash flow should double and 2027 EBITDA exceed $3bn. The shadows: record-low local gas prices in September-October, wider differentials, modest 2027 production growth and liquids prices tied to the Middle East war."
+  },
+  "guidance": [
+    {
+      "metric": {
+        "it": "Produzione T4",
+        "en": "Q4 production"
+      },
+      "value": {
+        "it": "circa 4,3 Bcfe al giorno, con 15-20 Bcf di tagli per prezzi locali bassi",
+        "en": "about 4.3 Bcfe/d, with 15-20 Bcf of curtailments on weak local prices"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Programma di miglioramento dei margini",
+        "en": "Margin enhancement programme"
+      },
+      "value": {
+        "it": "140 milioni $ dei 300 entro metà 2027, 300 entro fine 2028; possibile raddoppio a 600 milioni all'inizio del prossimo decennio",
+        "en": "$140m of the $300m by mid-2027, $300m by end-2028; possible doubling to $600m early next decade"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Flusso di cassa e EBITDA",
+        "en": "Cash flow and EBITDA"
+      },
+      "value": {
+        "it": "flusso di cassa libero del T4 circa doppio rispetto al T3; EBITDA 2027 oltre 3 miliardi $ ai prezzi attuali",
+        "en": "Q4 free cash flow roughly double Q3; 2027 EBITDA above $3bn at current prices"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Produzione 2027",
+        "en": "2027 production"
+      },
+      "value": {
+        "it": "crescita a una cifra alta sulla media 2026, circa 4,5 Bcfe al giorno contando i tagli; 3 impianti di perforazione e 2 squadre",
+        "en": "high single-digit growth over the 2026 average, about 4.5 Bcfe/d after risked curtailments; 3 rigs and 2 crews"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Differenziale sul prezzo del gas",
+        "en": "Gas price differential"
+      },
+      "value": {
+        "it": "circa −0,30 $ nel T3, −0,20 $ nel T4, da piatto a 0,10 $ in meno nel 2027",
+        "en": "about −$0.30 in Q3, −$0.20 in Q4, flat to a dime wider in 2027"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Costi di produzione",
+        "en": "Production costs"
+      },
+      "value": {
+        "it": "circa 2,05 $ per Mcfe ora, 2,10-2,20 $ nel T4 per il carburante, in calo nel 2027",
+        "en": "about $2.05/Mcfe now, $2.10-2.20 in Q4 on fuel, declining in 2027"
+      },
+      "direction": "ridotta"
+    }
+  ],
+  "qa": [
+    {
+      "question": {
+        "it": "Quanta parte dei tagli di produzione viene da problemi di terzi e quanta dai prezzi bassi?",
+        "en": "How much curtailment came from third-party outages versus weak prices?"
+      },
+      "answer_summary": {
+        "it": "Tutto legato a problemi a valle e prezzi deboli nei mesi di passaggio: il gas secco locale si ferma sotto 1,25 $, i liquidi si producono tutti.",
+        "en": "All tied to downstream issues and weak shoulder-month pricing: local dry gas is shut in below $1.25, all liquids are produced."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Quanto vale il rialzo dei liquidi nel T4 e nel 2027?",
+        "en": "What is the NGL price rise worth in Q4 and 2027?"
+      },
+      "answer_summary": {
+        "it": "Flusso di cassa del T4 circa doppio; 20 $ in più al barile su 45 milioni di barili valgono 900 milioni l'anno; EBITDA 2027 oltre 3 miliardi.",
+        "en": "Q4 free cash flow roughly doubles; $20 more a barrel on 45m barrels is $900m a year; 2027 EBITDA above $3bn."
+      },
+      "directness": 5
+    },
+    {
+      "question": {
+        "it": "Quanto capitale per la crescita nel 2027, con i liquidi così cari?",
+        "en": "How much growth capital in 2027, with NGLs so strong?"
+      },
+      "answer_summary": {
+        "it": "Stesso programma di quest'anno, 3 impianti e 2 squadre; solo alcuni pozzi si completano o no a seconda dei prezzi.",
+        "en": "The same programme as this year, 3 rigs and 2 crews; only some pads are completed or not depending on prices."
+      },
+      "directness": 5
+    },
+    {
+      "question": {
+        "it": "Quanto del rialzo dei liquidi dipende dalla guerra?",
+        "en": "How much of the NGL rally is war-related?"
+      },
+      "answer_summary": {
+        "it": "In parte: il GPL dal Golfo Persico è ancora giù del 25%; con il petrolio a 100 $ i prezzi sono comunque coerenti con la storia.",
+        "en": "Partly: Gulf LPG is still down 25%; with oil at $100, prices are in line with history anyway."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Cosa è andato storto sui prezzi del gas, previsti con premi a inizio anno?",
+        "en": "What went wrong on gas prices, expected at premiums early in the year?"
+      },
+      "answer_summary": {
+        "it": "Prezzi locali ai minimi storici a settembre-ottobre per problemi a valle, non previsti; i ricavi realizzati scendono ma i costi scendono di più.",
+        "en": "Record-low local prices in September-October from downstream issues, not forecast; realised prices fall but costs fall more."
+      },
+      "directness": 4
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {
+        "it": "Mercato del gas",
+        "en": "Gas market"
+      },
+      "from": {
+        "it": "domanda in crescita da GNL ed energia",
+        "en": "rising demand from LNG and power"
+      },
+      "to": {
+        "it": "«punto di svolta» fra domanda e offerta e scarsità dei terreni migliori",
+        "en": "a supply-demand \"inflection point\" and scarcity of core acreage"
+      },
+      "note": {
+        "it": "Toni più netti sul valore delle riserve.",
+        "en": "Stronger tones on the value of reserves."
+      }
+    },
+    {
+      "topic": {
+        "it": "Trasporto",
+        "en": "Transport"
+      },
+      "from": {
+        "it": "trasporto garantito verso la costa come vantaggio",
+        "en": "firm transport to the coast as an advantage"
+      },
+      "to": {
+        "it": "«ottimizzare» il trasporto: vendere a chi viene a prendere il gas nel bacino a premio",
+        "en": "\"optimising\" transport: selling to buyers who pull gas from the basin at a premium"
+      },
+      "note": {
+        "it": "Si passa dalla spinta dei produttori alla domanda dei clienti.",
+        "en": "A shift from producer push to customer pull."
+      }
+    },
+    {
+      "topic": {
+        "it": "Liquidi del gas",
+        "en": "Natural gas liquids"
+      },
+      "from": {
+        "it": "esposizione ai liquidi come diversificazione",
+        "en": "NGL exposure as diversification"
+      },
+      "to": {
+        "it": "«unico produttore» con esposizione rilevante e nessuna copertura sui liquidi",
+        "en": "the \"only producer\" with meaningful exposure and no NGL hedges"
+      },
+      "note": {
+        "it": "Scommessa dichiarata sul rialzo, legata alla guerra.",
+        "en": "A declared bet on the rally, tied to the war."
+      }
+    },
+    {
+      "topic": {
+        "it": "Margini",
+        "en": "Margins"
+      },
+      "from": {
+        "it": "obiettivo di 300 milioni $",
+        "en": "a $300m target"
+      },
+      "to": {
+        "it": "possibile raddoppio a 600 milioni dopo il 2028",
+        "en": "possible doubling to $600m after 2028"
+      },
+      "note": {
+        "it": "L'obiettivo cresce prima di essere raggiunto.",
+        "en": "The target grows before it is reached."
+      }
+    }
+  ],
+  "file": "AR_2026Q3.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}

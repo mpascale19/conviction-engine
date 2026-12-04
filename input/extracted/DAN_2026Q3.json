@@ -1,0 +1,212 @@
+{
+  "ticker": "DAN",
+  "quarter": "T3 '26",
+  "call_date": "2026-10-28",
+  "tone": 64,
+  "tone_why": {
+    "it": "Una call positiva sull'operatività, più prudente sui conti. Vendite 2,04 miliardi $ (+121 milioni), EBITDA rettificato 218 milioni (+56 milioni) con margine al 10,7% (+220 punti base), utile rettificato per azione 0,41 $ contro una perdita. Il piano di risparmi arriva a 325 milioni contro i 200 iniziali, i riacquisti 2026 salgono a 469 milioni e la fusione con Eaton Mobility è in linea per fine T1 2027, con 250 milioni di sinergie. La guidance di vendite sale a 7,8 miliardi, ma quella di EBITDA (825 milioni) resta ferma per l'inflazione su energia e trasporti, che vale «un numero a nove cifre» e i clienti non rimborsano per contratto. Perdita contabile per tasse e rimborso di obbligazioni; incerti i riacquisti dopo la fusione.",
+    "en": "A positive call on operations, more cautious on numbers. Sales $2.04bn (+$121m), adjusted EBITDA $218m (+$56m) with a 10.7% margin (+220 bp), adjusted EPS $0.41 versus a loss. The savings programme reaches $325m versus the initial $200m, 2026 buybacks rise to $469m and the Eaton Mobility merger is on track for end-Q1 2027, with $250m of synergies. Sales guidance rises to $7.8bn, but EBITDA guidance ($825m) is held because of energy and freight inflation, a \"nine-digit number\" that customers do not contractually reimburse. A GAAP loss from taxes and a note redemption; buybacks after the merger are uncertain."
+  },
+  "guidance": [
+    {
+      "metric": {
+        "it": "Vendite 2026",
+        "en": "2026 sales"
+      },
+      "value": {
+        "it": "circa 7,8 miliardi $ ± 50 milioni (+50 milioni al centro)",
+        "en": "about $7.8bn ± $50m (+$50m at the midpoint)"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "EBITDA rettificato 2026",
+        "en": "2026 adjusted EBITDA"
+      },
+      "value": {
+        "it": "circa 825 milioni $ ± 25 milioni, margine circa 10,6%",
+        "en": "about $825m ± $25m, margin about 10.6%"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Utile e cassa 2026",
+        "en": "2026 EPS and cash flow"
+      },
+      "value": {
+        "it": "utile rettificato per azione circa 2 $ ± 0,25; flusso di cassa libero circa 325 milioni ± 50; investimenti circa 300 milioni",
+        "en": "adjusted EPS about $2 ± $0.25; free cash flow about $325m ± $50m; capex about $300m"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Riacquisti di azioni",
+        "en": "Share buybacks"
+      },
+      "value": {
+        "it": "469 milioni $ nel 2026 (100 milioni nel T4); dopo la fusione decisione aperta, completamento dei 2 miliardi entro il 2029",
+        "en": "$469m in 2026 ($100m in Q4); post-merger decision open, the $2bn to be completed by 2029"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Fusione con Eaton Mobility",
+        "en": "Eaton Mobility merger"
+      },
+      "value": {
+        "it": "chiusura intorno a fine T1 2027; 250 milioni $ di sinergie in 24 mesi, circa 75 milioni nel 2027; costi circa 250 milioni per l'operazione e 200 per le sinergie",
+        "en": "close around end-Q1 2027; $250m of synergies within 24 months, about $75m in 2027; costs about $250m for the deal and $200m for synergies"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Margini",
+        "en": "Margins"
+      },
+      "value": {
+        "it": "più alti nel 2027 dell'attuale 10,6%; 15% per la società combinata entro il 2030",
+        "en": "higher in 2027 than today's 10.6%; 15% for the combined company by 2030"
+      },
+      "direction": "prima"
+    }
+  ],
+  "qa": [
+    {
+      "question": {
+        "it": "I tagli di produzione di un costruttore americano sono un rischio per il 2027?",
+        "en": "Are production cuts at a US automaker a risk for 2027?"
+      },
+      "answer_summary": {
+        "it": "Qualche debolezza su un paio di modelli, compensata da Super Duty e Bronco e dai veicoli commerciali forti.",
+        "en": "Some softness on a couple of platforms, offset by Super Duty, Bronco and strong commercial vehicles."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Quanto pesa l'inflazione sull'EBITDA, e perché la guidance non sale?",
+        "en": "How much is inflation weighing on EBITDA, and why is guidance not rising?"
+      },
+      "answer_summary": {
+        "it": "Energia e trasporti in forte aumento, senza meccanismi di rimborso nei contratti; si negoziano aumenti di prezzo. Nessuna cifra precisa.",
+        "en": "Energy and freight up sharply, with no contractual recovery; price increases are being negotiated. No precise figure."
+      },
+      "directness": 3
+    },
+    {
+      "question": {
+        "it": "Che cosa serve per riprendere i riacquisti dopo la fusione senza perdere l'esenzione fiscale?",
+        "en": "What is needed to restart buybacks after the merger without losing tax-free status?"
+      },
+      "answer_summary": {
+        "it": "Serve l'accordo di Eaton, le discussioni sono in corso; altrimenti si riduce il debito e i 2 miliardi si completano nel 2029.",
+        "en": "Eaton's agreement is needed and talks are ongoing; otherwise debt is reduced and the $2bn is completed in 2029."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Come si dividono i 250 milioni di sinergie e in che tempi?",
+        "en": "How do the $250m of synergies break down, and when?"
+      },
+      "answer_summary": {
+        "it": "Prima doppioni societari, informatica e acquisti (circa 75 milioni nel 2027), poi stabilimenti e ingegneria nel 2028.",
+        "en": "First duplicate corporate costs, IT and purchasing (about $75m in 2027), then plants and engineering in 2028."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Quanto vale l'inflazione lorda da compensare nel 2027?",
+        "en": "How large is the gross inflation to offset in 2027?"
+      },
+      "answer_summary": {
+        "it": "«Un numero a nove cifre»; si compensa con efficienza in fabbrica, acquisti e automazione. Nessun dettaglio.",
+        "en": "\"A nine-digit number\"; offset with plant efficiency, purchasing and automation. No detail."
+      },
+      "directness": 2
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {
+        "it": "Strategia",
+        "en": "Strategy"
+      },
+      "from": {
+        "it": "Dana 2030 da sola, dopo la vendita del fuori strada",
+        "en": "Dana 2030 on its own, after the off-highway sale"
+      },
+      "to": {
+        "it": "fusione con Eaton Mobility per un leader globale della trasmissione, 14-15 miliardi $ di vendite",
+        "en": "merger with Eaton Mobility into a global powertrain leader, $14-15bn of sales"
+      },
+      "note": {
+        "it": "Il racconto ruota ormai intorno alla fusione.",
+        "en": "The story now revolves around the merger."
+      }
+    },
+    {
+      "topic": {
+        "it": "Sinergie",
+        "en": "Synergies"
+      },
+      "from": {
+        "it": "solo sinergie di costo",
+        "en": "cost synergies only"
+      },
+      "to": {
+        "it": "anche sinergie di ricavo «reali e quantificabili» nel mercato dei ricambi e con i costruttori",
+        "en": "also revenue synergies that are \"real and quantifiable\" in aftermarket and with automakers"
+      },
+      "note": {
+        "it": "Nuovo argomento, ancora senza cifre.",
+        "en": "A new argument, still without figures."
+      }
+    },
+    {
+      "topic": {
+        "it": "Costi",
+        "en": "Costs"
+      },
+      "from": {
+        "it": "piano di risparmi da 200 milioni $",
+        "en": "a $200m savings plan"
+      },
+      "to": {
+        "it": "325 milioni raggiunti, ma inflazione su energia e trasporti come nuovo ostacolo",
+        "en": "$325m achieved, but energy and freight inflation as a new obstacle"
+      },
+      "note": {
+        "it": "I risparmi finiscono proprio quando arriva l'inflazione.",
+        "en": "Savings end just as inflation arrives."
+      }
+    },
+    {
+      "topic": {
+        "it": "Riacquisti",
+        "en": "Buybacks"
+      },
+      "from": {
+        "it": "piano da 2 miliardi $ fino al 2030",
+        "en": "a $2bn plan through 2030"
+      },
+      "to": {
+        "it": "più riacquisti prima della fusione, ma dopo decide Eaton",
+        "en": "more buybacks before the merger, but afterwards Eaton decides"
+      },
+      "note": {
+        "it": "Incertezza nuova sulla restituzione di capitale.",
+        "en": "New uncertainty on capital return."
+      }
+    }
+  ],
+  "file": "DAN_2026Q3.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}

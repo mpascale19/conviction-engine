@@ -1,0 +1,212 @@
+{
+  "ticker": "LMT",
+  "quarter": "T3 '26",
+  "call_date": "2026-10-22",
+  "tone": 82,
+  "tone_why": {
+    "it": "Una call molto forte. Vendite 20,7 miliardi $ (+11%), utile per azione 7,97 $ (+15%), flusso di cassa libero 3 miliardi nel trimestre e portafoglio ordini record di 292 miliardi (+113 miliardi in un anno, rapporto ordini/vendite di 4). Contratti settennali per PAC-3 (fino a 58,6 miliardi) e THAAD, accordo pluriennale sull'F-35 per 156 aerei l'anno per dieci anni, missili JATM e PrSM in accelerazione; dividendo alzato per il 24° anno. Guidance 2026 alzata ancora su vendite, utili e cassa, e crescita a una cifra alta vista per il 2027. Le poche ombre: rettifiche negative su F-16 e C-130, ritardo del lotto 20 dell'F-35, bilancio federale sotto esercizio provvisorio e oltre 1 miliardo di contributi pensionistici nel 2027.",
+    "en": "A very strong call. Sales $20.7bn (+11%), EPS $7.97 (+15%), $3bn of free cash flow in the quarter and a record $292bn backlog (+$113bn in a year, 4x book-to-bill). Seven-year contracts for PAC-3 (up to $58.6bn) and THAAD, a multi-year F-35 deal for 156 aircraft a year for ten years, JATM and PrSM missiles accelerating; the dividend raised for the 24th year. 2026 guidance raised again on sales, profit and cash, and high single-digit growth seen for 2027. The few shadows: negative adjustments on F-16 and C-130, a delayed F-35 Lot 20, a federal budget under a continuing resolution and over $1bn of pension contributions in 2027."
+  },
+  "guidance": [
+    {
+      "metric": {
+        "it": "Vendite 2026",
+        "en": "2026 sales"
+      },
+      "value": {
+        "it": "80-82 miliardi $ (circa +8%), sopra la guidance precedente",
+        "en": "$80-82bn (about +8%), above the prior range"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Utile operativo dei segmenti 2026",
+        "en": "2026 segment operating profit"
+      },
+      "value": {
+        "it": "8,575-8,675 miliardi $",
+        "en": "$8.575-8.675bn"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Cassa 2026",
+        "en": "2026 cash"
+      },
+      "value": {
+        "it": "cassa operativa 10-10,2 miliardi $, flusso di cassa libero 7,8-8 miliardi",
+        "en": "operating cash $10-10.2bn, free cash flow $7.8-8bn"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Missili e controllo del fuoco (MFC)",
+        "en": "Missiles and Fire Control (MFC)"
+      },
+      "value": {
+        "it": "vendite 17,25-17,45 miliardi $, circa +20%; crescita media annua a metà dell'intervallo 10-20% per cinque anni",
+        "en": "sales $17.25-17.45bn, about +20%; mid-teens annual growth over five years"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Aeronautica",
+        "en": "Aeronautics"
+      },
+      "value": {
+        "it": "vendite 31,1-32,5 miliardi $ e utile 2,92-2,95 miliardi, un po' sotto luglio per il lotto F-35 spostato al 2027",
+        "en": "sales $31.1-32.5bn and profit $2.92-2.95bn, slightly below July as the F-35 lot shifts to 2027"
+      },
+      "direction": "ridotta"
+    },
+    {
+      "metric": {
+        "it": "Vendite 2027",
+        "en": "2027 sales"
+      },
+      "value": {
+        "it": "crescita a una cifra alta, con tutti e quattro i segmenti in crescita; contributo pensionistico oltre 1 miliardo $",
+        "en": "high single-digit growth, with all four segments growing; pension contribution above $1bn"
+      },
+      "direction": "prima"
+    }
+  ],
+  "qa": [
+    {
+      "question": {
+        "it": "Quali motori di crescita ci sono oltre ai missili?",
+        "en": "What growth drivers are there beyond missiles?"
+      },
+      "answer_summary": {
+        "it": "Radar e comando nei sistemi navali, difesa missilistica strategica nello spazio, F-35 stabile con assistenza in crescita, Vectis e Skunk Works.",
+        "en": "Radars and command and control in RMS, strategic missile defence in Space, a stable F-35 with growing sustainment, Vectis and Skunk Works."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Cosa significa Vectis per i droni da combattimento e per Skunk Works?",
+        "en": "What does Vectis mean for collaborative combat aircraft and Skunk Works?"
+      },
+      "answer_summary": {
+        "it": "Un drone costruito con fondi propri per l'Incremento 2 dell'Aeronautica, insieme all'ammodernamento di F-22 e F-35; pochi dettagli.",
+        "en": "A drone built with own funds for the Air Force Increment 2, alongside F-22 and F-35 upgrades; few details."
+      },
+      "directness": 3
+    },
+    {
+      "question": {
+        "it": "Che rischi comportano i nuovi contratti pluriennali sui missili?",
+        "en": "What risks do the new multi-year missile contracts carry?"
+      },
+      "answer_summary": {
+        "it": "Margini pari o migliori di prima: prezzo base con indicizzazione all'inflazione, cassa neutra durante gli investimenti e rimborso se i volumi vengono tagliati.",
+        "en": "Margins at or better than before: a base price with inflation escalation, cash neutrality during investment and recovery if volumes are cut."
+      },
+      "directness": 5
+    },
+    {
+      "question": {
+        "it": "Come cambia il margine dell'F-35 con l'accordo e quando arriva il lotto 20?",
+        "en": "How does the deal change F-35 margins, and when does Lot 20 come?"
+      },
+      "answer_summary": {
+        "it": "La produzione F-35 già alza i margini; il lotto 20 firmato quest'anno sarebbe un extra non incluso nella guidance.",
+        "en": "F-35 production already lifts margins; Lot 20 signed this year would be upside not in guidance."
+      },
+      "directness": 3
+    },
+    {
+      "question": {
+        "it": "Cosa aspettarsi nel 2027 per vendite e cassa?",
+        "en": "What should we expect in 2027 for sales and cash?"
+      },
+      "answer_summary": {
+        "it": "Crescita a una cifra alta; beneficio fiscale minore e oltre 1 miliardo di contributi pensionistici, forse anticipati quest'anno.",
+        "en": "High single-digit growth; a smaller tax benefit and over $1bn of pension contributions, possibly pre-funded this year."
+      },
+      "directness": 4
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {
+        "it": "Identità",
+        "en": "Identity"
+      },
+      "from": {
+        "it": "grande costruttore di piattaforme militari",
+        "en": "a large maker of military platforms"
+      },
+      "to": {
+        "it": "«principale azienda di tecnologia per la difesa», con IA, autonomia e integrazione fra domini",
+        "en": "\"premier defense technology company\", with AI, autonomy and cross-domain integration"
+      },
+      "note": {
+        "it": "Il racconto si sposta dalle piattaforme all'integrazione.",
+        "en": "The story shifts from platforms to integration."
+      }
+    },
+    {
+      "topic": {
+        "it": "Velocità",
+        "en": "Speed"
+      },
+      "from": {
+        "it": "programmi pluriennali dalla prova alla produzione",
+        "en": "multi-year paths from testing to production"
+      },
+      "to": {
+        "it": "prototipi in pochi mesi e investimenti propri prima delle gare (Vectis, PrSM)",
+        "en": "prototypes in months and own investment ahead of tenders (Vectis, PrSM)"
+      },
+      "note": {
+        "it": "Cultura «commerciale» dichiarata come vantaggio.",
+        "en": "A \"commercial\" culture declared as an advantage."
+      }
+    },
+    {
+      "topic": {
+        "it": "Contratti",
+        "en": "Contracts"
+      },
+      "from": {
+        "it": "contratti annuali a costo più margine",
+        "en": "annual cost-plus contracts"
+      },
+      "to": {
+        "it": "accordi da sette a dieci anni a prezzo fisso con indicizzazione e cassa neutra",
+        "en": "seven- to ten-year fixed-price deals with escalation and cash neutrality"
+      },
+      "note": {
+        "it": "Un nuovo modello di contratto con il governo.",
+        "en": "A new contracting model with the government."
+      }
+    },
+    {
+      "topic": {
+        "it": "Domanda",
+        "en": "Demand"
+      },
+      "from": {
+        "it": "domanda legata ai bilanci",
+        "en": "demand tied to budgets"
+      },
+      "to": {
+        "it": "domanda «che sembra permanente», guidata dalle minacce di Russia, Iran e Cina",
+        "en": "demand that \"appears permanent\", driven by threats from Russia, Iran and China"
+      },
+      "note": {
+        "it": "Più fiducia nella durata del ciclo della difesa.",
+        "en": "More confidence in the length of the defence cycle."
+      }
+    }
+  ],
+  "file": "LMT_2026Q3.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}

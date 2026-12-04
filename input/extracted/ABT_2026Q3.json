@@ -1,0 +1,212 @@
+{
+  "ticker": "ABT",
+  "quarter": "T3 '26",
+  "call_date": "2026-10-21",
+  "tone": 58,
+  "tone_why": {
+    "it": "Una call ambivalente. La notizia è lo scorporo della nutrizione (circa 8,5 miliardi $ di vendite) in una società quotata a sé entro fine 2027, che alzerebbe crescita e margini di Abbott. Il trimestre è in linea: vendite +7%, utile rettificato per azione 1,42 $ (+9%), margine lordo +140 punti base, buona l'elettrofisiologia negli USA. Ma la guidance di vendite 2026 scende a circa +6%: i dispositivi per l'auricola sinistra frenano e i sensori di glucosio scendono a una crescita a una cifra bassa o media per i prezzi all'estero e la mancata estensione dei rimborsi negli USA. Per il 2027 la guidance di vendite partirà prudente, simile al 2026, ammettendo risultati «incoerenti»; restano le cause sul latte per prematuri e l'attacco informatico che ha pesato sulla diagnostica.",
+    "en": "An ambivalent call. The news is the spin-off of nutrition (about $8.5bn of sales) into a separate listed company by end-2027, which would lift Abbott's growth and margins. The quarter is in line: sales +7%, adjusted EPS $1.42 (+9%), gross margin +140 bp, strong US electrophysiology. But 2026 sales guidance falls to about +6%: left atrial appendage devices are dragging and glucose sensors slow to low-to-mid single digits on international pricing and no expansion of US reimbursement. For 2027, sales guidance will start cautious, similar to 2026, conceding \"inconsistent\" results; the preemie formula litigation and the cyberattack that hit diagnostics remain."
+  },
+  "guidance": [
+    {
+      "metric": {
+        "it": "Vendite 2026",
+        "en": "2026 sales"
+      },
+      "value": {
+        "it": "circa +6% comparabili, con il T4 poco sopra l'8%",
+        "en": "about +6% comparable, with Q4 just above 8%"
+      },
+      "direction": "ridotta"
+    },
+    {
+      "metric": {
+        "it": "Utile per azione T4",
+        "en": "Q4 EPS"
+      },
+      "value": {
+        "it": "1,62-1,67 $ rettificato; cambi −1% sulle vendite",
+        "en": "$1.62-1.67 adjusted; FX −1% on sales"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Sensori di glucosio",
+        "en": "Glucose monitoring"
+      },
+      "value": {
+        "it": "crescita a una cifra bassa o media per qualche trimestre (prima a una cifra alta), con tagli di prezzo all'estero",
+        "en": "low-to-mid single-digit growth for a few quarters (previously high single), with price cuts abroad"
+      },
+      "direction": "ridotta"
+    },
+    {
+      "metric": {
+        "it": "Elettrofisiologia",
+        "en": "Electrophysiology"
+      },
+      "value": {
+        "it": "circa 20% nel T4 invece del 25% per il freno dei dispositivi per l'auricola",
+        "en": "about 20% in Q4 instead of 25% because of the appendage-closure drag"
+      },
+      "direction": "ridotta"
+    },
+    {
+      "metric": {
+        "it": "Vendite 2027",
+        "en": "2027 sales"
+      },
+      "value": {
+        "it": "guidance iniziale prudente, simile al 2026, con l'idea di alzarla; utile, margini e dividendo in crescita",
+        "en": "a cautious initial guide, similar to 2026, with room to raise; EPS, margins and dividend growing"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Scorporo della nutrizione",
+        "en": "Nutrition spin-off"
+      },
+      "value": {
+        "it": "entro fine 2027, esente da imposte; per Abbott crescita +50-100 punti base, margine lordo +200, operativo +100",
+        "en": "by end-2027, tax-free; for Abbott growth +50-100 bp, gross margin +200 bp, operating margin +100 bp"
+      },
+      "direction": "prima"
+    }
+  ],
+  "qa": [
+    {
+      "question": {
+        "it": "Perché scorporare la nutrizione, perché ora e perché non venderla?",
+        "en": "Why spin off nutrition, why now and why not sell it?"
+      },
+      "answer_summary": {
+        "it": "Il mercato della nutrizione sana è in forte crescita e un'azienda autonoma si muove meglio; vendere costerebbe in imposte e tempi. Nessuna intenzione di vendere.",
+        "en": "The healthy-nutrition market is growing fast and a standalone company moves better; a sale would cost taxes and time. No intention to sell."
+      },
+      "directness": 5
+    },
+    {
+      "question": {
+        "it": "Le cause sul latte per prematuri restano ad Abbott, e perché la guidance di vendite scende?",
+        "en": "Does the preemie formula liability stay with Abbott, and why is sales guidance falling?"
+      },
+      "answer_summary": {
+        "it": "Sulle cause nessuna risposta su dove resteranno; la guidance scende per elettrofisiologia e sensori di glucosio.",
+        "en": "No answer on where the litigation will sit; guidance falls because of electrophysiology and glucose sensors."
+      },
+      "directness": 3
+    },
+    {
+      "question": {
+        "it": "Perché la diagnostica oncologica è cresciuta meno delle attese?",
+        "en": "Why did cancer diagnostics grow less than expected?"
+      },
+      "answer_summary": {
+        "it": "Un attacco informatico a luglio ha fermato per 7-10 giorni i collegamenti con alcuni clienti, costando circa un punto di crescita.",
+        "en": "A July cyberattack cut connections with some customers for 7-10 days, costing about a point of growth."
+      },
+      "directness": 5
+    },
+    {
+      "question": {
+        "it": "Nel 2027 l'utile per azione crescerà ancora a due cifre?",
+        "en": "Will 2027 EPS still grow at double digits?"
+      },
+      "answer_summary": {
+        "it": "Ci sarà crescita dell'utile, ma la guidance arriva a gennaio.",
+        "en": "There will be EPS growth, but guidance comes in January."
+      },
+      "directness": 1
+    },
+    {
+      "question": {
+        "it": "Quando arriverà il rimborso Medicare dei sensori per il diabete di tipo 2 senza insulina?",
+        "en": "When will Medicare reimburse sensors for non-insulin type 2 diabetes?"
+      },
+      "answer_summary": {
+        "it": "Nessuna previsione e non incluso nelle stime.",
+        "en": "No forecast and not included in estimates."
+      },
+      "directness": 1
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {
+        "it": "Portafoglio",
+        "en": "Portfolio"
+      },
+      "from": {
+        "it": "un gruppo diversificato con la nutrizione",
+        "en": "a diversified group including nutrition"
+      },
+      "to": {
+        "it": "scorporo della nutrizione per un'Abbott più centrata su tecnologia medica, diagnostica e farmaci",
+        "en": "nutrition spun off for an Abbott more focused on medtech, diagnostics and pharma"
+      },
+      "note": {
+        "it": "La più grande scelta di portafoglio dopo Exact Sciences.",
+        "en": "The biggest portfolio move since Exact Sciences."
+      }
+    },
+    {
+      "topic": {
+        "it": "Guidance",
+        "en": "Guidance"
+      },
+      "from": {
+        "it": "guidance di vendite ambiziose",
+        "en": "ambitious sales guidance"
+      },
+      "to": {
+        "it": "ammissione di risultati «incoerenti» e guidance 2027 prudente da alzare poi",
+        "en": "admission of \"inconsistent\" results and a cautious 2027 guide to be raised later"
+      },
+      "note": {
+        "it": "Cambio esplicito di approccio sulle previsioni.",
+        "en": "An explicit change of approach to forecasting."
+      }
+    },
+    {
+      "topic": {
+        "it": "Sensori di glucosio",
+        "en": "Glucose sensors"
+      },
+      "from": {
+        "it": "crescita a una cifra alta",
+        "en": "high single-digit growth"
+      },
+      "to": {
+        "it": "pressione sui prezzi all'estero e rimborsi USA fermi",
+        "en": "price pressure abroad and stalled US reimbursement"
+      },
+      "note": {
+        "it": "Il motore storico rallenta.",
+        "en": "The historic growth engine slows."
+      }
+    },
+    {
+      "topic": {
+        "it": "Nutrizione",
+        "en": "Nutrition"
+      },
+      "from": {
+        "it": "un mercato sanitario guidato dai medici",
+        "en": "a healthcare market shaped by doctors"
+      },
+      "to": {
+        "it": "un mercato di consumo guidato da preferenze, benessere e grande distribuzione",
+        "en": "a consumer market shaped by preferences, wellness and retail"
+      },
+      "note": {
+        "it": "Ragione dichiarata dello scorporo.",
+        "en": "The stated reason for the spin-off."
+      }
+    }
+  ],
+  "file": "ABT_2026Q3.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}

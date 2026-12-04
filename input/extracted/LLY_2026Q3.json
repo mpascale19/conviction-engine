@@ -1,0 +1,201 @@
+{
+  "ticker": "LLY",
+  "quarter": "T3 '26",
+  "call_date": "2026-10-29",
+  "tone": 84,
+  "tone_why": {
+    "it": "Una call molto forte. Ricavi +39% (quasi 7 miliardi $ in più), Mounjaro e Zepbound insieme oltre 16 miliardi nel trimestre, oncologia, immunologia e neuroscienze raddoppiate, margine lordo 84,4%. Guidance 2026 alzata ancora: ricavi 91-92 miliardi e utile per azione 35-36 $, circa 10 miliardi di ricavi in più dall'inizio dell'anno. Il programma Medicare per i farmaci anti-obesità corre: oltre mezzo milione di pazienti, 7 su 10 con un farmaco Lilly. Buoni dati su retatrutide e sulla combinazione Olora-TZP. Le cautele: prezzi USA in calo del 10% senza rettifiche, circa 2 miliardi di voci una tantum nel 2026 che non si ripeteranno, dubbi su quanto durerà il programma Medicare e più interruzioni con le dosi alte della combinazione.",
+    "en": "A very strong call. Revenue +39% (almost $7bn more), Mounjaro and Zepbound together above $16bn in the quarter, oncology, immunology and neuroscience doubled, gross margin 84.4%. 2026 guidance raised again: revenue $91-92bn and EPS $35-36, about $10bn of extra revenue since the start of the year. The Medicare obesity programme is booming: over half a million patients, 7 in 10 on a Lilly drug. Good data on retatrutide and the Olora-TZP combination. Caveats: US prices down 10% excluding adjustments, about $2bn of 2026 one-offs that will not recur, questions on how long the Medicare programme lasts and more discontinuations at the combination's top dose."
+  },
+  "guidance": [
+    {
+      "metric": {
+        "it": "Ricavi 2026",
+        "en": "2026 revenue"
+      },
+      "value": {
+        "it": "91-92 miliardi $",
+        "en": "$91-92bn"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Utile per azione 2026",
+        "en": "2026 EPS"
+      },
+      "value": {
+        "it": "35-36 $ non GAAP, +4,07 $ al centro prima degli oneri per acquisizioni del T3 (4,57 $)",
+        "en": "$35-36 non-GAAP, +$4.07 at the midpoint before Q3 acquired IPR&D charges ($4.57)"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Margine di performance 2026",
+        "en": "2026 performance margin"
+      },
+      "value": {
+        "it": "circa 52,5% dei ricavi",
+        "en": "about 52.5% of revenue"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Fattori 2027",
+        "en": "2027 drivers"
+      },
+      "value": {
+        "it": "volumi in crescita più dei cali di prezzo; Bridge per l'intero anno e Foundayo nel diabete; circa 2 miliardi $ di voci una tantum 2026 non ripetibili; guidance a gennaio",
+        "en": "volume growth outpacing price declines; full-year Bridge and Foundayo in diabetes; about $2bn of non-recurring 2026 one-offs; guidance in January"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Foundayo (pillola anti-obesità)",
+        "en": "Foundayo (oral obesity pill)"
+      },
+      "value": {
+        "it": "decisione FDA sul diabete nel T4; lancio in tutti i grandi mercati nel 2027, in valutazione in oltre 40 paesi",
+        "en": "FDA decision in diabetes in Q4; launch in all major markets in 2027, under review in over 40 countries"
+      },
+      "direction": "confermata"
+    }
+  ],
+  "qa": [
+    {
+      "question": {
+        "it": "Cosa ha sorpreso di più, e la domanda è più ampia o solo anticipata?",
+        "en": "What surprised most, and is demand larger or just pulled forward?"
+      },
+      "answer_summary": {
+        "it": "Bridge, Foundayo e i pagamenti diretti all'estero sono andati meglio del previsto; si raggiunge solo 1 paziente su 10 negli USA, quindi c'è spazio per anni.",
+        "en": "Bridge, Foundayo and self-pay abroad beat expectations; only 1 in 10 US patients are reached, so there is room for years."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Quanto restano in terapia i pazienti con tirzepatide, e con le pillole?",
+        "en": "How persistent are patients on tirzepatide, and on the pills?"
+      },
+      "answer_summary": {
+        "it": "Simile a Trulicity, 16-18 mesi, anche fra chi paga da sé; per le pillole ci si aspetta un'aderenza più bassa.",
+        "en": "Similar to Trulicity, 16-18 months, even among self-pay; lower adherence is expected for pills."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Perché le vostre guidance sbagliano sempre per difetto?",
+        "en": "Why does your guidance keep proving too low?"
+      },
+      "answer_summary": {
+        "it": "Si tratta di una categoria mai vista prima; Bridge e i pagamenti diretti all'estero erano le due incognite e sono andate bene.",
+        "en": "It is a category never seen before; Bridge and self-pay abroad were the two unknowns and both went well."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "I prezzi USA scenderanno più del 2026 con più Medicare e Medicaid?",
+        "en": "Will US prices fall more than in 2026 with more Medicare and Medicaid?"
+      },
+      "answer_summary": {
+        "it": "Accesso commerciale stabile; il mix verso Medicare, Medicaid e pagamenti diretti abbassa il prezzo netto medio. Nessuna cifra.",
+        "en": "Commercial access stable; the mix toward Medicare, Medicaid and self-pay lowers the average net price. No figure."
+      },
+      "directness": 3
+    },
+    {
+      "question": {
+        "it": "Il programma Medicare Bridge proseguirà dopo il 2026?",
+        "en": "Will the Medicare Bridge programme continue after 2026?"
+      },
+      "answer_summary": {
+        "it": "Ottimismo: forte adozione e risparmi stimati per Medicare; il passo naturale è entrare nella Parte D per il 2028.",
+        "en": "Optimistic: strong uptake and estimated savings for Medicare; the natural step is Part D coverage for 2028."
+      },
+      "directness": 3
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {
+        "it": "Mercato dell'obesità",
+        "en": "Obesity market"
+      },
+      "from": {
+        "it": "crescita rapida dei farmaci iniettabili",
+        "en": "rapid growth of injectables"
+      },
+      "to": {
+        "it": "«la più grande espansione di categoria nella storia farmaceutica», con pillole e Medicare",
+        "en": "\"the largest new category expansion in the history of the pharmaceutical industry\", with pills and Medicare"
+      },
+      "note": {
+        "it": "Racconto di un mercato ancora agli inizi.",
+        "en": "A story of a market still in its early days."
+      }
+    },
+    {
+      "topic": {
+        "it": "Portafoglio",
+        "en": "Portfolio"
+      },
+      "from": {
+        "it": "dipendenza da tirzepatide",
+        "en": "reliance on tirzepatide"
+      },
+      "to": {
+        "it": "portafoglio di scelta: pillola, tirzepatide, retatrutide, amilina e combinazioni su una sola piattaforma",
+        "en": "a portfolio of choice: pill, tirzepatide, retatrutide, amylin and combinations on one platform"
+      },
+      "note": {
+        "it": "Si punta a tenere il paziente dentro Lilly qualunque farmaco scelga.",
+        "en": "The aim is to keep patients within Lilly whatever drug they choose."
+      }
+    },
+    {
+      "topic": {
+        "it": "Prezzi",
+        "en": "Pricing"
+      },
+      "from": {
+        "it": "cali di prezzo prevedibili",
+        "en": "predictable price declines"
+      },
+      "to": {
+        "it": "prezzi USA −10% senza rettifiche e obiettivo di una fascia di prezzo stretta fra USA ed estero",
+        "en": "US prices −10% excluding adjustments and a goal of a narrow price band between the US and abroad"
+      },
+      "note": {
+        "it": "Il prezzo diventa una leva per i volumi.",
+        "en": "Price becomes a lever for volume."
+      }
+    },
+    {
+      "topic": {
+        "it": "Diversificazione",
+        "en": "Diversification"
+      },
+      "from": {
+        "it": "crescita guidata dalle incretine",
+        "en": "growth driven by incretins"
+      },
+      "to": {
+        "it": "oncologia, immunologia e neuroscienze raddoppiate e acquisizioni in psichiatria e immunologia",
+        "en": "oncology, immunology and neuroscience doubled and deals in psychiatry and immunology"
+      },
+      "note": {
+        "it": "Prepara il racconto del dopo-obesità.",
+        "en": "It prepares the post-obesity story."
+      }
+    }
+  ],
+  "file": "LLY_2026Q3.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}

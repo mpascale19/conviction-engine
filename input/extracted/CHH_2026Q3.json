@@ -1,0 +1,212 @@
+{
+  "ticker": "CHH",
+  "quarter": "T3 '26",
+  "call_date": "2026-11-02",
+  "tone": 64,
+  "tone_why": {
+    "it": "Una call in ripresa, con un nuovo amministratore delegato. Ricavo per camera disponibile (RevPAR) USA +3,8%, sopra le attese, e circa +7% a ottobre; utile rettificato per azione 2,33 $ (+11%), ma EBITDA solo +1% (+5% senza le penali incassate un anno fa). Le camere nette USA tornano piatte dopo tre trimestri di miglioramento, con uscite in calo e conversioni in crescita; guidance su RevPAR ed EBITDA alzata (641-651 milioni), riacquisti per circa 200 milioni. Ritorno a un modello «leggero»: meno investimenti negli hotel e vendita di quelli di proprietà. Le cautele: spese generali +9% nell'anno contro attese a una cifra media, onere di 24 milioni per un accordo europeo chiuso, flusso di cassa operativo in calo (122 contro 185 milioni) e prezzi delle camere ancora deboli rispetto al settore.",
+    "en": "A recovering call, with a new CEO. US RevPAR +3.8%, ahead of expectations, and about +7% in October; adjusted EPS $2.33 (+11%), but EBITDA only +1% (+5% excluding last year's liquidated damages). US net rooms back to flat after three quarters of improvement, with lower exits and growing conversions; RevPAR and EBITDA guidance raised ($641-651m), buybacks of about $200m. A return to an asset-light model: less hotel investment and sales of owned hotels. Caveats: SG&A +9% for the year versus mid-single-digit plans, a $24m charge for a terminated European deal, lower operating cash flow ($122m versus $185m) and room rates still lagging the industry."
+  },
+  "guidance": [
+    {
+      "metric": {
+        "it": "EBITDA rettificato 2026",
+        "en": "2026 adjusted EBITDA"
+      },
+      "value": {
+        "it": "641-651 milioni $ (+3,5 milioni al centro)",
+        "en": "$641-651m (+$3.5m at the midpoint)"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Utile rettificato per azione 2026",
+        "en": "2026 adjusted EPS"
+      },
+      "value": {
+        "it": "6,92-7,07 $, forchetta ristretta per interessi più alti",
+        "en": "$6.92-7.07, a narrowed range on higher interest"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "RevPAR 2026",
+        "en": "2026 RevPAR"
+      },
+      "value": {
+        "it": "+1,5-2,5% negli USA e nel mondo; T4 USA migliore del T3",
+        "en": "+1.5-2.5% in the US and globally; US Q4 better than Q3"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Camere nette",
+        "en": "Net rooms"
+      },
+      "value": {
+        "it": "circa +1,5% nel mondo e circa +1% negli USA a fine anno; obiettivo di lungo periodo +2-4%",
+        "en": "about +1.5% globally and about +1% in the US by year-end; long-term goal +2-4%"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Spese generali",
+        "en": "SG&A"
+      },
+      "value": {
+        "it": "+9% nel 2026 (prima a una cifra media), +1-5% circa nel 2027",
+        "en": "+9% in 2026 (previously mid-single digits), low-to-mid single digits in 2027"
+      },
+      "direction": "ridotta"
+    },
+    {
+      "metric": {
+        "it": "Capitale e riacquisti",
+        "en": "Capital and buybacks"
+      },
+      "value": {
+        "it": "investimenti negli hotel circa 20 milioni $ nel 2026 (103 nel 2025); circa 200 milioni di riacquisti; più incassi dalle vendite che investimenti dal 2027",
+        "en": "hotel development outlays about $20m in 2026 ($103m in 2025); about $200m of buybacks; more sale proceeds than investment from 2027"
+      },
+      "direction": "alzata"
+    }
+  ],
+  "qa": [
+    {
+      "question": {
+        "it": "Quanto siete sicuri dell'accelerazione delle camere USA nel T4?",
+        "en": "How confident are you in the Q4 US rooms acceleration?"
+      },
+      "answer_summary": {
+        "it": "Molto: aperture +17% dall'inizio dell'anno, uscite −44%, un terzo delle aperture arriva nel T4 e il 90% sono conversioni rapide.",
+        "en": "Very: openings +17% year to date, exits −44%, a third of openings come in Q4 and 90% are fast conversions."
+      },
+      "directness": 5
+    },
+    {
+      "question": {
+        "it": "Quanto ci vuole perché le nuove iniziative commerciali migliorino il RevPAR rispetto al settore?",
+        "en": "How long until the commercial initiatives lift RevPAR relative to the industry?"
+      },
+      "answer_summary": {
+        "it": "Il divario si sta riducendo; il nuovo strumento di gestione dei prezzi arriva nel T4 e darà effetti soprattutto nel primo semestre 2027.",
+        "en": "The gap is narrowing; the new rate-management tool launches in Q4 and should show mostly in H1 2027."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Quanti hotel di proprietà ci sono da vendere?",
+        "en": "How many owned hotels are there to sell?"
+      },
+      "answer_summary": {
+        "it": "17 hotel per circa 455 milioni $ di capitale, prima i Cambria (circa 330 milioni); un'altra vendita entro il T1 2027.",
+        "en": "17 hotels with about $455m of capital, Cambria first (about $330m); another sale by Q1 2027."
+      },
+      "directness": 5
+    },
+    {
+      "question": {
+        "it": "Quanto vale ogni punto di RevPAR, camere e royalty per l'EBITDA?",
+        "en": "What is each point of RevPAR, rooms and royalty worth to EBITDA?"
+      },
+      "answer_summary": {
+        "it": "Circa 5 milioni $ per ogni 1% di camere nette USA o RevPAR, 1 milione per punto base di royalty.",
+        "en": "About $5m for each 1% of US net rooms or RevPAR, $1m per basis point of royalty."
+      },
+      "directness": 5
+    },
+    {
+      "question": {
+        "it": "Se la crescita viene da meno uscite, cosa succede dopo il T4?",
+        "en": "If growth comes from fewer exits, what happens after Q4?"
+      },
+      "answer_summary": {
+        "it": "Sia più aperture sia meno uscite; obiettivo +2-4% di camere nette, ma il valore più alto richiede più nuove costruzioni.",
+        "en": "Both more openings and fewer exits; the goal is +2-4% net rooms, but the top end needs more new construction."
+      },
+      "directness": 4
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {
+        "it": "Strategia",
+        "en": "Strategy"
+      },
+      "from": {
+        "it": "investimenti diretti in hotel per lanciare Cambria ed Everhome",
+        "en": "direct hotel investment to launch Cambria and Everhome"
+      },
+      "to": {
+        "it": "«ritorno alle radici» di franchising leggero, con vendita degli hotel di proprietà",
+        "en": "a \"return to our roots\" of asset-light franchising, selling owned hotels"
+      },
+      "note": {
+        "it": "Cambio di rotta del nuovo amministratore delegato.",
+        "en": "A change of course under the new CEO."
+      }
+    },
+    {
+      "topic": {
+        "it": "Crescita delle camere",
+        "en": "Rooms growth"
+      },
+      "from": {
+        "it": "camere USA in calo",
+        "en": "US rooms declining"
+      },
+      "to": {
+        "it": "camere piatte e +1% atteso a fine anno, con meno uscite degli hotel peggiori",
+        "en": "rooms flat and +1% expected by year-end, with fewer exits of the weakest hotels"
+      },
+      "note": {
+        "it": "Il calo viene presentato come superato.",
+        "en": "The decline is framed as behind them."
+      }
+    },
+    {
+      "topic": {
+        "it": "Costi",
+        "en": "Costs"
+      },
+      "from": {
+        "it": "spese a una cifra media",
+        "en": "mid-single-digit expense growth"
+      },
+      "to": {
+        "it": "spese +9% per iniziative strategiche e IA, con un rallentamento promesso nel 2027",
+        "en": "expenses +9% on strategic and AI initiatives, with a slowdown promised for 2027"
+      },
+      "note": {
+        "it": "Gli investimenti hanno frenato l'utile quest'anno.",
+        "en": "Investment held back earnings this year."
+      }
+    },
+    {
+      "topic": {
+        "it": "Distribuzione",
+        "en": "Distribution"
+      },
+      "from": {
+        "it": "canali propri al 60%",
+        "en": "proprietary channels at 60%"
+      },
+      "to": {
+        "it": "sito accessibile agli agenti di IA e visite dai modelli linguistici decuplicate, ma solo circa l'1%",
+        "en": "site open to AI agents and visits from language models up tenfold, but only about 1%"
+      },
+      "note": {
+        "it": "Nuovo canale ancora marginale.",
+        "en": "A new channel that is still marginal."
+      }
+    }
+  ],
+  "file": "CHH_2026Q3.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}

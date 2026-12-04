@@ -1,0 +1,212 @@
+{
+  "ticker": "ACM",
+  "quarter": "T4 '26 (anno fiscale)",
+  "call_date": "2026-11-16",
+  "tone": 70,
+  "tone_why": {
+    "it": "Una call solida e fiduciosa. Margine EBITDA rettificato record del 19,2% nel T4 (+170 punti base), EBITDA +9%, utile rettificato per azione +20%, crescita della progettazione al 6%, portafoglio ordini +13% con rapporto ordini/fatturato di 1,3 e tassi di vittoria ai massimi. Dividendo +10%. Per l'anno fiscale 2027 guida ricavi netti +4-6%, EBITDA 1,37 miliardi $ e utile per azione 6,25 $, con margini al 17,6%. Le cautele: due vecchi progetti di gestione dei cantieri assorbono circa 500 milioni di cassa, quindi flusso di cassa libero solo 300 milioni e negativo nel primo semestre; avvio lento dei grandi progetti, primo semestre debole, conflitto in Medio Oriente e contenziosi lunghi.",
+    "en": "A solid, confident call. Record Q4 adjusted EBITDA margin of 19.2% (+170 bp), EBITDA +9%, adjusted EPS +20%, design growth of 6%, backlog +13% with a 1.3x book-to-burn and record win rates. Dividend +10%. For fiscal 2027 it guides net service revenue +4-6%, EBITDA $1.37bn and EPS $6.25, with 17.6% margins. Caveats: two legacy construction-management projects absorb about $500m of cash, so free cash flow is only $300m and negative in the first half; slow ramp of large projects, a weak first half, the Middle East conflict and lengthy disputes."
+  },
+  "guidance": [
+    {
+      "metric": {
+        "it": "Ricavi netti anno fiscale 2027",
+        "en": "Fiscal 2027 net service revenue"
+      },
+      "value": {
+        "it": "+4-6%; primo trimestre vicino o sotto il minimo, crescita nel secondo semestre",
+        "en": "+4-6%; Q1 at or below the low end, ramping in the second half"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "EBITDA e utile anno fiscale 2027",
+        "en": "Fiscal 2027 EBITDA and EPS"
+      },
+      "value": {
+        "it": "EBITDA rettificato 1,37 miliardi $, utile rettificato per azione 6,25 $ (valori centrali); aliquota fiscale circa 22%",
+        "en": "adjusted EBITDA $1.37bn, adjusted EPS $6.25 (midpoints); tax rate about 22%"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Margini",
+        "en": "Margins"
+      },
+      "value": {
+        "it": "17,6% nel 2027 (+100 punti base); oltre il 20% in uscita dall'anno fiscale 2028",
+        "en": "17.6% in 2027 (+100 bp); above 20% exiting fiscal 2028"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Flusso di cassa libero 2027",
+        "en": "Fiscal 2027 free cash flow"
+      },
+      "value": {
+        "it": "circa 300 milioni $, dopo circa 500 milioni assorbiti da due progetti; negativo nel primo semestre",
+        "en": "about $300m, after about $500m absorbed by two projects; negative in the first half"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Consulenza (Advisory)",
+        "en": "Advisory business"
+      },
+      "value": {
+        "it": "raddoppio entro il prossimo anno, con assunzioni aggressive",
+        "en": "to double by next year, with aggressive hiring"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Dividendo",
+        "en": "Dividend"
+      },
+      "value": {
+        "it": "+10% trimestrale; crescita a due cifre per azione nel lungo periodo",
+        "en": "+10% quarterly; double-digit per-share growth long term"
+      },
+      "direction": "alzata"
+    }
+  ],
+  "qa": [
+    {
+      "question": {
+        "it": "A che punto sono i due progetti di gestione dei cantieri in difficoltà?",
+        "en": "Where do the two troubled construction-management projects stand?"
+      },
+      "answer_summary": {
+        "it": "Il primo è consegnato (resta un 25% fino all'anno fiscale 2029), il secondo chiude collaudi e certificazioni entro fine T2; in linea con tempi e budget.",
+        "en": "The first is delivered (25% remains into fiscal 2029); the second finishes commissioning by end of Q2; on schedule and budget."
+      },
+      "directness": 5
+    },
+    {
+      "question": {
+        "it": "Come si distribuiscono ricavi e cassa nell'anno?",
+        "en": "How are revenue and cash phased through the year?"
+      },
+      "answer_summary": {
+        "it": "Ricavi frenati nel primo semestre dai cantieri; cassa negativa nel primo semestre per i 500 milioni, poi recupero fino a circa 300 milioni.",
+        "en": "Revenue held back in H1 by construction management; cash negative in H1 because of the $500m, then recovering to about $300m."
+      },
+      "directness": 5
+    },
+    {
+      "question": {
+        "it": "Da dove vengono i 60 punti base di margine in più, e quanto costa l'IA?",
+        "en": "Where do the 60 bp of extra margin come from, and what does AI cost?"
+      },
+      "answer_summary": {
+        "it": "Consulenza, crescita, centri di progettazione a basso costo; la spesa in IA resta piatta ed è neutra sul margine nel 2027.",
+        "en": "Advisory, growth and low-cost design centres; AI spending stays flat and is margin-neutral in 2027."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Perché la guidance cresce meno del portafoglio ordini?",
+        "en": "Why is guidance growing less than the backlog?"
+      },
+      "answer_summary": {
+        "it": "Contratti più lunghi e più tempo fra aggiudicazione e avvio dei lavori, soprattutto in Medio Oriente; non si sa se sia temporaneo.",
+        "en": "Longer contracts and more time between award and start of work, especially in the Middle East; unclear if temporary."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "I 500 milioni di cassa per i due progetti potrebbero crescere?",
+        "en": "Could the $500m of cash for the two projects grow?"
+      },
+      "answer_summary": {
+        "it": "È il costo per completarli; nessun altro dettaglio.",
+        "en": "It is the cost to complete them; no further detail."
+      },
+      "directness": 1
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {
+        "it": "Progetti di cantiere",
+        "en": "Construction projects"
+      },
+      "from": {
+        "it": "progetti in difficoltà con oneri",
+        "en": "troubled projects with charges"
+      },
+      "to": {
+        "it": "«in linea con tempi e budget», primo progetto consegnato",
+        "en": "\"on schedule and on budget\", first project delivered"
+      },
+      "note": {
+        "it": "Il problema viene descritto come in via di chiusura.",
+        "en": "The problem is framed as closing out."
+      }
+    },
+    {
+      "topic": {
+        "it": "Intelligenza artificiale",
+        "en": "Artificial intelligence"
+      },
+      "from": {
+        "it": "strumento di efficienza interna",
+        "en": "a tool for internal efficiency"
+      },
+      "to": {
+        "it": "«impatto profondo» sul valore per i clienti e sulla capacità di vincere contratti",
+        "en": "a \"profound impact\" on client value and on winning work"
+      },
+      "note": {
+        "it": "Il racconto passa dai costi ai ricavi.",
+        "en": "The story shifts from costs to revenue."
+      }
+    },
+    {
+      "topic": {
+        "it": "Domanda",
+        "en": "Demand"
+      },
+      "from": {
+        "it": "mercati sani, crescita costante",
+        "en": "healthy markets, steady growth"
+      },
+      "to": {
+        "it": "più tempo tra aggiudicazione e avvio dei lavori e conflitto in Medio Oriente",
+        "en": "longer gaps between award and start of work and the Middle East conflict"
+      },
+      "note": {
+        "it": "Prima ammissione di un rallentamento nella conversione del portafoglio.",
+        "en": "First admission of slower backlog conversion."
+      }
+    },
+    {
+      "topic": {
+        "it": "Politica USA",
+        "en": "US politics"
+      },
+      "from": {
+        "it": "fondi IIJA come motore",
+        "en": "IIJA funding as the driver"
+      },
+      "to": {
+        "it": "fiducia nel nuovo Congresso e nei referendum locali, ma «troppo presto per un'opinione»",
+        "en": "confidence in the new Congress and local ballot measures, but \"too early for an opinion\""
+      },
+      "note": {
+        "it": "Ottimismo prudente sul rinnovo della legge sui trasporti.",
+        "en": "Cautious optimism on the surface transportation bill."
+      }
+    }
+  ],
+  "file": "ACM_2026Q4.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}

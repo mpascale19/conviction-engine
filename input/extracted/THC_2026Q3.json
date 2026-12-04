@@ -1,0 +1,201 @@
+{
+  "ticker": "THC",
+  "quarter": "T3 '26",
+  "call_date": "2026-10-29",
+  "tone": 66,
+  "tone_why": {
+    "it": "Una call positiva, ma gonfiata da voci una tantum. Ricavi 5,6 miliardi $, EBITDA rettificato 1,355 miliardi, utile rettificato per azione 6,40 $ (+80%); di questi, 147 milioni vengono dalla transizione dei contratti di Conifer. Al netto, il margine è al 21,8% e l'EBITDA degli ospedali cresce dell'11%; USPI +9%. Guidance EBITDA 2026 alzata a 5,05-5,2 miliardi, riacquisti per 1,6 miliardi dall'inizio dell'anno, nessuna scadenza di debito importante fino al 2028. Le cautele: i 450 milioni di Conifer non si ripeteranno nel 2027, i ricoveri coperti dalle polizze ACA calano del 18%, crescono le cure non pagate, i volumi chirurgici sono «non brillanti» e pesano le incognite di Medicaid e della riforma HR 1.",
+    "en": "A positive call, but boosted by one-offs. Revenue $5.6bn, adjusted EBITDA $1.355bn, adjusted EPS $6.40 (+80%); $147m of this came from the Conifer contract transition. Excluding it, the margin is 21.8% and hospital EBITDA grows 11%; USPI +9%. 2026 EBITDA guidance raised to $5.05-5.2bn, $1.6bn of buybacks year to date, no significant debt maturities until 2028. Caveats: the $450m from Conifer will not recur in 2027, exchange admissions are down 18%, uncompensated care is rising, surgical volumes are \"not gangbusters\" and Medicaid and HR 1 uncertainties weigh."
+  },
+  "guidance": [
+    {
+      "metric": {
+        "it": "EBITDA rettificato 2026",
+        "en": "2026 adjusted EBITDA"
+      },
+      "value": {
+        "it": "5,05-5,2 miliardi $ (+195 milioni al centro), soprattutto per voci una tantum",
+        "en": "$5.05-5.2bn (+$195m at the midpoint), mostly from one-off items"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Ricavi 2026",
+        "en": "2026 revenue"
+      },
+      "value": {
+        "it": "22,05-22,45 miliardi $ (+50 milioni al centro)",
+        "en": "$22.05-22.45bn (+$50m at the midpoint)"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Flusso di cassa libero 2026",
+        "en": "2026 free cash flow"
+      },
+      "value": {
+        "it": "1,925-2,155 miliardi $ dopo le quote di minoranza (+100 milioni), incluse imposte di 150 milioni per Conifer",
+        "en": "$1.925-2.155bn after NCI (+$100m), including $150m of Conifer taxes"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Transizione di Conifer",
+        "en": "Conifer transition"
+      },
+      "value": {
+        "it": "circa 450 milioni $ di EBITDA nel 2026 che non si ripeteranno nel 2027",
+        "en": "about $450m of 2026 EBITDA that will not recur in 2027"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "EBITDA 2027",
+        "en": "2027 EBITDA"
+      },
+      "value": {
+        "it": "in crescita al netto di Conifer, con le regole attuali; dettagli nel T4",
+        "en": "growing excluding Conifer, under current rules; details in Q4"
+      },
+      "direction": "prima"
+    }
+  ],
+  "qa": [
+    {
+      "question": {
+        "it": "I prezzi con le assicurazioni private restano favorevoli?",
+        "en": "Is commercial pricing staying favourable?"
+      },
+      "answer_summary": {
+        "it": "Rinnovi al 3-5%, oltre il 90% già contrattato per il prossimo anno; i ricavi per ricovero salgono solo dello 0,2% per il calo delle polizze ACA (−1,8 punti).",
+        "en": "Renewals at 3-5%, over 90% contracted for next year; revenue per admission up only 0.2% because of exchanges (−1.8 points)."
+      },
+      "directness": 5
+    },
+    {
+      "question": {
+        "it": "Quanta parte dei pagamenti integrativi di Medicaid è esposta ai tagli di HR 1?",
+        "en": "How much of supplemental Medicaid payments is exposed to HR 1 cuts?"
+      },
+      "answer_summary": {
+        "it": "356 milioni $ nel trimestre, ma la quota esposta non viene comunicata.",
+        "en": "$356m in the quarter, but the exposed share is not disclosed."
+      },
+      "directness": 1
+    },
+    {
+      "question": {
+        "it": "Come va la chirurgia, visto che si parla di un mercato più debole?",
+        "en": "How is surgery doing, given talk of a weaker market?"
+      },
+      "answer_summary": {
+        "it": "Risultati migliori del settore, ma «non è un mercato brillante»; conta la strategia sui casi complessi.",
+        "en": "Better than the industry, but \"not a gangbusters environment\"; the high-acuity strategy is what matters."
+      },
+      "directness": 3
+    },
+    {
+      "question": {
+        "it": "Le cure non pagate crescono oltre l'effetto delle polizze ACA?",
+        "en": "Is uncompensated care growing beyond the exchange effect?"
+      },
+      "answer_summary": {
+        "it": "Il T3 è una stabilizzazione dopo il T2; l'aumento viene dal calo delle polizze ACA.",
+        "en": "Q3 is a stabilisation after Q2; the increase comes from lower exchange volumes."
+      },
+      "directness": 3
+    },
+    {
+      "question": {
+        "it": "Avete obiettivi di lungo periodo per i segmenti?",
+        "en": "Do you have long-term targets for the segments?"
+      },
+      "answer_summary": {
+        "it": "No, finché non sarà chiaro l'effetto di HR 1, che potrebbe cambiare con le elezioni.",
+        "en": "No, until the effect of HR 1 is clear, which could change with elections."
+      },
+      "directness": 2
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {
+        "it": "Risultati",
+        "en": "Results"
+      },
+      "from": {
+        "it": "crescita dei risultati di base",
+        "en": "growth in core results"
+      },
+      "to": {
+        "it": "voci una tantum di Conifer per 450 milioni $, da togliere per leggere il 2027",
+        "en": "$450m of Conifer one-offs, to be removed to read 2027"
+      },
+      "note": {
+        "it": "L'azienda separa esplicitamente il dato di base da quello contabile.",
+        "en": "The company explicitly separates the core figure from the reported one."
+      }
+    },
+    {
+      "topic": {
+        "it": "Coperture assicurative",
+        "en": "Insurance coverage"
+      },
+      "from": {
+        "it": "calo delle polizze ACA in accelerazione",
+        "en": "accelerating exchange declines"
+      },
+      "to": {
+        "it": "«stabilizzazione» nel T3, ricoveri ACA −18%",
+        "en": "\"stabilisation\" in Q3, exchange admissions −18%"
+      },
+      "note": {
+        "it": "Il peggio viene presentato come passato.",
+        "en": "The worst is framed as past."
+      }
+    },
+    {
+      "topic": {
+        "it": "Chirurgia",
+        "en": "Surgery"
+      },
+      "from": {
+        "it": "crescita solida dei volumi",
+        "en": "solid volume growth"
+      },
+      "to": {
+        "it": "«non è un mercato brillante»; volumi delle sale operatorie in calo dell'1,5% compensati dai casi più complessi",
+        "en": "\"not a gangbusters environment\"; ASC case volumes down 1.5% offset by higher acuity"
+      },
+      "note": {
+        "it": "Più prudenza sulla domanda chirurgica.",
+        "en": "More caution on surgical demand."
+      }
+    },
+    {
+      "topic": {
+        "it": "Valutazione",
+        "en": "Valuation"
+      },
+      "from": {
+        "it": "riacquisti come uso della cassa",
+        "en": "buybacks as a use of cash"
+      },
+      "to": {
+        "it": "USPI vale più di quanto riconosca il mercato, viste le acquisizioni di centri chirurgici a premi alti",
+        "en": "USPI is worth more than the market recognises, given surgery-centre deals at high premiums"
+      },
+      "note": {
+        "it": "Messaggio implicito sul valore nascosto dell'azienda.",
+        "en": "An implicit message about hidden value."
+      }
+    }
+  ],
+  "file": "THC_2026Q3.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}

@@ -1,0 +1,212 @@
+{
+  "ticker": "OXY",
+  "quarter": "T3 '26",
+  "call_date": "2026-11-09",
+  "tone": 72,
+  "tone_why": {
+    "it": "Una call fiduciosa, centrata sul bilancio. Utile rettificato per azione 1,91 $, flusso di cassa libero circa 2,8 miliardi $, produzione 1,43 milioni di barili equivalenti al giorno, sopra il centro della guidance, con l'onshore USA 20.000 sopra e il New Mexico a livelli record. Raggiunto in anticipo l'obiettivo di 10 miliardi di debito e fissato il nuovo a 6 miliardi; possibile cassa netta nel 2027 e poi riacquisti. Piano di oltre 4 miliardi di flusso di cassa sostenibile in più entro il 2030, di cui 700-800 milioni nel 2027. Le ombre: produzione 2027 piatta con 5,9 miliardi di investimenti, Golfo del Messico frenato da un gasdotto di terzi e dall'uragano, costi del CO2 in aumento e un impianto di cattura diretta dell'aria (STRATOS) in ritardo e più caro.",
+    "en": "A confident, balance-sheet-focused call. Adjusted EPS $1.91, free cash flow about $2.8bn, production 1.43m boe/d, above the guidance midpoint, with US onshore 20,000 above and record New Mexico output. The $10bn debt milestone was reached early and a new $6bn milestone set; a net cash position is possible in 2027, then buybacks. A plan for over $4bn of extra sustainable cash flow by 2030, $700-800m of it in 2027. The shadows: flat 2027 production on $5.9bn of capex, the Gulf of America held back by a third-party pipeline and the hurricane, rising CO2 costs and a direct-air-capture plant (STRATOS) that is late and over budget."
+  },
+  "guidance": [
+    {
+      "metric": {
+        "it": "Produzione T4",
+        "en": "Q4 production"
+      },
+      "value": {
+        "it": "1,43-1,47 milioni di barili equivalenti al giorno; Golfo del Messico ancora ridotto dal gasdotto e dall'uragano",
+        "en": "1.43-1.47m boe/d; Gulf of America still curtailed by the pipeline and the hurricane"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Midstream e marketing 2026",
+        "en": "2026 midstream and marketing"
+      },
+      "value": {
+        "it": "circa 2 miliardi $ di utile ante imposte rettificato",
+        "en": "about $2bn of adjusted pretax income"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Debito",
+        "en": "Debt"
+      },
+      "value": {
+        "it": "nuovo obiettivo di 6 miliardi $ di debito (raggiunto quello dei 10); interessi circa 400 milioni l'anno; possibile cassa netta nel 2027",
+        "en": "new $6bn principal debt milestone (the $10bn one reached); interest about $400m a year; possible net cash in 2027"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Investimenti e produzione 2027",
+        "en": "2027 capex and production"
+      },
+      "value": {
+        "it": "circa 5,9 miliardi $ di investimenti, produzione piatta, petrolio piatto o in leggera crescita; Golfo del Messico forse in calo",
+        "en": "about $5.9bn of capex, flat production, oil flat to slightly up; Gulf of America possibly lower"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Flusso di cassa sostenibile",
+        "en": "Sustainable cash flow"
+      },
+      "value": {
+        "it": "oltre 4 miliardi $ in più entro il 2030 rispetto al 2025; 700-800 milioni in più nel 2027, circa 2 miliardi cumulati a fine 2027",
+        "en": "over $4bn more by 2030 versus 2025; $700-800m more in 2027, about $2bn cumulative by end-2027"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "STRATOS",
+        "en": "STRATOS"
+      },
+      "value": {
+        "it": "avvio a fine anno, EBITDA 90-130 milioni $ nel 2028",
+        "en": "start-up at year-end, EBITDA $90-130m in 2028"
+      },
+      "direction": "confermata"
+    }
+  ],
+  "qa": [
+    {
+      "question": {
+        "it": "Perché 6 miliardi di debito, quando si arriva e poi si restituisce capitale?",
+        "en": "Why $6bn of debt, when will you get there, and then return capital?"
+      },
+      "answer_summary": {
+        "it": "È circa 1 volta l'EBITDA a 50 $ il barile; si farà progresso significativo nel 2027, forse con cassa netta, poi riacquisti opportunistici. Nessuna data precisa.",
+        "en": "It is about 1x EBITDA at $50 oil; meaningful progress in 2027, possibly net cash, then opportunistic buybacks. No exact date."
+      },
+      "directness": 3
+    },
+    {
+      "question": {
+        "it": "Come andrà la produzione nel Golfo del Messico nel 2027?",
+        "en": "How will Gulf of America production go in 2027?"
+      },
+      "answer_summary": {
+        "it": "Anno di transizione: i pozzi di iniezione d'acqua vanno perforati per primi (100 milioni l'uno, 4 mesi), quindi produzione frenata.",
+        "en": "A transition year: water-injection wells come first ($100m each, 4 months), so production is held back."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Ci sarà un salto del dividendo come fece Anadarko?",
+        "en": "Will there be a step change in the dividend, as Anadarko did?"
+      },
+      "answer_summary": {
+        "it": "Il dividendo crescerà in modo misurato, legato al flusso di cassa sostenibile a 50 $; nessun annuncio.",
+        "en": "The dividend will grow in a measured way, tied to sustainable cash flow at $50; no announcement."
+      },
+      "directness": 2
+    },
+    {
+      "question": {
+        "it": "Quanto può valere la fornitura di CO2 catturato dagli impianti di gas?",
+        "en": "How big can the supply of CO2 captured from gas plants become?"
+      },
+      "answer_summary": {
+        "it": "Oggi 2 milioni di tonnellate su 12 comprate; potenziale di circa 50 milioni di tonnellate l'anno; CO2 ed energia sono il 30% del costo di un barile.",
+        "en": "Today 2m tonnes out of 12m bought; potential about 50m tonnes a year; CO2 and power are 30% of the cost of a barrel."
+      },
+      "directness": 5
+    },
+    {
+      "question": {
+        "it": "Qual è l'EBITDA atteso da STRATOS dopo i costi in più?",
+        "en": "What EBITDA is expected from STRATOS after the cost overruns?"
+      },
+      "answer_summary": {
+        "it": "90-130 milioni $ nel 2028, invariato; i costi in più alzano di circa il 10% il costo di cattura.",
+        "en": "$90-130m in 2028, unchanged; the overruns raise the capture cost by about 10%."
+      },
+      "directness": 4
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {
+        "it": "Bilancio",
+        "en": "Balance sheet"
+      },
+      "from": {
+        "it": "obiettivo di 10 miliardi $ di debito",
+        "en": "a $10bn debt milestone"
+      },
+      "to": {
+        "it": "nuovo obiettivo a 6 miliardi e possibile cassa netta",
+        "en": "a new $6bn milestone and possible net cash"
+      },
+      "note": {
+        "it": "Il risanamento del debito accelera e si avvicina la restituzione di capitale.",
+        "en": "Debt repair accelerates and capital return draws closer."
+      }
+    },
+    {
+      "topic": {
+        "it": "Crescita",
+        "en": "Growth"
+      },
+      "from": {
+        "it": "produzione in aumento",
+        "en": "rising production"
+      },
+      "to": {
+        "it": "produzione piatta e calo naturale ridotto dal 25% al 20%; crescita «misurata e guidata dall'efficienza»",
+        "en": "flat production and base decline cut from 25% to 20%; growth \"measured and efficiency-led\""
+      },
+      "note": {
+        "it": "Il valore viene cercato nel flusso di cassa, non nei volumi.",
+        "en": "Value is sought in cash flow, not volume."
+      }
+    },
+    {
+      "topic": {
+        "it": "Recupero avanzato",
+        "en": "Advanced recovery"
+      },
+      "from": {
+        "it": "recupero assistito con CO2 come attività matura",
+        "en": "CO2 enhanced recovery as a mature business"
+      },
+      "to": {
+        "it": "deviazioni laterali e pozzi orizzontali convenzionali, 2+2 miliardi di barili di risorse e CO2 catturato da terzi",
+        "en": "sidetracks and conventional horizontals, 2+2bn boe of resources and third-party captured CO2"
+      },
+      "note": {
+        "it": "Il recupero avanzato diventa il centro del racconto.",
+        "en": "Advanced recovery becomes the centre of the story."
+      }
+    },
+    {
+      "topic": {
+        "it": "Intelligenza artificiale",
+        "en": "Artificial intelligence"
+      },
+      "from": {
+        "it": "assente o marginale",
+        "en": "absent or marginal"
+      },
+      "to": {
+        "it": "9.000 pozzi sorvegliati dall'IA, metà in modo autonomo, con fino al 7% di produzione in più",
+        "en": "9,000 wells under AI surveillance, half autonomous, with up to 7% more production"
+      },
+      "note": {
+        "it": "Nuovo argomento di efficienza operativa.",
+        "en": "A new operational-efficiency theme."
+      }
+    }
+  ],
+  "file": "OXY_2026Q3.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}

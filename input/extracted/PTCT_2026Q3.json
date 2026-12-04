@@ -1,0 +1,212 @@
+{
+  "ticker": "PTCT",
+  "quarter": "T3 '26",
+  "call_date": "2026-10-29",
+  "tone": 76,
+  "tone_why": {
+    "it": "Una call molto positiva. Ricavi totali 358 milioni $, ricavi da prodotti record di 276 milioni (oltre il doppio di un anno fa), Sephience a 182 milioni (+20% sul trimestre) con oltre 2.000 pazienti attivi. La guidance 2026 sui prodotti sale a 960-990 milioni (+64-69%) e il pareggio di cassa resta atteso nel 2026; cassa 2,13 miliardi. Acquistata per 111 milioni una terapia genica per la malattia di Fabry, con domanda di approvazione entro fine anno. Le cautele: il colloquio con l'FDA su votoplam slitta al T1 2027, i farmaci per la distrofia di Duchenne calano (generici di Emflaza, niente ordini straordinari dalla Russia nel T4), i prezzi in Europa non sono ancora definiti e le interruzioni di terapia sono intorno al 20%.",
+    "en": "A very positive call. Total revenue $358m, record product revenue of $276m (more than double a year ago), Sephience at $182m (+20% sequentially) with over 2,000 active patients. 2026 product guidance rises to $960-990m (+64-69%) and cash-flow breakeven is still expected in 2026; cash $2.13bn. A Fabry gene therapy acquired for $111m, with a filing by year-end. Caveats: the FDA meeting on votoplam slips to Q1 2027, the Duchenne drugs decline (Emflaza generics, no extraordinary Russian orders in Q4), European prices are not yet set and discontinuations are around 20%."
+  },
+  "guidance": [
+    {
+      "metric": {
+        "it": "Ricavi da prodotti 2026",
+        "en": "2026 product revenue"
+      },
+      "value": {
+        "it": "960-990 milioni $ (+64-69%)",
+        "en": "$960-990m (+64-69%)"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Ricavi totali 2026",
+        "en": "2026 total revenue"
+      },
+      "value": {
+        "it": "1,29-1,32 miliardi $",
+        "en": "$1.29-1.32bn"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Pareggio di cassa",
+        "en": "Cash-flow breakeven"
+      },
+      "value": {
+        "it": "raggiunto nel 2026",
+        "en": "reached in 2026"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Vendite di picco di Sephience",
+        "en": "Sephience peak sales"
+      },
+      "value": {
+        "it": "oltre 2 miliardi $, in maggioranza dagli USA",
+        "en": "above $2bn, mostly from the US"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "ST-920 (malattia di Fabry)",
+        "en": "ST-920 (Fabry disease)"
+      },
+      "value": {
+        "it": "domanda di approvazione completata nel T4 2026, possibile lancio nel 2027 e contributo positivo all'utile già nel 2027",
+        "en": "filing completed in Q4 2026, possible launch in 2027 and accretive in 2027"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Votoplam (Huntington)",
+        "en": "Votoplam (Huntington's)"
+      },
+      "value": {
+        "it": "incontro con l'FDA spostato al T1 2027 per motivi di calendario",
+        "en": "FDA meeting moved to Q1 2027 for scheduling reasons"
+      },
+      "direction": "ridotta"
+    }
+  ],
+  "qa": [
+    {
+      "question": {
+        "it": "A che punto è il lancio di Sephience negli USA e fuori?",
+        "en": "Where is the Sephience launch in the US and abroad?"
+      },
+      "answer_summary": {
+        "it": "Ancora all'inizio: oltre l'85% dei pazienti USA non l'ha provato; dopo l'accelerazione iniziale la crescita USA è costante, fuori dagli USA crescerà con i rimborsi.",
+        "en": "Still early: over 85% of US patients have not tried it; after the initial surge US growth is steady, abroad it will grow with reimbursement."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Quale sarà la divisione dei ricavi fra USA e resto del mondo al picco?",
+        "en": "What will the US versus ex-US revenue split be at peak?"
+      },
+      "answer_summary": {
+        "it": "La maggioranza dagli USA, ma nessuna percentuale.",
+        "en": "The majority from the US, but no percentage."
+      },
+      "directness": 2
+    },
+    {
+      "question": {
+        "it": "Quanto contano i farmaci per la Duchenne nella nuova guidance?",
+        "en": "How much do the Duchenne drugs count in the new guidance?"
+      },
+      "answer_summary": {
+        "it": "Meno: i generici di Emflaza abbassano i prezzi e non sono attesi ordini governativi da Russia o Brasile nel T4.",
+        "en": "Less: Emflaza generics are cutting prices and no government orders from Russia or Brazil are expected in Q4."
+      },
+      "directness": 5
+    },
+    {
+      "question": {
+        "it": "Lo slittamento dell'incontro con l'FDA su votoplam è un segnale negativo?",
+        "en": "Is the slip of the FDA meeting on votoplam a bad sign?"
+      },
+      "answer_summary": {
+        "it": "No, «è solo una questione di calendario» dell'FDA, nulla da leggerci dentro.",
+        "en": "No, \"simply a matter of FDA scheduling\", nothing to read into it."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Quanti pazienti interrompono Sephience?",
+        "en": "How many patients discontinue Sephience?"
+      },
+      "answer_summary": {
+        "it": "Intorno al 20% cumulato, ormai stabile; per chi passa da Kuvan ci si aspetta un'aderenza più alta.",
+        "en": "Around 20% cumulative, now steady; higher adherence is expected among Kuvan switchers."
+      },
+      "directness": 5
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {
+        "it": "Sephience",
+        "en": "Sephience"
+      },
+      "from": {
+        "it": "lancio in accelerazione",
+        "en": "an accelerating launch"
+      },
+      "to": {
+        "it": "«fase di crescita costante e duratura» negli USA",
+        "en": "a \"steady, durable growth phase\" in the US"
+      },
+      "note": {
+        "it": "Linguaggio che prepara a una crescita meno ripida.",
+        "en": "Language that prepares for less steep growth."
+      }
+    },
+    {
+      "topic": {
+        "it": "Pazienti",
+        "en": "Patients"
+      },
+      "from": {
+        "it": "pazienti mai trattati o senza risultati",
+        "en": "therapy-naive and tried-and-failed patients"
+      },
+      "to": {
+        "it": "più passaggi da Kuvan e neonati",
+        "en": "more switches from Kuvan and newborns"
+      },
+      "note": {
+        "it": "Il motore della crescita cambia segmento.",
+        "en": "The growth engine moves to a new segment."
+      }
+    },
+    {
+      "topic": {
+        "it": "Portafoglio",
+        "en": "Portfolio"
+      },
+      "from": {
+        "it": "PKU e pipeline interna",
+        "en": "PKU and in-house pipeline"
+      },
+      "to": {
+        "it": "acquisizione di una terapia genica per Fabry vicina all'approvazione; altre acquisizioni con 2 miliardi di cassa",
+        "en": "a near-approval Fabry gene therapy acquired; more deals with $2bn of cash"
+      },
+      "note": {
+        "it": "Si passa ad acquisire prodotti già avanzati.",
+        "en": "A shift to acquiring late-stage products."
+      }
+    },
+    {
+      "topic": {
+        "it": "FDA",
+        "en": "FDA"
+      },
+      "from": {
+        "it": "attese su votoplam nel secondo semestre 2026",
+        "en": "votoplam expectations in H2 2026"
+      },
+      "to": {
+        "it": "maggiore flessibilità dell'FDA sulle malattie rare, ma incontro rinviato",
+        "en": "more FDA flexibility on rare diseases, but the meeting postponed"
+      },
+      "note": {
+        "it": "Ottimismo sul regolatore nonostante il ritardo.",
+        "en": "Optimism about the regulator despite the delay."
+      }
+    }
+  ],
+  "file": "PTCT_2026Q3.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}

@@ -1,0 +1,201 @@
+{
+  "ticker": "BSY",
+  "quarter": "T3 '26",
+  "call_date": "2026-11-05",
+  "tone": 78,
+  "tone_why": {
+    "it": "Una call molto positiva. Ricavi 422 milioni $ (+12,2%), abbonamenti al 92% dei ricavi, ricavi ricorrenti annui (ARR) in accelerazione al 13% a cambi costanti, sopra la guidance, con fidelizzazione netta record del 110%. Margine operativo rettificato al 32,1% (28,1% un anno fa), oltre 600 nuovi clienti piccoli, riacquisti in aumento. Guidance di crescita dell'ARR alzata a 12,5-13,5% (escludendo Cohesive), anche grazie all'acquisizione di Eliis nell'interpretazione sismica; Cohesive ceduto a Naviam. Le cautele: monetizzazione dell'IA nella progettazione solo dal 2027 e non rilevante, possibile cambio del modello di prezzo, flusso di cassa libero dall'inizio dell'anno −8%, Cina debole e Europa rallentata.",
+    "en": "A very positive call. Revenue $422m (+12.2%), subscriptions at 92% of revenue, ARR growth accelerating to 13% in constant currency, above guidance, with record 110% net revenue retention. Adjusted operating margin 32.1% (28.1% a year ago), over 600 new small-business logos, higher buybacks. ARR growth guidance raised to 12.5-13.5% (excluding Cohesive), helped by the Eliis seismic-interpretation acquisition; Cohesive divested to Naviam. Caveats: AI monetisation in design only from 2027 and not material, a possible pricing-model shift, year-to-date free cash flow −8%, weak China and slower Europe."
+  },
+  "guidance": [
+    {
+      "metric": {
+        "it": "Crescita dell'ARR 2026",
+        "en": "2026 ARR growth"
+      },
+      "value": {
+        "it": "12,5-13,5% a cambi costanti escludendo Cohesive (prima 10,5-12,5%); circa 100 punti base da Eliis; circa 100 in meno includendo la cessione",
+        "en": "12.5-13.5% in constant currency excluding Cohesive (previously 10.5-12.5%); about 100 bp from Eliis; about 100 bp lower including the divestiture"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Ricavi 2026",
+        "en": "2026 revenue"
+      },
+      "value": {
+        "it": "1,673-1,703 miliardi $; circa 12 milioni in meno nel T4 per la cessione di Cohesive",
+        "en": "$1.673-1.703bn; about $12m less in Q4 from the Cohesive sale"
+      },
+      "direction": "ridotta"
+    },
+    {
+      "metric": {
+        "it": "Abbonamenti 2026",
+        "en": "2026 subscriptions"
+      },
+      "value": {
+        "it": "verso la parte alta dell'11-13% a cambi costanti; circa 95% dei ricavi dopo Cohesive",
+        "en": "toward the high end of 11-13% in constant currency; about 95% of revenue after Cohesive"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Margine e cassa 2026",
+        "en": "2026 margin and cash"
+      },
+      "value": {
+        "it": "utile operativo rettificato 495-510 milioni $; flusso di cassa libero 500-570 milioni; imposte pagate 55-60 milioni",
+        "en": "adjusted operating income $495-510m; free cash flow $500-570m; cash taxes $55-60m"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "IA nella progettazione",
+        "en": "AI in design"
+      },
+      "value": {
+        "it": "monetizzazione dal 2027, non rilevante per la crescita nel 2027",
+        "en": "monetisation from 2027, not a material growth driver in 2027"
+      },
+      "direction": "prima"
+    }
+  ],
+  "qa": [
+    {
+      "question": {
+        "it": "Cosa significano le acquisizioni nel software minerario?",
+        "en": "What do the acquisitions in mining software signal?"
+      },
+      "answer_summary": {
+        "it": "Il settore minerario è forte; Bentley aggiunge capacità per leggere il sottosuolo (ora sismica), utili anche per energia e opere civili.",
+        "en": "Mining is strong; Bentley adds capabilities to read the subsurface (now seismic), also useful for energy and civil works."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "L'IA sta già aiutando la crescita, e come arriverà la monetizzazione?",
+        "en": "Is AI already helping growth, and how will monetisation come?"
+      },
+      "answer_summary": {
+        "it": "Sì nell'analisi degli asset; nella progettazione si parte nel 2027 ma non sarà un motore rilevante.",
+        "en": "Yes in Asset Analytics; in design it starts in 2027 but will not be a material driver."
+      },
+      "directness": 5
+    },
+    {
+      "question": {
+        "it": "Se i clienti passano a prezzi fissi, cambierà anche il vostro modello di prezzo?",
+        "en": "If customers move to fixed fees, will your pricing model change too?"
+      },
+      "answer_summary": {
+        "it": "Probabilmente sì: se il software si usa «alla velocità delle macchine», al prezzo per giorni d'uso se ne aggiungerà un altro. Nessun dettaglio.",
+        "en": "Probably: if the software is used \"at machine speed\", another price will be added on top of usage days. No detail."
+      },
+      "directness": 3
+    },
+    {
+      "question": {
+        "it": "Quanto della crescita è già acquisito per il T4 e quali motori per il 2027?",
+        "en": "How much growth is locked in for Q4, and which drivers for 2027?"
+      },
+      "answer_summary": {
+        "it": "Il massimo della forchetta richiede rinnovi forti e grandi contratti di analisi degli asset; il 2027 si discuterà a febbraio, il quadro di lungo periodo resta.",
+        "en": "The top of the range needs strong renewals and large Asset Analytics deals; 2027 will be discussed in February, the long-term framework stands."
+      },
+      "directness": 3
+    },
+    {
+      "question": {
+        "it": "Il rallentamento dei data center in alcuni stati USA vi preoccupa?",
+        "en": "Does a data-centre slowdown in some US states worry you?"
+      },
+      "answer_summary": {
+        "it": "No: più controlli ambientali richiedono più modellazione di energia e acqua; investimenti infrastrutturali con sostegno bipartisan.",
+        "en": "No: more environmental scrutiny requires more energy and water modelling; infrastructure investment has bipartisan support."
+      },
+      "directness": 3
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {
+        "it": "Intelligenza artificiale",
+        "en": "Artificial intelligence"
+      },
+      "from": {
+        "it": "funzioni di IA nei prodotti",
+        "en": "AI features in products"
+      },
+      "to": {
+        "it": "«campo degli ottimisti»: agenti che usano i programmi «alla velocità delle macchine» tramite server MCP",
+        "en": "\"the AI optimist camp\": agents using the applications \"at machine speed\" via MCP servers"
+      },
+      "note": {
+        "it": "Messaggio più ambizioso, ma con monetizzazione rinviata.",
+        "en": "A more ambitious message, but with monetisation deferred."
+      }
+    },
+    {
+      "topic": {
+        "it": "Modello di prezzo",
+        "en": "Pricing model"
+      },
+      "from": {
+        "it": "abbonamenti per utente e giorni d'uso",
+        "en": "subscriptions per user and usage days"
+      },
+      "to": {
+        "it": "possibile prezzo aggiuntivo per l'uso automatico e prezzi per asset nell'analisi",
+        "en": "a possible extra price for automated use and per-asset pricing in analytics"
+      },
+      "note": {
+        "it": "Prima apertura a cambiare il modello di ricavo.",
+        "en": "First openness to changing the revenue model."
+      }
+    },
+    {
+      "topic": {
+        "it": "Gestione degli asset",
+        "en": "Asset operations"
+      },
+      "from": {
+        "it": "presenza nei servizi con Cohesive",
+        "en": "presence in services through Cohesive"
+      },
+      "to": {
+        "it": "Cohesive ceduto a Naviam; l'analisi degli asset come «chiave di volta» fra progettazione e gestione",
+        "en": "Cohesive sold to Naviam; Asset Analytics as the \"keystone\" between design and operations"
+      },
+      "note": {
+        "it": "Meno servizi, più software ricorrente.",
+        "en": "Fewer services, more recurring software."
+      }
+    },
+    {
+      "topic": {
+        "it": "Rischio di bilancio pubblico",
+        "en": "Public-budget risk"
+      },
+      "from": {
+        "it": "dipendenza dalla spesa pubblica",
+        "en": "dependence on public spending"
+      },
+      "to": {
+        "it": "meno di un quarto dei ricavi dai governi e meno dell'1% dal governo federale USA",
+        "en": "less than a quarter of revenue from governments and under 1% from the US federal government"
+      },
+      "note": {
+        "it": "Risposta preventiva ai timori sui tassi dei titoli di Stato.",
+        "en": "A pre-emptive answer to fears about sovereign yields."
+      }
+    }
+  ],
+  "file": "BSY_2026Q3.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}
