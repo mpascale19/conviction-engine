@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-05T22:08:34+00:00",
- "changed_at": "2026-12-05T20:40:28+00:00",
+ "generated_at": "2026-12-05T22:39:20+00:00",
+ "changed_at": "2026-12-05T22:39:20+00:00",
  "groups": [
   {
    "nome": {
@@ -21908,8 +21908,8 @@
    "bad": 4.8,
    "diff": -1.01,
    "t": -0.68,
-   "n_good": 694,
-   "n_bad": 507,
+   "n_good": 690,
+   "n_bad": 511,
    "min_t": 2.0
   },
   "multi": 83,
@@ -21919,25 +21919,25 @@
     "people": 2068,
     "mean": 3.96,
     "se": 0.6,
-    "t": 6.64
+    "t": 6.57
    },
    "good": {
-    "n": 694,
-    "people": 264,
+    "n": 690,
+    "people": 263,
     "mean": 3.79,
-    "se": 0.74,
-    "t": 5.12
+    "se": 0.75,
+    "t": 5.08
    },
    "bad": {
-    "n": 507,
-    "people": 212,
+    "n": 511,
+    "people": 215,
     "mean": 4.8,
-    "se": 1.3,
+    "se": 1.29,
     "t": 3.71
    },
    "diff": {
     "mean": -1.01,
-    "se": 1.5,
+    "se": 1.49,
     "t": -0.68
    },
    "rules": {
@@ -21953,7 +21953,7 @@
     "co": [
      "GME"
     ],
-    "score": 153.78,
+    "score": 156.33,
     "nc": 5,
     "last": "2026-10-13"
    },
@@ -21973,7 +21973,7 @@
     "co": [
      "GIII"
     ],
-    "score": 18.64,
+    "score": 18.53,
     "nc": 4,
     "last": "2026-09-14"
    },
@@ -21993,7 +21993,7 @@
     "co": [
      "MTDR"
     ],
-    "score": 13.23,
+    "score": 13.7,
     "nc": 15,
     "last": "2026-12-01"
    },
@@ -22040,16 +22040,6 @@
     "last": "2026-09-15"
    },
    {
-    "k": "callahan-mary-anne",
-    "name": "Callahan Mary Anne",
-    "co": [
-     "BBT"
-    ],
-    "score": 4.13,
-    "nc": 2,
-    "last": "2026-10-28"
-   },
-   {
     "k": "elsener-william-thomas",
     "name": "Elsener William Thomas",
     "co": [
@@ -22068,6 +22058,16 @@
     "score": 3.14,
     "nc": 3,
     "last": "2026-11-17"
+   },
+   {
+    "k": "adair-charles-l",
+    "name": "Adair Charles L",
+    "co": [
+     "DAR"
+    ],
+    "score": 3.04,
+    "nc": 10,
+    "last": "2026-11-10"
    }
   ]
  },
@@ -29450,7 +29450,12 @@
    "net_musd": 14.994,
    "cluster": false,
    "errors": 0,
-   "next_report": "2027-01-20"
+   "next_report": "2027-01-20",
+   "hq": {
+    "city": "Houston",
+    "st": "TX",
+    "country": "United States"
+   }
   },
   {
    "ticker": "GME",
@@ -29484,7 +29489,12 @@
    "net_musd": 98.825,
    "cluster": true,
    "errors": 0,
-   "next_report": "2026-12-08"
+   "next_report": "2026-12-08",
+   "hq": {
+    "city": "Grapevine",
+    "st": "TX",
+    "country": "United States"
+   }
   },
   {
    "ticker": "TEAM",
@@ -29518,7 +29528,12 @@
    "net_musd": 27.918,
    "cluster": false,
    "errors": 0,
-   "next_report": null
+   "next_report": null,
+   "hq": {
+    "city": "San Francisco",
+    "st": "CA",
+    "country": "United States"
+   }
   },
   {
    "ticker": "PLTR",
@@ -29552,7 +29567,12 @@
    "net_musd": 102.071,
    "cluster": false,
    "errors": 0,
-   "next_report": null
+   "next_report": null,
+   "hq": {
+    "city": "Aventura",
+    "st": "FL",
+    "country": "United States"
+   }
   },
   {
    "ticker": "ICE",
@@ -29586,7 +29606,12 @@
    "net_musd": -1.131,
    "cluster": false,
    "errors": 0,
-   "next_report": null
+   "next_report": null,
+   "hq": {
+    "city": "Atlanta",
+    "st": "GA",
+    "country": "United States"
+   }
   },
   {
    "ticker": "CVS",
@@ -29620,7 +29645,12 @@
    "net_musd": 2.001,
    "cluster": false,
    "errors": 0,
-   "next_report": null
+   "next_report": null,
+   "hq": {
+    "city": "Woonsocket",
+    "st": "RI",
+    "country": "United States"
+   }
   },
   {
    "ticker": "URI",
@@ -29654,7 +29684,12 @@
    "net_musd": 0.15,
    "cluster": false,
    "errors": 0,
-   "next_report": "2027-01-27"
+   "next_report": "2027-01-27",
+   "hq": {
+    "city": "Stamford",
+    "st": "CT",
+    "country": "United States"
+   }
   },
   {
    "ticker": "AVGO",
@@ -29688,7 +29723,12 @@
    "net_musd": 0.0,
    "cluster": false,
    "errors": 0,
-   "next_report": "2026-12-09"
+   "next_report": "2026-12-09",
+   "hq": {
+    "city": "Palo Alto",
+    "st": "CA",
+    "country": "United States"
+   }
   },
   {
    "ticker": "MU",
@@ -29722,7 +29762,12 @@
    "net_musd": 0.0,
    "cluster": false,
    "errors": 0,
-   "next_report": "2026-12-17"
+   "next_report": "2026-12-17",
+   "hq": {
+    "city": "Boise",
+    "st": "ID",
+    "country": "United States"
+   }
   },
   {
    "ticker": "LLY",
@@ -29756,7 +29801,12 @@
    "net_musd": 0.0,
    "cluster": false,
    "errors": 0,
-   "next_report": null
+   "next_report": null,
+   "hq": {
+    "city": "Indianapolis",
+    "st": "IN",
+    "country": "United States"
+   }
   },
   {
    "ticker": "NOW",
@@ -29790,7 +29840,12 @@
    "net_musd": 0.0,
    "cluster": false,
    "errors": 0,
-   "next_report": "2027-01-27"
+   "next_report": "2027-01-27",
+   "hq": {
+    "city": "Santa Clara",
+    "st": "CA",
+    "country": "United States"
+   }
   },
   {
    "ticker": "ETN",
@@ -29824,7 +29879,12 @@
    "net_musd": 0.82,
    "cluster": true,
    "errors": 0,
-   "next_report": null
+   "next_report": null,
+   "hq": {
+    "city": "Dublin",
+    "st": null,
+    "country": "Ireland"
+   }
   },
   {
    "ticker": "RMBS",
@@ -29858,7 +29918,12 @@
    "net_musd": 0.0,
    "cluster": false,
    "errors": 0,
-   "next_report": null
+   "next_report": null,
+   "hq": {
+    "city": "San Jose",
+    "st": "CA",
+    "country": "United States"
+   }
   },
   {
    "ticker": "ALSN",
@@ -29892,7 +29957,12 @@
    "net_musd": 0.0,
    "cluster": false,
    "errors": 0,
-   "next_report": null
+   "next_report": null,
+   "hq": {
+    "city": "Indianapolis",
+    "st": "IN",
+    "country": "United States"
+   }
   },
   {
    "ticker": "GDYN",
@@ -29926,7 +29996,12 @@
    "net_musd": -1.771,
    "cluster": false,
    "errors": 0,
-   "next_report": null
+   "next_report": null,
+   "hq": {
+    "city": "San Ramon",
+    "st": "CA",
+    "country": "United States"
+   }
   },
   {
    "ticker": "CHEF",
@@ -29960,7 +30035,12 @@
    "net_musd": -1.073,
    "cluster": false,
    "errors": 0,
-   "next_report": null
+   "next_report": null,
+   "hq": {
+    "city": "Ridgefield",
+    "st": "CT",
+    "country": "United States"
+   }
   },
   {
    "ticker": "GILD",
@@ -29994,7 +30074,12 @@
    "net_musd": 0.0,
    "cluster": false,
    "errors": 0,
-   "next_report": null
+   "next_report": null,
+   "hq": {
+    "city": "Foster City",
+    "st": "CA",
+    "country": "United States"
+   }
   },
   {
    "ticker": "LMT",
@@ -30028,7 +30113,12 @@
    "net_musd": 0.0,
    "cluster": false,
    "errors": 0,
-   "next_report": null
+   "next_report": null,
+   "hq": {
+    "city": "Bethesda",
+    "st": "MD",
+    "country": "United States"
+   }
   },
   {
    "ticker": "MO",
@@ -30062,7 +30152,12 @@
    "net_musd": 0.101,
    "cluster": false,
    "errors": 0,
-   "next_report": null
+   "next_report": null,
+   "hq": {
+    "city": "Richmond",
+    "st": "VA",
+    "country": "United States"
+   }
   },
   {
    "ticker": "CNH",
@@ -30096,7 +30191,12 @@
    "net_musd": 0.567,
    "cluster": false,
    "errors": 0,
-   "next_report": "2027-02-17"
+   "next_report": "2027-02-17",
+   "hq": {
+    "city": "Basildon, Essex",
+    "st": null,
+    "country": ""
+   }
   },
   {
    "ticker": "ZWS",
@@ -30130,7 +30230,12 @@
    "net_musd": -0.443,
    "cluster": false,
    "errors": 0,
-   "next_report": null
+   "next_report": null,
+   "hq": {
+    "city": "Milwaukee",
+    "st": "WI",
+    "country": "United States"
+   }
   },
   {
    "ticker": "ORCL",
@@ -30164,7 +30269,12 @@
    "net_musd": 3.085,
    "cluster": false,
    "errors": 0,
-   "next_report": "2026-12-14"
+   "next_report": "2026-12-14",
+   "hq": {
+    "city": "Austin",
+    "st": "TX",
+    "country": "United States"
+   }
   },
   {
    "ticker": "CRM",
@@ -30198,7 +30308,12 @@
    "net_musd": 0.999,
    "cluster": false,
    "errors": 0,
-   "next_report": null
+   "next_report": null,
+   "hq": {
+    "city": "San Francisco",
+    "st": "CA",
+    "country": "United States"
+   }
   },
   {
    "ticker": "WDAY",
@@ -30232,7 +30347,12 @@
    "net_musd": 0.0,
    "cluster": false,
    "errors": 0,
-   "next_report": null
+   "next_report": null,
+   "hq": {
+    "city": "Pleasanton",
+    "st": "CA",
+    "country": "United States"
+   }
   },
   {
    "ticker": "C",
@@ -30266,7 +30386,12 @@
    "net_musd": -0.2,
    "cluster": false,
    "errors": 0,
-   "next_report": "2027-01-13"
+   "next_report": "2027-01-13",
+   "hq": {
+    "city": "New York",
+    "st": "NY",
+    "country": "United States"
+   }
   },
   {
    "ticker": "COF",
@@ -30300,7 +30425,12 @@
    "net_musd": 0.0,
    "cluster": false,
    "errors": 0,
-   "next_report": "2027-01-28"
+   "next_report": "2027-01-28",
+   "hq": {
+    "city": "Mclean",
+    "st": "VA",
+    "country": "United States"
+   }
   },
   {
    "ticker": "VLO",
@@ -30334,7 +30464,12 @@
    "net_musd": 0.0,
    "cluster": false,
    "errors": 0,
-   "next_report": "2027-01-28"
+   "next_report": "2027-01-28",
+   "hq": {
+    "city": "San Antonio",
+    "st": "TX",
+    "country": "United States"
+   }
   },
   {
    "ticker": "BKR",
@@ -30368,7 +30503,12 @@
    "net_musd": 0.531,
    "cluster": false,
    "errors": 0,
-   "next_report": "2027-01-25"
+   "next_report": "2027-01-25",
+   "hq": {
+    "city": "Houston",
+    "st": "TX",
+    "country": "United States"
+   }
   },
   {
    "ticker": "APA",
@@ -30402,7 +30542,12 @@
    "net_musd": 0.0,
    "cluster": false,
    "errors": 0,
-   "next_report": null
+   "next_report": null,
+   "hq": {
+    "city": "Houston",
+    "st": "TX",
+    "country": "United States"
+   }
   },
   {
    "ticker": "BKNG",
@@ -30436,7 +30581,12 @@
    "net_musd": 0.0,
    "cluster": false,
    "errors": 0,
-   "next_report": null
+   "next_report": null,
+   "hq": {
+    "city": "Norwalk",
+    "st": "CT",
+    "country": "United States"
+   }
   },
   {
    "ticker": "ADM",
@@ -30470,7 +30620,12 @@
    "net_musd": 0.197,
    "cluster": false,
    "errors": 0,
-   "next_report": null
+   "next_report": null,
+   "hq": {
+    "city": "Chicago",
+    "st": "IL",
+    "country": "United States"
+   }
   },
   {
    "ticker": "AVTR",
@@ -30504,7 +30659,12 @@
    "net_musd": 0.0,
    "cluster": false,
    "errors": 0,
-   "next_report": "2027-02-10"
+   "next_report": "2027-02-10",
+   "hq": {
+    "city": "Radnor",
+    "st": "PA",
+    "country": "United States"
+   }
   },
   {
    "ticker": "AR",
@@ -30538,7 +30698,12 @@
    "net_musd": -1.111,
    "cluster": false,
    "errors": 0,
-   "next_report": null
+   "next_report": null,
+   "hq": {
+    "city": "Denver",
+    "st": "CO",
+    "country": "United States"
+   }
   },
   {
    "ticker": "ARMK",
@@ -30572,7 +30737,12 @@
    "net_musd": -0.547,
    "cluster": false,
    "errors": 0,
-   "next_report": null
+   "next_report": null,
+   "hq": {
+    "city": "Philadelphia",
+    "st": "PA",
+    "country": "United States"
+   }
   },
   {
    "ticker": "FWRD",
@@ -30606,7 +30776,12 @@
    "net_musd": 0.0,
    "cluster": false,
    "errors": 0,
-   "next_report": "2027-02-22"
+   "next_report": "2027-02-22",
+   "hq": {
+    "city": "Dallas",
+    "st": "TX",
+    "country": "United States"
+   }
   },
   {
    "ticker": "ACLS",
@@ -30640,7 +30815,12 @@
    "net_musd": 0.0,
    "cluster": false,
    "errors": 0,
-   "next_report": null
+   "next_report": null,
+   "hq": {
+    "city": "Beverly",
+    "st": "MA",
+    "country": "United States"
+   }
   },
   {
    "ticker": "UNH",
@@ -30674,7 +30854,12 @@
    "net_musd": 0.0,
    "cluster": false,
    "errors": 0,
-   "next_report": "2027-01-26"
+   "next_report": "2027-01-26",
+   "hq": {
+    "city": "Eden Prairie",
+    "st": "MN",
+    "country": "United States"
+   }
   },
   {
    "ticker": "FTNT",
@@ -30708,7 +30893,12 @@
    "net_musd": 0.0,
    "cluster": false,
    "errors": 0,
-   "next_report": null
+   "next_report": null,
+   "hq": {
+    "city": "Sunnyvale",
+    "st": "CA",
+    "country": "United States"
+   }
   },
   {
    "ticker": "OXY",
@@ -30742,7 +30932,12 @@
    "net_musd": 0.0,
    "cluster": false,
    "errors": 0,
-   "next_report": "2027-02-17"
+   "next_report": "2027-02-17",
+   "hq": {
+    "city": "Houston",
+    "st": "TX",
+    "country": "United States"
+   }
   },
   {
    "ticker": "DVN",
@@ -30776,7 +30971,12 @@
    "net_musd": -0.144,
    "cluster": false,
    "errors": 0,
-   "next_report": null
+   "next_report": null,
+   "hq": {
+    "city": "Houston",
+    "st": "TX",
+    "country": "United States"
+   }
   },
   {
    "ticker": "BSY",
@@ -30810,7 +31010,12 @@
    "net_musd": -0.45,
    "cluster": false,
    "errors": 0,
-   "next_report": null
+   "next_report": null,
+   "hq": {
+    "city": "Exton",
+    "st": "PA",
+    "country": "United States"
+   }
   },
   {
    "ticker": "QLYS",
@@ -30844,7 +31049,12 @@
    "net_musd": 0.0,
    "cluster": false,
    "errors": 0,
-   "next_report": null
+   "next_report": null,
+   "hq": {
+    "city": "Foster City",
+    "st": "CA",
+    "country": "United States"
+   }
   },
   {
    "ticker": "SANM",
@@ -30878,7 +31088,12 @@
    "net_musd": 0.178,
    "cluster": false,
    "errors": 0,
-   "next_report": "2027-01-25"
+   "next_report": "2027-01-25",
+   "hq": {
+    "city": "San Jose",
+    "st": "CA",
+    "country": "United States"
+   }
   },
   {
    "ticker": "SDGR",
@@ -30912,7 +31127,12 @@
    "net_musd": 0.0,
    "cluster": false,
    "errors": 0,
-   "next_report": null
+   "next_report": null,
+   "hq": {
+    "city": "New York",
+    "st": "NY",
+    "country": "United States"
+   }
   },
   {
    "ticker": "MYRG",
@@ -30946,7 +31166,12 @@
    "net_musd": 0.0,
    "cluster": false,
    "errors": 0,
-   "next_report": null
+   "next_report": null,
+   "hq": {
+    "city": "Thornton",
+    "st": "CO",
+    "country": "United States"
+   }
   },
   {
    "ticker": "GOOGL",
@@ -30980,7 +31205,12 @@
    "net_musd": 0.0,
    "cluster": false,
    "errors": 0,
-   "next_report": null
+   "next_report": null,
+   "hq": {
+    "city": "Mountain View",
+    "st": "CA",
+    "country": "United States"
+   }
   },
   {
    "ticker": "AMZN",
@@ -31014,7 +31244,12 @@
    "net_musd": 0.0,
    "cluster": false,
    "errors": 0,
-   "next_report": null
+   "next_report": null,
+   "hq": {
+    "city": "Seattle",
+    "st": "WA",
+    "country": "United States"
+   }
   },
   {
    "ticker": "TSLA",
@@ -31048,7 +31283,12 @@
    "net_musd": -0.938,
    "cluster": false,
    "errors": 0,
-   "next_report": "2027-01-27"
+   "next_report": "2027-01-27",
+   "hq": {
+    "city": "Austin",
+    "st": "TX",
+    "country": "United States"
+   }
   },
   {
    "ticker": "BAC",
@@ -31082,7 +31322,12 @@
    "net_musd": 0.0,
    "cluster": false,
    "errors": 0,
-   "next_report": "2027-01-15"
+   "next_report": "2027-01-15",
+   "hq": {
+    "city": "Charlotte",
+    "st": "NC",
+    "country": "United States"
+   }
   },
   {
    "ticker": "ISRG",
@@ -31116,7 +31361,12 @@
    "net_musd": 0.0,
    "cluster": false,
    "errors": 0,
-   "next_report": "2027-01-28"
+   "next_report": "2027-01-28",
+   "hq": {
+    "city": "Sunnyvale",
+    "st": "CA",
+    "country": "United States"
+   }
   },
   {
    "ticker": "AMG",
@@ -31150,7 +31400,12 @@
    "net_musd": 1.0,
    "cluster": false,
    "errors": 0,
-   "next_report": "2027-02-11"
+   "next_report": "2027-02-11",
+   "hq": {
+    "city": "Jupiter",
+    "st": "FL",
+    "country": "United States"
+   }
   },
   {
    "ticker": "EQH",
@@ -31184,7 +31439,12 @@
    "net_musd": -1.305,
    "cluster": false,
    "errors": 0,
-   "next_report": null
+   "next_report": null,
+   "hq": {
+    "city": "New York",
+    "st": "NY",
+    "country": "United States"
+   }
   },
   {
    "ticker": "THC",
@@ -31218,7 +31478,12 @@
    "net_musd": -6.18,
    "cluster": false,
    "errors": 0,
-   "next_report": null
+   "next_report": null,
+   "hq": {
+    "city": "Dallas",
+    "st": "TX",
+    "country": "United States"
+   }
   },
   {
    "ticker": "FCN",
@@ -31252,7 +31517,12 @@
    "net_musd": -1.349,
    "cluster": false,
    "errors": 0,
-   "next_report": null
+   "next_report": null,
+   "hq": {
+    "city": "Washington",
+    "st": "DC",
+    "country": "United States"
+   }
   },
   {
    "ticker": "UFCS",
@@ -31286,7 +31556,12 @@
    "net_musd": 0.237,
    "cluster": false,
    "errors": 0,
-   "next_report": null
+   "next_report": null,
+   "hq": {
+    "city": "Cedar Rapids",
+    "st": "IA",
+    "country": "United States"
+   }
   },
   {
    "ticker": "PTCT",
@@ -31320,7 +31595,12 @@
    "net_musd": -2.369,
    "cluster": false,
    "errors": 0,
-   "next_report": null
+   "next_report": null,
+   "hq": {
+    "city": "Warren",
+    "st": "NJ",
+    "country": "United States"
+   }
   },
   {
    "ticker": "DNOW",
@@ -31354,7 +31634,12 @@
    "net_musd": 0.0,
    "cluster": false,
    "errors": 0,
-   "next_report": null
+   "next_report": null,
+   "hq": {
+    "city": "Houston",
+    "st": "TX",
+    "country": "United States"
+   }
   },
   {
    "ticker": "RXO",
@@ -31388,7 +31673,12 @@
    "net_musd": 0.0,
    "cluster": false,
    "errors": 0,
-   "next_report": null
+   "next_report": null,
+   "hq": {
+    "city": "Charlotte",
+    "st": "NC",
+    "country": "United States"
+   }
   },
   {
    "ticker": "GIII",
@@ -31422,7 +31712,12 @@
    "net_musd": 1.118,
    "cluster": false,
    "errors": 0,
-   "next_report": "2026-12-08"
+   "next_report": "2026-12-08",
+   "hq": {
+    "city": "New York",
+    "st": "NY",
+    "country": "United States"
+   }
   },
   {
    "ticker": "INTC",
@@ -31456,7 +31751,12 @@
    "net_musd": 9.71,
    "cluster": false,
    "errors": 0,
-   "next_report": "2027-01-28"
+   "next_report": "2027-01-28",
+   "hq": {
+    "city": "Santa Clara",
+    "st": "CA",
+    "country": "United States"
+   }
   },
   {
    "ticker": "MTB",
@@ -31490,7 +31790,12 @@
    "net_musd": 0.0,
    "cluster": false,
    "errors": 0,
-   "next_report": "2027-01-15"
+   "next_report": "2027-01-15",
+   "hq": {
+    "city": "Buffalo",
+    "st": "NY",
+    "country": "United States"
+   }
   },
   {
    "ticker": "FNB",
@@ -31524,7 +31829,12 @@
    "net_musd": 0.0,
    "cluster": false,
    "errors": 0,
-   "next_report": "2027-01-19"
+   "next_report": "2027-01-19",
+   "hq": {
+    "city": "Pittsburgh",
+    "st": "PA",
+    "country": "United States"
+   }
   },
   {
    "ticker": "TJX",
@@ -31558,7 +31868,12 @@
    "net_musd": 0.2,
    "cluster": false,
    "errors": 0,
-   "next_report": null
+   "next_report": null,
+   "hq": {
+    "city": "Framingham",
+    "st": "MA",
+    "country": "United States"
+   }
   },
   {
    "ticker": "F",
@@ -31592,7 +31907,12 @@
    "net_musd": 0.0,
    "cluster": false,
    "errors": 0,
-   "next_report": null
+   "next_report": null,
+   "hq": {
+    "city": "Dearborn",
+    "st": "MI",
+    "country": "United States"
+   }
   },
   {
    "ticker": "PM",
@@ -31626,7 +31946,12 @@
    "net_musd": 0.0,
    "cluster": false,
    "errors": 0,
-   "next_report": null
+   "next_report": null,
+   "hq": {
+    "city": "Stamford",
+    "st": "CT",
+    "country": "United States"
+   }
   },
   {
    "ticker": "LNTH",
@@ -31660,7 +31985,12 @@
    "net_musd": 0.0,
    "cluster": false,
    "errors": 0,
-   "next_report": null
+   "next_report": null,
+   "hq": {
+    "city": "Bedford",
+    "st": "MA",
+    "country": "United States"
+   }
   },
   {
    "ticker": "AAON",
@@ -31694,7 +32024,12 @@
    "net_musd": 0.075,
    "cluster": false,
    "errors": 0,
-   "next_report": "2027-03-01"
+   "next_report": "2027-03-01",
+   "hq": {
+    "city": "Tulsa",
+    "st": "OK",
+    "country": "United States"
+   }
   },
   {
    "ticker": "ACM",
@@ -31728,7 +32063,12 @@
    "net_musd": 0.0,
    "cluster": false,
    "errors": 0,
-   "next_report": null
+   "next_report": null,
+   "hq": {
+    "city": "Dallas",
+    "st": "TX",
+    "country": "United States"
+   }
   },
   {
    "ticker": "ITT",
@@ -31762,7 +32102,12 @@
    "net_musd": 0.395,
    "cluster": false,
    "errors": 0,
-   "next_report": null
+   "next_report": null,
+   "hq": {
+    "city": "Stamford",
+    "st": "CT",
+    "country": "United States"
+   }
   },
   {
    "ticker": "LAD",
@@ -31796,7 +32141,12 @@
    "net_musd": -0.147,
    "cluster": false,
    "errors": 0,
-   "next_report": null
+   "next_report": null,
+   "hq": {
+    "city": "Medford",
+    "st": "OR",
+    "country": "United States"
+   }
   },
   {
    "ticker": "ACAD",
@@ -31830,7 +32180,12 @@
    "net_musd": 0.0,
    "cluster": false,
    "errors": 0,
-   "next_report": null
+   "next_report": null,
+   "hq": {
+    "city": "San Diego",
+    "st": "CA",
+    "country": "United States"
+   }
   },
   {
    "ticker": "NSP",
@@ -31864,7 +32219,12 @@
    "net_musd": -0.26,
    "cluster": false,
    "errors": 0,
-   "next_report": null
+   "next_report": null,
+   "hq": {
+    "city": "Kingwood",
+    "st": "TX",
+    "country": "United States"
+   }
   },
   {
    "ticker": "SHAK",
@@ -31898,7 +32258,12 @@
    "net_musd": 0.0,
    "cluster": false,
    "errors": 0,
-   "next_report": null
+   "next_report": null,
+   "hq": {
+    "city": "New York",
+    "st": "NY",
+    "country": "United States"
+   }
   },
   {
    "ticker": "INTU",
@@ -31932,7 +32297,12 @@
    "net_musd": 0.0,
    "cluster": false,
    "errors": 0,
-   "next_report": null
+   "next_report": null,
+   "hq": {
+    "city": "Mountain View",
+    "st": "CA",
+    "country": "United States"
+   }
   },
   {
    "ticker": "PTC",
@@ -31966,7 +32336,12 @@
    "net_musd": -0.607,
    "cluster": false,
    "errors": 0,
-   "next_report": null
+   "next_report": null,
+   "hq": {
+    "city": "Boston",
+    "st": "MA",
+    "country": "United States"
+   }
   },
   {
    "ticker": "HWC",
@@ -32000,7 +32375,12 @@
    "net_musd": 0.0,
    "cluster": false,
    "errors": 0,
-   "next_report": "2027-01-19"
+   "next_report": "2027-01-19",
+   "hq": {
+    "city": "Gulfport",
+    "st": "MS",
+    "country": "United States"
+   }
   },
   {
    "ticker": "UMBF",
@@ -32034,7 +32414,12 @@
    "net_musd": 0.018,
    "cluster": false,
    "errors": 0,
-   "next_report": "2027-01-26"
+   "next_report": "2027-01-26",
+   "hq": {
+    "city": "Kansas City",
+    "st": "MO",
+    "country": "United States"
+   }
   },
   {
    "ticker": "ELV",
@@ -32068,7 +32453,12 @@
    "net_musd": -4.846,
    "cluster": false,
    "errors": 0,
-   "next_report": "2027-01-27"
+   "next_report": "2027-01-27",
+   "hq": {
+    "city": "Indianapolis",
+    "st": "IN",
+    "country": "United States"
+   }
   },
   {
    "ticker": "CAT",
@@ -32102,7 +32492,12 @@
    "net_musd": 0.829,
    "cluster": false,
    "errors": 0,
-   "next_report": null
+   "next_report": null,
+   "hq": {
+    "city": "Irving",
+    "st": "TX",
+    "country": "United States"
+   }
   },
   {
    "ticker": "BA",
@@ -32136,7 +32531,12 @@
    "net_musd": 1.485,
    "cluster": true,
    "errors": 0,
-   "next_report": "2027-01-26"
+   "next_report": "2027-01-26",
+   "hq": {
+    "city": "Arlington",
+    "st": "VA",
+    "country": "United States"
+   }
   },
   {
    "ticker": "WMB",
@@ -32170,7 +32570,12 @@
    "net_musd": 1.63,
    "cluster": false,
    "errors": 0,
-   "next_report": null
+   "next_report": null,
+   "hq": {
+    "city": "Tulsa",
+    "st": "OK",
+    "country": "United States"
+   }
   },
   {
    "ticker": "CMG",
@@ -32204,7 +32609,12 @@
    "net_musd": 0.0,
    "cluster": false,
    "errors": 0,
-   "next_report": null
+   "next_report": null,
+   "hq": {
+    "city": "Newport Beach",
+    "st": "CA",
+    "country": "United States"
+   }
   },
   {
    "ticker": "BRKR",
@@ -32238,7 +32648,12 @@
    "net_musd": 0.0,
    "cluster": false,
    "errors": 0,
-   "next_report": null
+   "next_report": null,
+   "hq": {
+    "city": "Billerica",
+    "st": "MA",
+    "country": "United States"
+   }
   },
   {
    "ticker": "BAH",
@@ -32272,7 +32687,12 @@
    "net_musd": -0.605,
    "cluster": false,
    "errors": 0,
-   "next_report": "2027-01-22"
+   "next_report": "2027-01-22",
+   "hq": {
+    "city": "Mclean",
+    "st": "VA",
+    "country": "United States"
+   }
   },
   {
    "ticker": "MTDR",
@@ -32306,7 +32726,12 @@
    "net_musd": 1.373,
    "cluster": true,
    "errors": 0,
-   "next_report": null
+   "next_report": null,
+   "hq": {
+    "city": "Dallas",
+    "st": "TX",
+    "country": "United States"
+   }
   },
   {
    "ticker": "CHH",
@@ -32340,7 +32765,12 @@
    "net_musd": 0.0,
    "cluster": false,
    "errors": 0,
-   "next_report": null
+   "next_report": null,
+   "hq": {
+    "city": "North Bethesda",
+    "st": "MD",
+    "country": "United States"
+   }
   },
   {
    "ticker": "CELH",
@@ -32374,7 +32804,12 @@
    "net_musd": 1.83,
    "cluster": true,
    "errors": 0,
-   "next_report": null
+   "next_report": null,
+   "hq": {
+    "city": "Boca Raton",
+    "st": "FL",
+    "country": "United States"
+   }
   },
   {
    "ticker": "ARLO",
@@ -32408,7 +32843,12 @@
    "net_musd": -0.935,
    "cluster": false,
    "errors": 0,
-   "next_report": null
+   "next_report": null,
+   "hq": {
+    "city": "Carlsbad",
+    "st": "CA",
+    "country": "United States"
+   }
   },
   {
    "ticker": "GFF",
@@ -32442,7 +32882,12 @@
    "net_musd": -1.516,
    "cluster": false,
    "errors": 0,
-   "next_report": null
+   "next_report": null,
+   "hq": {
+    "city": "New York",
+    "st": "NY",
+    "country": "United States"
+   }
   },
   {
    "ticker": "CRC",
@@ -32476,7 +32921,12 @@
    "net_musd": 0.137,
    "cluster": false,
    "errors": 0,
-   "next_report": null
+   "next_report": null,
+   "hq": {
+    "city": "Long Beach",
+    "st": "CA",
+    "country": "United States"
+   }
   },
   {
    "ticker": "DAN",
@@ -32510,7 +32960,12 @@
    "net_musd": 0.0,
    "cluster": false,
    "errors": 0,
-   "next_report": null
+   "next_report": null,
+   "hq": {
+    "city": "Maumee",
+    "st": "OH",
+    "country": "United States"
+   }
   },
   {
    "ticker": "SKY",
@@ -32544,7 +32999,12 @@
    "net_musd": -0.359,
    "cluster": false,
    "errors": 0,
-   "next_report": null
+   "next_report": null,
+   "hq": {
+    "city": "Troy",
+    "st": "MI",
+    "country": "United States"
+   }
   },
   {
    "ticker": "MDB",
@@ -32578,7 +33038,12 @@
    "net_musd": 0.0,
    "cluster": false,
    "errors": 0,
-   "next_report": null
+   "next_report": null,
+   "hq": {
+    "city": "New York",
+    "st": "NY",
+    "country": "United States"
+   }
   },
   {
    "ticker": "HBAN",
@@ -32612,7 +33077,12 @@
    "net_musd": 0.406,
    "cluster": false,
    "errors": 0,
-   "next_report": "2027-01-28"
+   "next_report": "2027-01-28",
+   "hq": {
+    "city": "Columbus",
+    "st": "OH",
+    "country": "United States"
+   }
   },
   {
    "ticker": "PEP",
@@ -32646,7 +33116,12 @@
    "net_musd": 19.632,
    "cluster": false,
    "errors": 0,
-   "next_report": null
+   "next_report": null,
+   "hq": {
+    "city": "Purchase",
+    "st": "NY",
+    "country": "United States"
+   }
   },
   {
    "ticker": "FFIN",
@@ -32680,7 +33155,12 @@
    "net_musd": 0.2,
    "cluster": true,
    "errors": 0,
-   "next_report": "2027-01-28"
+   "next_report": "2027-01-28",
+   "hq": {
+    "city": "Abilene",
+    "st": "TX",
+    "country": "United States"
+   }
   },
   {
    "ticker": "PNFP",
@@ -32714,7 +33194,12 @@
    "net_musd": 0.518,
    "cluster": false,
    "errors": 0,
-   "next_report": "2027-01-20"
+   "next_report": "2027-01-20",
+   "hq": {
+    "city": "Atlanta",
+    "st": "GA",
+    "country": "United States"
+   }
   },
   {
    "ticker": "DAR",
@@ -32748,7 +33233,12 @@
    "net_musd": -0.986,
    "cluster": false,
    "errors": 0,
-   "next_report": null
+   "next_report": null,
+   "hq": {
+    "city": "Irving",
+    "st": "TX",
+    "country": "United States"
+   }
   },
   {
    "ticker": "FBP",
@@ -32782,7 +33272,12 @@
    "net_musd": 0.0,
    "cluster": false,
    "errors": 0,
-   "next_report": "2027-01-26"
+   "next_report": "2027-01-26",
+   "hq": {
+    "city": "San Juan",
+    "st": null,
+    "country": "Pr"
+   }
   },
   {
    "ticker": "HUBS",
@@ -32816,7 +33311,12 @@
    "net_musd": 4.998,
    "cluster": false,
    "errors": 0,
-   "next_report": null
+   "next_report": null,
+   "hq": {
+    "city": "Cambridge",
+    "st": "MA",
+    "country": "United States"
+   }
   },
   {
    "ticker": "TFC",
@@ -32850,7 +33350,12 @@
    "net_musd": 2.225,
    "cluster": false,
    "errors": 0,
-   "next_report": "2027-01-20"
+   "next_report": "2027-01-20",
+   "hq": {
+    "city": "Charlotte",
+    "st": "NC",
+    "country": "United States"
+   }
   },
   {
    "ticker": "MPC",
@@ -32884,7 +33389,12 @@
    "net_musd": -0.938,
    "cluster": false,
    "errors": 0,
-   "next_report": null
+   "next_report": null,
+   "hq": {
+    "city": "Findlay",
+    "st": "OH",
+    "country": "United States"
+   }
   },
   {
    "ticker": "CLX",
@@ -32918,7 +33428,12 @@
    "net_musd": 0.4,
    "cluster": false,
    "errors": 0,
-   "next_report": null
+   "next_report": null,
+   "hq": {
+    "city": "Oakland",
+    "st": "CA",
+    "country": "United States"
+   }
   },
   {
    "ticker": "PATH",
@@ -32952,7 +33467,12 @@
    "net_musd": 0.0,
    "cluster": false,
    "errors": 0,
-   "next_report": null
+   "next_report": null,
+   "hq": {
+    "city": "New York",
+    "st": "NY",
+    "country": "United States"
+   }
   },
   {
    "ticker": "HIMS",
@@ -32986,7 +33506,12 @@
    "net_musd": 0.0,
    "cluster": false,
    "errors": 0,
-   "next_report": "2027-03-01"
+   "next_report": "2027-03-01",
+   "hq": {
+    "city": "San Francisco",
+    "st": "CA",
+    "country": "United States"
+   }
   },
   {
    "ticker": "CART",
@@ -33020,7 +33545,12 @@
    "net_musd": 0.0,
    "cluster": false,
    "errors": 0,
-   "next_report": null
+   "next_report": null,
+   "hq": {
+    "city": "San Francisco",
+    "st": "CA",
+    "country": "United States"
+   }
   },
   {
    "ticker": "ABR",
@@ -33054,7 +33584,12 @@
    "net_musd": 0.0,
    "cluster": false,
    "errors": 0,
-   "next_report": null
+   "next_report": null,
+   "hq": {
+    "city": "Uniondale",
+    "st": "NY",
+    "country": "United States"
+   }
   },
   {
    "ticker": "BBT",
@@ -33088,7 +33623,12 @@
    "net_musd": 0.311,
    "cluster": true,
    "errors": 0,
-   "next_report": "2027-01-27"
+   "next_report": "2027-01-27",
+   "hq": {
+    "city": "Boston",
+    "st": "MA",
+    "country": "United States"
+   }
   },
   {
    "ticker": "FBNC",
@@ -33122,7 +33662,12 @@
    "net_musd": -1.452,
    "cluster": false,
    "errors": 0,
-   "next_report": "2027-01-20"
+   "next_report": "2027-01-20",
+   "hq": {
+    "city": "Southern Pines",
+    "st": "NC",
+    "country": "United States"
+   }
   },
   {
    "ticker": "TRMK",
@@ -33156,7 +33701,12 @@
    "net_musd": 0.0,
    "cluster": false,
    "errors": 0,
-   "next_report": "2027-01-26"
+   "next_report": "2027-01-26",
+   "hq": {
+    "city": "Jackson",
+    "st": "MS",
+    "country": "United States"
+   }
   },
   {
    "ticker": "NEOG",
@@ -33190,7 +33740,12 @@
    "net_musd": -0.109,
    "cluster": false,
    "errors": 0,
-   "next_report": "2027-01-14"
+   "next_report": "2027-01-14",
+   "hq": {
+    "city": "Lansing",
+    "st": "MI",
+    "country": "United States"
+   }
   },
   {
    "ticker": "MWA",
@@ -33224,7 +33779,12 @@
    "net_musd": 0.03,
    "cluster": false,
    "errors": 0,
-   "next_report": "2027-02-04"
+   "next_report": "2027-02-04",
+   "hq": {
+    "city": "Atlanta",
+    "st": "GA",
+    "country": "United States"
+   }
   },
   {
    "ticker": "VECO",
@@ -33258,7 +33818,12 @@
    "net_musd": -0.08,
    "cluster": false,
    "errors": 0,
-   "next_report": null
+   "next_report": null,
+   "hq": {
+    "city": "Plainview",
+    "st": "NY",
+    "country": "United States"
+   }
   },
   {
    "ticker": "JPM",
@@ -33292,7 +33857,12 @@
    "net_musd": -0.882,
    "cluster": false,
    "errors": 0,
-   "next_report": "2027-01-14"
+   "next_report": "2027-01-14",
+   "hq": {
+    "city": "New York",
+    "st": "NY",
+    "country": "United States"
+   }
   },
   {
    "ticker": "CME",
@@ -33326,7 +33896,12 @@
    "net_musd": -20.125,
    "cluster": false,
    "errors": 0,
-   "next_report": null
+   "next_report": null,
+   "hq": {
+    "city": "Chicago",
+    "st": "IL",
+    "country": "United States"
+   }
   },
   {
    "ticker": "WAL",
@@ -33360,7 +33935,12 @@
    "net_musd": 0.0,
    "cluster": false,
    "errors": 0,
-   "next_report": "2027-01-25"
+   "next_report": "2027-01-25",
+   "hq": {
+    "city": "Phoenix",
+    "st": "AZ",
+    "country": "United States"
+   }
   },
   {
    "ticker": "ABT",
@@ -33394,7 +33974,12 @@
    "net_musd": -0.406,
    "cluster": false,
    "errors": 0,
-   "next_report": "2027-01-28"
+   "next_report": "2027-01-28",
+   "hq": {
+    "city": "Abbott Park",
+    "st": "IL",
+    "country": "United States"
+   }
   },
   {
    "ticker": "NOC",
@@ -33428,7 +34013,12 @@
    "net_musd": 0.0,
    "cluster": false,
    "errors": 0,
-   "next_report": "2027-01-26"
+   "next_report": "2027-01-26",
+   "hq": {
+    "city": "Falls Church",
+    "st": "VA",
+    "country": "United States"
+   }
   },
   {
    "ticker": "OVV",
@@ -33462,7 +34052,12 @@
    "net_musd": 0.0,
    "cluster": false,
    "errors": 0,
-   "next_report": null
+   "next_report": null,
+   "hq": {
+    "city": "Denver",
+    "st": "CO",
+    "country": "United States"
+   }
   },
   {
    "ticker": "BILL",
@@ -33496,7 +34091,12 @@
    "net_musd": 0.0,
    "cluster": false,
    "errors": 0,
-   "next_report": null
+   "next_report": null,
+   "hq": {
+    "city": "San Jose",
+    "st": "CA",
+    "country": "United States"
+   }
   },
   {
    "ticker": "MANH",
@@ -33530,7 +34130,12 @@
    "net_musd": -0.329,
    "cluster": false,
    "errors": 0,
-   "next_report": "2027-01-26"
+   "next_report": "2027-01-26",
+   "hq": {
+    "city": "Atlanta",
+    "st": "GA",
+    "country": "United States"
+   }
   },
   {
    "ticker": "VNT",
@@ -33564,7 +34169,12 @@
    "net_musd": 0.0,
    "cluster": false,
    "errors": 0,
-   "next_report": null
+   "next_report": null,
+   "hq": {
+    "city": "Raleigh",
+    "st": "NC",
+    "country": "United States"
+   }
   },
   {
    "ticker": "STWD",
@@ -33598,7 +34208,12 @@
    "net_musd": 18.734,
    "cluster": true,
    "errors": 0,
-   "next_report": null
+   "next_report": null,
+   "hq": {
+    "city": "Miami Beach",
+    "st": "FL",
+    "country": "United States"
+   }
   },
   {
    "ticker": "OC",
@@ -33632,7 +34247,12 @@
    "net_musd": 0.0,
    "cluster": false,
    "errors": 0,
-   "next_report": null
+   "next_report": null,
+   "hq": {
+    "city": "Toledo",
+    "st": "OH",
+    "country": "United States"
+   }
   },
   {
    "ticker": "PSN",
@@ -33666,7 +34286,12 @@
    "net_musd": 0.0,
    "cluster": false,
    "errors": 0,
-   "next_report": null
+   "next_report": null,
+   "hq": {
+    "city": "Centreville",
+    "st": "VA",
+    "country": "United States"
+   }
   },
   {
    "ticker": "SPXC",
@@ -33700,7 +34325,12 @@
    "net_musd": 0.634,
    "cluster": false,
    "errors": 0,
-   "next_report": null
+   "next_report": null,
+   "hq": {
+    "city": "Charlotte",
+    "st": "NC",
+    "country": "United States"
+   }
   },
   {
    "ticker": "TREX",
@@ -33734,7 +34364,12 @@
    "net_musd": -0.215,
    "cluster": false,
    "errors": 0,
-   "next_report": null
+   "next_report": null,
+   "hq": {
+    "city": "Winchester",
+    "st": "VA",
+    "country": "United States"
+   }
   },
   {
    "ticker": "KN",
@@ -33768,7 +34403,12 @@
    "net_musd": 0.0,
    "cluster": false,
    "errors": 0,
-   "next_report": null
+   "next_report": null,
+   "hq": {
+    "city": "Itasca",
+    "st": "IL",
+    "country": "United States"
+   }
   },
   {
    "ticker": "MC",
@@ -33802,7 +34442,12 @@
    "net_musd": 0.0,
    "cluster": false,
    "errors": 0,
-   "next_report": null
+   "next_report": null,
+   "hq": {
+    "city": "New York",
+    "st": "NY",
+    "country": "United States"
+   }
   },
   {
    "ticker": "PRVA",
@@ -33836,7 +34481,12 @@
    "net_musd": 0.0,
    "cluster": false,
    "errors": 0,
-   "next_report": null
+   "next_report": null,
+   "hq": {
+    "city": "Arlington",
+    "st": "VA",
+    "country": "United States"
+   }
   },
   {
    "ticker": "UFPT",
@@ -33870,7 +34520,12 @@
    "net_musd": 0.0,
    "cluster": false,
    "errors": 0,
-   "next_report": null
+   "next_report": null,
+   "hq": {
+    "city": "Newburyport",
+    "st": "MA",
+    "country": "United States"
+   }
   },
   {
    "ticker": "ALG",
@@ -33904,7 +34559,12 @@
    "net_musd": 0.133,
    "cluster": false,
    "errors": 0,
-   "next_report": null
+   "next_report": null,
+   "hq": {
+    "city": "Seguin",
+    "st": "TX",
+    "country": "United States"
+   }
   },
   {
    "ticker": "AAP",
@@ -33938,7 +34598,12 @@
    "net_musd": 0.0,
    "cluster": false,
    "errors": 0,
-   "next_report": null
+   "next_report": null,
+   "hq": {
+    "city": "Raleigh",
+    "st": "NC",
+    "country": "United States"
+   }
   },
   {
    "ticker": "NVDA",
@@ -33972,7 +34637,12 @@
    "net_musd": -300.147,
    "cluster": false,
    "errors": 0,
-   "next_report": null
+   "next_report": null,
+   "hq": {
+    "city": "Santa Clara",
+    "st": "CA",
+    "country": "United States"
+   }
   },
   {
    "ticker": "QCOM",
@@ -34006,7 +34676,12 @@
    "net_musd": -0.035,
    "cluster": false,
    "errors": 0,
-   "next_report": null
+   "next_report": null,
+   "hq": {
+    "city": "San Diego",
+    "st": "CA",
+    "country": "United States"
+   }
   },
   {
    "ticker": "ZS",
@@ -34040,7 +34715,12 @@
    "net_musd": -4.013,
    "cluster": false,
    "errors": 0,
-   "next_report": null
+   "next_report": null,
+   "hq": {
+    "city": "Santa Clara",
+    "st": "CA",
+    "country": "United States"
+   }
   },
   {
    "ticker": "WFC",
@@ -34074,7 +34754,12 @@
    "net_musd": 0.0,
    "cluster": false,
    "errors": 0,
-   "next_report": "2027-01-13"
+   "next_report": "2027-01-13",
+   "hq": {
+    "city": "San Francisco",
+    "st": "CA",
+    "country": "United States"
+   }
   },
   {
    "ticker": "USB",
@@ -34108,7 +34793,12 @@
    "net_musd": 0.0,
    "cluster": false,
    "errors": 0,
-   "next_report": "2027-01-15"
+   "next_report": "2027-01-15",
+   "hq": {
+    "city": "Minneapolis",
+    "st": "MN",
+    "country": "United States"
+   }
   },
   {
    "ticker": "CFG",
@@ -34142,7 +34832,12 @@
    "net_musd": 0.0,
    "cluster": false,
    "errors": 0,
-   "next_report": "2027-01-20"
+   "next_report": "2027-01-20",
+   "hq": {
+    "city": "Providence",
+    "st": "RI",
+    "country": "United States"
+   }
   },
   {
    "ticker": "PFE",
@@ -34176,7 +34871,12 @@
    "net_musd": 0.0,
    "cluster": false,
    "errors": 0,
-   "next_report": "2027-02-02"
+   "next_report": "2027-02-02",
+   "hq": {
+    "city": "New York",
+    "st": "NY",
+    "country": "United States"
+   }
   },
   {
    "ticker": "AMGN",
@@ -34210,7 +34910,12 @@
    "net_musd": 0.0,
    "cluster": false,
    "errors": 0,
-   "next_report": null
+   "next_report": null,
+   "hq": {
+    "city": "Thousand Oaks",
+    "st": "CA",
+    "country": "United States"
+   }
   },
   {
    "ticker": "CI",
@@ -34244,7 +34949,12 @@
    "net_musd": 0.0,
    "cluster": false,
    "errors": 0,
-   "next_report": null
+   "next_report": null,
+   "hq": {
+    "city": "Bloomfield",
+    "st": "CT",
+    "country": "United States"
+   }
   },
   {
    "ticker": "ZTS",
@@ -34278,7 +34988,12 @@
    "net_musd": 0.0,
    "cluster": false,
    "errors": 0,
-   "next_report": null
+   "next_report": null,
+   "hq": {
+    "city": "Parsippany",
+    "st": "NJ",
+    "country": "United States"
+   }
   },
   {
    "ticker": "DE",
@@ -34312,7 +35027,12 @@
    "net_musd": 0.0,
    "cluster": false,
    "errors": 0,
-   "next_report": null
+   "next_report": null,
+   "hq": {
+    "city": "Moline",
+    "st": "IL",
+    "country": "United States"
+   }
   },
   {
    "ticker": "ADP",
@@ -34346,7 +35066,12 @@
    "net_musd": -0.622,
    "cluster": false,
    "errors": 0,
-   "next_report": "2027-01-27"
+   "next_report": "2027-01-27",
+   "hq": {
+    "city": "Roseland",
+    "st": "NJ",
+    "country": "United States"
+   }
   },
   {
    "ticker": "EMR",
@@ -34380,7 +35105,12 @@
    "net_musd": -2.937,
    "cluster": false,
    "errors": 0,
-   "next_report": null
+   "next_report": null,
+   "hq": {
+    "city": "St Louis",
+    "st": "MO",
+    "country": "United States"
+   }
   },
   {
    "ticker": "LNG",
@@ -34414,7 +35144,12 @@
    "net_musd": 0.0,
    "cluster": false,
    "errors": 0,
-   "next_report": null
+   "next_report": null,
+   "hq": {
+    "city": "Houston",
+    "st": "TX",
+    "country": "United States"
+   }
   },
   {
    "ticker": "PHM",
@@ -34448,7 +35183,12 @@
    "net_musd": 0.0,
    "cluster": false,
    "errors": 0,
-   "next_report": "2027-01-28"
+   "next_report": "2027-01-28",
+   "hq": {
+    "city": "Atlanta",
+    "st": "GA",
+    "country": "United States"
+   }
   },
   {
    "ticker": "SYY",
@@ -34482,7 +35222,12 @@
    "net_musd": 0.192,
    "cluster": false,
    "errors": 0,
-   "next_report": "2027-01-26"
+   "next_report": "2027-01-26",
+   "hq": {
+    "city": "Houston",
+    "st": "TX",
+    "country": "United States"
+   }
   },
   {
    "ticker": "HRL",
@@ -34516,7 +35261,12 @@
    "net_musd": 0.201,
    "cluster": false,
    "errors": 0,
-   "next_report": null
+   "next_report": null,
+   "hq": {
+    "city": "Austin",
+    "st": "MN",
+    "country": "United States"
+   }
   },
   {
    "ticker": "CPB",
@@ -34550,7 +35300,12 @@
    "net_musd": 0.0,
    "cluster": false,
    "errors": 0,
-   "next_report": "2026-12-09"
+   "next_report": "2026-12-09",
+   "hq": {
+    "city": "Camden",
+    "st": "NJ",
+    "country": "United States"
+   }
   },
   {
    "ticker": "CORT",
@@ -34584,7 +35339,12 @@
    "net_musd": 0.0,
    "cluster": false,
    "errors": 0,
-   "next_report": null
+   "next_report": null,
+   "hq": {
+    "city": "Redwood City",
+    "st": "CA",
+    "country": "United States"
+   }
   },
   {
    "ticker": "CACI",
@@ -34618,7 +35378,12 @@
    "net_musd": -0.294,
    "cluster": false,
    "errors": 0,
-   "next_report": "2027-01-20"
+   "next_report": "2027-01-20",
+   "hq": {
+    "city": "Reston",
+    "st": "VA",
+    "country": "United States"
+   }
   },
   {
    "ticker": "DCI",
@@ -34652,7 +35417,12 @@
    "net_musd": 0.0,
    "cluster": false,
    "errors": 0,
-   "next_report": null
+   "next_report": null,
+   "hq": {
+    "city": "Bloomington",
+    "st": "MN",
+    "country": "United States"
+   }
   },
   {
    "ticker": "R",
@@ -34686,7 +35456,12 @@
    "net_musd": -12.523,
    "cluster": false,
    "errors": 0,
-   "next_report": null
+   "next_report": null,
+   "hq": {
+    "city": "Miami",
+    "st": "FL",
+    "country": "United States"
+   }
   },
   {
    "ticker": "AN",
@@ -34720,7 +35495,12 @@
    "net_musd": 0.237,
    "cluster": true,
    "errors": 0,
-   "next_report": null
+   "next_report": null,
+   "hq": {
+    "city": "Fort Lauderdale",
+    "st": "FL",
+    "country": "United States"
+   }
   },
   {
    "ticker": "RH",
@@ -34754,7 +35534,12 @@
    "net_musd": -0.132,
    "cluster": false,
    "errors": 0,
-   "next_report": "2026-12-10"
+   "next_report": "2026-12-10",
+   "hq": {
+    "city": "Corte Madera",
+    "st": "CA",
+    "country": "United States"
+   }
   },
   {
    "ticker": "MIR",
@@ -34788,7 +35573,12 @@
    "net_musd": 0.0,
    "cluster": false,
    "errors": 0,
-   "next_report": "2027-02-09"
+   "next_report": "2027-02-09",
+   "hq": {
+    "city": "Atlanta",
+    "st": "GA",
+    "country": "United States"
+   }
   },
   {
    "ticker": "BMI",
@@ -34822,7 +35612,12 @@
    "net_musd": 0.0,
    "cluster": false,
    "errors": 0,
-   "next_report": "2027-01-27"
+   "next_report": "2027-01-27",
+   "hq": {
+    "city": "Milwaukee",
+    "st": "WI",
+    "country": "United States"
+   }
   },
   {
    "ticker": "PFS",
@@ -34856,7 +35651,12 @@
    "net_musd": -0.175,
    "cluster": false,
    "errors": 0,
-   "next_report": "2027-01-26"
+   "next_report": "2027-01-26",
+   "hq": {
+    "city": "Jersey City",
+    "st": "NJ",
+    "country": "United States"
+   }
   },
   {
    "ticker": "SAFT",
@@ -34890,7 +35690,12 @@
    "net_musd": 0.0,
    "cluster": false,
    "errors": 0,
-   "next_report": null
+   "next_report": null,
+   "hq": {
+    "city": "Boston",
+    "st": "MA",
+    "country": "United States"
+   }
   },
   {
    "ticker": "FA",
@@ -34924,7 +35729,12 @@
    "net_musd": -324.588,
    "cluster": false,
    "errors": 0,
-   "next_report": null
+   "next_report": null,
+   "hq": {
+    "city": "Atlanta",
+    "st": "GA",
+    "country": "United States"
+   }
   },
   {
    "ticker": "CVCO",
@@ -34958,7 +35768,12 @@
    "net_musd": -2.063,
    "cluster": false,
    "errors": 0,
-   "next_report": null
+   "next_report": null,
+   "hq": {
+    "city": "Phoenix",
+    "st": "AZ",
+    "country": "United States"
+   }
   },
   {
    "ticker": "UTI",
@@ -34992,7 +35807,12 @@
    "net_musd": 0.04,
    "cluster": false,
    "errors": 0,
-   "next_report": null
+   "next_report": null,
+   "hq": {
+    "city": "Phoenix",
+    "st": "AZ",
+    "country": "United States"
+   }
   },
   {
    "ticker": "FRPT",
@@ -35026,7 +35846,12 @@
    "net_musd": 0.065,
    "cluster": false,
    "errors": 0,
-   "next_report": null
+   "next_report": null,
+   "hq": {
+    "city": "Bedminster",
+    "st": "NJ",
+    "country": "United States"
+   }
   },
   {
    "ticker": "KLAC",
@@ -35060,7 +35885,12 @@
    "net_musd": 0.0,
    "cluster": false,
    "errors": 0,
-   "next_report": null
+   "next_report": null,
+   "hq": {
+    "city": "Milpitas",
+    "st": "CA",
+    "country": "United States"
+   }
   },
   {
    "ticker": "MA",
@@ -35094,7 +35924,12 @@
    "net_musd": 0.0,
    "cluster": false,
    "errors": 0,
-   "next_report": null
+   "next_report": null,
+   "hq": {
+    "city": "Purchase",
+    "st": "NY",
+    "country": "United States"
+   }
   },
   {
    "ticker": "XOM",
@@ -35128,7 +35963,12 @@
    "net_musd": 0.0,
    "cluster": false,
    "errors": 0,
-   "next_report": null
+   "next_report": null,
+   "hq": {
+    "city": "Spring",
+    "st": "TX",
+    "country": "United States"
+   }
   },
   {
    "ticker": "JNJ",
@@ -35162,7 +36002,12 @@
    "net_musd": -3.718,
    "cluster": false,
    "errors": 0,
-   "next_report": "2027-01-20"
+   "next_report": "2027-01-20",
+   "hq": {
+    "city": "New Brunswick",
+    "st": "NJ",
+    "country": "United States"
+   }
   },
   {
    "ticker": "MS",
@@ -35196,7 +36041,12 @@
    "net_musd": -0.454,
    "cluster": false,
    "errors": 0,
-   "next_report": "2027-01-21"
+   "next_report": "2027-01-21",
+   "hq": {
+    "city": "New York",
+    "st": "NY",
+    "country": "United States"
+   }
   },
   {
    "ticker": "AIG",
@@ -35230,7 +36080,12 @@
    "net_musd": 0.01,
    "cluster": false,
    "errors": 0,
-   "next_report": null
+   "next_report": null,
+   "hq": {
+    "city": "New York",
+    "st": "NY",
+    "country": "United States"
+   }
   },
   {
    "ticker": "CSX",
@@ -35264,7 +36119,12 @@
    "net_musd": -0.999,
    "cluster": false,
    "errors": 0,
-   "next_report": "2027-01-28"
+   "next_report": "2027-01-28",
+   "hq": {
+    "city": "Jacksonville",
+    "st": "FL",
+    "country": "United States"
+   }
   },
   {
    "ticker": "PCAR",
@@ -35298,7 +36158,12 @@
    "net_musd": -0.0,
    "cluster": false,
    "errors": 0,
-   "next_report": "2027-01-26"
+   "next_report": "2027-01-26",
+   "hq": {
+    "city": "Bellevue",
+    "st": "WA",
+    "country": "United States"
+   }
   },
   {
    "ticker": "COP",
@@ -35332,7 +36197,12 @@
    "net_musd": -0.807,
    "cluster": false,
    "errors": 0,
-   "next_report": null
+   "next_report": null,
+   "hq": {
+    "city": "Houston",
+    "st": "TX",
+    "country": "United States"
+   }
   },
   {
    "ticker": "HAL",
@@ -35366,7 +36236,12 @@
    "net_musd": 0.0,
    "cluster": false,
    "errors": 0,
-   "next_report": "2027-01-20"
+   "next_report": "2027-01-20",
+   "hq": {
+    "city": "Houston",
+    "st": "TX",
+    "country": "United States"
+   }
   },
   {
    "ticker": "MCD",
@@ -35400,7 +36275,12 @@
    "net_musd": -0.417,
    "cluster": false,
    "errors": 0,
-   "next_report": null
+   "next_report": null,
+   "hq": {
+    "city": "Chicago",
+    "st": "IL",
+    "country": "United States"
+   }
   },
   {
    "ticker": "LOW",
@@ -35434,7 +36314,12 @@
    "net_musd": 0.0,
    "cluster": false,
    "errors": 0,
-   "next_report": null
+   "next_report": null,
+   "hq": {
+    "city": "Mooresville",
+    "st": "NC",
+    "country": "United States"
+   }
   },
   {
    "ticker": "MDLZ",
@@ -35468,7 +36353,12 @@
    "net_musd": 0.0,
    "cluster": false,
    "errors": 0,
-   "next_report": null
+   "next_report": null,
+   "hq": {
+    "city": "Chicago",
+    "st": "IL",
+    "country": "United States"
+   }
   },
   {
    "ticker": "TSN",
@@ -35502,7 +36392,12 @@
    "net_musd": -1.323,
    "cluster": false,
    "errors": 0,
-   "next_report": null
+   "next_report": null,
+   "hq": {
+    "city": "Springdale",
+    "st": "AR",
+    "country": "United States"
+   }
   },
   {
    "ticker": "AFG",
@@ -35536,7 +36431,12 @@
    "net_musd": -0.632,
    "cluster": false,
    "errors": 0,
-   "next_report": null
+   "next_report": null,
+   "hq": {
+    "city": "Cincinnati",
+    "st": "OH",
+    "country": "United States"
+   }
   },
   {
    "ticker": "HLNE",
@@ -35570,7 +36470,12 @@
    "net_musd": 0.0,
    "cluster": false,
    "errors": 0,
-   "next_report": null
+   "next_report": null,
+   "hq": {
+    "city": "Conshohocken",
+    "st": "PA",
+    "country": "United States"
+   }
   },
   {
    "ticker": "UBSI",
@@ -35604,7 +36509,12 @@
    "net_musd": 0.0,
    "cluster": false,
    "errors": 0,
-   "next_report": "2027-01-28"
+   "next_report": "2027-01-28",
+   "hq": {
+    "city": "Charleston",
+    "st": "WV",
+    "country": "United States"
+   }
   },
   {
    "ticker": "CRS",
@@ -35638,7 +36548,12 @@
    "net_musd": 0.0,
    "cluster": false,
    "errors": 0,
-   "next_report": null
+   "next_report": null,
+   "hq": {
+    "city": "Philadelphia",
+    "st": "PA",
+    "country": "United States"
+   }
   },
   {
    "ticker": "SCI",
@@ -35672,7 +36587,12 @@
    "net_musd": 0.0,
    "cluster": false,
    "errors": 0,
-   "next_report": null
+   "next_report": null,
+   "hq": {
+    "city": "Houston",
+    "st": "TX",
+    "country": "United States"
+   }
   },
   {
    "ticker": "TXRH",
@@ -35706,7 +36626,12 @@
    "net_musd": -0.25,
    "cluster": false,
    "errors": 0,
-   "next_report": null
+   "next_report": null,
+   "hq": {
+    "city": "Louisville",
+    "st": "KY",
+    "country": "United States"
+   }
   },
   {
    "ticker": "RAL",
@@ -35740,7 +36665,12 @@
    "net_musd": 0.0,
    "cluster": false,
    "errors": 0,
-   "next_report": null
+   "next_report": null,
+   "hq": {
+    "city": "Raleigh",
+    "st": "NC",
+    "country": "United States"
+   }
   },
   {
    "ticker": "TGTX",
@@ -35774,7 +36704,12 @@
    "net_musd": -0.275,
    "cluster": false,
    "errors": 0,
-   "next_report": "2027-03-01"
+   "next_report": "2027-03-01",
+   "hq": {
+    "city": "New York",
+    "st": "NY",
+    "country": "United States"
+   }
   },
   {
    "ticker": "HCSG",
@@ -35808,7 +36743,12 @@
    "net_musd": -0.458,
    "cluster": false,
    "errors": 0,
-   "next_report": null
+   "next_report": null,
+   "hq": {
+    "city": "Bensalem",
+    "st": "PA",
+    "country": "United States"
+   }
   },
   {
    "ticker": "VSEC",
@@ -35842,7 +36782,12 @@
    "net_musd": 0.0,
    "cluster": false,
    "errors": 0,
-   "next_report": null
+   "next_report": null,
+   "hq": {
+    "city": "Miramar",
+    "st": "FL",
+    "country": "United States"
+   }
   },
   {
    "ticker": "NE",
@@ -35876,7 +36821,12 @@
    "net_musd": 0.0,
    "cluster": false,
    "errors": 0,
-   "next_report": null
+   "next_report": null,
+   "hq": {
+    "city": "Houston",
+    "st": "TX",
+    "country": "United States"
+   }
   },
   {
    "ticker": "NOG",
@@ -35910,7 +36860,12 @@
    "net_musd": 0.0,
    "cluster": false,
    "errors": 0,
-   "next_report": null
+   "next_report": null,
+   "hq": {
+    "city": "Minnetonka",
+    "st": "MN",
+    "country": "United States"
+   }
   },
   {
    "ticker": "BKE",
@@ -35944,7 +36899,12 @@
    "net_musd": -0.566,
    "cluster": false,
    "errors": 0,
-   "next_report": null
+   "next_report": null,
+   "hq": {
+    "city": "Kearney",
+    "st": "NE",
+    "country": "United States"
+   }
   },
   {
    "ticker": "UAA",
@@ -35978,7 +36938,12 @@
    "net_musd": 0.0,
    "cluster": false,
    "errors": 0,
-   "next_report": "2027-02-04"
+   "next_report": "2027-02-04",
+   "hq": {
+    "city": "Baltimore",
+    "st": "MD",
+    "country": "United States"
+   }
   },
   {
    "ticker": "EPC",
@@ -36012,7 +36977,12 @@
    "net_musd": 0.0,
    "cluster": false,
    "errors": 0,
-   "next_report": null
+   "next_report": null,
+   "hq": {
+    "city": "Shelton",
+    "st": "CT",
+    "country": "United States"
+   }
   },
   {
    "ticker": "ADI",
@@ -36046,7 +37016,12 @@
    "net_musd": -3.495,
    "cluster": false,
    "errors": 0,
-   "next_report": null
+   "next_report": null,
+   "hq": {
+    "city": "Wilmington",
+    "st": "MA",
+    "country": "United States"
+   }
   },
   {
    "ticker": "FORM",
@@ -36080,7 +37055,12 @@
    "net_musd": 0.0,
    "cluster": false,
    "errors": 0,
-   "next_report": null
+   "next_report": null,
+   "hq": {
+    "city": "Livermore",
+    "st": "CA",
+    "country": "United States"
+   }
   },
   {
    "ticker": "PANW",
@@ -36114,7 +37094,12 @@
    "net_musd": -47.467,
    "cluster": false,
    "errors": 0,
-   "next_report": null
+   "next_report": null,
+   "hq": {
+    "city": "Santa Clara",
+    "st": "CA",
+    "country": "United States"
+   }
   },
   {
    "ticker": "CB",
@@ -36148,7 +37133,12 @@
    "net_musd": -16.88,
    "cluster": false,
    "errors": 0,
-   "next_report": null
+   "next_report": null,
+   "hq": {
+    "city": "Zurich",
+    "st": null,
+    "country": "Switzerland"
+   }
   },
   {
    "ticker": "ZION",
@@ -36182,7 +37172,12 @@
    "net_musd": -0.181,
    "cluster": false,
    "errors": 0,
-   "next_report": "2027-01-19"
+   "next_report": "2027-01-19",
+   "hq": {
+    "city": "Salt Lake City",
+    "st": "UT",
+    "country": "United States"
+   }
   },
   {
    "ticker": "SSB",
@@ -36216,7 +37211,12 @@
    "net_musd": 0.0,
    "cluster": false,
    "errors": 0,
-   "next_report": "2027-01-28"
+   "next_report": "2027-01-28",
+   "hq": {
+    "city": "Winter Haven",
+    "st": "FL",
+    "country": "United States"
+   }
   },
   {
    "ticker": "CBSH",
@@ -36250,7 +37250,12 @@
    "net_musd": -0.069,
    "cluster": false,
    "errors": 0,
-   "next_report": "2027-01-28"
+   "next_report": "2027-01-28",
+   "hq": {
+    "city": "Kansas City",
+    "st": "MO",
+    "country": "United States"
+   }
   },
   {
    "ticker": "TMO",
@@ -36284,7 +37289,12 @@
    "net_musd": -2.0,
    "cluster": false,
    "errors": 0,
-   "next_report": null
+   "next_report": null,
+   "hq": {
+    "city": "Waltham",
+    "st": "MA",
+    "country": "United States"
+   }
   },
   {
    "ticker": "WM",
@@ -36318,7 +37328,12 @@
    "net_musd": -0.742,
    "cluster": false,
    "errors": 0,
-   "next_report": "2027-01-27"
+   "next_report": "2027-01-27",
+   "hq": {
+    "city": "Houston",
+    "st": "TX",
+    "country": "United States"
+   }
   },
   {
    "ticker": "OKE",
@@ -36352,7 +37367,12 @@
    "net_musd": 0.0,
    "cluster": false,
    "errors": 0,
-   "next_report": null
+   "next_report": null,
+   "hq": {
+    "city": "Tulsa",
+    "st": "OK",
+    "country": "United States"
+   }
   },
   {
    "ticker": "DHI",
@@ -36386,7 +37406,12 @@
    "net_musd": 0.0,
    "cluster": false,
    "errors": 0,
-   "next_report": "2027-01-19"
+   "next_report": "2027-01-19",
+   "hq": {
+    "city": "Arlington",
+    "st": "TX",
+    "country": "United States"
+   }
   },
   {
    "ticker": "KMB",
@@ -36420,7 +37445,12 @@
    "net_musd": -5.24,
    "cluster": false,
    "errors": 0,
-   "next_report": "2027-01-26"
+   "next_report": "2027-01-26",
+   "hq": {
+    "city": "Irving",
+    "st": "TX",
+    "country": "United States"
+   }
   },
   {
    "ticker": "GIS",
@@ -36454,7 +37484,12 @@
    "net_musd": -0.869,
    "cluster": false,
    "errors": 0,
-   "next_report": "2026-12-17"
+   "next_report": "2026-12-17",
+   "hq": {
+    "city": "Minneapolis",
+    "st": "MN",
+    "country": "United States"
+   }
   },
   {
    "ticker": "IPGP",
@@ -36488,7 +37523,12 @@
    "net_musd": 0.0,
    "cluster": false,
    "errors": 0,
-   "next_report": null
+   "next_report": null,
+   "hq": {
+    "city": "Marlborough",
+    "st": "MA",
+    "country": "United States"
+   }
   },
   {
    "ticker": "MKSI",
@@ -36522,7 +37562,12 @@
    "net_musd": 0.0,
    "cluster": false,
    "errors": 0,
-   "next_report": null
+   "next_report": null,
+   "hq": {
+    "city": "Andover",
+    "st": "MA",
+    "country": "United States"
+   }
   },
   {
    "ticker": "OSK",
@@ -36556,7 +37601,12 @@
    "net_musd": 0.0,
    "cluster": false,
    "errors": 0,
-   "next_report": null
+   "next_report": null,
+   "hq": {
+    "city": "Oshkosh",
+    "st": "WI",
+    "country": "United States"
+   }
   },
   {
    "ticker": "XPO",
@@ -36590,7 +37640,12 @@
    "net_musd": 0.0,
    "cluster": false,
    "errors": 0,
-   "next_report": null
+   "next_report": null,
+   "hq": {
+    "city": "Greenwich",
+    "st": "CT",
+    "country": "United States"
+   }
   },
   {
    "ticker": "BBWI",
@@ -36624,7 +37679,12 @@
    "net_musd": -0.0,
    "cluster": false,
    "errors": 0,
-   "next_report": null
+   "next_report": null,
+   "hq": {
+    "city": "Columbus",
+    "st": "OH",
+    "country": "United States"
+   }
   },
   {
    "ticker": "GAP",
@@ -36658,7 +37718,12 @@
    "net_musd": -23.601,
    "cluster": false,
    "errors": 0,
-   "next_report": null
+   "next_report": null,
+   "hq": {
+    "city": "San Francisco",
+    "st": "CA",
+    "country": "United States"
+   }
   },
   {
    "ticker": "ACIW",
@@ -36692,7 +37757,12 @@
    "net_musd": 0.0,
    "cluster": false,
    "errors": 0,
-   "next_report": null
+   "next_report": null,
+   "hq": {
+    "city": "Elkhorn",
+    "st": "NE",
+    "country": "United States"
+   }
   },
   {
    "ticker": "CLSK",
@@ -36726,7 +37796,12 @@
    "net_musd": 0.0,
    "cluster": false,
    "errors": 0,
-   "next_report": null
+   "next_report": null,
+   "hq": {
+    "city": "Henderson",
+    "st": "NV",
+    "country": "United States"
+   }
   },
   {
    "ticker": "CNXN",
@@ -36760,7 +37835,12 @@
    "net_musd": -0.12,
    "cluster": false,
    "errors": 0,
-   "next_report": null
+   "next_report": null,
+   "hq": {
+    "city": "Merrimack",
+    "st": "NH",
+    "country": "United States"
+   }
   },
   {
    "ticker": "PENG",
@@ -36794,7 +37874,12 @@
    "net_musd": 0.0,
    "cluster": false,
    "errors": 0,
-   "next_report": "2027-01-05"
+   "next_report": "2027-01-05",
+   "hq": {
+    "city": "Fremont",
+    "st": "CA",
+    "country": "United States"
+   }
   },
   {
    "ticker": "PI",
@@ -36828,7 +37913,12 @@
    "net_musd": -16.804,
    "cluster": false,
    "errors": 0,
-   "next_report": null
+   "next_report": null,
+   "hq": {
+    "city": "Seattle",
+    "st": "WA",
+    "country": "United States"
+   }
   },
   {
    "ticker": "CFFN",
@@ -36862,7 +37952,12 @@
    "net_musd": 0.0,
    "cluster": false,
    "errors": 0,
-   "next_report": "2027-01-27"
+   "next_report": "2027-01-27",
+   "hq": {
+    "city": "Topeka",
+    "st": "KS",
+    "country": "United States"
+   }
   },
   {
    "ticker": "AWI",
@@ -36896,7 +37991,12 @@
    "net_musd": 0.0,
    "cluster": false,
    "errors": 0,
-   "next_report": null
+   "next_report": null,
+   "hq": {
+    "city": "Lancaster",
+    "st": "PA",
+    "country": "United States"
+   }
   },
   {
    "ticker": "MRCY",
@@ -36930,7 +38030,12 @@
    "net_musd": 0.0,
    "cluster": false,
    "errors": 0,
-   "next_report": null
+   "next_report": null,
+   "hq": {
+    "city": "Andover",
+    "st": "MA",
+    "country": "United States"
+   }
   },
   {
    "ticker": "LGIH",
@@ -36964,7 +38069,12 @@
    "net_musd": 0.0,
    "cluster": false,
    "errors": 0,
-   "next_report": null
+   "next_report": null,
+   "hq": {
+    "city": "The Woodlands",
+    "st": "TX",
+    "country": "United States"
+   }
   },
   {
    "ticker": "ENR",
@@ -36998,7 +38108,12 @@
    "net_musd": -3.294,
    "cluster": false,
    "errors": 0,
-   "next_report": null
+   "next_report": null,
+   "hq": {
+    "city": "Saint Louis",
+    "st": "MO",
+    "country": "United States"
+   }
   },
   {
    "ticker": "UVV",
@@ -37032,7 +38147,12 @@
    "net_musd": 0.531,
    "cluster": false,
    "errors": 0,
-   "next_report": null
+   "next_report": null,
+   "hq": {
+    "city": "Richmond",
+    "st": "VA",
+    "country": "United States"
+   }
   },
   {
    "ticker": "TER",
@@ -37066,7 +38186,12 @@
    "net_musd": 0.0,
    "cluster": false,
    "errors": 0,
-   "next_report": null
+   "next_report": null,
+   "hq": {
+    "city": "North Reading",
+    "st": "MA",
+    "country": "United States"
+   }
   },
   {
    "ticker": "COHU",
@@ -37100,7 +38225,12 @@
    "net_musd": 0.0,
    "cluster": false,
    "errors": 0,
-   "next_report": null
+   "next_report": null,
+   "hq": {
+    "city": "Poway",
+    "st": "CA",
+    "country": "United States"
+   }
   },
   {
    "ticker": "FITB",
@@ -37134,7 +38264,12 @@
    "net_musd": -1.534,
    "cluster": false,
    "errors": 0,
-   "next_report": "2027-01-19"
+   "next_report": "2027-01-19",
+   "hq": {
+    "city": "Cincinnati",
+    "st": "OH",
+    "country": "United States"
+   }
   },
   {
    "ticker": "PB",
@@ -37168,7 +38303,12 @@
    "net_musd": -0.684,
    "cluster": false,
    "errors": 0,
-   "next_report": "2027-01-27"
+   "next_report": "2027-01-27",
+   "hq": {
+    "city": "Houston",
+    "st": "TX",
+    "country": "United States"
+   }
   },
   {
    "ticker": "ABBV",
@@ -37202,7 +38342,12 @@
    "net_musd": -11.926,
    "cluster": false,
    "errors": 0,
-   "next_report": null
+   "next_report": null,
+   "hq": {
+    "city": "North Chicago",
+    "st": "IL",
+    "country": "United States"
+   }
   },
   {
    "ticker": "MDT",
@@ -37236,7 +38381,12 @@
    "net_musd": -0.139,
    "cluster": false,
    "errors": 0,
-   "next_report": null
+   "next_report": null,
+   "hq": {
+    "city": "Galway",
+    "st": null,
+    "country": ""
+   }
   },
   {
    "ticker": "UNP",
@@ -37270,7 +38420,12 @@
    "net_musd": 0.0,
    "cluster": false,
    "errors": 0,
-   "next_report": "2027-01-26"
+   "next_report": "2027-01-26",
+   "hq": {
+    "city": "Omaha",
+    "st": "NE",
+    "country": "United States"
+   }
   },
   {
    "ticker": "PH",
@@ -37304,7 +38459,12 @@
    "net_musd": -0.153,
    "cluster": false,
    "errors": 0,
-   "next_report": null
+   "next_report": null,
+   "hq": {
+    "city": "Cleveland",
+    "st": "OH",
+    "country": "United States"
+   }
   },
   {
    "ticker": "FANG",
@@ -37338,7 +38498,12 @@
    "net_musd": -3744.919,
    "cluster": false,
    "errors": 0,
-   "next_report": null
+   "next_report": null,
+   "hq": {
+    "city": "Midland",
+    "st": "TX",
+    "country": "United States"
+   }
   },
   {
    "ticker": "ULTA",
@@ -37372,7 +38537,12 @@
    "net_musd": -1.414,
    "cluster": false,
    "errors": 0,
-   "next_report": null
+   "next_report": null,
+   "hq": {
+    "city": "Bolingbrook",
+    "st": "IL",
+    "country": "United States"
+   }
   },
   {
    "ticker": "VIAV",
@@ -37406,7 +38576,12 @@
    "net_musd": -1.71,
    "cluster": false,
    "errors": 0,
-   "next_report": "2027-01-27"
+   "next_report": "2027-01-27",
+   "hq": {
+    "city": "Chandler",
+    "st": "AZ",
+    "country": "United States"
+   }
   },
   {
    "ticker": "FAF",
@@ -37440,7 +38615,12 @@
    "net_musd": -0.162,
    "cluster": false,
    "errors": 0,
-   "next_report": null
+   "next_report": null,
+   "hq": {
+    "city": "Santa Ana",
+    "st": "CA",
+    "country": "United States"
+   }
   },
   {
    "ticker": "OZK",
@@ -37474,7 +38654,12 @@
    "net_musd": 0.0,
    "cluster": false,
    "errors": 0,
-   "next_report": "2027-01-19"
+   "next_report": "2027-01-19",
+   "hq": {
+    "city": "Little Rock",
+    "st": "AR",
+    "country": "United States"
+   }
   },
   {
    "ticker": "CLH",
@@ -37508,7 +38693,12 @@
    "net_musd": -1.143,
    "cluster": false,
    "errors": 0,
-   "next_report": null
+   "next_report": null,
+   "hq": {
+    "city": "Norwell",
+    "st": "MA",
+    "country": "United States"
+   }
   },
   {
    "ticker": "CNS",
@@ -37542,7 +38732,12 @@
    "net_musd": -0.133,
    "cluster": false,
    "errors": 0,
-   "next_report": "2027-01-28"
+   "next_report": "2027-01-28",
+   "hq": {
+    "city": "New York",
+    "st": "NY",
+    "country": "United States"
+   }
   },
   {
    "ticker": "DAVE",
@@ -37576,7 +38771,12 @@
    "net_musd": 0.0,
    "cluster": false,
    "errors": 0,
-   "next_report": null
+   "next_report": null,
+   "hq": {
+    "city": "Los Angeles",
+    "st": "CA",
+    "country": "United States"
+   }
   },
   {
    "ticker": "SFBS",
@@ -37610,7 +38810,12 @@
    "net_musd": 0.0,
    "cluster": false,
    "errors": 0,
-   "next_report": "2027-01-19"
+   "next_report": "2027-01-19",
+   "hq": {
+    "city": "Birmingham",
+    "st": "AL",
+    "country": "United States"
+   }
   },
   {
    "ticker": "ICUI",
@@ -37644,7 +38849,12 @@
    "net_musd": -0.471,
    "cluster": false,
    "errors": 0,
-   "next_report": null
+   "next_report": null,
+   "hq": {
+    "city": "San Clemente",
+    "st": "CA",
+    "country": "United States"
+   }
   },
   {
    "ticker": "INVA",
@@ -37678,7 +38888,12 @@
    "net_musd": 0.0,
    "cluster": false,
    "errors": 0,
-   "next_report": null
+   "next_report": null,
+   "hq": {
+    "city": "Burlingame",
+    "st": "CA",
+    "country": "United States"
+   }
   },
   {
    "ticker": "CWST",
@@ -37712,7 +38927,12 @@
    "net_musd": -0.719,
    "cluster": false,
    "errors": 0,
-   "next_report": "2027-02-18"
+   "next_report": "2027-02-18",
+   "hq": {
+    "city": "Rutland",
+    "st": "VT",
+    "country": "United States"
+   }
   },
   {
    "ticker": "ADNT",
@@ -37746,7 +38966,12 @@
    "net_musd": 0.0,
    "cluster": false,
    "errors": 0,
-   "next_report": "2027-02-03"
+   "next_report": "2027-02-03",
+   "hq": {
+    "city": "Dublin",
+    "st": null,
+    "country": ""
+   }
   },
   {
    "ticker": "AEO",
@@ -37780,7 +39005,12 @@
    "net_musd": -0.13,
    "cluster": false,
    "errors": 0,
-   "next_report": null
+   "next_report": null,
+   "hq": {
+    "city": "Pittsburgh",
+    "st": "PA",
+    "country": "United States"
+   }
   },
   {
    "ticker": "MNRO",
@@ -37814,7 +39044,12 @@
    "net_musd": 0.0,
    "cluster": false,
    "errors": 0,
-   "next_report": "2027-01-27"
+   "next_report": "2027-01-27",
+   "hq": {
+    "city": "Fairport",
+    "st": "NY",
+    "country": "United States"
+   }
   },
   {
    "ticker": "PRDO",
@@ -37848,7 +39083,12 @@
    "net_musd": 0.0,
    "cluster": false,
    "errors": 0,
-   "next_report": null
+   "next_report": null,
+   "hq": {
+    "city": "Schaumburg",
+    "st": "IL",
+    "country": "United States"
+   }
   },
   {
    "ticker": "SHOO",
@@ -37882,7 +39122,12 @@
    "net_musd": 0.0,
    "cluster": false,
    "errors": 0,
-   "next_report": null
+   "next_report": null,
+   "hq": {
+    "city": "Long Island City",
+    "st": "NY",
+    "country": "United States"
+   }
   },
   {
    "ticker": "AMAT",
@@ -37916,7 +39161,12 @@
    "net_musd": -0.86,
    "cluster": false,
    "errors": 0,
-   "next_report": null
+   "next_report": null,
+   "hq": {
+    "city": "Santa Clara",
+    "st": "CA",
+    "country": "United States"
+   }
   },
   {
    "ticker": "LRCX",
@@ -37950,7 +39200,12 @@
    "net_musd": -3.008,
    "cluster": false,
    "errors": 0,
-   "next_report": "2027-01-27"
+   "next_report": "2027-01-27",
+   "hq": {
+    "city": "Fremont",
+    "st": "CA",
+    "country": "United States"
+   }
   },
   {
    "ticker": "AEHR",
@@ -37984,7 +39239,12 @@
    "net_musd": 0.0,
    "cluster": false,
    "errors": 0,
-   "next_report": null
+   "next_report": null,
+   "hq": {
+    "city": "Fremont",
+    "st": "CA",
+    "country": "United States"
+   }
   },
   {
    "ticker": "MSFT",
@@ -38018,7 +39278,12 @@
    "net_musd": -31.381,
    "cluster": false,
    "errors": 0,
-   "next_report": "2027-01-27"
+   "next_report": "2027-01-27",
+   "hq": {
+    "city": "Redmond",
+    "st": "WA",
+    "country": "United States"
+   }
   },
   {
    "ticker": "KO",
@@ -38052,7 +39317,12 @@
    "net_musd": -16.481,
    "cluster": false,
    "errors": 0,
-   "next_report": null
+   "next_report": null,
+   "hq": {
+    "city": "Atlanta",
+    "st": "GA",
+    "country": "United States"
+   }
   },
   {
    "ticker": "CDNS",
@@ -38086,7 +39356,12 @@
    "net_musd": -0.252,
    "cluster": false,
    "errors": 0,
-   "next_report": null
+   "next_report": null,
+   "hq": {
+    "city": "San Jose",
+    "st": "CA",
+    "country": "United States"
+   }
   },
   {
    "ticker": "ADSK",
@@ -38120,7 +39395,12 @@
    "net_musd": 0.0,
    "cluster": false,
    "errors": 0,
-   "next_report": null
+   "next_report": null,
+   "hq": {
+    "city": "San Francisco",
+    "st": "CA",
+    "country": "United States"
+   }
   },
   {
    "ticker": "PGR",
@@ -38154,7 +39434,12 @@
    "net_musd": 0.0,
    "cluster": false,
    "errors": 0,
-   "next_report": "2027-01-27"
+   "next_report": "2027-01-27",
+   "hq": {
+    "city": "Mayfield Village",
+    "st": "OH",
+    "country": "United States"
+   }
   },
   {
    "ticker": "PNC",
@@ -38188,7 +39473,12 @@
    "net_musd": 0.0,
    "cluster": false,
    "errors": 0,
-   "next_report": "2027-01-15"
+   "next_report": "2027-01-15",
+   "hq": {
+    "city": "Pittsburgh",
+    "st": "PA",
+    "country": "United States"
+   }
   },
   {
    "ticker": "ONB",
@@ -38222,7 +39512,12 @@
    "net_musd": -0.493,
    "cluster": false,
    "errors": 0,
-   "next_report": "2027-01-20"
+   "next_report": "2027-01-20",
+   "hq": {
+    "city": "Evansville",
+    "st": "IN",
+    "country": "United States"
+   }
   },
   {
    "ticker": "VRTX",
@@ -38256,7 +39551,12 @@
    "net_musd": 0.0,
    "cluster": false,
    "errors": 0,
-   "next_report": null
+   "next_report": null,
+   "hq": {
+    "city": "Boston",
+    "st": "MA",
+    "country": "United States"
+   }
   },
   {
    "ticker": "HCA",
@@ -38290,7 +39590,12 @@
    "net_musd": -18.251,
    "cluster": false,
    "errors": 0,
-   "next_report": "2027-01-26"
+   "next_report": "2027-01-26",
+   "hq": {
+    "city": "Nashville",
+    "st": "TN",
+    "country": "United States"
+   }
   },
   {
    "ticker": "RTX",
@@ -38324,7 +39629,12 @@
    "net_musd": -1.83,
    "cluster": false,
    "errors": 0,
-   "next_report": "2027-01-26"
+   "next_report": "2027-01-26",
+   "hq": {
+    "city": "Arlington",
+    "st": "VA",
+    "country": "United States"
+   }
   },
   {
    "ticker": "CMI",
@@ -38358,7 +39668,12 @@
    "net_musd": 0.0,
    "cluster": false,
    "errors": 0,
-   "next_report": null
+   "next_report": null,
+   "hq": {
+    "city": "Columbus",
+    "st": "IN",
+    "country": "United States"
+   }
   },
   {
    "ticker": "GWW",
@@ -38392,7 +39707,12 @@
    "net_musd": -0.448,
    "cluster": false,
    "errors": 0,
-   "next_report": null
+   "next_report": null,
+   "hq": {
+    "city": "Lake Forest",
+    "st": "IL",
+    "country": "United States"
+   }
   },
   {
    "ticker": "EOG",
@@ -38426,7 +39746,12 @@
    "net_musd": -1.086,
    "cluster": false,
    "errors": 0,
-   "next_report": null
+   "next_report": null,
+   "hq": {
+    "city": "Houston",
+    "st": "TX",
+    "country": "United States"
+   }
   },
   {
    "ticker": "SLB",
@@ -38460,7 +39785,12 @@
    "net_musd": -1.663,
    "cluster": false,
    "errors": 0,
-   "next_report": "2027-01-22"
+   "next_report": "2027-01-22",
+   "hq": {
+    "city": "Houston",
+    "st": "TX",
+    "country": "United States"
+   }
   },
   {
    "ticker": "TRGP",
@@ -38494,7 +39824,12 @@
    "net_musd": 0.0,
    "cluster": false,
    "errors": 0,
-   "next_report": null
+   "next_report": null,
+   "hq": {
+    "city": "Houston",
+    "st": "TX",
+    "country": "United States"
+   }
   },
   {
    "ticker": "GM",
@@ -38528,7 +39863,12 @@
    "net_musd": -7.867,
    "cluster": false,
    "errors": 0,
-   "next_report": "2027-01-26"
+   "next_report": "2027-01-26",
+   "hq": {
+    "city": "Detroit",
+    "st": "MI",
+    "country": "United States"
+   }
   },
   {
    "ticker": "EBAY",
@@ -38562,7 +39902,12 @@
    "net_musd": -34.673,
    "cluster": false,
    "errors": 0,
-   "next_report": null
+   "next_report": null,
+   "hq": {
+    "city": "San Jose",
+    "st": "CA",
+    "country": "United States"
+   }
   },
   {
    "ticker": "MKC",
@@ -38596,7 +39941,12 @@
    "net_musd": 0.045,
    "cluster": false,
    "errors": 0,
-   "next_report": "2027-01-28"
+   "next_report": "2027-01-28",
+   "hq": {
+    "city": "Hunt Valley",
+    "st": "MD",
+    "country": "United States"
+   }
   },
   {
    "ticker": "EL",
@@ -38630,7 +39980,12 @@
    "net_musd": -62.966,
    "cluster": false,
    "errors": 0,
-   "next_report": null
+   "next_report": null,
+   "hq": {
+    "city": "New York",
+    "st": "NY",
+    "country": "United States"
+   }
   },
   {
    "ticker": "FHI",
@@ -38664,7 +40019,12 @@
    "net_musd": -2.093,
    "cluster": false,
    "errors": 0,
-   "next_report": null
+   "next_report": null,
+   "hq": {
+    "city": "Pittsburgh",
+    "st": "PA",
+    "country": "United States"
+   }
   },
   {
    "ticker": "JEF",
@@ -38698,7 +40058,12 @@
    "net_musd": 0.0,
    "cluster": false,
    "errors": 0,
-   "next_report": "2027-01-06"
+   "next_report": "2027-01-06",
+   "hq": {
+    "city": "New York",
+    "st": "NY",
+    "country": "United States"
+   }
   },
   {
    "ticker": "PRI",
@@ -38732,7 +40097,12 @@
    "net_musd": -1.358,
    "cluster": false,
    "errors": 0,
-   "next_report": null
+   "next_report": null,
+   "hq": {
+    "city": "Duluth",
+    "st": "GA",
+    "country": "United States"
+   }
   },
   {
    "ticker": "ATI",
@@ -38766,7 +40136,12 @@
    "net_musd": 0.0,
    "cluster": false,
    "errors": 0,
-   "next_report": null
+   "next_report": null,
+   "hq": {
+    "city": "Dallas",
+    "st": "TX",
+    "country": "United States"
+   }
   },
   {
    "ticker": "RBC",
@@ -38800,7 +40175,12 @@
    "net_musd": 0.0,
    "cluster": false,
    "errors": 0,
-   "next_report": null
+   "next_report": null,
+   "hq": {
+    "city": "Oxford",
+    "st": "CT",
+    "country": "United States"
+   }
   },
   {
    "ticker": "WSO",
@@ -38834,7 +40214,12 @@
    "net_musd": 0.0,
    "cluster": false,
    "errors": 0,
-   "next_report": null
+   "next_report": null,
+   "hq": {
+    "city": "Coconut Grove",
+    "st": "FL",
+    "country": "United States"
+   }
   },
   {
    "ticker": "CNX",
@@ -38868,7 +40253,12 @@
    "net_musd": 0.0,
    "cluster": false,
    "errors": 0,
-   "next_report": null
+   "next_report": null,
+   "hq": {
+    "city": "Canonsburg",
+    "st": "PA",
+    "country": "United States"
+   }
   },
   {
    "ticker": "H",
@@ -38902,7 +40292,12 @@
    "net_musd": -17.39,
    "cluster": false,
    "errors": 0,
-   "next_report": null
+   "next_report": null,
+   "hq": {
+    "city": "Chicago",
+    "st": "IL",
+    "country": "United States"
+   }
   },
   {
    "ticker": "VVV",
@@ -38936,7 +40331,12 @@
    "net_musd": -0.38,
    "cluster": false,
    "errors": 0,
-   "next_report": null
+   "next_report": null,
+   "hq": {
+    "city": "Lexington",
+    "st": "KY",
+    "country": "United States"
+   }
   },
   {
    "ticker": "SPNT",
@@ -38970,7 +40370,12 @@
    "net_musd": 0.0,
    "cluster": false,
    "errors": 0,
-   "next_report": null
+   "next_report": null,
+   "hq": {
+    "city": "Pembroke",
+    "st": null,
+    "country": ""
+   }
   },
   {
    "ticker": "TRST",
@@ -39004,7 +40409,12 @@
    "net_musd": 0.007,
    "cluster": false,
    "errors": 0,
-   "next_report": "2027-01-20"
+   "next_report": "2027-01-20",
+   "hq": {
+    "city": "Albany",
+    "st": "NY",
+    "country": "United States"
+   }
   },
   {
    "ticker": "NEO",
@@ -39038,7 +40448,12 @@
    "net_musd": 0.0,
    "cluster": false,
    "errors": 0,
-   "next_report": null
+   "next_report": null,
+   "hq": {
+    "city": "Fort Myers",
+    "st": "FL",
+    "country": "United States"
+   }
   },
   {
    "ticker": "OMCL",
@@ -39072,7 +40487,12 @@
    "net_musd": 0.0,
    "cluster": false,
    "errors": 0,
-   "next_report": null
+   "next_report": null,
+   "hq": {
+    "city": "Fort Worth",
+    "st": "TX",
+    "country": "United States"
+   }
   },
   {
    "ticker": "EPAC",
@@ -39106,7 +40526,12 @@
    "net_musd": -0.198,
    "cluster": false,
    "errors": 0,
-   "next_report": "2026-12-16"
+   "next_report": "2026-12-16",
+   "hq": {
+    "city": "Milwaukee",
+    "st": "WI",
+    "country": "United States"
+   }
   },
   {
    "ticker": "BFAM",
@@ -39140,7 +40565,12 @@
    "net_musd": -0.287,
    "cluster": false,
    "errors": 0,
-   "next_report": null
+   "next_report": null,
+   "hq": {
+    "city": "Newton",
+    "st": "MA",
+    "country": "United States"
+   }
   },
   {
    "ticker": "CBRL",
@@ -39174,7 +40604,12 @@
    "net_musd": -0.182,
    "cluster": false,
    "errors": 0,
-   "next_report": null
+   "next_report": null,
+   "hq": {
+    "city": "Lebanon",
+    "st": "TN",
+    "country": "United States"
+   }
   },
   {
    "ticker": "EYE",
@@ -39208,7 +40643,12 @@
    "net_musd": 0.0,
    "cluster": false,
    "errors": 0,
-   "next_report": null
+   "next_report": null,
+   "hq": {
+    "city": "Alpharetta",
+    "st": "GA",
+    "country": "United States"
+   }
   },
   {
    "ticker": "UCTT",
@@ -39242,7 +40682,12 @@
    "net_musd": 0.0,
    "cluster": false,
    "errors": 0,
-   "next_report": null
+   "next_report": null,
+   "hq": {
+    "city": "Hayward",
+    "st": "CA",
+    "country": "United States"
+   }
   },
   {
    "ticker": "MET",
@@ -39276,7 +40721,12 @@
    "net_musd": -19.951,
    "cluster": false,
    "errors": 0,
-   "next_report": null
+   "next_report": null,
+   "hq": {
+    "city": "New York",
+    "st": "NY",
+    "country": "United States"
+   }
   },
   {
    "ticker": "RF",
@@ -39310,7 +40760,12 @@
    "net_musd": -0.0,
    "cluster": false,
    "errors": 0,
-   "next_report": "2027-01-15"
+   "next_report": "2027-01-15",
+   "hq": {
+    "city": "Birmingham",
+    "st": "AL",
+    "country": "United States"
+   }
   },
   {
    "ticker": "WTFC",
@@ -39344,7 +40799,12 @@
    "net_musd": -1.061,
    "cluster": false,
    "errors": 0,
-   "next_report": "2027-01-19"
+   "next_report": "2027-01-19",
+   "hq": {
+    "city": "Rosemont",
+    "st": "IL",
+    "country": "United States"
+   }
   },
   {
    "ticker": "REGN",
@@ -39378,7 +40838,12 @@
    "net_musd": -46.429,
    "cluster": false,
    "errors": 0,
-   "next_report": null
+   "next_report": null,
+   "hq": {
+    "city": "Tarrytown",
+    "st": "NY",
+    "country": "United States"
+   }
   },
   {
    "ticker": "GD",
@@ -39412,7 +40877,12 @@
    "net_musd": -23.808,
    "cluster": false,
    "errors": 0,
-   "next_report": "2027-01-27"
+   "next_report": "2027-01-27",
+   "hq": {
+    "city": "Reston",
+    "st": "VA",
+    "country": "United States"
+   }
   },
   {
    "ticker": "EQT",
@@ -39446,7 +40916,12 @@
    "net_musd": 0.0,
    "cluster": false,
    "errors": 0,
-   "next_report": null
+   "next_report": null,
+   "hq": {
+    "city": "Canonsburg",
+    "st": "PA",
+    "country": "United States"
+   }
   },
   {
    "ticker": "SBUX",
@@ -39480,7 +40955,12 @@
    "net_musd": 0.0,
    "cluster": false,
    "errors": 0,
-   "next_report": "2027-01-27"
+   "next_report": "2027-01-27",
+   "hq": {
+    "city": "Seattle",
+    "st": "WA",
+    "country": "United States"
+   }
   },
   {
    "ticker": "ROST",
@@ -39514,7 +40994,12 @@
    "net_musd": -14.198,
    "cluster": false,
    "errors": 0,
-   "next_report": null
+   "next_report": null,
+   "hq": {
+    "city": "Dublin",
+    "st": "CA",
+    "country": "United States"
+   }
   },
   {
    "ticker": "CAG",
@@ -39548,7 +41033,12 @@
    "net_musd": 0.0,
    "cluster": false,
    "errors": 0,
-   "next_report": "2026-12-18"
+   "next_report": "2026-12-18",
+   "hq": {
+    "city": "Chicago",
+    "st": "IL",
+    "country": "United States"
+   }
   },
   {
    "ticker": "LFUS",
@@ -39582,7 +41072,12 @@
    "net_musd": -0.604,
    "cluster": false,
    "errors": 0,
-   "next_report": "2027-01-27"
+   "next_report": "2027-01-27",
+   "hq": {
+    "city": "Rosemont",
+    "st": "IL",
+    "country": "United States"
+   }
   },
   {
    "ticker": "SMTC",
@@ -39616,7 +41111,12 @@
    "net_musd": -0.878,
    "cluster": false,
    "errors": 0,
-   "next_report": null
+   "next_report": null,
+   "hq": {
+    "city": "Camarillo",
+    "st": "CA",
+    "country": "United States"
+   }
   },
   {
    "ticker": "UNM",
@@ -39650,7 +41150,12 @@
    "net_musd": -0.988,
    "cluster": false,
    "errors": 0,
-   "next_report": null
+   "next_report": null,
+   "hq": {
+    "city": "Chattanooga",
+    "st": "TN",
+    "country": "United States"
+   }
   },
   {
    "ticker": "ARWR",
@@ -39684,7 +41189,12 @@
    "net_musd": 0.0,
    "cluster": false,
    "errors": 0,
-   "next_report": null
+   "next_report": null,
+   "hq": {
+    "city": "Pasadena",
+    "st": "CA",
+    "country": "United States"
+   }
   },
   {
    "ticker": "CW",
@@ -39718,7 +41228,12 @@
    "net_musd": 0.0,
    "cluster": false,
    "errors": 0,
-   "next_report": null
+   "next_report": null,
+   "hq": {
+    "city": "Davidson",
+    "st": "NC",
+    "country": "United States"
+   }
   },
   {
    "ticker": "ACI",
@@ -39752,7 +41267,12 @@
    "net_musd": 0.0,
    "cluster": false,
    "errors": 0,
-   "next_report": "2027-01-06"
+   "next_report": "2027-01-06",
+   "hq": {
+    "city": "Boise",
+    "st": "ID",
+    "country": "United States"
+   }
   },
   {
    "ticker": "NWBI",
@@ -39786,7 +41306,12 @@
    "net_musd": 0.0,
    "cluster": false,
    "errors": 0,
-   "next_report": "2027-01-25"
+   "next_report": "2027-01-25",
+   "hq": {
+    "city": "Warren",
+    "st": "PA",
+    "country": "United States"
+   }
   },
   {
    "ticker": "OGN",
@@ -39820,7 +41345,12 @@
    "net_musd": 0.0,
    "cluster": false,
    "errors": 0,
-   "next_report": null
+   "next_report": null,
+   "hq": {
+    "city": "Jersey City",
+    "st": "NJ",
+    "country": "United States"
+   }
   },
   {
    "ticker": "ATMU",
@@ -39854,7 +41384,12 @@
    "net_musd": 0.0,
    "cluster": false,
    "errors": 0,
-   "next_report": null
+   "next_report": null,
+   "hq": {
+    "city": "Nashville",
+    "st": "TN",
+    "country": "United States"
+   }
   },
   {
    "ticker": "MATX",
@@ -39888,7 +41423,12 @@
    "net_musd": -0.321,
    "cluster": false,
    "errors": 0,
-   "next_report": null
+   "next_report": null,
+   "hq": {
+    "city": "Honolulu",
+    "st": "HI",
+    "country": "United States"
+   }
   },
   {
    "ticker": "CLB",
@@ -39922,7 +41462,12 @@
    "net_musd": 0.0,
    "cluster": false,
    "errors": 0,
-   "next_report": null
+   "next_report": null,
+   "hq": {
+    "city": "Houston",
+    "st": "TX",
+    "country": "United States"
+   }
   },
   {
    "ticker": "ONTO",
@@ -39956,7 +41501,12 @@
    "net_musd": 0.0,
    "cluster": false,
    "errors": 0,
-   "next_report": "2027-02-18"
+   "next_report": "2027-02-18",
+   "hq": {
+    "city": "Wilmington",
+    "st": "MA",
+    "country": "United States"
+   }
   },
   {
    "ticker": "WMT",
@@ -39990,7 +41540,12 @@
    "net_musd": -3.407,
    "cluster": false,
    "errors": 0,
-   "next_report": null
+   "next_report": null,
+   "hq": {
+    "city": "Bentonville",
+    "st": "AR",
+    "country": "United States"
+   }
   },
   {
    "ticker": "CRWD",
@@ -40024,7 +41579,12 @@
    "net_musd": -193.413,
    "cluster": false,
    "errors": 0,
-   "next_report": null
+   "next_report": null,
+   "hq": {
+    "city": "Austin",
+    "st": "TX",
+    "country": "United States"
+   }
   },
   {
    "ticker": "DDOG",
@@ -40058,7 +41618,12 @@
    "net_musd": -20.302,
    "cluster": false,
    "errors": 0,
-   "next_report": null
+   "next_report": null,
+   "hq": {
+    "city": "New York",
+    "st": "NY",
+    "country": "United States"
+   }
   },
   {
    "ticker": "GS",
@@ -40092,7 +41657,12 @@
    "net_musd": -11.624,
    "cluster": false,
    "errors": 0,
-   "next_report": "2027-01-21"
+   "next_report": "2027-01-21",
+   "hq": {
+    "city": "New York",
+    "st": "NY",
+    "country": "United States"
+   }
   },
   {
    "ticker": "SCHW",
@@ -40126,7 +41696,12 @@
    "net_musd": -32.315,
    "cluster": false,
    "errors": 0,
-   "next_report": "2027-01-20"
+   "next_report": "2027-01-20",
+   "hq": {
+    "city": "Westlake",
+    "st": "TX",
+    "country": "United States"
+   }
   },
   {
    "ticker": "AXP",
@@ -40160,7 +41735,12 @@
    "net_musd": -137.069,
    "cluster": false,
    "errors": 0,
-   "next_report": null
+   "next_report": null,
+   "hq": {
+    "city": "New York",
+    "st": "NY",
+    "country": "United States"
+   }
   },
   {
    "ticker": "KEY",
@@ -40194,7 +41774,12 @@
    "net_musd": -0.83,
    "cluster": false,
    "errors": 0,
-   "next_report": "2027-01-19"
+   "next_report": "2027-01-19",
+   "hq": {
+    "city": "Cleveland",
+    "st": "OH",
+    "country": "United States"
+   }
   },
   {
    "ticker": "EWBC",
@@ -40228,7 +41813,12 @@
    "net_musd": -9.3,
    "cluster": false,
    "errors": 0,
-   "next_report": "2027-01-28"
+   "next_report": "2027-01-28",
+   "hq": {
+    "city": "Pasadena",
+    "st": "CA",
+    "country": "United States"
+   }
   },
   {
    "ticker": "FHN",
@@ -40262,7 +41852,12 @@
    "net_musd": -2.38,
    "cluster": false,
    "errors": 0,
-   "next_report": "2027-01-21"
+   "next_report": "2027-01-21",
+   "hq": {
+    "city": "Memphis",
+    "st": "TN",
+    "country": "United States"
+   }
   },
   {
    "ticker": "BOKF",
@@ -40296,7 +41891,12 @@
    "net_musd": -0.233,
    "cluster": false,
    "errors": 0,
-   "next_report": "2027-01-15"
+   "next_report": "2027-01-15",
+   "hq": {
+    "city": "Tulsa",
+    "st": "OK",
+    "country": "United States"
+   }
   },
   {
    "ticker": "BMY",
@@ -40330,7 +41930,12 @@
    "net_musd": -0.644,
    "cluster": false,
    "errors": 0,
-   "next_report": null
+   "next_report": null,
+   "hq": {
+    "city": "Princeton",
+    "st": "NJ",
+    "country": "United States"
+   }
   },
   {
    "ticker": "UPS",
@@ -40364,7 +41969,12 @@
    "net_musd": -0.877,
    "cluster": false,
    "errors": 0,
-   "next_report": "2027-01-26"
+   "next_report": "2027-01-26",
+   "hq": {
+    "city": "Atlanta",
+    "st": "GA",
+    "country": "United States"
+   }
   },
   {
    "ticker": "ITW",
@@ -40398,7 +42008,12 @@
    "net_musd": -17.572,
    "cluster": false,
    "errors": 0,
-   "next_report": null
+   "next_report": null,
+   "hq": {
+    "city": "Glenview",
+    "st": "IL",
+    "country": "United States"
+   }
   },
   {
    "ticker": "MAR",
@@ -40432,7 +42047,12 @@
    "net_musd": -44.094,
    "cluster": false,
    "errors": 0,
-   "next_report": null
+   "next_report": null,
+   "hq": {
+    "city": "Bethesda",
+    "st": "MD",
+    "country": "United States"
+   }
   },
   {
    "ticker": "DRI",
@@ -40466,7 +42086,12 @@
    "net_musd": -0.448,
    "cluster": false,
    "errors": 0,
-   "next_report": "2026-12-18"
+   "next_report": "2026-12-18",
+   "hq": {
+    "city": "Orlando",
+    "st": "FL",
+    "country": "United States"
+   }
   },
   {
    "ticker": "STZ",
@@ -40500,7 +42125,12 @@
    "net_musd": -261.109,
    "cluster": false,
    "errors": 0,
-   "next_report": "2027-01-06"
+   "next_report": "2027-01-06",
+   "hq": {
+    "city": "Rochester",
+    "st": "NY",
+    "country": "United States"
+   }
   },
   {
    "ticker": "TWLO",
@@ -40534,7 +42164,12 @@
    "net_musd": -7.054,
    "cluster": false,
    "errors": 0,
-   "next_report": null
+   "next_report": null,
+   "hq": {
+    "city": "San Francisco",
+    "st": "CA",
+    "country": "United States"
+   }
   },
   {
    "ticker": "RYAN",
@@ -40568,7 +42203,12 @@
    "net_musd": -6.345,
    "cluster": false,
    "errors": 0,
-   "next_report": null
+   "next_report": null,
+   "hq": {
+    "city": "Chicago",
+    "st": "IL",
+    "country": "United States"
+   }
   },
   {
    "ticker": "ESAB",
@@ -40602,7 +42242,12 @@
    "net_musd": -0.294,
    "cluster": false,
    "errors": 0,
-   "next_report": null
+   "next_report": null,
+   "hq": {
+    "city": "North Bethesda",
+    "st": "MD",
+    "country": "United States"
+   }
   },
   {
    "ticker": "LPX",
@@ -40636,7 +42281,12 @@
    "net_musd": 0.0,
    "cluster": false,
    "errors": 0,
-   "next_report": null
+   "next_report": null,
+   "hq": {
+    "city": "Nashville",
+    "st": "TN",
+    "country": "United States"
+   }
   },
   {
    "ticker": "SARO",
@@ -40670,7 +42320,12 @@
    "net_musd": -0.017,
    "cluster": false,
    "errors": 0,
-   "next_report": null
+   "next_report": null,
+   "hq": {
+    "city": "Scottsdale",
+    "st": "AZ",
+    "country": "United States"
+   }
   },
   {
    "ticker": "VAL",
@@ -40704,7 +42359,12 @@
    "net_musd": -28.752,
    "cluster": false,
    "errors": 1,
-   "next_report": null
+   "next_report": null,
+   "hq": {
+    "city": "Hamilton",
+    "st": null,
+    "country": ""
+   }
   },
   {
    "ticker": "ALV",
@@ -40738,7 +42398,12 @@
    "net_musd": 0.0,
    "cluster": false,
    "errors": 0,
-   "next_report": null
+   "next_report": null,
+   "hq": {
+    "city": "Ogden",
+    "st": "UT",
+    "country": "United States"
+   }
   },
   {
    "ticker": "CHDN",
@@ -40772,7 +42437,12 @@
    "net_musd": 0.0,
    "cluster": false,
    "errors": 0,
-   "next_report": null
+   "next_report": null,
+   "hq": {
+    "city": "Louisville",
+    "st": "KY",
+    "country": "United States"
+   }
   },
   {
    "ticker": "GNTX",
@@ -40806,7 +42476,12 @@
    "net_musd": 0.0,
    "cluster": false,
    "errors": 0,
-   "next_report": null
+   "next_report": null,
+   "hq": {
+    "city": "Zeeland",
+    "st": "MI",
+    "country": "United States"
+   }
   },
   {
    "ticker": "MAT",
@@ -40840,7 +42515,12 @@
    "net_musd": 0.0,
    "cluster": false,
    "errors": 0,
-   "next_report": null
+   "next_report": null,
+   "hq": {
+    "city": "El Segundo",
+    "st": "CA",
+    "country": "United States"
+   }
   },
   {
    "ticker": "SGI",
@@ -40874,7 +42554,12 @@
    "net_musd": 0.0,
    "cluster": false,
    "errors": 0,
-   "next_report": "2027-02-16"
+   "next_report": "2027-02-16",
+   "hq": {
+    "city": "Lexington",
+    "st": "KY",
+    "country": "United States"
+   }
   },
   {
    "ticker": "USFD",
@@ -40908,7 +42593,12 @@
    "net_musd": 0.0,
    "cluster": false,
    "errors": 0,
-   "next_report": null
+   "next_report": null,
+   "hq": {
+    "city": "Rosemont",
+    "st": "IL",
+    "country": "United States"
+   }
   },
   {
    "ticker": "PDFS",
@@ -40942,7 +42632,12 @@
    "net_musd": -0.408,
    "cluster": false,
    "errors": 0,
-   "next_report": null
+   "next_report": null,
+   "hq": {
+    "city": "Santa Clara",
+    "st": "CA",
+    "country": "United States"
+   }
   },
   {
    "ticker": "AAMI",
@@ -40976,7 +42671,12 @@
    "net_musd": 0.0,
    "cluster": false,
    "errors": 0,
-   "next_report": null
+   "next_report": null,
+   "hq": {
+    "city": "Boston",
+    "st": "MA",
+    "country": "United States"
+   }
   },
   {
    "ticker": "FCF",
@@ -41010,7 +42710,12 @@
    "net_musd": -0.092,
    "cluster": false,
    "errors": 0,
-   "next_report": "2027-01-26"
+   "next_report": "2027-01-26",
+   "hq": {
+    "city": "Indiana",
+    "st": "PA",
+    "country": "United States"
+   }
   },
   {
    "ticker": "WSFS",
@@ -41044,7 +42749,12 @@
    "net_musd": -0.258,
    "cluster": false,
    "errors": 0,
-   "next_report": "2027-01-25"
+   "next_report": "2027-01-25",
+   "hq": {
+    "city": "Wilmington",
+    "st": "DE",
+    "country": "United States"
+   }
   },
   {
    "ticker": "AMN",
@@ -41078,7 +42788,12 @@
    "net_musd": 0.0,
    "cluster": false,
    "errors": 0,
-   "next_report": null
+   "next_report": null,
+   "hq": {
+    "city": "Dallas",
+    "st": "TX",
+    "country": "United States"
+   }
   },
   {
    "ticker": "BRC",
@@ -41112,7 +42827,12 @@
    "net_musd": -0.615,
    "cluster": false,
    "errors": 0,
-   "next_report": "2026-12-08"
+   "next_report": "2026-12-08",
+   "hq": {
+    "city": "Milwaukee",
+    "st": "WI",
+    "country": "United States"
+   }
   },
   {
    "ticker": "ICHR",
@@ -41146,7 +42866,12 @@
    "net_musd": 0.0,
    "cluster": false,
    "errors": 0,
-   "next_report": null
+   "next_report": null,
+   "hq": {
+    "city": "Fremont",
+    "st": "CA",
+    "country": "United States"
+   }
   },
   {
    "ticker": "V",
@@ -41180,7 +42905,12 @@
    "net_musd": -29.583,
    "cluster": false,
    "errors": 0,
-   "next_report": "2027-01-26"
+   "next_report": "2027-01-26",
+   "hq": {
+    "city": "San Francisco",
+    "st": "CA",
+    "country": "United States"
+   }
   },
   {
    "ticker": "TYL",
@@ -41214,7 +42944,12 @@
    "net_musd": -31.928,
    "cluster": false,
    "errors": 0,
-   "next_report": null
+   "next_report": null,
+   "hq": {
+    "city": "Plano",
+    "st": "TX",
+    "country": "United States"
+   }
   },
   {
    "ticker": "MRK",
@@ -41248,7 +42983,12 @@
    "net_musd": -8.612,
    "cluster": false,
    "errors": 0,
-   "next_report": null
+   "next_report": null,
+   "hq": {
+    "city": "Rahway",
+    "st": "NJ",
+    "country": "United States"
+   }
   },
   {
    "ticker": "IDXX",
@@ -41282,7 +43022,12 @@
    "net_musd": -27.396,
    "cluster": false,
    "errors": 0,
-   "next_report": null
+   "next_report": null,
+   "hq": {
+    "city": "Westbrook",
+    "st": "ME",
+    "country": "United States"
+   }
   },
   {
    "ticker": "BSX",
@@ -41316,7 +43061,12 @@
    "net_musd": 0.0,
    "cluster": false,
    "errors": 0,
-   "next_report": null
+   "next_report": null,
+   "hq": {
+    "city": "Marlborough",
+    "st": "MA",
+    "country": "United States"
+   }
   },
   {
    "ticker": "ORLY",
@@ -41350,7 +43100,12 @@
    "net_musd": -21.145,
    "cluster": false,
    "errors": 0,
-   "next_report": null
+   "next_report": null,
+   "hq": {
+    "city": "Springfield",
+    "st": "MO",
+    "country": "United States"
+   }
   },
   {
    "ticker": "CL",
@@ -41384,7 +43139,12 @@
    "net_musd": -7.107,
    "cluster": false,
    "errors": 0,
-   "next_report": null
+   "next_report": null,
+   "hq": {
+    "city": "New York",
+    "st": "NY",
+    "country": "United States"
+   }
   },
   {
    "ticker": "KR",
@@ -41418,7 +43178,12 @@
    "net_musd": -4.425,
    "cluster": false,
    "errors": 0,
-   "next_report": null
+   "next_report": null,
+   "hq": {
+    "city": "Cincinnati",
+    "st": "OH",
+    "country": "United States"
+   }
   },
   {
    "ticker": "OLED",
@@ -41452,7 +43217,12 @@
    "net_musd": 0.0,
    "cluster": false,
    "errors": 0,
-   "next_report": null
+   "next_report": null,
+   "hq": {
+    "city": "Ewing",
+    "st": "NJ",
+    "country": "United States"
+   }
   },
   {
    "ticker": "HAE",
@@ -41486,7 +43256,12 @@
    "net_musd": -0.101,
    "cluster": false,
    "errors": 0,
-   "next_report": null
+   "next_report": null,
+   "hq": {
+    "city": "Boston",
+    "st": "MA",
+    "country": "United States"
+   }
   },
   {
    "ticker": "RGEN",
@@ -41520,7 +43295,12 @@
    "net_musd": 0.0,
    "cluster": false,
    "errors": 0,
-   "next_report": null
+   "next_report": null,
+   "hq": {
+    "city": "Waltham",
+    "st": "MA",
+    "country": "United States"
+   }
   },
   {
    "ticker": "XRAY",
@@ -41554,7 +43334,12 @@
    "net_musd": 0.0,
    "cluster": false,
    "errors": 0,
-   "next_report": null
+   "next_report": null,
+   "hq": {
+    "city": "Charlotte",
+    "st": "NC",
+    "country": "United States"
+   }
   },
   {
    "ticker": "AAL",
@@ -41588,7 +43373,12 @@
    "net_musd": 0.0,
    "cluster": false,
    "errors": 0,
-   "next_report": "2027-01-26"
+   "next_report": "2027-01-26",
+   "hq": {
+    "city": "Fort Worth",
+    "st": "TX",
+    "country": "United States"
+   }
   },
   {
    "ticker": "RBA",
@@ -41622,7 +43412,12 @@
    "net_musd": -4.144,
    "cluster": false,
    "errors": 0,
-   "next_report": null
+   "next_report": null,
+   "hq": {
+    "city": "Burnaby",
+    "st": null,
+    "country": ""
+   }
   },
   {
    "ticker": "CHRD",
@@ -41656,7 +43451,12 @@
    "net_musd": 0.0,
    "cluster": false,
    "errors": 0,
-   "next_report": null
+   "next_report": null,
+   "hq": {
+    "city": "Houston",
+    "st": "TX",
+    "country": "United States"
+   }
   },
   {
    "ticker": "GHC",
@@ -41690,7 +43490,12 @@
    "net_musd": 0.0,
    "cluster": false,
    "errors": 0,
-   "next_report": null
+   "next_report": null,
+   "hq": {
+    "city": "Arlington",
+    "st": "VA",
+    "country": "United States"
+   }
   },
   {
    "ticker": "LEA",
@@ -41724,7 +43529,12 @@
    "net_musd": -0.589,
    "cluster": false,
    "errors": 0,
-   "next_report": null
+   "next_report": null,
+   "hq": {
+    "city": "Southfield",
+    "st": "MI",
+    "country": "United States"
+   }
   },
   {
    "ticker": "FIBK",
@@ -41758,7 +43568,12 @@
    "net_musd": -1.906,
    "cluster": false,
    "errors": 0,
-   "next_report": "2027-01-27"
+   "next_report": "2027-01-27",
+   "hq": {
+    "city": "Billings",
+    "st": "MT",
+    "country": "United States"
+   }
   },
   {
    "ticker": "OFG",
@@ -41792,7 +43607,12 @@
    "net_musd": -0.382,
    "cluster": false,
    "errors": 0,
-   "next_report": "2027-01-28"
+   "next_report": "2027-01-28",
+   "hq": {
+    "city": "San Juan",
+    "st": null,
+    "country": "Pr"
+   }
   },
   {
    "ticker": "SUPN",
@@ -41826,7 +43646,12 @@
    "net_musd": 0.0,
    "cluster": false,
    "errors": 1,
-   "next_report": null
+   "next_report": null,
+   "hq": {
+    "city": "Rockville",
+    "st": "MD",
+    "country": "United States"
+   }
   },
   {
    "ticker": "KNTK",
@@ -41860,7 +43685,12 @@
    "net_musd": -291.157,
    "cluster": false,
    "errors": 0,
-   "next_report": null
+   "next_report": null,
+   "hq": {
+    "city": "Houston",
+    "st": "TX",
+    "country": "United States"
+   }
   },
   {
    "ticker": "AAPL",
@@ -41894,7 +43724,12 @@
    "net_musd": -70.576,
    "cluster": false,
    "errors": 0,
-   "next_report": "2027-01-28"
+   "next_report": "2027-01-28",
+   "hq": {
+    "city": "Cupertino",
+    "st": "CA",
+    "country": "United States"
+   }
   },
   {
    "ticker": "PG",
@@ -41928,7 +43763,12 @@
    "net_musd": -31.762,
    "cluster": false,
    "errors": 0,
-   "next_report": "2027-01-28"
+   "next_report": "2027-01-28",
+   "hq": {
+    "city": "Cincinnati",
+    "st": "OH",
+    "country": "United States"
+   }
   },
   {
    "ticker": "ROP",
@@ -41962,7 +43802,12 @@
    "net_musd": -34.193,
    "cluster": false,
    "errors": 0,
-   "next_report": "2027-01-26"
+   "next_report": "2027-01-26",
+   "hq": {
+    "city": "Sarasota",
+    "st": "FL",
+    "country": "United States"
+   }
   },
   {
    "ticker": "TRV",
@@ -41996,7 +43841,12 @@
    "net_musd": -75.599,
    "cluster": false,
    "errors": 0,
-   "next_report": "2027-01-20"
+   "next_report": "2027-01-20",
+   "hq": {
+    "city": "Saint Paul",
+    "st": "MN",
+    "country": "United States"
+   }
   },
   {
    "ticker": "SYK",
@@ -42030,7 +43880,12 @@
    "net_musd": -181.524,
    "cluster": false,
    "errors": 0,
-   "next_report": null
+   "next_report": null,
+   "hq": {
+    "city": "Portage",
+    "st": "MI",
+    "country": "United States"
+   }
   },
   {
    "ticker": "CVX",
@@ -42064,7 +43919,12 @@
    "net_musd": -31.47,
    "cluster": false,
    "errors": 0,
-   "next_report": null
+   "next_report": null,
+   "hq": {
+    "city": "Houston",
+    "st": "TX",
+    "country": "United States"
+   }
   },
   {
    "ticker": "HLT",
@@ -42098,7 +43958,12 @@
    "net_musd": -61.986,
    "cluster": false,
    "errors": 0,
-   "next_report": null
+   "next_report": null,
+   "hq": {
+    "city": "Mclean",
+    "st": "VA",
+    "country": "United States"
+   }
   },
   {
    "ticker": "CHD",
@@ -42132,7 +43997,12 @@
    "net_musd": -16.862,
    "cluster": false,
    "errors": 0,
-   "next_report": null
+   "next_report": null,
+   "hq": {
+    "city": "Ewing",
+    "st": "NJ",
+    "country": "United States"
+   }
   },
   {
    "ticker": "KEX",
@@ -42166,7 +44036,12 @@
    "net_musd": -2.588,
    "cluster": false,
    "errors": 0,
-   "next_report": null
+   "next_report": null,
+   "hq": {
+    "city": "Houston",
+    "st": "TX",
+    "country": "United States"
+   }
   },
   {
    "ticker": "VSAT",
@@ -42200,7 +44075,12 @@
    "net_musd": -11.794,
    "cluster": false,
    "errors": 0,
-   "next_report": null
+   "next_report": null,
+   "hq": {
+    "city": "Carlsbad",
+    "st": "CA",
+    "country": "United States"
+   }
   },
   {
    "ticker": "CASH",
@@ -42234,7 +44114,12 @@
    "net_musd": 0.0,
    "cluster": false,
    "errors": 0,
-   "next_report": "2027-01-28"
+   "next_report": "2027-01-28",
+   "hq": {
+    "city": "Sioux Falls",
+    "st": "SD",
+    "country": "United States"
+   }
   },
   {
    "ticker": "RDN",
@@ -42268,7 +44153,12 @@
    "net_musd": 0.0,
    "cluster": false,
    "errors": 0,
-   "next_report": null
+   "next_report": null,
+   "hq": {
+    "city": "Wayne",
+    "st": "PA",
+    "country": "United States"
+   }
   },
   {
    "ticker": "AMD",
@@ -42302,7 +44192,12 @@
    "net_musd": -5.084,
    "cluster": false,
    "errors": 0,
-   "next_report": null
+   "next_report": null,
+   "hq": {
+    "city": "Santa Clara",
+    "st": "CA",
+    "country": "United States"
+   }
   },
   {
    "ticker": "TXN",
@@ -42336,7 +44231,12 @@
    "net_musd": -9.09,
    "cluster": false,
    "errors": 0,
-   "next_report": "2027-01-26"
+   "next_report": "2027-01-26",
+   "hq": {
+    "city": "Dallas",
+    "st": "TX",
+    "country": "United States"
+   }
   },
   {
    "ticker": "ADBE",
@@ -42370,7 +44270,12 @@
    "net_musd": -31.345,
    "cluster": false,
    "errors": 0,
-   "next_report": "2026-12-09"
+   "next_report": "2026-12-09",
+   "hq": {
+    "city": "San Jose",
+    "st": "CA",
+    "country": "United States"
+   }
   },
   {
    "ticker": "PSX",
@@ -42404,7 +44309,12 @@
    "net_musd": -6.202,
    "cluster": false,
    "errors": 0,
-   "next_report": null
+   "next_report": null,
+   "hq": {
+    "city": "Houston",
+    "st": "TX",
+    "country": "United States"
+   }
   },
   {
    "ticker": "NKE",
@@ -42438,7 +44348,12 @@
    "net_musd": 0.0,
    "cluster": false,
    "errors": 0,
-   "next_report": "2026-12-17"
+   "next_report": "2026-12-17",
+   "hq": {
+    "city": "Beaverton",
+    "st": "OR",
+    "country": "United States"
+   }
   },
   {
    "ticker": "HSY",
@@ -42472,7 +44387,12 @@
    "net_musd": -103.576,
    "cluster": false,
    "errors": 0,
-   "next_report": null
+   "next_report": null,
+   "hq": {
+    "city": "Hershey",
+    "st": "PA",
+    "country": "United States"
+   }
   },
   {
    "ticker": "META",
@@ -42506,7 +44426,12 @@
    "net_musd": -14.14,
    "cluster": false,
    "errors": 0,
-   "next_report": "2027-01-27"
+   "next_report": "2027-01-27",
+   "hq": {
+    "city": "Menlo Park",
+    "st": "CA",
+    "country": "United States"
+   }
   },
   {
    "ticker": "HD",
@@ -42540,7 +44465,12 @@
    "net_musd": -12.11,
    "cluster": false,
    "errors": 0,
-   "next_report": null
+   "next_report": null,
+   "hq": {
+    "city": "Atlanta",
+    "st": "GA",
+    "country": "United States"
+   }
   },
   {
    "ticker": "MCO",
@@ -42574,7 +44504,12 @@
    "net_musd": -5.199,
    "cluster": false,
    "errors": 0,
-   "next_report": null
+   "next_report": null,
+   "hq": {
+    "city": "New York",
+    "st": "NY",
+    "country": "United States"
+   }
   },
   {
    "ticker": "CFR",
@@ -42608,7 +44543,12 @@
    "net_musd": -0.922,
    "cluster": false,
    "errors": 0,
-   "next_report": null
+   "next_report": null,
+   "hq": {
+    "city": "San Antonio",
+    "st": "TX",
+    "country": "United States"
+   }
   },
   {
    "ticker": "AZO",
@@ -42642,7 +44582,12 @@
    "net_musd": -22.906,
    "cluster": false,
    "errors": 0,
-   "next_report": "2026-12-08"
+   "next_report": "2026-12-08",
+   "hq": {
+    "city": "Memphis",
+    "st": "TN",
+    "country": "United States"
+   }
   },
   {
    "ticker": "CG",
@@ -42676,7 +44621,12 @@
    "net_musd": -18.13,
    "cluster": false,
    "errors": 0,
-   "next_report": null
+   "next_report": null,
+   "hq": {
+    "city": "Washington",
+    "st": "DC",
+    "country": "United States"
+   }
   },
   {
    "ticker": "SEIC",
@@ -42710,7 +44660,12 @@
    "net_musd": -4.631,
    "cluster": false,
    "errors": 0,
-   "next_report": "2027-01-27"
+   "next_report": "2027-01-27",
+   "hq": {
+    "city": "Oaks",
+    "st": "PA",
+    "country": "United States"
+   }
   },
   {
    "ticker": "JAZZ",
@@ -42744,7 +44699,12 @@
    "net_musd": -16.562,
    "cluster": false,
    "errors": 0,
-   "next_report": null
+   "next_report": null,
+   "hq": {
+    "city": "Dublin",
+    "st": null,
+    "country": ""
+   }
   },
   {
    "ticker": "MKTX",
@@ -42778,7 +44738,12 @@
    "net_musd": -1.055,
    "cluster": false,
    "errors": 0,
-   "next_report": null
+   "next_report": null,
+   "hq": {
+    "city": "New York",
+    "st": "NY",
+    "country": "United States"
+   }
   },
   {
    "ticker": "LFST",
@@ -42812,7 +44777,12 @@
    "net_musd": -1313.577,
    "cluster": false,
    "errors": 0,
-   "next_report": null
+   "next_report": null,
+   "hq": {
+    "city": "Scottsdale",
+    "st": "AZ",
+    "country": "United States"
+   }
   },
   {
    "ticker": "SNPS",
@@ -42846,7 +44816,12 @@
    "net_musd": -18.848,
    "cluster": false,
    "errors": 0,
-   "next_report": "2026-12-08"
+   "next_report": "2026-12-08",
+   "hq": {
+    "city": "Sunnyvale",
+    "st": "CA",
+    "country": "United States"
+   }
   },
   {
    "ticker": "BLK",
@@ -42880,7 +44855,12 @@
    "net_musd": -8.537,
    "cluster": false,
    "errors": 0,
-   "next_report": "2027-01-21"
+   "next_report": "2027-01-21",
+   "hq": {
+    "city": "New York",
+    "st": "NY",
+    "country": "United States"
+   }
   },
   {
    "ticker": "BNY",
@@ -42914,7 +44894,12 @@
    "net_musd": -7.391,
    "cluster": false,
    "errors": 0,
-   "next_report": "2027-01-12"
+   "next_report": "2027-01-12",
+   "hq": {
+    "city": "New York",
+    "st": "NY",
+    "country": "United States"
+   }
   },
   {
    "ticker": "AESI",
@@ -42948,7 +44933,12 @@
    "net_musd": -6.996,
    "cluster": false,
    "errors": 0,
-   "next_report": null
+   "next_report": null,
+   "hq": {
+    "city": "Austin",
+    "st": "TX",
+    "country": "United States"
+   }
   },
   {
    "ticker": "COST",
@@ -42982,7 +44972,12 @@
    "net_musd": -5.607,
    "cluster": false,
    "errors": 0,
-   "next_report": "2026-12-10"
+   "next_report": "2026-12-10",
+   "hq": {
+    "city": "Issaquah",
+    "st": "WA",
+    "country": "United States"
+   }
   },
   {
    "ticker": "YUM",
@@ -43016,7 +45011,12 @@
    "net_musd": -3.5,
    "cluster": false,
    "errors": 0,
-   "next_report": null
+   "next_report": null,
+   "hq": {
+    "city": "Louisville",
+    "st": "KY",
+    "country": "United States"
+   }
   }
  ],
  "errors": [
