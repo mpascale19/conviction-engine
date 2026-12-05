@@ -427,6 +427,89 @@ try { var ceT = localStorage.getItem('ce-theme'); if (ceT === 'dark' || ceT === 
   .pxtip .r{margin-top:5px;padding-top:5px;border-top:1px solid var(--line)}
   .pxtip .k{font-weight:650}
   .pxtip .w{color:var(--ink2)}
+  /* lo sciame della home: un palco scuro in tutti e due i temi, che continua la fascia blu */
+  .swh{--d-b3:#9cc7ff;--d-b2:#6fa9f2;--d-b1:#4f8ad6;--d-n:#7d8ea6;--d-r1:#e58b74;--d-r2:#f0705a;--d-r3:#ff5a44;
+       background:var(--navy);color:var(--navyink);border:1px solid var(--navyline);border-radius:14px;
+       padding:22px 24px 16px;position:relative;overflow:hidden;min-width:0}
+  .swtop{display:flex;flex-wrap:wrap;gap:16px 28px;align-items:flex-end;justify-content:space-between}
+  .swhead{flex:1 1 420px;min-width:0}
+  .swh h1{color:var(--navyink);font-size:31px;line-height:1.15;letter-spacing:-.015em;margin:0 0 10px;max-width:22ch;text-wrap:balance}
+  .swh h1 .hq{background:transparent;border-color:var(--navyline);color:var(--navyink2)}
+  .swh p{margin:0;color:var(--navyink2);font-size:14.5px;line-height:1.6;max-width:62ch}
+  .swfind{display:inline-flex;align-items:center;gap:10px;background:var(--navy2);border:1px solid var(--navyline);color:var(--navyink);
+          border-radius:10px;padding:11px 14px;font-weight:500;font-size:14px;min-width:min(100%,300px);text-align:left}
+  .swfind span{flex:1}
+  .swfind:hover{border-color:var(--navyink2)}
+  kbd{font:600 11px/1 "Public Sans",system-ui,sans-serif;border:1px solid currentColor;border-radius:5px;padding:3px 6px;opacity:.7}
+  .swchips{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;margin:18px -2px 4px;padding:2px}
+  .swchips::-webkit-scrollbar{display:none}
+  .swchips button{flex:none;background:transparent;color:var(--navyink2);border:1px solid var(--navyline);border-radius:99px;
+                  padding:6px 12px;font-size:12.5px;font-weight:600}
+  .swchips button[aria-pressed=true]{background:var(--navyink);color:var(--navy);border-color:var(--navyink)}
+  .swstage{position:relative;margin:0 -24px;min-width:0}
+  #swsvg{display:block;max-width:none;touch-action:manipulation}
+  .swz{opacity:.07}
+  .swz.z-n{fill:var(--navyink2)}.swz.z-b1,.swz.z-b2,.swz.z-b3{fill:var(--d-b2)}.swz.z-r1,.swz.z-r2,.swz.z-r3{fill:var(--d-r2)}
+  .swz.z-b2{opacity:.11}.swz.z-b3{opacity:.15}.swz.z-r2{opacity:.11}.swz.z-r3{opacity:.15}
+  .swzl{font:600 11.5px "Public Sans",system-ui,sans-serif;fill:var(--navyink2);letter-spacing:.02em}
+  .swtl{font:500 11px "Public Sans",system-ui,sans-serif;fill:var(--navyink2);font-variant-numeric:tabular-nums}
+  .swax,.swtk{stroke:var(--navyline)}
+  .swd{transition:transform .9s cubic-bezier(.2,.75,.2,1),opacity .35s;cursor:pointer}
+  .swd circle{stroke:var(--navy);stroke-width:1}
+  .swd.b-n circle{fill:var(--d-n)}.swd.b-b1 circle{fill:var(--d-b1)}.swd.b-b2 circle{fill:var(--d-b2)}.swd.b-b3 circle{fill:var(--d-b3)}
+  .swd.b-r1 circle{fill:var(--d-r1)}.swd.b-r2 circle{fill:var(--d-r2)}.swd.b-r3 circle{fill:var(--d-r3)}
+  .swd circle.swr{fill:none!important;stroke:var(--gold);stroke-width:1.6}
+  .swd.off{opacity:.1}
+  .swhot{fill:none;stroke:var(--navyink);stroke-width:1.5;pointer-events:none}
+  .swlb{font:700 10.5px "Public Sans",system-ui,sans-serif;fill:var(--navyink);paint-order:stroke;stroke:var(--navy);stroke-width:3px;pointer-events:none}
+  .swlbs{transition:opacity .6s}
+  .swlbs.later{opacity:0}
+  .swtip{position:absolute;z-index:3;width:250px;max-width:calc(100% - 16px);background:var(--card);color:var(--ink);border:1px solid var(--line);
+         border-radius:10px;padding:11px 13px;box-shadow:0 10px 30px rgba(5,15,30,.35);font-size:12.5px;line-height:1.45}
+  .swth b{font-size:15px;margin-right:6px}
+  .swth span{color:var(--ink2)}
+  .swts{display:flex;align-items:center;gap:8px;margin:6px 0 4px;font-weight:600}
+  .swtm{color:var(--ink2)}
+  .swtm.g{color:var(--ink3);margin-top:2px}
+  .swgo{display:inline-block;margin-top:8px;font-weight:600}
+  em.sc{font-style:normal;font-weight:700;font-size:13px;min-width:34px;text-align:center;border-radius:6px;padding:3px 6px;
+        background:var(--vmbg);color:var(--vm)}
+  em.sc.b-b1{background:var(--vb1bg);color:var(--vb1)}em.sc.b-b2{background:var(--vb2bg);color:var(--vb2)}em.sc.b-b3{background:var(--vb3bg);color:var(--vb3)}
+  em.sc.b-r1{background:var(--vr1bg);color:var(--vr1)}em.sc.b-r2{background:var(--vr2bg);color:var(--vr2)}em.sc.b-r3{background:var(--vr3bg);color:var(--vr3)}
+  .swfoot{display:flex;flex-wrap:wrap;gap:6px 22px;align-items:baseline;border-top:1px solid var(--navyline);margin-top:4px;padding-top:12px;
+          font-size:13px;color:var(--navyink2)}
+  .swfoot b{color:var(--navyink);font-size:15px}
+  .swfoot a.swwarn{margin-left:auto;color:var(--gold);text-decoration-color:var(--gold)}
+  .swfoot a.swwarn+a{margin-left:0}
+  .swfoot a{margin-left:auto;color:var(--navyink);text-decoration-color:var(--navyink2);font-weight:600}
+  @media (max-width:620px){.swh{padding:18px 16px 14px;border-radius:12px}.swh h1{font-size:24px}.swstage{margin:0 -16px}
+    .swfind{min-width:100%}.swfoot a{margin-left:0}}
+  /* la finestra di ricerca */
+  .findbtn{padding:7px 10px}
+  .fdlock{overflow:hidden}
+  .fd{position:fixed;inset:0;z-index:50;display:flex;justify-content:center;align-items:flex-start;
+      padding:max(10vh,calc(env(safe-area-inset-top,0px) + 16px)) max(16px,env(safe-area-inset-right,0px)) 16px max(16px,env(safe-area-inset-left,0px))}
+  .fdbg{position:absolute;inset:0;background:rgba(6,16,30,.55);backdrop-filter:blur(3px);animation:fdin .18s ease-out}
+  .fdbox{position:relative;width:min(620px,100%);max-height:72vh;display:flex;flex-direction:column;background:var(--card);color:var(--ink);
+         border:1px solid var(--line);border-radius:14px;box-shadow:0 24px 60px rgba(5,15,30,.45);overflow:hidden;animation:fdup .2s ease-out}
+  @keyframes fdin{from{opacity:0}}
+  @keyframes fdup{from{opacity:0;transform:translateY(8px) scale(.985)}}
+  .fdin{display:flex;align-items:center;gap:10px;padding:12px 14px;border-bottom:1px solid var(--line);color:var(--ink3)}
+  .fdin input{flex:1;min-width:0;border:0;outline:0;background:transparent;color:var(--ink);font:500 17px "Public Sans",system-ui,sans-serif;padding:4px 0}
+  .fdin input::-webkit-search-cancel-button{display:none}
+  .fdx{padding:4px 8px;font-size:11.5px;color:var(--ink3)}
+  .fdl{overflow-y:auto;padding:6px}
+  .fdr{display:flex;align-items:center;gap:12px;padding:9px 10px;border-radius:9px;text-decoration:none;color:inherit}
+  .fdr.on,.fdr:hover{background:var(--infobg)}
+  .fdr span{display:flex;flex-direction:column;min-width:0}
+  .fdr b{font-size:14px}
+  .fdr small{font-size:12px;color:var(--ink2);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  em.fk{font-style:normal;font-size:10.5px;font-weight:700;color:var(--ink3);min-width:46px;text-align:center;border:1px solid var(--line);
+        border-radius:6px;padding:3px 4px}
+  .fdn{padding:18px 12px;margin:0;color:var(--ink2);font-size:14px}
+  .fdh{border-top:1px solid var(--line);padding:8px 14px;font-size:11.5px;color:var(--ink3)}
+  @media (hover:none){.fdh{display:none}}
+  @media print{.swh,.fd{display:none}}
   /* il punto interrogativo e le spiegazioni */
   .hq{display:inline-flex;align-items:center;justify-content:center;width:19px;height:19px;margin-left:8px;border-radius:50%;
       border:1px solid var(--line);background:var(--card);color:var(--ink3);font:700 11.5px/1 "Public Sans",system-ui,sans-serif;
@@ -550,6 +633,9 @@ try { var ceT = localStorage.getItem('ce-theme'); if (ceT === 'dark' || ceT === 
   </a>
   <a class="live" id="live" href="#stato" hidden></a>
   <div class="tools">
+    <button type="button" class="themebtn findbtn" data-find aria-label="Cerca / Search" title="Cerca ( / )">
+      <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><circle cx="7" cy="7" r="4.6" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M10.5 10.5 14 14" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+    </button>
     <button type="button" class="themebtn" id="theme">
       <svg class="i-moon" width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M13.2 10.3A5.6 5.6 0 0 1 5.7 2.8a5.6 5.6 0 1 0 7.5 7.5Z" fill="currentColor"/></svg>
       <svg class="i-sun" width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="3.1" fill="currentColor"/><g stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M8 1.2v1.6M8 13.2v1.6M1.2 8h1.6M13.2 8h1.6M3.2 3.2l1.1 1.1M11.7 11.7l1.1 1.1M3.2 12.8l1.1-1.1M11.7 4.3l1.1-1.1"/></g></svg>
@@ -1020,41 +1106,7 @@ function renderHome(){
   var cl = cs.filter(function(c){ return c.cluster; });
   var full = cs.filter(function(c){ return (c.covered_pct || 0) >= 80; });
   var top = cs.slice(0, 3);
-  app.innerHTML = navBar('home') + problems(IDX.errors) + staleNote() +
-    '<div class="card hero">' +
-      '<h1>' + T('Un punteggio di convinzione, costruito a vista',
-                 'A conviction score, built in the open') + '' + hq('home') + '</h1>' +
-      '<p class="lead">' +
-      T('Legge i Form 4 depositati alla SEC, i prezzi, lo short interest e le earnings call di ' +
-        cs.length + ' aziende americane, e ne ricava un punteggio da 0 a 100. ' +
-        'Il modello linguistico estrae i fatti dai documenti; il punteggio lo calcola una formula ' +
-        'scritta a mano, con i pesi in chiaro. Due giri sugli stessi documenti danno lo stesso numero.',
-        'It reads the Form 4 filings at the SEC, prices, short interest and earnings calls of ' +
-        cs.length + ' US companies, and turns them into a score from 0 to 100. ' +
-        'The language model extracts facts from the documents; the score is computed by a formula ' +
-        'written by hand, with the weights in plain sight. Two runs on the same documents give the same number.') +
-      '</p>' +
-      '<div class="tiles">' +
-        statTile(cs.length, T('aziende seguite', 'companies followed'),
-                 T((IDX.groups || []).length + ' universi', (IDX.groups || []).length + ' universes')) +
-        statTile(buy.length, T('con acquisti insider', 'with insider buying'),
-                 T('ultimi 90 giorni', 'last 90 days')) +
-        statTile(cl.length, T('cluster attivi', 'active clusters'),
-                 T('3+ compratori in 30 giorni', '3+ buyers in 30 days')) +
-        statTile(full.length, T('con copertura piena', 'with full coverage'),
-                 T('call e short interest inclusi', 'calls and short interest included')) +
-      '</div>' +
-      '<p class="sub">' + T('Ultimo cambiamento il ', 'Last change ') +
-      esc(when(IDX.changed_at || IDX.generated_at)) +
-      T('. Controllato ogni ora nei giorni feriali: la maggior parte dei giri non trova niente di nuovo.',
-        '. Checked every hour on weekdays: most runs find nothing new.') + '</p>' +
-      '<div class="cta"><a class="btn" href="#aziende">' +
-      T('Vedi tutte le aziende', 'See all companies') + '</a>' +
-      '<a class="btn ghost" href="#guida">' + T('Come funziona', 'How it works') + '</a>' +
-      (IDX.backtest ? '<a class="btn ghost" href="#backtest">' +
-        T('Le regole messe alla prova', 'The rules put to the test') + '</a>' : '') + '</div>' +
-    '</div>' +
-
+  app.innerHTML = navBar('home') + swarmHero() + staleNote() +
     heatMap() +
     '<div class="card"><h2>' + T('I punteggi più alti di oggi', 'Today’s highest scores') +
     '' + hq('top') + '</h2><p class="sub">' +
@@ -1074,6 +1126,8 @@ function renderHome(){
     tr.addEventListener('click', function(){ location.hash = tr.dataset.t; });
   });
   alertsMount();
+  swDraw(SWN++ === 0);
+  swBind();
 }
 
 function renderGuide(){
@@ -5089,6 +5143,296 @@ function renderStatus(){
         return '<li>' + esc(c) + '</li>'; }).join('') + '</ul>' : '<p class="sub">' + T('Niente da segnalare.', 'Nothing to report.') + '</p>') +
     '</div>';
 }
+
+/* ------------------------------------------------------------ lo sciame */
+// La home: tutte le aziende come punti sull'asse del punteggio. Un'entrata sola,
+// all'apertura: i punti partono dal centro e si dispongono. Dopo, solo risposte
+// a quello che fa chi guarda (filtri, passaggio del mouse, tocco).
+var SWG = '', SWN = 0, SWD = null;
+
+function swBand(v){ return vband(v) || 'n'; }
+function swHash(s){ var h = 7; for (var i = 0; i < s.length; i++) h = (h * 31 + s.charCodeAt(i)) % 9973; return h / 9973; }
+
+function swLayout(cs, W){
+  var nar = W < 560, L = nar ? 14 : 24, R = nar ? 14 : 24;
+  var sc = cs.map(function(c){ return c.score; });
+  var lo = Math.floor((Math.min.apply(null, sc) - 3) / 5) * 5, hi = Math.ceil((Math.max.apply(null, sc) + 3) / 5) * 5;
+  var X = function(v){ return L + (v - lo) / (hi - lo) * (W - L - R); };
+  var unit = (W - L - R) / (hi - lo);
+  var rad = function(c){ var b = c.buyers || 0; return (nar ? 2.6 : 3.4) + (b ? Math.min(nar ? 5 : 7, 1.6 + Math.sqrt(b) * (nar ? 1.6 : 2.2)) : 0); };
+  // il punteggio è un intero: dentro il suo intervallo il punto si sposta di poco, sempre uguale per lo stesso titolo
+  var pts = cs.map(function(c){ return { c: c, x: X(c.score + (swHash(c.ticker) - 0.5) * 0.8), r: rad(c), y: 0 }; });
+  pts.sort(function(a, b){ return b.r - a.r || a.x - b.x; });
+  var placed = [], pad = nar ? 0.6 : 0.9;
+  pts.forEach(function(p){
+    var best = null;
+    for (var k = 0; k < 400 && best === null; k++) {
+      var off = (k % 2 ? 1 : -1) * Math.ceil(k / 2) * 1.5, ok = true;
+      for (var j = 0; j < placed.length; j++) {
+        var q = placed[j], dx = p.x - q.x, dy = off - q.y, m = p.r + q.r + pad;
+        if (dx * dx + dy * dy < m * m) { ok = false; break; }
+      }
+      if (ok) best = off;
+    }
+    p.y = best || 0;
+    placed.push(p);
+  });
+  var ext = Math.max.apply(null, placed.map(function(p){ return Math.abs(p.y) + p.r; }));
+  return { pts: placed, X: X, lo: lo, hi: hi, L: L, R: R, ext: ext, unit: unit, nar: nar };
+}
+
+function swarmHero(){
+  var cs = IDX.companies || [], buy = cs.filter(function(c){ return c.buyers > 0; }), cl = cs.filter(function(c){ return c.cluster; });
+  var gs = (IDX.groups || []).map(function(g){ return txt(g.nome); });
+  return '<section class="swh" aria-labelledby="swt">' +
+    '<div class="swtop"><div class="swhead"><h1 id="swt">' + T('Chi guida un’azienda e ne compra le azioni sa qualcosa?',
+      'When executives buy their own company’s stock, do they know something?') + hq('home') + '</h1><p>' + T(
+      'Ogni punto è una delle ' + cs.length + ' aziende seguite. Più è a destra, più i segnali pendono al rialzo; più è grande, più ' +
+      'insider hanno comprato negli ultimi 90 giorni. L’anello dorato è un cluster: tre o più persone in 30 giorni.',
+      'Each dot is one of the ' + cs.length + ' companies followed. The further right, the more the signals lean bullish; the bigger, the ' +
+      'more insiders bought in the last 90 days. The gold ring is a cluster: three or more people within 30 days.') + '</p></div>' +
+      '<button type="button" class="swfind" data-find>' +
+        '<svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><circle cx="7" cy="7" r="4.6" fill="none" stroke="currentColor" stroke-width="1.7"/>' +
+        '<path d="M10.5 10.5 14 14" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>' +
+        '<span>' + T('Cerca un’azienda, un insider, una pagina', 'Search a company, an insider, a page') + '</span><kbd>/</kbd></button></div>' +
+    '<div class="swchips" role="group" aria-label="' + esc(T('Universo', 'Universe')) + '">' +
+      ['<button type="button" data-g="" aria-pressed="' + (!SWG) + '">' + T('Tutte', 'All') + '</button>'].concat(gs.map(function(g){
+        return '<button type="button" data-g="' + esc(g) + '" aria-pressed="' + (SWG === g) + '">' + esc(g) + '</button>'; })).join('') + '</div>' +
+    '<div class="swstage" id="swstage"><svg id="swsvg" role="img" aria-label="' + esc(T(cs.length + ' aziende sull’asse del punteggio',
+      cs.length + ' companies along the score axis')) + '"></svg><div class="swtip" id="swtip" hidden></div></div>' +
+    '<div class="swfoot"><span><b>' + buy.length + '</b> ' + T('con acquisti negli ultimi 90 giorni', 'with purchases in the last 90 days') +
+      '</span><span><b>' + cl.length + '</b> ' + T(cl.length === 1 ? 'cluster' : 'cluster', cl.length === 1 ? 'cluster' : 'clusters') + '</span>' +
+      '<span>' + T('Aggiornato ', 'Updated ') + esc(when(IDX.changed_at || IDX.generated_at)) + '</span>' +
+      ((IDX.errors || []).length ? '<a class="swwarn" href="#stato">' + T((IDX.errors.length === 1 ? 'Una cosa' : IDX.errors.length + ' cose') +
+        ' da controllare', (IDX.errors.length === 1 ? 'One thing' : IDX.errors.length + ' things') + ' to check') + '</a>' : '') +
+      '<a href="#aziende">' + T('Tutte le aziende in tabella', 'All companies in a table') + '</a></div>' +
+  '</section>';
+}
+
+function swDraw(first){
+  var svg = document.getElementById('swsvg'), stage = document.getElementById('swstage');
+  if (!svg || !stage) return;
+  var cs = (IDX.companies || []).filter(function(c){ return c.score != null; });
+  var W = Math.max(300, stage.clientWidth), lay = swLayout(cs, W);
+  var TOP = lay.nar ? 30 : 34, BOT = 34, mid = TOP + lay.ext + 6, H = mid + lay.ext + 6 + BOT;
+  svg.setAttribute('viewBox', '0 0 ' + W + ' ' + H);
+  svg.setAttribute('width', W); svg.setAttribute('height', H);
+  var g = '', zones = [[-1, 20, 'r3'], [20, 35, 'r2'], [35, 45, 'r1'], [45, 55, 'n'], [55, 65, 'b1'], [65, 80, 'b2'], [80, 101, 'b3']];
+  zones.forEach(function(z){
+    var a = Math.max(lay.lo, z[0]), b = Math.min(lay.hi, z[1]);
+    if (b <= a) return;
+    g += '<rect class="swz z-' + z[2] + '" x="' + lay.X(a).toFixed(1) + '" y="' + (TOP - 10) + '" width="' + (lay.X(b) - lay.X(a)).toFixed(1) +
+         '" height="' + (H - TOP - BOT + 14) + '"/>';
+  });
+  var lab = [[lay.lo, 45, T('ribassista', 'bearish')], [45, 55, T('nessuna convinzione', 'no conviction')], [55, lay.hi, T('rialzista', 'bullish')]];
+  lab.forEach(function(z){
+    var a = Math.max(lay.lo, z[0]), b = Math.min(lay.hi, z[1]);
+    if (b - a < (lay.nar ? 9 : 5)) return;
+    g += '<text class="swzl" x="' + ((lay.X(a) + lay.X(b)) / 2).toFixed(1) + '" y="' + (TOP - 16) + '" text-anchor="middle">' + esc(z[2]) + '</text>';
+  });
+  for (var v = lay.lo; v <= lay.hi; v += lay.nar ? 10 : 5) {
+    var x = lay.X(v).toFixed(1);
+    g += '<line class="swtk" x1="' + x + '" x2="' + x + '" y1="' + (H - BOT + 4) + '" y2="' + (H - BOT + 9) + '"/>' +
+         '<text class="swtl" x="' + x + '" y="' + (H - BOT + 23) + '" text-anchor="middle">' + v + '</text>';
+  }
+  g += '<line class="swax" x1="' + lay.L + '" x2="' + (W - lay.R) + '" y1="' + (H - BOT + 4) + '" y2="' + (H - BOT + 4) + '"/>';
+  var cx0 = lay.X(50), still = first === false || !window.matchMedia || window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  g += '<g id="swdots">' + lay.pts.map(function(p, i){
+    var c = p.c, x = p.x.toFixed(1), y = (mid + p.y).toFixed(1);
+    var off = SWG && txt(c.group) !== SWG;
+    var to = 'translate(' + x + 'px,' + y + 'px)', from = 'translate(' + cx0.toFixed(1) + 'px,' + mid.toFixed(1) + 'px) scale(.2)';
+    return '<g class="swd b-' + swBand(c.score) + (c.cluster ? ' cl' : '') + (off ? ' off' : '') + '" data-i="' + i + '" style="transform:' +
+      (still ? to : from) + ';transition-delay:' + (still ? 0 : Math.round(Math.abs(p.x - cx0) / W * 700 + (i % 7) * 12)) + 'ms" data-to="' + to + '">' +
+      (c.cluster ? '<circle class="swr" r="' + (p.r + 3.2).toFixed(1) + '"/>' : '') + '<circle r="' + p.r.toFixed(1) + '"/></g>';
+  }).join('') + '</g>';
+  // le etichette: i primi tre per punteggio e i cluster, senza sovrapporsi
+  var picks = lay.pts.slice().sort(function(a, b){ return b.c.score - a.c.score; }).slice(0, 3)
+    .concat(lay.pts.filter(function(p){ return p.c.cluster; })), used = [], lbl = '';
+  picks.forEach(function(p){
+    if (used.indexOf(p) >= 0 || (SWG && txt(p.c.group) !== SWG)) return;
+    var x = p.x, y = mid + p.y - p.r - 6;
+    if (used.some(function(q){ return Math.abs(q._lx - x) < 34 && Math.abs(q._ly - y) < 14; })) return;
+    p._lx = x; p._ly = y; used.push(p);
+    lbl += '<text class="swlb" x="' + x.toFixed(1) + '" y="' + y.toFixed(1) + '" text-anchor="middle">' + esc(p.c.ticker) + '</text>';
+  });
+  g += '<g class="swlbs' + (still ? '' : ' later') + '">' + lbl + '</g>' +
+       '<circle id="swhot" r="0" class="swhot" visibility="hidden"/>';
+  svg.innerHTML = g;
+  SWD = { lay: lay, mid: mid, H: H, W: W };
+  if (!still) requestAnimationFrame(function(){ requestAnimationFrame(function(){
+    [].forEach.call(svg.querySelectorAll('.swd'), function(d){ d.style.transform = d.getAttribute('data-to'); });
+    var l = svg.querySelector('.swlbs'); if (l) setTimeout(function(){ l.classList.remove('later'); }, 900);
+  }); });
+}
+
+function swBind(){
+  var svg = document.getElementById('swsvg'), tip = document.getElementById('swtip'), stage = document.getElementById('swstage');
+  if (!svg) return;
+  var hot = null, pinned = null;
+  function find(ev){
+    var rc = svg.getBoundingClientRect(), x = ev.clientX - rc.left, y = ev.clientY - rc.top, best = null, bd = 1e9;
+    SWD.lay.pts.forEach(function(p){
+      if (SWG && txt(p.c.group) !== SWG) return;
+      var dx = p.x - x, dy = SWD.mid + p.y - y, d = dx * dx + dy * dy;
+      if (d < bd) { bd = d; best = p; }
+    });
+    return best && bd < 22 * 22 ? best : null;
+  }
+  function show(p){
+    var h = document.getElementById('swhot');
+    if (!p) { tip.hidden = true; h.setAttribute('visibility', 'hidden'); svg.classList.remove('dim'); hot = null; return; }
+    hot = p;
+    h.setAttribute('cx', p.x); h.setAttribute('cy', SWD.mid + p.y); h.setAttribute('r', p.r + 4); h.setAttribute('visibility', 'visible');
+    var c = p.c;
+    tip.innerHTML = '<div class="swth"><b>' + esc(c.ticker) + '</b><span>' + esc(c.name) + '</span></div>' +
+      '<div class="swts"><em class="sc b-' + swBand(c.score) + '">' + c.score + '</em>' + esc(txt(c.verdict)) + '</div>' +
+      '<div class="swtm">' + (c.buyers ? T(c.buyers + (c.buyers === 1 ? ' insider ha comprato' : ' insider hanno comprato') + ' in 90 giorni',
+        c.buyers + (c.buyers === 1 ? ' insider bought' : ' insiders bought') + ' in 90 days') : T('Nessun acquisto in 90 giorni', 'No purchases in 90 days')) +
+      (c.cluster ? T(', cluster', ', cluster') : '') + '</div>' +
+      (c.driver ? '<div class="swtm">' + T('Spinge di più: ', 'Moves it most: ') + esc(txt(c.driver.name)) + (c.driver.up ? ' ↑' : ' ↓') + '</div>' : '') +
+      '<div class="swtm g">' + esc(txt(c.group)) + '</div>' +
+      '<a class="swgo" href="#' + esc(c.ticker) + '">' + T('Apri la scheda', 'Open the page') + '</a>';
+    tip.hidden = false;
+    var sw = stage.clientWidth, tw = tip.offsetWidth, th = tip.offsetHeight, px = p.x, py = SWD.mid + p.y;
+    tip.style.left = Math.max(0, Math.min(sw - tw, px + 16 > sw - tw ? px - tw - 16 : px + 16)) + 'px';
+    tip.style.top = Math.max(0, Math.min(SWD.H - th, py - th / 2)) + 'px';
+  }
+  svg.addEventListener('pointermove', function(ev){ if (ev.pointerType === 'mouse' && !pinned) show(find(ev)); });
+  svg.addEventListener('pointerleave', function(ev){ if (ev.pointerType === 'mouse' && !pinned) show(null); });
+  svg.addEventListener('click', function(ev){
+    var p = find(ev);
+    if (!p) { pinned = null; return show(null); }
+    if (ev.pointerType === 'mouse' || (pinned === p)) { location.hash = p.c.ticker; return; }
+    pinned = p; show(p);                         // sul telefono il primo tocco mostra, il secondo apre
+  });
+  [].forEach.call(document.querySelectorAll('.swchips button'), function(b){
+    b.addEventListener('click', function(){
+      SWG = b.dataset.g;
+      [].forEach.call(document.querySelectorAll('.swchips button'), function(x){ x.setAttribute('aria-pressed', x === b); });
+      pinned = null; show(null);
+      swDraw(false);
+    });
+  });
+  var t = null;
+  window.onresize = function(){
+    clearTimeout(t);
+    t = setTimeout(function(){
+      if (!document.getElementById('swsvg')) return;
+      var w = document.getElementById('swstage').clientWidth;
+      if (SWD && Math.abs(w - SWD.W) > 8) swDraw(false);
+    }, 150);
+  };
+}
+
+/* ------------------------------------------------------------ cerca */
+// Una finestra di ricerca su tutto il sito: aziende, insider, pagine, spiegazioni.
+// Si apre con "/" o Ctrl/⌘+K, o dal pulsante nella home e in alto.
+var FIND = { open: false, i: 0, rows: [] };
+
+function findPages(){
+  return [['home', T('Home', 'Home')], ['aziende', T('Le aziende', 'Companies')], ['radar', 'Radar'], ['confronto', T('Confronta', 'Compare')],
+          ['backtest', 'Backtest'], ['portafoglio', T('Portafoglio', 'Portfolio')], ['insider', T('Gli insider', 'Insiders')],
+          ['guida', T('Come funziona', 'How it works')], ['stato', T('Stato dei dati', 'Data status')], ['richieste', T('Richieste', 'Requests')]];
+}
+
+function findNorm(s){ return String(s || '').normalize('NFKD').replace(/[̀-ͯ]/g, '').toLowerCase(); }
+
+function findRun(q){
+  var n = findNorm(q).trim(), out = [];
+  var cs = IDX.companies || [];
+  if (!n) {
+    out = cs.filter(function(c){ return c.cluster; }).concat(cs.slice(0, 5)).slice(0, 6).map(function(c){
+      return { k: 'co', h: '#' + c.ticker, t: c.ticker, s: c.name, sc: c.score }; });
+    return out.concat(findPages().slice(1, 7).map(function(p){ return { k: 'pg', h: '#' + p[0], t: p[1] }; }));
+  }
+  cs.forEach(function(c){
+    var t = c.ticker.toLowerCase(), nm = findNorm(c.name), r = t === n ? 0 : t.indexOf(n) === 0 ? 1 : nm.indexOf(n) === 0 ? 2 :
+      nm.indexOf(' ' + n) >= 0 ? 3 : nm.indexOf(n) >= 0 ? 4 : -1;
+    if (r >= 0) out.push({ k: 'co', h: '#' + c.ticker, t: c.ticker, s: c.name, sc: c.score, r: r });
+  });
+  out.sort(function(a, b){ return a.r - b.r || b.sc - a.sc; });
+  out = out.slice(0, 8);
+  if (PPL && n.length >= 3) {
+    var k = pkey(n);
+    PPL.people.filter(function(p){ return p.k.indexOf(k) >= 0; }).slice(0, 5).forEach(function(p){
+      out.push({ k: 'in', h: '#chi-' + p.k, t: p.name, s: p.co.map(function(c){ return c[0]; }).join(', ') +
+        (p.nc ? T(', ' + p.nc + (p.nc === 1 ? ' campagna' : ' campagne'), ', ' + p.nc + (p.nc === 1 ? ' campaign' : ' campaigns')) : '') });
+    });
+  }
+  findPages().forEach(function(p){ if (findNorm(p[1]).indexOf(n) >= 0) out.push({ k: 'pg', h: '#' + p[0], t: p[1] }); });
+  HELP.forEach(function(h){
+    var t = T(h[2][0], h[3][0]);
+    if (findNorm(t).indexOf(n) >= 0) out.push({ k: 'hp', h: '#guida-' + h[0], t: t, s: T('Spiegazione', 'Explanation') });
+  });
+  return out.slice(0, 14);
+}
+
+function findPaint(){
+  var box = document.getElementById('fdl'), q = document.getElementById('fdq');
+  FIND.rows = findRun(q.value);
+  if (FIND.i >= FIND.rows.length) FIND.i = 0;
+  var lab = { co: T('Azienda', 'Company'), in: 'Insider', pg: T('Pagina', 'Page'), hp: T('Guida', 'Guide') };
+  box.innerHTML = FIND.rows.length ? FIND.rows.map(function(r, i){
+    return '<a role="option" id="fdo' + i + '" class="fdr' + (i === FIND.i ? ' on' : '') + '" aria-selected="' + (i === FIND.i) + '" href="' + esc(r.h) + '">' +
+      (r.sc != null ? '<em class="sc b-' + swBand(r.sc) + '">' + r.sc + '</em>' : '<em class="fk">' + esc(lab[r.k]) + '</em>') +
+      '<span><b>' + esc(r.t) + '</b>' + (r.s ? '<small>' + esc(r.s) + '</small>' : '') + '</span></a>';
+  }).join('') : '<p class="fdn">' + T('Niente con «' + esc(q.value) + '». Prova con un ticker o un cognome.',
+    'Nothing for “' + esc(q.value) + '”. Try a ticker or a surname.') + '</p>';
+  q.setAttribute('aria-activedescendant', FIND.rows.length ? 'fdo' + FIND.i : '');
+  var on = box.querySelector('.on'); if (on) on.scrollIntoView({ block: 'nearest' });
+}
+
+function findOpen(){
+  if (FIND.open) return;
+  FIND.open = true; FIND.i = 0; FIND.back = document.activeElement;
+  var d = document.createElement('div');
+  d.id = 'fd'; d.className = 'fd';
+  d.innerHTML = '<div class="fdbg" data-close></div><div class="fdbox" role="dialog" aria-modal="true" aria-label="' + esc(T('Cerca', 'Search')) + '">' +
+    '<div class="fdin"><svg width="18" height="18" viewBox="0 0 16 16" aria-hidden="true"><circle cx="7" cy="7" r="4.6" fill="none" stroke="currentColor" stroke-width="1.6"/>' +
+    '<path d="M10.5 10.5 14 14" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>' +
+    '<input id="fdq" type="search" autocomplete="off" spellcheck="false" role="combobox" aria-expanded="true" aria-controls="fdl" placeholder="' +
+    esc(T('Ticker, nome, insider, pagina…', 'Ticker, name, insider, page…')) + '"><button type="button" class="fdx" data-close>' + T('Esc', 'Esc') + '</button></div>' +
+    '<div class="fdl" id="fdl" role="listbox"></div><div class="fdh">' + T('↑↓ per scegliere, Invio per aprire', '↑↓ to choose, Enter to open') + '</div></div>';
+  document.body.appendChild(d);
+  document.documentElement.classList.add('fdlock');
+  var q = document.getElementById('fdq');
+  q.addEventListener('input', function(){ FIND.i = 0; findPaint(); });
+  q.addEventListener('keydown', function(e){
+    if (e.key === 'ArrowDown') { FIND.i = Math.min(FIND.rows.length - 1, FIND.i + 1); findPaint(); e.preventDefault(); }
+    else if (e.key === 'ArrowUp') { FIND.i = Math.max(0, FIND.i - 1); findPaint(); e.preventDefault(); }
+    else if (e.key === 'Enter') { var r = FIND.rows[FIND.i]; if (r) { findClose(); location.hash = r.h.slice(1); } e.preventDefault(); }
+  });
+  d.addEventListener('click', function(e){
+    if (e.target.closest('[data-close]')) return findClose();
+    var a = e.target.closest('a.fdr'); if (a) findClose();
+  });
+  findPaint();
+  q.focus();
+  if (!PPL) fetch('insiders.json?' + Date.now()).then(function(r){ return r.ok ? r.json() : null; }).then(function(j){
+    if (!j || PPL) return;
+    PPL = j; PPL.by = {}; j.people.forEach(function(p){ PPL.by[p.k] = p; });
+    var all = []; j.people.forEach(function(p){ pCamps(p).forEach(function(c){ all.push(c); }); });
+    var m = all.reduce(function(a, b){ return a + b; }, 0) / (all.length || 1);
+    PPL.mean = m; PPL.sd = Math.sqrt(all.reduce(function(a, b){ return a + (b - m) * (b - m); }, 0) / Math.max(1, all.length - 1));
+    if (FIND.open) findPaint();
+  }).catch(function(){});
+}
+
+function findClose(){
+  var d = document.getElementById('fd');
+  if (d) d.remove();
+  document.documentElement.classList.remove('fdlock');
+  FIND.open = false;
+  if (FIND.back && FIND.back.focus) try { FIND.back.focus(); } catch (e) {}
+}
+
+document.addEventListener('keydown', function(e){
+  var tag = (e.target.tagName || '').toLowerCase(), typing = tag === 'input' || tag === 'textarea' || e.target.isContentEditable;
+  if ((e.key === 'k' || e.key === 'K') && (e.metaKey || e.ctrlKey)) { e.preventDefault(); FIND.open ? findClose() : findOpen(); }
+  else if (e.key === '/' && !typing && !FIND.open) { e.preventDefault(); findOpen(); }
+  else if (e.key === 'Escape' && FIND.open) findClose();
+});
+document.addEventListener('click', function(e){ if (e.target.closest && e.target.closest('[data-find]')) findOpen(); });
 
 /* ------------------------------------------------------------------ rotta */
 function show(){

@@ -981,6 +981,20 @@ cresceranno da soli. La penalità per la vendita di un dirigente apicale (−10)
 era scritta a mano; dal 1° dicembre 2026 la decidono i dati (vedi sotto, «Vendere
 dopo aver parlato bene»).
 
+**Una home nuova e la ricerca (5 dicembre 2026).** La home si apre con lo
+"sciame": tutte le aziende come punti sull'asse del punteggio, colorate per
+verdetto, grandi quanto il numero di insider che hanno comprato negli ultimi
+90 giorni, con l'anello dorato sui cluster. All'apertura i punti partono dal
+centro e si dispongono (una sola animazione, spenta per chi chiede meno
+movimento); i pulsanti degli universi spengono gli altri, il passaggio del
+mouse apre una scheda breve, il clic porta all'azienda (sul telefono il primo
+tocco mostra, il secondo apre). Il punteggio è un intero: dentro il suo
+intervallo ogni punto si sposta di poco, sempre uguale per lo stesso titolo,
+così i punti non si coprono. Poi una ricerca su tutto il sito (tasto "/" o
+Ctrl/⌘+K, o la lente in alto): aziende, insider, pagine e spiegazioni, con le
+frecce e Invio. Gli avvisi da controllare non stanno più in home: un link
+porta alla pagina Stato dei dati.
+
 **Il punto interrogativo, lo stato dei dati e AAP (5 dicembre 2026).**
 Accanto a ogni sezione del sito c'è un "?" che porta alla sua spiegazione,
 nella pagina *Come funziona* (`#guida-<sezione>`): che cosa mostra, come si
