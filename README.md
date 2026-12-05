@@ -981,6 +981,27 @@ cresceranno da soli. La penalità per la vendita di un dirigente apicale (−10)
 era scritta a mano; dal 1° dicembre 2026 la decidono i dati (vedi sotto, «Vendere
 dopo aver parlato bene»).
 
+**È già successo, la mappa e la hall of fame (5 dicembre 2026).** Tre cose nuove.
+Nella scheda di ogni azienda, sotto la cascata, "È già successo?": per l'ultimo
+acquisto degli insider, le cinque situazioni più simili fra tutte le aziende dal
+2016 e il prezzo nei tre mesi dopo, da solo e contro il settore, con accanto le
+50 più simili (quante volte è salito, la mediana). Lo calcola
+`pipeline/analoghi.py`: una situazione è un episodio di acquisti (il primo dopo
+90 giorni senza, più i 30 giorni seguenti), letto il giorno dell'ultimo acquisto;
+simile vuol dire persone, dirigente apicale, importo, prezzo nei sei mesi e nel
+mese prima, distanza dal massimo dell'anno, settore. Poi `#stati`, la mappa degli
+Stati Uniti: un cartogramma a tessere, uno stato un quadrato, acceso quanto hanno
+comprato gli insider delle aziende con sede lì, negli ultimi 90 giorni o mese per
+mese dal 2016 con ▶. La sede viene dal JSON dei depositi della SEC che la pipeline
+scarica già (`sources.hq`, nuovo campo `hq` nell'indice): la mappa si riempie dal
+primo giro dopo questo aggiornamento. Infine `#hall`, la hall of fame degli
+insider: il podio dei più bravi e dei più sfortunati (almeno tre campagne, media
+prudente), le loro carriere campagna per campagna e la prova onesta: la classifica
+rifatta con le sole campagne fino al 2021, e com'è andata dopo, con il t del
+distacco. Corretto anche un errore in `persone.py`: più operazioni della stessa
+persona nello stesso giorno contavano come più acquisti, ciascuno con l'importo
+dell'intera giornata, e gonfiavano i totali e il numero di acquisti delle persone.
+
 **Il palco a tutta larghezza e il nastro (5 dicembre 2026).** La fascia blu
 della testata ora scende e abbraccia la prima scheda di ogni pagina da un bordo
 all'altro dello schermo, senza cornice, con titoli più grandi. Nella scheda di

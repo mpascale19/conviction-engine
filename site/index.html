@@ -778,6 +778,135 @@ try { var ceT = localStorage.getItem('ce-theme'); if (ceT === 'dark' || ceT === 
   @keyframes vtout{to{opacity:0}}
   @keyframes vtin{from{opacity:0;transform:translateY(12px)}}
   @media (prefers-reduced-motion:reduce){::view-transition-old(root),::view-transition-new(root){animation:none}}
+  /* È già successo */
+  .angrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(168px,1fr));gap:10px;margin-top:14px}
+  .antile{display:flex;flex-direction:column;gap:4px;padding:12px 12px 11px;border:1px solid var(--line);border-radius:10px;background:var(--card);
+    color:inherit;text-decoration:none;min-width:0;animation:fdup .5s cubic-bezier(.2,.7,.2,1) both;transition:border-color .15s,transform .15s}
+  a.antile:hover{border-color:var(--ink3);transform:translateY(-2px)}
+  .antile.now{background:var(--sunken);border-style:dashed}
+  .anhd{display:flex;justify-content:space-between;align-items:baseline;gap:8px}
+  .anhd b{font-size:14px;letter-spacing:.02em}.anhd span{font-size:11.5px;color:var(--ink3)}
+  .annm{font-size:11.5px;color:var(--ink2);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .anmini{width:100%;height:auto;display:block;margin:4px 0 2px}
+  .anbase{stroke:var(--line);stroke-width:1}
+  .anmark{stroke:var(--gold);stroke-width:1.2;stroke-dasharray:3 3}
+  .anpre{fill:none;stroke:var(--ink3);stroke-width:1.6;stroke-linejoin:round;stroke-dasharray:1 1;animation:gdraw .9s ease both}
+  .anpost{fill:none;stroke:var(--mid);stroke-width:2.4;stroke-linejoin:round;stroke-dasharray:1 1;animation:gdraw 1s .7s cubic-bezier(.3,.6,.2,1) both}
+  .anpost.up,.andot.up{stroke:var(--bull);fill:var(--bull)}.anpost.dn,.andot.dn{stroke:var(--bear);fill:var(--bear)}
+  .anpost.up,.anpost.dn,.anpost.so{fill:none}.anpost.so{stroke:var(--ink2);stroke-dasharray:3 3;animation:none}
+  .andot{animation:fdin .3s 1.6s both}
+  .anask{fill:var(--card);stroke:var(--line);stroke-dasharray:3 3}
+  .anq{fill:var(--ink3);font:600 20px Spectral,Georgia,serif}
+  .anfacts{display:flex;flex-wrap:wrap;gap:3px 5px}
+  .anfacts span{font-size:10.5px;color:var(--ink2);background:var(--sunken);border-radius:4px;padding:1px 5px}
+  .antile.now .anfacts span{background:var(--card)}
+  .anout{margin-top:auto;padding-top:6px;border-top:1px solid var(--line);display:flex;align-items:baseline;gap:6px;flex-wrap:wrap}
+  .anout b{font-size:20px;letter-spacing:-.01em}.anout span{font-size:11px;color:var(--ink3)}
+  .anout.up b{color:var(--bull)}.anout.dn b{color:var(--bear)}
+  .anwide{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px;margin-top:12px}
+  .anwide div{background:var(--sunken);border-radius:10px;padding:12px 14px}
+  .anwide b{display:block;font-size:24px;letter-spacing:-.015em;line-height:1.1}
+  .anwide span{display:block;font-size:12px;color:var(--ink2);margin-top:3px}
+  @media (min-width:700px){.angrid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+  @media (max-width:520px){.angrid{grid-template-columns:1fr 1fr}.anfacts span:nth-child(n+3){display:none}}
+  /* la mappa degli Stati Uniti */
+  .mp{margin-top:18px}
+  .mpbar{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+  .mpbar .btn{min-width:150px}
+  .mpcap{margin:14px 0 6px;font-size:15px;color:var(--ink2);min-height:24px}
+  .mpcap b{color:var(--ink)}
+  .mpgrid{display:grid;grid-template-columns:minmax(0,1fr) 260px;gap:22px;align-items:start}
+  .mpsvg{width:100%;height:auto;display:block;overflow:visible}
+  .mpt{cursor:pointer;outline:none}
+  .mpt.none{cursor:default}
+  .mpbg{fill:var(--sunken);stroke:var(--line);stroke-width:1}
+  .mpfill{fill:var(--c1);transition:opacity .35s ease}
+  .mpt:hover .mpbg,.mpt:focus-visible .mpbg{stroke:var(--ink2)}
+  .mpt.sel .mpbg{stroke:var(--gold);stroke-width:2.5}
+  .mpt.none .mpbg{fill:transparent;stroke-dasharray:3 3}
+  .mpk{fill:var(--ink);font:700 13px "Public Sans",system-ui,sans-serif;letter-spacing:.03em;pointer-events:none}
+  .mpt.none .mpk{fill:var(--ink3);font-weight:500}
+  .mpc{fill:var(--ink2);font:600 11px "Public Sans",system-ui,sans-serif;pointer-events:none}
+  .mpd{opacity:.45;transition:opacity .3s}.mpd.on{opacity:1}
+  .mppulse{fill:none;stroke:var(--gold);stroke-width:2;transform-box:fill-box;transform-origin:center;animation:mppulse .9s ease-out both;pointer-events:none}
+  @keyframes mppulse{from{opacity:.9;transform:scale(1)}to{opacity:0;transform:scale(1.28)}}
+  .mppanel{background:var(--sunken);border:1px solid var(--line);border-radius:12px;padding:14px 14px 12px;min-width:0}
+  .mphd{display:flex;justify-content:space-between;align-items:center;gap:8px}
+  .mphd b{font-family:Spectral,Georgia,serif;font-size:18px}
+  .mpx{padding:2px 9px;font-size:16px;line-height:1.2}
+  .mpsub{font-size:12.5px;color:var(--ink2);margin:4px 0 10px}
+  .mplist{display:flex;flex-direction:column;gap:2px;max-height:430px;overflow:auto}
+  .mplist a{display:grid;grid-template-columns:28px minmax(0,1fr) auto;gap:8px;align-items:center;padding:6px 6px;border-radius:8px;color:inherit;text-decoration:none;opacity:.6}
+  .mplist a.on{opacity:1}.mplist a:hover{background:rgba(255,255,255,.05);opacity:1}
+  .mplist em{font-style:normal;font-weight:700;font-size:13px}
+  .mplist b{display:block;font-size:13px}.mplist small{display:block;font-size:11px;color:var(--ink3);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .mplist i{font-style:normal;font-size:11.5px;color:var(--gold);white-space:nowrap}
+  .mprank{display:flex;flex-direction:column;gap:6px}
+  .mprank button{display:grid;grid-template-columns:96px minmax(0,1fr) auto;gap:8px;align-items:center;background:transparent;border:0;padding:3px 0;text-align:left;
+    font-weight:500;font-size:12.5px;color:var(--ink);animation:fdup .4s both}
+  .mprank button span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .mprank i{display:block;height:8px;background:var(--line);border-radius:4px;overflow:hidden}
+  .mprank s{display:block;height:100%;background:var(--c1);border-radius:4px;animation:csgrow .7s cubic-bezier(.2,.7,.2,1) both;transform-origin:left}
+  .mprank em{font-style:normal;font-size:11.5px;color:var(--ink2)}
+  .mptlw{margin-top:16px}
+  .mptl{width:100%;height:auto;display:block;cursor:ew-resize;touch-action:none}
+  .mptb{fill:var(--axis)}.mptb.on{fill:var(--gold)}
+  .mphead{stroke:var(--gold);stroke-width:1.5}
+  .mpleg{display:flex;flex-wrap:wrap;gap:6px 18px;margin-top:10px;font-size:12px;color:var(--ink2)}
+  .mpleg span{display:inline-flex;align-items:center;gap:6px}
+  .mpsw{display:inline-block;width:14px;height:14px;border-radius:4px;border:1px solid var(--line)}
+  .mpsw.a{background:var(--c1)}.mpsw.b{background:var(--sunken)}
+  .mpdot{display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--gold)}
+  .mph .lead{max-width:70ch}
+  @media (max-width:820px){.mpgrid{grid-template-columns:minmax(0,1fr)}}
+  /* la hall of fame */
+  .hfpod{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;align-items:end;margin-top:22px;max-width:760px}
+  .hfcol{display:flex;flex-direction:column;gap:10px;color:inherit;text-decoration:none;min-width:0}
+  .hfwho{text-align:center;animation:fdup .5s calc(var(--d) + 380ms) both}
+  .hfwho b{display:block;font-family:Spectral,Georgia,serif;font-size:17px;line-height:1.2;margin-top:6px}
+  .hfwho small{display:block;font-size:12px;color:var(--ink3);margin-top:2px}
+  .hfmed{display:inline-flex;align-items:center;justify-content:center;width:30px;height:30px;border-radius:50%;font-weight:700;font-size:14px;
+    background:var(--sunken);border:1px solid var(--line);color:var(--ink)}
+  .hfmed.gold{background:#e9b65a;border-color:#e9b65a;color:#2a1d05;box-shadow:0 0 0 5px rgba(233,182,90,.18)}
+  .hfmed.silver{background:#c9d3df;border-color:#c9d3df;color:#18202b}
+  .hfmed.bronze{background:#c98a5a;border-color:#c98a5a;color:#24130a}
+  .hfblk{display:flex;flex-direction:column;align-items:center;justify-content:flex-start;gap:2px;padding-top:16px;border-radius:12px 12px 4px 4px;
+    background:linear-gradient(180deg,rgba(111,169,242,.38),rgba(111,169,242,.08));border:1px solid var(--line);border-bottom:0;
+    transform-origin:bottom;animation:hfup .7s var(--d) cubic-bezier(.2,.8,.2,1) both}
+  .hfcol:hover .hfblk{border-color:var(--ink3)}
+  .hfblk em{font-style:normal;font-size:28px;font-weight:700;letter-spacing:-.02em;color:var(--ink)}
+  .hfblk span{font-size:11.5px;color:var(--ink2);text-align:center;padding:0 6px}
+  .hfpod.bad{align-items:start}
+  .hfpod.bad .hfcol{flex-direction:column-reverse}
+  .hfpod.bad .hfblk{border-radius:4px 4px 12px 12px;border:1px solid var(--line);border-top:0;justify-content:flex-end;padding:0 0 14px;
+    background:linear-gradient(0deg,rgba(236,125,110,.32),rgba(236,125,110,.06));transform-origin:top}
+  @keyframes hfup{from{transform:scaleY(0)}}
+  .hfcar{position:relative;margin-top:16px}
+  .hfyrs{position:relative;height:16px;margin:0 70px 4px 180px;font-size:11px;color:var(--ink3)}
+  .hfyrs span{position:absolute;transform:translateX(-50%)}
+  .hfrow{display:grid;grid-template-columns:172px minmax(0,1fr) 62px;gap:8px;align-items:center;border-top:1px solid var(--line);padding:4px 0}
+  .hfrow a{color:inherit;text-decoration:none;min-width:0}
+  .hfrow a b{display:block;font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .hfrow a small{display:block;font-size:11px;color:var(--ink3);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .hfrow a:hover b{text-decoration:underline}
+  .hfrow svg{width:100%;height:46px;display:block;overflow:visible}
+  .hfrow em{font-style:normal;font-weight:700;font-size:14px;text-align:right}
+  .hfrow em.up{color:var(--bull)}.hfrow em.dn{color:var(--bear)}
+  .hfmid{stroke:var(--axis);stroke-width:1;stroke-dasharray:3 3}
+  .hfdot{opacity:.85;stroke:var(--card);stroke-width:1.2;animation:fdin .4s both}
+  .hfdot.up{fill:var(--bull)}.hfdot.dn{fill:var(--bear)}
+  .hfdot:hover{opacity:1;stroke:var(--ink)}
+  .hfslope{width:100%;max-width:640px;height:auto;display:block;margin:10px auto 6px;overflow:visible}
+  .hfsl{stroke-width:3;stroke-dasharray:1 1;animation:gdraw 1.3s .5s cubic-bezier(.3,.6,.2,1) both}
+  .hfsl.up{stroke:var(--bull)}.hfsl.dn{stroke:var(--bear)}
+  .hfsd.up{fill:var(--bull)}.hfsd.dn{fill:var(--bear)}
+  .hfsd.late,.hfst.late{animation:fdin .4s 1.7s both}
+  .hfst{font:700 13px "Public Sans",system-ui,sans-serif}.hfst.up{fill:var(--bull)}.hfst.dn{fill:var(--bear)}
+  .hfh .btn,.card.hero>.btn{margin-top:4px}
+  @media (max-width:620px){
+    .hfpod{gap:6px}.hfwho b{font-size:13.5px}.hfblk em{font-size:20px}.hfblk span:last-child{display:none}
+    .hfyrs{margin:0 46px 4px 0}.hfrow{grid-template-columns:minmax(0,1fr) 46px}.hfrow a{grid-column:1 / -1}.hfrow svg{grid-column:1}
+  }
   /* i numeri che contano all'apertura */
   .cu{font-variant-numeric:tabular-nums}
   /* il punto interrogativo e le spiegazioni */
@@ -1111,6 +1240,7 @@ function mny(v){
   var a = Math.abs(v);
   return a >= 1e9 ? '$' + nu((v / 1e9).toFixed(2)) + T(' mld', ' bn')
        : a >= 1e6 ? '$' + nu((v / 1e6).toFixed(1)) + ' M'
+       : a >= 999500 ? '$' + nu((v / 1e6).toFixed(1)) + ' M'
        : a >= 1e3 ? '$' + nu((v / 1e3).toFixed(0)) + T(' mila', 'k') : '$' + Math.round(v);
 }
 var PXC = null;   // il grafico disegnato: serve al passaggio del mouse
@@ -1311,10 +1441,11 @@ function gauge(v, band, anim){
 
 /* ------------------------------------------------------------------ pagine */
 var REPO = 'https://github.com/mpascale19/conviction-engine';
-var PAGES = ['home', 'aziende', 'radar', 'confronto', 'backtest', 'portafoglio', 'insider', 'guida', 'stato', 'storia', 'gioco', 'calendario'];
+var PAGES = ['home', 'aziende', 'radar', 'stati', 'hall', 'confronto', 'backtest', 'portafoglio', 'insider', 'guida', 'stato', 'storia', 'gioco', 'calendario'];
 
 function navBar(cur){
   var items = [['home', T('Home', 'Home')], ['aziende', T('Aziende', 'Companies')], ['radar', T('Radar', 'Radar')],
+               ['stati', T('Mappa', 'Map')],
                ['confronto', T('Confronta', 'Compare')],
                ['backtest', T('Backtest', 'Backtest')],
                ['portafoglio', T('Portafoglio', 'Portfolio')],
@@ -3897,7 +4028,7 @@ function gaugeCount(v){
 
 function paneOverview(d){
   var s = d.score || {};
-  return cascade(s) + '<div class="card"><h2>' + T('Come si compone', 'How it adds up') + '' + hq('composizione') + '</h2><p class="sub">' +
+  return cascade(s) + analogCard(d) + '<div class="card"><h2>' + T('Come si compone', 'How it adds up') + '' + hq('composizione') + '</h2><p class="sub">' +
     T('I pesi si ridistribuiscono sulle voci disponibili.',
       'The weights are redistributed over the inputs that are available.') + '</p>' +
     '<ul class="subs">' + (s.subs || []).map(function(x, i){
@@ -4828,7 +4959,7 @@ function renderInsiders(){
         statTile(now.length, T('hanno comprato negli ultimi 90 giorni', 'bought in the last 90 days')) +
         statTile(good && bad ? pfPct(d.mean) : '—', T('passato positivo meno negativo', 'good minus bad track record'),
                  d ? 't ' + n2(d.t) : '') +
-      '</div></div>' +
+      '</div><a class="btn" href="#hall">' + T('La hall of fame degli insider', 'The insider hall of fame') + '</a></div>' +
       '<div class="card"><h2>' + T('Chi ha comprato bene continua?', 'Do good buyers keep it up?') + '' + hq('ins-prova') + '</h2>' +
         '<p class="pfsay">' + (good && bad ? T(
           'Per ogni campagna si guarda solo il passato che quel giorno si conosceva. Chi aveva comprato bene fa poi ' + pfPct(good.mean) +
@@ -5058,12 +5189,36 @@ var HELP = [
     ['Upcoming earnings', 'The dates when companies will report, from Alpha Vantage, with today’s score. The gold dot marks companies where ' +
      'insiders bought in the last 90 days. Insiders usually cannot buy in the weeks just before results (blackout windows), so a purchase a few ' +
      'weeks before a report deserves a careful look. Companies set the dates and can change them.']],
+  ['stati', 'home', ['La mappa degli Stati Uniti', 'Le aziende seguite, ognuna nello stato della sede che dichiara alla SEC (l’indirizzo «business» del ' +
+     'suo JSON dei depositi). Ogni stato è un quadrato della stessa misura, al suo posto approssimato: in una mappa vera il Delaware e il New Jersey, ' +
+     'dove hanno sede molte aziende, sarebbero puntini. Il colore dice quanto hanno comprato, in dollari, gli insider delle aziende con sede lì: negli ' +
+     'ultimi 90 giorni, oppure mese per mese dal 2016. Ogni punto è un’azienda, colorata con il suo verdetto; nel mese per mese diventa oro se i suoi ' +
+     'insider hanno comprato quel mese. Gli acquisti sono quelli della pagina Insider: le vendite non ci sono. Le aziende con sede fuori dagli Stati ' +
+     'Uniti sono elencate sotto la mappa.'],
+    ['The map of the United States', 'The companies followed, each in the state of the headquarters it declares to the SEC (the “business” address in ' +
+     'its filings JSON). Every state is a square of the same size, roughly in place: on a real map Delaware and New Jersey, home to many companies, ' +
+     'would be specks. The colour says how much insiders at the companies based there bought, in dollars: over the last 90 days, or month by month ' +
+     'since 2016. Each dot is a company, coloured by its verdict; month by month it turns gold if its insiders bought that month. The purchases are ' +
+     'those of the Insiders page: sales are not included. Companies based outside the United States are listed below the map.']],
   ['confronto', 'home', ['Confronta due aziende', 'Gli stessi sei sotto-punteggi di due aziende, uno accanto all’altro. Il totale si somiglia quasi ' +
      'sempre, perché quasi tutte stanno fra 45 e 60: conta la riga in cui differiscono di più, che dice perché una è più convincente ' +
      'dell’altra. L’indirizzo della pagina si può condividere.'],
     ['Compare two companies', 'The same six sub-scores of two companies, side by side. The totals are almost always close, since nearly all ' +
      'sit between 45 and 60: what matters is the row where they differ most, which says why one is more convincing. The page address can be ' +
      'shared.']],
+
+  ['analoghi', 'scheda', ['È già successo?', 'Per l’ultimo acquisto degli insider dell’azienda, le cinque situazioni più simili fra tutte le aziende seguite, ' +
+     'dal 2016, e il prezzo nei tre mesi dopo, da solo e contro il settore. Una situazione comincia con il primo acquisto dopo 90 giorni senza acquisti e ' +
+     'raccoglie i 30 giorni seguenti; si guarda il giorno dell’ultimo acquisto. Simile vuol dire: quante persone hanno comprato, se c’è un dirigente apicale, ' +
+     'quanto hanno speso, come si era mosso il prezzo nei sei mesi e nel mese prima e quanto era lontano dal massimo dell’anno; un altro settore conta come ' +
+     'più lontano. Al massimo due situazioni della stessa azienda. Cinque casi sono un racconto: per questo accanto ci sono le 50 più simili, e la prova ' +
+     'della regola resta il backtest.'],
+    ['Has this happened before?', 'For the company’s latest insider purchase, the five most similar situations across every company followed, since 2016, ' +
+     'and the price over the next three months, alone and against the sector. A situation starts with the first purchase after 90 days without any and ' +
+     'takes in the following 30 days; it is read on the day of the last purchase. Similar means: how many people bought, whether a top executive is among ' +
+     'them, how much they spent, how the price had moved over the six months and the month before, and how far it was from its one-year high; another ' +
+     'sector counts as further away. At most two situations from the same company. Five cases are a story: that is why the 50 most similar sit beside ' +
+     'them, and the test of the rule remains the backtest.']],
 
   ['cascata', 'scheda', ['Da 50 al punteggio', 'Il punteggio è la media pesata dei sotto-punteggi che hanno dati. Quindi ogni voce sposta il ' +
      'totale di (suo peso ÷ pesi disponibili) × (suo valore − 50): una voce a 62 che pesa il 35% aggiunge 4,2 punti, una a 35 che pesa il 20% ne ' +
@@ -5245,6 +5400,14 @@ var HELP = [
     ['The insiders', 'The people who have bought shares of their own company since 2016, and how their purchases went: the stock against its ' +
      'sector over the next 60 sessions. Purchases within 90 days of the first are one campaign. The same name at several companies is the ' +
      'same person.']],
+  ['hall', 'ins', ['La hall of fame degli insider', 'La classifica delle persone con almeno tre campagne di acquisto misurate. Ogni campagna (acquisti ' +
+     'entro 90 giorni dal primo) vale il rendimento del titolo contro il suo settore nelle 60 sedute dopo. La classifica usa la media prudente: la ' +
+     'somma diviso il numero di campagne più tre, così tre colpi fortunati non bastano a salire in cima. Sotto, la prova: la classifica rifatta con le ' +
+     'sole campagne fino a fine 2021, e com’è andata dopo ai primi e agli ultimi venti. Se le linee si avvicinano, la bravura di prima non si ripete.'],
+    ['The insider hall of fame', 'The ranking of people with at least three measured buying campaigns. Each campaign (purchases within 90 days of the ' +
+     'first) counts as the stock’s return against its sector over the next 60 sessions. The ranking uses the cautious average: the sum divided by the ' +
+     'number of campaigns plus three, so three lucky shots are not enough to reach the top. Below, the test: the ranking redone with campaigns up to the ' +
+     'end of 2021 only, and how the top and bottom twenty did afterwards. If the lines converge, earlier skill does not repeat.']],
   ['ins-prova', 'ins', ['Chi ha comprato bene continua?', 'Per ogni campagna si guarda solo il passato già noto quel giorno (le campagne finite ' +
      'da almeno 91 giorni) e la si mette in un gruppo: senza passato, passato positivo, passato negativo. Se il passato positivo non fa meglio, ' +
      'la bravura non dura, e la formula non pesa gli acquisti con lo storico. L’errore standard è raggruppato per persona.'],
@@ -5634,8 +5797,8 @@ function swBind(){
 var FIND = { open: false, i: 0, rows: [] };
 
 function findPages(){
-  return [['home', T('Home', 'Home')], ['aziende', T('Le aziende', 'Companies')], ['radar', 'Radar'], ['confronto', T('Confronta', 'Compare')],
-          ['backtest', 'Backtest'], ['portafoglio', T('Portafoglio', 'Portfolio')], ['insider', T('Gli insider', 'Insiders')],
+  return [['home', T('Home', 'Home')], ['aziende', T('Le aziende', 'Companies')], ['radar', 'Radar'], ['stati', T('La mappa degli Stati Uniti', 'Map of the United States')], ['confronto', T('Confronta', 'Compare')],
+          ['backtest', 'Backtest'], ['portafoglio', T('Portafoglio', 'Portfolio')], ['insider', T('Gli insider', 'Insiders')], ['hall', T('La hall of fame degli insider', 'The insider hall of fame')],
           ['storia', T('Vent’anni di insider', 'Twenty years of insiders')], ['gioco', T('Batti gli insider', 'Beat the insiders')],
           ['calendario', T('Calendario delle trimestrali', 'Earnings calendar')], ['guida', T('Come funziona', 'How it works')], ['stato', T('Stato dei dati', 'Data status')]];
 }
@@ -6058,6 +6221,101 @@ function cascade(s){
         ' No data: ' + miss.map(function(x){ return txt(x.name); }).join(', ') + '; their weight went to the others.') : '') + '</p>' +
     '<div class="pxw"><svg class="casc" viewBox="0 0 ' + W + ' ' + H + '" role="img" aria-label="' + esc(rows.map(function(r){
       return txt(r.x.name) + ' ' + (r.c >= 0 ? '+' : '') + r.c.toFixed(1); }).join('; ')) + '">' + g + '</svg></div></div>';
+}
+
+/* È già successo: le situazioni più simili all'ultimo acquisto degli insider (pipeline/analoghi.py) */
+function pc(v, d){ return (typeof v === 'number' && isFinite(v)) ? sg(v * 100, d === undefined ? 0 : d) + '%' : '—'; }
+function anMini(path, o, cls, ask){
+  var W = 200, H = 74, P = 4, all = path.slice(), lo = Math.min.apply(null, all), hi = Math.max.apply(null, all);
+  var pad = (hi - lo) * 0.12 || 4; lo -= pad; hi += pad;
+  var n = ask ? Math.round(o * (126 + 63) / 126) + 1 : path.length;   // per «oggi» lo spazio dei tre mesi resta vuoto
+  var X = function(i){ return P + i / Math.max(1, n - 1) * (W - 2 * P); }, Y = function(v){ return P + (hi - v) / (hi - lo) * (H - 2 * P); };
+  var pre = '', post = '';
+  path.forEach(function(v, i){
+    var pt = X(i).toFixed(1) + ',' + Y(v).toFixed(1);
+    if (i <= o) pre += (i ? 'L' : 'M') + pt;
+    if (i >= o) post += (i === o ? 'M' : 'L') + pt;
+  });
+  var xa = X(o).toFixed(1), y100 = Y(100).toFixed(1);
+  var g = '<line class="anbase" x1="' + P + '" x2="' + (W - P) + '" y1="' + y100 + '" y2="' + y100 + '"/>' +
+    '<line class="anmark" x1="' + xa + '" x2="' + xa + '" y1="2" y2="' + (H - 2) + '"/>' +
+    '<path class="anpre" d="' + pre + '" pathLength="1"/>';
+  if (ask) g += '<rect class="anask" x="' + (+xa + 4) + '" y="4" width="' + (W - P - xa - 4).toFixed(1) + '" height="' + (H - 8) + '" rx="6"/>' +
+    '<text class="anq" x="' + ((+xa + W) / 2).toFixed(1) + '" y="' + (H / 2 + 7) + '" text-anchor="middle">?</text>';
+  else if (post) g += '<path class="anpost ' + cls + '" d="' + post + '" pathLength="1"/>' +
+    '<circle class="andot ' + cls + '" cx="' + X(path.length - 1).toFixed(1) + '" cy="' + Y(path[path.length - 1]).toFixed(1) + '" r="3"/>';
+  return '<svg class="anmini" viewBox="0 0 ' + W + ' ' + H + '" aria-hidden="true">' + g + '</svg>';
+}
+function anFacts(m){
+  return '<div class="anfacts"><span>' + m.people + ' ' + (m.people === 1 ? T('persona', 'person') : T('persone', 'people')) + '</span>' +
+    (m.senior ? '<span>' + T('dirigente apicale', 'top executive') + '</span>' : '') +
+    '<span>' + mny(m.value) + '</span><span>' + T('sei mesi prima ', 'six months before ') + pc(m.mom6) + '</span></div>';
+}
+function analogCard(d){
+  var A = d.analogs, tk = (d.company || {}).ticker || '';
+  if (!A || !A.near || !A.near.length) return '';
+  var m0 = A.now, w = A.wide || {}, R = A.rules || {};
+  var lead = (m0.recent ? T('L’ultimo acquisto degli insider di ' + tk + ' è del ', 'The latest insider purchase at ' + tk + ' was on ')
+                        : T('Negli ultimi 90 giorni gli insider di ' + tk + ' non hanno comprato; l’ultimo acquisto è del ',
+                            'Insiders at ' + tk + ' have not bought in the last 90 days; the latest purchase was on ')) +
+    day(m0.anchor) + ': ' + m0.people + ' ' + (m0.people === 1 ? T('persona', 'person') : T('persone', 'people')) +
+    (m0.senior ? T(', con un dirigente apicale', ', including a top executive') : '') + ', ' + mny(m0.value) +
+    T(', con il titolo a ' + pc(m0.mom6) + ' nei sei mesi prima e a ' + pc(m0.dd) + ' dal massimo dell’anno. ',
+      ', with the stock at ' + pc(m0.mom6) + ' over the six months before and ' + pc(m0.dd) + ' from its one-year high. ') +
+    T('Fra gli acquisti di tutte le aziende seguite, ecco i cinque che più gli somigliano e com’è andata nei tre mesi dopo.',
+      'Among the purchases at every company followed, here are the five most like it, and how the next three months went.');
+  var tiles = '<div class="antile now"><div class="anhd"><b>' + esc(tk) + '</b><span>' + T('oggi', 'now') + '</span></div>' +
+    '<div class="annm">' + esc(monthYear(m0.anchor)) + '</div>' +
+    anMini(A.now_path || A.near[0].path.map(function(){ return 100; }), 0, '', true) + anFacts(m0) +
+    '<div class="anout"><b>?</b><span>' + T('i prossimi tre mesi', 'the next three months') + '</span></div></div>';
+  // per «oggi» non c'è il percorso nella scheda: si costruisce dai prezzi della scheda stessa
+  var ser = ((d.price || {}).series || []).filter(function(r){ return r[1]; }), k = -1;
+  for (var i = 0; i < ser.length; i++) if (ser[i][0] <= m0.anchor) k = i;
+  if (k > 20) {
+    var step = R.step || 3, pts = [];
+    for (var j = k; j >= Math.max(0, k - (R.pre || 126)); j -= step) pts.unshift(ser[j][1] / ser[k][1] * 100);
+    var after = [];
+    for (j = k + step; j < ser.length && j <= k + (R.horizon || 63); j += step) after.push(ser[j][1] / ser[k][1] * 100);
+    tiles = tiles.replace(/<svg class="anmini"[\s\S]*?<\/svg>/, anMiniNow(pts, after, R));
+  }
+  tiles += A.near.map(function(m, i){
+    var cls = m.r3 == null ? '' : m.r3 >= 0 ? 'up' : 'dn';
+    return '<a class="antile" href="#' + esc(m.t) + '" style="animation-delay:' + (80 + i * 90) + 'ms"><div class="anhd"><b>' + esc(m.t) + '</b><span>' +
+      esc(monthYear(m.anchor)) + '</span></div><div class="annm">' + esc(m.name) + '</div>' +
+      anMini(m.path, m.o, cls) + anFacts(m) +
+      '<div class="anout ' + cls + '"><b>' + pc(m.r3) + '</b><span>' + T('in tre mesi', 'in three months') +
+      (m.rel != null ? T('; contro il settore ', '; against its sector ') + pc(m.rel) : '') + '</span></div></a>';
+  }).join('');
+  var ups = A.near.filter(function(m){ return m.r3 > 0; }).length;
+  var sum = w.n ? '<div class="anwide">' +
+      '<div><b>' + w.up + '%</b><span>' + T('delle ' + w.n + ' situazioni più simili: il titolo è salito nei tre mesi dopo',
+        'of the ' + w.n + ' most similar situations: the stock rose over the next three months') + '</span></div>' +
+      '<div><b>' + pc(w.med, 1) + '</b><span>' + T('la mediana, in tre mesi', 'the median, over three months') + '</span></div>' +
+      (w.up_rel != null ? '<div><b>' + w.up_rel + '%</b><span>' + T('hanno fatto meglio del loro settore; mediana ', 'beat their sector; median ') +
+        pc(w.med_rel, 1) + '</span></div>' : '') + '</div>' : '';
+  return '<div class="card ancard"><h2>' + T('È già successo?', 'Has this happened before?') + hq('analoghi') + '</h2><p class="sub">' + esc(lead) + '</p>' +
+    '<div class="angrid">' + tiles + '</div>' + sum +
+    '<p class="sub" style="margin-top:12px">' + T((ups === 5 ? 'Tutti e cinque sono saliti. ' : ups === 0 ? 'Nessuno dei cinque è salito. ' : 'Dei cinque, ' + ups + (ups === 1 ? ' è salito. ' : ' sono saliti. ')) + 'Cinque casi sono un racconto, non una previsione: per questo accanto ci sono le ' +
+      (w.n || R.wide) + ' situazioni più simili, e la prova vera della regola è nella pagina Backtest. Simile vuol dire: quante persone, se c’è un dirigente apicale, quanto hanno speso, ' +
+      'come si era mosso il prezzo prima e quanto era lontano dal massimo dell’anno, con il settore a parità. Confronto fatto su ' + (R.pool || 0).toLocaleString(LOC) + ' episodi.',
+      (ups === 5 ? 'All five rose. ' : ups === 0 ? 'None of the five rose. ' : 'Of the five, ' + ups + ' rose. ') + 'Five cases are a story, not a forecast: that is why the ' + (w.n || R.wide) + ' most similar situations sit beside them, and the real test of the rule is on the Backtest page. ' +
+      'Similar means: how many people, whether a top executive is among them, how much they spent, how the price had moved before and how far it was from its one-year high, sector being equal. Compared across ' +
+      (R.pool || 0).toLocaleString(LOC) + ' episodes.') + '</p></div>';
+}
+function anMiniNow(pre, after, R){
+  var W = 200, H = 74, P = 4, all = pre.concat(after), lo = Math.min.apply(null, all), hi = Math.max.apply(null, all);
+  var pad = (hi - lo) * 0.12 || 4; lo -= pad; hi += pad;
+  var n = pre.length + Math.round((R.horizon || 63) / (R.step || 3));
+  var X = function(i){ return P + i / Math.max(1, n - 1) * (W - 2 * P); }, Y = function(v){ return P + (hi - v) / (hi - lo) * (H - 2 * P); };
+  var o = pre.length - 1, d1 = pre.map(function(v, i){ return (i ? 'L' : 'M') + X(i).toFixed(1) + ',' + Y(v).toFixed(1); }).join('');
+  var d2 = after.length ? 'M' + X(o).toFixed(1) + ',' + Y(100).toFixed(1) + after.map(function(v, i){ return 'L' + X(o + 1 + i).toFixed(1) + ',' + Y(v).toFixed(1); }).join('') : '';
+  var xa = X(o), xe = X(o + after.length), y100 = Y(100).toFixed(1);
+  return '<svg class="anmini" viewBox="0 0 ' + W + ' ' + H + '" aria-hidden="true">' +
+    '<line class="anbase" x1="' + P + '" x2="' + (W - P) + '" y1="' + y100 + '" y2="' + y100 + '"/>' +
+    '<line class="anmark" x1="' + xa.toFixed(1) + '" x2="' + xa.toFixed(1) + '" y1="2" y2="' + (H - 2) + '"/>' +
+    '<path class="anpre" d="' + d1 + '" pathLength="1"/>' + (d2 ? '<path class="anpost so" d="' + d2 + '" pathLength="1"/>' : '') +
+    (W - P - xe > 18 ? '<rect class="anask" x="' + (xe + 4).toFixed(1) + '" y="4" width="' + (W - P - xe - 4).toFixed(1) + '" height="' + (H - 8) + '" rx="6"/>' +
+      '<text class="anq" x="' + ((xe + W) / 2).toFixed(1) + '" y="' + (H / 2 + 7) + '" text-anchor="middle">?</text>' : '') + '</svg>';
 }
 
 // il punteggio nei giorni, dal registro delle previsioni (site/history.csv)
@@ -6573,6 +6831,415 @@ function renderCalendar(){
         'Dates from Alpha Vantage, refreshed daily; companies can move them. The colour is today’s verdict.') + '</p></div>';
 }
 
+/* ------------------------------------------------------------------ la mappa degli Stati Uniti */
+// Un cartogramma a tessere: ogni stato è un quadrato della stessa misura, al suo posto approssimato.
+// Così il Delaware e il New Jersey, dove hanno sede tante aziende, si vedono quanto il Texas.
+var USG = { AK:[0,0], ME:[11,0], WI:[6,1], VT:[10,1], NH:[11,1], WA:[1,2], ID:[2,2], MT:[3,2], ND:[4,2], MN:[5,2], IL:[6,2], MI:[7,2],
+  NY:[9,2], MA:[10,2], OR:[1,3], NV:[2,3], WY:[3,3], SD:[4,3], IA:[5,3], IN:[6,3], OH:[7,3], PA:[8,3], NJ:[9,3], CT:[10,3], RI:[11,3],
+  CA:[1,4], UT:[2,4], CO:[3,4], NE:[4,4], MO:[5,4], KY:[6,4], WV:[7,4], VA:[8,4], MD:[9,4], DE:[10,4], AZ:[2,5], NM:[3,5], KS:[4,5],
+  AR:[5,5], TN:[6,5], NC:[7,5], SC:[8,5], DC:[9,5], OK:[4,6], LA:[5,6], MS:[6,6], AL:[7,6], GA:[8,6], HI:[0,7], TX:[4,7], FL:[9,7] };
+var USN = { AL:'Alabama', AK:'Alaska', AZ:'Arizona', AR:'Arkansas', CA:'California', CO:'Colorado', CT:'Connecticut', DE:'Delaware',
+  DC:['Distretto di Columbia', 'District of Columbia'], FL:'Florida', GA:'Georgia', HI:'Hawaii', ID:'Idaho', IL:'Illinois', IN:'Indiana', IA:'Iowa',
+  KS:'Kansas', KY:'Kentucky', LA:'Louisiana', ME:'Maine', MD:'Maryland', MA:'Massachusetts', MI:'Michigan', MN:'Minnesota', MS:'Mississippi',
+  MO:'Missouri', MT:'Montana', NE:'Nebraska', NV:'Nevada', NH:'New Hampshire', NJ:'New Jersey', NM:['Nuovo Messico', 'New Mexico'], NY:'New York',
+  NC:['Carolina del Nord', 'North Carolina'], ND:['Dakota del Nord', 'North Dakota'], OH:'Ohio', OK:'Oklahoma', OR:'Oregon', PA:'Pennsylvania',
+  RI:'Rhode Island', SC:['Carolina del Sud', 'South Carolina'], SD:['Dakota del Sud', 'South Dakota'], TN:'Tennessee', TX:'Texas', UT:'Utah',
+  VT:'Vermont', VA:'Virginia', WA:'Washington', WV:['Virginia Occidentale', 'West Virginia'], WI:'Wisconsin', WY:'Wyoming' };
+function usName(st){ var n = USN[st]; return Array.isArray(n) ? T(n[0], n[1]) : (n || st); }
+var MP = { mode: '90', i: -1, sel: null, play: null, speed: 1, data: null };
+
+function mpData(){
+  if (MP.data) return MP.data;
+  var cs = IDX.companies || [], co = {}, months = {}, today = (IDX.generated_at || new Date().toISOString()).slice(0, 10);
+  cs.forEach(function(c){ co[c.ticker] = c; });
+  var cut90 = new Date(new Date(today + 'T12:00:00Z') - 90 * 864e5).toISOString().slice(0, 10);
+  var by = {}, seen = {}, first = '9999';
+  PPL.people.forEach(function(p){
+    var rows = p.b.map(function(b){ return [b[0], b[1], b[3]]; }).concat(p.p.map(function(x){ return [x[0], x[1], x[2]]; }));
+    rows.forEach(function(r){
+      var k = p.k + '|' + r[0] + '|' + r[1];
+      if (seen[k] || !co[r[1]]) return;               // lo stesso giorno della stessa persona è un acquisto solo
+      seen[k] = 1;
+      var m = r[0].slice(0, 7);
+      if (m < first) first = m;
+      var c = by[r[1]] || (by[r[1]] = { m: {}, p90: {}, v90: 0 });
+      var x = c.m[m] || (c.m[m] = { p: {}, v: 0 });
+      x.p[p.k] = 1; x.v += r[2] || 0;
+      if (r[0] >= cut90) { c.p90[p.k] = 1; c.v90 += r[2] || 0; }
+    });
+  });
+  var list = [], y = +first.slice(0, 4), mo = +first.slice(5, 7), last = today.slice(0, 7);
+  while (true) {
+    var key = y + '-' + (mo < 10 ? '0' : '') + mo;
+    list.push(key);
+    if (key >= last || list.length > 400) break;
+    mo++; if (mo > 12) { mo = 1; y++; }
+  }
+  var st = {}, abroad = {}, nohq = 0;
+  cs.forEach(function(c){
+    var h = c.hq;
+    if (!h) { nohq++; return; }
+    if (!h.st || !USG[h.st]) { (abroad[h.country || '?'] = abroad[h.country || '?'] || []).push(c.ticker); return; }
+    (st[h.st] = st[h.st] || []).push(c.ticker);
+  });
+  var tot = list.map(function(m){
+    var v = 0, ppl = {};
+    Object.keys(by).forEach(function(t){ var x = by[t].m[m]; if (x) { v += x.v; for (var k in x.p) ppl[k] = 1; } });
+    return { v: v, n: Object.keys(ppl).length };
+  });
+  MP.data = { co: co, by: by, months: list, tot: tot, st: st, abroad: abroad, nohq: nohq, today: today };
+  return MP.data;
+}
+// per una tessera, nella finestra scelta: persone, dollari, aziende che hanno comprato
+function mpWin(t){
+  var D = MP.data, c = D.by[t];
+  if (!c) return { n: 0, v: 0 };
+  if (MP.mode === '90') return { n: Object.keys(c.p90).length, v: c.v90 };
+  var x = c.m[D.months[MP.i]];
+  return x ? { n: Object.keys(x.p).length, v: x.v } : { n: 0, v: 0 };
+}
+function mpState(st){
+  var D = MP.data, n = 0, v = 0, cos = 0, ppl = {};
+  (D.st[st] || []).forEach(function(t){
+    var c = D.by[t], w = mpWin(t);
+    if (w.n) cos++;
+    v += w.v;
+    if (c) {
+      var src = MP.mode === '90' ? c.p90 : ((c.m[D.months[MP.i]] || {}).p || {});
+      for (var k in src) ppl[k] = 1;
+    }
+  });
+  return { n: Object.keys(ppl).length, v: v, cos: cos };
+}
+function mpSvg(){
+  var D = MP.data, nar = window.innerWidth < 620, S = 76, G = 6, W = 12 * S, H = 8 * S;
+  var vmax = 1;
+  Object.keys(USG).forEach(function(k){ var x = mpState(k); if (x.v > vmax) vmax = x.v; });
+  MP.vmax = vmax;
+  var g = Object.keys(USG).map(function(k){
+    var p = USG[k], x = p[0] * S, y = p[1] * S, w = S - G, ts = D.st[k] || [], sx = mpState(k);
+    var a = sx.v > 0 ? 0.18 + 0.82 * Math.log(1 + sx.v) / Math.log(1 + vmax) : 0;
+    var dots = '';
+    if (!nar && ts.length) {
+      var sp = Math.min(8, Math.sqrt(58 * 36 / ts.length)), cols = Math.max(1, Math.floor(58 / sp)), r = Math.max(1.4, Math.min(2.9, sp * 0.36));
+      ts.slice().sort(function(a, b){ return mpWin(b).v - mpWin(a).v || a.localeCompare(b); }).forEach(function(t, i){
+        var c = D.co[t], won = mpWin(t).n > 0;
+        dots += '<circle class="mpd' + (won ? ' on' : '') + '" cx="' + (x + 9 + (i % cols) * sp + sp / 2 - 4).toFixed(1) + '" cy="' + (y + 30 + Math.floor(i / cols) * sp).toFixed(1) +
+          '" r="' + r.toFixed(1) + '" style="fill:' + (MP.mode === '90' ? tone(c.score) : won ? 'var(--gold)' : 'var(--ink3)') + '"/>';
+      });
+    }
+    return '<g class="mpt' + (ts.length ? '' : ' none') + (MP.sel === k ? ' sel' : '') + '" data-st="' + k + '" tabindex="0" role="button" aria-label="' +
+      esc(usName(k) + ': ' + ts.length + T(' aziende', ' companies') + (sx.n ? ', ' + sx.n + T(' persone hanno comprato', ' people bought') : '')) + '">' +
+      '<rect class="mpbg" x="' + x + '" y="' + y + '" width="' + w + '" height="' + w + '" rx="9"/>' +
+      '<rect class="mpfill" x="' + x + '" y="' + y + '" width="' + w + '" height="' + w + '" rx="9" style="opacity:' + a.toFixed(2) + '"/>' +
+      (sx.n && MP.mode === 'm' ? '<rect class="mppulse" x="' + x + '" y="' + y + '" width="' + w + '" height="' + w + '" rx="9"/>' : '') +
+      (nar ? '<text class="mpk" x="' + (x + w / 2) + '" y="' + (y + w / 2 + 8) + '" text-anchor="middle" style="font-size:22px">' + k + '</text>'
+           : '<text class="mpk" x="' + (x + 8) + '" y="' + (y + 18) + '">' + k + '</text>') +
+      (!nar && ts.length ? '<text class="mpc" x="' + (x + w - 8) + '" y="' + (y + 18) + '" text-anchor="end">' + ts.length + '</text>' : '') +
+      dots + '</g>';
+  }).join('');
+  return '<svg class="mpsvg" viewBox="-2 -2 ' + (W + 4) + ' ' + (H + 4) + '" role="group" aria-label="' + esc(T('Mappa degli stati', 'Map of the states')) + '">' + g + '</svg>';
+}
+function mpCaption(){
+  var D = MP.data, sts = 0, n = 0, v = 0, ppl = {};
+  Object.keys(USG).forEach(function(k){ var x = mpState(k); if (x.n) sts++; v += x.v; });
+  Object.keys(D.by).forEach(function(t){
+    var c = D.by[t], src = MP.mode === '90' ? c.p90 : ((c.m[D.months[MP.i]] || {}).p || {});
+    if (D.co[t] && D.co[t].hq && D.co[t].hq.st) for (var k in src) ppl[k] = 1;
+  });
+  n = Object.keys(ppl).length;
+  var when = MP.mode === '90' ? T('Negli ultimi 90 giorni', 'Over the last 90 days') : monthYear(D.months[MP.i] + '-15').replace(/^./, function(c){ return c.toUpperCase(); });
+  return '<b>' + esc(when) + '</b> ' + (n ? T(n + (n === 1 ? ' persona ha' : ' persone hanno') + ' comprato azioni della propria azienda in ' + sts + (sts === 1 ? ' stato' : ' stati') + ', per ' + mny(v) + '.',
+    n + (n === 1 ? ' person' : ' people') + ' bought shares of their own company in ' + sts + (sts === 1 ? ' state' : ' states') + ', for ' + mny(v) + '.')
+    : T('nessun acquisto degli insider fra le aziende seguite.', 'no insider purchases among the companies followed.'));
+}
+function mpPanel(){
+  var D = MP.data;
+  if (MP.sel) {
+    var k = MP.sel, ts = (D.st[k] || []).slice().sort(function(a, b){ return mpWin(b).v - mpWin(a).v || (D.co[b].score || 0) - (D.co[a].score || 0); });
+    var sx = mpState(k);
+    return '<div class="mphd"><b>' + esc(usName(k)) + '</b><button type="button" class="mpx" data-mpx aria-label="' + esc(T('Chiudi', 'Close')) + '">×</button></div>' +
+      '<p class="mpsub">' + ts.length + (ts.length === 1 ? T(' azienda ha qui la sede', ' company is based here') : T(' aziende hanno qui la sede', ' companies are based here')) +
+      (sx.n ? T('; ' + sx.n + (sx.n === 1 ? ' persona ha' : ' persone hanno') + ' comprato in ' + sx.cos + (sx.cos === 1 ? ' azienda' : ' aziende') + ', per ' + mny(sx.v),
+                '; ' + sx.n + (sx.n === 1 ? ' person' : ' people') + ' bought at ' + sx.cos + (sx.cos === 1 ? ' company' : ' companies') + ', for ' + mny(sx.v)) : '') + '.</p>' +
+      '<div class="mplist">' + ts.slice(0, 14).map(function(t){
+        var c = D.co[t], w = mpWin(t);
+        return '<a href="#' + esc(t) + '" class="' + (w.n ? 'on' : '') + '"><em style="color:' + tone(c.score) + '">' + (c.score == null ? '—' : c.score) + '</em>' +
+          '<span><b>' + esc(t) + '</b><small>' + esc((c.hq && c.hq.city) || c.name) + '</small></span>' +
+          '<i>' + (w.n ? w.n + ' · ' + mny(w.v) : '') + '</i></a>';
+      }).join('') + (ts.length > 14 ? '<p class="mpsub">' + T('e altre ' + (ts.length - 14), 'and ' + (ts.length - 14) + ' more') + '</p>' : '') + '</div>';
+  }
+  var rank = Object.keys(USG).map(function(k){ return [k, mpState(k)]; }).filter(function(r){ return r[1].v > 0; })
+    .sort(function(a, b){ return b[1].v - a[1].v; }).slice(0, 8);
+  var top = rank.length ? rank[0][1].v : 1;
+  return '<div class="mphd"><b>' + T('Dove si compra di più', 'Where buying is heaviest') + '</b></div>' +
+    '<p class="mpsub">' + T('Tocca uno stato per vedere le sue aziende.', 'Tap a state to see its companies.') + '</p>' +
+    (rank.length ? '<div class="mprank">' + rank.map(function(r, i){
+      return '<button type="button" data-st="' + r[0] + '" style="animation-delay:' + (i * 50) + 'ms"><span>' + esc(usName(r[0])) + '</span>' +
+        '<i><s style="width:' + Math.max(3, r[1].v / top * 100).toFixed(1) + '%"></s></i><em>' + mny(r[1].v) + '</em></button>';
+    }).join('') + '</div>' : '<p class="mpsub">' + T('In questo periodo nessun acquisto.', 'No purchases in this period.') + '</p>');
+}
+function mpTimeline(){
+  var D = MP.data, n = D.months.length, nar = window.innerWidth < 620, W = nar ? 400 : 900, H = nar ? 60 : 64, B = nar ? 18 : 16, vmax = Math.max.apply(null, D.tot.map(function(x){ return x.v; })) || 1;
+  var bw = (W - 2) / n, g = '';
+  D.tot.forEach(function(x, i){
+    var h = Math.sqrt(x.v / vmax) * (H - B - 4);
+    g += '<rect class="mptb' + (MP.mode === 'm' && i === MP.i ? ' on' : '') + '" x="' + (1 + i * bw).toFixed(1) + '" y="' + (H - B - h).toFixed(1) + '" width="' + Math.max(1, bw - 1).toFixed(1) + '" height="' + Math.max(.5, h).toFixed(1) + '"/>';
+    if (D.months[i].slice(5) === '01' && (!nar || +D.months[i].slice(0, 4) % 2 === 0)) g += '<text class="pxlab" x="' + (1 + i * bw).toFixed(1) + '" y="' + (H - 3) + '">' + D.months[i].slice(0, 4) + '</text>';
+  });
+  if (MP.mode === 'm') g += '<line class="mphead" x1="' + (1 + (MP.i + .5) * bw).toFixed(1) + '" x2="' + (1 + (MP.i + .5) * bw).toFixed(1) + '" y1="0" y2="' + (H - B) + '"/>';
+  return '<svg class="mptl" id="mptl" viewBox="0 0 ' + W + ' ' + H + '" role="slider" tabindex="0" aria-label="' + esc(T('Mese', 'Month')) + '" aria-valuemin="0" aria-valuemax="' + (n - 1) +
+    '" aria-valuenow="' + Math.max(0, MP.i) + '">' + g + '</svg>';
+}
+function mpPaint(){
+  var box = document.getElementById('mp');
+  if (!box || !MP.data) return;
+  document.getElementById('mpmap').innerHTML = mpSvg();
+  document.getElementById('mpcap').innerHTML = mpCaption();
+  document.getElementById('mppanel').innerHTML = mpPanel();
+  document.getElementById('mptlw').innerHTML = mpTimeline();
+  [].forEach.call(box.querySelectorAll('[data-mode]'), function(b){ b.setAttribute('aria-pressed', String(b.dataset.mode === MP.mode)); });
+  var pb = document.getElementById('mpplay');
+  if (pb) pb.innerHTML = MP.play ? '❚❚ ' + T('Pausa', 'Pause') : '▶ ' + T('Guarda i mesi', 'Play the months');
+}
+function mpStop(){ if (MP.play) { clearInterval(MP.play); MP.play = null; } }
+function mpGo(){
+  var D = MP.data;
+  if (MP.play) { mpStop(); mpPaint(); return; }
+  MP.mode = 'm';
+  if (MP.i < 0 || MP.i >= D.months.length - 1) MP.i = 0;
+  MP.play = setInterval(function(){
+    if (!document.getElementById('mp')) return mpStop();
+    if (MP.i >= D.months.length - 1) { mpStop(); mpPaint(); return; }
+    MP.i++; mpPaint();
+  }, 520 / MP.speed);
+  mpPaint();
+}
+function mpBind(){
+  var box = document.getElementById('mp');
+  box.addEventListener('click', function(e){
+    var t = e.target.closest('[data-st]'), m = e.target.closest('[data-mode]'), sp = e.target.closest('[data-sp]');
+    if (e.target.closest('[data-mpx]')) { MP.sel = null; return mpPaint(); }
+    if (t) { MP.sel = MP.sel === t.dataset.st ? null : t.dataset.st; return mpPaint(); }
+    if (m) { mpStop(); MP.mode = m.dataset.mode; if (MP.mode === 'm' && MP.i < 0) MP.i = MP.data.months.length - 1; return mpPaint(); }
+    if (sp) {
+      MP.speed = +sp.dataset.sp;
+      [].forEach.call(box.querySelectorAll('[data-sp]'), function(b){ b.setAttribute('aria-pressed', String(b === sp)); });
+      if (MP.play) { mpStop(); mpGo(); }
+      return;
+    }
+    if (e.target.closest('#mpplay')) return mpGo();
+  });
+  box.addEventListener('keydown', function(e){
+    var t = e.target.closest('.mpt');
+    if (t && (e.key === 'Enter' || e.key === ' ')) { e.preventDefault(); MP.sel = MP.sel === t.dataset.st ? null : t.dataset.st; mpPaint(); }
+    if (e.target.id === 'mptl' && (e.key === 'ArrowLeft' || e.key === 'ArrowRight')) {
+      e.preventDefault(); mpStop(); MP.mode = 'm';
+      MP.i = Math.max(0, Math.min(MP.data.months.length - 1, (MP.i < 0 ? MP.data.months.length - 1 : MP.i) + (e.key === 'ArrowLeft' ? -1 : 1)));
+      mpPaint(); document.getElementById('mptl').focus();
+    }
+  });
+  function scrub(e){
+    var sv = document.getElementById('mptl');
+    if (!sv) return;
+    var r = sv.getBoundingClientRect(), n = MP.data.months.length;
+    var i = Math.max(0, Math.min(n - 1, Math.floor((e.clientX - r.left) / r.width * n)));
+    if (i === MP.i && MP.mode === 'm') return;
+    mpStop(); MP.mode = 'm'; MP.i = i; mpPaint();
+  }
+  var down = false;
+  box.addEventListener('pointerdown', function(e){ if (e.target.closest('#mptl')) { down = true; scrub(e); } });
+  window.addEventListener('pointermove', function(e){ if (down) scrub(e); });
+  window.addEventListener('pointerup', function(){ down = false; });
+}
+function renderMap(){
+  mpStop();
+  app.innerHTML = navBar('stati') +
+    '<div class="card hero mph"><h1>' + T('Dove comprano gli insider', 'Where insiders buy') + hq('stati') + '</h1>' +
+    '<p class="lead">' + T('Le aziende seguite, ciascuna nello stato della sua sede, con i dati della SEC. Ogni stato è un quadrato della stessa misura: ' +
+      'più è acceso, più gli insider delle sue aziende hanno comprato. Premi ▶ e guarda i mesi passare dal 2016 a oggi.',
+      'The companies followed, each in the state of its headquarters, from SEC data. Every state is a square of the same size: the brighter it is, ' +
+      'the more insiders at its companies bought. Press ▶ and watch the months go by from 2016 to today.') + '</p>' +
+    '<div id="mp" class="mp"><div class="mpbar"><div class="evp" role="group">' +
+      '<button type="button" class="gf" data-mode="90">' + T('Ultimi 90 giorni', 'Last 90 days') + '</button>' +
+      '<button type="button" class="gf" data-mode="m">' + T('Mese per mese', 'Month by month') + '</button></div>' +
+      '<button type="button" class="btn" id="mpplay"></button>' +
+      '<div class="evp" role="group" aria-label="' + esc(T('Velocità', 'Speed')) + '">' + [1, 2, 4].map(function(v){
+        return '<button type="button" class="gf" data-sp="' + v + '" aria-pressed="' + (MP.speed === v) + '">' + v + '×</button>'; }).join('') + '</div></div>' +
+    '<p class="mpcap" id="mpcap" aria-live="polite"></p>' +
+    '<div class="mpgrid"><div class="mpmap" id="mpmap"><div class="gmload">' + T('Carico gli acquisti…', 'Loading the purchases…') + '</div></div>' +
+      '<aside class="mppanel" id="mppanel"></aside></div>' +
+    '<div class="mptlw" id="mptlw"></div>' +
+    '<div class="mpleg"><span><i class="mpsw a"></i>' + T('più acquisti', 'more buying') + '</span><span><i class="mpsw b"></i>' + T('nessun acquisto', 'no buying') + '</span>' +
+      '<span><i class="mpdot"></i>' + T('un punto per azienda: il colore è il verdetto; nel mese per mese, oro se gli insider hanno comprato',
+        'one dot per company: the colour is the verdict; month by month, gold if insiders bought') + '</span></div>' +
+    '<p class="mpsub" id="mpabroad"></p></div></div>';
+  withPeopleQuiet(function(){
+    var D = mpData();
+    if (!document.getElementById('mp')) return;
+    var known = Object.keys(D.st).reduce(function(a, k){ return a + D.st[k].length; }, 0);
+    if (!known) {
+      document.getElementById('mpmap').innerHTML = '<div class="gmload">' + T('Le sedi delle aziende arrivano con il prossimo aggiornamento dei dati.',
+        'Company headquarters arrive with the next data update.') + '</div>';
+      return;
+    }
+    var ab = Object.keys(D.abroad).sort();
+    document.getElementById('mpabroad').innerHTML = (ab.length ? T('Fuori dagli Stati Uniti: ', 'Outside the United States: ') + ab.map(function(k){
+      return esc(k) + ' (' + D.abroad[k].map(function(t){ return '<a href="#' + esc(t) + '">' + esc(t) + '</a>'; }).join(', ') + ')'; }).join('; ') + '. ' : '') +
+      (D.nohq ? T('Senza sede nei dati: ' + D.nohq + (D.nohq === 1 ? ' azienda.' : ' aziende.'), 'No headquarters in the data: ' + D.nohq + (D.nohq === 1 ? ' company.' : ' companies.')) : '');
+    mpPaint();
+    mpBind();
+  });
+}
+
+/* ------------------------------------------------------------------ la hall of fame */
+// Le campagne di una persona con la data, l'importo e le aziende: un giorno della stessa azienda è un acquisto solo.
+function hfCamps(p){
+  if (p.hc) return p.hc;
+  var seen = {}, rows = [];
+  p.b.forEach(function(b){ var k = b[0] + b[1]; if (!seen[k]) { seen[k] = 1; rows.push(b); } });
+  var out = [], cur = null;
+  rows.forEach(function(b){
+    if (cur && (new Date(b[0]) - new Date(cur.d)) / 864e5 <= 90) { cur.cars.push(b[2]); cur.v += b[3] || 0; cur.end = b[0]; if (cur.t.indexOf(b[1]) < 0) cur.t.push(b[1]); }
+    else { cur = { d: b[0], end: b[0], cars: [b[2]], v: b[3] || 0, t: [b[1]] }; out.push(cur); }
+  });
+  out.forEach(function(c){ c.car = c.cars.reduce(function(a, x){ return a + x; }, 0) / c.cars.length; });
+  p.hc = out;
+  return out;
+}
+var HF = { side: 'best' };
+var HF_MIN = 3, HF_CUT = '2021-12-31';
+function hfRank(){
+  var el = PPL.people.filter(function(p){ return hfCamps(p).length >= HF_MIN; }).map(function(p){
+    var cs = hfCamps(p), cars = cs.map(function(c){ return c.car; });
+    return { p: p, cs: cs, avg: cars.reduce(function(a, x){ return a + x; }, 0) / cars.length,
+             sc: cars.reduce(function(a, x){ return a + x; }, 0) / (cars.length + 3), hit: Math.round(cars.filter(function(x){ return x > 0; }).length / cars.length * 100),
+             v: cs.reduce(function(a, c){ return a + c.v; }, 0) };
+  });
+  el.sort(function(a, b){ return b.sc - a.sc; });
+  return el;
+}
+function hfPodium(rows, bad){
+  var order = [1, 0, 2], hts = [150, 196, 118], medals = bad ? ['', '', ''] : ['gold', 'silver', 'bronze'];
+  return '<div class="hfpod' + (bad ? ' bad' : '') + '">' + order.map(function(i, j){
+    var r = rows[i];
+    if (!r) return '<div></div>';
+    var co = r.p.co.map(function(c){ return c[0]; }).join(', ');
+    return '<a class="hfcol" href="#chi-' + esc(r.p.k) + '" style="--d:' + (j === 1 ? 0 : j === 0 ? 260 : 460) + 'ms">' +
+      '<div class="hfwho"><span class="hfmed ' + medals[i] + '">' + (i + 1) + '</span><b>' + esc(r.p.name) + '</b><small>' + esc(co) + '</small></div>' +
+      '<div class="hfblk" style="height:' + hts[i] + 'px"><em>' + sg(r.avg, 1) + '%</em><span>' + T('a campagna', 'per campaign') + '</span>' +
+        '<span>' + r.cs.length + T(' campagne, ', ' campaigns, ') + r.hit + T('% riuscite', '% hits') + '</span></div></a>';
+  }).join('') + '</div>';
+}
+function hfCareer(rows){
+  var t0 = '2016-01-01', t1 = (IDX.generated_at || new Date().toISOString()).slice(0, 10);
+  var a = new Date(t0), span = new Date(t1) - a;
+  var nar = window.innerWidth < 620, W = nar ? 360 : 640, H = 46, M = 6;
+  var X = function(d){ return M + (new Date(d) - a) / span * (W - 2 * M); };
+  var yrs = '';
+  for (var y = 2016; y <= +t1.slice(0, 4); y++) if (!nar || y % 2 === 0) yrs += '<span style="left:' + (X(y + '-01-01') / W * 100).toFixed(2) + '%">' + y + '</span>';
+  return '<div class="hfcar"><div class="hfyrs">' + yrs + '</div>' + rows.map(function(r, i){
+    var dots = r.cs.map(function(c, j){
+      var y = H / 2 - Math.max(-1, Math.min(1, c.car / 60)) * (H / 2 - 5), rr = Math.max(3, Math.min(9, 2.2 + Math.sqrt((c.v || 0) / 1e5)));
+      return '<circle class="hfdot ' + (c.car >= 0 ? 'up' : 'dn') + '" cx="' + X(c.d).toFixed(1) + '" cy="' + y.toFixed(1) + '" r="' + rr.toFixed(1) +
+        '" style="animation-delay:' + (i * 70 + j * 60) + 'ms"><title>' + esc(day(c.d) + ' · ' + c.t.join(', ') + ': ' + sg(c.car, 1) + '% ' + T('contro il settore, ', 'against the sector, ') + mny(c.v)) + '</title></circle>';
+    }).join('');
+    return '<div class="hfrow"><a href="#chi-' + esc(r.p.k) + '"><b>' + esc(r.p.name) + '</b><small>' + esc(r.p.co.map(function(c){ return c[0]; }).join(', ')) + '</small></a>' +
+      '<svg viewBox="0 0 ' + W + ' ' + H + '" preserveAspectRatio="none" aria-label="' + esc(r.p.name + ': ' + r.cs.length + T(' campagne', ' campaigns')) + '">' +
+      '<line class="hfmid" x1="' + M + '" x2="' + (W - M) + '" y1="' + H / 2 + '" y2="' + H / 2 + '"/>' + dots + '</svg>' +
+      '<em class="' + (r.avg >= 0 ? 'up' : 'dn') + '">' + sg(r.avg, 1) + '%</em></div>';
+  }).join('') + '</div>';
+}
+// la prova onesta: la hall of fame di fine 2021, e come sono andati dopo i suoi membri
+function hfProof(){
+  var rows = PPL.people.map(function(p){
+    var cs = hfCamps(p), before = cs.filter(function(c){ return c.end <= HF_CUT; }), after = cs.filter(function(c){ return c.d > HF_CUT; });
+    if (before.length < HF_MIN || !after.length) return null;
+    var sb = before.reduce(function(a, c){ return a + c.car; }, 0);
+    return { p: p, sc: sb / (before.length + 3), b: sb / before.length, a: after.reduce(function(a, c){ return a + c.car; }, 0) / after.length, na: after.length,
+             ac: after.map(function(c){ return c.car; }) };
+  }).filter(Boolean).sort(function(x, y){ return y.sc - x.sc; });
+  if (rows.length < 20) return null;
+  var k = Math.min(20, Math.floor(rows.length / 3)), top = rows.slice(0, k), bot = rows.slice(-k);
+  function m(xs, f){ return xs.reduce(function(a, x){ return a + x[f]; }, 0) / xs.length; }
+  // il distacco dopo, campagna per campagna, con il suo t (Welch): è più grande del caso?
+  var A = [].concat.apply([], top.map(function(x){ return x.ac; })), B = [].concat.apply([], bot.map(function(x){ return x.ac; }));
+  function mv(xs){ var mu = xs.reduce(function(a, x){ return a + x; }, 0) / xs.length;
+    return [mu, xs.reduce(function(a, x){ return a + (x - mu) * (x - mu); }, 0) / Math.max(1, xs.length - 1)]; }
+  var ma = mv(A), mb = mv(B), se = Math.sqrt(ma[1] / A.length + mb[1] / B.length);
+  var tt = se ? (ma[0] - mb[0]) / se : null;
+  return { t: tt, k: k, n: rows.length, top: { b: m(top, 'b'), a: m(top, 'a'), na: top.reduce(function(s, x){ return s + x.na; }, 0) },
+           bot: { b: m(bot, 'b'), a: m(bot, 'a'), na: bot.reduce(function(s, x){ return s + x.na; }, 0) }, all: { a: m(rows, 'a') } };
+}
+function hfSlope(P){
+  var W = 560, H = 270, L = 120, R = 120, lo = Math.min(P.top.a, P.bot.a, P.bot.b, 0) - 6, hi = Math.max(P.top.b, P.top.a, P.bot.a, 0) + 6;
+  var Y = function(v){ return 18 + (hi - v) / (hi - lo) * (H - 46); };
+  function line(o, cls, lab){
+    return '<line class="hfsl ' + cls + '" x1="' + L + '" x2="' + (W - R) + '" y1="' + Y(o.b).toFixed(1) + '" y2="' + Y(o.a).toFixed(1) + '" pathLength="1"/>' +
+      '<circle class="hfsd ' + cls + '" cx="' + L + '" cy="' + Y(o.b).toFixed(1) + '" r="6"/><circle class="hfsd ' + cls + ' late" cx="' + (W - R) + '" cy="' + Y(o.a).toFixed(1) + '" r="6"/>' +
+      '<text class="hfst ' + cls + '" x="' + (L - 12) + '" y="' + (Y(o.b) + 4).toFixed(1) + '" text-anchor="end">' + lab + ' ' + sg(o.b, 1) + '%</text>' +
+      '<text class="hfst ' + cls + ' late" x="' + (W - R + 12) + '" y="' + (Y(o.a) + 4).toFixed(1) + '">' + sg(o.a, 1) + '%</text>';
+  }
+  return '<svg class="hfslope" viewBox="0 0 ' + W + ' ' + H + '" role="img" aria-label="' + esc(T('I migliori e i peggiori fino al 2021, e dopo', 'The best and worst up to 2021, and after')) + '">' +
+    '<line class="hfmid" x1="' + L + '" x2="' + (W - R) + '" y1="' + Y(0).toFixed(1) + '" y2="' + Y(0).toFixed(1) + '"/>' +
+    '<text class="pxlab" x="' + L + '" y="' + (H - 6) + '" text-anchor="middle">' + T('fino al 2021', 'up to 2021') + '</text>' +
+    '<text class="pxlab" x="' + (W - R) + '" y="' + (H - 6) + '" text-anchor="middle">' + T('dal 2022', 'from 2022') + '</text>' +
+    line(P.top, 'up', T('i migliori', 'the best')) + line(P.bot, 'dn', T('i peggiori', 'the worst')) + '</svg>';
+}
+function hfVerdict(P){
+  var gb = P.top.b - P.bot.b, ga = P.top.a - P.bot.a, chance = P.t == null || Math.abs(P.t) < 2;
+  return T('Il distacco fra i migliori e i peggiori passa da ' + nu(gb.toFixed(1)) + ' a ' + nu(ga.toFixed(1)) + ' punti a campagna' +
+      (ga < gb / 2 ? ': le linee si avvicinano, e quello che sembrava talento era in buona parte fortuna. ' : '. ') +
+      (chance ? 'Quello che resta, su ' + (P.top.na + P.bot.na) + ' campagne, non si distingue dal caso (t ' + n2(P.t) + ').'
+              : 'Quello che resta, su ' + (P.top.na + P.bot.na) + ' campagne, è più grande del caso (t ' + n2(P.t) + '): qui un po’ di bravura sembra durare.'),
+    'The gap between the best and the worst goes from ' + gb.toFixed(1) + ' to ' + ga.toFixed(1) + ' points per campaign' +
+      (ga < gb / 2 ? ': the lines converge, and what looked like talent was largely luck. ' : '. ') +
+      (chance ? 'What is left, over ' + (P.top.na + P.bot.na) + ' campaigns, cannot be told apart from chance (t ' + n2(P.t) + ').'
+              : 'What is left, over ' + (P.top.na + P.bot.na) + ' campaigns, is larger than chance (t ' + n2(P.t) + '): here some skill seems to last.'));
+}
+function renderHall(){
+  app.innerHTML = navBar('insider') + '<div class="card hero"><h1>' + T('La hall of fame degli insider', 'The insider hall of fame') + hq('hall') + '</h1><p class="lead">' +
+    T('Carico gli insider…', 'Loading the insiders…') + '</p></div>';
+  withPeopleQuiet(function(){
+    if (location.hash.toLowerCase() !== '#hall') return;
+    var R = hfRank(), best = R.slice(0, 3), worst = R.slice(-3).reverse(), P = hfProof(), t = PPL.test || {}, d = t.diff;
+    var list = HF.side === 'best' ? R.slice(0, 10) : R.slice(-10).reverse();
+    app.innerHTML = navBar('insider') +
+      '<div class="card hero hfh"><div class="co-tools"><a class="gf" href="#insider">' + T('← Gli insider', '← The insiders') + '</a></div>' +
+      '<h1>' + T('La hall of fame degli insider', 'The insider hall of fame') + hq('hall') + '</h1><p class="lead">' +
+      T('Fra le ' + R.length.toLocaleString(LOC) + ' persone con almeno ' + HF_MIN + ' campagne di acquisto misurate dal 2016, chi ha comprato meglio: il titolo contro il suo settore ' +
+        'nelle 60 sedute dopo ogni acquisto, con una media prudente che non premia chi ha avuto fortuna una volta sola.',
+        'Among the ' + R.length.toLocaleString(LOC) + ' people with at least ' + HF_MIN + ' measured buying campaigns since 2016, who bought best: the stock against its sector ' +
+        'over the 60 sessions after each purchase, with a cautious average that does not reward one lucky shot.') + '</p>' +
+      hfPodium(best) + '</div>' +
+      '<div class="card"><h2>' + T('I più sfortunati', 'The unluckiest') + '</h2><p class="sub">' +
+        T('L’altro capo della classifica: chi ha comprato e ha visto il titolo fare peggio del suo settore, campagna dopo campagna.',
+          'The other end of the ranking: those who bought and watched the stock trail its sector, campaign after campaign.') + '</p>' + hfPodium(worst, true) + '</div>' +
+      '<div class="card"><div class="top"><div><h2>' + T('Le carriere', 'The careers') + '</h2><p class="sub">' +
+        T('Ogni punto è una campagna: sopra la linea il titolo ha battuto il settore, sotto no; più grande, più soldi. Passa sopra un punto per i dettagli.',
+          'Each dot is a campaign: above the line the stock beat its sector, below it did not; bigger, more money. Hover a dot for details.') + '</p></div>' +
+        '<div class="evp" id="hfs" role="group"><button type="button" class="gf" data-s="best" aria-pressed="' + (HF.side === 'best') + '">' + T('I primi dieci', 'The top ten') + '</button>' +
+        '<button type="button" class="gf" data-s="worst" aria-pressed="' + (HF.side === 'worst') + '">' + T('Gli ultimi dieci', 'The bottom ten') + '</button></div></div>' +
+        hfCareer(list) + '</div>' +
+      (P ? '<div class="card hfproof"><h2>' + T('La prova onesta: la bravura si ripete?', 'The honest test: does skill repeat?') + '</h2>' +
+        '<p class="sub">' + T('Se la hall of fame dicesse qualcosa sul futuro, i suoi membri continuerebbero a comprare bene. Proviamo: la classifica fatta con le sole campagne fino a fine 2021, ' +
+          'e le campagne degli stessi dal 2022. I ' + P.k + ' migliori di allora facevano ' + sg(P.top.b, 1) + '% a campagna; dopo, ' + sg(P.top.a, 1) + '%. I ' + P.k + ' peggiori ' +
+          sg(P.bot.b, 1) + '%; dopo, ' + sg(P.bot.a, 1) + '%. Tutti i ' + P.n + ' insider confrontabili, dopo: ' + sg(P.all.a, 1) + '%.',
+          'If the hall of fame said anything about the future, its members would keep buying well. Let’s test it: the ranking built with campaigns up to the end of 2021 only, ' +
+          'and the same people’s campaigns from 2022. The ' + P.k + ' best back then made ' + sg(P.top.b, 1) + '% per campaign; afterwards, ' + sg(P.top.a, 1) + '%. The ' + P.k + ' worst ' +
+          sg(P.bot.b, 1) + '%; afterwards, ' + sg(P.bot.a, 1) + '%. All ' + P.n + ' comparable insiders, afterwards: ' + sg(P.all.a, 1) + '%.') + '</p>' +
+        '<div class="pxw">' + hfSlope(P) + '</div>' +
+        '<p class="pfsay">' + hfVerdict(P) + ' ' + T(
+          (d ? 'La prova su tutte le campagne, nella pagina Insider, che guarda solo il passato noto ogni giorno: chi aveva un passato positivo fa ' + sg(t.good.mean, 1) + '%, chi negativo ' + sg(t.bad.mean, 1) + '% (t ' + n2(d.t) + '). ' : '') +
+          (((IDX.insiders || {}).rule || {}).apply ? 'Per questo la formula pesa di più gli acquisti di chi ha un passato buono.' : 'Per questo la formula non pesa gli acquisti con lo storico di chi compra.'),
+          (d ? 'The test on all campaigns, on the Insiders page, which only looks at the record known on each day: people with a good record make ' + sg(t.good.mean, 1) + '%, with a bad one ' + sg(t.bad.mean, 1) + '% (t ' + n2(d.t) + '). ' : '') +
+          (((IDX.insiders || {}).rule || {}).apply ? 'That is why the formula gives more weight to buyers with a good record.' : 'That is why the formula does not weigh purchases by the buyer’s record.')) + '</p></div>' : '');
+    [].forEach.call(app.querySelectorAll('#hfs .gf'), function(b){
+      b.addEventListener('click', function(){ if (HF.side !== b.dataset.s) { HF.side = b.dataset.s; renderHall(); } });
+    });
+  });
+}
+
 /* ------------------------------------------------------------------ rotta */
 function show(){
   var raw = (location.hash || '').replace('#', '');
@@ -6588,6 +7255,8 @@ function show(){
   if (p === 'calendario') return renderCalendar();
   if (p.indexOf('chi-') === 0) return renderPerson(p.slice(4));
   if (p === 'radar') return renderRadar();
+  if (p === 'stati') return renderMap();
+  if (p === 'hall') return renderHall();
   if (p === 'termometro') {                  // il termometro sta nella pagina Backtest
     renderBacktest();
     var el = document.getElementById('th');

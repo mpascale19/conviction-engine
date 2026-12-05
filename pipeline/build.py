@@ -17,7 +17,7 @@ import os
 import time
 from datetime import date, datetime, timedelta, timezone
 
-from . import (alphavantage, attivisti, bonus, comunicati, eventstudy, feed, finra, fondi, habits, history, market,
+from . import (alphavantage, analoghi, attivisti, bonus, comunicati, eventstudy, feed, finra, fondi, habits, history, market,
                mercato, persone, predict, rules, score, strategia, stress, thermometer)
 from .rules import L
 from .extract import extract_all
@@ -136,6 +136,12 @@ def gather(cfg, ticker, bench, offline=False, budget=None):
         print(f"  ! Form 4: {e}")
 
     events = events_hist = events_from = acts = None
+    seat = None
+    if cik:                               # la sede: stesso JSON dei depositi, nessuna richiesta in più
+        try:
+            seat = sources.hq(cik)
+        except Exception as e:
+            print(f"  ! sede: {e}")
     since_hist = (date.today() - timedelta(days=EVENT_HIST_DAYS)).isoformat()
     if cik:                               # azioni in circolazione: dalla copertina dei 10-Q/10-K
         shares, sh_date = sources.shares_outstanding(cik)
@@ -172,7 +178,7 @@ def gather(cfg, ticker, bench, offline=False, budget=None):
            "tx": tx, "errors": errors, "failed": failed, "price_source": src,
            "shares": shares, "shares_date": sh_date, "events": events,
            "events_hist": events_hist, "events_from": events_from,
-           "tx_status": tx_status, "activists": acts,
+           "tx_status": tx_status, "activists": acts, "hq": seat,
            "fetched_at": datetime.now(timezone.utc).isoformat(timespec="seconds")}
     os.makedirs(CACHE, exist_ok=True)
     with open(raw_path, "w", encoding="utf-8") as f:
@@ -333,7 +339,7 @@ def build_one(cfg, raw, extracted=None):
         "generated_at": datetime.now(timezone.utc).isoformat(timespec="seconds"),
         "errors": list(raw.get("errors") or []),
         "price_source": raw.get("price_source"),
-        "company": {"ticker": raw["ticker"], "name": raw["name"], "cik": raw["cik"]},
+        "company": {"ticker": raw["ticker"], "name": raw["name"], "cik": raw["cik"], "hq": raw.get("hq")},
         "price": {"last": px[-1] if px else None,
                   "series": [[p["d"], p["c"]] for p in px[-504:]]},
         "counts": {"tx": len(tx), "prices": len(px), "si": len(si),
@@ -857,6 +863,15 @@ def write_all(results, cfg, outdir=OUTDIR, forward=None, si_status=None, av=None
         print(f"! feed RSS: {e}")
         fd = None
 
+    # È già successo: le situazioni più simili all'ultimo acquisto di ogni azienda
+    # (pipeline/analoghi.py). Va nella scheda di ciascuna, accanto alla cascata.
+    try:
+        an = analoghi.run(results, cfg)
+        print(f"  situazioni simili: {len(an)} aziende")
+    except Exception as e:
+        print(f"! situazioni simili: {e}")
+        an = {}
+
     rows, touched = [], 0
     pruned = prune_cards(ddir, cfg, results)
     if pruned:
@@ -865,6 +880,10 @@ def write_all(results, cfg, outdir=OUTDIR, forward=None, si_status=None, av=None
         t = d["company"]["ticker"]
         if t in per:
             d["score"]["stress"] = per[t]
+        if an.get(t):
+            d["analogs"] = an[t]
+        else:
+            d.pop("analogs", None)
         path = os.path.join(ddir, f"{t}.json")
         card = card_view(d)
         if not same_but_for_the_clock(path, card):
@@ -883,6 +902,7 @@ def write_all(results, cfg, outdir=OUTDIR, forward=None, si_status=None, av=None
             "net_musd": ins["net_musd"], "cluster": ins["cluster"],
             "errors": len(d["errors"]),
             "next_report": (d.get("next_report") or {}).get("date"),
+            "hq": d["company"].get("hq"),
         })
     rows.sort(key=lambda r: (r["score"] is None, -(r["score"] or 0)))
     now = datetime.now(timezone.utc).isoformat(timespec="seconds")

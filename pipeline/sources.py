@@ -316,6 +316,25 @@ def confirms(cik, ticker):
     return (not tk or ticker.upper() in tk), name, tk
 
 
+def hq(cik):
+    """La sede dell'azienda dal JSON dei depositi (lo stesso già scaricato): {city, st, country}.
+
+    `st` è la sigla dello stato per le sedi negli Stati Uniti, None fuori; `country` è
+    il nome che la SEC dà al paese o allo stato. None se il JSON non ha l'indirizzo.
+    """
+    a = ((submissions(cik).get("addresses") or {}).get("business") or {})
+    code, city = (a.get("stateOrCountry") or "").strip().upper(), (a.get("city") or "").strip()
+    if not code and not city:
+        return None
+    us = code in US_STATES
+    return {"city": city.title() if city.isupper() else city, "st": code if us else None,
+            "country": "United States" if us else (a.get("stateOrCountryDescription") or code or "").title()}
+
+
+US_STATES = set("AL AK AZ AR CA CO CT DE DC FL GA HI ID IL IN IA KS KY LA ME MD MA MI MN MS MO MT NE NV NH NJ NM NY "
+                "NC ND OH OK OR PA RI SC SD TN TX UT VT VA WA WV WI WY".split())
+
+
 _TICKERS = None
 
 

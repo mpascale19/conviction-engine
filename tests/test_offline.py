@@ -2661,6 +2661,66 @@ check("ogni punto interrogativo del sito ha la sua spiegazione nella guida", _id
 check("e ogni spiegazione ha almeno un punto interrogativo che ci porta", _have - _ids <= {"bt-curva"} or not (_have - _ids),
       sorted(_have - _ids))
 
+print("\nDoppioni, sedi e situazioni simili")
+# tre righe dello stesso giorno nei tracks sono un acquisto solo, con l'importo del giorno una volta
+_dup = PE.people([_pco("DUP", {"BIANCHI ANNA": [{"date": "2020-03-10", "car": 8.0}] * 3},
+                       [{"date": "2020-03-10", "who": "BIANCHI ANNA", "kind": "BUY", "value": v, "role": "CEO"} for v in (1e5, 2e5, 3e5)])],
+                 _scfg, "2026-12-04")["bianchi-anna"]
+check("tre operazioni dello stesso giorno: un acquisto, il totale del giorno una volta sola",
+      _dup["n"] == 1 and _dup["total"] == 600000 and len(_dup["buys"]) == 1, (_dup["n"], _dup["total"]))
+_subs_bak = sources.submissions
+sources.submissions = lambda cik: {"addresses": {"business": {"city": "SANTA CLARA", "stateOrCountry": "CA", "stateOrCountryDescription": "CA"}}}
+_h1 = sources.hq("1")
+sources.submissions = lambda cik: {"addresses": {"business": {"city": "HAMILTON", "stateOrCountry": "D0", "stateOrCountryDescription": "BERMUDA"}}}
+_h2 = sources.hq("2")
+sources.submissions = lambda cik: {}
+_h3 = sources.hq("3")
+sources.submissions = _subs_bak
+check("la sede: stato e città negli Stati Uniti, il paese fuori, niente se manca",
+      _h1 == {"city": "Santa Clara", "st": "CA", "country": "United States"} and _h2["st"] is None and _h2["country"] == "Bermuda"
+      and _h3 is None, (_h1, _h2, _h3))
+
+from pipeline import analoghi as AN
+_eps = AN.episodes({"tx": [{"date": d, "who": w, "kind": "BUY", "value": 1000, "role": r} for d, w, r in
+                           [("2020-01-02", "A", "Director"), ("2020-01-20", "B", "CEO"), ("2020-02-15", "C", "Director"),
+                            ("2020-03-01", "A", "Director"), ("2020-07-01", "D", "Director")]] +
+                          [{"date": "2020-01-05", "who": "Z", "kind": "SELL", "value": 9e9}]}, ["ceo"])
+check("un episodio: il primo acquisto dopo 90 giorni senza, più quelli dei 30 giorni dopo",
+      [(e["start"], e["anchor"], e["people"], e["senior"], e["value"]) for e in _eps] ==
+      [("2020-01-02", "2020-01-20", 2, True, 2000), ("2020-07-01", "2020-07-01", 1, False, 1000)], _eps)
+import random as _rnd
+_rnd.seed(7)
+def _walk(n, start="2016-01-04"):
+    d0, out, v = date.fromisoformat(start), [], 100.0
+    for i in range(n):
+        dd = d0 + timedelta(days=i * 7 // 5)
+        v *= 1 + _rnd.gauss(0.0004, 0.018)
+        out.append([dd.isoformat(), round(v, 2)])
+    return out
+_res = []
+for _i, _tk in enumerate(["AAA", "BBB", "CCC", "DDD"]):
+    _px = _walk(1700)
+    _tx = []
+    for _j in range(8 + _i):
+        _d = _px[150 + _j * 140 + _i * 7][0]
+        for _k in range(1 + (_j + _i) % 3):
+            _tx.append({"date": _d, "who": f"{_tk}{_k}", "kind": "BUY", "value": 1e4 * (1 + _j), "role": "CEO" if _k == 0 else "Director"})
+    _res.append({"company": {"ticker": _tk, "name": _tk + " Inc"}, "group": {"it": "G" + str(_i % 2), "en": "G"},
+                 "tx": _tx, "_px_long": _px, "_bench_long": _walk(1700)})
+_an = AN.run(_res, _scfg)
+_b = _an.get("AAA") or {}
+_near = _b.get("near") or []
+check("le situazioni simili: cinque, al massimo due della stessa azienda, tutte prima dell'ultimo acquisto",
+      len(_near) == AN.K and max([sum(1 for x in _near if x["t"] == t) for t in "AAA BBB CCC DDD".split()]) <= AN.MAX_SAME
+      and all(x["anchor"] < _b["now"]["anchor"] for x in _near), [(x["t"], x["anchor"]) for x in _near])
+check("ogni percorso vale 100 il giorno dell'ultimo acquisto e porta com'è andata",
+      all(x["path"][x["o"]] == 100.0 and x["r3"] is not None and x["rel"] is not None for x in _near))
+check("dalla più simile alla meno simile, e accanto le cinquanta (o quante ce ne sono)",
+      [x["dist"] for x in _near] == sorted(x["dist"] for x in _near) and 0 < _b["wide"]["n"] <= AN.WIDE
+      and 0 <= _b["wide"]["up"] <= 100, _b.get("wide"))
+check("un'azienda senza acquisti non ha situazioni simili",
+      "EEE" not in AN.run(_res + [{"company": {"ticker": "EEE"}, "tx": [], "_px_long": _walk(600)}], _scfg))
+
 # il riepilogo deve contare ogni fallimento: l'elenco non va mai sostituito
 check("l'elenco dei fallimenti è ancora quello di partenza", bad is _BAD0)
 print(f"\n{ok} controlli passati, {len(bad)} falliti")

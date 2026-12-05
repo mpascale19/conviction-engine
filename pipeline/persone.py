@@ -109,6 +109,10 @@ def people(results, cfg, today=None):
         for who, tr in (d.get("tracks") or {}).items():
             p = out.setdefault(key(who), {"name": pretty(who), "co": {}, "buys": [], "pending": []})
             for b in tr["buys"]:
+                # tracks ha una riga per operazione: tre righe dello stesso giorno sono un
+                # acquisto solo, che val[] conta già per intero (prima l'importo si triplicava)
+                if (key(who), b["date"]) in measured:
+                    continue
                 p["buys"].append({"date": b["date"], "car": b["car"], "t": tk,
                                   "value": round(val.get((key(who), b["date"]), 0))})
                 measured.add((key(who), b["date"]))
