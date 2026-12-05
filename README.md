@@ -981,6 +981,31 @@ cresceranno da soli. La penalità per la vendita di un dirigente apicale (−10)
 era scritta a mano; dal 1° dicembre 2026 la decidono i dati (vedi sotto, «Vendere
 dopo aver parlato bene»).
 
+**Il palco a tutta larghezza e il nastro (5 dicembre 2026).** La fascia blu
+della testata ora scende e abbraccia la prima scheda di ogni pagina da un bordo
+all'altro dello schermo, senza cornice, con titoli più grandi. Nella scheda di
+un'azienda la luce in alto prende il colore del verdetto (blu se rialzista,
+rosso se ribassista, grigia se neutra); una luce più piccola segue il mouse e una
+grana leggera dà profondità al colore. Sotto il menu c'è un nastro che scorre
+come le quotazioni di borsa: per ogni azienda il punteggio di oggi e gli acquisti
+meno le vendite degli insider negli ultimi 90 giorni, alternando un acquisto e
+una vendita; si ferma sotto il mouse e ogni voce apre la scheda. Passando da una
+pagina all'altra la testata resta ferma e la pagina sale piano (View
+Transitions, dove il browser le ha). Con "riduci movimento" il nastro resta
+fermo e si scorre a mano, e la luce e le transizioni sono spente. L'avviso
+"dati vecchi" in Aziende e gli errori di raccolta nella scheda stanno ora sotto
+il palco.
+
+**La grafica, tutta insieme (5 dicembre 2026).** Ogni pagina si apre ora con
+lo stesso "palco" blu notte della home: il primo riquadro di Aziende, Radar,
+Confronta, Backtest, Portafoglio, Insider, Calendario, Stato dei dati, Come
+funziona, della scheda di ogni azienda e di ogni persona usa i colori scuri (gli stessi del tema notte), con una luce
+leggera in alto a destra, titolo più grande e pulsanti chiari. I numeri grandi
+di quei riquadri contano da zero al valore all'apertura della pagina (meno di
+un secondo; date, orari e cifre con separatori restano fermi). Con "riduci
+movimento" attivo nel sistema non si muove nulla. Nessun dato e nessun calcolo
+è cambiato: solo `site/index.html`.
+
 **Il simulatore, il calendario e le pagine che si aprono dall'alto (5
 dicembre 2026).** Nella pagina Portafoglio, "E se avessi investito tu?": una
 cifra una volta sola da un anno a scelta, o un versamento ogni mese come un

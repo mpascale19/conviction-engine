@@ -78,7 +78,7 @@ try { var ceT = localStorage.getItem('ce-theme'); if (ceT === 'dark' || ceT === 
     text-underline-offset:2px;text-decoration-thickness:1px}
   a:hover{text-decoration-color:var(--ink)}
   .wrap{max-width:972px;margin:auto;padding-inline:max(16px,env(safe-area-inset-left,0px)) max(16px,env(safe-area-inset-right,0px));display:grid;grid-template-columns:minmax(0,1fr);gap:16px;min-width:0}
-  .card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:20px;
+  .card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px;
         min-width:0;box-shadow:var(--lift)}
   h1{font-size:23px;margin:0;letter-spacing:-.005em;line-height:1.25}
   h2{font-size:17px;margin:0 0 3px;letter-spacing:-.005em}
@@ -686,6 +686,100 @@ try { var ceT = localStorage.getItem('ce-theme'); if (ceT === 'dark' || ceT === 
   .fdh{border-top:1px solid var(--line);padding:8px 14px;font-size:11.5px;color:var(--ink3)}
   @media (hover:none){.fdh{display:none}}
   @media print{.swh,.fd{display:none}.card:has(.casc){display:none}.cohist{display:none!important}}
+  /* il palco: la prima scheda di ogni pagina è blu scuro in tutti e due i temi e continua la
+     fascia in alto. I colori sono gettoni, quindi tutto quello che c'è dentro (grafici, indicatore,
+     pastiglie, riquadri) si adatta da solo. Solo a schermo: in stampa la scheda resta chiara. */
+  @media screen{
+    .card.hero,.co-head,.tape{color-scheme:dark;
+      --card:var(--navy);--sunken:var(--navy2);--bg:var(--navy);--ink:var(--navyink);--ink2:var(--navyink2);--ink3:#8199b6;
+      --line:var(--navyline);--axis:#3d5f86;--blue:#7fb4f5;--primary:#5fa3ea;--primaryink:#071426;--infobg:#17375c;--thead:var(--navy2);
+      --bull:#7fb4f5;--bear:#f08a7c;--mid:#8fa3bb;--bull1:#4f8ad6;--bull2:#6fa9f2;--bull3:#9cc7ff;--bear1:#e58b74;--bear2:#f0705a;--bear3:#ff8f80;
+      --c1:#5fa3ea;--c2:#f08a5d;--c3:#3fc79a;--c4:#e9b65a;
+      --buy:#4fd69a;--sell:#ff8a7a;--plan:#7d8ea6;--good:#56c08a;--goodbg:#10291d;--warnbg:#3a2c12;--warnink:#f0c674;
+      --vb3bg:#1d4a80;--vb3:#d4e6ff;--vb2bg:#1a416f;--vb2:#bcd8fb;--vb1bg:#173a62;--vb1:#a9cdf6;--vmbg:#20385a;--vm:#c3d1e2;
+      --vr1bg:#4a2526;--vr1:#f6b3aa;--vr2bg:#552725;--vr2:#f8bdb4;--vr3bg:#612a26;--vr3:#fbc8c1;
+      background:radial-gradient(900px 260px at 88% -20%,rgba(111,169,242,.16),transparent 65%),var(--navy);
+      border:1px solid var(--navyline);border-radius:14px;color:var(--ink)}
+    .card.hero{padding:24px 26px 20px}
+    .card.hero h1{color:var(--ink);font-size:31px;letter-spacing:-.015em;text-wrap:balance}
+    .card.hero h1 .hq,.co-head .hq{background:transparent}
+    .card.hero h2::before,.co-head h2::before{background:var(--gold)}
+    .swh{background:radial-gradient(900px 260px at 88% -20%,rgba(111,169,242,.16),transparent 65%),var(--navy)}
+    .co-head .co-score{background:rgba(255,255,255,.03)}
+    .co-head .tabs{border-color:var(--navyline)}
+    .card.hero .tile,.co-head .tile{background:rgba(255,255,255,.035);border-color:var(--navyline)}
+    .card.hero a.gf,.card.hero .gf{color:var(--ink)}
+    .card.hero button,.co-head button{background:transparent;color:var(--ink);border-color:var(--navyline)}
+    .card.hero button[aria-pressed=true],.co-head button[aria-selected=true]{background:var(--navyink);color:var(--navy);border-color:var(--navyink)}
+    .card.hero .btn{background:var(--gold);color:var(--navy);border-color:var(--gold)}
+    .card.hero .btn.ghost{background:transparent;color:var(--ink);border-color:var(--navyline)}
+    .card.hero input,.card.hero select{background:var(--navy2);color:var(--ink);border-color:var(--navyline)}
+  }
+  @media screen and (max-width:620px){.card.hero{padding:18px 16px 16px}.card.hero h1{font-size:24px}}
+  /* il palco a tutta larghezza: la fascia blu della testata scende e abbraccia la prima scheda
+     di ogni pagina, da un bordo all'altro dello schermo, come la copertina di una rivista. La luce
+     in alto a destra prende il colore del verdetto nella scheda di un'azienda; un'altra luce, più
+     piccola, segue il mouse; una grana leggera toglie il piatto del colore pieno. */
+  @media screen{
+    body{overflow-x:clip;--band:250px}
+    .mast{position:relative;z-index:2}
+    .card.hero,.co-head,.swh{position:relative;isolation:isolate;background:transparent;border:0;border-radius:0;
+      box-shadow:none;overflow:visible;padding-inline:0;margin-bottom:22px}
+    .card.hero,.co-head{padding-top:30px;padding-bottom:30px}
+    .swh{padding-top:30px;padding-bottom:24px}
+    .card.hero::before,.co-head::before,.swh::before{content:"";position:absolute;z-index:-1;pointer-events:none;
+      top:-460px;bottom:0;left:50%;width:100vw;margin-left:-50vw;
+      background:
+        radial-gradient(520px circle at var(--mx,-9999px) var(--my,-9999px),rgba(170,205,255,.075),transparent 64%),
+        radial-gradient(1200px 560px at 84% 6%,var(--glow,rgba(111,169,242,.22)),transparent 68%),
+        radial-gradient(900px 420px at 4% 100%,rgba(212,170,80,.075),transparent 72%),
+        url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 .07 0 0 0 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E"),
+        var(--navy);
+      box-shadow:inset 0 -1px var(--navyline)}
+    .co-head{border:0;--glow:color-mix(in srgb,var(--tone,#6fa9f2) 40%,transparent)}
+    .card.hero h1,.swh h1{font-size:42px;line-height:1.08;letter-spacing:-.022em;max-width:20ch}
+    .co-head h1{font-size:38px;line-height:1.08;letter-spacing:-.02em}
+    .card.hero .lead,.card.hero>p,.card.hero .top p{font-size:15.5px;max-width:64ch}
+    .card.hero .tile b,.co-head .tile b{font-size:34px}
+    .card.hero .tile,.co-head .tile{backdrop-filter:blur(2px)}
+  }
+  @media screen and (max-width:620px){
+    .card.hero,.co-head{padding:22px 0 24px}
+    .swh{padding:22px 0 18px;border-radius:0}
+    .swstage{margin:0}
+    .card.hero h1,.swh h1{font-size:29px}
+    .co-head h1{font-size:27px}
+    .card.hero .tile b,.co-head .tile b{font-size:27px}
+  }
+  /* il nastro: chi compra e chi vende, azienda per azienda, come le quotazioni di borsa */
+  .tape{position:relative;width:100vw;margin-left:calc(50% - 50vw);display:flex;align-items:stretch;height:36px;
+    background:rgba(0,0,0,.14);border:0;border-block:1px solid var(--navyline);border-radius:0;color:var(--navyink2);font-size:12.5px}
+  .tape-lbl{flex:none;display:flex;align-items:center;gap:8px;padding:0 16px 0 max(16px,calc((100vw - 940px)/2));
+    color:var(--navyink);font-weight:650;font-size:12px;letter-spacing:.01em;border-right:1px solid var(--navyline);white-space:nowrap}
+  .tape-lbl::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--gold);box-shadow:0 0 0 3px rgba(212,170,80,.18)}
+  .tape-vp{flex:1;min-width:0;overflow:hidden;display:flex;align-items:center;
+    -webkit-mask-image:linear-gradient(90deg,transparent,#000 4%,#000 92%,transparent);mask-image:linear-gradient(90deg,transparent,#000 4%,#000 92%,transparent)}
+  .tape-run{display:flex;width:max-content;animation:tape var(--tdur,140s) linear infinite}
+  .tape:hover .tape-run,.tape:focus-within .tape-run{animation-play-state:paused}
+  .tape a{display:inline-flex;align-items:baseline;gap:8px;padding:0 20px;color:inherit;text-decoration:none;white-space:nowrap;
+    border-right:1px solid rgba(255,255,255,.07)}
+  .tape a:hover b{text-decoration:underline;text-underline-offset:3px}
+  .tape a b{color:var(--navyink);font-weight:700;letter-spacing:.03em}
+  .tape a i{font-style:normal;font-weight:700}
+  .tape .up{color:var(--buy)}.tape .dn{color:var(--sell)}
+  @keyframes tape{to{transform:translateX(-50%)}}
+  @media (prefers-reduced-motion:reduce){.tape-vp{overflow-x:auto}.tape-run{animation:none}}
+  @media (max-width:620px){.tape{height:32px;font-size:12px}.tape-lbl span{display:none}.tape-lbl{padding-right:12px}}
+  @media print{.tape{display:none!important}}
+  /* passare da una pagina all'altra: la testata resta ferma, la pagina sale piano */
+  .mast{view-transition-name:mast}
+  ::view-transition-old(root){animation:vtout .16s ease both}
+  ::view-transition-new(root){animation:vtin .34s cubic-bezier(.2,.7,.2,1) both}
+  @keyframes vtout{to{opacity:0}}
+  @keyframes vtin{from{opacity:0;transform:translateY(12px)}}
+  @media (prefers-reduced-motion:reduce){::view-transition-old(root),::view-transition-new(root){animation:none}}
+  /* i numeri che contano all'apertura */
+  .cu{font-variant-numeric:tabular-nums}
   /* il punto interrogativo e le spiegazioni */
   .hq{display:inline-flex;align-items:center;justify-content:center;width:19px;height:19px;margin-left:8px;border-radius:50%;
       border:1px solid var(--line);background:var(--card);color:var(--ink3);font:700 11.5px/1 "Public Sans",system-ui,sans-serif;
@@ -823,7 +917,7 @@ try { var ceT = localStorage.getItem('ce-theme'); if (ceT === 'dark' || ceT === 
     </div>
   </div>
   <nav class="nav" id="mnav" aria-label="Sezioni / Sections"></nav>
-</div></header>
+</div><div class="tape" id="tape" hidden></div></header>
 <div class="wrap">
   <div id="app"><div class="card">…</div></div>
 </div>
@@ -1240,6 +1334,7 @@ function navBar(cur){
     if (at) lv.innerHTML = T('Dati aggiornati ', 'Data updated ') + '<b>' + esc(when(at)) + '</b>';
   }
   siteFoot();
+  tapeMount();
   return '';
 }
 
@@ -1584,7 +1679,7 @@ function renderGuide(){
   ]);
 
   app.innerHTML = navBar('guida') +
-    '<div class="card"><h1>' + T('Come funziona', 'How it works') + '</h1>' +
+    '<div class="card hero"><h1>' + T('Come funziona', 'How it works') + '</h1>' +
     '<p class="lead">' + T(
       'Il principio è uno solo: l’LLM estrae, non decide. Il modello legge i documenti e ne tira ' +
       'fuori fatti; il punteggio lo calcola una formula che puoi leggere, contestare e ricalcolare.',
@@ -3410,13 +3505,13 @@ function renderList(){
     : '';
   var hit = groups.filter(function(g){ return key(g) === GRP; })[0];
   var gname = GRP ? (hit ? txt(hit) : GRP) : '';
-  app.innerHTML = navBar('aziende') + problems(IDX.errors) + staleNote() +
-    '<div class="card"><div class="top"><div>' +
+  app.innerHTML = navBar('aziende') +
+    '<div class="card hero"><div class="top"><div>' +
       '<h1>' + T('Le aziende', 'The companies') + '' + hq('aziende') + '</h1>' +
       '<p class="sub">' + all.length + T(' aziende in ', ' companies in ') + groups.length +
       T(' universi · ultimo cambiamento il ', ' universes · last change ') +
       esc(when(IDX.changed_at || IDX.generated_at)) + '</p></div>' +
-      '<button id="rl">' + T('Ricarica', 'Reload') + '</button></div>' + find + chips + '</div>' +
+      '<button id="rl">' + T('Ricarica', 'Reload') + '</button></div>' + find + chips + '</div>' + staleNote() +
     '<div class="card"><div class="top" style="margin-bottom:12px"><div>' +
       '<h2>' + esc(gname || T('Tutte le aziende', 'All companies')) + '</h2><p class="sub">' +
       // con la ricerca attiva conta quante righe sono rimaste; senza, racconta gli insider
@@ -4060,7 +4155,7 @@ function renderDetail(d){
            : TAB === 'memo' ? paneMemo(d) : paneOverview(d);
 
   navBar('aziende');
-  app.innerHTML = problems(d.errors) +
+  app.innerHTML =
     '<div class="ponly phead"><b>Conviction Engine</b><span>' +
       T('Scheda di ' + esc(co.ticker) + ', stampata il ', esc(co.ticker) + ' tear sheet, printed on ') +
       esc(day(new Date().toISOString().slice(0, 10))) + '. ' +
@@ -4098,7 +4193,7 @@ function renderDetail(d){
       '<div class="tabs" role="tablist">' + tabs.map(function(t){
         return '<button role="tab" data-tab="' + t[0] + '" aria-selected="' +
           (t[0] === TAB) + '">' + esc(t[1]) + '</button>'; }).join('') + '</div></div>' +
-    pane;
+    problems(d.errors) + pane;
 
   document.getElementById('bk').addEventListener('click', function(){ location.hash = 'aziende'; });
   pxBind();
@@ -4191,7 +4286,7 @@ function renderCompare(){
   var A = CMP.a, B = CMP.b;
 
   app.innerHTML = navBar('confronto') +
-    '<div class="card"><h1>' + T('Confronta due aziende', 'Compare two companies') + '' + hq('confronto') + '</h1>' +
+    '<div class="card hero"><h1>' + T('Confronta due aziende', 'Compare two companies') + '' + hq('confronto') + '</h1>' +
     '<p class="lead">' + T(
       'Gli stessi sei sotto-punteggi, affiancati. Il totale di due aziende si somiglia quasi ' +
       'sempre — quasi tutte stanno fra 45 e 60 — quindi la riga che conta non è il punteggio ' +
@@ -6552,10 +6647,97 @@ if (window.matchMedia) {
   var mqDark = window.matchMedia('(prefers-color-scheme: dark)');
   if (mqDark.addEventListener) mqDark.addEventListener('change', paintTheme);
 }
+// Il nastro in testata: le aziende in cui gli insider hanno comprato negli ultimi 90 giorni, più le
+// vendite più grandi, ordinate per quanto si è mosso (acquisti meno vendite). Il numero colorato è il
+// punteggio di oggi. Si ferma sotto il mouse; con «riduci movimento» resta fermo e si scorre a mano.
+var TAPEK = null;
+function tapeMount(){
+  var el = document.getElementById('tape');
+  if (!el || !IDX) return;
+  var k = LANG + (IDX.generated_at || '');
+  if (k === TAPEK) return;
+  TAPEK = k;
+  var cs = (IDX.companies || []).filter(function(c){ return typeof c.net_musd === 'number' && (c.buyers || c.sellers); });
+  var buy = cs.filter(function(c){ return c.buyers > 0; });
+  var sell = cs.filter(function(c){ return !c.buyers; }).sort(function(a, b){ return a.net_musd - b.net_musd; }).slice(0, 14);
+  buy.sort(function(a, b){ return b.net_musd - a.net_musd; });
+  var list = [];                                      // un acquisto, una vendita: il nastro alterna
+  for (var i = 0; i < Math.max(buy.length, sell.length) && list.length < 48; i++) {
+    if (buy[i]) list.push(buy[i]);
+    if (sell[i]) list.push(sell[i]);
+  }
+  if (list.length < 4) { el.hidden = true; return; }
+  function item(c, hide){
+    var up = c.net_musd >= 0;
+    return '<a href="#' + esc(c.ticker) + '"' + (hide ? ' tabindex="-1"' : '') + ' title="' + esc(c.name + ': ' +
+      T('punteggio ' + c.score + ', acquisti meno vendite degli insider in 90 giorni ', 'score ' + c.score + ', insider buys minus sales over 90 days ') +
+      (up ? '+' : '−') + mny(Math.abs(c.net_musd) * 1e6)) + '"><b>' + esc(c.ticker) + '</b>' +
+      '<i style="color:' + tone(c.score) + '">' + (c.score == null ? '—' : c.score) + '</i>' +
+      '<span class="' + (up ? 'up' : 'dn') + '">' + (up ? '▲ ' : '▼ ') + mny(Math.abs(c.net_musd) * 1e6) + '</span></a>';
+  }
+  var one = list.map(function(c){ return item(c); }).join(''), two = list.map(function(c){ return item(c, true); }).join('');
+  el.innerHTML = '<div class="tape-lbl" title="' + esc(T('Punteggio di oggi e acquisti meno vendite degli insider negli ultimi 90 giorni',
+      'Today\u2019s score and insider buys minus sales over the last 90 days')) + '"><span>' + T('Insider, 90 giorni', 'Insiders, 90 days') + '</span></div>' +
+    '<div class="tape-vp"><div class="tape-run" style="--tdur:' + Math.round(list.length * 3.2) + 's">' +
+    '<div style="display:flex">' + one + '</div><div style="display:flex" aria-hidden="true">' + two + '</div></div></div>';
+  el.hidden = false;
+}
+
+// La luce che segue il mouse sul palco (solo con un mouse vero e senza «riduci movimento»).
+(function(){
+  if (!window.matchMedia || !matchMedia('(hover: hover) and (pointer: fine)').matches ||
+      matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  var raf = 0, lx = 0, ly = 0;
+  document.addEventListener('pointermove', function(e){
+    lx = e.clientX; ly = e.clientY;
+    if (raf) return;
+    raf = requestAnimationFrame(function(){
+      raf = 0;
+      var st = app.querySelector('.card.hero, .co-head, .swh');
+      if (!st) return;
+      var r = st.getBoundingClientRect();
+      if (ly > r.bottom + 40) { st.style.removeProperty('--mx'); return; }
+      st.style.setProperty('--mx', (lx - (r.left + r.width / 2 - window.innerWidth / 2)).toFixed(0) + 'px');
+      st.style.setProperty('--my', (ly - r.top + 460).toFixed(0) + 'px');
+    });
+  }, { passive: true });
+})();
+
+// I numeri grandi della prima scheda contano fino al loro valore, una volta per pagina.
+// Solo i numeri semplici (interi o con uno o due decimali): date, ore e migliaia restano fermi.
+function countUps(root){
+  if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  [].forEach.call(root.querySelectorAll('.card.hero .tile b, .co-head .tile b'), function(el){
+    if (el.dataset.cu || el.children.length) return;
+    el.dataset.cu = '1';
+    var t = el.textContent, m = /^([^\d]*?)(\d+)(?:\.(\d{1,2}))?(?!\d)(.*)$/.exec(t);
+    if (!m || /^[.:,]\d/.test(m[4]) || (m[2].length > 1 && m[2].charAt(0) === '0')) return;
+    var dec = m[3] ? m[3].length : 0, to = parseFloat(m[2] + (dec ? '.' + m[3] : '')), t0 = null;
+    if (!(to > 0)) return;
+    el.classList.add('cu');
+    function step(now){
+      if (!t0) t0 = now;
+      var k = Math.min(1, (now - t0) / 850), e = 1 - Math.pow(1 - k, 3);
+      el.textContent = m[1] + (to * e).toFixed(dec) + m[4];
+      if (k < 1) requestAnimationFrame(step); else el.textContent = t;
+    }
+    el.textContent = m[1] + (0).toFixed(dec) + m[4];
+    requestAnimationFrame(step);
+  });
+}
+if (window.MutationObserver) new MutationObserver(function(){ countUps(app); }).observe(app, { childList: true });
+
 // una pagina nuova si apre dall'alto; le spiegazioni della guida scorrono da sole al loro punto
 window.addEventListener('hashchange', function(){
-  if (location.hash.indexOf('#guida-') !== 0) window.scrollTo(0, 0);
-  show();
+  function go(){
+    if (location.hash.indexOf('#guida-') !== 0) window.scrollTo(0, 0);
+    show();
+  }
+  var calm = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (document.startViewTransition && !calm && location.hash.indexOf('#guida-') !== 0) {
+    try { document.startViewTransition(go); return; } catch (e) {}
+  }
+  go();
 });
 load();
 </script>
