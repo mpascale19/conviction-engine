@@ -2639,6 +2639,13 @@ check("write_all scrive insiders.json e il riassunto nell'indice",
       os.path.exists(os.path.join(_dir, "insiders.json")) and "insiders" in _ixp and "rule" in (_ixp["insiders"] or {}),
       _ixp.get("insiders"))
 
+print("\nLa macchina del tempo")
+from pipeline.build import month_closes
+_mc = month_closes([{"d": "2020-01-30", "c": 10}, {"d": "2020-01-31", "c": 11}, ["2020-02-03", 12], {"d": "2004-12-31", "c": 5},
+                    {"d": "2020-02-28", "c": None}])
+check("l'ultima chiusura di ogni mese, dal 2005, senza chiusure vuote", _mc == [["2020-01", 11.0], ["2020-02", 12.0]], _mc)
+check("l'indice porta l'S&P 500 a fine mese", "spy_m" in _ixp, list(_ixp)[:5])
+
 print("\nLo stato dei dati")
 from pipeline.build import calls_status
 _cs = calls_status([{"calls": [{"call_date": "2026-11-01"}, {"call_date": "2026-08-01"}]}, {"calls": [{"call_date": "2026-03-01"}]},
@@ -2649,7 +2656,7 @@ check("l'indice porta lo stato delle trascrizioni", "calls" in _ixp and _ixp["ca
 _html = open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "site", "index.html"), encoding="utf-8").read()
 import re as _re
 _ids = set(_re.findall(r"hq\('([a-z0-9-]+)'\)", _html))
-_have = set(_re.findall(r"\n  \['([a-z0-9-]+)', '(?:home|scheda|backtest|pf|ins|stato)'", _html))
+_have = set(_re.findall(r"\n  \['([a-z0-9-]+)', '(?:home|scheda|backtest|pf|ins|storia|stato)'", _html))
 check("ogni punto interrogativo del sito ha la sua spiegazione nella guida", _ids and _ids <= _have, sorted(_ids - _have))
 check("e ogni spiegazione ha almeno un punto interrogativo che ci porta", _have - _ids <= {"bt-curva"} or not (_have - _ids),
       sorted(_have - _ids))

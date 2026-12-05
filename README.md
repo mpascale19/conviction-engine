@@ -981,6 +981,30 @@ cresceranno da soli. La penalità per la vendita di un dirigente apicale (−10)
 era scritta a mano; dal 1° dicembre 2026 la decidono i dati (vedi sotto, «Vendere
 dopo aver parlato bene»).
 
+**La scheda che si spiega (5 dicembre 2026).** Aprendo un'azienda
+l'indicatore parte da 50 e si muove fino al punteggio, e il numero conta con
+lui. Sotto c'è una cascata nuova, "Da 50 a X: che cosa sposta il punteggio":
+il punteggio è la media pesata dei sotto-punteggi con dati, quindi ogni voce
+sposta il totale di (peso / pesi disponibili) x (valore - 50); partendo da 50 e
+sommando i contributi, dal più grande, si arriva al punteggio. Nel riquadro
+del punteggio, il suo percorso dal primo giorno del registro delle previsioni
+(`site/history.csv`). Sul telefono il grafico del prezzo lascia più spazio alle
+etichette.
+
+**Vent'anni di insider (5 dicembre 2026).** Una pagina nuova, `#storia`:
+la macchina del tempo. Mese per mese dal 2006, fra tutti gli amministratori e
+dirigenti americani che hanno comprato o venduto azioni della propria società
+(la serie di tutto il mercato del termometro), la quota di chi ha comprato,
+accanto all'S&P 500 di fine mese (nuovo nell'indice: `spy_m`, da
+`build.month_closes`). Si guarda con ▶, a una, due o quattro velocità, o
+trascinando il cursore; dodici momenti della borsa (Lehman, il minimo del 2009,
+il Covid, Silicon Valley Bank, i dazi del 2025...) fermano il racconto e
+spiegano che cosa facevano gli insider quel mese, con i numeri calcolati dai
+dati. Sotto, gli acquisti più grandi di quel mese fra le 400 aziende (dal
+novembre 2016) e la prova: l'S&P 500 nei tre mesi dopo, per terzi della quota
+di chi compra. Sui vent'anni di tutto il mercato la relazione non c'è (t
+-0,36); sulle 400 aziende dal 2016 appena (t 2,02).
+
 **Una home nuova e la ricerca (5 dicembre 2026).** La home si apre con lo
 "sciame": tutte le aziende come punti sull'asse del punteggio, colorate per
 verdetto, grandi quanto il numero di insider che hanno comprato negli ultimi

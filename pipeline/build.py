@@ -589,6 +589,17 @@ def driver(subs):
     return {"name": x["name"], "up": x["v"] >= 50}
 
 
+def month_closes(px, first="2005-01"):
+    """[{d, c}] o [[d, c]] -> [[mese, ultima chiusura del mese]], dal mese `first`."""
+    last = {}
+    for r in px or []:
+        d, c = (r["d"], r["c"]) if isinstance(r, dict) else (r[0], r[1])
+        if c and d[:7] >= first:
+            if d[:7] not in last or d > last[d[:7]][0]:
+                last[d[:7]] = (d, round(float(c), 2))
+    return [[m, last[m][1]] for m in sorted(last)]
+
+
 def calls_status(results, today=None, recent_days=135):
     """Quante aziende hanno almeno una call estratta, quante una recente (dentro
     `recent_days`, cioè l'ultima trimestrale), quante call in tutto e la più nuova."""
@@ -767,6 +778,7 @@ def write_all(results, cfg, outdir=OUTDIR, forward=None, si_status=None, av=None
     # Il portafoglio degli insider: la regola seguita giorno per giorno, contro lo
     # SPY (pipeline/strategia.py). I trent'anni dello SPY di mercato.yml, se ci
     # sono; se no le chiusure del gruppo che ha lo SPY come riferimento.
+    spy = []
     try:
         spy = (mk or {}).get("spy") or thermometer.market_prices(results)
         sg = strategia.run(results, cfg, spy)
@@ -896,6 +908,8 @@ def write_all(results, cfg, outdir=OUTDIR, forward=None, si_status=None, av=None
         "insiders": ins_sum,
         # le trascrizioni estratte: per la pagina Stato dei dati
         "calls": calls_status(results),
+        # l'S&P 500 a fine mese, per la macchina del tempo (pagina Vent'anni)
+        "spy_m": month_closes(spy),
         # insider abituali o opportunisti (Cohen, Malloy e Pomorski 2012), alla prova
         "habits": hb,
         # quanti insider comprano e quanti vendono, tutte le aziende insieme, e che cosa
