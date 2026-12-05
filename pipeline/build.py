@@ -589,6 +589,18 @@ def driver(subs):
     return {"name": x["name"], "up": x["v"] >= 50}
 
 
+def calls_status(results, today=None, recent_days=135):
+    """Quante aziende hanno almeno una call estratta, quante una recente (dentro
+    `recent_days`, cioè l'ultima trimestrale), quante call in tutto e la più nuova."""
+    today = today or date.today()
+    lim = (today - timedelta(days=recent_days)).isoformat()
+    last = [max((c.get("call_date") or "") for c in d["calls"]) for d in results if d.get("calls")]
+    return {"companies": len(last), "total": len(results),
+            "extractions": sum(len(d.get("calls") or []) for d in results),
+            "recent": sum(1 for x in last if x and x >= lim), "recent_days": recent_days,
+            "latest": max(last) if last else None}
+
+
 def card_view(d, months=CARD_TX_MONTHS, days=CARD_TX_DAYS, last_n=CARD_TX_LAST):
     """Quello che finisce nel file della scheda.
 
@@ -882,6 +894,8 @@ def write_all(results, cfg, outdir=OUTDIR, forward=None, si_status=None, av=None
         "strategy": sg,
         # le persone: quante, la prova della bravura che dura, chi compra adesso
         "insiders": ins_sum,
+        # le trascrizioni estratte: per la pagina Stato dei dati
+        "calls": calls_status(results),
         # insider abituali o opportunisti (Cohen, Malloy e Pomorski 2012), alla prova
         "habits": hb,
         # quanti insider comprano e quanti vendono, tutte le aziende insieme, e che cosa

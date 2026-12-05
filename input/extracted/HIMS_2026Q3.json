@@ -1,0 +1,212 @@
+{
+  "ticker": "HIMS",
+  "quarter": "T3 '26",
+  "call_date": "2026-11-09",
+  "tone": 60,
+  "tone_why": {
+    "it": "Una call a due facce. Ricavi 890 milioni $ (+49%, in accelerazione per il secondo trimestre), estero più che quadruplicato, accordi con Lilly e Novo, nuove offerte (testosterone, peptidi) e flusso di cassa libero positivo. Ma gli abbonati calano di 100 mila sul trimestre, il margine lordo perde 7 punti al 57%, la perdita netta è di 33 milioni, l'EBITDA rettificato dell'anno viene tagliato e il management avverte di un altro trimestre di abbonati in difficoltà. Molto racconto di piattaforma e visione, con scelte che sacrificano il breve periodo.",
+    "en": "A two-sided call. Revenue $890m (+49%, accelerating for a second quarter), international more than quadrupled, deals with Lilly and Novo, new offerings (testosterone, peptides) and positive free cash flow. But subscribers fell by 100k on the quarter, gross margin lost 7 points to 57%, the net loss was $33m, full-year adjusted EBITDA guidance is cut and management warns of another quarter of subscriber headwinds. Plenty of platform story and vision, with choices that sacrifice the short term."
+  },
+  "guidance": [
+    {
+      "metric": {
+        "it": "Ricavi del quarto trimestre",
+        "en": "Q4 revenue"
+      },
+      "value": {
+        "it": "875-895 milioni $ (+42-45%)",
+        "en": "$875-895m (+42-45%)"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "EBITDA rettificato del quarto trimestre",
+        "en": "Q4 adjusted EBITDA"
+      },
+      "value": {
+        "it": "70-90 milioni $, margine del 9% a metà forchetta",
+        "en": "$70-90m, a 9% margin at the midpoint"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Ricavi 2026",
+        "en": "2026 revenue"
+      },
+      "value": {
+        "it": "3,13-3,15 miliardi $ (+33-34%), forchetta ristretta",
+        "en": "$3.13-3.15bn (+33-34%), range tightened"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "EBITDA rettificato 2026",
+        "en": "2026 adjusted EBITDA"
+      },
+      "value": {
+        "it": "257-277 milioni $, ridotto per prezzi e marketing più aggressivi in Regno Unito e Germania e ricavi rinviati",
+        "en": "$257-277m, cut for more aggressive pricing and marketing in the UK and Germany and deferred revenue"
+      },
+      "direction": "ridotta"
+    },
+    {
+      "metric": {
+        "it": "Ricavi esteri 2026",
+        "en": "2026 international revenue"
+      },
+      "value": {
+        "it": "almeno 650 milioni $, dai 600 previsti",
+        "en": "at least $650m, from $600m expected"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Abbonati negli Stati Uniti",
+        "en": "US subscribers"
+      },
+      "value": {
+        "it": "marketing ancora moderato sul dimagrimento nel quarto trimestre: possibile un altro trimestre di calo",
+        "en": "marketing still moderated in weight loss in Q4: possibly another quarter of decline"
+      },
+      "direction": "ridotta"
+    }
+  ],
+  "qa": [
+    {
+      "question": {
+        "it": "Integrerete i dispositivi indossabili o ne farete di vostri?",
+        "en": "Will you integrate wearables or make your own?"
+      },
+      "answer_summary": {
+        "it": "Integrazione con tutti, e in prospettiva dispositivi propri a prezzo di costo dentro l'abbonamento, senza vincoli sui dati.",
+        "en": "Integration with all of them, and eventually own devices at near cost within membership, with no data lock-ins."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Quanto della produzione di peptidi farete in casa, e con che tempi?",
+        "en": "How much peptide manufacturing will you do in-house, and when?"
+      },
+      "answer_summary": {
+        "it": "Peptides+ a fine mese; BPC-157 e TB-500 quando le regole lo permetteranno, con principi attivi prodotti a Menlo Park; prezzo dentro un abbonamento multi-categoria.",
+        "en": "Peptides+ at month-end; BPC-157 and TB-500 when rules allow, with active ingredients made in Menlo Park; priced within a multi-category membership."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Quanto del calo degli abbonati è marketing e quanto fedeltà, e quando torneranno a crescere?",
+        "en": "How much of the subscriber drop is marketing versus retention, and when will they grow again?"
+      },
+      "answer_summary": {
+        "it": "Una parte rilevante è la scelta di spendere meno; con farmaci Lilly e Novo e abbonamenti pluri-mensili si torna a spingere nel primo trimestre e gli abbonati dovrebbero riprendere.",
+        "en": "A meaningful part is the choice to spend less; with Lilly and Novo drugs and multi-month subscriptions marketing resumes in Q1 and subscribers should recover."
+      },
+      "directness": 3
+    },
+    {
+      "question": {
+        "it": "Il marketing rendeva meno, o si aspettava l'accordo con Lilly?",
+        "en": "Was marketing returning less, or were you waiting for the Lilly deal?"
+      },
+      "answer_summary": {
+        "it": "Né l'uno né l'altro detto chiaramente: domanda ancora forte, ma meglio preparare abbonamenti, dosi iniziali e prodotti Lilly per gennaio; benefici dal primo trimestre.",
+        "en": "Neither said plainly: demand still strong, but better to prepare subscriptions, starter doses and Lilly products for January; benefits from Q1."
+      },
+      "directness": 3
+    },
+    {
+      "question": {
+        "it": "Che cosa manca, sul piano delle regole, per vendere BPC-157 e TB-500?",
+        "en": "What is still missing on the regulatory side to sell BPC-157 and TB-500?"
+      },
+      "answer_summary": {
+        "it": "La decisione finale dell'FDA dopo il periodo di commenti, attesa nelle prossime settimane, con le regole su test e stabilimenti.",
+        "en": "The FDA's final decision after the comment period, expected in the coming weeks, with rules on testing and facilities."
+      },
+      "directness": 4
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {
+        "it": "Marketing",
+        "en": "Marketing"
+      },
+      "from": {
+        "it": "spesa per acquisire abbonati il più in fretta possibile",
+        "en": "spend to acquire subscribers as fast as possible"
+      },
+      "to": {
+        "it": "«ci siamo tirati indietro di proposito», scambiando abbonati oggi con una posizione migliore domani",
+        "en": "\"we've intentionally pulled back\", trading subscribers today for a better position tomorrow"
+      },
+      "note": {
+        "it": "La crescita degli abbonati non è più l'obiettivo del trimestre.",
+        "en": "Subscriber growth is no longer the quarter's goal."
+      }
+    },
+    {
+      "topic": {
+        "it": "Farmaci per dimagrire",
+        "en": "Weight-loss drugs"
+      },
+      "from": {
+        "it": "preparati in proprio e Novo",
+        "en": "compounded drugs and Novo"
+      },
+      "to": {
+        "it": "tutto l'assortimento di Lilly e Novo, più CagriSema quando arriverà",
+        "en": "the full Lilly and Novo assortment, plus CagriSema when available"
+      },
+      "note": {
+        "it": "Un rapporto con i produttori che un anno fa era conflittuale.",
+        "en": "A relationship with the makers that was adversarial a year ago."
+      }
+    },
+    {
+      "topic": {
+        "it": "Identità",
+        "en": "Identity"
+      },
+      "from": {
+        "it": "telemedicina per singole cure",
+        "en": "telehealth for single treatments"
+      },
+      "to": {
+        "it": "«piattaforma di salute quotidiana» che possiede il rapporto col cliente",
+        "en": "\"everyday digital health platform\" that owns the customer relationship"
+      },
+      "note": {
+        "it": "Il racconto si allarga molto oltre i numeri del trimestre.",
+        "en": "The story widens well beyond the quarter's numbers."
+      }
+    },
+    {
+      "topic": {
+        "it": "Estero",
+        "en": "International"
+      },
+      "from": {
+        "it": "mercati secondari",
+        "en": "secondary markets"
+      },
+      "to": {
+        "it": "oltre un miliardo di ricavi annualizzati nel 2027, marchi unificati sotto Hims & Hers",
+        "en": "above a $1bn run rate in 2027, brands unified under Hims & Hers"
+      },
+      "note": {
+        "it": "L'estero diventa la seconda gamba della crescita.",
+        "en": "International becomes the second leg of growth."
+      }
+    }
+  ],
+  "file": "HIMS_2026Q3.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}

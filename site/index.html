@@ -370,6 +370,8 @@ try { var ceT = localStorage.getItem('ce-theme'); if (ceT === 'dark' || ceT === 
   .live{display:inline-flex;align-items:center;gap:7px;font-size:12px;color:var(--navyink2);white-space:nowrap}
   .live::before{content:"";width:7px;height:7px;border-radius:50%;background:#3cc78a;box-shadow:0 0 0 3px rgba(60,199,138,.18)}
   .live b{color:var(--navyink);font-weight:600}
+  a.live{text-decoration:none}
+  a.live:hover b{text-decoration:underline}
   .themebtn{display:inline-flex;align-items:center;gap:7px;border:1px solid var(--navyline);border-radius:99px;
             background:transparent;color:var(--navyink2);padding:5px 12px 5px 10px;font-size:12px;font-weight:650;line-height:1.4}
   .themebtn:hover{color:var(--navyink);border-color:var(--navyink2)}
@@ -425,6 +427,21 @@ try { var ceT = localStorage.getItem('ce-theme'); if (ceT === 'dark' || ceT === 
   .pxtip .r{margin-top:5px;padding-top:5px;border-top:1px solid var(--line)}
   .pxtip .k{font-weight:650}
   .pxtip .w{color:var(--ink2)}
+  /* il punto interrogativo e le spiegazioni */
+  .hq{display:inline-flex;align-items:center;justify-content:center;width:19px;height:19px;margin-left:8px;border-radius:50%;
+      border:1px solid var(--line);background:var(--card);color:var(--ink3);font:700 11.5px/1 "Public Sans",system-ui,sans-serif;
+      text-decoration:none;vertical-align:3px;flex:none;letter-spacing:0}
+  h1 .hq{vertical-align:6px}
+  .hq:hover{color:var(--primary);border-color:var(--primary)}
+  .hq:focus-visible{outline:2px solid var(--primary);outline-offset:2px}
+  .gsec{padding:12px 14px;margin:0 -14px;border-radius:8px;scroll-margin-top:80px}
+  .gsec h3{margin:0 0 4px;font-size:15px}
+  .gsec p{margin:0;font-size:14px;line-height:1.6;max-width:78ch;color:var(--ink2)}
+  .gsec.flash{background:var(--infobg);box-shadow:inset 3px 0 0 var(--primary)}
+  .gsec .gback{margin-top:10px}
+  .stbar{display:block;height:5px;margin-top:5px;border-radius:3px;background:var(--sunken);overflow:hidden;min-width:70px}
+  .stbar i{display:block;height:100%;background:var(--c1);border-radius:3px}
+  @media print{.hq{display:none}}
   /* gli insider */
   .pslab{font:600 13px "Public Sans",system-ui,sans-serif;fill:var(--ink)}
   .pssub{font-weight:500;fill:var(--ink3);font-size:12px}
@@ -531,7 +548,7 @@ try { var ceT = localStorage.getItem('ce-theme'); if (ceT === 'dark' || ceT === 
     </svg>
     <span><b>Conviction Engine</b><small id="tagline"></small></span>
   </a>
-  <span class="live" id="live" hidden></span>
+  <a class="live" id="live" href="#stato" hidden></a>
   <div class="tools">
     <button type="button" class="themebtn" id="theme">
       <svg class="i-moon" width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M13.2 10.3A5.6 5.6 0 0 1 5.7 2.8a5.6 5.6 0 1 0 7.5 7.5Z" fill="currentColor"/></svg>
@@ -801,7 +818,7 @@ function priceChart(d){
   var dn = '<svg width="11" height="10" viewBox="0 0 11 10" aria-hidden="true"><path d="M5.5 9L10 1H1Z" fill="var(--sell)"/></svg>';
   var tk = '<svg width="4" height="10" viewBox="0 0 4 10" aria-hidden="true"><path d="M2 1V9" stroke="var(--plan)" stroke-width="1.6"/></svg>';
   return '<div class="pxhead"><span>' + T('Prezzo e operazioni degli insider, ', 'Price and insider trades, ') + span +
-      '</span><b>' + sg(ch, 1) + '%</b></div>' +
+      hq('prezzo') + '</span><b>' + sg(ch, 1) + '%</b></div>' +
     '<div class="pxw" id="pxw"><svg id="pxsvg" viewBox="0 0 ' + W + ' ' + H + '" role="img" aria-label="' + esc(T(
       'Prezzo di chiusura con ' + cnt.B + ' giorni di acquisti, ' + cnt.S + ' di vendite discrezionali e ' + cnt.P +
       ' di vendite programmate', 'Closing price with ' + cnt.B + ' days of purchases, ' + cnt.S +
@@ -873,7 +890,7 @@ function heatMap(){
   }).join('');
   var sw = [['r3', '<20'], ['r2', '20–34'], ['r1', '35–45'], ['', '46–54'], ['b1', '55–64'], ['b2', '65–80'], ['b3', '>80']];
   return '<div class="card"><h2>' + T('La mappa delle ' + cs.length + ' aziende', 'Map of the ' + cs.length + ' companies') +
-    '</h2><p class="sub">' + T(
+    '' + hq('mappa') + '</h2><p class="sub">' + T(
       'Ogni riquadro è un’azienda, nel colore del suo verdetto: blu le letture rialziste, rosso quelle ribassiste, ' +
       'grigio nessuna convinzione chiara. Il punto dorato segna un cluster di acquisti. Tocca un riquadro per aprire la scheda.',
       'Each tile is a company, in the colour of its verdict: blue for bullish readings, red for bearish ones, grey ' +
@@ -935,7 +952,7 @@ function gauge(v, band){
 
 /* ------------------------------------------------------------------ pagine */
 var REPO = 'https://github.com/mpascale19/conviction-engine';
-var PAGES = ['home', 'aziende', 'radar', 'confronto', 'backtest', 'portafoglio', 'insider', 'guida', 'richieste'];
+var PAGES = ['home', 'aziende', 'radar', 'confronto', 'backtest', 'portafoglio', 'insider', 'guida', 'richieste', 'stato'];
 
 function navBar(cur){
   var items = [['home', T('Home', 'Home')], ['aziende', T('Aziende', 'Companies')], ['radar', T('Radar', 'Radar')],
@@ -977,6 +994,7 @@ function siteFoot(){
       '<li>' + T('Prezzi di chiusura giornalieri', 'Daily closing prices') + '</li></ul></div>' +
     '<div><h3>' + T('Il progetto', 'The project') + '</h3><ul>' +
       '<li><a href="#guida">' + T('Come funziona', 'How it works') + '</a></li>' +
+      '<li><a href="#stato">' + T('Stato dei dati', 'Data status') + '</a></li>' +
       '<li><a href="#backtest">' + T('Le regole messe alla prova', 'The rules put to the test') + '</a></li>' +
       '<li><a href="feed' + (LANG === 'en' ? '-en' : '') + '.xml">' + T('Feed RSS degli acquisti', 'RSS feed of purchases') + '</a></li>' +
       '<li><a href="' + REPO + '" target="_blank" rel="noopener">' + T('Codice e dati su GitHub', 'Code and data on GitHub') + '</a></li>' +
@@ -1005,7 +1023,7 @@ function renderHome(){
   app.innerHTML = navBar('home') + problems(IDX.errors) + staleNote() +
     '<div class="card hero">' +
       '<h1>' + T('Un punteggio di convinzione, costruito a vista',
-                 'A conviction score, built in the open') + '</h1>' +
+                 'A conviction score, built in the open') + '' + hq('home') + '</h1>' +
       '<p class="lead">' +
       T('Legge i Form 4 depositati alla SEC, i prezzi, lo short interest e le earnings call di ' +
         cs.length + ' aziende americane, e ne ricava un punteggio da 0 a 100. ' +
@@ -1039,7 +1057,7 @@ function renderHome(){
 
     heatMap() +
     '<div class="card"><h2>' + T('I punteggi più alti di oggi', 'Today’s highest scores') +
-    '</h2><p class="sub">' +
+    '' + hq('top') + '</h2><p class="sub">' +
     T('Un punteggio alto non è un consiglio: è un invito a guardare la scheda.',
       'A high score is not advice: it is an invitation to open the page.') + '</p>' +
     '<div class="scroll"><table><thead><tr><th>' + T('Azienda', 'Company') + '</th>' +
@@ -1367,7 +1385,10 @@ function renderGuide(){
     '<div class="card"><h2>' + T('Domande frequenti', 'Frequently asked') + '</h2>' +
     faq.map(function(q){
       return '<details class="faq"><summary>' + esc(q[0]) + '</summary><p>' + esc(q[1]) + '</p></details>';
-    }).join('') + '</div>';
+    }).join('') + '</div>' +
+    '<div class="card"><h2>' + T('Le sezioni del sito, una per una', 'The site’s sections, one by one') + '</h2><p class="sub">' + T(
+      'Accanto a ogni sezione del sito c’è un punto interrogativo: porta qui, alla sua spiegazione.',
+      'Next to every section of the site there is a question mark: it leads here, to its explanation.') + '</p></div>' + helpCards();
 }
 
 /* Un numero piccolo dentro una frase si scrive a parole, non in cifre. */
@@ -1412,7 +1433,7 @@ function stressCard(){
         'distinguishable from chance: that is why their weights are not raised. '} : {it: '', en: ''};
 
   return '<div class="card"><h2>' + T('E se i pesi fossero altri?',
-                                      'What if the weights were different?') + '</h2>' +
+                                      'What if the weights were different?') + '' + hq('bt-pesi') + '</h2>' +
     '<p class="sub">' + T(
       'I sei numeri qui sopra li ho scelti io, a mano: nessuno li ha stimati. Finché resta così, ' +
       'la classifica potrebbe essere solo il riflesso di quella scelta. Allora il punteggio viene ' +
@@ -1574,7 +1595,7 @@ function fwdCard(){
   if (!f) return '';
   var due = f.started ? new Date(new Date(f.started).getTime() + f.horizon * 864e5) : null;
   var head = '<div class="card"><h2>' + T('Il punteggio alla prova', 'The score put to the test') +
-    '</h2><p class="sub">' + T(
+    '' + hq('bt-prova') + '</h2><p class="sub">' + T(
       'Il backtest qui sotto prova due regole dentro la voce insider, non il punteggio. Il ' +
       'punteggio all\u2019indietro non si può provare: la guidance nel passato manca per quasi ' +
       'tutte le aziende, e ricostruirla vorrebbe dire inventarla. Quello che si può ' +
@@ -1713,7 +1734,7 @@ function bonusCard(bt){
         var p = f.by_tau[t]; return p ? sg(p, 0) : '0'; }).join(' / ') + '</td></tr>';
   }).join('');
   return '<div class="card"><h2>' + T('I bonus, stimati dai dati', 'The bonuses, estimated from the data') +
-    '</h2><p class="sub">' + T(
+    '' + hq('bt-bonus') + '</h2><p class="sub">' + T(
       'Fino al 22 novembre 2026 la voce insider dava +18 a un cluster, +10 a un dirigente apicale e +8 ' +
       'a due compratori: numeri scelti a mano. Ora li stimano le campagne qui sopra. L’effetto ' +
       'misurato è il rendimento in più a ' + bt.horizon + ' giorni, in punti percentuali, con la sua ' +
@@ -1847,7 +1868,7 @@ function icCard(){
   var fmtD = function(s){ try { return new Date(s).toLocaleDateString(T('it-IT', 'en-GB'),
     { month: 'short', year: 'numeric' }); } catch (e) { return s; } };
   return '<div class="card"><h2>' + T('Le altre voci, alla prova', 'The other inputs, put to the test') +
-    '</h2><p class="sub">' + T(
+    '' + hq('bt-voci') + '</h2><p class="sub">' + T(
       'Quattro voci del punteggio si possono ricostruire giorno per giorno nel passato senza inventare ' +
       'niente, e con loro alcune che nel punteggio non ci sono: la sorpresa sugli utili, l’ampiezza dei grandi ' +
       'fondi e il tono dei comunicati dei dirigenti. Se qui una di queste mostrasse un segnale, sarebbe la ' +
@@ -2049,7 +2070,7 @@ function evCard(){
       'uncertainty: where it contains zero, chance is enough to explain the curve.') : null;
   return '<div class="card"><h2>' + (sell ? T('Dopo una vendita, seduta per seduta', 'After a sale, day by day')
       : T('Dopo un acquisto, seduta per seduta', 'After a purchase, day by day')) +
-    '</h2>' + side + '<p class="sub">' + (intro || T(
+    '' + hq('bt-curva') + '</h2>' + side + '<p class="sub">' + (intro || T(
       'Tutte le campagne di acquisto allineate sul loro primo giorno (la linea verticale), e la media ' +
       'di quanto il titolo ha fatto meglio o peggio del suo settore, sommando seduta dopo seduta da 20 ' +
       'giorni di borsa prima a 120 dopo. La fascia chiara è l’incertezza: dove contiene lo zero, il caso ' +
@@ -2294,7 +2315,7 @@ function habitsCard(){
       d.t.toFixed(1) + '): ' + (big ? 'a gap larger than chance usually explains.'
                                    : 'a gap that chance can still explain.'));
   };
-  return '<div class="card"><h2>' + T('Abituali o opportunisti', 'Routine or opportunistic') + '</h2><p class="sub">' + T(
+  return '<div class="card"><h2>' + T('Abituali o opportunisti', 'Routine or opportunistic') + '' + hq('bt-abitudini') + '</h2><p class="sub">' + T(
       'Molti insider comprano o vendono sempre nello stesso periodo dell’anno: dopo il bonus, prima delle ' +
       'tasse, all’apertura di una certa finestra. Quelle operazioni seguono il calendario, non quello che ' +
       'l’insider sa. Cohen, Malloy e Pomorski (Journal of Finance, 2012) le hanno separate dalle altre: ' +
@@ -2439,7 +2460,7 @@ function thHome(){
       '<div class="thspx"><span>' + esc(thMonth(pts[0].m)) + '</span><span>' +
       esc(T('tratteggio: la mediana', 'dashes: the median')) + '</span><span>' + esc(T('oggi', 'today')) + '</span></div>';
   }
-  return '<div class="card"><h2>' + T('Il termometro degli insider', 'The insider thermometer') + '</h2>' +
+  return '<div class="card"><h2>' + T('Il termometro degli insider', 'The insider thermometer') + '' + hq('termometro') + '</h2>' +
     '<div class="thh"><div class="thn"><b>' + pc1(n.r) + '</b><span>' +
     esc(th.scope === 'all'
       ? T('degli insider che hanno comprato o venduto negli ultimi tre mesi, in tutto il mercato',
@@ -2501,7 +2522,7 @@ function thCard(){
       ' at six (t ' + sg(h6.t, 1) + ') for every 10 points of share. Spearman rank correlation: ' +
       sg(h3.rho, 2) + ' and ' + sg(h6.rho, 2) + '.') + '</p>' : '';
   return '<div class="card" id="th"><h2>' + T('Il termometro degli insider', 'The insider thermometer') +
-    '</h2><p class="sub">' + (th.scope === 'all' ? T(
+    '' + hq('termometro') + '</h2><p class="sub">' + (th.scope === 'all' ? T(
       'Tutte le società americane, dai data set dei Form 4 che la SEC pubblica dal 2006. Ogni fine mese, per gli ' +
       'ultimi tre mesi, si contano gli amministratori e i dirigenti che hanno comprato azioni della propria azienda ' +
       'sul mercato e quelli che ne hanno vendute, una volta per persona e per mese. Il termometro è la quota di ' +
@@ -2687,7 +2708,7 @@ function feedUrl(){
 function alertsCard(){
   if (!IDX.feed) return '';
   var url = feedUrl();
-  return '<div class="card"><h2>' + T('Avvisi automatici', 'Automatic alerts') + '</h2><p class="sub">' + T(
+  return '<div class="card"><h2>' + T('Avvisi automatici', 'Automatic alerts') + '' + hq('avvisi') + '</h2><p class="sub">' + T(
       'Ogni nuovo acquisto di un insider sul mercato, e ogni nuovo cluster, esce anche come feed RSS. Copia ' +
       'l’indirizzo in un lettore di feed (Feedly, Inoreader, NetNewsWire, Outlook, Thunderbird) o in un servizio ' +
       'che manda una mail per ogni voce nuova: l’avviso arriva al giro in cui il Form 4 compare, entro un’ora.',
@@ -2810,7 +2831,7 @@ function renderRadar(){
   var pills = [['tutte', T('Tutte', 'All')], ['cluster', T('Solo cluster', 'Clusters only')],
                ['senior', T('Con un dirigente apicale', 'With a top executive')], ['nostre', T('Solo quelle seguite', 'Followed only')]];
   app.innerHTML = navBar('radar') +
-    '<div class="card hero"><h1>' + T('Radar: tutto il mercato', 'Radar: the whole market') + '</h1><p class="lead">' + T(
+    '<div class="card hero"><h1>' + T('Radar: tutto il mercato', 'Radar: the whole market') + '' + hq('radar') + '</h1><p class="lead">' + T(
       'Le ' + NCO() + ' aziende del sito sono una scelta. Qui ci sono tutte le società americane in cui, negli ultimi ' +
       r.window + ' giorni, amministratori e dirigenti hanno comprato azioni sul mercato per almeno ' + money(r.min_value) +
       ' in tutto. Prima i cluster, poi le aziende con più compratori.',
@@ -2872,7 +2893,7 @@ function radarMount(){
 function radarHome(){
   var rd = IDX.radar;
   if (!rd || !rd.n) return '';
-  return '<div class="card"><h2>' + T('Radar: tutto il mercato', 'Radar: the whole market') + '</h2><p class="sub">' + T(
+  return '<div class="card"><h2>' + T('Radar: tutto il mercato', 'Radar: the whole market') + '' + hq('radar') + '</h2><p class="sub">' + T(
       'Fuori dalle ' + NCO() + ' seguite: ' + thN(rd.n) + ' società americane con acquisti degli insider negli ultimi 90 giorni, ' +
       rd.clusters + ' con un cluster. Le prime:',
       'Beyond the ' + NCO() + ' followed: ' + thN(rd.n) + ' US companies with insider buying in the last 90 days, ' + rd.clusters +
@@ -2900,7 +2921,7 @@ function actCard(){
       (x.t == null ? '—' : sg(x.t, 1)) + ' · ' + x.n + '</div></td>';
   };
   var few = a.events < a.min;
-  return '<div class="card"><h2>' + T('Chi supera il 5% per contare (13D)', 'Crossing 5% to have a say (13D)') + '</h2><p class="sub">' + T(
+  return '<div class="card"><h2>' + T('Chi supera il 5% per contare (13D)', 'Crossing 5% to have a say (13D)') + '' + hq('attivisti') + '</h2><p class="sub">' + T(
       'Chi arriva a più del 5% di una società e non è un investitore passivo deposita lo Schedule 13D, e scrive che ' +
       'cosa vuole fare: posti nel consiglio, una vendita, un riacquisto. Sono gli attivisti, ma anche fondatori e ' +
       'azionisti di controllo. Nello studio classico (Brav, Jiang, Partnoy e Thomas, 2008) il titolo fa circa il 7% ' +
@@ -2948,7 +2969,7 @@ function paneHolders(d){
   var inst = '';
   if (last) {
     var dbr = last.dbr, dir = dbr == null ? '' : dbr > 0 ? T('in più', 'more') : T('in meno', 'fewer');
-    inst = '<div class="card"><h2>' + T('Grandi fondi (13F)', 'Large funds (13F)') + '</h2><p class="sub">' + T(
+    inst = '<div class="card"><h2>' + T('Grandi fondi (13F)', 'Large funds (13F)') + '' + hq('fondi') + '</h2><p class="sub">' + T(
         'Ogni gestore con più di 100 milioni di dollari in azioni americane dichiara ogni trimestre che cosa possiede, ' +
         'entro 45 giorni. L’ampiezza è la quota di gestori che possiedono il titolo: cresce quando lo comprano fondi ' +
         'nuovi, scende quando lo lasciano.',
@@ -2980,7 +3001,7 @@ function paneHolders(d){
   }
   var act = '';
   if (a) {
-    act = '<div class="card"><h2>' + T('Oltre il 5% per contare (13D)', 'Above 5% to have a say (13D)') + '</h2>' +
+    act = '<div class="card"><h2>' + T('Oltre il 5% per contare (13D)', 'Above 5% to have a say (13D)') + '' + hq('attivisti') + '</h2>' +
       (a.first.length ? '<div class="scroll"><table class="t-narrow"><tbody>' + a.first.map(function(e){
           return '<tr style="cursor:default"><td>' + esc(day(e.date)) + '</td><td>' + esc((e.who || []).join(', ') || '—') +
             '</td><td class="num">' + (e.pct != null ? nu(e.pct.toFixed(1)) + '%' : '—') + '</td></tr>';
@@ -3024,7 +3045,7 @@ function renderBacktest(){
   var bp = bt.by_purchase;
   app.innerHTML = navBar('backtest') +
     '<div class="card hero"><h1>' + T('Quello che i dati dicono', 'What the data says') +
-    '</h1><p class="lead">' + T(
+    '' + hq('bt') + '</h1><p class="lead">' + T(
       'Ogni acquisto di un insider ' + (bt.since ? 'da ' + monthYear(bt.since) : 'disponibile') +
       ', misurato dopo ' + h + ' giorni contro il suo settore, e contato una volta per campagna. Un ' +
       'insider che compra dieci volte in tre settimane non dà dieci prove: le sue misure coprono quasi ' +
@@ -3056,7 +3077,7 @@ function renderBacktest(){
     distChart(bt) + '</div>' + evCard() + habitsCard() + thCard() + actCard() + fwdCard() +
 
     '<div class="card"><h2>' + T('Le regole della formula, messe alla prova',
-      'The formula’s rules, put to the test') + '</h2><p class="sub">' +
+      'The formula’s rules, put to the test') + '' + hq('bt-regole') + '</h2><p class="sub">' +
     T('Fino al 22 novembre 2026 la formula premiava a mano i cluster e i dirigenti apicali; dal 23 ' +
       'novembre guarda anche com’era andata l’ultima trimestrale. Questi sono i numeri che le regole ' +
       'producono su questo universo, contati per campagna; la scheda qui sotto ne ricava i bonus che ' +
@@ -3123,7 +3144,7 @@ function renderBacktest(){
     '</div>' + bonusCard(bt) + icCard() +
 
     '<div class="card"><h2>' + T('Che cosa questo backtest non è',
-      'What this backtest is not') + '</h2><ul class="plain">' + T([
+      'What this backtest is not') + '' + hq('bt-non') + '</h2><ul class="plain">' + T([
       'Non è il backtest del punteggio. La guidance all’indietro manca per quasi tutte le aziende: ' +
       'ricostruire il punteggio storico vorrebbe dire inventarla.',
       'Non è una strategia. Non ci sono costi, slittamenti di prezzo, dimensione delle posizioni ' +
@@ -3207,7 +3228,7 @@ function renderList(){
   var gname = GRP ? (hit ? txt(hit) : GRP) : '';
   app.innerHTML = navBar('aziende') + problems(IDX.errors) + staleNote() +
     '<div class="card"><div class="top"><div>' +
-      '<h1>' + T('Le aziende', 'The companies') + '</h1>' +
+      '<h1>' + T('Le aziende', 'The companies') + '' + hq('aziende') + '</h1>' +
       '<p class="sub">' + all.length + T(' aziende in ', ' companies in ') + groups.length +
       T(' universi · ultimo cambiamento il ', ' universes · last change ') +
       esc(when(IDX.changed_at || IDX.generated_at)) + '</p></div>' +
@@ -3489,7 +3510,7 @@ function memoChange(d){
 function paneMemo(d){
   var s = d.score || {}, co = d.company || {};
   var body = '<div class="card memo">' +
-    '<h2>' + T('Memo', 'Memo') + '</h2>' +
+    '<h2>' + T('Memo', 'Memo') + '' + hq('memo') + '</h2>' +
     '<p class="sub">' + T('Generato dai dati di questa pagina. Ogni frase porta il rimando alla ' +
       'fonte da cui viene: cliccalo e ti porta alla scheda giusta.',
       'Generated from the data on this page. Every sentence carries a pointer to the source it comes ' +
@@ -3582,7 +3603,7 @@ function toneBars(calls){
 /* ---------------------------------------------------------------- i pannelli */
 function paneOverview(d){
   var s = d.score || {};
-  return '<div class="card"><h2>' + T('Come si compone', 'How it adds up') + '</h2><p class="sub">' +
+  return '<div class="card"><h2>' + T('Come si compone', 'How it adds up') + '' + hq('composizione') + '</h2><p class="sub">' +
     T('I pesi si ridistribuiscono sulle voci disponibili.',
       'The weights are redistributed over the inputs that are available.') + '</p>' +
     '<ul class="subs">' + (s.subs || []).map(function(x, i){
@@ -3618,7 +3639,7 @@ function paneInsider(d){
           'four months, which weigh on today\u2019s score, are all here already.') + '</p>'
     : '';
   return (Object.keys(tracks).length
-    ? '<div class="card"><h2>' + T('Storico dei compratori', 'Buyers’ track record') + '</h2>' +
+    ? '<div class="card"><h2>' + T('Storico dei compratori', 'Buyers’ track record') + '' + hq('compratori') + '</h2>' +
       '<p class="sub">' + T('Rendimento a 60 giorni dopo i loro acquisti passati, rispetto al settore. ' +
         'Il moltiplicatore conta le campagne, non i singoli acquisti: dieci compere in tre settimane ' +
         'sono una prova sola.',
@@ -3638,7 +3659,7 @@ function paneInsider(d){
         'Since 4 December 2026 the multiplier is not used: those who bought well before do no better afterwards (<a href="#insider">Insiders</a> ' +
         'page).') + '</p>') + '</div>'
     : '') +
-  '<div class="card"><h2>' + T('Operazioni degli insider', 'Insider transactions') + '</h2>' +
+  '<div class="card"><h2>' + T('Operazioni degli insider', 'Insider transactions') + '' + hq('operazioni') + '</h2>' +
     '<p class="sub">' +
     T('Ultime ' + tx.length + ' delle ' + nTx + ' operazioni degli ultimi due anni ' +
         '(i calcoli usano tutta la storia disponibile, fino a dieci anni). ' +
@@ -3667,7 +3688,7 @@ function paneMarket(d){
   var pts = (d.si_series || []).map(function(r){ return [r[0], r[1] / 1e6]; });
   var dtc = (d.si_series || []).map(function(r){ return [r[0], r[2]]; });
   var m = ((d.score || {}).subs || []).filter(function(s){ return s.id === 'market'; })[0] || {};
-  return '<div class="card"><h2>' + T('Short interest', 'Short interest') + '</h2><p class="sub">' +
+  return '<div class="card"><h2>' + T('Short interest', 'Short interest') + '' + hq('short') + '</h2><p class="sub">' +
     T('Azioni vendute allo scoperto e non ancora ricoperte, in milioni. ' +
         'Due rilevazioni al mese da FINRA.',
       'Shares sold short and not yet covered, in millions. ' +
@@ -3676,7 +3697,7 @@ function paneMarket(d){
               T('Short interest nel tempo', 'Short interest over time')) +
     '<p class="sub" style="margin-top:12px">' +
     (m.why || []).map(function(w){ return esc(txt(w)); }).join('<br>') + '</p></div>' +
-    '<div class="card"><h2>' + T('Giorni per ricoprire', 'Days to cover') + '</h2><p class="sub">' +
+    '<div class="card"><h2>' + T('Giorni per ricoprire', 'Days to cover') + '' + hq('dtc') + '</h2><p class="sub">' +
     T('Quanti giorni di scambi servirebbero a chi è short per uscire.',
       'How many days of trading it would take the shorts to get out.') + '</p>' +
     lineChart(dtc, function(v){ return nu(v.toFixed(1)); },
@@ -3689,7 +3710,7 @@ function paneCalls(d){
   calls.slice().reverse().forEach(function(c){
     (c.language_changes || []).forEach(function(x){ chg.push([c.quarter, x]); });
   });
-  return '<div class="card"><h2>' + T('Tono delle call', 'Tone of the calls') + '</h2><p class="sub">' +
+  return '<div class="card"><h2>' + T('Tono delle call', 'Tone of the calls') + '' + hq('tono') + '</h2><p class="sub">' +
     T('Da 0 a 100, estratto dal linguaggio del management. Non è il prezzo: è come parlano.',
       'From 0 to 100, extracted from how management speaks. Not the price: the words.') + '</p>' +
     toneBars(calls) +
@@ -3697,7 +3718,7 @@ function paneCalls(d){
       '</b> — ' + esc(txt(last.tone_why)) + '</p>' : '') + '</div>' +
 
     '<div class="card"><h2>' + T('Guidance dell’ultima call', 'Guidance in the latest call') +
-    '</h2><p class="sub">' + esc(qLabel(last.quarter)) +
+    '' + hq('guidance') + '</h2><p class="sub">' + esc(qLabel(last.quarter)) +
     (last.call_date ? ' · ' + esc(day(last.call_date)) : '') + '</p>' +
     '<div class="scroll"><table><thead><tr><th>' + T('Voce', 'Item') + '</th>' +
     '<th>' + T('Valore', 'Value') + '</th><th>' + T('Direzione', 'Direction') + '</th></tr></thead><tbody>' +
@@ -3707,7 +3728,7 @@ function paneCalls(d){
     }).join('') + '</tbody></table></div></div>' +
 
     (chg.length ? '<div class="card"><h2>' + T('Che cosa è cambiato nelle parole',
-      'What changed in the words') + '</h2><p class="sub">' +
+      'What changed in the words') + '' + hq('parole') + '</h2><p class="sub">' +
       T('Le promesse confrontate con quelle dei trimestri precedenti.',
         'Promises set against those of the previous quarters.') + '</p>' +
       chg.map(function(r){
@@ -3720,7 +3741,7 @@ function paneCalls(d){
       }).join('') + '</div>' : '') +
 
     ((last.qa || []).length ? '<div class="card"><h2>' +
-      T('Domande e risposte', 'Questions and answers') + '</h2><p class="sub">' +
+      T('Domande e risposte', 'Questions and answers') + '' + hq('qa') + '</h2><p class="sub">' +
       T('I pallini misurano quanto la risposta è diretta, da 1 a 5.',
         'The dots measure how direct the answer is, from 1 to 5.') + '</p>' +
       (last.qa || []).map(function(q){
@@ -3736,7 +3757,7 @@ function paneEarnings(d){
   var beats = e.filter(function(r){ return r.sp != null && r.sp > 0; }).length,
       known = e.filter(function(r){ return r.sp != null; }).length;
   var money2 = function(v){ return (typeof v === 'number' && isFinite(v)) ? '$' + n2(v) : '—'; };
-  return '<div class="card"><h2>' + T('Utili contro attese', 'Earnings against estimates') + '</h2>' +
+  return '<div class="card"><h2>' + T('Utili contro attese', 'Earnings against estimates') + '' + hq('utili') + '</h2>' +
     '<p class="sub">' + T(
       'L’utile per azione che l’azienda ha annunciato ogni trimestre, accanto a quello che si ' +
       'aspettavano gli analisti. È l’utile «rettificato», quello su cui si fanno le stime. ' +
@@ -3803,7 +3824,7 @@ function paneStatements(d){
       (r.url ? '<a href="' + esc(r.url) + '" target="_blank" rel="noopener">' +
         T('Il comunicato su EDGAR', 'The release on EDGAR') + '</a>' : '') + '</div>';
   }).join('');
-  return '<div class="card"><h2>' + T('Che cosa dicono i dirigenti', 'What the executives say') + '</h2>' + head +
+  return '<div class="card"><h2>' + T('Che cosa dicono i dirigenti', 'What the executives say') + '' + hq('comunicati') + '</h2>' + head +
     '<p class="sub" style="margin-top:10px">' + T(
       'Le frasi fra virgolette dei dirigenti nei comunicati allegati agli 8-K. Il tono è il numero di parole ' +
       'positive meno quelle negative ogni 100, con il dizionario finanziario di Loughran e McDonald. Fra ' +
@@ -3864,7 +3885,7 @@ function renderDetail(d){
           return '<span><em>' + f[0] + '</em>' + f[1] + '</span>';
         }).join('') + '</div>' + priceChart(d) + '</div>' +
       '<div class="co-score">' + gauge(s.value, s.stress) +
-      '<div style="margin-top:4px">' + verdictPill(s.value, txt(s.verdict), true) + '</div>' +
+      '<div style="margin-top:4px">' + verdictPill(s.value, txt(s.verdict), true) + hq('punteggio') + '</div>' +
       '<div class="facts">' +
         (s.confidence ? '<span><em>' + T('Confidenza', 'Confidence') + '</em>' +
           esc(wd(s.confidence)) + '</span>' : '') +
@@ -3969,7 +3990,7 @@ function renderCompare(){
   var A = CMP.a, B = CMP.b;
 
   app.innerHTML = navBar('confronto') +
-    '<div class="card"><h1>' + T('Confronta due aziende', 'Compare two companies') + '</h1>' +
+    '<div class="card"><h1>' + T('Confronta due aziende', 'Compare two companies') + '' + hq('confronto') + '</h1>' +
     '<p class="lead">' + T(
       'Gli stessi sei sotto-punteggi, affiancati. Il totale di due aziende si somiglia quasi ' +
       'sempre — quasi tutte stanno fra 45 e 60 — quindi la riga che conta non è il punteggio ' +
@@ -4177,7 +4198,7 @@ function renderPortfolio(){
   var S = IDX.strategy, vs = (S && S.variants) || {};
   if (!vs[PFV]) PFV = ['all', 'cluster', 'senior'].filter(function(k){ return vs[k]; })[0] || 'all';
   var v = vs[PFV];
-  var head = '<div class="card hero"><h1>' + T('Il portafoglio degli insider', 'The insider portfolio') + '</h1><p class="lead">' + T(
+  var head = '<div class="card hero"><h1>' + T('Il portafoglio degli insider', 'The insider portfolio') + '' + hq('pf') + '</h1><p class="lead">' + T(
     'Che cosa sarebbe successo seguendo una regola semplice: comprare ogni volta che un insider compra, tenere tre mesi, ' +
     'vendere. Giorno per giorno, con i costi, contro chi ha comprato l’S&amp;P 500 e l’ha tenuto.',
     'What would have happened following a simple rule: buy every time an insider buys, hold for three months, sell. ' +
@@ -4234,11 +4255,11 @@ function renderPortfolio(){
       (hsig ? ' The hedged version, which strips out market and sector, also ' + (h.alpha > 0 ? 'earns' : 'loses') + ' more than chance.'
             : ' The hedged version, which strips out market and sector, cannot be told apart from chance.')) + '</p>' +
     pfChart(v) + '</div>' +
-    '<div class="card"><h2>' + T('Anno per anno', 'Year by year') + '</h2>' + pfYears(v) +
+    '<div class="card"><h2>' + T('Anno per anno', 'Year by year') + '' + hq('pf-anni') + '</h2>' + pfYears(v) +
       '<p class="sub" style="margin-top:10px">' + T('La differenza è il portafoglio meno lo S&amp;P 500, in punti percentuali. ' +
       'Il primo e l’ultimo anno sono parziali.', 'The difference is the portfolio minus the S&amp;P 500, in percentage points. ' +
       'The first and last years are partial.') + '</p></div>' +
-    '<div class="card"><h2>' + T('Le operazioni', 'The trades') + '</h2><div class="pfst">' +
+    '<div class="card"><h2>' + T('Le operazioni', 'The trades') + '' + hq('pf-operazioni') + '</h2><div class="pfst">' +
       [[tr.closed, T('operazioni chiuse', 'closed trades'), T('più ' + (tr.n - tr.closed) + ' aperte', 'plus ' + (tr.n - tr.closed) + ' open')],
        [tr.hit + '%', T('chiuse in guadagno', 'closed at a gain'), T('al netto dei costi', 'net of costs')],
        [pfPct(tr.avg, 2), T('in media per operazione', 'per trade, on average'), T('in ' + R.hold + ' sedute', 'over ' + R.hold + ' sessions')],
@@ -4247,7 +4268,7 @@ function renderPortfolio(){
        [tr.exposure + '%', T('dei giorni investiti', 'of days invested'), T('gli altri in contanti', 'the rest in cash')]
       ].map(function(x){ return '<div><b>' + x[0] + '</b><span>' + esc(x[1]) + '</span><em>' + esc(x[2]) + '</em></div>'; }).join('') +
     '</div><h3 class="thh3">' + T('Che cosa tiene oggi', 'What it holds today') + '</h3>' + pfOpen(v) + '</div>' +
-    '<div class="card"><h2>' + T('La regola', 'The rule') + '</h2><ul class="pfrules">' +
+    '<div class="card"><h2>' + T('La regola', 'The rule') + '' + hq('pf-regola') + '</h2><ul class="pfrules">' +
       '<li>' + T('<b>Quando si compra.</b> Alla chiusura della ' + R.entry + 'ª seduta dopo il giorno dell’acquisto dell’insider. Il Form 4 ' +
         'è pubblico entro due giorni lavorativi, anche alle 22: così è noto da una seduta intera.',
         '<b>When to buy.</b> At the close of the ' + R.entry + 'rd session after the insider’s purchase. The Form 4 is public within two ' +
@@ -4497,7 +4518,7 @@ function renderInsiders(){
     var good = t.good, bad = t.bad, d = t.diff;
     var now = PPL.people.filter(function(p){ return p.now; }).sort(function(a, b){ return a.last < b.last ? 1 : -1; });
     app.innerHTML = navBar('insider') +
-      '<div class="card hero"><h1>' + T('Gli insider', 'The insiders') + '</h1><p class="lead">' + T(
+      '<div class="card hero"><h1>' + T('Gli insider', 'The insiders') + '' + hq('ins') + '</h1><p class="lead">' + T(
         'Le ' + nu(PPL.people.length.toLocaleString('it-IT')) + ' persone che dal 2016 hanno comprato azioni della propria azienda, e come sono andati i ' +
         'loro acquisti: il titolo contro il suo settore nelle 60 sedute dopo. Un acquisto ripetuto entro 90 giorni conta come una campagna sola.',
         'The ' + PPL.people.length.toLocaleString('en-US') + ' people who have bought shares of their own company since 2016, and how their purchases ' +
@@ -4510,7 +4531,7 @@ function renderInsiders(){
         statTile(good && bad ? pfPct(d.mean) : '—', T('passato positivo meno negativo', 'good minus bad track record'),
                  d ? 't ' + n2(d.t) : '') +
       '</div></div>' +
-      '<div class="card"><h2>' + T('Chi ha comprato bene continua?', 'Do good buyers keep it up?') + '</h2>' +
+      '<div class="card"><h2>' + T('Chi ha comprato bene continua?', 'Do good buyers keep it up?') + '' + hq('ins-prova') + '</h2>' +
         '<p class="pfsay">' + (good && bad ? T(
           'Per ogni campagna si guarda solo il passato che quel giorno si conosceva. Chi aveva comprato bene fa poi ' + pfPct(good.mean) +
           ', chi aveva comprato male ' + pfPct(bad.mean) + ': ' + (r.apply ? 'la differenza è più grande del caso (t ' + n2(d.t) +
@@ -4527,13 +4548,13 @@ function renderInsiders(){
           t.rules.min_prior + ' campagne già misurate.', 'Standard errors clustered by person: one person’s campaigns are not independent. A ' +
           'campaign is measured ' + t.rules.horizon_days + ' days after its last purchase; “a track record” means at least ' + t.rules.min_prior +
           ' campaigns already measured.') + '</p></div>' +
-      '<div class="card"><h2>' + T('Fortuna o bravura', 'Luck or skill') + '</h2><p class="pfsay">' + T(
+      '<div class="card"><h2>' + T('Fortuna o bravura', 'Luck or skill') + '' + hq('ins-fortuna') + '</h2><p class="pfsay">' + T(
         'Ogni punto è una persona. Con una o due campagne le medie vanno da −50% a +100%: è il caso, non il talento. L’area azzurra è quello ' +
         'che il caso da solo può fare con quel numero di campagne; chi ne esce è segnato più scuro. Con tante persone, qualcuna esce comunque.',
         'Each dot is a person. With one or two campaigns the averages run from −50% to +100%: that is chance, not talent. The blue area is what ' +
         'chance alone can do with that many campaigns; those outside it are darker. With so many people, some fall outside anyway.') + '</p>' +
         funnelChart(PPL.people) + '</div>' +
-      (now.length ? '<div class="card"><h2>' + T('Chi ha comprato negli ultimi 90 giorni', 'Who bought in the last 90 days') + '</h2>' +
+      (now.length ? '<div class="card"><h2>' + T('Chi ha comprato negli ultimi 90 giorni', 'Who bought in the last 90 days') + '' + hq('ins-recenti') + '</h2>' +
         '<div class="pnow">' + now.slice(0, 12).map(function(p){
           var pend = p.p.length ? p.p[p.p.length - 1] : null;
           return '<a class="pcard" href="#chi-' + esc(p.k) + '"><b>' + esc(p.name) + '</b><span>' + esc(pRole(p) || '—') + '</span>' +
@@ -4544,7 +4565,7 @@ function renderInsiders(){
                   : T('primo acquisto', 'first purchase')) + '</em></a>';
         }).join('') + '</div>' + (now.length > 12 ? '<p class="sub" style="margin-top:10px">' + T('I 12 più recenti su ' + now.length +
         '; gli altri sono nell’elenco qui sotto.', 'The 12 most recent of ' + now.length + '; the rest are in the list below.') + '</p>' : '') + '</div>' : '') +
-      '<div class="card"><h2>' + T('Tutti gli insider', 'All insiders') + '</h2>' +
+      '<div class="card"><h2>' + T('Tutti gli insider', 'All insiders') + '' + hq('ins-tutti') + '</h2>' +
         '<p class="sub">' + T('«Prudente» è la media spinta verso zero per chi ha poche campagne (somma diviso campagne più 3): mette in fondo ' +
           'i colpi di fortuna. È la stessa prudenza del moltiplicatore della formula.', '“Shrunk” is the average pulled toward zero for ' +
           'people with few campaigns (sum divided by campaigns plus 3): it pushes lucky one-offs down. It is the same caution as the ' +
@@ -4646,7 +4667,7 @@ function renderPerson(k){
       .sort(function(a, b){ return a[0] < b[0] ? 1 : -1; });
     app.innerHTML = navBar('insider') +
       '<div class="card hero"><div class="co-tools"><a class="gf" href="#insider">' + T('← Gli insider', '← The insiders') + '</a></div>' +
-      '<h1>' + esc(p.name) + '</h1><p class="lead">' + p.co.map(function(c){
+      '<h1>' + esc(p.name) + '' + hq('persona') + '</h1><p class="lead">' + p.co.map(function(c){
         return '<a class="tk" href="#' + esc(c[0]) + '">' + esc(c[0]) + '</a> ' + esc((/^see remarks/i.test(c[1] || '') ? '' : c[1]) || T('insider', 'insider')) +
           (c[2] ? ' <span class="pnew">' + T('apicale', 'top executive') + '</span>' : ''); }).join('<br>') + '</p>' +
       '<div class="tiles">' +
@@ -4680,6 +4701,395 @@ function renderPerson(k){
   });
 }
 
+/* ------------------------------------------------------------ aiuto */
+// Il punto interrogativo accanto a ogni sezione porta qui: #guida-<id> apre la pagina
+// Come funziona sulla spiegazione di quella sezione. Una voce: [id, gruppo, it, en],
+// ognuna [titolo, testo].
+var HELPG = { home: ['La home e le pagine generali', 'The home page and general pages'],
+              scheda: ['La scheda di un’azienda', 'A company page'],
+              backtest: ['Backtest', 'Backtest'], pf: ['Portafoglio', 'Portfolio'],
+              ins: ['Insider', 'Insiders'], stato: ['Stato dei dati', 'Data status'] };
+var HELP = [
+  ['home', 'home', ['La home', 'Il riassunto del sito: la mappa delle aziende, i punteggi più alti, il termometro degli insider, il radar e gli avvisi. ' +
+     'Il punteggio va da 0 a 100: sopra 50 i segnali pendono al rialzo, sotto al ribasso, vicino a 50 non dicono niente di chiaro. Non è un ' +
+     'consiglio d’investimento: è un modo ordinato di leggere documenti pubblici.'],
+    ['The home page', 'The summary of the site: the company map, the highest scores, the insider thermometer, the radar and the alerts. The ' +
+     'score runs from 0 to 100: above 50 the signals lean bullish, below 50 bearish, near 50 they say nothing clear. It is not investment ' +
+     'advice: it is an orderly way of reading public documents.']],
+  ['mappa', 'home', ['La mappa delle aziende', 'Ogni riquadro è un’azienda, raggruppata nel suo universo. Il colore è il verdetto: blu rialzista, ' +
+     'rosso ribassista, più intenso quanto più il punteggio è lontano da 50; grigio vuol dire nessuna convinzione chiara. Il punto dorato segna ' +
+     'un cluster, cioè tre o più insider che comprano entro 30 giorni. Tocca un riquadro per aprire la scheda.'],
+    ['The company map', 'Each tile is a company, grouped in its universe. The colour is the verdict: blue bullish, red bearish, deeper the ' +
+     'further the score is from 50; grey means no clear conviction. The gold dot marks a cluster, three or more insiders buying within 30 days. ' +
+     'Tap a tile to open the company page.']],
+  ['top', 'home', ['I punteggi più alti', 'Le aziende con il punteggio più alto oggi, con la voce che lo spinge di più. Guarda anche la copertura: ' +
+     'un punteggio alto con poche voci alimentate vale meno, perché i pesi mancanti sono stati spostati sulle altre. È un invito a leggere la ' +
+     'scheda, non una lista di acquisti.'],
+    ['The highest scores', 'The companies with the highest score today, with the input that pushes it most. Look at the coverage too: a high ' +
+     'score with few inputs fed is worth less, because the missing weights were moved onto the others. It is an invitation to read the page, ' +
+     'not a shopping list.']],
+  ['termometro', 'home', ['Il termometro degli insider', 'Fra tutti gli insider che negli ultimi tre mesi hanno comprato sul mercato o venduto ' +
+     'fuori da un piano 10b5-1, la quota di chi ha comprato. È sempre bassa, perché vendere per lo stipendio e le tasse è la norma: conta se è ' +
+     'alta o bassa rispetto agli ultimi dieci anni. La pagina Backtest mostra che cosa ha fatto l’S&P 500 nei mesi dopo. Non entra nel punteggio.'],
+    ['The insider thermometer', 'Among all the insiders who in the last three months bought on the open market or sold outside a 10b5-1 plan, ' +
+     'the share who bought. It is always low, because selling for pay and taxes is the norm: what matters is whether it is high or low against ' +
+     'the last ten years. The Backtest page shows what the S&P 500 did in the following months. It does not enter the score.']],
+  ['avvisi', 'home', ['Avvisi automatici', 'Ogni nuovo acquisto sul mercato e ogni nuovo cluster escono anche come feed RSS, in italiano e in ' +
+     'inglese. Copia l’indirizzo in un lettore di feed o in un servizio che manda una mail per ogni voce nuova. L’avviso arriva al primo ' +
+     'aggiornamento dopo il deposito del Form 4, cioè entro un’ora nei giorni feriali.'],
+    ['Automatic alerts', 'Every new open-market purchase and every new cluster also comes out as an RSS feed, in Italian and English. Copy ' +
+     'the address into a feed reader or a service that emails you each new item. The alert arrives at the first update after the Form 4 is ' +
+     'filed, within an hour on weekdays.']],
+  ['radar', 'home', ['Radar: tutto il mercato', 'Tutte le società americane, anche fuori dalle 400 seguite, in cui negli ultimi 90 giorni ' +
+     'amministratori e dirigenti hanno comprato azioni sul mercato. Viene dai file della SEC letti ogni sera, quindi è aggiornato a ieri sera. ' +
+     'Le aziende fuori dalle 400 non hanno punteggio: mancano prezzi, short interest e call.'],
+    ['Radar: the whole market', 'All US companies, including those outside the 400 followed, where directors and officers bought shares on ' +
+     'the open market in the last 90 days. It comes from the SEC files read every evening, so it is as of last night. Companies outside the ' +
+     '400 have no score: prices, short interest and calls are missing.']],
+  ['aziende', 'home', ['Le aziende', 'Le 400 aziende seguite, divise in universi, ognuno con un ETF di settore come riferimento. Si cerca per nome o ' +
+     'ticker e si ordina per colonna. Il settore conta: ogni rendimento del sito si misura contro l’ETF del proprio universo, non contro il ' +
+     'mercato intero, per togliere quello che fa tutto il settore.'],
+    ['The companies', 'The 400 companies followed, split into universes, each with a sector ETF as benchmark. Search by name or ticker and ' +
+     'sort by column. The sector matters: every return on the site is measured against its universe’s ETF, not the whole market, to strip ' +
+     'out what the whole sector does.']],
+  ['confronto', 'home', ['Confronta due aziende', 'Gli stessi sei sotto-punteggi di due aziende, uno accanto all’altro. Il totale si somiglia quasi ' +
+     'sempre, perché quasi tutte stanno fra 45 e 60: conta la riga in cui differiscono di più, che dice perché una è più convincente ' +
+     'dell’altra. L’indirizzo della pagina si può condividere.'],
+    ['Compare two companies', 'The same six sub-scores of two companies, side by side. The totals are almost always close, since nearly all ' +
+     'sit between 45 and 60: what matters is the row where they differ most, which says why one is more convincing. The page address can be ' +
+     'shared.']],
+
+  ['punteggio', 'scheda', ['Il punteggio e il verdetto', 'L’indicatore va da 0 a 100, e la fascia chiara sull’arco è dove cadrebbe il punteggio ' +
+     'con altri pesi (la prova dei pesi, nel Backtest). Il verdetto traduce il numero in parole. La confidenza dice quanto i segnali sono ' +
+     'concordi; la copertura quanta parte dei pesi ha dati veri dietro. «Verdetto invariato» è la quota dei pesi alternativi che lascia il ' +
+     'verdetto com’è.'],
+    ['The score and the verdict', 'The gauge runs from 0 to 100, and the light band on the arc is where the score would land under other ' +
+     'weights (the weight test, on the Backtest page). The verdict puts the number into words. Confidence says how much the signals agree; ' +
+     'coverage how much of the weight has real data behind it. “Verdict unchanged” is the share of alternative weights that leave the verdict ' +
+     'as it is.']],
+  ['prezzo', 'scheda', ['Il grafico del prezzo', 'Le chiusure degli ultimi due anni con le operazioni degli insider: triangoli verdi gli acquisti sul ' +
+     'mercato, rossi le vendite decise dall’insider, trattini grigi le vendite programmate da un piano 10b5-1. Più grande il segno, più soldi. ' +
+     'Passa sopra un segno, o toccalo, per vedere chi, quanto e a che prezzo.'],
+    ['The price chart', 'Two years of closing prices with the insider trades: green triangles for open-market purchases, red for sales the ' +
+     'insider chose, grey ticks for sales scheduled by a 10b5-1 plan. The bigger the mark, the more money. Hover or tap a mark to see who, how ' +
+     'much and at what price.']],
+  ['memo', 'scheda', ['Memo', 'Un riassunto in parole dei dati della scheda, scritto da regole fisse e non da un modello che giudica. Ogni frase ' +
+     'porta il rimando alla scheda da cui viene: cliccalo per controllare il numero.'],
+    ['Memo', 'A summary in words of the data on the page, written by fixed rules and not by a model that judges. Every sentence carries a ' +
+     'pointer to the tab it comes from: click it to check the number.']],
+  ['composizione', 'scheda', ['Come si compone', 'I sei sotto-punteggi: insider, guidance e tono, mercato, settore, eventi 8-K e prezzo, ognuno da ' +
+     '0 a 100 con il suo peso. Se una voce non ha dati, il suo peso va alle altre e la copertura scende. Sotto ogni voce ci sono le frasi che ' +
+     'la giustificano, con i numeri.'],
+    ['How it adds up', 'The six sub-scores: insiders, guidance and tone, market, sector, 8-K events and price, each from 0 to 100 with its ' +
+     'weight. If an input has no data, its weight goes to the others and coverage drops. Under each input are the sentences that justify it, ' +
+     'with the numbers.']],
+  ['compratori', 'scheda', ['Storico dei compratori', 'Per chi compra adesso, come sono andati i suoi acquisti passati: il titolo contro il settore ' +
+     'nelle 60 sedute dopo, con gli acquisti ravvicinati contati come una campagna sola. Dal 4 dicembre 2026 non cambia il peso degli acquisti: ' +
+     'la prova della pagina Insider mostra che chi ha comprato bene in passato non continua a farlo.'],
+    ['Buyers’ track record', 'For whoever is buying now, how their past purchases went: the stock against its sector over the next 60 ' +
+     'sessions, with close purchases counted as one campaign. Since 4 December 2026 it no longer changes the weight of purchases: the test ' +
+     'on the Insiders page shows that those who bought well before do not keep it up.']],
+  ['operazioni', 'scheda', ['Operazioni degli insider', 'Le operazioni dei Form 4 degli ultimi due anni: chi, che ruolo, quante azioni, a che ' +
+     'prezzo, per quanto. L’ultima colonna dice se l’operazione pesa: contano gli acquisti sul mercato (codice P) e le vendite decise ' +
+     'dall’insider; vendite da piani 10b5-1, azioni trattenute per le tasse, esercizi di opzioni e assegnazioni restano scritti ma pesano zero. ' +
+     'Il nome di chi compra porta alla sua pagina.'],
+    ['Insider transactions', 'The Form 4 transactions of the last two years: who, which role, how many shares, at what price, for how much. ' +
+     'The last column says whether it counts: open-market purchases (code P) and sales the insider chose count; sales under 10b5-1 plans, ' +
+     'shares withheld for taxes, option exercises and grants stay listed but weigh zero. A buyer’s name leads to their page.']],
+  ['short', 'scheda', ['Short interest', 'Le azioni vendute allo scoperto e non ancora ricomprate, due rilevazioni al mese da FINRA. Tanto short ' +
+     'interest vuol dire che molti scommettono su un ribasso; se cala mentre gli insider comprano, il segnale è più netto. Il punteggio lo ' +
+     'confronta con la storia del titolo e con le altre aziende del settore.'],
+    ['Short interest', 'Shares sold short and not yet bought back, two readings a month from FINRA. High short interest means many are betting ' +
+     'on a fall; if it drops while insiders buy, the signal is sharper. The score compares it with the stock’s own history and with the other ' +
+     'companies in the sector.']],
+  ['dtc', 'scheda', ['Giorni per ricoprire', 'Lo short interest diviso per gli scambi di un giorno medio: quante sedute servirebbero a chi è short ' +
+     'per ricomprare tutto. Più sono, più un rialzo improvviso può costringerli a comprare in fretta e spingere il prezzo (short squeeze).'],
+    ['Days to cover', 'Short interest divided by an average day’s volume: how many sessions the shorts would need to buy everything back. ' +
+     'The more there are, the more a sudden rise can force them to buy in a hurry and push the price up (a short squeeze).']],
+  ['tono', 'scheda', ['Tono delle call', 'Da 0 a 100, come parla il management nelle call con gli analisti, sempre con la frase che motiva il numero. ' +
+     'È l’unico numero che il modello assegna da sé, ed è dichiarato. Viene dalle trascrizioni, quindi c’è solo per le aziende che ne hanno una.'],
+    ['Tone of the calls', 'From 0 to 100, how management speaks on the calls with analysts, always with the sentence behind the number. It is ' +
+     'the only number the model assigns itself, and the site says so. It comes from transcripts, so it exists only for companies that have one.']],
+  ['guidance', 'scheda', ['Guidance dell’ultima call', 'Le previsioni dell’azienda su ricavi, margini e utili, con la direzione rispetto alla ' +
+     'volta prima: alzata, confermata o abbassata. Il punteggio conta quante voci sono salite e quante scese.'],
+    ['Guidance in the latest call', 'The company’s outlook for revenue, margins and earnings, with the direction against last time: raised, ' +
+     'maintained or lowered. The score counts how many items went up and how many down.']],
+  ['parole', 'scheda', ['Che cosa è cambiato nelle parole', 'Le frasi del management accanto a quelle dei trimestri precedenti: una promessa che ' +
+     'sparisce, un aggettivo che si ammorbidisce, un obiettivo nuovo. Sono fatti da leggere, non punti.'],
+    ['What changed in the words', 'Management’s sentences next to those of previous quarters: a promise that disappears, an adjective that ' +
+     'softens, a new target. They are facts to read, not points.']],
+  ['qa', 'scheda', ['Domande e risposte', 'Le domande principali degli analisti, la risposta in breve e un voto da 1 a 5 su quanto è diretta. Una ' +
+     'risposta vaga a una domanda difficile è un’informazione anche lei.'],
+    ['Questions and answers', 'The analysts’ main questions, the answer in short and a mark from 1 to 5 for how direct it is. A vague answer ' +
+     'to a hard question is information too.']],
+  ['utili', 'scheda', ['Utili contro attese', 'L’utile per azione rettificato di ogni trimestre accanto alla stima media degli analisti, da Alpha ' +
+     'Vantage. La sorpresa è la differenza in percentuale. Un acquisto dopo una trimestrale sopra le attese prende un bonus solo se il backtest ' +
+     'lo giustifica.'],
+    ['Earnings against estimates', 'Each quarter’s adjusted earnings per share next to the analysts’ average estimate, from Alpha Vantage. ' +
+     'The surprise is the difference in percent. A purchase after results above expectations gets a bonus only if the backtest justifies it.']],
+  ['comunicati', 'scheda', ['Che cosa dicono i dirigenti', 'Le frasi fra virgolette dei dirigenti nei comunicati allegati agli 8-K, con il tono ' +
+     'misurato dal dizionario finanziario di Loughran e McDonald: parole positive meno negative ogni 100. Fra parentesi lo scarto dal solito ' +
+     'di quell’azienda, in deviazioni standard. Non sposta punti: il Backtest lo mette alla prova, anche quando i dirigenti vendono dopo aver ' +
+     'parlato bene.'],
+    ['What the executives say', 'Executives’ quoted sentences in the press releases attached to 8-Ks, with the tone measured by the Loughran ' +
+     'and McDonald financial dictionary: positive minus negative words per 100. In brackets the gap from that company’s usual, in standard ' +
+     'deviations. It moves no points: the Backtest tests it, including when executives sell after speaking well.']],
+  ['fondi', 'scheda', ['Grandi fondi (13F)', 'Ogni trimestre i gestori con più di 100 milioni di dollari in azioni americane dichiarano che cosa ' +
+     'possiedono, entro 45 giorni. L’ampiezza è la quota di gestori che possiedono il titolo: sale quando entrano fondi nuovi. Arriva con ' +
+     'ritardo, quindi descrive più che anticipare.'],
+    ['Large funds (13F)', 'Every quarter, managers with more than 100 million dollars in US shares report what they own, within 45 days. ' +
+     'Breadth is the share of managers holding the stock: it rises when new funds come in. It arrives late, so it describes more than it ' +
+     'anticipates.']],
+  ['attivisti', 'scheda', ['Oltre il 5% per contare (13D)', 'Chi supera il 5% di una società e non è un investitore passivo deposita lo Schedule ' +
+     '13D e scrive che cosa vuole: posti nel consiglio, una vendita, un riacquisto. Nella scheda ci sono i depositi; nel Backtest, come si è ' +
+     'mosso il titolo contro il settore intorno al giorno del deposito.'],
+    ['Above 5% to have a say (13D)', 'Whoever crosses 5% of a company and is not a passive investor files a Schedule 13D and writes what they ' +
+     'want: board seats, a sale, a buyback. The company page lists the filings; the Backtest shows how the stock moved against its sector ' +
+     'around the filing day.']],
+
+  ['bt', 'backtest', ['Backtest', 'La pagina mette alla prova le regole della formula sul passato, campagna per campagna: non il punteggio intero, ' +
+     'che senza la guidance storica non si può ricostruire. Ogni risultato ha il suo errore standard e il suo t: sotto 2 in valore assoluto ' +
+     'non si distingue dal caso. Un acquisto ripetuto entro 90 giorni conta come una campagna sola.'],
+    ['Backtest', 'The page tests the formula’s rules on the past, campaign by campaign: not the whole score, which cannot be rebuilt without ' +
+     'past guidance. Every result has its standard error and its t: below 2 in absolute value it cannot be told apart from chance. Purchases ' +
+     'repeated within 90 days count as one campaign.']],
+  ['bt-regole', 'backtest', ['Le regole della formula, messe alla prova', 'Per ogni campagna di acquisti dal 2016, il rendimento del titolo ' +
+     'contro il settore nei 60 giorni dopo, diviso secondo le caratteristiche che la formula premia: cluster, dirigente apicale, due ' +
+     'compratori, trimestrale sopra le attese. Se un gruppo non fa meglio degli altri, la regola non ha ragione di dare punti.'],
+    ['The formula’s rules, put to the test', 'For each buying campaign since 2016, the stock’s return against its sector over the next 60 days, ' +
+     'split by the features the formula rewards: cluster, top executive, two buyers, results above expectations. If a group does no better ' +
+     'than the others, the rule has no reason to give points.']],
+  ['bt-bonus', 'backtest', ['I bonus, stimati dai dati', 'Quanti punti dare a ogni caratteristica non lo decide una persona: lo stimano le ' +
+     'campagne, con una regressione e una prudenza che spinge verso zero gli effetti incerti. C’è un tetto ai punti, e la tabella mostra ' +
+     'quanto cambierebbero con più o meno prudenza.'],
+    ['The bonuses, estimated from the data', 'How many points each feature gets is not decided by a person: the campaigns estimate it, with a ' +
+     'regression and a caution that pulls uncertain effects toward zero. Points are capped, and the table shows how they would change with ' +
+     'more or less caution.']],
+  ['bt-curva', 'backtest', ['Seduta per seduta', 'Tutte le campagne allineate sul loro primo giorno: la linea è la media cumulata di quanto il ' +
+     'titolo ha fatto meglio o peggio del settore, da 20 sedute prima a 60 dopo, con l’intervallo di confidenza. Quello che succede prima del ' +
+     'deposito lo sapeva solo l’insider; quello che succede dopo è la parte che un investitore può sfruttare.'],
+    ['Day by day', 'All campaigns aligned on their first day: the line is the cumulative average of how much the stock beat or lagged its ' +
+     'sector, from 20 sessions before to 60 after, with the confidence interval. What happens before the filing only the insider knew; what ' +
+     'happens after is the part an investor can use.']],
+  ['bt-voci', 'backtest', ['Le altre voci, alla prova', 'Le voci che si possono ricostruire nel passato senza inventare niente, misurate con ' +
+     'l’information coefficient: la correlazione di rango fra il valore della voce in un giorno e il rendimento dei 60 giorni dopo. Un IC ' +
+     'di 0,05 è già interessante; il t dice se è più del caso.'],
+    ['The other inputs, put to the test', 'The inputs that can be rebuilt in the past without inventing anything, measured with the ' +
+     'information coefficient: the rank correlation between the input’s value on a day and the return over the next 60 days. An IC of 0.05 ' +
+     'is already interesting; the t says whether it beats chance.']],
+  ['bt-abitudini', 'backtest', ['Abituali o opportunisti', 'Cohen, Malloy e Pomorski (2012): chi compra o vende sempre nello stesso mese ' +
+     'segue il calendario, non quello che sa. Qui le operazioni sono divise in abituali e opportuniste, e si confronta che cosa fa il titolo ' +
+     'dopo ciascuna.'],
+    ['Routine or opportunistic', 'Cohen, Malloy and Pomorski (2012): those who always buy or sell in the same month follow the calendar, not ' +
+     'what they know. Here the trades are split into routine and opportunistic, and what the stock does after each is compared.']],
+  ['bt-prova', 'backtest', ['Il punteggio alla prova', 'Il registro delle previsioni: ogni seduta lascia una riga per azienda con il punteggio ' +
+     'di quel giorno, e dopo 90 giorni la riga diventa un risultato. È la prova vera, fatta in avanti, senza sapere come va a finire; il primo ' +
+     'risultato arriva a febbraio 2027.'],
+    ['The score put to the test', 'The prediction register: every session leaves one row per company with that day’s score, and after 90 ' +
+     'days the row becomes a result. It is the real test, run forward without knowing the outcome; the first result arrives in February 2027.']],
+  ['bt-pesi', 'backtest', ['E se i pesi fossero altri?', 'I pesi delle sei voci sono scelti a mano. Questa prova ne estrae 600 combinazioni a ' +
+     'caso, fra la metà e il doppio, e guarda quanto cambia la classifica. Se cambia poco, i pesi non sono la parte decisiva.'],
+    ['What if the weights were different?', 'The weights of the six inputs are picked by hand. This test draws 600 random combinations, from ' +
+     'half to double, and looks at how much the ranking moves. If it moves little, the weights are not the decisive part.']],
+  ['bt-non', 'backtest', ['Che cosa questo backtest non è', 'I limiti, scritti prima dei numeri: non è il backtest del punteggio, non è una ' +
+     'strategia con i costi (quella è nella pagina Portafoglio), e le aziende sono quelle di oggi, quindi chi è fallito manca (survivorship ' +
+     'bias).'],
+    ['What this backtest is not', 'The limits, written before the numbers: it is not a backtest of the score, not a strategy with costs (that ' +
+     'is on the Portfolio page), and the companies are today’s, so those that failed are missing (survivorship bias).']],
+
+  ['pf', 'pf', ['Il portafoglio degli insider', 'Se avessi comprato ogni volta che un insider compra, tenuto 60 sedute e venduto, con i costi, ' +
+     'contro lo S&P 500. Alfa e beta vengono dalla regressione dei rendimenti giornalieri su quelli dello SPY, e il t usa l’errore standard di ' +
+     'Newey-West. La versione coperta vende l’ETF del settore e lascia solo la scelta dei titoli. Le aziende sono quelle di oggi: il totale è ' +
+     'gonfiato, conta la differenza.'],
+    ['The insider portfolio', 'If you had bought every time an insider buys, held 60 sessions and sold, with costs, against the S&P 500. Alpha ' +
+     'and beta come from regressing daily returns on the SPY’s, and the t uses a Newey-West standard error. The hedged version shorts the ' +
+     'sector ETF and leaves only the stock picking. The companies are today’s: the total is inflated, the gap is what counts.']],
+  ['pf-anni', 'pf', ['Anno per anno', 'Il rendimento di ogni anno solare per il portafoglio, la versione coperta e l’S&P 500, con la differenza. ' +
+     'Il primo e l’ultimo anno sono parziali. Una strategia che funziona batte il mercato spesso, non sempre.'],
+    ['Year by year', 'Each calendar year’s return for the portfolio, the hedged version and the S&P 500, with the difference. The first and ' +
+     'last years are partial. A strategy that works beats the market often, not always.']],
+  ['pf-operazioni', 'pf', ['Le operazioni', 'Quante operazioni, quante chiuse in guadagno al netto dei costi, il rendimento medio per operazione ' +
+     'e contro il settore, quanti titoli in media e quanti giorni investiti. Sotto, che cosa la regola terrebbe oggi.'],
+    ['The trades', 'How many trades, how many closed at a gain net of costs, the average return per trade and against the sector, how many ' +
+     'stocks on average and how many days invested. Below, what the rule would hold today.']],
+  ['pf-regola', 'pf', ['La regola', 'Tutte le scelte, fissate prima di guardare il risultato: quando si compra, che cosa si sa quel giorno, ' +
+     'quanto si tiene, quanto si mette, i costi e come si calcolano alfa e t.'],
+    ['The rule', 'All the choices, fixed before looking at the result: when to buy, what is known that day, how long to hold, how much to ' +
+     'put in, the costs and how alpha and t are computed.']],
+
+  ['ins', 'ins', ['Gli insider', 'Le persone che dal 2016 hanno comprato azioni della propria azienda, e come sono andati i loro acquisti: il ' +
+     'titolo contro il settore nelle 60 sedute dopo. Acquisti entro 90 giorni dal primo sono una campagna sola. Lo stesso nome in più aziende ' +
+     'è la stessa persona.'],
+    ['The insiders', 'The people who have bought shares of their own company since 2016, and how their purchases went: the stock against its ' +
+     'sector over the next 60 sessions. Purchases within 90 days of the first are one campaign. The same name at several companies is the ' +
+     'same person.']],
+  ['ins-prova', 'ins', ['Chi ha comprato bene continua?', 'Per ogni campagna si guarda solo il passato già noto quel giorno (le campagne finite ' +
+     'da almeno 91 giorni) e la si mette in un gruppo: senza passato, passato positivo, passato negativo. Se il passato positivo non fa meglio, ' +
+     'la bravura non dura, e la formula non pesa gli acquisti con lo storico. L’errore standard è raggruppato per persona.'],
+    ['Do good buyers keep it up?', 'For each campaign only the record known that day counts (campaigns finished at least 91 days earlier), ' +
+     'and it goes into a group: no record, good record, bad record. If the good record does no better, skill does not last, and the formula ' +
+     'does not weigh purchases by track record. Standard errors are clustered by person.']],
+  ['ins-fortuna', 'ins', ['Fortuna o bravura', 'Ogni punto è una persona: in orizzontale quante campagne misurate, in verticale la loro media. ' +
+     'L’area è il 95% di quello che il caso da solo produce con quel numero di campagne. Su duemila persone, circa una su venti finisce fuori ' +
+     'per puro caso: un punto fuori dall’area è un indizio, non una prova.'],
+    ['Luck or skill', 'Each dot is a person: across, how many measured campaigns; up, their average. The area is 95% of what chance alone ' +
+     'produces with that many campaigns. Out of two thousand people, about one in twenty lands outside by pure chance: a dot outside the area ' +
+     'is a clue, not proof.']],
+  ['ins-recenti', 'ins', ['Chi ha comprato negli ultimi 90 giorni', 'Gli insider con un acquisto recente, con il loro passato. Ricorda la prova ' +
+     'qui sopra: un passato buono non promette niente sul prossimo acquisto.'],
+    ['Who bought in the last 90 days', 'Insiders with a recent purchase, with their record. Remember the test above: a good record promises ' +
+     'nothing about the next purchase.']],
+  ['ins-tutti', 'ins', ['Tutti gli insider', 'L’elenco completo, con ricerca per nome o ticker e filtri sul numero di campagne. «Prudente» è la ' +
+     'media spinta verso zero: la somma dei rendimenti divisa per le campagne più 3, così chi ha avuto una sola campagna fortunata non finisce ' +
+     'in cima.'],
+    ['All insiders', 'The full list, with search by name or ticker and filters on the number of campaigns. “Shrunk” is the average pulled ' +
+     'toward zero: the sum of returns divided by campaigns plus 3, so a single lucky campaign does not put someone at the top.']],
+  ['persona', 'ins', ['La pagina di un insider', 'Ogni acquisto nel tempo: il punto è il risultato a 60 sedute contro il settore, più grande se ' +
+     'ci sono più soldi; i cerchi tratteggiati sono acquisti troppo recenti per essere misurati. La frase in alto dice se la media sta dentro ' +
+     'o fuori da quello che il caso spiega con quel numero di campagne.'],
+    ['An insider’s page', 'Every purchase over time: the dot is the 60-session result against the sector, bigger with more money; dashed ' +
+     'circles are purchases too recent to be measured. The sentence at the top says whether the average lies inside or outside what chance ' +
+     'explains with that many campaigns.']],
+
+  ['stato', 'stato', ['Stato dei dati', 'Da dove viene ogni dato, quante aziende copre, quando è stato aggiornato e quando arriva il resto. ' +
+     'Il sito si aggiorna ogni ora nei giorni feriali; utili e trascrizioni arrivano da Alpha Vantage, una volta al giorno, con un limite di 25 ' +
+     'richieste. In fondo, le cose da controllare a mano.'],
+    ['Data status', 'Where each piece of data comes from, how many companies it covers, when it was updated and when the rest arrives. The ' +
+     'site updates every hour on weekdays; earnings and transcripts come from Alpha Vantage, once a day, with a limit of 25 requests. At the ' +
+     'bottom, the things to check by hand.']]
+];
+var HELPBY = {};
+HELP.forEach(function(h){ HELPBY[h[0]] = h; });
+
+function hq(id){
+  var h = HELPBY[id];
+  if (!h) return '';
+  var t = T(h[2][0], h[3][0]);
+  return '<a class="hq" href="#guida-' + id + '" title="' + esc(T('Che cosa vuol dire: ', 'What it means: ') + t) + '" aria-label="' +
+    esc(T('Spiegazione: ', 'Explanation: ') + t) + '">?</a>';
+}
+
+function helpCards(){
+  return Object.keys(HELPG).map(function(g){
+    var hs = HELP.filter(function(h){ return h[1] === g; });
+    return '<div class="card"><h2>' + esc(T(HELPG[g][0], HELPG[g][1])) + '</h2>' + hs.map(function(h){
+      var x = T(h[2], h[3]);
+      return '<div class="gsec" id="g-' + h[0] + '"><h3>' + esc(x[0]) + '</h3><p>' + esc(x[1]) + '</p>' +
+        '<button type="button" class="gf gback" hidden>' + T('← Torna alla sezione', '← Back to the section') + '</button></div>';
+    }).join('') + '</div>';
+  }).join('');
+}
+
+function helpJump(id){
+  var el = document.getElementById('g-' + id);
+  if (!el) return;
+  el.classList.add('flash');
+  var b = el.querySelector('.gback');
+  if (b && history.length > 1) { b.hidden = false; b.addEventListener('click', function(){ history.back(); }); }
+  setTimeout(function(){ el.scrollIntoView({ block: 'center' }); }, 0);
+}
+
+/* ------------------------------------------------------------ stato dei dati */
+// Da dove viene ogni dato, quanto copre, quando arriva il resto. Tutto dall'indice.
+function nextRun(now){
+  // update.yml: "17 6-23 * * 1-5", in UTC
+  var d = new Date(now.getTime());
+  d.setUTCSeconds(0, 0);
+  for (var i = 0; i < 24 * 8; i++) {
+    var c = new Date(Date.UTC(d.getUTCFullYear(), d.getUTCMonth(), d.getUTCDate(), d.getUTCHours() + i, 17));
+    var wd = c.getUTCDay(), h = c.getUTCHours();
+    if (c > now && wd >= 1 && wd <= 5 && h >= 6 && h <= 23) return c;
+  }
+  return null;
+}
+
+function whenLocal(d){
+  return d.toLocaleString(LANG === 'it' ? 'it-IT' : 'en-GB', { weekday: 'long', day: 'numeric', month: 'long', hour: '2-digit', minute: '2-digit' });
+}
+
+function stBar(n, tot){
+  var p = tot ? Math.max(0, Math.min(100, n / tot * 100)) : 0;
+  return '<span class="stbar" role="img" aria-label="' + Math.round(p) + '%"><i style="width:' + p.toFixed(1) + '%"></i></span>';
+}
+
+function renderStatus(){
+  var I = IDX, tot = (I.companies || []).length || 400, now = new Date();
+  var gen = I.generated_at ? new Date(I.generated_at) : null, nx = nextRun(now);
+  var lastPx = (I.companies || []).map(function(c){ return (c.last || {}).d || ''; }).sort().pop() || '';
+  var pxOk = (I.companies || []).filter(function(c){ return (c.last || {}).d === lastPx; }).length;
+  var av = I.alphavantage || {}, cl = I.calls || {}, si = I.short_interest || {}, h = I.history || {}, stt = I.statements || {};
+  var fu = I.funds || {}, ac = I.activists || {}, rd = I.radar || {}, fw = I.forward || {};
+  var left = Math.max(0, (av.total || tot) - (av.earnings || 0)), per = 12;
+  var eta = new Date(now.getTime() + Math.ceil(left / per) * 864e5);
+  var fwFirst = fw.started ? new Date(new Date(fw.started).getTime() + (fw.horizon || 90) * 864e5) : null;
+  var dmy = function(d){ return d ? day(typeof d === 'string' ? d.slice(0, 10) : d.toISOString().slice(0, 10)) : '—'; };
+  var rows = [
+    [T('Operazioni degli insider', 'Insider transactions'), 'SEC EDGAR, Form 4', h.complete || 0, h.total || tot,
+     T('storia dal ' + dmy(h.tx_from), 'history since ' + dmy(h.tx_from)), dmy(I.generated_at), T('ogni ora nei feriali', 'hourly on weekdays')],
+    [T('Prezzi di chiusura', 'Closing prices'), T('chiusure giornaliere', 'daily closes'), pxOk, tot,
+     T('ultima seduta: ' + dmy(lastPx), 'latest session: ' + dmy(lastPx)), dmy(I.generated_at), T('ogni ora nei feriali', 'hourly on weekdays')],
+    ['Short interest', 'FINRA', si.finra || 0, tot, T((si.readings || 0) + ' rilevazioni dal ' + dmy(si.from), (si.readings || 0) +
+     ' readings since ' + dmy(si.from)), dmy(si.to), T('due volte al mese', 'twice a month')],
+    [T('Comunicati dei dirigenti', 'Executive press releases'), 'SEC EDGAR, 8-K', stt.companies || 0, tot,
+     T(thN(stt.releases || 0) + ' comunicati', thN(stt.releases || 0) + ' releases'), dmy(stt.updated), T('ogni tre ore', 'every three hours')],
+    [T('Grandi fondi', 'Large funds'), 'SEC EDGAR, 13F', fu.found || 0, tot, T((fu.quarters || 0) + ' trimestri', (fu.quarters || 0) + ' quarters'),
+     T('trimestre al ', 'quarter to ') + dmy(fu.to), T('ogni trimestre, 45 giorni dopo', 'each quarter, 45 days after')],
+    [T('Utili contro attese', 'Earnings against estimates'), 'Alpha Vantage', av.earnings || 0, av.total || tot,
+     left ? T('mancano ' + left + ': circa il ' + dmy(eta), left + ' to go: around ' + dmy(eta)) : T('completo', 'complete'),
+     dmy(av.calendar_on), T(per + ' aziende al giorno', per + ' companies a day')],
+    [T('Trascrizioni delle call', 'Call transcripts'), T('Alpha Vantage, estratte a mano', 'Alpha Vantage, extracted by hand'),
+     cl.companies || 0, cl.total || tot, T((cl.extractions || 0) + ' call; ' + (cl.recent || 0) + ' aziende con l’ultima trimestrale',
+     (cl.extractions || 0) + ' calls; ' + (cl.recent || 0) + ' companies with the latest quarter'), dmy(cl.latest),
+     T('qualche call al giorno', 'a few calls a day')],
+    ['Radar', 'SEC EDGAR, Form 4', rd.n || 0, null, T((rd.clusters || 0) + ' cluster, tutto il mercato', (rd.clusters || 0) +
+     ' clusters, whole market'), dmy(rd.through), T('ogni sera', 'every evening')],
+    [T('Registro delle previsioni', 'Prediction register'), T('il sito stesso', 'the site itself'), fw.done || 0, fw.observations || 0,
+     T((fw.observations || 0) + ' righe, ' + (fw.done || 0) + ' misurate', (fw.observations || 0) + ' rows, ' + (fw.done || 0) + ' measured'),
+     dmy(fw.started), fwFirst ? T('primi risultati il ' + dmy(fwFirst), 'first results on ' + dmy(fwFirst)) : '—']
+  ];
+  var checks = (I.errors || []).slice();
+  var pj = I.price_jumps || {};
+  if ((pj.flagged || []).length) checks.push(T((pj.flagged || []).length + ' salti di prezzo di oltre 25 punti contro il settore, da guardare ' +
+    'a mano: di solito una notizia vera, a volte una chiusura sbagliata (' + pj.flagged.slice(0, 6).map(function(x){ return x.t + ' ' + x.d; })
+    .join(', ') + (pj.flagged.length > 6 ? '…' : '') + ').', (pj.flagged || []).length + ' price jumps of more than 25 points against the ' +
+    'sector, to look at by hand: usually real news, sometimes a bad close (' + pj.flagged.slice(0, 6).map(function(x){ return x.t + ' ' + x.d; })
+    .join(', ') + (pj.flagged.length > 6 ? '…' : '') + ').'));
+  if ((av.not_listed || []).length && !checks.some(function(c){ return c.indexOf(av.not_listed[0]) >= 0; }))
+    checks.push(T('Non più quotati per Alpha Vantage: ', 'No longer listed for Alpha Vantage: ') + av.not_listed.join(', ') + '.');
+  app.innerHTML = navBar('stato') +
+    '<div class="card hero"><h1>' + T('Stato dei dati', 'Data status') + hq('stato') + '</h1><p class="lead">' + T(
+      'Da dove viene ogni dato, quante delle ' + tot + ' aziende copre, quando è stato aggiornato e quando arriva il resto.',
+      'Where each piece of data comes from, how many of the ' + tot + ' companies it covers, when it was updated and when the rest arrives.') +
+    '</p><div class="tiles">' +
+      statTile(gen ? gen.toLocaleTimeString(LANG === 'it' ? 'it-IT' : 'en-GB', { hour: '2-digit', minute: '2-digit' }) : '—',
+               T('ultimo aggiornamento', 'last update'), gen ? dmy(gen) : '') +
+      statTile(nx ? nx.toLocaleTimeString(LANG === 'it' ? 'it-IT' : 'en-GB', { hour: '2-digit', minute: '2-digit' }) : '—',
+               T('prossimo aggiornamento', 'next update'), nx ? whenLocal(nx) + T(', ora tua', ', your time') : '') +
+      statTile((cl.companies || 0) + ' / ' + tot, T('aziende con una trascrizione', 'companies with a transcript'),
+               T('il resto della copertura arriva da lì', 'the rest of the coverage comes from there')) +
+      statTile(left ? '~' + Math.ceil(left / per) + T(' giorni', ' days') : T('fatto', 'done'), T('agli utili completi', 'to complete earnings'),
+               left ? T('circa il ', 'around ') + dmy(eta) : '') +
+    '</div>' +
+    (nx && gen && (now - gen) > 3 * 36e5 && nx.getUTCDay() === 1 && (now.getUTCDay() === 0 || now.getUTCDay() === 6) ?
+      '<p class="sub">' + T('Nel fine settimana il sito non si aggiorna: la SEC non riceve moduli e le borse sono chiuse.',
+        'The site does not update at weekends: the SEC receives no filings and markets are closed.') + '</p>' : '') + '</div>' +
+    '<div class="card"><h2>' + T('Le fonti', 'The sources') + '</h2><div class="scroll"><table class="stt"><thead><tr><th>' + T('Dato', 'Data') +
+      '</th><th class="num">' + T('Copertura', 'Coverage') + '</th><th class="hide-s">' + T('Dettaglio', 'Detail') + '</th><th>' +
+      T('Aggiornato', 'Updated') + '</th><th class="hide-s">' + T('Ritmo', 'Pace') + '</th></tr></thead><tbody>' +
+      rows.map(function(r){
+        return '<tr style="cursor:default"><td><b>' + esc(r[0]) + '</b><div class="nm">' + esc(r[1]) + '</div></td><td class="num">' +
+          (r[3] ? '<b>' + thN(r[2]) + '</b> / ' + thN(r[3]) + stBar(r[2], r[3]) : '<b>' + thN(r[2]) + '</b>') +
+          '</td><td class="hide-s nm">' + esc(r[4]) + '</td><td>' + esc(r[5]) + '</td><td class="hide-s nm">' + esc(r[6]) + '</td></tr>';
+      }).join('') + '</tbody></table></div>' +
+      '<p class="sub" style="margin-top:10px">' + T('Le date sono quelle dell’ultimo dato arrivato, non dell’ultimo controllo. Il ritmo è quello dei ' +
+        'workflow di GitHub Actions; le trascrizioni si scaricano da sole ma i fatti si estraggono a mano, poi si caricano nel repository.',
+        'Dates are those of the latest data received, not of the latest check. The pace is that of the GitHub Actions workflows; transcripts ' +
+        'download by themselves but the facts are extracted by hand, then uploaded to the repository.') + '</p></div>' +
+    '<div class="card"><h2>' + T('Da controllare', 'To check') + '</h2>' + (checks.length ? '<ul class="plain">' + checks.map(function(c){
+        return '<li>' + esc(c) + '</li>'; }).join('') + '</ul>' : '<p class="sub">' + T('Niente da segnalare.', 'Nothing to report.') + '</p>') +
+    '</div>';
+}
+
 /* ------------------------------------------------------------------ rotta */
 function show(){
   var raw = (location.hash || '').replace('#', '');
@@ -4704,6 +5114,8 @@ function show(){
     return renderCompare();
   }
   if (p === 'guida') return renderGuide();
+  if (p.indexOf('guida-') === 0) { renderGuide(); return helpJump(p.slice(6)); }
+  if (p === 'stato') return renderStatus();
   if (p === 'richieste') return renderRequests();
   var t = raw.toUpperCase();
   if (t !== CUR) { CUR = t; TAB = 'panoramica'; }

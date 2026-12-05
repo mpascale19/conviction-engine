@@ -1262,6 +1262,17 @@ except ImportError:
     print("  (python-docx non installato: la prova del file Word si salta)")
 
 # --------------------------------- Alpha Vantage: calendario, titoli, utili
+check("una chiusura nei primi giorni del mese vale per il mese prima (AAP, 0103)",
+      TR.fy_month("0103") == 12 and TR.fy_month("0701") == 6 and TR.fy_month("0125") == 1 and TR.fy_month("1231") == 12
+      and TR.fy_month(None) == 12 and TR.fy_month("xx") == 12)
+check("con il mese giusto la call di novembre di AAP è il 2026Q3", TR.fiscal_label("2026-11-05", TR.fy_month("0103")) == "2026Q3")
+_st = {"fy_end": {"AAP": 1, "NVDA": 1}, "empty": {"AAP|2026-11-05": 2, "NVDA|2026-11-19": 1}}
+_ch = TR.refresh_fy(_st, {"AAP": {}, "NVDA": {}}, "ua", fetch_fy=lambda t: {"AAP": 12, "NVDA": 1}[t])
+check("rilette le chiusure: chi cambia perde le risposte vuote, gli altri no",
+      _ch == ["AAP"] and _st["fy_end"]["AAP"] == 12 and "AAP|2026-11-05" not in _st["empty"]
+      and _st["empty"]["NVDA|2026-11-19"] == 1 and _st["fy_v"] == TR.FY_VERSION, _st)
+check("e lo fa una volta sola", TR.refresh_fy(_st, {"AAP": {}}, "ua", fetch_fy=lambda t: 1) == [])
+
 print("\nAlpha Vantage oltre alle trascrizioni")
 from pipeline import alphavantage as AVM
 
@@ -2627,6 +2638,21 @@ _ixp = write_all([finish(cfg, _bs4, [_bs4["insider_90d"]])], cfg, _dir)
 check("write_all scrive insiders.json e il riassunto nell'indice",
       os.path.exists(os.path.join(_dir, "insiders.json")) and "insiders" in _ixp and "rule" in (_ixp["insiders"] or {}),
       _ixp.get("insiders"))
+
+print("\nLo stato dei dati")
+from pipeline.build import calls_status
+_cs = calls_status([{"calls": [{"call_date": "2026-11-01"}, {"call_date": "2026-08-01"}]}, {"calls": [{"call_date": "2026-03-01"}]},
+                    {"calls": []}, {}], today=date(2026, 12, 5))
+check("le trascrizioni: aziende con almeno una call, con quella recente, call in tutto, la più nuova",
+      _cs == {"companies": 2, "total": 4, "extractions": 3, "recent": 1, "recent_days": 135, "latest": "2026-11-01"}, _cs)
+check("l'indice porta lo stato delle trascrizioni", "calls" in _ixp and _ixp["calls"]["total"] == 1, _ixp.get("calls"))
+_html = open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "site", "index.html"), encoding="utf-8").read()
+import re as _re
+_ids = set(_re.findall(r"hq\('([a-z0-9-]+)'\)", _html))
+_have = set(_re.findall(r"\n  \['([a-z0-9-]+)', '(?:home|scheda|backtest|pf|ins|stato)'", _html))
+check("ogni punto interrogativo del sito ha la sua spiegazione nella guida", _ids and _ids <= _have, sorted(_ids - _have))
+check("e ogni spiegazione ha almeno un punto interrogativo che ci porta", _have - _ids <= {"bt-curva"} or not (_have - _ids),
+      sorted(_have - _ids))
 
 # il riepilogo deve contare ogni fallimento: l'elenco non va mai sostituito
 check("l'elenco dei fallimenti è ancora quello di partenza", bad is _BAD0)

@@ -1,0 +1,201 @@
+{
+  "ticker": "SDGR",
+  "quarter": "T3 '26",
+  "call_date": "2026-11-04",
+  "tone": 74,
+  "tone_why": {
+    "it": "Una call positiva e misurata. Valore annuo dei contratti software +17% (+24% senza i contributi), ricavi +19% a 64,5 milioni $, licenze ospitate +49%, spese operative -13% e guidance alzata sia sul software sia sui ricavi da scoperta di farmaci grazie a un pagamento di Structure. Il co-scienziato Bunsen fa già l'80% dei calcoli interni, la domanda di biotech e scienza dei materiali cresce e un farmaco co-inventato ha la revisione prioritaria. Resta una perdita netta di 38 milioni, il margine del software scende al 75% e su Bunsen e tossicologia predittiva non si danno numeri.",
+    "en": "A positive, measured call. Software annual contract value +17% (+24% excluding contributions), revenue +19% to $64.5m, hosted licences +49%, operating expenses -13% and guidance raised on both software and drug-discovery revenue thanks to a Structure milestone. The Bunsen co-scientist already runs 80% of internal calculations, biotech and materials-science demand is growing and a co-invented drug has priority review. A $38m net loss remains, software margin slips to 75% and no numbers are given on Bunsen or predictive toxicology."
+  },
+  "guidance": [
+    {
+      "metric": {
+        "it": "Valore annuo dei contratti 2026 (ACV)",
+        "en": "2026 annual contract value (ACV)"
+      },
+      "value": {
+        "it": "222-232 milioni $, +12-17% sul 2025",
+        "en": "$222-232m, +12-17% on 2025"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Ricavi da scoperta di farmaci 2026",
+        "en": "2026 drug-discovery revenue"
+      },
+      "value": {
+        "it": "75-85 milioni $, dai 65-75 previsti",
+        "en": "$75-85m, from $65-75m expected"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Spese operative 2026",
+        "en": "2026 operating expenses"
+      },
+      "value": {
+        "it": "inferiori al 2025",
+        "en": "below 2025"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Ricavi da scoperta di farmaci in tre anni",
+        "en": "Three-year drug-discovery revenue"
+      },
+      "value": {
+        "it": "150 milioni $ in tre anni, circa 50 l'anno di base più i pagamenti a traguardo",
+        "en": "$150m over three years, about $50m a year of baseline plus milestones"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Bunsen",
+        "en": "Bunsen"
+      },
+      "value": {
+        "it": "beta aperta entro l'anno",
+        "en": "open beta this year"
+      },
+      "direction": "prima"
+    }
+  ],
+  "qa": [
+    {
+      "question": {
+        "it": "Che cosa convince i clienti, oltre a un contesto migliore in farmaceutica?",
+        "en": "What convinces customers, beyond a better pharma backdrop?"
+      },
+      "answer_summary": {
+        "it": "Che la tecnologia funziona: i risultati dei calcoli sono affidabili e i successi dei partner lo dimostrano; e la velocità conta più di prima.",
+        "en": "That the technology works: calculation results are reliable and partners' successes prove it; and speed matters more than ever."
+      },
+      "directness": 3
+    },
+    {
+      "question": {
+        "it": "Le biotech più piccole hanno ripreso a spendere?",
+        "en": "Have smaller biotechs started spending again?"
+      },
+      "answer_summary": {
+        "it": "Sì, chiaramente: quasi nessuna fatica più a finanziarsi come l'anno scorso, ed è un contributo importante al trimestre.",
+        "en": "Yes, clearly: almost none struggle to raise money as last year, and it is a major contributor to the quarter."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Quanto valgono i token di Bunsen e quanto i clienti sono disposti a pagare?",
+        "en": "What are Bunsen tokens worth and how much will customers pay?"
+      },
+      "answer_summary": {
+        "it": "Niente da dire per ora: il coinvolgimento va bene e più calcoli vogliono dire più uso delle licenze, che si pagano a volume.",
+        "en": "Nothing to disclose for now: engagement is going well and more calculations mean more use of the volume-priced licences."
+      },
+      "directness": 2
+    },
+    {
+      "question": {
+        "it": "Quanto della crescita verrà dalla scienza dei materiali?",
+        "en": "How much of growth will come from materials science?"
+      },
+      "answer_summary": {
+        "it": "Nessuna ripartizione: grande ottimismo e mercato ampio, ma niente guidance; fra le grandi farmaceutiche resta molto spazio per crescere.",
+        "en": "No split: strong optimism and a large market, but no guidance; there is still plenty of room to grow within big pharma."
+      },
+      "directness": 2
+    },
+    {
+      "question": {
+        "it": "Come stimare i ricavi da scoperta di farmaci in futuro?",
+        "en": "How to model drug-discovery revenue going forward?"
+      },
+      "answer_summary": {
+        "it": "Circa 50 milioni l'anno di base dalle collaborazioni; i pagamenti a traguardo sono difficili da prevedere.",
+        "en": "About $50m a year of baseline from collaborations; milestone payments are hard to predict."
+      },
+      "directness": 3
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {
+        "it": "Intelligenza artificiale",
+        "en": "AI"
+      },
+      "from": {
+        "it": "simulazioni fisiche come motore della piattaforma",
+        "en": "physics simulations as the platform's engine"
+      },
+      "to": {
+        "it": "un co-scienziato ad agenti, Bunsen, che orchestra la piattaforma ed è «l'interfaccia principale» interna",
+        "en": "an agentic co-scientist, Bunsen, orchestrating the platform and the \"primary interface\" internally"
+      },
+      "note": {
+        "it": "La fisica resta il dato vero su cui addestrare i modelli.",
+        "en": "Physics remains the ground truth to train models on."
+      }
+    },
+    {
+      "topic": {
+        "it": "Farmaci propri",
+        "en": "Own drugs"
+      },
+      "from": {
+        "it": "pipeline interna sviluppata in casa",
+        "en": "internal pipeline developed in-house"
+      },
+      "to": {
+        "it": "programmi interni conferiti a una società co-fondata (Tectonic) in cambio di quote e royalty",
+        "en": "internal programmes contributed to a co-founded company (Tectonic) for equity and royalties"
+      },
+      "note": {
+        "it": "Meno rischio clinico a bilancio.",
+        "en": "Less clinical risk on the balance sheet."
+      }
+    },
+    {
+      "topic": {
+        "it": "Clienti biotech",
+        "en": "Biotech customers"
+      },
+      "from": {
+        "it": "difficoltà a finanziarsi",
+        "en": "struggling to raise money"
+      },
+      "to": {
+        "it": "«quasi nessuna» ha più quel problema",
+        "en": "\"very, very few\" have that problem any more"
+      },
+      "note": {
+        "it": "Il ciclo di finanziamento delle biotech si è girato.",
+        "en": "The biotech funding cycle has turned."
+      }
+    },
+    {
+      "topic": {
+        "it": "Spese",
+        "en": "Spending"
+      },
+      "from": {
+        "it": "investimenti nella pipeline clinica",
+        "en": "investment in the clinical pipeline"
+      },
+      "to": {
+        "it": "spese in calo del 13%, squadra «ormai alla scala giusta»",
+        "en": "spending down 13%, the team \"basically at scale\""
+      },
+      "note": {
+        "it": "Disciplina sui costi mentre il software accelera.",
+        "en": "Cost discipline while software accelerates."
+      }
+    }
+  ],
+  "file": "SDGR_2026Q3.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}

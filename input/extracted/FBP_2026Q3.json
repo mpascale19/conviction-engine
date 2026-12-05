@@ -1,0 +1,212 @@
+{
+  "ticker": "FBP",
+  "quarter": "T3 '26",
+  "call_date": "2026-10-22",
+  "tone": 64,
+  "tone_why": {
+    "it": "Una banca molto redditizia in un trimestre piatto. Utile 96,1 milioni $ (0,63 $ per azione), rendimento sugli attivi dell'1,98% per il 19° trimestre sopra l'1,5%, efficienza al 50%, capitale CET1 al 16,9%, dividendo +25% e riacquisti autorizzati per 350 milioni. Ma il margine d'interesse scende di 14 punti base al 4,73%, i depositi costano di più, le perdite su auto e consumo salgono a 55 punti base, la crescita dei prestiti si ferma alla parte bassa della forchetta e per il 2027 non c'è ancora una previsione.",
+    "en": "A very profitable bank in a flat quarter. Net income $96.1m ($0.63 per share), a 1.98% return on assets for the 19th quarter above 1.5%, 50% efficiency, CET1 capital at 16.9%, the dividend up 25% and $350m of buybacks authorised. But the net interest margin falls 14 basis points to 4.73%, deposits cost more, auto and consumer losses rise to 55 basis points, loan growth settles at the low end of the range and there is no forecast for 2027 yet."
+  },
+  "guidance": [
+    {
+      "metric": {
+        "it": "Crescita dei prestiti 2026",
+        "en": "2026 loan growth"
+      },
+      "value": {
+        "it": "la parte bassa della forchetta 3-5%",
+        "en": "the low end of the 3-5% range"
+      },
+      "direction": "ridotta"
+    },
+    {
+      "metric": {
+        "it": "Margine d'interesse nel quarto trimestre",
+        "en": "Net interest margin in Q4"
+      },
+      "value": {
+        "it": "margine «core» vicino al livello del terzo trimestre (4,73%)",
+        "en": "core margin near the Q3 level (4.73%)"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Restituzione del capitale",
+        "en": "Capital return"
+      },
+      "value": {
+        "it": "dividendo trimestrale +25%, riacquisti fino a 350 milioni $, 50 milioni nel quarto trimestre; circa il 100% degli utili",
+        "en": "quarterly dividend +25%, buybacks up to $350m, $50m in Q4; about 100% of earnings"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Efficienza",
+        "en": "Efficiency"
+      },
+      "value": {
+        "it": "sotto l'obiettivo di lungo periodo del 52%",
+        "en": "below the long-term target of 52%"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Commissioni",
+        "en": "Fee income"
+      },
+      "value": {
+        "it": "intorno ai livelli del terzo trimestre",
+        "en": "around third-quarter levels"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Prestiti al consumo e auto",
+        "en": "Consumer and auto loans"
+      },
+      "value": {
+        "it": "in leggero calo trimestre dopo trimestre, poi stabili; crescita dal commerciale",
+        "en": "edging down quarter by quarter, then stable; growth from commercial"
+      },
+      "direction": "ridotta"
+    }
+  ],
+  "qa": [
+    {
+      "question": {
+        "it": "Quali sono i venti contrari sul margine nel quarto trimestre?",
+        "en": "What are the margin headwinds in Q4?"
+      },
+      "answer_summary": {
+        "it": "Il costo della raccolta, difficile da stimare con tassi volatili; lo compensano 250 milioni di titoli reinvestiti a rendimenti alti e i prestiti commerciali a tasso variabile.",
+        "en": "Funding costs, hard to estimate with volatile rates; offset by $250m of securities reinvested at high yields and floating-rate commercial loans."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Le perdite su auto e consumo salgono: che succede?",
+        "en": "Auto and consumer losses are rising: what is happening?"
+      },
+      "answer_summary": {
+        "it": "Vendite di auto in calo per dazi e inflazione, un po' di stagionalità; il credito di costruzione in ritardo è stato rimborsato; si prevede stabilità.",
+        "en": "Car sales down on tariffs and inflation, some seasonality; the late construction credit was repaid; stability is expected."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Le cooperative di credito sono più aggressive sui depositi?",
+        "en": "Are credit unions more aggressive on deposits?"
+      },
+      "answer_summary": {
+        "it": "Sì, alcune, soprattutto sui saldi grandi; la banca resta competitiva «senza impazzire».",
+        "en": "Yes, some, especially on large balances; the bank stays competitive \"without going crazy\"."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Restituirete più del 100% degli utili, visto il capitale in eccesso?",
+        "en": "Will you return more than 100% of earnings, given the excess capital?"
+      },
+      "answer_summary": {
+        "it": "Intorno al 100% e oltre solo se si presenta l'occasione; per il 2027 nessun impegno prima di gennaio.",
+        "en": "Around 100%, and above only opportunistically; no commitment for 2027 before January."
+      },
+      "directness": 3
+    },
+    {
+      "question": {
+        "it": "Dopo il quarto trimestre il margine può salire nel 2027?",
+        "en": "After Q4 can the margin rise in 2027?"
+      },
+      "answer_summary": {
+        "it": "Il margine d'interesse in dollari dovrebbe salire, ma il margine percentuale è «più complicato» per lo spostamento da consumo a commerciale.",
+        "en": "Net interest income should rise, but the percentage margin is \"trickier\" because of the shift from consumer to commercial."
+      },
+      "directness": 3
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {
+        "it": "Capitale",
+        "en": "Capital"
+      },
+      "from": {
+        "it": "dividendo e riacquisti da 200 milioni",
+        "en": "dividend and $200m of buybacks"
+      },
+      "to": {
+        "it": "dividendo +25% e riacquisti per 350 milioni",
+        "en": "dividend +25% and $350m of buybacks"
+      },
+      "note": {
+        "it": "Il capitale in eccesso torna di più agli azionisti.",
+        "en": "More of the excess capital goes back to shareholders."
+      }
+    },
+    {
+      "topic": {
+        "it": "Crescita dei prestiti",
+        "en": "Loan growth"
+      },
+      "from": {
+        "it": "forchetta 3-5%",
+        "en": "a 3-5% range"
+      },
+      "to": {
+        "it": "«la parte bassa» della forchetta",
+        "en": "\"the lower end\" of the range"
+      },
+      "note": {
+        "it": "Il commerciale cresce, il consumo cala.",
+        "en": "Commercial grows, consumer shrinks."
+      }
+    },
+    {
+      "topic": {
+        "it": "Tassi",
+        "en": "Rates"
+      },
+      "from": {
+        "it": "costo della raccolta prevedibile",
+        "en": "predictable funding costs"
+      },
+      "to": {
+        "it": "costi della raccolta cresciuti prima dei prestiti, «molto difficili da stimare»",
+        "en": "funding costs rising ahead of loans, \"very difficult to estimate\""
+      },
+      "note": {
+        "it": "La banca entra in un ciclo di rialzi con depositi più cari.",
+        "en": "The bank enters a hiking cycle with costlier deposits."
+      }
+    },
+    {
+      "topic": {
+        "it": "Consumatore portoricano",
+        "en": "Puerto Rican consumer"
+      },
+      "from": {
+        "it": "credito al consumo che cresce e rende",
+        "en": "growing, high-yield consumer lending"
+      },
+      "to": {
+        "it": "inflazione su elettricità, benzina e beni; opportunità di crescita «limitate in questa fase»",
+        "en": "inflation on electricity, petrol and goods; growth opportunities \"limited at this stage\""
+      },
+      "note": {
+        "it": "Più prudenza nelle nuove erogazioni al consumo.",
+        "en": "More caution on new consumer originations."
+      }
+    }
+  ],
+  "file": "FBP_2026Q3.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}

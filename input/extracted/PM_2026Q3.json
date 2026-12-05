@@ -1,0 +1,212 @@
+{
+  "ticker": "PM",
+  "quarter": "T3 '26",
+  "call_date": "2026-10-21",
+  "tone": 70,
+  "tone_why": {
+    "it": "Un trimestre forte con un'annata che si raffredda. Ricavi +7,1% organici, utile operativo rettificato oltre 5 miliardi $ per la prima volta con margine vicino al 45%, utile per azione record di 2,36 $, IQOS in accelerazione e sigarette sopra le attese, dividendo alzato per il 19° anno. Ma utile operativo e utile per azione dell'anno scendono verso la metà bassa della forchetta, il taglio del 25% del prezzo per bustina di ZYN e la spesa pubblicitaria portano a zero o sotto zero il profitto americano del quarto trimestre, e pesano costi energetici e bombardamenti in Ucraina.",
+    "en": "A strong quarter in a year that cools. Revenue +7.1% organic, adjusted operating income above $5bn for the first time with a margin near 45%, record EPS of $2.36, IQOS accelerating and cigarettes above expectations, the dividend raised for the 19th year. But full-year operating income and EPS move to the lower half of the range, the 25% per-pouch price cut on ZYN and marketing spend take US Q4 profit to zero or below, and energy costs and bombings in Ukraine weigh."
+  },
+  "guidance": [
+    {
+      "metric": {
+        "it": "Ricavi netti 2026",
+        "en": "2026 net revenue"
+      },
+      "value": {
+        "it": "+5-7% organici, ora verso la metà o la metà alta della forchetta",
+        "en": "+5-7% organic, now toward the middle or upper half of the range"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Utile operativo 2026",
+        "en": "2026 operating income"
+      },
+      "value": {
+        "it": "+7-9% organici, ora verso la metà o la metà bassa",
+        "en": "+7-9% organic, now toward the middle or lower half"
+      },
+      "direction": "ridotta"
+    },
+    {
+      "metric": {
+        "it": "Utile per azione rettificato 2026",
+        "en": "2026 adjusted EPS"
+      },
+      "value": {
+        "it": "8,29-8,44 $ (+7,5-9,5% senza cambi), ora verso la metà o la metà bassa; un punto perso fra energia e Ucraina",
+        "en": "$8.29-8.44 (+7.5-9.5% ex-currency), now toward the middle or lower half; one point lost to energy and Ukraine"
+      },
+      "direction": "ridotta"
+    },
+    {
+      "metric": {
+        "it": "Volumi di sigarette e prezzi",
+        "en": "Cigarette volumes and pricing"
+      },
+      "value": {
+        "it": "calo dell'anno simile a quello dei nove mesi (circa -1,2%), prezzi sopra l'8%",
+        "en": "full-year decline similar to the nine months (about -1.2%), pricing above 8%"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Stati Uniti nel quarto trimestre",
+        "en": "US in Q4"
+      },
+      "value": {
+        "it": "utile operativo intorno a zero o un po' negativo, spese commerciali +10% sul terzo trimestre",
+        "en": "operating income around zero or slightly negative, commercial spend +10% on Q3"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Cassa operativa 2026",
+        "en": "2026 operating cash flow"
+      },
+      "value": {
+        "it": "record di circa 13,5 miliardi $",
+        "en": "a record of about $13.5bn"
+      },
+      "direction": "prima"
+    }
+  ],
+  "qa": [
+    {
+      "question": {
+        "it": "Il trimestre batte le attese ma l'utile dell'anno va verso la metà bassa: spendete di più negli Stati Uniti?",
+        "en": "The quarter beats but full-year profit moves to the lower half: are you spending more in the US?"
+      },
+      "answer_summary": {
+        "it": "Due ragioni: mezzo punto di inflazione da energia e mezzo punto dai bombardamenti in Ucraina; senza, saremmo nella metà alta. La spesa del terzo trimestre è il ritmo del 2027.",
+        "en": "Two reasons: half a point of energy inflation and half a point from bombings in Ukraine; without them, the upper half. Q3 spend is the 2027 run rate."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Come vanno le nuove varianti di ZYN, e le lattine da 20 bustine cambiano i consumi?",
+        "en": "How are the new ZYN variants doing, and do 20-pouch cans change consumption?"
+      },
+      "answer_summary": {
+        "it": "Accoglienza «molto positiva», quota in salita di 1,4 punti da giugno, ritorni da concorrenti; sui consumi «vedremo», con un aneddoto sui succhi dei figli.",
+        "en": "\"Overwhelmingly positive\" reception, share up 1.4 points since June, users coming back from competitors; on consumption \"let's wait and see\", with an anecdote about his kids' juices."
+      },
+      "directness": 3
+    },
+    {
+      "question": {
+        "it": "Quanto pesa l'inflazione sul quarto trimestre, e come la compensate?",
+        "en": "How much does inflation weigh on Q4, and how do you offset it?"
+      },
+      "answer_summary": {
+        "it": "Nessuna ripartizione per trimestre: il quarto è il più colpito; contratti, fonti diverse e potere sui prezzi danno margine.",
+        "en": "No quarterly split: Q4 is hit hardest; contracts, diverse sourcing and pricing power give room."
+      },
+      "directness": 2
+    },
+    {
+      "question": {
+        "it": "Perché ora le spedizioni di IQOS restano sotto le vendite al dettaglio?",
+        "en": "Why do IQOS shipments now trail retail sales?"
+      },
+      "answer_summary": {
+        "it": "Le scorte fatte per i due aumenti di accise in Giappone si smaltiscono: spedizioni alte nel primo semestre, più basse nel secondo, magazzini sani.",
+        "en": "Stocks built for Japan's two excise hikes are being run down: high shipments in H1, lower in H2, healthy inventories."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Che cosa aspettarsi da IQOS all'estero nel 2027?",
+        "en": "What to expect from IQOS abroad in 2027?"
+      },
+      "answer_summary": {
+        "it": "Nessuna guidance prima di febbraio: si cita lo slancio delle vendite e un calendario fiscale giapponese meno disturbato.",
+        "en": "No guidance before February: momentum in sales and a less disruptive Japanese tax calendar are mentioned."
+      },
+      "directness": 2
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {
+        "it": "Posizione nella forchetta",
+        "en": "Position in the range"
+      },
+      "from": {
+        "it": "utile operativo e per azione verso la metà della forchetta",
+        "en": "operating income and EPS toward the middle of the range"
+      },
+      "to": {
+        "it": "«verso la metà o la metà bassa»",
+        "en": "\"toward the midpoint or lower half\""
+      },
+      "note": {
+        "it": "Il trimestre migliore delle attese non basta a tenere l'anno.",
+        "en": "A better-than-expected quarter is not enough to hold the year."
+      }
+    },
+    {
+      "topic": {
+        "it": "Prezzo di ZYN",
+        "en": "ZYN pricing"
+      },
+      "from": {
+        "it": "marchio premium a prezzo pieno",
+        "en": "a premium brand at full price"
+      },
+      "to": {
+        "it": "da 15 a 20 bustine allo stesso prezzo, circa il 25% in meno a bustina",
+        "en": "from 15 to 20 pouches at the same price, about 25% less per pouch"
+      },
+      "note": {
+        "it": "Una risposta alla concorrenza che costa ricavi.",
+        "en": "A response to competition that costs revenue."
+      }
+    },
+    {
+      "topic": {
+        "it": "Spesa negli Stati Uniti",
+        "en": "US spending"
+      },
+      "from": {
+        "it": "investimenti eccezionali nel secondo semestre",
+        "en": "exceptional second-half investment"
+      },
+      "to": {
+        "it": "il livello del terzo trimestre è «un buon riferimento» per il 2027",
+        "en": "the Q3 level is \"a good proxy\" for 2027"
+      },
+      "note": {
+        "it": "L'eccezione diventa la base dell'anno prossimo.",
+        "en": "The exception becomes next year's base."
+      }
+    },
+    {
+      "topic": {
+        "it": "Costi",
+        "en": "Costs"
+      },
+      "from": {
+        "it": "programma di risparmi da 2 miliardi in tre anni",
+        "en": "a $2bn savings programme over three years"
+      },
+      "to": {
+        "it": "obiettivo raggiunto in anticipo, ma inflazione da energia e Ucraina costano un punto di crescita",
+        "en": "target reached early, but energy inflation and Ukraine cost a point of growth"
+      },
+      "note": {
+        "it": "Primo anno in cui i costi esterni si vedono nella guidance.",
+        "en": "The first year external costs show up in guidance."
+      }
+    }
+  ],
+  "file": "PM_2026Q3.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}

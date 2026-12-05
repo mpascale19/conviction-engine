@@ -1,0 +1,212 @@
+{
+  "ticker": "HWC",
+  "quarter": "T3 '26",
+  "call_date": "2026-10-20",
+  "tone": 66,
+  "tone_why": {
+    "it": "Un trimestre solido e senza sorprese. Utile per azione rettificato 1,66 $ (+17% sull'anno), margine d'interesse dal 3,56% al 3,61%, depositi organici +9% annualizzati, crediti problematici in calo per il settimo trimestre, rendimento sul patrimonio tangibile del 16,4% e acquisizione di One Florida chiusa. Il tono resta moderato: costo dei depositi in salita per i tassi promozionali, sofferenze un po' in aumento, patrimonio tangibile sceso all'8,05% e riacquisti di azioni sospesi finché i tassi non si chiariscono.",
+    "en": "A solid quarter without surprises. Adjusted EPS $1.66 (+17% on the year), net interest margin up from 3.56% to 3.61%, organic deposits +9% annualised, criticised loans down for the seventh quarter, a 16.4% return on tangible equity and the One Florida deal closed. The tone stays moderate: deposit costs rising on promotional rates, non-accruals up a little, tangible equity down to 8.05% and buybacks paused until rates become clearer."
+  },
+  "guidance": [
+    {
+      "metric": {
+        "it": "Crediti e depositi 2026",
+        "en": "2026 loans and deposits"
+      },
+      "value": {
+        "it": "crescita a due cifre basse, invariata",
+        "en": "low double-digit growth, unchanged"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Margine d'interesse netto 2026",
+        "en": "2026 net interest income"
+      },
+      "value": {
+        "it": "+9-9,5%, rivisto",
+        "en": "+9-9.5%, revised"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Commissioni 2026",
+        "en": "2026 fee income"
+      },
+      "value": {
+        "it": "+5,5-6%",
+        "en": "+5.5-6%"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Spese e utile prima degli accantonamenti 2026",
+        "en": "2026 expenses and PPNR"
+      },
+      "value": {
+        "it": "entrambi +8-8,5%",
+        "en": "both +8-8.5%"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Perdite sui crediti 2026",
+        "en": "2026 net charge-offs"
+      },
+      "value": {
+        "it": "fra 15 e 25 punti base dei crediti",
+        "en": "between 15 and 25 basis points of loans"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Riacquisti di azioni",
+        "en": "Share buybacks"
+      },
+      "value": {
+        "it": "probabilmente fermi nel quarto trimestre, invece di esaurire il milione di azioni rimasto",
+        "en": "probably paused in Q4, instead of using up the remaining one million shares"
+      },
+      "direction": "ridotta"
+    }
+  ],
+  "qa": [
+    {
+      "question": {
+        "it": "Come evolve il margine d'interesse con depositi più cari e un possibile rialzo dei tassi?",
+        "en": "How does the margin evolve with costlier deposits and a possible rate hike?"
+      },
+      "answer_summary": {
+        "it": "Rialzo di dicembre quasi senza effetto sul trimestre; crescita del bilancio e titoli reinvestiti oltre il 5,5% portano 3-5 punti base di margine in più, nonostante depositi più cari.",
+        "en": "A December hike has almost no effect on the quarter; balance-sheet growth and bonds reinvested above 5.5% add 3-5 basis points of margin, despite costlier deposits."
+      },
+      "directness": 5
+    },
+    {
+      "question": {
+        "it": "Con tassi più alti, la domanda di prestiti rallenta?",
+        "en": "With higher rates, does loan demand slow?"
+      },
+      "answer_summary": {
+        "it": "Meno rimborsi anticipati compensano meno progetti nuovi; i clienti sono «cautamente ottimisti» ma guardano energia e inflazione.",
+        "en": "Fewer prepayments offset fewer new projects; clients are \"cautiously optimistic\" but watch energy and inflation."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Perché scende la quota di depositi a vista senza interessi?",
+        "en": "Why is the share of non-interest-bearing deposits falling?"
+      },
+      "answer_summary": {
+        "it": "Un terzo è One Florida, il resto è stagionale e dovrebbe tornare nel quarto trimestre; si assumono specialisti per raccogliere depositi.",
+        "en": "A third is One Florida, the rest is seasonal and should return in Q4; deposit specialists are being hired."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Le nuove assunzioni sono solo per i depositi?",
+        "en": "Are the new hires only for deposits?"
+      },
+      "answer_summary": {
+        "it": "Si aggiungono specialisti di tesoreria ai banchieri; i banchieri nuovi fanno il 55% della crescita dei prestiti dell'anno e il 77% del trimestre.",
+        "en": "Treasury specialists are added to the bankers; new bankers account for 55% of the year's loan growth and 77% of the quarter's."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Quanto avete raccolto con i tassi promozionali, e continuerete?",
+        "en": "How much did the promotional rates raise, and will they continue?"
+      },
+      "answer_summary": {
+        "it": "Nessuna cifra: le campagne sono partite a fine secondo trimestre e servono a costruire liquidità per i prossimi trimestri, accettando depositi più cari.",
+        "en": "No figure: the campaigns started late in Q2 and serve to build liquidity for coming quarters, accepting costlier deposits."
+      },
+      "directness": 3
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {
+        "it": "Riacquisti",
+        "en": "Buybacks"
+      },
+      "from": {
+        "it": "esaurire l'autorizzazione nel quarto trimestre",
+        "en": "use up the authorisation in Q4"
+      },
+      "to": {
+        "it": "«probabilmente in panchina» finché i tassi non sono più chiari",
+        "en": "\"likely on the sidelines\" until rates are clearer"
+      },
+      "note": {
+        "it": "Il Treasury a dieci anni salito di 82 punti base in un trimestre pesa sul capitale.",
+        "en": "The 10-year Treasury up 82 basis points in a quarter weighs on capital."
+      }
+    },
+    {
+      "topic": {
+        "it": "Tassi",
+        "en": "Rates"
+      },
+      "from": {
+        "it": "tagli dei tassi nel modello",
+        "en": "rate cuts in the model"
+      },
+      "to": {
+        "it": "un rialzo di 25 punti base a dicembre",
+        "en": "a 25 basis-point hike in December"
+      },
+      "note": {
+        "it": "La banca ora ragiona su tassi in salita.",
+        "en": "The bank now plans for rising rates."
+      }
+    },
+    {
+      "topic": {
+        "it": "Raccolta",
+        "en": "Funding"
+      },
+      "from": {
+        "it": "depositi a vista come punto di forza",
+        "en": "demand deposits as a strength"
+      },
+      "to": {
+        "it": "tassi promozionali su conti e certificati per costruire liquidità in anticipo",
+        "en": "promotional rates on accounts and CDs to build liquidity ahead"
+      },
+      "note": {
+        "it": "Si accetta un costo dei depositi più alto del solito in una fase di rialzo.",
+        "en": "A higher-than-usual deposit cost is accepted in a hiking phase."
+      }
+    },
+    {
+      "topic": {
+        "it": "Clienti",
+        "en": "Clients"
+      },
+      "from": {
+        "it": "fiducia nella crescita",
+        "en": "confidence in growth"
+      },
+      "to": {
+        "it": "«cautamente ottimisti», con attenzione crescente a energia, inflazione e risposta della Fed",
+        "en": "\"cautiously optimistic\", with growing focus on energy, inflation and the Fed's response"
+      },
+      "note": {
+        "it": "Un primo segnale di prudenza dalle imprese clienti.",
+        "en": "A first sign of caution from business clients."
+      }
+    }
+  ],
+  "file": "HWC_2026Q3.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}

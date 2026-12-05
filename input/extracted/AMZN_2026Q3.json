@@ -1,0 +1,212 @@
+{
+  "ticker": "AMZN",
+  "quarter": "T3 '26",
+  "call_date": "2026-10-29",
+  "tone": 83,
+  "tone_why": {
+    "it": "Una call molto forte e sicura. Ricavi 201,9 miliardi $ (+12%, +16% circa senza lo spostamento del Prime Day), utile operativo 28,1 miliardi (+61%) e margine record del 13,9%; AWS +39,3%, in accelerazione per il sesto trimestre di fila, margine 38,7% e portafoglio di 578 miliardi. Per la prima volta il management promette AWS sopra il 40% di crescita nel 2027 e nel 2028 e un business da mille miliardi in 5-10 anni. A trattenere il tono: investimenti per 220 miliardi quest'anno e di più nel 2027, pubblicità rallentata al 12%, costi di carburante e trasporto in salita e i costi di Leo da spesare ancora nel quarto trimestre.",
+    "en": "A very strong and confident call. Revenue $201.9bn (+12%, about +16% without the Prime Day shift), operating income $28.1bn (+61%) and a record 13.9% margin; AWS +39.3%, accelerating for the sixth quarter in a row, a 38.7% margin and a $578bn backlog. For the first time management promises AWS growth above 40% in 2027 and 2028 and a trillion-dollar business in 5-10 years. Holding the tone back: $220bn of capex this year and more in 2027, advertising slowing to 12%, rising fuel and line-haul costs and Leo costs still expensed in Q4."
+  },
+  "guidance": [
+    {
+      "metric": {
+        "it": "Ricavi del quarto trimestre",
+        "en": "Q4 net sales"
+      },
+      "value": {
+        "it": "240-247 miliardi $, con cambi sfavorevoli per circa 60 punti base",
+        "en": "$240-247bn, with an FX headwind of about 60 basis points"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Utile operativo del quarto trimestre",
+        "en": "Q4 operating income"
+      },
+      "value": {
+        "it": "28,5-33,5 miliardi $",
+        "en": "$28.5-33.5bn"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Crescita di AWS",
+        "en": "AWS growth"
+      },
+      "value": {
+        "it": "oltre il 40% sia nel 2027 sia nel 2028; un business da mille miliardi in 5-10 anni",
+        "en": "above 40% in both 2027 and 2028; a trillion-dollar business in 5-10 years"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Investimenti",
+        "en": "Capex"
+      },
+      "value": {
+        "it": "circa 220 miliardi $ di cassa nel 2026, molto di più nel 2027",
+        "en": "about $220bn of cash capex in 2026, meaningfully more in 2027"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Pubblicità",
+        "en": "Advertising"
+      },
+      "value": {
+        "it": "crescita di nuovo intorno al 15-19% nel quarto trimestre, dopo il 12% del terzo",
+        "en": "growth back to the high teens in Q4, after 12% in Q3"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Amazon Leo",
+        "en": "Amazon Leo"
+      },
+      "value": {
+        "it": "servizio al via entro l'anno, ma i costi si capitalizzano solo dal 2027: il quarto trimestre ne porta la maggior parte, più tardi del previsto",
+        "en": "service starts this year, but costs are capitalised only from 2027: Q4 carries most of them, later than predicted"
+      },
+      "direction": "ridotta"
+    }
+  ],
+  "qa": [
+    {
+      "question": {
+        "it": "AWS accelera sull'anno ma rallenta sul trimestre: perché?",
+        "en": "AWS accelerates year on year but slows quarter on quarter: why?"
+      },
+      "answer_summary": {
+        "it": "La capacità aggiunta varia da trimestre a trimestre; molta altra arriva nei prossimi 8-10 trimestri. Si rivendica la crescita, senza spiegare il rallentamento.",
+        "en": "The capacity added varies by quarter; plenty more comes over the next 8-10 quarters. The growth is claimed, the slowdown not explained."
+      },
+      "directness": 3
+    },
+    {
+      "question": {
+        "it": "Quanto pesano carburante e trasporto sul quarto trimestre?",
+        "en": "How much do fuel and line-haul weigh on Q4?"
+      },
+      "answer_summary": {
+        "it": "Più che nel terzo trimestre, ma senza un numero; il supplemento ai venditori FBA ne recupera una parte.",
+        "en": "More than in Q3, but no number; the surcharge on FBA sellers recovers part of it."
+      },
+      "directness": 3
+    },
+    {
+      "question": {
+        "it": "Come si arriva ad AWS da mille miliardi di ricavi?",
+        "en": "How does AWS get to a trillion dollars of revenue?"
+      },
+      "answer_summary": {
+        "it": "Grandi blocchi di capacità prenotati con anni di anticipo danno visibilità su 2027-2029; inferenza nelle aziende ancora agli inizi, sicurezza e agenti come nuovi usi.",
+        "en": "Large capacity blocks booked years ahead give visibility into 2027-2029; enterprise inference still early, security and agents as new uses."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "I margini di AWS restano intorno al 38-40%?",
+        "en": "Do AWS margins stay around 38-40%?"
+      },
+      "answer_summary": {
+        "it": "Nessuna previsione: efficienze e chip propri aiutano, ma l'IA ha margini più bassi e i componenti costano di più.",
+        "en": "No guidance: efficiencies and custom chips help, but AI has lower margins and components cost more."
+      },
+      "directness": 2
+    },
+    {
+      "question": {
+        "it": "Quanto valgono i freschi consegnati in giornata per una famiglia Prime?",
+        "en": "How much are same-day perishables worth per Prime household?"
+      },
+      "answer_summary": {
+        "it": "Nessuna copertura né aumento di spesa precisi: chi compra freschi compra sette volte più beni di uso quotidiano e spende il doppio in altre categorie.",
+        "en": "No precise coverage or spend lift: perishables shoppers buy seven times more everyday essentials and spend twice as much in other categories."
+      },
+      "directness": 3
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {
+        "it": "Orizzonte di AWS",
+        "en": "AWS horizon"
+      },
+      "from": {
+        "it": "nessuna previsione oltre il trimestre",
+        "en": "no forecast beyond the quarter"
+      },
+      "to": {
+        "it": "oltre il 40% nel 2027 e nel 2028, mille miliardi in 5-10 anni",
+        "en": "above 40% in 2027 and 2028, a trillion in 5-10 years"
+      },
+      "note": {
+        "it": "Brian Nowak lo nota: è più di quanto Amazon dica di solito.",
+        "en": "Brian Nowak notes it: it is more than Amazon usually says."
+      }
+    },
+    {
+      "topic": {
+        "it": "Trainium",
+        "en": "Trainium"
+      },
+      "from": {
+        "it": "chip solo dentro AWS",
+        "en": "a chip only inside AWS"
+      },
+      "to": {
+        "it": "disponibile anche fuori da AWS dalla fine del 2027",
+        "en": "available outside AWS from late 2027"
+      },
+      "note": {
+        "it": "Come Alphabet con le TPU, Amazon apre i suoi chip ad altri.",
+        "en": "Like Alphabet with TPUs, Amazon opens its chips to others."
+      }
+    },
+    {
+      "topic": {
+        "it": "Negozio",
+        "en": "Stores"
+      },
+      "from": {
+        "it": "un negozio con margini sottili",
+        "en": "a store with thin margins"
+      },
+      "to": {
+        "it": "«qualcuno sottovaluta» un commercio da centinaia di miliardi con margini a due cifre",
+        "en": "\"some folks are sleeping\" on a retail business of hundreds of billions with double-digit margins"
+      },
+      "note": {
+        "it": "Il negozio viene presentato come il secondo business da mille miliardi.",
+        "en": "The store is pitched as the second trillion-dollar business."
+      }
+    },
+    {
+      "topic": {
+        "it": "Agenti di acquisto esterni",
+        "en": "External shopping agents"
+      },
+      "from": {
+        "it": "una minaccia per la pubblicità",
+        "en": "a threat to advertising"
+      },
+      "to": {
+        "it": "«la risposta è no»: pochi comprano così; Alexa for Shopping sarà l'agente principale",
+        "en": "\"the answer is no\": few shop that way; Alexa for Shopping will be the main agent"
+      },
+      "note": {
+        "it": "Amazon risponde in anticipo alla domanda che preoccupa il mercato.",
+        "en": "Amazon answers in advance the question that worries the market."
+      }
+    }
+  ],
+  "file": "AMZN_2026Q3.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}

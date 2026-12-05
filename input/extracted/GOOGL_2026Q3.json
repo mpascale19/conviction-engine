@@ -1,0 +1,212 @@
+{
+  "ticker": "GOOGL",
+  "quarter": "T3 '26",
+  "call_date": "2026-10-28",
+  "tone": 80,
+  "tone_why": {
+    "it": "Una call molto forte. Ricavi 127,6 miliardi $ (+25%, mezzo trilione l'anno), cloud +103% a 30,7 miliardi con margine dal 23,7% al 36,2%, portafoglio del cloud a 561 miliardi, crescita delle ricerche la più alta da cinque anni, app Gemini a un miliardo di utenti, nuovi modelli Gemini 4 in testa alle classifiche. Le ombre impediscono di salire oltre: flusso di cassa libero negativo per 9,1 miliardi, utile netto in calo per la perdita sulla quota in SpaceX, la ricerca che rallenta al 12% e rallenterà ancora nel quarto trimestre, margini del cloud sotto pressione per la capacità presa da terzi e 924 miliardi di impegni di acquisto.",
+    "en": "A very strong call. Revenue $127.6bn (+25%, half a trillion a year), cloud +103% to $30.7bn with margin up from 23.7% to 36.2%, a $561bn cloud backlog, the fastest query growth in five years, the Gemini app at one billion users, new Gemini 4 models topping the rankings. The shadows keep it from going higher: free cash flow of minus $9.1bn, net income down on the SpaceX stake loss, Search slowing to 12% and slowing again in Q4, cloud margins pressured by third-party capacity and $924bn of purchase commitments."
+  },
+  "guidance": [
+    {
+      "metric": {
+        "it": "Investimenti 2026",
+        "en": "2026 capex"
+      },
+      "value": {
+        "it": "195-205 miliardi $, invariati",
+        "en": "$195-205bn, unchanged"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Investimenti 2027",
+        "en": "2027 capex"
+      },
+      "value": {
+        "it": "in forte aumento; i dettagli con la prossima trimestrale",
+        "en": "a significant increase; details on the Q4 call"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Sistemi TPU",
+        "en": "TPU systems"
+      },
+      "value": {
+        "it": "vendite in crescita nel quarto trimestre e forte aumento dei ricavi nel 2027",
+        "en": "sales scaling in Q4 and a meaningful revenue ramp in 2027"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Portafoglio del cloud",
+        "en": "Cloud backlog"
+      },
+      "value": {
+        "it": "poco più del 55% dei 561 miliardi diventa ricavo nei prossimi 24 mesi",
+        "en": "just over 55% of the $561bn becomes revenue over the next 24 months"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Margine del cloud",
+        "en": "Cloud margin"
+      },
+      "value": {
+        "it": "pressione nel breve per l'uso crescente di capacità di calcolo di terzi nel quarto trimestre",
+        "en": "near-term pressure as third-party compute use ramps in Q4"
+      },
+      "direction": "ridotta"
+    },
+    {
+      "metric": {
+        "it": "Ricerca e cambi nel quarto trimestre",
+        "en": "Search and FX in Q4"
+      },
+      "value": {
+        "it": "cambi un po' più sfavorevoli e un paio di punti di crescita persi per il confronto con fine 2025",
+        "en": "slightly larger FX headwind and a couple of points lost lapping late-2025 growth"
+      },
+      "direction": "ridotta"
+    }
+  ],
+  "qa": [
+    {
+      "question": {
+        "it": "Che cosa intende per «età dell'oro della produttività» nel 2027?",
+        "en": "What do you mean by a \"golden age of productivity\" in 2027?"
+      },
+      "answer_summary": {
+        "it": "I modelli Argon e ora Carbon, usati internamente da quattro settimane, sono la leva di produttività più forte vista sul codice; con più calcolo si estendono a tutti.",
+        "en": "The Argon and now Carbon models, used internally for four weeks, are the strongest productivity lever seen on code; with more compute they reach everyone."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Le ricerche crescono come mai da cinque anni ma i ricavi della ricerca rallentano: perché?",
+        "en": "Queries grow at a five-year high but Search revenue slows: why?"
+      },
+      "answer_summary": {
+        "it": "Soprattutto i cambi, poi retail (fine dell'esenzione europea sui piccoli pacchi) e media dopo i Mondiali, e la monetizzazione più bassa di AI Mode; ora la pubblicità si estende.",
+        "en": "Mainly FX, then retail (the end of the EU de minimis exemption) and media after the World Cup, and AI Mode's lower monetisation; ads are now being scaled."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Che cosa manca per dare gli agenti a tutti gli utenti?",
+        "en": "What is missing to give agents to all users?"
+      },
+      "answer_summary": {
+        "it": "Versioni distillate di Carbon per servire un miliardo di utenti, un ambiente sicuro e connettori; prima le aziende, entro l'anno l'app Gemini.",
+        "en": "Distilled versions of Carbon to serve a billion users, a secure runtime and connectors; enterprises first, the Gemini app later this year."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Quanto della vendita di un sistema TPU diventa ricavo, e con che margine?",
+        "en": "How much of a TPU system sale becomes revenue, and at what margin?"
+      },
+      "answer_summary": {
+        "it": "Nessun numero per prodotto: si spiega il ciclo (portafoglio, magazzino, poi ricavo e cassa) e che la maggior parte arriva nel 2027.",
+        "en": "No product-level numbers: the cycle is explained (backlog, inventory, then revenue and cash) and most of it comes in 2027."
+      },
+      "directness": 2
+    },
+    {
+      "question": {
+        "it": "Il passaggio agli agenti può danneggiare la ricerca?",
+        "en": "Can the shift to agents hurt Search?"
+      },
+      "answer_summary": {
+        "it": "No: è un'espansione, e c'è spazio per pubblicità negli agenti perché quasi mai c'è una sola opzione giusta; oltre alla pubblicità, abbonamenti.",
+        "en": "No: it is an expansion, and there is room for ads within agents since there is almost never only one right option; beyond ads, subscriptions."
+      },
+      "directness": 3
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {
+        "it": "Pubblicità nelle risposte dell'IA",
+        "en": "Ads in AI answers"
+      },
+      "from": {
+        "it": "test e prudenza su AI Overviews e AI Mode",
+        "en": "tests and caution on AI Overviews and AI Mode"
+      },
+      "to": {
+        "it": "«ora estendiamo» gli annunci, per la prima volta anche fuori dagli Stati Uniti",
+        "en": "\"we're now scaling\" ads, for the first time outside the US too"
+      },
+      "note": {
+        "it": "La fase di prova finisce: si passa a monetizzare.",
+        "en": "The testing phase ends: monetisation begins."
+      }
+    },
+    {
+      "topic": {
+        "it": "Chip",
+        "en": "Chips"
+      },
+      "from": {
+        "it": "TPU usate nel proprio cloud",
+        "en": "TPUs used in its own cloud"
+      },
+      "to": {
+        "it": "sistemi TPU venduti a terzi, anche nei loro data center, con Oracle e Crux AI",
+        "en": "TPU systems sold to third parties, even in their data centres, with Oracle and Crux AI"
+      },
+      "note": {
+        "it": "Alphabet diventa anche un venditore di hardware.",
+        "en": "Alphabet becomes a hardware seller too."
+      }
+    },
+    {
+      "topic": {
+        "it": "Cassa",
+        "en": "Cash"
+      },
+      "from": {
+        "it": "forte generazione di cassa",
+        "en": "strong cash generation"
+      },
+      "to": {
+        "it": "«gli investimenti e il magazzino di TPU peseranno sul flusso di cassa libero»",
+        "en": "\"investment and the TPU inventory build will put pressure on free cash flow\""
+      },
+      "note": {
+        "it": "Per la prima volta il flusso di cassa libero del trimestre è negativo.",
+        "en": "For the first time the quarter's free cash flow is negative."
+      }
+    },
+    {
+      "topic": {
+        "it": "Ritmo dei modelli",
+        "en": "Model pace"
+      },
+      "from": {
+        "it": "un modello nuovo ogni tanto",
+        "en": "a new model now and then"
+      },
+      "to": {
+        "it": "«l'IA ci aiuta ad accelerare addestramento e lanci», attese di accelerazione nei prossimi 12 mesi",
+        "en": "\"AI is helping us increase our training and launch velocity\", acceleration expected over the next 12 months"
+      },
+      "note": {
+        "it": "Si parla di modelli che migliorano sé stessi.",
+        "en": "The talk is of models that improve themselves."
+      }
+    }
+  ],
+  "file": "GOOGL_2026Q3.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}

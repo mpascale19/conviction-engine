@@ -1,0 +1,212 @@
+{
+  "ticker": "TSLA",
+  "quarter": "T3 '26",
+  "call_date": "2026-10-21",
+  "tone": 78,
+  "tone_why": {
+    "it": "Una call euforica. Domanda di auto sopra la produzione, ordini arretrati ai massimi da quattro anni, due trimestri di fila sopra 480 mila consegne, margine auto senza crediti dal 16,3% al 18,1%, margine energia al 33,1%, Megapack quasi esauriti per il 2027, flusso di cassa libero oltre 1,5 miliardi e 45 miliardi di cassa. FSD a 1,7 milioni di clienti paganti e Cybercab in crescita rapida ad Austin. Il tono resta sotto 85 perché quasi tutto il racconto sono date future (Optimus fra un anno, FSD senza supervisione nel 2027, Terafab nel 2028), le spese crescono, il margine energia è gonfiato da rimborsi di dazi e si aprono linee di credito fino a 30 miliardi.",
+    "en": "A euphoric call. Car demand above production, the highest backlog in four years, two quarters in a row above 480k deliveries, auto margin ex-credits up from 16.3% to 18.1%, energy margin at 33.1%, Megapacks nearly sold out for 2027, free cash flow above $1.5bn and $45bn of cash. FSD at 1.7 million paying customers and Cybercab growing fast in Austin. The tone stays below 85 because almost all of the story is future dates (Optimus in a year, unsupervised FSD in 2027, Terafab in 2028), spending keeps rising, the energy margin is inflated by tariff refunds and credit lines of up to $30bn are being opened."
+  },
+  "guidance": [
+    {
+      "metric": {
+        "it": "Investimenti 2026",
+        "en": "2026 capex"
+      },
+      "value": {
+        "it": "circa 20 miliardi $, rivisti «gestendo il capitale con efficienza», pagati soprattutto con la cassa operativa",
+        "en": "about $20bn, revised \"by managing capital deployment efficiently\", funded mainly from operating cash"
+      },
+      "direction": "ridotta"
+    },
+    {
+      "metric": {
+        "it": "Capacità produttiva auto",
+        "en": "Vehicle capacity"
+      },
+      "value": {
+        "it": "obiettivo di 5 milioni di veicoli l'anno verso il 2030; nuova fabbrica del Semi a Reno, ampliamento di Berlino",
+        "en": "a goal of 5 million vehicles a year by about 2030; new Semi plant in Reno, Berlin expansion"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Optimus",
+        "en": "Optimus"
+      },
+      "value": {
+        "it": "circa un anno per arrivare a 20 mila robot a settimana; consegne ad aziende esterne verso fine 2027",
+        "en": "about a year to reach 20,000 robots a week; deliveries to outside companies around the end of 2027"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "FSD senza supervisione",
+        "en": "Unsupervised FSD"
+      },
+      "value": {
+        "it": "prime auto dei clienti nella flotta Robotaxi verso il secondo trimestre 2027; approvazione europea entro il primo trimestre",
+        "en": "first customer cars in the Robotaxi fleet around Q2 2027; EU approval by Q1"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Terafab",
+        "en": "Terafab"
+      },
+      "value": {
+        "it": "macchinari dal primo semestre 2027, primo chip di prova a maggio-giugno, chip utili in volume verso il terzo trimestre 2028",
+        "en": "machinery from H1 2027, first test chip in May-June, useful chips at volume around Q3 2028"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Spese operative",
+        "en": "Operating expenses"
+      },
+      "value": {
+        "it": "continuano a crescere finché i nuovi prodotti non saranno in vendita",
+        "en": "keep rising until the new products are commercialised"
+      },
+      "direction": "confermata"
+    }
+  ],
+  "qa": [
+    {
+      "question": {
+        "it": "Come cresce la flotta Cybercab oltre Austin, e con quali regole fuori dal Texas?",
+        "en": "How does the Cybercab fleet grow beyond Austin, and under what rules outside Texas?"
+      },
+      "answer_summary": {
+        "it": "Nessun limite tecnico ad Austin: il mese prossimo Dallas, poi altre città con lo stesso software, insieme ai Model Y Robotaxi.",
+        "en": "No technical limit to Austin: Dallas next month, then other cities with the same software, alongside the Model Y Robotaxis."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Quando arriva l'FSD senza supervisione sulle auto dei clienti?",
+        "en": "When does unsupervised FSD reach customer cars?"
+      },
+      "answer_summary": {
+        "it": "Stesso software dei Cybercab con la versione 15; le prime auto dei clienti nella flotta verso il secondo trimestre del prossimo anno.",
+        "en": "The same software as the Cybercabs with v15; the first customer cars in the fleet around Q2 next year."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Quanto costa un miglio di Robotaxi?",
+        "en": "What does a Robotaxi mile cost?"
+      },
+      "answer_summary": {
+        "it": "Non siamo ancora all'obiettivo di 0,30 $ a miglio, ma la strada c'è: utilizzo in crescita e costi operativi in calo con la scala.",
+        "en": "Not yet at the $0.30 per mile target, but there is a path: rising utilisation and falling operating costs with scale."
+      },
+      "directness": 3
+    },
+    {
+      "question": {
+        "it": "Quando Optimus porterà ricavi?",
+        "en": "When will Optimus bring revenue?"
+      },
+      "answer_summary": {
+        "it": "Fra circa un anno, quando design, affidabilità, software e chip AI5 (aprile) saranno a posto; prima clienti industriali.",
+        "en": "In about a year, once design, reliability, software and the AI5 chip (April) are in place; industrial customers first."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Se altri costruttori copiano l'FSD con NVIDIA o Qualcomm, il prezzo scende?",
+        "en": "If other carmakers copy FSD with NVIDIA or Qualcomm, does the price fall?"
+      },
+      "answer_summary": {
+        "it": "Risposta sul principio: è un problema durissimo, il 90% è facile e il resto lunghissimo; nessuno ci arriva per anni. Niente sui prezzi.",
+        "en": "An answer on principle: it is a very hard problem, the first 90% is easy and the rest is very long; nobody gets there for years. Nothing on pricing."
+      },
+      "directness": 2
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {
+        "it": "Crescita",
+        "en": "Growth"
+      },
+      "from": {
+        "it": "«anni di fatica, con i numeri più o meno piatti»",
+        "en": "\"many years of a grind, with things fairly flat\""
+      },
+      "to": {
+        "it": "«molto divertimento e crescita significativa»",
+        "en": "\"a lot of fun and significant growth\""
+      },
+      "note": {
+        "it": "Il management dichiara chiusa la fase piatta.",
+        "en": "Management declares the flat phase over."
+      }
+    },
+    {
+      "topic": {
+        "it": "Optimus",
+        "en": "Optimus"
+      },
+      "from": {
+        "it": "il prodotto più grande del mondo, presto",
+        "en": "the biggest product on Earth, soon"
+      },
+      "to": {
+        "it": "una curva a S che parte piano e a scossoni, «ci vorrà circa un anno»",
+        "en": "an S-curve that starts shallow and bumpy, \"it'll take about a year\""
+      },
+      "note": {
+        "it": "Musk stesso modera le attese.",
+        "en": "Musk himself tempers expectations."
+      }
+    },
+    {
+      "topic": {
+        "it": "Mappe",
+        "en": "Maps"
+      },
+      "from": {
+        "it": "mappe di terzi",
+        "en": "third-party maps"
+      },
+      "to": {
+        "it": "mappe e navigazione proprie, costruite con l'IA dalla flotta",
+        "en": "own AI-based maps and navigation built from the fleet"
+      },
+      "note": {
+        "it": "Un altro pezzo portato dentro casa.",
+        "en": "Another piece brought in-house."
+      }
+    },
+    {
+      "topic": {
+        "it": "Finanziamento",
+        "en": "Funding"
+      },
+      "from": {
+        "it": "investimenti pagati con la cassa operativa",
+        "en": "capex paid from operating cash"
+      },
+      "to": {
+        "it": "linee per prendere a prestito fino a 30 miliardi $, da non usare quest'anno",
+        "en": "facilities to borrow up to $30bn, not to be drawn this year"
+      },
+      "note": {
+        "it": "Gli investimenti dei prossimi anni superano quello che la cassa da sola copre.",
+        "en": "Coming years' investment exceeds what cash alone covers."
+      }
+    }
+  ],
+  "file": "TSLA_2026Q3.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}

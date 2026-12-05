@@ -1,0 +1,212 @@
+{
+  "ticker": "GFF",
+  "quarter": "T4 '26 (anno fiscale)",
+  "call_date": "2026-11-17",
+  "tone": 66,
+  "tone_why": {
+    "it": "Una call soddisfatta per l'anno di trasformazione, prudente sul prossimo. Griffon è ora solo prodotti per l'edilizia: debito ridotto di 364 milioni $, leva a 2 volte, rating alzato, flusso di cassa libero di 267 milioni, nel trimestre ricavi +3% e margine EBITDA al 26%; riacquisti aumentati di 400 milioni e dividendo +14%. Ma i volumi calano del 3%, il mercato della casa e delle costruzioni commerciali resta debole e la guidance 2027 è piatta, con i costi coperti solo dagli aumenti di prezzo.",
+    "en": "A call pleased with the year of transformation, cautious on the next. Griffon is now pure building products: debt cut by $364m, leverage at 2x, rating upgraded, $267m of free cash flow, in the quarter revenue +3% and a 26% EBITDA margin; buybacks raised by $400m and the dividend +14%. But volumes fall 3%, housing and commercial construction remain weak and 2027 guidance is flat, with costs covered only by price increases."
+  },
+  "guidance": [
+    {
+      "metric": {
+        "it": "Ricavi e EBITDA rettificato 2027",
+        "en": "2027 revenue and adjusted EBITDA"
+      },
+      "value": {
+        "it": "in linea con il 2026: 1,85 miliardi $ di ricavi (così detto nella call) e 460 milioni di EBITDA",
+        "en": "in line with 2026: $1.85bn of revenue (as stated on the call) and $460m of EBITDA"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Flusso di cassa libero 2027",
+        "en": "2027 free cash flow"
+      },
+      "value": {
+        "it": "circa pari all'utile delle attività continuative, con 60 milioni $ di investimenti",
+        "en": "about equal to income from continuing operations, with $60m of capex"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Interessi netti 2027",
+        "en": "2027 net interest"
+      },
+      "value": {
+        "it": "circa 50 milioni $, dagli 85 dell'ultimo anno",
+        "en": "about $50m, from $85m over the last year"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Volumi e prezzi 2027",
+        "en": "2027 volume and price"
+      },
+      "value": {
+        "it": "volumi residenziali in calo compensati da prezzo e mix, commerciale piatto; primo semestre un po' sotto, secondo un po' sopra",
+        "en": "residential volumes down offset by price and mix, commercial flat; first half slightly below, second slightly above"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Flusso di cassa in quattro anni",
+        "en": "Four-year free cash flow"
+      },
+      "value": {
+        "it": "oltre 1 miliardo $, di più se casa ed economia migliorano",
+        "en": "above $1bn, more if housing and the economy improve"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Restituzione del capitale",
+        "en": "Capital return"
+      },
+      "value": {
+        "it": "riacquisti autorizzati per 545 milioni $ in tutto (+400) e dividendo trimestrale +14% a 0,25 $",
+        "en": "buybacks authorised for $545m in all (+$400m) and the quarterly dividend +14% to $0.25"
+      },
+      "direction": "alzata"
+    }
+  ],
+  "qa": [
+    {
+      "question": {
+        "it": "Come si distribuiscono prezzi, volumi e margini nel 2027?",
+        "en": "How do price, volume and margins play out in 2027?"
+      },
+      "answer_summary": {
+        "it": "Aumento di prezzo appena fatto, pieno nel secondo semestre; volumi residenziali in calo, commerciale piatto; primo semestre un po' sotto l'anno prima, secondo un po' sopra.",
+        "en": "A price increase just made, fully in place in H2; residential volumes down, commercial flat; H1 slightly below last year, H2 slightly above."
+      },
+      "directness": 5
+    },
+    {
+      "question": {
+        "it": "Che inflazione dei costi c'è nella guidance?",
+        "en": "What cost inflation is in the guidance?"
+      },
+      "answer_summary": {
+        "it": "Costi ai livelli di oggi per tutto l'anno; qualsiasi aumento verrà compensato con il prezzo.",
+        "en": "Costs at today's levels all year; any increase will be offset with price."
+      },
+      "directness": 3
+    },
+    {
+      "question": {
+        "it": "Come bilanciate riacquisti e altri usi della cassa?",
+        "en": "How do you balance buybacks with other uses of cash?"
+      },
+      "answer_summary": {
+        "it": "Il titolo è l'investimento migliore: il ritmo dei riacquisti dipende dal prezzo, il resto ripaga il debito bancario.",
+        "en": "The stock is the best investment: the pace of buybacks depends on price, the rest pays down bank debt."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "State guadagnando quote nelle porte, anche per i problemi di un concorrente?",
+        "en": "Are you gaining share in doors, partly from a competitor's problems?"
+      },
+      "answer_summary": {
+        "it": "Quote in crescita da anni nella fascia alta residenziale e nel commerciale grazie ai prodotti nuovi; il concorrente non viene commentato.",
+        "en": "Share rising for years in high-end residential and commercial thanks to new products; the competitor is not discussed."
+      },
+      "directness": 3
+    },
+    {
+      "question": {
+        "it": "Il miliardo di flusso di cassa in quattro anni richiede una ripresa dei volumi?",
+        "en": "Does the $1bn of four-year cash flow need a volume recovery?"
+      },
+      "answer_summary": {
+        "it": "No: con i 267 milioni di quest'anno ci si arriva già; con una casa e un'economia migliori sarà di più.",
+        "en": "No: this year's $267m already gets there; with better housing and economy it will be more."
+      },
+      "directness": 5
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {
+        "it": "Identità",
+        "en": "Identity"
+      },
+      "from": {
+        "it": "conglomerato con attrezzi, giardino e porte",
+        "en": "a conglomerate of tools, garden and doors"
+      },
+      "to": {
+        "it": "«pure play» dei prodotti per l'edilizia, con quote di minoranza in Veritage e Griffon ANZ",
+        "en": "a building-products \"pure play\", with minority stakes in Veritage and Griffon ANZ"
+      },
+      "note": {
+        "it": "L'anno della trasformazione è finito.",
+        "en": "The year of transformation is done."
+      }
+    },
+    {
+      "topic": {
+        "it": "Leva",
+        "en": "Leverage"
+      },
+      "from": {
+        "it": "obiettivo 2,5-3,5 volte",
+        "en": "a 2.5-3.5x target"
+      },
+      "to": {
+        "it": "obiettivo 1,5-2,5 volte, oggi a metà",
+        "en": "a 1.5-2.5x target, now at the midpoint"
+      },
+      "note": {
+        "it": "Un bilancio più prudente, premiato dalle agenzie.",
+        "en": "A more prudent balance sheet, rewarded by the agencies."
+      }
+    },
+    {
+      "topic": {
+        "it": "Mercato",
+        "en": "Market"
+      },
+      "from": {
+        "it": "attesa di una ripresa delle costruzioni",
+        "en": "awaiting a construction recovery"
+      },
+      "to": {
+        "it": "«ci aspettiamo che le tendenze del 2026 continuino» nel breve",
+        "en": "\"we expect the trends seen in 2026 to continue\" in the near term"
+      },
+      "note": {
+        "it": "Nessuna ripresa messa nei numeri del 2027.",
+        "en": "No recovery put into the 2027 numbers."
+      }
+    },
+    {
+      "topic": {
+        "it": "Costi",
+        "en": "Costs"
+      },
+      "from": {
+        "it": "inflazione di acciaio, lavoro e trasporto",
+        "en": "steel, labour and freight inflation"
+      },
+      "to": {
+        "it": "«qualsiasi aumento lo compenseremo con il prezzo»",
+        "en": "\"any increase we will offset with price\""
+      },
+      "note": {
+        "it": "Il potere sui prezzi è la leva principale.",
+        "en": "Pricing power is the main lever."
+      }
+    }
+  ],
+  "file": "GFF_2026Q4.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}

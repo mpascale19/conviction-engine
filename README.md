@@ -981,6 +981,22 @@ cresceranno da soli. La penalità per la vendita di un dirigente apicale (−10)
 era scritta a mano; dal 1° dicembre 2026 la decidono i dati (vedi sotto, «Vendere
 dopo aver parlato bene»).
 
+**Il punto interrogativo, lo stato dei dati e AAP (5 dicembre 2026).**
+Accanto a ogni sezione del sito c'è un "?" che porta alla sua spiegazione,
+nella pagina *Come funziona* (`#guida-<sezione>`): che cosa mostra, come si
+legge, che limite ha. Le spiegazioni stanno in un elenco solo (`HELP` in
+`site/index.html`) e un test controlla che ogni "?" ne abbia una. La nuova
+pagina *Stato dei dati* (`#stato`, anche dal "Dati aggiornati" in alto) dice
+per ogni fonte quante aziende copre, quando è arrivato l'ultimo dato, il
+ritmo, quando arriverà il resto (gli utili di Alpha Vantage, le prime misure
+del registro delle previsioni) e le cose da controllare a mano. Infine un
+errore nelle trascrizioni: chi ha l'anno fiscale di 52 o 53 settimane lo
+chiude a volte nei primi giorni di gennaio (Advance Auto Parts scrive
+"0103"), e per la sua call di novembre si chiedeva il 2027Q3 invece del
+2026Q3. Ora una chiusura entro il 7 del mese vale per il mese prima
+(`trascrizioni.fy_month`), e le call rimaste vuote per quell'errore si
+chiedono di nuovo.
+
 **Gli insider, e la bravura che non dura (4 dicembre 2026).** La formula
 pesava ogni acquisto con lo storico di chi lo fa: chi in passato aveva
 comprato prima di un rialzo contava fino a una volta e mezza. Era un'ipotesi

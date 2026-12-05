@@ -210,14 +210,58 @@ def to_docx(path, ticker, name, label, call_day, rows):
 
 
 # ------------------------------------------------------------------ giro
+FY_VERSION = 2     # 5 dicembre 2026: le chiusure nei primi giorni del mese (vedi fy_month)
+
+
+def fy_month(v):
+    """fiscalYearEnd della SEC ("MMDD") -> il mese che chiude l'anno fiscale.
+
+    Chi ha l'anno di 52 o 53 settimane lo chiude il sabato più vicino alla fine di
+    un mese, che a volte cade nei primi giorni del mese dopo: Advance Auto Parts
+    scrive "0103", ma il suo anno è quello solare. Fino al 5 dicembre 2026 qui
+    usciva gennaio, e per la call di novembre si chiedeva ad Alpha Vantage il
+    2027Q3 invece del 2026Q3: due risposte vuote, e la call persa. Una chiusura
+    entro il 7 del mese vale per il mese prima.
+    """
+    v = str(v or "1231")
+    if not (v[:2].isdigit() and 1 <= int(v[:2]) <= 12):
+        return 12
+    m = int(v[:2])
+    if v[2:4].isdigit() and int(v[2:4]) <= 7:
+        m = m - 1 or 12
+    return m
+
+
 def _fy_end(cik, ua):
     """Il mese di chiusura dell'anno fiscale, dalla SEC (fiscalYearEnd, "MMDD")."""
     import requests
     r = requests.get(f"https://data.sec.gov/submissions/CIK{str(cik).zfill(10)}.json",
                      headers={"User-Agent": ua}, timeout=30)
     r.raise_for_status()
-    v = str(r.json().get("fiscalYearEnd") or "1231")
-    return int(v[:2]) if v[:2].isdigit() and 1 <= int(v[:2]) <= 12 else 12
+    return fy_month(r.json().get("fiscalYearEnd"))
+
+
+def refresh_fy(state, cards, ua, fetch_fy=None):
+    """Una volta sola dopo il cambio di fy_month: rilegge i mesi già salvati e, per chi
+    cambia, dimentica le risposte vuote (erano domande sul trimestre sbagliato)."""
+    if state.get("fy_v") == FY_VERSION:
+        return []
+    fetch_fy = fetch_fy or (lambda t: _fy_end(cards[t]["company"]["cik"], ua))
+    changed = []
+    for t, old in list((state.get("fy_end") or {}).items()):
+        if t not in cards:
+            continue
+        try:
+            new = fetch_fy(t)
+        except Exception:
+            continue
+        if int(new) != int(old):
+            state["fy_end"][t] = new
+            changed.append(t)
+            for k in [k for k in (state.get("empty") or {}) if k.split("|")[0] == t]:
+                del state["empty"][k]
+    state["fy_v"] = FY_VERSION
+    return changed
 
 
 def main():
@@ -243,6 +287,7 @@ def main():
         state = json.load(open(STATE, encoding="utf-8"))
     except (OSError, ValueError):
         state = {"done": [], "fy_end": {}}
+    fixed = refresh_fy(state, cards, ua)
     fy_end = {k: int(v) for k, v in (state.get("fy_end") or {}).items()}
     state = clean_state(state, fy_end)
     have = {tuple(x) for x in state.get("done") or []} | extracted_pairs("input/extracted", cards, fy_end)
@@ -263,6 +308,9 @@ def main():
     except Exception as e:                    # questa parte non deve mai fermare le trascrizioni
         av_used, stopped = 0, False
         log = [f"ERR   Alpha Vantage (utili, calendario, titoli): {type(e).__name__}: {str(e)[:200]}"]
+    if fixed:
+        log.append("ANNO  chiusura dell'anno fiscale corretta per " + ", ".join(fixed) +
+                   ": le loro call vuote si chiedono di nuovo")
     used, got = av_used, 0
     for t, day in ([] if stopped else wanted(index, cards, have, a.per_company)):
         if used >= a.limit:
