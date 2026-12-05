@@ -5684,9 +5684,9 @@ function tmSet(i, quiet){
     var pct = er ? Math.round(D.rows.filter(function(x){ return x.r < er.r; }).length / D.rows.length * 100) : 0, hot = pct >= 67;
     cap.innerHTML = '<b>' + esc(tmMonth(ev[0])) + '. ' + esc(T(ev[1], ev[2])) + '.</b> ' + (er ? T(
       'Quel mese compra il ' + nu(er.r.toFixed(1)) + '% degli insider' + (hot ? ', più che nel ' + pct + '% dei mesi dal 2006' : ', ' + (er.r > D.med ? 'sopra' : 'sotto') + ' il solito') +
-      (er.dd != null && er.dd < -0.5 ? '; l’S&P 500 è ' + pfPct(er.dd, 0) + ' sotto il massimo.' : '.'),
+      (er.dd != null && er.dd < -0.5 ? '; l’S&P 500 è il ' + Math.round(-er.dd) + '% sotto il massimo.' : '.'),
       'That month ' + er.r.toFixed(1) + '% of insiders buy' + (hot ? ', more than in ' + pct + '% of months since 2006' : ', ' + (er.r > D.med ? 'above' : 'below') + ' usual') +
-      (er.dd != null && er.dd < -0.5 ? '; the S&P 500 is ' + pfPct(er.dd, 0) + ' below its high.' : '.')) : '');
+      (er.dd != null && er.dd < -0.5 ? '; the S&P 500 is ' + Math.round(-er.dd) + '% below its high.' : '.')) : '');
     cap.classList.toggle('fresh', ev[0] === r.m);
   } else cap.innerHTML = T('Premi ▶ e guarda vent’anni di borsa con gli occhi di chi lavora dentro le aziende.',
     'Press ▶ and watch twenty years of markets through the eyes of people who work inside the companies.');
