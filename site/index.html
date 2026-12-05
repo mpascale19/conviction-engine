@@ -556,6 +556,69 @@ try { var ceT = localStorage.getItem('ce-theme'); if (ceT === 'dark' || ceT === 
   .hline{fill:none;stroke:var(--ink2);stroke-width:1.6;stroke-linejoin:round}
   .hdot{fill:var(--ink)}
   .h50{stroke:var(--axis);stroke-dasharray:2 3}
+  /* batti gli insider */
+  .gm{margin-top:16px}
+  .gmbar{display:flex;flex-wrap:wrap;gap:6px 22px;font-size:13px;color:var(--navyink2);padding-bottom:12px;border-bottom:1px solid var(--navyline)}
+  .gmbar b{color:var(--navyink);font-size:15px}
+  .gmbar b.up,.gmnums b.up,.gmlist b.up{color:var(--d-b3)}.gmbar b.dn,.gmnums b.dn,.gmlist b.dn{color:var(--d-r1)}
+  .gmload{padding:40px 0;text-align:center;color:var(--navyink2)}
+  .gmclues{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin:14px 0 6px}
+  .gmclues div{background:var(--navy2);border:1px solid var(--navyline);border-radius:10px;padding:10px 12px;min-width:0}
+  .gmclues em{display:block;font-style:normal;font-size:11.5px;color:var(--navyink2)}
+  .gmclues b{display:block;font-size:14.5px;color:var(--navyink);margin-top:2px;overflow-wrap:anywhere}
+  .gmchart{margin:6px 0}
+  .gmsvg{display:block;width:100%;height:auto}
+  .gmfut{fill:var(--navy2);opacity:.6}
+  .gmfut.open{opacity:.25}
+  .gmday{stroke:var(--gold);stroke-dasharray:3 3}
+  .gmpre{fill:none;stroke:var(--navyink2);stroke-width:1.8;stroke-linejoin:round}
+  .gmpost{fill:none;stroke-width:2.4;stroke-linejoin:round;stroke-dasharray:1 1;animation:gdraw 1.4s cubic-bezier(.3,.6,.2,1) both}
+  .gmpost.up{stroke:var(--d-b3)}.gmpost.dn{stroke:var(--d-r1)}
+  .gmend{animation:fdin .3s 1.3s both}.gmend.up{fill:var(--d-b3)}.gmend.dn{fill:var(--d-r1)}
+  .gmbuy{fill:var(--gold);stroke:var(--navy);stroke-width:2}
+  .gmq{font:600 64px Spectral,Georgia,serif;fill:var(--navyink2);opacity:.35}
+  .gmask{display:flex;flex-wrap:wrap;align-items:center;gap:12px 14px;margin-top:12px}
+  .gmask span{font-size:13px;color:var(--navyink2);flex:1 1 240px}
+  .gmbuyb,.gmpass,.gmgo{border-radius:12px;padding:13px 24px;font-size:16px;font-weight:700;display:inline-flex;align-items:center;gap:10px}
+  .gmbuyb{background:var(--gold);border:0;color:var(--navy)}
+  .gmpass{background:transparent;border:1.5px solid var(--navyink2);color:var(--navyink)}
+  .gmgo{background:var(--navyink);border:0;color:var(--navy)}
+  .gmbuyb:hover,.gmgo:hover{filter:brightness(1.07)}
+  .gmpass:hover{border-color:var(--navyink)}
+  .gmask .gf{background:transparent;color:var(--navyink);border-color:var(--navyline);text-decoration:none}
+  .gmres{margin-top:10px;padding:14px 16px;border-radius:12px;background:var(--navy2);border:1px solid var(--navyline);animation:fdup .35s 1s both}
+  .gmres.good{box-shadow:inset 4px 0 0 var(--d-b3)}.gmres.bad{box-shadow:inset 4px 0 0 var(--d-r1)}
+  .gmwho{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 10px;color:var(--navyink2);font-size:13px}
+  .gmwho a{color:var(--navyink);text-decoration-color:var(--navyline)}
+  .gmwho a b{font:600 22px Spectral,Georgia,serif}
+  .gmnums{display:flex;flex-wrap:wrap;gap:10px 28px;margin:10px 0 6px}
+  .gmnums b{display:block;font-size:22px;color:var(--navyink);line-height:1.1}
+  .gmnums span{display:block;font-size:12px;color:var(--navyink2)}
+  .gmnums.gmbig b{font-size:30px}
+  .gmres p,.gmend2 p{margin:6px 0 10px;color:var(--navyink2);font-size:14px;max-width:72ch}
+  .gmend2 h2{color:var(--navyink);font-size:28px;margin:6px 0 4px}
+  .gmend2 h2::before{display:none}
+  .gmlist{margin:10px 0;padding-left:22px;columns:2 260px;font-size:13.5px;color:var(--navyink2)}
+  .gmlist li{margin:3px 0;break-inside:avoid}
+  .gmlist a{color:var(--navyink);font-weight:700;text-decoration-color:var(--navyline)}
+  .gmlist em{font-style:normal}
+  .gmlist li.good::marker{color:var(--d-b3)}.gmlist li.bad::marker{color:var(--d-r1)}
+  @media (max-width:620px){.gmbuyb,.gmpass{flex:1;justify-content:center}.gmnums.gmbig b{font-size:24px}}
+  @media (hover:none){.gmask kbd{display:none}}
+  /* chi siede dove */
+  .netw{position:relative;margin:8px 0 0}
+  #netsvg{display:block;max-width:100%;height:auto;touch-action:manipulation}
+  .netl line{stroke:var(--ink3);stroke-width:1.2;opacity:.55;transition:opacity .2s}
+  .netn > g{cursor:pointer;animation:fdin .5s backwards}
+  .netn .np circle{fill:var(--gold);stroke:var(--card);stroke-width:1.5}
+  .netn .nc circle{stroke:var(--card);stroke-width:1.5;fill:var(--mid)}
+  .netn .nc.b-b1 circle{fill:var(--bull1)}.netn .nc.b-b2 circle{fill:var(--bull2)}.netn .nc.b-b3 circle{fill:var(--bull3)}
+  .netn .nc.b-r1 circle{fill:var(--bear1)}.netn .nc.b-r2 circle{fill:var(--bear2)}.netn .nc.b-r3 circle{fill:var(--bear3)}
+  .netn text{font:650 10px "Public Sans",system-ui,sans-serif;fill:var(--ink2);paint-order:stroke;stroke:var(--card);stroke-width:3px;pointer-events:none}
+  #netsvg.hl .netn > g:not(.on){opacity:.15}
+  #netsvg.hl .netl line:not(.on){opacity:.08}
+  #netsvg.hl .netl line.on{stroke:var(--gold);stroke-width:2;opacity:1}
+  #netsvg.hl .netn > g.on text{fill:var(--ink)}
   /* la finestra di ricerca */
   .findbtn{padding:7px 10px}
   .fdlock{overflow:hidden}
@@ -1113,7 +1176,7 @@ function gauge(v, band, anim){
 
 /* ------------------------------------------------------------------ pagine */
 var REPO = 'https://github.com/mpascale19/conviction-engine';
-var PAGES = ['home', 'aziende', 'radar', 'confronto', 'backtest', 'portafoglio', 'insider', 'guida', 'richieste', 'stato', 'storia'];
+var PAGES = ['home', 'aziende', 'radar', 'confronto', 'backtest', 'portafoglio', 'insider', 'guida', 'stato', 'storia', 'gioco'];
 
 function navBar(cur){
   var items = [['home', T('Home', 'Home')], ['aziende', T('Aziende', 'Companies')], ['radar', T('Radar', 'Radar')],
@@ -1122,8 +1185,8 @@ function navBar(cur){
                ['portafoglio', T('Portafoglio', 'Portfolio')],
                ['insider', T('Insider', 'Insiders')],
                ['storia', T('Vent’anni', '20 years')],
-               ['guida', T('Come funziona', 'How it works')],
-               ['richieste', T('Richieste', 'Requests')]];
+               ['gioco', T('Gioca', 'Play')],
+               ['guida', T('Come funziona', 'How it works')]];
   var nav = document.getElementById('mnav'), tg = document.getElementById('tagline');
   if (nav) nav.innerHTML = items.map(function(p){
     return '<a href="#' + p[0] + '"' + (p[0] === cur ? ' class="on" aria-current="page"' : '') + '>' +
@@ -1627,56 +1690,6 @@ function stressCard(){
       'score lands in nine draws out of ten. On average the written verdict stays the same in ' +
       s.kept_avg + '% of draws, and the band is ' + s.width_med + ' points wide.') +
     '</p></div>';
-}
-
-function renderRequests(){
-  app.innerHTML = navBar('richieste') +
-    '<div class="card"><h1>' + T('Chiedi un’azienda', 'Request a company') + '</h1>' +
-    '<p class="lead">' + T(
-      'Il database segue ' + ((IDX && IDX.companies) || []).length + ' aziende americane. Se ne manca ' +
-      'una che ti interessa, scrivila qui: la richiesta diventa una issue pubblica su GitHub, e la ' +
-      'vedi avanzare.',
-      'The database follows ' + ((IDX && IDX.companies) || []).length + ' US companies. If one you care ' +
-      'about is missing, write it here: the request becomes a public issue on GitHub, and you can ' +
-      'follow it.') + '</p>' +
-    '<div class="field"><label for="rq-t">' + T('Ticker', 'Ticker') + '</label>' +
-    '<input id="rq-t" maxlength="8" placeholder="' + T('es. NVDA', 'e.g. NVDA') + '"></div>' +
-    '<div class="field"><label for="rq-w">' + T('Perché ti interessa (facoltativo)',
-      'Why it interests you (optional)') + '</label>' +
-    '<textarea id="rq-w" rows="3" placeholder="' +
-    T('Un insider ha comprato, un settore da coprire…', 'An insider bought, a sector to cover…') +
-    '"></textarea></div>' +
-    '<button id="rq-go" class="btn">' + T('Apri la richiesta', 'Open the request') + '</button>' +
-    '<p class="sub" id="rq-msg" style="margin-top:10px"></p></div>' +
-
-    '<div class="card"><h2>' + T('Quando non possiamo coprirla', 'When we cannot cover one') +
-    '</h2><ul class="plain">' + T([
-      'Non è quotata negli Stati Uniti: i Form 4 esistono solo alla SEC.',
-      'Non ha depositi Form 4 recenti: senza operazioni degli insider il punteggio principale non esiste.',
-      'È troppo poco scambiata: i rendimenti a 60 giorni diventano rumore e il moltiplicatore storico non ha senso.',
-      'Non ha trascrizioni accessibili: resta coperta, ma senza la parte su guidance e tono.'
-    ], [
-      'It is not listed in the United States: Form 4 filings only exist at the SEC.',
-      'It has no recent Form 4 filings: without insider transactions the main sub-score does not exist.',
-      'It is too thinly traded: 60-day returns become noise and the track-record multiplier is meaningless.',
-      'It has no accessible transcripts: it can still be covered, without the guidance and tone part.'
-    ]).map(function(x){ return '<li>' + esc(x) + '</li>'; }).join('') + '</ul></div>';
-
-  document.getElementById('rq-go').addEventListener('click', function(){
-    var t = (document.getElementById('rq-t').value || '').trim().toUpperCase();
-    var w = (document.getElementById('rq-w').value || '').trim();
-    var msg = document.getElementById('rq-msg');
-    if (!/^[A-Z.\-]{1,8}$/.test(t)) {
-      msg.textContent = T('Scrivi un ticker, da una a otto lettere.',
-                          'Write a ticker, one to eight letters.');
-      return;
-    }
-    var body = T('Richiesta di copertura per ' + t + '.', 'Coverage request for ' + t + '.') +
-      (w ? '\n\n' + w : '');
-    msg.textContent = T('Apro GitHub in una scheda nuova…', 'Opening GitHub in a new tab…');
-    window.open(REPO + '/issues/new?title=' + encodeURIComponent('Copertura: ' + t) +
-                '&body=' + encodeURIComponent(body), '_blank', 'noopener');
-  });
 }
 
 /* La distribuzione dei singoli acquisti: la tabella dà le mediane, questo da'
@@ -4700,7 +4713,7 @@ function renderInsiders(){
         'che il caso da solo può fare con quel numero di campagne; chi ne esce è segnato più scuro. Con tante persone, qualcuna esce comunque.',
         'Each dot is a person. With one or two campaigns the averages run from −50% to +100%: that is chance, not talent. The blue area is what ' +
         'chance alone can do with that many campaigns; those outside it are darker. With so many people, some fall outside anyway.') + '</p>' +
-        funnelChart(PPL.people) + '</div>' +
+        funnelChart(PPL.people) + '</div>' + netCard() +
       (now.length ? '<div class="card"><h2>' + T('Chi ha comprato negli ultimi 90 giorni', 'Who bought in the last 90 days') + '' + hq('ins-recenti') + '</h2>' +
         '<div class="pnow">' + now.slice(0, 12).map(function(p){
           var pend = p.p.length ? p.p[p.p.length - 1] : null;
@@ -4724,6 +4737,7 @@ function renderInsiders(){
               n === 1 ? 'All' : 'At least ' + n + ' campaigns') + '</button>'; }).join('') + '</div></div>' +
         '<div id="pplt"></div></div>';
     funnelBind();
+    netMount();
     pplBindTable();
     var q = document.getElementById('pq');
     q.addEventListener('input', function(){ PPLQ.q = q.value; PPLQ.lim = 50; pplBindTable(); });
@@ -4855,7 +4869,7 @@ function renderPerson(k){
 var HELPG = { home: ['La home e le pagine generali', 'The home page and general pages'],
               scheda: ['La scheda di un’azienda', 'A company page'],
               backtest: ['Backtest', 'Backtest'], pf: ['Portafoglio', 'Portfolio'],
-              ins: ['Insider', 'Insiders'], storia: ['Vent’anni', 'Twenty years'], stato: ['Stato dei dati', 'Data status'] };
+              ins: ['Insider', 'Insiders'], storia: ['Vent’anni', 'Twenty years'], gioco: ['Batti gli insider', 'Beat the insiders'], stato: ['Stato dei dati', 'Data status'] };
 var HELP = [
   ['home', 'home', ['La home', 'Il riassunto del sito: la mappa delle aziende, i punteggi più alti, il termometro degli insider, il radar e gli avvisi. ' +
      'Il punteggio va da 0 a 100: sopra 50 i segnali pendono al rialzo, sotto al ribasso, vicino a 50 non dicono niente di chiaro. Non è un ' +
@@ -5122,6 +5136,24 @@ var HELP = [
      'the next three months. The t comes from the slope of a regression of the future return on the share, with a Newey-West standard error ' +
      'because three-month periods overlap. That insiders buy in crashes is visible; whether it announces a rebound is another question, and the ' +
      'table answers it.']],
+  ['gioco', 'gioco', ['Batti gli insider', 'Dieci acquisti veri, presi a caso fra quelli degli ultimi due anni già misurati, uno per azienda. Si vede ' +
+     'il settore, il ruolo di chi compra, quanto spende, il mese, quante altre persone avevano comprato nei 30 giorni prima, e il prezzo dei sei mesi ' +
+     'prima (100 il giorno dell’acquisto, così il prezzo non tradisce l’azienda). Comprare vale il rendimento del titolo contro il settore nelle 60 ' +
+     'sedute dopo, passare vale zero. Gli insider comprano sempre; una moneta compra metà delle volte. Alla fine, quante volte una moneta farebbe ' +
+     'altrettanto bene: con dieci acquisti il caso pesa moltissimo.'],
+    ['Beat the insiders', 'Ten real purchases, drawn at random from the already-measured ones of the last two years, one per company. You see the ' +
+     'sector, the buyer’s role, the amount, the month, how many other people had bought in the previous 30 days, and six months of price (100 on ' +
+     'purchase day, so the price does not give the company away). Buying earns the stock’s return against its sector over the next 60 sessions, ' +
+     'passing earns zero. The insiders always buy; a coin buys half the time. At the end, how often a coin would do as well: with ten purchases ' +
+     'chance weighs a lot.']],
+  ['rete', 'ins', ['Chi siede dove', 'Le persone che hanno comprato azioni di più di una delle aziende seguite (lo stesso nome nei Form 4 di aziende ' +
+     'diverse): di solito amministratori indipendenti che siedono in più consigli, a volte dirigenti che hanno cambiato azienda. Ogni punto dorato è ' +
+     'una persona, collegata alle sue aziende; i cerchi sono colorati come il verdetto e più grandi se hanno più persone in comune. La disposizione ' +
+     'viene da una simulazione di forze: vicinanza vuol dire legami, non somiglianza di settore.'],
+    ['Who sits where', 'The people who bought shares of more than one of the companies followed (the same name on different companies’ Form 4s): ' +
+     'usually independent directors on several boards, sometimes executives who moved. Each gold dot is a person, linked to their companies; circles ' +
+     'are coloured by verdict and bigger with more shared people. The layout comes from a force simulation: closeness means links, not sector ' +
+     'similarity.']],
   ['stato', 'stato', ['Stato dei dati', 'Da dove viene ogni dato, quante aziende copre, quando è stato aggiornato e quando arriva il resto. ' +
      'Il sito si aggiorna ogni ora nei giorni feriali; utili e trascrizioni arrivano da Alpha Vantage, una volta al giorno, con un limite di 25 ' +
      'richieste. In fondo, le cose da controllare a mano.'],
@@ -5323,6 +5355,7 @@ function swarmHero(){
       ((IDX.errors || []).length ? '<a class="swwarn" href="#stato">' + T((IDX.errors.length === 1 ? 'Una cosa' : IDX.errors.length + ' cose') +
         ' da controllare', (IDX.errors.length === 1 ? 'One thing' : IDX.errors.length + ' things') + ' to check') + '</a>' : '') +
       '<a href="#storia" class="swplay">' + T('▶ Vent’anni di insider in un minuto', '▶ Twenty years of insiders in a minute') + '</a>' +
+      '<a href="#gioco" class="swplay">' + T('Batti gli insider: gioca', 'Beat the insiders: play') + '</a>' +
       '<a href="#aziende">' + T('Tutte le aziende in tabella', 'All companies in a table') + '</a></div>' +
   '</section>';
 }
@@ -5450,7 +5483,8 @@ var FIND = { open: false, i: 0, rows: [] };
 function findPages(){
   return [['home', T('Home', 'Home')], ['aziende', T('Le aziende', 'Companies')], ['radar', 'Radar'], ['confronto', T('Confronta', 'Compare')],
           ['backtest', 'Backtest'], ['portafoglio', T('Portafoglio', 'Portfolio')], ['insider', T('Gli insider', 'Insiders')],
-          ['guida', T('Come funziona', 'How it works')], ['stato', T('Stato dei dati', 'Data status')], ['richieste', T('Richieste', 'Requests')]];
+          ['storia', T('Vent’anni di insider', 'Twenty years of insiders')], ['gioco', T('Batti gli insider', 'Beat the insiders')],
+          ['guida', T('Come funziona', 'How it works')], ['stato', T('Stato dei dati', 'Data status')]];
 }
 
 function findNorm(s){ return String(s || '').normalize('NFKD').replace(/[̀-ͯ]/g, '').toLowerCase(); }
@@ -5905,6 +5939,320 @@ function histMount(tk){
   }).catch(function(){});
 }
 
+/* ------------------------------------------------------------ batti gli insider */
+// Un acquisto vero, senza il nome: compri o passi? Poi le 60 sedute dopo.
+// Gli acquisti vengono da insiders.json (già misurati: il rendimento contro il
+// settore a 60 sedute è noto), i prezzi dalla scheda dell'azienda (due anni).
+var GM = null, GROUNDS = 10, GPRE = 120, GPOST = 60;
+
+function gmPool(){
+  var first = '2025-06-01', by = {}, out = [];
+  PPL.people.forEach(function(p){
+    var role = {};
+    p.co.forEach(function(c){ role[c[0]] = c; });
+    var last = {};
+    p.b.forEach(function(b){
+      if (b[0] < first) return;
+      var k = b[1], prev = last[k];
+      if (prev && (new Date(b[0]) - new Date(prev.d)) / 864e5 <= 90) { prev.v += b[3] || 0; return; }   // stessa campagna
+      var row = { d: b[0], t: b[1], car: b[2], v: b[3] || 0, k: p.k, name: p.name, role: (role[b[1]] || [])[1] || '', senior: !!(role[b[1]] || [])[2] };
+      last[k] = row; out.push(row);
+      (by[b[1]] = by[b[1]] || []).push(row);
+    });
+  });
+  // quante altre persone avevano comprato quell'azienda nei 30 giorni prima: un indizio che allora si sapeva
+  out.forEach(function(r){
+    r.others = (by[r.t] || []).filter(function(x){ return x.k !== r.k && x.d <= r.d && (new Date(r.d) - new Date(x.d)) / 864e5 <= 30; }).length;
+  });
+  return out;
+}
+
+function gmShuffle(a){ for (var i = a.length - 1; i > 0; i--) { var j = Math.floor(Math.random() * (i + 1)), x = a[i]; a[i] = a[j]; a[j] = x; } return a; }
+
+function gmNew(){
+  var pool = gmShuffle(gmPool()), seen = {}, pick = [];
+  pool.forEach(function(r){ if (pick.length < GROUNDS * 2 && !seen[r.t]) { seen[r.t] = 1; pick.push(r); } });
+  GM = { cand: pick, rounds: [], i: 0, cards: {}, state: 'ask' };
+  gmNext(true);
+}
+
+function gmCard(t){
+  if (GM.cards[t]) return Promise.resolve(GM.cards[t]);
+  return fetch('data/' + encodeURIComponent(t) + '.json').then(function(r){ return r.ok ? r.json() : null; }).then(function(d){ GM.cards[t] = d; return d; });
+}
+
+// prepara il round: serve che la scheda abbia 120 sedute prima e 60 dopo
+function gmNext(first){
+  if (GM.rounds.length >= GROUNDS) { GM.state = 'end'; return gmPaint(); }
+  GM.state = 'load'; gmPaint();
+  (function tryOne(){
+    var r = GM.cand.shift();
+    if (!r) { GM.state = GM.rounds.length ? 'end' : 'none'; return gmPaint(); }
+    gmCard(r.t).then(function(d){
+      var s = d && d.price && d.price.series || [], i = -1;
+      for (var k = 0; k < s.length; k++) if (s[k][0] >= r.d) { i = k; break; }
+      if (i < GPRE || i + GPOST >= s.length) return tryOne();
+      var base = s[i][1];
+      r.pre = s.slice(i - GPRE, i + 1).map(function(x){ return x[1] / base * 100; });
+      r.post = s.slice(i, i + GPOST + 1).map(function(x){ return x[1] / base * 100; });
+      r.ret = (s[i + GPOST][1] / base - 1) * 100;
+      r.co = d.company || {}; r.group = txt(d.group);
+      GM.cur = r; GM.state = 'ask'; gmPaint();
+      if (GM.cand[0]) gmCard(GM.cand[0].t);              // la prossima scheda, in anticipo
+    }).catch(function(){ tryOne(); });
+  })();
+}
+
+function gmChart(r, reveal){
+  var nar = window.innerWidth < 560, W = nar ? 400 : 860, H = nar ? 280 : 280, L = 8, R = nar ? 46 : 56, TOP = 14, BOT = 24;
+  var n = GPRE + GPOST, all = r.pre.concat(reveal ? r.post : []), lo = Math.min.apply(null, all.concat([90])), hi = Math.max.apply(null, all.concat([110]));
+  var pad = (hi - lo) * 0.08; lo -= pad; hi += pad;
+  var X = function(i){ return L + i / n * (W - L - R); }, Y = function(v){ return TOP + (hi - v) / (hi - lo) * (H - TOP - BOT); };
+  var g = '', x0 = X(GPRE);
+  [lo, 100, hi].forEach(function(){ });
+  var step = (hi - lo) > 120 ? 50 : (hi - lo) > 50 ? 20 : 10;
+  for (var v = Math.ceil(lo / step) * step; v <= hi; v += step) {
+    var y = Y(v).toFixed(1);
+    g += '<line class="tmgr" x1="' + L + '" x2="' + (W - R) + '" y1="' + y + '" y2="' + y + '"' + (v === 100 ? ' style="opacity:1;stroke:var(--navyink2)"' : '') + '/>' +
+         '<text class="swtl" x="' + (W - R + 6) + '" y="' + (+y + 3.5) + '">' + v + '</text>';
+  }
+  g += '<rect x="' + x0.toFixed(1) + '" y="' + TOP + '" width="' + (W - R - x0).toFixed(1) + '" height="' + (H - TOP - BOT) + '" class="gmfut' + (reveal ? ' open' : '') + '"/>' +
+       '<line x1="' + x0.toFixed(1) + '" x2="' + x0.toFixed(1) + '" y1="' + (TOP - 4) + '" y2="' + (H - BOT) + '" class="gmday"/>' +
+       '<text class="swzl" x="' + L + '" y="' + (H - 8) + '">' + T('6 mesi prima', '6 months before') + '</text>' +
+       (nar ? '' : '<text class="swzl" x="' + (x0 + 6).toFixed(1) + '" y="' + (H - 8) + '">' + T('il giorno dell’acquisto', 'purchase day') + '</text>') +
+       '<text class="swzl" x="' + (W - R).toFixed(1) + '" y="' + (H - 8) + '" text-anchor="end">' + T('+60 sedute', '+60 sessions') + '</text>';
+  var pre = r.pre.map(function(v, i){ return (i ? 'L' : 'M') + X(i).toFixed(1) + ',' + Y(v).toFixed(1); }).join('');
+  g += '<path d="' + pre + '" class="gmpre"/>';
+  if (reveal) {
+    var post = r.post.map(function(v, i){ return (i ? 'L' : 'M') + X(GPRE + i).toFixed(1) + ',' + Y(v).toFixed(1); }).join('');
+    g += '<path d="' + post + '" pathLength="1" class="gmpost ' + (r.ret >= 0 ? 'up' : 'dn') + '"/>' +
+         '<circle cx="' + X(n).toFixed(1) + '" cy="' + Y(r.post[GPOST]).toFixed(1) + '" r="4.5" class="gmend ' + (r.ret >= 0 ? 'up' : 'dn') + '"/>';
+  } else {
+    g += '<text class="gmq" x="' + ((x0 + W - R) / 2).toFixed(1) + '" y="' + ((TOP + H - BOT) / 2 + 14).toFixed(1) + '" text-anchor="middle">?</text>';
+  }
+  g += '<circle cx="' + x0.toFixed(1) + '" cy="' + Y(100).toFixed(1) + '" r="4.5" class="gmbuy"/>';
+  return '<svg viewBox="0 0 ' + W + ' ' + H + '" class="gmsvg" role="img" aria-label="' + esc(T('Prezzo, 100 il giorno dell’acquisto', 'Price, 100 on purchase day')) + '">' + g + '</svg>';
+}
+
+function gmTally(){
+  var you = 0, ins = 0, ok = 0;
+  GM.rounds.forEach(function(x){ ins += x.r.car; if (x.buy) you += x.r.car; if ((x.buy && x.r.car > 0) || (!x.buy && x.r.car <= 0)) ok++; });
+  return { you: you, ins: ins, coin: ins / 2, ok: ok, n: GM.rounds.length };
+}
+
+function binomAtLeast(k, n){ // probabilità di indovinarne almeno k su n tirando una moneta
+  var c = function(n, k){ var r = 1; for (var i = 1; i <= k; i++) r = r * (n - k + i) / i; return r; };
+  var p = 0; for (var i = k; i <= n; i++) p += c(n, i); return p / Math.pow(2, n);
+}
+
+function gmPaint(){
+  var box = document.getElementById('gm');
+  if (!box || !GM) return;
+  var t = gmTally(), r = GM.cur;
+  var bar = '<div class="gmbar"><span>' + T('Round ', 'Round ') + '<b>' + Math.min(GROUNDS, GM.rounds.length + (GM.state === 'end' ? 0 : 1)) + '</b> ' + T('di ', 'of ') + GROUNDS + '</span>' +
+    '<span>' + T('Tu ', 'You ') + '<b class="' + (t.you >= 0 ? 'up' : 'dn') + '">' + pfPct(t.you) + '</b></span>' +
+    '<span>' + T('Gli insider ', 'The insiders ') + '<b>' + pfPct(t.ins) + '</b></span>' +
+    '<span>' + T('Indovinati ', 'Right ') + '<b>' + t.ok + '/' + t.n + '</b></span></div>';
+  if (GM.state === 'load') { box.innerHTML = bar + '<div class="gmload">' + T('Cerco un acquisto…', 'Finding a purchase…') + '</div>'; return; }
+  if (GM.state === 'none') { box.innerHTML = '<div class="gmload">' + T('Non trovo acquisti adatti: riprova più tardi.', 'No suitable purchases found: try again later.') + '</div>'; return; }
+  if (GM.state === 'end') return gmEnd(box, t);
+  var rev = GM.state === 'reveal', last = rev ? GM.rounds[GM.rounds.length - 1] : null;
+  var clue = function(a, b){ return '<div><em>' + a + '</em><b>' + b + '</b></div>'; };
+  box.innerHTML = bar +
+    '<div class="gmclues">' +
+      clue(T('Settore', 'Sector'), esc(r.group || '—')) +
+      clue(T('Chi compra', 'Who buys'), esc(r.role || T('un insider', 'an insider')) + (r.senior ? ' <span class="pnew">' + T('apicale', 'top executive') + '</span>' : '')) +
+      clue(T('Quanto', 'How much'), r.v ? money(r.v) : '—') +
+      clue(T('Quando', 'When'), esc(tmMonth(r.d.slice(0, 7)))) +
+      clue(T('Altri compratori nei 30 giorni prima', 'Other buyers in the 30 days before'), r.others ? String(r.others) : T('nessuno', 'none')) +
+    '</div>' +
+    '<div class="gmchart">' + gmChart(r, rev) + '</div>' +
+    (rev ? '<div class="gmres ' + ((last.buy && r.car > 0) || (!last.buy && r.car <= 0) ? 'good' : 'bad') + '">' +
+      '<div class="gmwho"><span>' + T('Era', 'It was') + '</span><a href="#' + esc(r.t) + '"><b>' + esc(r.co.name || r.t) + '</b> ' + esc(r.t) + '</a>' +
+        '<span>' + T('comprato da ', 'bought by ') + '<a href="#chi-' + esc(r.k) + '">' + esc(r.name) + '</a></span></div>' +
+      '<div class="gmnums"><div><b class="' + (r.ret >= 0 ? 'up' : 'dn') + '">' + pfPct(r.ret) + '</b><span>' + T('il titolo in 60 sedute', 'the stock in 60 sessions') + '</span></div>' +
+        '<div><b class="' + (r.car >= 0 ? 'up' : 'dn') + '">' + pfPct(r.car) + '</b><span>' + T('contro il settore', 'against the sector') + '</span></div>' +
+        '<div><b>' + (last.buy ? pfPct(r.car) : '0') + '</b><span>' + T(last.buy ? 'a te: hai comprato' : 'a te: hai passato', last.buy ? 'to you: you bought' : 'to you: you passed') + '</span></div></div>' +
+      '<p>' + ((last.buy && r.car > 0) || (!last.buy && r.car <= 0) ? T('Giusto.', 'Right.') : T('Sbagliato.', 'Wrong.')) + ' ' +
+        (r.car > 0 ? T('L’insider ci aveva visto bene.', 'The insider read it right.') : T('Questa volta l’insider si è sbagliato.', 'This time the insider was wrong.')) + '</p>' +
+      '<button type="button" class="gmgo" id="gmnext">' + (GM.rounds.length >= GROUNDS ? T('Vedi com’è andata', 'See how it went') : T('Prossimo acquisto →', 'Next purchase →')) + '</button></div>'
+     : '<div class="gmask"><button type="button" class="gmbuyb" id="gmbuy">' + T('Compro', 'Buy') + ' <kbd>C</kbd></button>' +
+        '<button type="button" class="gmpass" id="gmpass">' + T('Passo', 'Pass') + ' <kbd>P</kbd></button>' +
+        '<span>' + T('Compri se pensi che nei prossimi tre mesi il titolo farà meglio del suo settore.', 'Buy if you think the stock will beat its sector over the next three months.') + '</span></div>');
+  var b = document.getElementById('gmbuy'), p = document.getElementById('gmpass'), nx = document.getElementById('gmnext');
+  if (b) b.addEventListener('click', function(){ gmAnswer(true); });
+  if (p) p.addEventListener('click', function(){ gmAnswer(false); });
+  if (nx) { nx.addEventListener('click', function(){ gmNext(); }); nx.focus({ preventScroll: true }); }
+}
+
+function gmAnswer(buy){
+  if (!GM || GM.state !== 'ask') return;
+  GM.rounds.push({ r: GM.cur, buy: buy });
+  GM.state = 'reveal';
+  gmPaint();
+}
+
+function gmEnd(box, t){
+  var p = binomAtLeast(t.ok, t.n), beat = t.you > t.ins;
+  box.innerHTML = '<div class="gmend2"><h2>' + (beat ? T('Hai battuto gli insider.', 'You beat the insiders.') : T('Gli insider hanno vinto.', 'The insiders won.')) + '</h2>' +
+    '<div class="gmnums gmbig"><div><b class="' + (t.you >= 0 ? 'up' : 'dn') + '">' + pfPct(t.you) + '</b><span>' + T('tu, contro il settore', 'you, against the sector') + '</span></div>' +
+      '<div><b>' + pfPct(t.ins) + '</b><span>' + T('gli insider, che comprano sempre', 'the insiders, who always buy') + '</span></div>' +
+      '<div><b>' + pfPct(t.coin) + '</b><span>' + T('una moneta, in media', 'a coin, on average') + '</span></div>' +
+      '<div><b>' + t.ok + '/' + t.n + '</b><span>' + T('scelte giuste', 'right calls') + '</span></div></div>' +
+    '<p>' + T('Indovinarne almeno ' + t.ok + ' su ' + t.n + ' tirando una moneta succede ' + Math.round(p * 100) + ' volte su 100. ' +
+      (p > 0.2 ? 'Con dieci acquisti il caso conta quasi tutto: per questo il sito misura migliaia di acquisti, non dieci.' : 'Non è poco: ma con dieci acquisti anche un risultato così capita, e il sito per decidere ne misura migliaia.'),
+      'Getting at least ' + t.ok + ' of ' + t.n + ' right by tossing a coin happens ' + Math.round(p * 100) + ' times in 100. ' +
+      (p > 0.2 ? 'With ten purchases chance is almost everything: that is why the site measures thousands of purchases, not ten.' : 'Not bad: but with ten purchases even this happens, and to decide the site measures thousands.')) + '</p>' +
+    '<ol class="gmlist">' + GM.rounds.map(function(x){
+      var good = (x.buy && x.r.car > 0) || (!x.buy && x.r.car <= 0);
+      return '<li class="' + (good ? 'good' : 'bad') + '"><a href="#' + esc(x.r.t) + '">' + esc(x.r.t) + '</a> <span>' + esc(tmMonth(x.r.d.slice(0, 7))) + '</span> ' +
+        '<em>' + T(x.buy ? 'comprato' : 'passato', x.buy ? 'bought' : 'passed') + '</em> <b class="' + (x.r.car >= 0 ? 'up' : 'dn') + '">' + pfPct(x.r.car) + '</b></li>';
+    }).join('') + '</ol>' +
+    '<div class="gmask"><button type="button" class="gmbuyb" id="gmagain">' + T('Gioca ancora', 'Play again') + '</button>' +
+      '<a class="gf" href="#portafoglio">' + T('E con migliaia di acquisti? Il portafoglio', 'And with thousands of purchases? The portfolio') + '</a></div></div>';
+  document.getElementById('gmagain').addEventListener('click', gmNew);
+}
+
+function renderGame(){
+  app.innerHTML = navBar('gioco') +
+    '<section class="swh gmh" aria-labelledby="gmt"><div class="tmhd"><h1 id="gmt">' + T('Batti gli insider', 'Beat the insiders') + hq('gioco') + '</h1>' +
+    '<p>' + T('Dieci acquisti veri degli ultimi due anni, senza il nome dell’azienda. Vedi chi ha comprato, quanto, e il prezzo fino a quel giorno. ' +
+      'Compri o passi? Poi scopri le 60 sedute dopo. Comprare vale quanto il titolo ha fatto contro il suo settore; passare vale zero.',
+      'Ten real purchases from the last two years, without the company name. You see who bought, how much, and the price up to that day. Buy or ' +
+      'pass? Then you see the next 60 sessions. Buying earns what the stock did against its sector; passing earns zero.') + '</p></div>' +
+    '<div id="gm" class="gm"><div class="gmload">' + T('Carico gli acquisti…', 'Loading the purchases…') + '</div></div></section>';
+  withPeopleQuiet(function(){ if (!GM || GM.state === 'end' || GM.state === 'none') gmNew(); else gmPaint(); });
+}
+
+function withPeopleQuiet(fn){
+  if (PPL) return fn();
+  fetch('insiders.json?' + Date.now()).then(function(r){ return r.json(); }).then(function(j){
+    PPL = j; PPL.by = {}; j.people.forEach(function(p){ PPL.by[p.k] = p; });
+    var all = []; j.people.forEach(function(p){ pCamps(p).forEach(function(c){ all.push(c); }); });
+    var m = all.reduce(function(x, y){ return x + y; }, 0) / (all.length || 1);
+    PPL.mean = m; PPL.sd = Math.sqrt(all.reduce(function(x, y){ return x + (y - m) * (y - m); }, 0) / Math.max(1, all.length - 1));
+    fn();
+  }).catch(function(){ var b = document.getElementById('gm'); if (b) b.innerHTML = '<div class="gmload">' + T('Gli acquisti non si caricano: riprova.', 'The purchases did not load: try again.') + '</div>'; });
+}
+
+document.addEventListener('keydown', function(e){
+  if (!document.getElementById('gm') || !GM || FIND.open) return;
+  var tag = (e.target.tagName || '').toLowerCase();
+  if (tag === 'input' || tag === 'textarea') return;
+  if (GM.state === 'ask' && (e.key === 'c' || e.key === 'C')) gmAnswer(true);
+  else if (GM.state === 'ask' && (e.key === 'p' || e.key === 'P')) gmAnswer(false);
+});
+
+/* ------------------------------------------------------------ chi siede dove */
+// La rete: le aziende e le persone che siedono in più di una. Una persona è un punto
+// dorato con un filo verso ognuna delle sue aziende. Disposizione con una piccola
+// simulazione di forze, calcolata una volta sola, poi ferma.
+function netData(){
+  var ppl = PPL.people.filter(function(p){ return p.co.length > 1; }), cos = {}, nodes = [], links = [];
+  var cmap = {}; (IDX.companies || []).forEach(function(c){ cmap[c.ticker] = c; });
+  ppl.forEach(function(p){
+    var pn = { id: 'p:' + p.k, kind: 'p', p: p, r: 4 };
+    nodes.push(pn);
+    p.co.forEach(function(c){
+      if (!cos[c[0]]) { cos[c[0]] = { id: 'c:' + c[0], kind: 'c', t: c[0], c: cmap[c[0]] || null, deg: 0 }; nodes.push(cos[c[0]]); }
+      cos[c[0]].deg++;
+      links.push({ s: pn, t: cos[c[0]], role: c[1] });
+    });
+  });
+  nodes.forEach(function(n){ if (n.kind === 'c') n.r = 6 + Math.sqrt(n.deg) * 2.4; });
+  return { nodes: nodes, links: links, people: ppl.length, cos: Object.keys(cos).length };
+}
+
+function netLayout(N, W, H){
+  var ns = N.nodes, ls = N.links, seed = 7;
+  var rnd = function(){ seed = (seed * 16807) % 2147483647; return seed / 2147483647; };
+  ns.forEach(function(n){ n.x = W / 2 + (rnd() - 0.5) * W * 0.8; n.y = H / 2 + (rnd() - 0.5) * H * 0.8; n.vx = 0; n.vy = 0; });
+  var adj = {}; ls.forEach(function(l){ (adj[l.s.id] = adj[l.s.id] || []).push(l.t); (adj[l.t.id] = adj[l.t.id] || []).push(l.s); });
+  for (var it = 0; it < 320; it++) {
+    var a = 1 - it / 320;
+    for (var i = 0; i < ns.length; i++) for (var j = i + 1; j < ns.length; j++) {
+      var p = ns[i], q = ns[j], dx = q.x - p.x, dy = q.y - p.y, d2 = dx * dx + dy * dy + 0.01, d = Math.sqrt(d2);
+      var min = p.r + q.r + 5, f = 420 / d2;
+      if (d < min) f += (min - d) * 0.5;
+      var fx = dx / d * f, fy = dy / d * f;
+      p.vx -= fx; p.vy -= fy; q.vx += fx; q.vy += fy;
+    }
+    ls.forEach(function(l){
+      var dx = l.t.x - l.s.x, dy = l.t.y - l.s.y, d = Math.sqrt(dx * dx + dy * dy) + 0.01, f = (d - 24) * 0.16;
+      l.s.vx += dx / d * f; l.s.vy += dy / d * f; l.t.vx -= dx / d * f; l.t.vy -= dy / d * f;
+    });
+    ns.forEach(function(n){
+      n.vx += (W / 2 - n.x) * 0.008 * (H / W < 1 ? 0.55 : 1); n.vy += (H / 2 - n.y) * 0.008 * (W / H < 1 ? 0.55 : 1);
+      n.x += n.vx * 0.5 * a; n.y += n.vy * 0.5 * a; n.vx *= 0.6; n.vy *= 0.6;
+      n.x = Math.max(n.r + 4, Math.min(W - n.r - 4, n.x)); n.y = Math.max(n.r + 14, Math.min(H - n.r - 4, n.y));
+    });
+  }
+  return adj;
+}
+
+function netCard(){
+  var N = netData();
+  if (!N.people) return '';
+  return '<div class="card"><h2>' + T('Chi siede dove', 'Who sits where') + hq('rete') + '</h2><p class="pfsay">' + T(
+    N.people + ' persone hanno comprato azioni di più di una delle aziende seguite: siedono in più consigli d’amministrazione, o li hanno cambiati. ' +
+    'Ogni punto dorato è una persona, ogni cerchio un’azienda, colorata come il suo verdetto. Passa sopra per vedere i legami, tocca per aprire.',
+    N.people + ' people bought shares of more than one of the companies followed: they sit on several boards, or moved between them. Each gold ' +
+    'dot is a person, each circle a company, coloured by its verdict. Hover to see the links, tap to open.') + '</p>' +
+    '<div class="netw" id="netw"><svg id="netsvg" role="img" aria-label="' + esc(T('Rete di ' + N.people + ' persone e ' + N.cos + ' aziende',
+      'Network of ' + N.people + ' people and ' + N.cos + ' companies')) + '"></svg><div class="pxtip" id="nettip" hidden></div></div></div>';
+}
+
+function netMount(){
+  var w = document.getElementById('netw'), svg = document.getElementById('netsvg'), tip = document.getElementById('nettip');
+  if (!w || !svg) return;
+  var N = netData(), W = Math.max(320, w.clientWidth), nar = W < 560, H = nar ? 560 : 560;
+  var adj = netLayout(N, W, H);
+  var g = '<g class="netl">' + N.links.map(function(l, i){
+    return '<line data-a="' + esc(l.s.id) + '" data-b="' + esc(l.t.id) + '" x1="' + l.s.x.toFixed(1) + '" y1="' + l.s.y.toFixed(1) + '" x2="' + l.t.x.toFixed(1) + '" y2="' + l.t.y.toFixed(1) + '"/>';
+  }).join('') + '</g><g class="netn">' + N.nodes.map(function(n, i){
+    var cls = n.kind === 'p' ? 'np' : 'nc b-' + (n.c ? swBand(n.c.score) : 'n');
+    return '<g class="' + cls + '" data-id="' + esc(n.id) + '" data-i="' + i + '" style="transform:translate(' + n.x.toFixed(1) + 'px,' + n.y.toFixed(1) + 'px);animation-delay:' +
+      Math.round(i * 4) + 'ms"><circle r="' + n.r.toFixed(1) + '"/>' + (n.kind === 'c' && (n.deg > 1 || !nar) ? '<text y="' + (-n.r - 4).toFixed(1) + '" text-anchor="middle">' + esc(n.t) + '</text>' : '') + '</g>';
+  }).join('') + '</g>';
+  svg.setAttribute('viewBox', '0 0 ' + W + ' ' + H); svg.setAttribute('width', W); svg.setAttribute('height', H);
+  svg.innerHTML = g;
+  var byId = {}; N.nodes.forEach(function(n){ byId[n.id] = n; });
+  function hl(id){
+    if (!id) { svg.classList.remove('hl'); [].forEach.call(svg.querySelectorAll('.on'), function(e){ e.classList.remove('on'); }); tip.hidden = true; return; }
+    svg.classList.add('hl');
+    var keep = {}; keep[id] = 1;
+    (adj[id] || []).forEach(function(n){ keep[n.id] = 1; if (byId[id].kind === 'c') (adj[n.id] || []).forEach(function(m){ keep[m.id] = 1; }); });
+    [].forEach.call(svg.querySelectorAll('.netn > g'), function(e){ e.classList.toggle('on', !!keep[e.getAttribute('data-id')]); });
+    [].forEach.call(svg.querySelectorAll('.netl line'), function(e){ e.classList.toggle('on', !!(keep[e.getAttribute('data-a')] && keep[e.getAttribute('data-b')])); });
+    var n = byId[id];
+    if (n.kind === 'p') {
+      tip.innerHTML = '<div class="h">' + esc(n.p.name) + '</div>' + n.p.co.map(function(c){ return '<div><b>' + esc(c[0]) + '</b> ' + esc(c[1] || '') + '</div>'; }).join('') +
+        (n.p.nc ? '<div>' + T('passato: ', 'record: ') + '<b>' + pfPct(n.p.avg) + '</b> ' + T('su ' + n.p.nc + ' campagne', 'over ' + n.p.nc + ' campaigns') + '</div>' : '');
+    } else {
+      var who = (adj[id] || []).map(function(m){ return m.p.name; });
+      tip.innerHTML = '<div class="h">' + esc(n.t) + (n.c ? ' ' + esc(n.c.name) : '') + '</div>' + (n.c ? '<div>' + T('Punteggio ', 'Score ') + '<b>' + n.c.score + '</b>, ' + esc(txt(n.c.group)) + '</div>' : '') +
+        '<div>' + T('Persone in comune: ', 'Shared people: ') + esc(who.join(', ')) + '</div>';
+    }
+    tip.hidden = false;
+    var tw = tip.offsetWidth, sc = svg.getBoundingClientRect().width / W, x = n.x * sc;
+    tip.style.left = Math.max(0, Math.min(w.clientWidth - tw, x + 16 > w.clientWidth - tw ? x - tw - 16 : x + 16)) + 'px';
+    tip.style.top = Math.max(0, n.y * sc - 30) + 'px';
+  }
+  var pinned = null;
+  svg.addEventListener('pointerover', function(ev){
+    var e = ev.target.closest && ev.target.closest('.netn > g');
+    if (ev.pointerType === 'mouse') hl(e ? e.getAttribute('data-id') : null);
+  });
+  svg.addEventListener('pointerleave', function(ev){ if (ev.pointerType === 'mouse') hl(null); });
+  svg.addEventListener('click', function(ev){
+    var e = ev.target.closest && ev.target.closest('.netn > g');
+    if (!e) { pinned = null; return hl(null); }
+    var id = e.getAttribute('data-id');
+    if (ev.pointerType === 'mouse' || pinned === id) { location.hash = id.charAt(0) === 'p' ? 'chi-' + id.slice(2) : id.slice(2); return; }
+    pinned = id; hl(id);
+  });
+}
+
 /* ------------------------------------------------------------------ rotta */
 function show(){
   var raw = (location.hash || '').replace('#', '');
@@ -5916,6 +6264,7 @@ function show(){
   if (p === 'portafoglio') return renderPortfolio();
   if (p === 'insider') return renderInsiders();
   if (p === 'storia') return renderStory();
+  if (p === 'gioco') return renderGame();
   if (p.indexOf('chi-') === 0) return renderPerson(p.slice(4));
   if (p === 'radar') return renderRadar();
   if (p === 'termometro') {                  // il termometro sta nella pagina Backtest
@@ -5932,7 +6281,6 @@ function show(){
   if (p === 'guida') return renderGuide();
   if (p.indexOf('guida-') === 0) { renderGuide(); return helpJump(p.slice(6)); }
   if (p === 'stato') return renderStatus();
-  if (p === 'richieste') return renderRequests();
   var t = raw.toUpperCase();
   if (t !== CUR) { CUR = t; TAB = 'panoramica'; }
   if (CACHE[t]) return renderDetail(CACHE[t]);

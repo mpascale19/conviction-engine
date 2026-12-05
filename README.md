@@ -981,6 +981,21 @@ cresceranno da soli. La penalità per la vendita di un dirigente apicale (−10)
 era scritta a mano; dal 1° dicembre 2026 la decidono i dati (vedi sotto, «Vendere
 dopo aver parlato bene»).
 
+**Batti gli insider, chi siede dove, niente più richieste (5 dicembre
+2026).** Una pagina nuova, `#gioco`: dieci acquisti veri degli ultimi due anni,
+già misurati, presi a caso (uno per azienda) e mostrati senza il nome
+dell'azienda: settore, ruolo di chi compra, importo, mese, quante altre persone
+avevano comprato nei 30 giorni prima e i sei mesi di prezzo prima (100 il
+giorno dell'acquisto). Si compra o si passa; poi la linea delle 60 sedute dopo
+si disegna e si scopre l'azienda. Comprare vale il rendimento contro il
+settore (lo stesso di `persone.py`), passare zero; gli insider comprano sempre,
+una moneta metà delle volte. Alla fine, la probabilità di fare almeno
+altrettanto bene a caso (binomiale). Nella pagina Insider c'è la rete "Chi
+siede dove": le persone che compaiono nei Form 4 di più aziende, collegate alle
+loro aziende, con una disposizione a forze calcolata una volta. La pagina
+Richieste è stata tolta: apriva una issue su GitHub, ma nessun passaggio del
+progetto la leggeva.
+
 **La scheda che si spiega (5 dicembre 2026).** Aprendo un'azienda
 l'indicatore parte da 50 e si muove fino al punteggio, e il numero conta con
 lui. Sotto c'è una cascata nuova, "Da 50 a X: che cosa sposta il punteggio":

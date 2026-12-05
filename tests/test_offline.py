@@ -2656,7 +2656,7 @@ check("l'indice porta lo stato delle trascrizioni", "calls" in _ixp and _ixp["ca
 _html = open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "site", "index.html"), encoding="utf-8").read()
 import re as _re
 _ids = set(_re.findall(r"hq\('([a-z0-9-]+)'\)", _html))
-_have = set(_re.findall(r"\n  \['([a-z0-9-]+)', '(?:home|scheda|backtest|pf|ins|storia|stato)'", _html))
+_have = set(_re.findall(r"\n  \['([a-z0-9-]+)', '(?:home|scheda|backtest|pf|ins|storia|gioco|stato)'", _html))
 check("ogni punto interrogativo del sito ha la sua spiegazione nella guida", _ids and _ids <= _have, sorted(_ids - _have))
 check("e ogni spiegazione ha almeno un punto interrogativo che ci porta", _have - _ids <= {"bt-curva"} or not (_have - _ids),
       sorted(_have - _ids))
