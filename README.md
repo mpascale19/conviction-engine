@@ -981,6 +981,19 @@ cresceranno da soli. La penalità per la vendita di un dirigente apicale (−10)
 era scritta a mano; dal 1° dicembre 2026 la decidono i dati (vedi sotto, «Vendere
 dopo aver parlato bene»).
 
+**Il simulatore, il calendario e le pagine che si aprono dall'alto (5
+dicembre 2026).** Nella pagina Portafoglio, "E se avessi investito tu?": una
+cifra una volta sola da un anno a scelta, o un versamento ogni mese come un
+PAC, nella regola scelta e nell'S&P 500, con il valore finale, i soldi versati,
+il momento peggiore (il calo più grande del guadagno dal suo massimo) e la
+curva che si disegna; le curve sono quelle settimanali di `strategia.py`. Poi
+il calendario delle trimestrali (`#calendario`, e in home le prossime due
+settimane): le date di Alpha Vantage con il punteggio di oggi e un punto dorato
+dove gli insider hanno comprato negli ultimi 90 giorni. Infine un difetto
+vecchio: cambiando pagina restava la posizione di scorrimento della pagina
+prima; ora ogni pagina si apre dall'alto (le spiegazioni della guida scorrono
+al loro punto).
+
 **Batti gli insider, chi siede dove, niente più richieste (5 dicembre
 2026).** Una pagina nuova, `#gioco`: dieci acquisti veri degli ultimi due anni,
 già misurati, presi a caso (uno per azienda) e mostrati senza il nome

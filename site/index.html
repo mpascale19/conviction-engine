@@ -619,6 +619,47 @@ try { var ceT = localStorage.getItem('ce-theme'); if (ceT === 'dark' || ceT === 
   #netsvg.hl .netl line:not(.on){opacity:.08}
   #netsvg.hl .netl line.on{stroke:var(--gold);stroke-width:2;opacity:1}
   #netsvg.hl .netn > g.on text{fill:var(--ink)}
+  /* il simulatore */
+  .simctl{display:flex;flex-wrap:wrap;align-items:flex-end;gap:12px 18px;margin:10px 0 14px}
+  .simctl .evp{margin:0}
+  .simf{display:flex;flex-direction:column;gap:4px;font-size:12px;color:var(--ink2);position:relative}
+  .simf input,.simf select{font:600 16px "Public Sans",system-ui,sans-serif;padding:8px 30px 8px 10px;border:1px solid var(--axis);border-radius:8px;
+    background:var(--card);color:var(--ink);width:150px}
+  .simf select{padding-right:10px;width:110px}
+  .simf em{position:absolute;right:10px;bottom:9px;font-style:normal;font-weight:600;color:var(--ink3)}
+  .simnums{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:14px 22px;margin:6px 0 10px}
+  .simnums b{display:block;font-size:22px;font-weight:650;line-height:1.1;font-variant-numeric:tabular-nums}
+  .simnums b.big1{font-size:28px;color:var(--c1)}
+  .simnums b.dn{color:var(--bear)}
+  .simnums span{display:block;font-size:12.5px;color:var(--ink2);margin-top:3px}
+  .simnums em{display:block;font-style:normal;font-size:12px;color:var(--ink3);font-weight:600}
+  .simnums em.up{color:var(--bull)}.simnums em.dn{color:var(--bear)}
+  .simsvg{display:block;width:100%;height:auto;margin-top:6px}
+  .simpaid{fill:var(--sunken);opacity:.9}
+  .sims{fill:none;stroke:var(--c1);stroke-width:2.4;stroke-linejoin:round;stroke-dasharray:1 1;animation:gdraw 1.2s cubic-bezier(.3,.6,.2,1) both}
+  .simm{fill:none;stroke:var(--ink3);stroke-width:2;stroke-dasharray:4 3}
+  /* il calendario */
+  .calc{display:inline-flex;align-items:center;gap:5px;margin:2px 4px 2px 0;padding:3px 7px;border-radius:6px;text-decoration:none;font-size:12px;
+        background:var(--vmbg);color:var(--vm);position:relative;white-space:nowrap}
+  .calc b{font-weight:700}
+  .calc span{opacity:.8;font-variant-numeric:tabular-nums}
+  .calc i{width:7px;height:7px;border-radius:50%;background:var(--gold);box-shadow:0 0 0 1.5px var(--card)}
+  .calc.b-b1{background:var(--vb1bg);color:var(--vb1)}.calc.b-b2{background:var(--vb2bg);color:var(--vb2)}.calc.b-b3{background:var(--vb3bg);color:var(--vb3)}
+  .calc.b-r1{background:var(--vr1bg);color:var(--vr1)}.calc.b-r2{background:var(--vr2bg);color:var(--vr2)}.calc.b-r3{background:var(--vr3bg);color:var(--vr3)}
+  .calc:hover{outline:1.5px solid currentColor}
+  .calh{display:grid;gap:8px;margin-top:10px}
+  .cald{display:grid;grid-template-columns:110px minmax(0,1fr);gap:10px;align-items:baseline}
+  .cald em{font-style:normal;font-size:12.5px;color:var(--ink2);font-weight:600}
+  .calg{display:grid;gap:6px}
+  .calw{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:6px}
+  .calw.head div{font-size:12px;font-weight:700;color:var(--ink3);padding:0 6px}
+  .calcell{border:1px solid var(--line);border-radius:8px;padding:6px;min-height:58px;min-width:0}
+  .calcell em{display:block;font-style:normal;font-size:11px;color:var(--ink3);margin-bottom:3px}
+  .calcell.today{border-color:var(--primary);box-shadow:inset 0 0 0 1px var(--primary)}
+  .calcell.past{opacity:.45}
+  .calcell .calc{font-size:11.5px;padding:2px 6px}
+  @media (max-width:700px){.calw.head{display:none}.calw{grid-template-columns:1fr}.calcell.empty{display:none}.calcell{min-height:0}
+    .cald{grid-template-columns:1fr;gap:2px}}
   /* la finestra di ricerca */
   .findbtn{padding:7px 10px}
   .fdlock{overflow:hidden}
@@ -1176,7 +1217,7 @@ function gauge(v, band, anim){
 
 /* ------------------------------------------------------------------ pagine */
 var REPO = 'https://github.com/mpascale19/conviction-engine';
-var PAGES = ['home', 'aziende', 'radar', 'confronto', 'backtest', 'portafoglio', 'insider', 'guida', 'stato', 'storia', 'gioco'];
+var PAGES = ['home', 'aziende', 'radar', 'confronto', 'backtest', 'portafoglio', 'insider', 'guida', 'stato', 'storia', 'gioco', 'calendario'];
 
 function navBar(cur){
   var items = [['home', T('Home', 'Home')], ['aziende', T('Aziende', 'Companies')], ['radar', T('Radar', 'Radar')],
@@ -1260,7 +1301,7 @@ function renderHome(){
         '<td class="num">' + scoreCell(c.score) + '</td>' +
         '<td class="hide-s">' + verdictPill(c.score, txt(c.verdict)) + '</td>' +
         '<td class="num">' + (c.covered_pct || 0) + '%</td></tr>';
-    }).join('') + '</tbody></table></div></div>' + thHome() + radarHome() + alertsCard();
+    }).join('') + '</tbody></table></div></div>' + calHome() + thHome() + radarHome() + alertsCard();
   [].forEach.call(app.querySelectorAll('tbody tr'), function(tr){
     tr.addEventListener('click', function(){ location.hash = tr.dataset.t; });
   });
@@ -4381,7 +4422,7 @@ function renderPortfolio(){
       'The ' + R.companies + ' companies are today’s. Those that went bankrupt or were bought out over these years are missing, ' +
       'which makes the past look better than it was (survivorship bias). The fair comparison is the hedged version and the ' +
       'gap against the S&amp;P 500, not the total return.') + '</div>' +
-    '<div class="evp" role="group" aria-label="' + esc(T('Quale regola', 'Which rule')) + '">' +
+    '<div class="evp" id="pfv" role="group" aria-label="' + esc(T('Quale regola', 'Which rule')) + '">' +
       ['all', 'cluster', 'senior'].filter(function(k){ return vs[k]; }).map(function(k){
         return '<button class="gf" data-v="' + k + '" aria-pressed="' + (k === PFV) + '">' + esc(T(PFN[k][0], PFN[k][1])) + '</button>';
       }).join('') + '</div>' +
@@ -4415,6 +4456,7 @@ function renderPortfolio(){
       (hsig ? ' The hedged version, which strips out market and sector, also ' + (h.alpha > 0 ? 'earns' : 'loses') + ' more than chance.'
             : ' The hedged version, which strips out market and sector, cannot be told apart from chance.')) + '</p>' +
     pfChart(v) + '</div>' +
+    simCard() +
     '<div class="card"><h2>' + T('Anno per anno', 'Year by year') + '' + hq('pf-anni') + '</h2>' + pfYears(v) +
       '<p class="sub" style="margin-top:10px">' + T('La differenza è il portafoglio meno lo S&amp;P 500, in punti percentuali. ' +
       'Il primo e l’ultimo anno sono parziali.', 'The difference is the portfolio minus the S&amp;P 500, in percentage points. ' +
@@ -4461,12 +4503,13 @@ function renderPortfolio(){
       'investimento: è la prova di una regola sul passato, con i limiti scritti qui sopra.', 'From ' + day(v.from) + ' to ' + day(v.to) +
       '. Not investment advice: it tests a rule on the past, with the limits written above.') + '</p></div>';
   pfBind();
+  simBind();
   var more = document.getElementById('pfall');
   if (more) more.addEventListener('click', function(){
     [].forEach.call(app.querySelectorAll('tr.pfmore'), function(r){ r.hidden = false; });
     more.hidden = true;
   });
-  [].forEach.call(app.querySelectorAll('.evp .gf'), function(b){
+  [].forEach.call(app.querySelectorAll('#pfv .gf'), function(b){
     b.addEventListener('click', function(){ PFV = b.dataset.v; renderPortfolio(); });
   });
   [].forEach.call(app.querySelectorAll('tr[data-t]'), function(r){
@@ -4913,6 +4956,13 @@ var HELP = [
     ['The companies', 'The 400 companies followed, split into universes, each with a sector ETF as benchmark. Search by name or ticker and ' +
      'sort by column. The sector matters: every return on the site is measured against its universe’s ETF, not the whole market, to strip ' +
      'out what the whole sector does.']],
+  ['calendario', 'home', ['Le prossime trimestrali', 'Le date in cui le aziende presenteranno i conti, da Alpha Vantage, con il punteggio di ' +
+     'oggi. Il punto dorato segna le aziende in cui gli insider hanno comprato negli ultimi 90 giorni. Di solito gli insider non possono comprare ' +
+     'nelle settimane appena prima dei conti (finestre di blocco), quindi un acquisto qualche settimana prima di una trimestrale è da guardare con ' +
+     'attenzione. Le date le decidono le aziende e possono cambiare.'],
+    ['Upcoming earnings', 'The dates when companies will report, from Alpha Vantage, with today’s score. The gold dot marks companies where ' +
+     'insiders bought in the last 90 days. Insiders usually cannot buy in the weeks just before results (blackout windows), so a purchase a few ' +
+     'weeks before a report deserves a careful look. Companies set the dates and can change them.']],
   ['confronto', 'home', ['Confronta due aziende', 'Gli stessi sei sotto-punteggi di due aziende, uno accanto all’altro. Il totale si somiglia quasi ' +
      'sempre, perché quasi tutte stanno fra 45 e 60: conta la riga in cui differiscono di più, che dice perché una è più convincente ' +
      'dell’altra. L’indirizzo della pagina si può condividere.'],
@@ -5073,6 +5123,14 @@ var HELP = [
     ['The insider portfolio', 'If you had bought every time an insider buys, held 60 sessions and sold, with costs, against the S&P 500. Alpha ' +
      'and beta come from regressing daily returns on the SPY’s, and the t uses a Newey-West standard error. The hedged version shorts the ' +
      'sector ETF and leaves only the stock picking. The companies are today’s: the total is inflated, the gap is what counts.']],
+  ['simula', 'pf', ['E se avessi investito tu?', 'Una cifra investita una volta sola in un anno a scelta, oppure la stessa cifra ogni mese (come un ' +
+     'PAC), nella regola degli insider scelta sopra e nell’S&P 500. Il valore viene dalle curve settimanali del portafoglio: si compra alla prima ' +
+     'settimana di ogni mese. «Il momento peggiore» è il calo più grande del guadagno rispetto al suo massimo, in euro. Rendimenti in dollari, senza ' +
+     'cambio né tasse; le aziende di oggi rendono il passato migliore di com’era.'],
+    ['What if you had invested?', 'An amount invested once in a year of your choice, or the same amount every month (like a savings plan), in the ' +
+     'insider rule chosen above and in the S&P 500. Values come from the portfolio’s weekly curves: money goes in on the first week of each month. ' +
+     '“The worst moment” is the largest fall of the gain from its peak, in euros. Returns in dollars, without exchange rate or taxes; today’s ' +
+     'companies make the past look better than it was.']],
   ['pf-anni', 'pf', ['Anno per anno', 'Il rendimento di ogni anno solare per il portafoglio, la versione coperta e l’S&P 500, con la differenza. ' +
      'Il primo e l’ultimo anno sono parziali. Una strategia che funziona batte il mercato spesso, non sempre.'],
     ['Year by year', 'Each calendar year’s return for the portfolio, the hedged version and the S&P 500, with the difference. The first and ' +
@@ -5484,7 +5542,7 @@ function findPages(){
   return [['home', T('Home', 'Home')], ['aziende', T('Le aziende', 'Companies')], ['radar', 'Radar'], ['confronto', T('Confronta', 'Compare')],
           ['backtest', 'Backtest'], ['portafoglio', T('Portafoglio', 'Portfolio')], ['insider', T('Gli insider', 'Insiders')],
           ['storia', T('Vent’anni di insider', 'Twenty years of insiders')], ['gioco', T('Batti gli insider', 'Beat the insiders')],
-          ['guida', T('Come funziona', 'How it works')], ['stato', T('Stato dei dati', 'Data status')]];
+          ['calendario', T('Calendario delle trimestrali', 'Earnings calendar')], ['guida', T('Come funziona', 'How it works')], ['stato', T('Stato dei dati', 'Data status')]];
 }
 
 function findNorm(s){ return String(s || '').normalize('NFKD').replace(/[̀-ͯ]/g, '').toLowerCase(); }
@@ -6253,6 +6311,173 @@ function netMount(){
   });
 }
 
+/* ------------------------------------------------------------ e se avessi investito */
+// Il simulatore sul portafoglio: una cifra una volta sola, o un versamento ogni mese,
+// nella regola degli insider e nell'S&P 500, dalle curve settimanali di strategia.py.
+var SIM = { mode: 'once', amt: 10000, mon: 200, from: null };
+
+function simRun(c, mode, amt, i0){
+  var n = c.d.length, out = { d: [], s: [], m: [], paid: [] }, us = 0, um = 0, paid = 0;
+  for (var i = i0; i < n; i++) {
+    var newMonth = i === i0 || c.d[i].slice(0, 7) !== c.d[i - 1].slice(0, 7);
+    if ((mode === 'once' && i === i0) || (mode === 'pac' && newMonth)) { us += amt / c.s[i]; um += amt / c.m[i]; paid += amt; }
+    out.d.push(c.d[i]); out.s.push(us * c.s[i]); out.m.push(um * c.m[i]); out.paid.push(paid);
+  }
+  var dd = function(v, p){ var w = 0, at = 0; for (var k = 0, pk = 0; k < v.length; k++) { var gain = v[k] - p[k]; pk = Math.max(pk, gain); if (gain - pk < w) { w = gain - pk; at = k; } } return [w, at]; };
+  out.dds = dd(out.s, out.paid); out.ddm = dd(out.m, out.paid);
+  return out;
+}
+
+function eur(v){ return Math.round(v).toLocaleString(LANG === 'it' ? 'it-IT' : 'en-GB') + ' €'; }
+
+function simChart(r){
+  var nar = window.innerWidth < 560, W = nar ? 400 : 860, H = nar ? 250 : 270, L = nar ? 50 : 64, R = 12, TOP = 12, BOT = 24, n = r.d.length;
+  var hi = Math.max.apply(null, r.s.concat(r.m, r.paid)) * 1.06, lo = 0;
+  var X = function(i){ return L + i / Math.max(1, n - 1) * (W - L - R); }, Y = function(v){ return TOP + (hi - v) / (hi - lo) * (H - TOP - BOT); };
+  var step = [100, 250, 500, 1000, 2500, 5000, 10000, 25000, 50000, 100000, 250000, 500000, 1e6, 2.5e6, 5e6].filter(function(s){ return hi / s <= 5; })[0] || 1e7, g = '';
+  for (var v = 0; v <= hi; v += step) {
+    var y = Y(v).toFixed(1);
+    g += '<line class="pxgrid" x1="' + L + '" x2="' + (W - R) + '" y1="' + y + '" y2="' + y + '"' + (v === 0 ? ' style="stroke:var(--axis)"' : '') + '/>' +
+         '<text class="pxlab" x="' + (L - 6) + '" y="' + (+y + 3.5) + '" text-anchor="end">' + (v >= 1e6 ? (v / 1e6).toLocaleString(LOC) + ' Mln' : v >= 1000 ? (v / 1000).toLocaleString(LOC) + 'k' : v) + '</text>';
+  }
+  r.d.forEach(function(d, i){
+    if (i && d.slice(0, 4) !== r.d[i - 1].slice(0, 4) && (n < 150 || +d.slice(0, 4) % 2 === 0 || !nar))
+      g += '<text class="pxlab" x="' + X(i).toFixed(1) + '" y="' + (H - 7) + '" text-anchor="middle">' + d.slice(0, 4) + '</text>';
+  });
+  var line = function(a){ return a.map(function(v, i){ return (i ? 'L' : 'M') + X(i).toFixed(1) + ',' + Y(v).toFixed(1); }).join(''); };
+  var paid = r.paid.map(function(v, i){ return (i ? 'L' + X(i).toFixed(1) + ',' + Y(r.paid[i - 1]).toFixed(1) + 'L' : 'M') + X(i).toFixed(1) + ',' + Y(v).toFixed(1); }).join('');
+  g += '<path d="' + paid + 'L' + X(n - 1).toFixed(1) + ',' + Y(0).toFixed(1) + 'L' + X(0).toFixed(1) + ',' + Y(0).toFixed(1) + 'Z" class="simpaid"/>' +
+       '<path d="' + line(r.m) + '" pathLength="1" class="simm"/>' +
+       '<path d="' + line(r.s) + '" pathLength="1" class="sims"/>';
+  return '<svg viewBox="0 0 ' + W + ' ' + H + '" class="simsvg" role="img" aria-label="' + esc(T('Valore nel tempo: regola degli insider ', 'Value over time: insider rule ') +
+    eur(r.s[n - 1]) + ', S&P 500 ' + eur(r.m[n - 1])) + '">' + g + '</svg>' +
+    '<div class="pxleg"><span><svg width="18" height="8" aria-hidden="true"><path d="M1 4H17" stroke="var(--c1)" stroke-width="2.4"/></svg>' + T('Regola degli insider', 'Insider rule') + '</span>' +
+    '<span><svg width="18" height="8" aria-hidden="true"><path d="M1 4H17" stroke="var(--ink3)" stroke-width="2" stroke-dasharray="4 3"/></svg>S&amp;P 500</span>' +
+    '<span><svg width="14" height="10" aria-hidden="true"><rect width="14" height="10" fill="var(--sunken)"/></svg>' + T('soldi versati', 'money paid in') + '</span></div>';
+}
+
+function simPaint(){
+  var box = document.getElementById('simout'), v = ((IDX.strategy || {}).variants || {})[PFV];
+  if (!box || !v) return;
+  var c = v.curve, years = [], i0 = 0;
+  c.d.forEach(function(d, i){ if (!i || d.slice(0, 4) !== c.d[i - 1].slice(0, 4)) years.push([d.slice(0, 4), i]); });
+  if (!SIM.from || !years.some(function(y){ return y[0] === SIM.from; })) SIM.from = years[0][0];
+  years.forEach(function(y){ if (y[0] === SIM.from) i0 = y[1]; });
+  var sel = document.getElementById('simfrom');
+  if (sel && !sel.options.length) { sel.innerHTML = years.map(function(y){ return '<option value="' + y[0] + '">' + y[0] + '</option>'; }).join(''); }
+  if (sel) sel.value = SIM.from;
+  var amt = SIM.mode === 'once' ? SIM.amt : SIM.mon, r = simRun(c, SIM.mode, amt, i0), n = r.d.length;
+  var fs = r.s[n - 1], fm = r.m[n - 1], paid = r.paid[n - 1], win = fs >= fm;
+  box.innerHTML = '<div class="simnums">' +
+      '<div><b class="big1">' + eur(fs) + '</b><span>' + T('con la regola degli insider', 'with the insider rule') + '</span><em class="' + (fs >= paid ? 'up' : 'dn') + '">' +
+        (fs >= paid ? '+' : '−') + eur(Math.abs(fs - paid)) + '</em></div>' +
+      '<div><b>' + eur(fm) + '</b><span>' + T('nell’S&P 500', 'in the S&P 500') + '</span><em class="' + (fm >= paid ? 'up' : 'dn') + '">' + (fm >= paid ? '+' : '−') + eur(Math.abs(fm - paid)) + '</em></div>' +
+      '<div><b>' + eur(paid) + '</b><span>' + T('versati in tutto', 'paid in, in all') + '</span><em>' + (SIM.mode === 'pac' ? T(Math.round(paid / amt) + ' versamenti', Math.round(paid / amt) + ' payments') : T('una volta', 'once')) + '</em></div>' +
+      '<div><b class="dn">' + eur(r.dds[0]) + '</b><span>' + T('il momento peggiore', 'the worst moment') + '</span><em>' + T('dal guadagno massimo, ', 'from the peak gain, ') + esc(day(r.d[r.dds[1]])) + '</em></div>' +
+    '</div>' +
+    '<p class="pfsay">' + T('Dal ' + day(r.d[0]) + ' a oggi la regola ' + (win ? 'avrebbe dato ' + eur(fs - fm) + ' più' : 'avrebbe dato ' + eur(fm - fs) + ' meno') + ' dell’S&P 500. ' +
+      'Lungo la strada però nel momento peggiore avresti visto sparire ' + eur(-r.dds[0]) + ' di guadagni' + (r.ddm[0] < 0 ? ' (nell’S&P 500: ' + eur(-r.ddm[0]) + ')' : '') + '.',
+      'From ' + day(r.d[0]) + ' to today the rule ' + (win ? 'would have made ' + eur(fs - fm) + ' more' : 'would have made ' + eur(fm - fs) + ' less') + ' than the S&P 500. ' +
+      'Along the way, though, at the worst moment you would have watched ' + eur(-r.dds[0]) + ' of gains disappear' + (r.ddm[0] < 0 ? ' (in the S&P 500: ' + eur(-r.ddm[0]) + ')' : '') + '.') + '</p>' +
+    simChart(r) +
+    '<p class="sub" style="margin-top:10px">' + T('Rendimenti in dollari, senza il cambio euro-dollaro e senza tasse (in Italia il 26% sulle plusvalenze). Costi di 10 punti base ' +
+      'per operazione inclusi nella regola, non nello S&P 500. Le aziende sono quelle di oggi: il passato sembra migliore di com’era. È un esercizio sul passato, ' +
+      'non una previsione né un consiglio.', 'Returns in dollars, without the euro-dollar exchange rate and without taxes (26% on capital gains in Italy). Costs of 10 basis ' +
+      'points per trade included in the rule, not in the S&P 500. The companies are today’s: the past looks better than it was. It is an exercise on the past, ' +
+      'not a forecast or advice.') + '</p>';
+}
+
+function simCard(){
+  return '<div class="card sim"><h2>' + T('E se avessi investito tu?', 'What if you had invested?') + hq('simula') + '</h2>' +
+    '<p class="sub">' + T('Scegli una cifra e un anno: i soldi seguono la regola scelta qui sopra, e accanto l’S&P 500.',
+      'Pick an amount and a year: the money follows the rule chosen above, with the S&P 500 alongside.') + '</p>' +
+    '<div class="simctl"><div class="evp" role="group" aria-label="' + esc(T('Come investire', 'How to invest')) + '">' +
+      '<button class="gf" data-m="once" aria-pressed="' + (SIM.mode === 'once') + '">' + T('Una volta sola', 'Once') + '</button>' +
+      '<button class="gf" data-m="pac" aria-pressed="' + (SIM.mode === 'pac') + '">' + T('Ogni mese (PAC)', 'Every month') + '</button></div>' +
+      '<label class="simf"><span>' + T('Quanto', 'How much') + '</span><input id="simamt" type="number" min="10" step="50" inputmode="numeric" value="' +
+        (SIM.mode === 'once' ? SIM.amt : SIM.mon) + '"><em>€</em></label>' +
+      '<label class="simf"><span>' + T('Dal', 'From') + '</span><select id="simfrom"></select></label></div>' +
+    '<div id="simout"></div></div>';
+}
+
+function simBind(){
+  var a = document.getElementById('simamt'), f = document.getElementById('simfrom');
+  if (!a) return;
+  a.addEventListener('input', function(){ var v = Math.max(1, Math.min(1e8, +a.value || 0)); if (SIM.mode === 'once') SIM.amt = v; else SIM.mon = v; simPaint(); });
+  f.addEventListener('change', function(){ SIM.from = f.value; simPaint(); });
+  [].forEach.call(document.querySelectorAll('.simctl .gf'), function(b){
+    b.addEventListener('click', function(){
+      SIM.mode = b.dataset.m;
+      [].forEach.call(document.querySelectorAll('.simctl .gf'), function(x){ x.setAttribute('aria-pressed', x === b); });
+      a.value = SIM.mode === 'once' ? SIM.amt : SIM.mon;
+      simPaint();
+    });
+  });
+  simPaint();
+}
+
+/* ------------------------------------------------------------ il calendario */
+// Le prossime trimestrali (Alpha Vantage), con il punteggio di oggi e gli acquisti
+// degli insider degli ultimi 90 giorni: chi compra prima dei conti è un'informazione.
+function calRows(){
+  return (IDX.companies || []).filter(function(c){ return c.next_report; }).sort(function(a, b){
+    return a.next_report < b.next_report ? -1 : a.next_report > b.next_report ? 1 : b.score - a.score; });
+}
+
+function calChip(c){
+  return '<a class="calc b-' + swBand(c.score) + '" href="#' + esc(c.ticker) + '" title="' + esc(c.name + ', ' + c.score + ' — ' + txt(c.verdict)) + '">' +
+    '<b>' + esc(c.ticker) + '</b><span>' + c.score + '</span>' + (c.buyers ? '<i title="' + esc(T(c.buyers + ' insider hanno comprato in 90 giorni', c.buyers + ' insiders bought in 90 days')) + '"></i>' : '') + '</a>';
+}
+
+function calHome(){
+  var rows = calRows(), today = new Date().toISOString().slice(0, 10), lim = new Date(Date.now() + 14 * 864e5).toISOString().slice(0, 10);
+  var soon = rows.filter(function(c){ return c.next_report >= today && c.next_report <= lim; });
+  if (!rows.length) return '';
+  var by = {}; soon.forEach(function(c){ (by[c.next_report] = by[c.next_report] || []).push(c); });
+  return '<div class="card"><h2>' + T('Le prossime trimestrali', 'Upcoming earnings') + hq('calendario') + '</h2><p class="sub">' +
+    (soon.length ? T(soon.length + ' nelle prossime due settimane. Il punto dorato: insider che hanno comprato negli ultimi 90 giorni.',
+      soon.length + ' in the next two weeks. The gold dot: insiders bought in the last 90 days.') : T('Nessuna nelle prossime due settimane.', 'None in the next two weeks.')) + '</p>' +
+    '<div class="calh">' + Object.keys(by).map(function(d){
+      return '<div class="cald"><em>' + esc(calDay(d)) + '</em><div>' + by[d].map(calChip).join('') + '</div></div>'; }).join('') + '</div>' +
+    '<a class="gf" href="#calendario" style="margin-top:12px;display:inline-block;text-decoration:none">' + T('Tutto il calendario, ' + rows.length + ' trimestrali', 'The full calendar, ' + rows.length + ' reports') + '</a></div>';
+}
+
+function calDay(d){
+  var x = new Date(d + 'T12:00:00Z');
+  return x.toLocaleDateString(LANG === 'it' ? 'it-IT' : 'en-GB', { weekday: 'short', day: 'numeric', month: 'short', timeZone: 'UTC' });
+}
+
+function renderCalendar(){
+  var rows = calRows(), by = {};
+  rows.forEach(function(c){ (by[c.next_report] = by[c.next_report] || []).push(c); });
+  var start = new Date(); start.setUTCHours(12, 0, 0, 0);
+  var wd = start.getUTCDay();
+  start.setUTCDate(start.getUTCDate() + (wd === 6 ? 2 : wd === 0 ? 1 : 1 - wd));    // il lunedì di questa settimana, o del prossimo nel fine settimana
+  var last = rows.length ? new Date(rows[rows.length - 1].next_report + 'T12:00:00Z') : start, weeks = [];
+  for (var w = new Date(start); w <= last && weeks.length < 16; w.setUTCDate(w.getUTCDate() + 7)) weeks.push(new Date(w));
+  var today = new Date().toISOString().slice(0, 10), buyers = rows.filter(function(c){ return c.buyers; });
+  app.innerHTML = navBar('calendario') +
+    '<div class="card hero"><h1>' + T('Il calendario delle trimestrali', 'The earnings calendar') + hq('calendario') + '</h1><p class="lead">' + T(
+      'Quando le ' + rows.length + ' aziende con una data annunciata presenteranno i conti, con il punteggio di oggi. Il punto dorato segna chi ha visto ' +
+      'insider comprare negli ultimi 90 giorni: ' + buyers.length + ' aziende. Chi compra prima dei conti di solito non può farlo nelle settimane appena prima ' +
+      '(le finestre di blocco), quindi conta quando ha comprato.',
+      'When the ' + rows.length + ' companies with an announced date will report, with today’s score. The gold dot marks those where insiders bought in the ' +
+      'last 90 days: ' + buyers.length + ' companies. Insiders usually cannot buy in the weeks just before results (blackout windows), so when they bought matters.') +
+    '</p></div>' +
+    '<div class="card"><div class="calg"><div class="calw head">' + [T('Lun', 'Mon'), T('Mar', 'Tue'), T('Mer', 'Wed'), T('Gio', 'Thu'), T('Ven', 'Fri')].map(function(d){
+      return '<div>' + d + '</div>'; }).join('') + '</div>' +
+      weeks.map(function(w){
+        return '<div class="calw">' + [0, 1, 2, 3, 4].map(function(k){
+          var d = new Date(w); d.setUTCDate(d.getUTCDate() + k);
+          var iso = d.toISOString().slice(0, 10), list = by[iso] || [];
+          return '<div class="calcell' + (iso === today ? ' today' : '') + (iso < today ? ' past' : '') + (list.length ? '' : ' empty') + '"><em>' + esc(calDay(iso)) + '</em>' +
+            list.map(calChip).join('') + '</div>';
+        }).join('') + '</div>';
+      }).join('') + '</div>' +
+      '<p class="sub" style="margin-top:12px">' + T('Date da Alpha Vantage, aggiornate ogni giorno; le aziende possono spostarle. Il colore è il verdetto di oggi.',
+        'Dates from Alpha Vantage, refreshed daily; companies can move them. The colour is today’s verdict.') + '</p></div>';
+}
+
 /* ------------------------------------------------------------------ rotta */
 function show(){
   var raw = (location.hash || '').replace('#', '');
@@ -6265,6 +6490,7 @@ function show(){
   if (p === 'insider') return renderInsiders();
   if (p === 'storia') return renderStory();
   if (p === 'gioco') return renderGame();
+  if (p === 'calendario') return renderCalendar();
   if (p.indexOf('chi-') === 0) return renderPerson(p.slice(4));
   if (p === 'radar') return renderRadar();
   if (p === 'termometro') {                  // il termometro sta nella pagina Backtest
@@ -6326,6 +6552,10 @@ if (window.matchMedia) {
   var mqDark = window.matchMedia('(prefers-color-scheme: dark)');
   if (mqDark.addEventListener) mqDark.addEventListener('change', paintTheme);
 }
-window.addEventListener('hashchange', show);
+// una pagina nuova si apre dall'alto; le spiegazioni della guida scorrono da sole al loro punto
+window.addEventListener('hashchange', function(){
+  if (location.hash.indexOf('#guida-') !== 0) window.scrollTo(0, 0);
+  show();
+});
 load();
 </script>
