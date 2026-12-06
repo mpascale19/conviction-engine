@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-06T15:32:53+00:00",
- "changed_at": "2026-12-06T15:32:53+00:00",
+ "generated_at": "2026-12-06T17:28:34+00:00",
+ "changed_at": "2026-12-06T17:28:34+00:00",
  "groups": [
   {
    "nome": {
@@ -359,32 +359,32 @@
   "top": 10,
   "equal": {
    "rho": 0.965,
-   "shift": 0.9,
+   "shift": 1.0,
    "top": 8
   },
   "drop": [
    {
     "id": "guid",
-    "n": 95,
-    "rho": 0.623,
-    "shift": 4.0
+    "n": 104,
+    "rho": 0.603,
+    "shift": 4.1
    },
    {
     "id": "market",
     "n": 400,
-    "rho": 0.797,
+    "rho": 0.808,
     "shift": 2.6
    },
    {
     "id": "insider",
     "n": 400,
-    "rho": 0.891,
+    "rho": 0.893,
     "shift": 3.0
    },
    {
     "id": "sector",
     "n": 400,
-    "rho": 0.973,
+    "rho": 0.974,
     "shift": 0.9
    },
    {
@@ -396,14 +396,14 @@
    {
     "id": "price",
     "n": 399,
-    "rho": 0.995,
+    "rho": 0.994,
     "shift": 1.2
    }
   ],
   "rho": {
    "med": 0.978,
    "p5": 0.935,
-   "min": 0.909
+   "min": 0.91
   },
   "top_overlap": {
    "med": 7,
@@ -22072,10 +22072,10 @@
   ]
  },
  "calls": {
-  "companies": 95,
+  "companies": 104,
   "total": 400,
-  "extractions": 114,
-  "recent": 93,
+  "extractions": 123,
+  "recent": 102,
   "recent_days": 135,
   "latest": "2026-11-24"
  },
@@ -28595,7 +28595,7 @@
   "with_quotes": 16797,
   "from": "2016-11-29",
   "pending": 0,
-  "updated": "2026-12-06T13:54:32+00:00",
+  "updated": "2026-12-06T16:32:06+00:00",
   "now": {
    "up": 56,
    "down": 66,
@@ -30628,6 +30628,45 @@
    }
   },
   {
+   "ticker": "MANH",
+   "name": "MANHATTAN ASSOCIATES INC",
+   "group": {
+    "it": "Medie capitalizzazioni USA",
+    "en": "US mid caps"
+   },
+   "score": 58,
+   "verdict": {
+    "it": "Leggermente rialzista",
+    "en": "Mildly bullish"
+   },
+   "confidence": "Alta",
+   "covered_pct": 100,
+   "driver": {
+    "name": {
+     "it": "Guidance e tono",
+     "en": "Guidance and tone"
+    },
+    "up": true
+   },
+   "last": {
+    "d": "2026-12-04",
+    "c": 257.15,
+    "v": 443900
+   },
+   "tx": 707,
+   "buyers": 0,
+   "sellers": 1,
+   "net_musd": -0.329,
+   "cluster": false,
+   "errors": 0,
+   "next_report": "2027-01-26",
+   "hq": {
+    "city": "Atlanta",
+    "st": "GA",
+    "country": "United States"
+   }
+  },
+  {
    "ticker": "AVTR",
    "name": "Avantor, Inc.",
    "group": {
@@ -30741,6 +30780,45 @@
    "hq": {
     "city": "Philadelphia",
     "st": "PA",
+    "country": "United States"
+   }
+  },
+  {
+   "ticker": "PRVA",
+   "name": "Privia Health Group, Inc.",
+   "group": {
+    "it": "Piccole capitalizzazioni USA",
+    "en": "US small caps"
+   },
+   "score": 58,
+   "verdict": {
+    "it": "Leggermente rialzista",
+    "en": "Mildly bullish"
+   },
+   "confidence": "Media",
+   "covered_pct": 100,
+   "driver": {
+    "name": {
+     "it": "Guidance e tono",
+     "en": "Guidance and tone"
+    },
+    "up": true
+   },
+   "last": {
+    "d": "2026-12-04",
+    "c": 26.73,
+    "v": 1228700
+   },
+   "tx": 597,
+   "buyers": 0,
+   "sellers": 0,
+   "net_musd": 0.0,
+   "cluster": false,
+   "errors": 0,
+   "next_report": null,
+   "hq": {
+    "city": "Arlington",
+    "st": "VA",
     "country": "United States"
    }
   },
@@ -30897,6 +30975,45 @@
    "hq": {
     "city": "Sunnyvale",
     "st": "CA",
+    "country": "United States"
+   }
+  },
+  {
+   "ticker": "NOC",
+   "name": "NORTHROP GRUMMAN CORP /DE/",
+   "group": {
+    "it": "Industria",
+    "en": "Industrials"
+   },
+   "score": 57,
+   "verdict": {
+    "it": "Leggermente rialzista",
+    "en": "Mildly bullish"
+   },
+   "confidence": "Alta",
+   "covered_pct": 100,
+   "driver": {
+    "name": {
+     "it": "Guidance e tono",
+     "en": "Guidance and tone"
+    },
+    "up": true
+   },
+   "last": {
+    "d": "2026-12-04",
+    "c": 586.8,
+    "v": 578700
+   },
+   "tx": 1186,
+   "buyers": 0,
+   "sellers": 0,
+   "net_musd": 0.0,
+   "cluster": false,
+   "errors": 0,
+   "next_report": "2027-01-26",
+   "hq": {
+    "city": "Falls Church",
+    "st": "VA",
     "country": "United States"
    }
   },
@@ -31092,6 +31209,45 @@
    "hq": {
     "city": "San Jose",
     "st": "CA",
+    "country": "United States"
+   }
+  },
+  {
+   "ticker": "KN",
+   "name": "Knowles Corp",
+   "group": {
+    "it": "Piccole capitalizzazioni USA",
+    "en": "US small caps"
+   },
+   "score": 57,
+   "verdict": {
+    "it": "Leggermente rialzista",
+    "en": "Mildly bullish"
+   },
+   "confidence": "Media",
+   "covered_pct": 100,
+   "driver": {
+    "name": {
+     "it": "Guidance e tono",
+     "en": "Guidance and tone"
+    },
+    "up": true
+   },
+   "last": {
+    "d": "2026-12-04",
+    "c": 33.07,
+    "v": 614300
+   },
+   "tx": 678,
+   "buyers": 0,
+   "sellers": 0,
+   "net_musd": 0.0,
+   "cluster": false,
+   "errors": 0,
+   "next_report": null,
+   "hq": {
+    "city": "Itasca",
+    "st": "IL",
     "country": "United States"
    }
   },
@@ -31525,6 +31681,45 @@
    }
   },
   {
+   "ticker": "DAR",
+   "name": "DARLING INGREDIENTS INC.",
+   "group": {
+    "it": "Medie capitalizzazioni USA",
+    "en": "US mid caps"
+   },
+   "score": 56,
+   "verdict": {
+    "it": "Leggermente rialzista",
+    "en": "Mildly bullish"
+   },
+   "confidence": "Alta",
+   "covered_pct": 100,
+   "driver": {
+    "name": {
+     "it": "Guidance e tono",
+     "en": "Guidance and tone"
+    },
+    "up": true
+   },
+   "last": {
+    "d": "2026-12-04",
+    "c": 50.5,
+    "v": 1475800
+   },
+   "tx": 700,
+   "buyers": 1,
+   "sellers": 1,
+   "net_musd": -0.986,
+   "cluster": false,
+   "errors": 0,
+   "next_report": null,
+   "hq": {
+    "city": "Irving",
+    "st": "TX",
+    "country": "United States"
+   }
+  },
+  {
    "ticker": "UFCS",
    "name": "UNITED FIRE GROUP INC",
    "group": {
@@ -31837,6 +32032,45 @@
    }
   },
   {
+   "ticker": "OVV",
+   "name": "Ovintiv Inc.",
+   "group": {
+    "it": "Energia",
+    "en": "Energy"
+   },
+   "score": 55,
+   "verdict": {
+    "it": "Leggermente rialzista",
+    "en": "Mildly bullish"
+   },
+   "confidence": "Media",
+   "covered_pct": 100,
+   "driver": {
+    "name": {
+     "it": "Guidance e tono",
+     "en": "Guidance and tone"
+    },
+    "up": true
+   },
+   "last": {
+    "d": "2026-12-04",
+    "c": 62.22,
+    "v": 2055700
+   },
+   "tx": 465,
+   "buyers": 0,
+   "sellers": 0,
+   "net_musd": 0.0,
+   "cluster": false,
+   "errors": 0,
+   "next_report": null,
+   "hq": {
+    "city": "Denver",
+    "st": "CO",
+    "country": "United States"
+   }
+  },
+  {
    "ticker": "TJX",
    "name": "TJX COMPANIES INC /DE/",
    "group": {
@@ -32145,6 +32379,45 @@
    "hq": {
     "city": "Medford",
     "st": "OR",
+    "country": "United States"
+   }
+  },
+  {
+   "ticker": "MC",
+   "name": "Moelis & Co",
+   "group": {
+    "it": "Piccole capitalizzazioni USA",
+    "en": "US small caps"
+   },
+   "score": 55,
+   "verdict": {
+    "it": "Leggermente rialzista",
+    "en": "Mildly bullish"
+   },
+   "confidence": "Alta",
+   "covered_pct": 100,
+   "driver": {
+    "name": {
+     "it": "Guidance e tono",
+     "en": "Guidance and tone"
+    },
+    "up": true
+   },
+   "last": {
+    "d": "2026-12-04",
+    "c": 52.71,
+    "v": 715400
+   },
+   "tx": 1068,
+   "buyers": 0,
+   "sellers": 0,
+   "net_musd": 0.0,
+   "cluster": false,
+   "errors": 0,
+   "next_report": null,
+   "hq": {
+    "city": "New York",
+    "st": "NY",
     "country": "United States"
    }
   },
@@ -33202,45 +33475,6 @@
    }
   },
   {
-   "ticker": "DAR",
-   "name": "DARLING INGREDIENTS INC.",
-   "group": {
-    "it": "Medie capitalizzazioni USA",
-    "en": "US mid caps"
-   },
-   "score": 53,
-   "verdict": {
-    "it": "Nessuna convinzione chiara",
-    "en": "No clear conviction"
-   },
-   "confidence": "Media",
-   "covered_pct": 80,
-   "driver": {
-    "name": {
-     "it": "Settore",
-     "en": "Sector"
-    },
-    "up": true
-   },
-   "last": {
-    "d": "2026-12-04",
-    "c": 50.5,
-    "v": 1475800
-   },
-   "tx": 700,
-   "buyers": 1,
-   "sellers": 1,
-   "net_musd": -0.986,
-   "cluster": false,
-   "errors": 0,
-   "next_report": null,
-   "hq": {
-    "city": "Irving",
-    "st": "TX",
-    "country": "United States"
-   }
-  },
-  {
    "ticker": "FBP",
    "name": "FIRST BANCORP /PR/",
    "group": {
@@ -33982,84 +34216,6 @@
    }
   },
   {
-   "ticker": "NOC",
-   "name": "NORTHROP GRUMMAN CORP /DE/",
-   "group": {
-    "it": "Industria",
-    "en": "Industrials"
-   },
-   "score": 51,
-   "verdict": {
-    "it": "Nessuna convinzione chiara",
-    "en": "No clear conviction"
-   },
-   "confidence": "Media",
-   "covered_pct": 80,
-   "driver": {
-    "name": {
-     "it": "Fatti rilevanti (8-K)",
-     "en": "Material events (8-K)"
-    },
-    "up": false
-   },
-   "last": {
-    "d": "2026-12-04",
-    "c": 586.8,
-    "v": 578700
-   },
-   "tx": 1186,
-   "buyers": 0,
-   "sellers": 0,
-   "net_musd": 0.0,
-   "cluster": false,
-   "errors": 0,
-   "next_report": "2027-01-26",
-   "hq": {
-    "city": "Falls Church",
-    "st": "VA",
-    "country": "United States"
-   }
-  },
-  {
-   "ticker": "OVV",
-   "name": "Ovintiv Inc.",
-   "group": {
-    "it": "Energia",
-    "en": "Energy"
-   },
-   "score": 51,
-   "verdict": {
-    "it": "Nessuna convinzione chiara",
-    "en": "No clear conviction"
-   },
-   "confidence": "Media",
-   "covered_pct": 80,
-   "driver": {
-    "name": {
-     "it": "Settore",
-     "en": "Sector"
-    },
-    "up": false
-   },
-   "last": {
-    "d": "2026-12-04",
-    "c": 62.22,
-    "v": 2055700
-   },
-   "tx": 465,
-   "buyers": 0,
-   "sellers": 0,
-   "net_musd": 0.0,
-   "cluster": false,
-   "errors": 0,
-   "next_report": null,
-   "hq": {
-    "city": "Denver",
-    "st": "CO",
-    "country": "United States"
-   }
-  },
-  {
    "ticker": "BILL",
    "name": "BILL Holdings, Inc.",
    "group": {
@@ -34095,45 +34251,6 @@
    "hq": {
     "city": "San Jose",
     "st": "CA",
-    "country": "United States"
-   }
-  },
-  {
-   "ticker": "MANH",
-   "name": "MANHATTAN ASSOCIATES INC",
-   "group": {
-    "it": "Medie capitalizzazioni USA",
-    "en": "US mid caps"
-   },
-   "score": 51,
-   "verdict": {
-    "it": "Nessuna convinzione chiara",
-    "en": "No clear conviction"
-   },
-   "confidence": "Media",
-   "covered_pct": 80,
-   "driver": {
-    "name": {
-     "it": "Mercato",
-     "en": "Market"
-    },
-    "up": true
-   },
-   "last": {
-    "d": "2026-12-04",
-    "c": 257.15,
-    "v": 443900
-   },
-   "tx": 707,
-   "buyers": 0,
-   "sellers": 1,
-   "net_musd": -0.329,
-   "cluster": false,
-   "errors": 0,
-   "next_report": "2027-01-26",
-   "hq": {
-    "city": "Atlanta",
-    "st": "GA",
     "country": "United States"
    }
   },
@@ -34212,45 +34329,6 @@
    "hq": {
     "city": "Miami Beach",
     "st": "FL",
-    "country": "United States"
-   }
-  },
-  {
-   "ticker": "OC",
-   "name": "Owens Corning",
-   "group": {
-    "it": "Medie capitalizzazioni USA",
-    "en": "US mid caps"
-   },
-   "score": 51,
-   "verdict": {
-    "it": "Nessuna convinzione chiara",
-    "en": "No clear conviction"
-   },
-   "confidence": "Media",
-   "covered_pct": 80,
-   "driver": {
-    "name": {
-     "it": "Mercato",
-     "en": "Market"
-    },
-    "up": true
-   },
-   "last": {
-    "d": "2026-12-04",
-    "c": 123.09,
-    "v": 1494800
-   },
-   "tx": 1595,
-   "buyers": 0,
-   "sellers": 0,
-   "net_musd": 0.0,
-   "cluster": false,
-   "errors": 0,
-   "next_report": null,
-   "hq": {
-    "city": "Toledo",
-    "st": "OH",
     "country": "United States"
    }
   },
@@ -34372,123 +34450,6 @@
    }
   },
   {
-   "ticker": "KN",
-   "name": "Knowles Corp",
-   "group": {
-    "it": "Piccole capitalizzazioni USA",
-    "en": "US small caps"
-   },
-   "score": 51,
-   "verdict": {
-    "it": "Nessuna convinzione chiara",
-    "en": "No clear conviction"
-   },
-   "confidence": "Media",
-   "covered_pct": 80,
-   "driver": {
-    "name": {
-     "it": "Contesto di prezzo",
-     "en": "Price context"
-    },
-    "up": true
-   },
-   "last": {
-    "d": "2026-12-04",
-    "c": 33.07,
-    "v": 614300
-   },
-   "tx": 678,
-   "buyers": 0,
-   "sellers": 0,
-   "net_musd": 0.0,
-   "cluster": false,
-   "errors": 0,
-   "next_report": null,
-   "hq": {
-    "city": "Itasca",
-    "st": "IL",
-    "country": "United States"
-   }
-  },
-  {
-   "ticker": "MC",
-   "name": "Moelis & Co",
-   "group": {
-    "it": "Piccole capitalizzazioni USA",
-    "en": "US small caps"
-   },
-   "score": 51,
-   "verdict": {
-    "it": "Nessuna convinzione chiara",
-    "en": "No clear conviction"
-   },
-   "confidence": "Media",
-   "covered_pct": 80,
-   "driver": {
-    "name": {
-     "it": "Mercato",
-     "en": "Market"
-    },
-    "up": true
-   },
-   "last": {
-    "d": "2026-12-04",
-    "c": 52.71,
-    "v": 715400
-   },
-   "tx": 1068,
-   "buyers": 0,
-   "sellers": 0,
-   "net_musd": 0.0,
-   "cluster": false,
-   "errors": 0,
-   "next_report": null,
-   "hq": {
-    "city": "New York",
-    "st": "NY",
-    "country": "United States"
-   }
-  },
-  {
-   "ticker": "PRVA",
-   "name": "Privia Health Group, Inc.",
-   "group": {
-    "it": "Piccole capitalizzazioni USA",
-    "en": "US small caps"
-   },
-   "score": 51,
-   "verdict": {
-    "it": "Nessuna convinzione chiara",
-    "en": "No clear conviction"
-   },
-   "confidence": "Media",
-   "covered_pct": 80,
-   "driver": {
-    "name": {
-     "it": "Mercato",
-     "en": "Market"
-    },
-    "up": true
-   },
-   "last": {
-    "d": "2026-12-04",
-    "c": 26.73,
-    "v": 1228700
-   },
-   "tx": 597,
-   "buyers": 0,
-   "sellers": 0,
-   "net_musd": 0.0,
-   "cluster": false,
-   "errors": 0,
-   "next_report": null,
-   "hq": {
-    "city": "Arlington",
-    "st": "VA",
-    "country": "United States"
-   }
-  },
-  {
    "ticker": "UFPT",
    "name": "UFP TECHNOLOGIES INC",
    "group": {
@@ -34563,45 +34524,6 @@
    "hq": {
     "city": "Seguin",
     "st": "TX",
-    "country": "United States"
-   }
-  },
-  {
-   "ticker": "AAP",
-   "name": "ADVANCE AUTO PARTS INC",
-   "group": {
-    "it": "Piccole capitalizzazioni USA",
-    "en": "US small caps"
-   },
-   "score": 51,
-   "verdict": {
-    "it": "Nessuna convinzione chiara",
-    "en": "No clear conviction"
-   },
-   "confidence": "Media",
-   "covered_pct": 80,
-   "driver": {
-    "name": {
-     "it": "Contesto di prezzo",
-     "en": "Price context"
-    },
-    "up": true
-   },
-   "last": {
-    "d": "2026-12-04",
-    "c": 42.98,
-    "v": 1619400
-   },
-   "tx": 993,
-   "buyers": 0,
-   "sellers": 0,
-   "net_musd": 0.0,
-   "cluster": false,
-   "errors": 0,
-   "next_report": null,
-   "hq": {
-    "city": "Raleigh",
-    "st": "NC",
     "country": "United States"
    }
   },
@@ -35733,6 +35655,45 @@
    "hq": {
     "city": "Atlanta",
     "st": "GA",
+    "country": "United States"
+   }
+  },
+  {
+   "ticker": "AAP",
+   "name": "ADVANCE AUTO PARTS INC",
+   "group": {
+    "it": "Piccole capitalizzazioni USA",
+    "en": "US small caps"
+   },
+   "score": 50,
+   "verdict": {
+    "it": "Nessuna convinzione chiara",
+    "en": "No clear conviction"
+   },
+   "confidence": "Alta",
+   "covered_pct": 100,
+   "driver": {
+    "name": {
+     "it": "Contesto di prezzo",
+     "en": "Price context"
+    },
+    "up": true
+   },
+   "last": {
+    "d": "2026-12-04",
+    "c": 42.98,
+    "v": 1619400
+   },
+   "tx": 993,
+   "buyers": 0,
+   "sellers": 0,
+   "net_musd": 0.0,
+   "cluster": false,
+   "errors": 0,
+   "next_report": null,
+   "hq": {
+    "city": "Raleigh",
+    "st": "NC",
     "country": "United States"
    }
   },
@@ -40179,6 +40140,45 @@
    "hq": {
     "city": "Dallas",
     "st": "TX",
+    "country": "United States"
+   }
+  },
+  {
+   "ticker": "OC",
+   "name": "Owens Corning",
+   "group": {
+    "it": "Medie capitalizzazioni USA",
+    "en": "US mid caps"
+   },
+   "score": 46,
+   "verdict": {
+    "it": "Nessuna convinzione chiara",
+    "en": "No clear conviction"
+   },
+   "confidence": "Alta",
+   "covered_pct": 100,
+   "driver": {
+    "name": {
+     "it": "Guidance e tono",
+     "en": "Guidance and tone"
+    },
+    "up": false
+   },
+   "last": {
+    "d": "2026-12-04",
+    "c": 123.09,
+    "v": 1494800
+   },
+   "tx": 1595,
+   "buyers": 0,
+   "sellers": 0,
+   "net_musd": 0.0,
+   "cluster": false,
+   "errors": 0,
+   "next_report": null,
+   "hq": {
+    "city": "Toledo",
+    "st": "OH",
     "country": "United States"
    }
   },
@@ -45016,7 +45016,7 @@
   }
  ],
  "errors": [
-  "Prezzi di VAL: nessuna fonte di prezzi ha risposto -> yahoo: solo 2 righe utili; yahoo-2: solo 2 righe utili; stooq: richiesta fallita: HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/d/l/?s=val.us&i=d (Caused by ConnectTimeoutError(<HTTPSConnection(host='stooq.com', port=443) at 0x7375b41bda90>, 'Connection to stooq.com timed out. (connect timeout=30)'))",
+  "Prezzi di VAL: nessuna fonte di prezzi ha risposto -> yahoo: solo 2 righe utili; yahoo-2: solo 2 righe utili; stooq: solo 0 righe utili",
   "SUPN non compare fra i titoli quotati nell'elenco Alpha Vantage del 2026-12-02: controlla se è stato tolto dalla borsa o ha cambiato ticker, e nel caso sostituiscilo in config.json.",
   "VAL non compare fra i titoli quotati nell'elenco Alpha Vantage del 2026-12-02: controlla se è stato tolto dalla borsa o ha cambiato ticker, e nel caso sostituiscilo in config.json."
  ]
