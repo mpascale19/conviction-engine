@@ -1,0 +1,212 @@
+{
+  "ticker": "AAP",
+  "quarter": "T3 '26",
+  "call_date": "2026-11-05",
+  "tone": 46,
+  "tone_why": {
+    "it": "Un trimestre sotto le attese, con un finale migliore. Vendite 2 miliardi di dollari, vendite a parità di negozi -1,2% (-2% nelle prime otto settimane, positive nelle ultime quattro), clienti fai-da-te in calo per l'inflazione e la benzina cara, utile per azione rettificato 0,79 $ contro 0,92. Il margine operativo rettificato sale appena al 4,5% e la cassa libera dell'anno è 109 milioni (contro un'uscita di 280). La crescita delle vendite 2026 scende a circa l'1%, il margine resta al centro della forchetta precedente e la stima di cassa libera sale a circa 150 milioni. Pesano inflazione delle materie prime, olio motore e costi logistici, che dureranno nel primo semestre 2027.",
+    "en": "A quarter below expectations, with a better finish. Sales $2 billion, comparable sales -1.2% (-2% in the first eight weeks, positive in the last four), do-it-yourself customers down on inflation and pricey petrol, adjusted EPS $0.79 against $0.92. Adjusted operating margin edges up to 4.5% and year-to-date free cash is $109 million (against a $280 million outflow). 2026 comparable sales growth drops to about 1%, the margin holds at the midpoint of the previous range and free cash flow guidance rises to about $150 million. Commodity inflation, motor oil and freight costs weigh, and will last into the first half of 2027."
+  },
+  "guidance": [
+    {
+      "metric": {
+        "it": "Vendite a parità di negozi 2026",
+        "en": "2026 comparable sales"
+      },
+      "value": {
+        "it": "circa +1%, rivista dopo un trimestre sotto le attese; vendite nette circa 8,5 miliardi",
+        "en": "about +1%, revised after a quarter below expectations; net sales about $8.5 billion"
+      },
+      "direction": "ridotta"
+    },
+    {
+      "metric": {
+        "it": "Margine operativo rettificato 2026",
+        "en": "2026 adjusted operating margin"
+      },
+      "value": {
+        "it": "4,0-4,3%, forchetta ristretta con lo stesso centro",
+        "en": "4.0-4.3%, range narrowed around the same midpoint"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Flusso di cassa libero 2026",
+        "en": "2026 free cash flow"
+      },
+      "value": {
+        "it": "circa 150 milioni di dollari, oltre 400 milioni in più dell'anno prima",
+        "en": "about $150 million, over $400 million more than the year before"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Margine lordo 2026",
+        "en": "2026 gross margin"
+      },
+      "value": {
+        "it": "circa 45%, oltre 100 punti base in più; metà del 44% nel quarto trimestre",
+        "en": "about 45%, over 100 basis points higher; mid-44% in Q4"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Investimenti e aperture 2026",
+        "en": "2026 capex and openings"
+      },
+      "value": {
+        "it": "circa 300 milioni, 30-35 negozi e 15-20 hub di mercato",
+        "en": "about $300 million, 30-35 stores and 15-20 market hubs"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Margine 2027",
+        "en": "2027 margin"
+      },
+      "value": {
+        "it": "circa +100 punti base dalle iniziative, partendo dal secondo semestre 2026 come base",
+        "en": "about +100 basis points from initiatives, using the second half of 2026 as the base"
+      },
+      "direction": "confermata"
+    }
+  ],
+  "qa": [
+    {
+      "question": {
+        "it": "Quanta inflazione vi aspettate, e quanto pesano dazi e olio motore?",
+        "en": "How much inflation do you expect, and how much do tariffs and motor oil weigh?"
+      },
+      "answer_summary": {
+        "it": "Circa 3,5% a parità di articolo nel quarto trimestre e simile nel primo semestre 2027; l'olio motore vale circa 100 punti base; i rimborsi dei dazi sono quasi finiti.",
+        "en": "About 3.5% same-SKU in Q4 and similar in the first half of 2027; motor oil is worth about 100 basis points; tariff refunds are nearly done."
+      },
+      "directness": 5
+    },
+    {
+      "question": {
+        "it": "Come pensate di far tornare i clienti fai-da-te?",
+        "en": "How do you plan to bring do-it-yourself customers back?"
+      },
+      "answer_summary": {
+        "it": "Servizio in negozio, assortimento, programma fedeltà, ricerca a pagamento e il nuovo strumento diagnostico ReliaScan; i clienti a basso reddito restano sotto pressione.",
+        "en": "In-store service, assortment, the loyalty programme, paid search and the new ReliaScan diagnostic tool; low-income customers remain under pressure."
+      },
+      "directness": 3
+    },
+    {
+      "question": {
+        "it": "Riuscite a scaricare sui prezzi l'aumento dei costi dei fornitori?",
+        "en": "Can you pass rising supplier costs into prices?"
+      },
+      "answer_summary": {
+        "it": "Non del tutto per ora, il che pesa sul margine lordo; si segue il mercato senza guidare i prezzi, e parte dei costi dovrebbe essere temporanea.",
+        "en": "Not fully for now, which weighs on gross margin; the company follows the market without leading prices, and part of the costs should be temporary."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Il miglioramento di fine trimestre continua nel quarto?",
+        "en": "Does the late-quarter improvement continue into Q4?"
+      },
+      "answer_summary": {
+        "it": "Il fai-da-te è altalenante e circa piatto all'inizio del quarto trimestre; i professionisti accelerano a una cifra bassa-media.",
+        "en": "Do-it-yourself is choppy and roughly flat early in Q4; professional customers accelerate at a low-to-mid single digit pace."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "I +100 punti base di margine nel 2027 sono ancora realistici?",
+        "en": "Is +100 basis points of margin in 2027 still realistic?"
+      },
+      "answer_summary": {
+        "it": "Sì per le iniziative, ma partendo da una base più bassa: niente rimborsi dei dazi (30 punti base) e circa 50 punti base di pressione da carburante e vendite deboli.",
+        "en": "Yes from the initiatives, but from a lower base: no tariff refunds (30 basis points) and about 50 basis points of pressure from fuel and weak sales."
+      },
+      "directness": 4
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {
+        "it": "Consumatori",
+        "en": "Consumers"
+      },
+      "from": {
+        "it": "un fai-da-te in rallentamento",
+        "en": "do-it-yourself slowing"
+      },
+      "to": {
+        "it": "famiglie a reddito basso e medio strette da inflazione, energia cara e rimborsi fiscali già spesi",
+        "en": "low- and middle-income households squeezed by inflation, costly energy and tax refunds already spent"
+      },
+      "note": {
+        "it": "La debolezza dei clienti diventa la spiegazione principale.",
+        "en": "Customer weakness becomes the main explanation."
+      }
+    },
+    {
+      "topic": {
+        "it": "Costi",
+        "en": "Costs"
+      },
+      "from": {
+        "it": "inflazione dei prodotti gestibile",
+        "en": "manageable product inflation"
+      },
+      "to": {
+        "it": "materie prime, sovrapprezzi portuali e trasporti che durano nel primo semestre 2027",
+        "en": "commodities, port surcharges and freight lasting into the first half of 2027"
+      },
+      "note": {
+        "it": "La pressione sui margini si allunga oltre l'anno.",
+        "en": "Margin pressure stretches beyond the year."
+      }
+    },
+    {
+      "topic": {
+        "it": "Spese",
+        "en": "Expenses"
+      },
+      "from": {
+        "it": "spese in calo grazie ai risparmi",
+        "en": "expenses falling on savings"
+      },
+      "to": {
+        "it": "spese che crescono come le vendite nel 2027, con investimenti nei negozi",
+        "en": "expenses growing with sales in 2027, with investment in stores"
+      },
+      "note": {
+        "it": "Finiscono i grandi tagli, comincia la fase di investimento.",
+        "en": "The big cuts end and the investment phase begins."
+      }
+    },
+    {
+      "topic": {
+        "it": "Prezzi",
+        "en": "Pricing"
+      },
+      "from": {
+        "it": "valore e promozioni",
+        "en": "value and promotions"
+      },
+      "to": {
+        "it": "«seguire veloci» il mercato, senza guidare i prezzi né al rialzo né al ribasso",
+        "en": "a \"fast follower\" of the market, leading prices neither up nor down"
+      },
+      "note": {
+        "it": "Prudenza sul trasferire i costi ai clienti.",
+        "en": "Caution in passing costs on to customers."
+      }
+    }
+  ],
+  "file": "AAP_2026Q3.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}

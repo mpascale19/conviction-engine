@@ -1,0 +1,212 @@
+{
+  "ticker": "OC",
+  "quarter": "T3 '26",
+  "call_date": "2026-11-04",
+  "tone": 31,
+  "tone_why": {
+    "it": "Un trimestre debole e una guida cupa. Ricavi 2,5 miliardi di dollari (-195 milioni), perdita netta di 248 milioni per una svalutazione di 476 milioni sulle porte (Masonite), tetti -16% con il secondo anno di fila senza uragani e i distributori che riducono le scorte; prezzi meno dei costi in tutti i segmenti, con oltre 100 milioni di inflazione nel trimestre. Per il quarto trimestre ricavi 2,0-2,2 miliardi e margine EBITDA solo del 10-12%; il mercato dei tetti torna ai livelli del 2015-2016. Restano buoni il margine del 20%, i 622 milioni di cassa libera e l'isolamento non residenziale, ma il resto dei riacquisti promessi slitta al 2027 per ridurre il debito.",
+    "en": "A weak quarter and gloomy guidance. Revenue $2.5 billion (-$195 million), a $248 million net loss on a $476 million doors impairment (Masonite), roofing -16% with a second straight year without hurricanes and distributors cutting inventory; price below cost in every segment, with over $100 million of inflation in the quarter. For Q4, revenue $2.0-2.2 billion and an EBITDA margin of only 10-12%; the roofing market falls back to 2015-2016 levels. The 20% margin, $622 million of free cash and non-residential insulation hold up, but the rest of the promised buybacks slips to 2027 to cut debt."
+  },
+  "guidance": [
+    {
+      "metric": {
+        "it": "Ricavi quarto trimestre 2026",
+        "en": "Q4 2026 revenue"
+      },
+      "value": {
+        "it": "2,0-2,2 miliardi di dollari",
+        "en": "$2.0-2.2 billion"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Margine EBITDA rettificato quarto trimestre",
+        "en": "Q4 adjusted EBITDA margin"
+      },
+      "value": {
+        "it": "circa 10-12%, per inflazione, stagionalità e fermi degli impianti",
+        "en": "about 10-12%, on inflation, seasonality and plant downtime"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Tetti quarto trimestre",
+        "en": "Roofing Q4"
+      },
+      "value": {
+        "it": "ricavi in calo «high single digit», mercato ARMA -«high teens», margine 18-20%",
+        "en": "revenue down high single digits, ARMA market down high teens, margin 18-20%"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Restituzione agli azionisti",
+        "en": "Shareholder returns"
+      },
+      "value": {
+        "it": "la parte restante dei 2 miliardi promessi per il 2025-2026 slitta al 2027",
+        "en": "the remainder of the $2 billion pledged for 2025-2026 slips to 2027"
+      },
+      "direction": "ridotta"
+    },
+    {
+      "metric": {
+        "it": "Obiettivi di lungo periodo",
+        "en": "Long-term targets"
+      },
+      "value": {
+        "it": "circa 12,5 miliardi di ricavi e margini EBITDA a metà del 20% con mercati migliori",
+        "en": "about $12.5 billion of revenue and mid-20s EBITDA margins in better markets"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Investimenti",
+        "en": "Capital spending"
+      },
+      "value": {
+        "it": "verso circa il 4% dei ricavi nei prossimi anni, dopo due anni più alti",
+        "en": "towards about 4% of sales in coming years, after two higher years"
+      },
+      "direction": "prima"
+    }
+  ],
+  "qa": [
+    {
+      "question": {
+        "it": "Il colpo del meteo sui tetti finisce nel quarto trimestre o pesa anche sul 2027?",
+        "en": "Does the weather hit on roofing end in Q4 or weigh on 2027 too?"
+      },
+      "answer_summary": {
+        "it": "Il grosso è nel terzo e quarto trimestre, ma il 2027 parte senza lavoro arretrato dalle tempeste e i fermi di fine anno pesano sui margini del primo trimestre.",
+        "en": "Most of it is in Q3 and Q4, but 2027 starts with no storm carryover and year-end downtime weighs on Q1 margins."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Quanto del calo del mercato dei tetti è meteo e quanto è riduzione delle scorte?",
+        "en": "How much of the roofing decline is weather and how much destocking?"
+      },
+      "answer_summary": {
+        "it": "Circa metà ciascuno sul -10% dell'anno; il quarto trimestre è soprattutto riduzione delle scorte. Entrambi temporanei, non un cambio strutturale.",
+        "en": "About half each of the year's -10%; Q4 is mostly destocking. Both temporary, not a structural shift."
+      },
+      "directness": 5
+    },
+    {
+      "question": {
+        "it": "Quanto pesa l'inflazione nel quarto trimestre e come la recuperate?",
+        "en": "How much does inflation weigh in Q4 and how do you recover it?"
+      },
+      "answer_summary": {
+        "it": "Oltre 100 milioni sull'anno, come nel terzo trimestre; sovrapprezzi già in vigore, aumento delle porte da gennaio e altri in valutazione per il 2027.",
+        "en": "Over $100 million on the year, as in Q3; surcharges already in place, a doors increase from January and others under review for 2027."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Nel 2027 starete almeno ai minimi dei margini promessi all'Investor Day?",
+        "en": "Will 2027 at least reach the margin floors promised at Investor Day?"
+      },
+      "answer_summary": {
+        "it": "Nessuna guida per il 2027: quei margini presupponevano mercati migliori; l'obiettivo di lungo periodo a metà del 20% resta.",
+        "en": "No 2027 guidance: those margins assumed better markets; the long-term mid-20s target stands."
+      },
+      "directness": 2
+    },
+    {
+      "question": {
+        "it": "Con il mercato debole rinviate il nuovo impianto di tegole in Alabama?",
+        "en": "With the market weak, will you delay the new shingle plant in Alabama?"
+      },
+      "answer_summary": {
+        "it": "No: va avanti, apertura verso metà 2028; serve nel mercato più grande e abbassa i costi, mentre gli impianti esistenti si fermano quando serve.",
+        "en": "No: it goes ahead, opening around mid-2028; it is needed in the largest market and lowers costs, while existing plants flex down when needed."
+      },
+      "directness": 4
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {
+        "it": "Mercato",
+        "en": "Market"
+      },
+      "from": {
+        "it": "un mercato residenziale difficile",
+        "en": "a challenging residential market"
+      },
+      "to": {
+        "it": "«uno dei mercati residenziali più difficili da anni», tetti ai livelli del 2015-2016",
+        "en": "\"one of the most challenging residential markets in years\", roofing at 2015-2016 levels"
+      },
+      "note": {
+        "it": "Il giudizio sul mercato peggiora nettamente.",
+        "en": "The view of the market worsens sharply."
+      }
+    },
+    {
+      "topic": {
+        "it": "Capitale",
+        "en": "Capital"
+      },
+      "from": {
+        "it": "2 miliardi agli azionisti nel 2025-2026",
+        "en": "$2 billion to shareholders in 2025-2026"
+      },
+      "to": {
+        "it": "priorità alla riduzione del debito, il resto dei riacquisti nel 2027",
+        "en": "debt reduction first, the remaining buybacks in 2027"
+      },
+      "note": {
+        "it": "Si protegge il bilancio a scapito dei riacquisti.",
+        "en": "The balance sheet is protected at the expense of buybacks."
+      }
+    },
+    {
+      "topic": {
+        "it": "Porte",
+        "en": "Doors"
+      },
+      "from": {
+        "it": "margini in crescita grazie all'integrazione",
+        "en": "margins growing through integration"
+      },
+      "to": {
+        "it": "svalutato tutto l'avviamento di Masonite, margine del 5% e «a una cifra bassa» nel quarto trimestre",
+        "en": "all Masonite goodwill written off, a 5% margin and low single digits in Q4"
+      },
+      "note": {
+        "it": "L'acquisizione delle porte rende molto meno del previsto.",
+        "en": "The doors acquisition is earning far less than planned."
+      }
+    },
+    {
+      "topic": {
+        "it": "Costi",
+        "en": "Costs"
+      },
+      "from": {
+        "it": "prezzi superiori ai costi",
+        "en": "price above cost"
+      },
+      "to": {
+        "it": "prezzi meno dei costi in tutti e tre i segmenti, per materiali e trasporti",
+        "en": "price below cost in all three segments, from materials and freight"
+      },
+      "note": {
+        "it": "L'inflazione supera la capacità di alzare i prezzi.",
+        "en": "Inflation outruns the ability to raise prices."
+      }
+    }
+  ],
+  "file": "OC_2026Q3.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}

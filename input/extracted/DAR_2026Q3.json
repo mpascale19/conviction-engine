@@ -1,0 +1,212 @@
+{
+  "ticker": "DAR",
+  "quarter": "T3 '26",
+  "call_date": "2026-10-28",
+  "tone": 68,
+  "tone_why": {
+    "it": "Utili e cassa molto forti, con un trimestre un po' rumoroso. Utile netto 267 milioni di dollari (1,67 $ per azione contro 0,12 un anno prima), EBITDA combinato rettificato 514 milioni (245 un anno prima), debito netto ridotto di circa 420 milioni e leva da 2,9 a 1,7 volte. Il nucleo degli ingredienti ha sofferto per accantonamenti sui premi e rettifiche di magazzino (circa 30 milioni, in parte di ritorno nel quarto trimestre); Diamond Green Diesel ha avuto un guasto all'idrogeno, perdite di copertura e meno crediti d'imposta. Guida 2026 confermata, debito sotto i 3 miliardi a fine anno e dividendo o più riacquisti in discussione per il 2027. Pesano i dazi di Canada e Brasile.",
+    "en": "Very strong earnings and cash, with a somewhat noisy quarter. Net income $267 million ($1.67 a share against $0.12 a year earlier), combined adjusted EBITDA $514 million ($245 million a year earlier), net debt cut by about $420 million and leverage down from 2.9 to 1.7 times. The core ingredients business was hit by incentive accruals and inventory adjustments (about $30 million, partly coming back in Q4); Diamond Green Diesel had a hydrogen outage, hedging losses and less tax-credit capture. 2026 guidance reaffirmed, debt below $3 billion at year end and a dividend or bigger buybacks under discussion for 2027. Canadian and Brazilian tariffs weigh."
+  },
+  "guidance": [
+    {
+      "metric": {
+        "it": "EBITDA combinato rettificato 2026",
+        "en": "2026 combined adjusted EBITDA"
+      },
+      "value": {
+        "it": "2,2-2,3 miliardi di dollari, riaffermato",
+        "en": "$2.2-2.3 billion, reaffirmed"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Debito netto a fine 2026",
+        "en": "Net debt at end-2026"
+      },
+      "value": {
+        "it": "a 3 miliardi di dollari o meno; circa 2,5 miliardi entro il primo trimestre 2027",
+        "en": "at or below $3 billion; about $2.5 billion by Q1 2027"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "EBITDA del nucleo degli ingredienti",
+        "en": "Core ingredients EBITDA"
+      },
+      "value": {
+        "it": "circa 1,25 miliardi nel 2026, 320-340 milioni nel quarto trimestre",
+        "en": "about $1.25 billion in 2026, $320-340 million in Q4"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Volumi di Diamond Green Diesel",
+        "en": "Diamond Green Diesel volumes"
+      },
+      "value": {
+        "it": "circa 325 milioni di galloni nel quarto trimestre",
+        "en": "about 325 million gallons in Q4"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Remunerazione degli azionisti",
+        "en": "Shareholder returns"
+      },
+      "value": {
+        "it": "decisione fra dividendo e riacquisti più ampi entro fine anno, una volta a 2,5 miliardi di debito",
+        "en": "a decision between a dividend and larger buybacks by year end, once debt reaches $2.5 billion"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Joint venture con Tessenderlo",
+        "en": "Tessenderlo joint venture"
+      },
+      "value": {
+        "it": "chiusura sperata nel primo trimestre 2027",
+        "en": "closing hoped for in Q1 2027"
+      },
+      "direction": "prima"
+    }
+  ],
+  "qa": [
+    {
+      "question": {
+        "it": "Come gestite il rischio delle coperture con margini così volatili?",
+        "en": "How do you manage hedging risk with such volatile margins?"
+      },
+      "answer_summary": {
+        "it": "Nessuna preoccupazione: senza contabilità a valore di mercato la perdita su una copertura appare in un trimestre e torna come guadagno nel successivo, quando il prodotto si vende.",
+        "en": "No concern: without mark-to-market accounting, a hedge loss shows in one quarter and returns as a gain in the next, when the product is sold."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Quando potrebbe arrivare un dividendo?",
+        "en": "When could a dividend come?"
+      },
+      "answer_summary": {
+        "it": "Una volta sceso il debito a circa 2,5 miliardi, verso il primo trimestre 2027, il consiglio deciderà fra dividendo e riacquisti; annuncio verso fine anno.",
+        "en": "Once debt is down to about $2.5 billion, around Q1 2027, the board will choose between a dividend and buybacks; an announcement towards year end."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Come si compone la guida di EBITDA per il 2026?",
+        "en": "How is the 2026 EBITDA guidance built?"
+      },
+      "answer_summary": {
+        "it": "Circa 1,25 miliardi dal nucleo più Diamond Green Diesel a 1,50-2 $ di margine al gallone su 1,2 miliardi di galloni; i 30 milioni di rettifiche tornano solo in parte.",
+        "en": "About $1.25 billion from the core plus Diamond Green Diesel at $1.50-2 a gallon on 1.2 billion gallons; only part of the $30 million of adjustments comes back."
+      },
+      "directness": 5
+    },
+    {
+      "question": {
+        "it": "I prezzi delle proteine resteranno alti nel 2027?",
+        "en": "Will protein prices stay high in 2027?"
+      },
+      "answer_summary": {
+        "it": "Sì: farina di pesce cara per El Niño e una crescita strutturale del pollame negli Stati Uniti, che consuma farina di soia.",
+        "en": "Yes: fishmeal is expensive because of El Niño, and US poultry, which eats soybean meal, is growing structurally."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Quando arriverà la prossima regola sui volumi di biocarburanti (Set 3)?",
+        "en": "When will the next biofuel volume rule (Set 3) arrive?"
+      },
+      "answer_summary": {
+        "it": "Prima la regola supplementare verso metà del primo trimestre, poi Set 3 probabilmente a metà 2027, per due o tre anni; l'EPA vuole evitare ritardi.",
+        "en": "First the supplemental rule around mid-Q1, then Set 3 probably by mid-2027, for two or three years; the EPA wants to avoid delays."
+      },
+      "directness": 4
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {
+        "it": "Guida",
+        "en": "Guidance"
+      },
+      "from": {
+        "it": "una guida per il solo nucleo degli ingredienti",
+        "en": "guidance for the core ingredients business only"
+      },
+      "to": {
+        "it": "una guida per tutta la società, nucleo più Diamond Green Diesel",
+        "en": "guidance for the whole company, core plus Diamond Green Diesel"
+      },
+      "note": {
+        "it": "Il nucleo è troppo influenzato da Diamond Green Diesel per essere guidato da solo.",
+        "en": "The core is too influenced by Diamond Green Diesel to be guided alone."
+      }
+    },
+    {
+      "topic": {
+        "it": "Capitale",
+        "en": "Capital"
+      },
+      "from": {
+        "it": "priorità alla riduzione del debito",
+        "en": "debt reduction first"
+      },
+      "to": {
+        "it": "«opzioni nel 2027 che non avevamo»: dividendo o riacquisti più aggressivi",
+        "en": "\"options in 2027 we did not have\": a dividend or more aggressive buybacks"
+      },
+      "note": {
+        "it": "Finita la fase di riduzione del debito, si apre la remunerazione degli azionisti.",
+        "en": "With deleveraging ending, shareholder returns open up."
+      }
+    },
+    {
+      "topic": {
+        "it": "Valutazione",
+        "en": "Valuation"
+      },
+      "from": {
+        "it": "nessun commento sul titolo",
+        "en": "no comment on the stock"
+      },
+      "to": {
+        "it": "un multiplo sotto 6 volte l'EBITDA «non ha molto senso», contro 9,2 di media in cinque anni",
+        "en": "a multiple below 6 times EBITDA \"doesn't make a lot of sense\", against a five-year average of 9.2"
+      },
+      "note": {
+        "it": "La direzione dice apertamente che il titolo è sottovalutato.",
+        "en": "Management says openly that the stock is undervalued."
+      }
+    },
+    {
+      "topic": {
+        "it": "Dazi",
+        "en": "Tariffs"
+      },
+      "from": {
+        "it": "dazi brasiliani come fastidio",
+        "en": "Brazilian tariffs as a nuisance"
+      },
+      "to": {
+        "it": "dazi del 50% in Canada da settembre e del 37,5% in Brasile, che toccano grassi e collagene",
+        "en": "50% tariffs in Canada since September and 37.5% in Brazil, hitting fats and collagen"
+      },
+      "note": {
+        "it": "I dazi diventano un freno più concreto sui flussi commerciali.",
+        "en": "Tariffs become a more concrete brake on trade flows."
+      }
+    }
+  ],
+  "file": "DAR_2026Q3.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}

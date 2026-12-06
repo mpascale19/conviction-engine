@@ -1,0 +1,212 @@
+{
+  "ticker": "MANH",
+  "quarter": "T2 '26",
+  "call_date": "2026-07-28",
+  "tone": 78,
+  "tone_why": {
+    "it": "Un trimestre record e una guida alzata. Ricavi 298 milioni di dollari (+9%, +13% senza licenze e manutenzione), cloud +26% a 127 milioni, obbligazioni contrattuali residue (RPO) +23% a 2,47 miliardi e terzo trimestre di fila con ordini record; margine operativo rettificato 34,9% e utile per azione rettificato 1,39 $ (+6%). Alzate le stime 2026 di ricavi, margine, utile per azione e cloud, con l'RPO verso la parte alta del 18-20%. Gli agenti di AI toccano già il 10% dei clienti, con tutti i progetti pilota diventati abbonamenti, e arrivano le «Editions» per i clienti più piccoli. Unici nei: servizi rivisti al ribasso per cambi e Europa, e una ristrutturazione da 8 milioni.",
+    "en": "A record quarter and raised guidance. Revenue $298 million (+9%, +13% excluding license and maintenance), cloud +26% to $127 million, remaining performance obligations (RPO) +23% to $2.47 billion and a third straight quarter of record bookings; adjusted operating margin 34.9% and adjusted EPS $1.39 (+6%). 2026 revenue, margin, EPS and cloud guidance raised, with RPO towards the top of 18-20%. AI agents already reach 10% of customers, with every pilot turning into a subscription, and \"Editions\" arrive for smaller customers. The blemishes: services trimmed on currency and Europe, and an $8 million restructuring."
+  },
+  "guidance": [
+    {
+      "metric": {
+        "it": "Ricavi 2026",
+        "en": "2026 revenue"
+      },
+      "value": {
+        "it": "1,160-1,166 miliardi di dollari, +8% (+11% senza licenze e manutenzione)",
+        "en": "$1.160-1.166 billion, +8% (+11% excluding license and maintenance)"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Utile per azione rettificato 2026",
+        "en": "2026 adjusted EPS"
+      },
+      "value": {
+        "it": "5,44-5,50 $",
+        "en": "$5.44-5.50"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Margine operativo rettificato 2026",
+        "en": "2026 adjusted operating margin"
+      },
+      "value": {
+        "it": "circa 35,1%",
+        "en": "about 35.1%"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Ricavi cloud 2026",
+        "en": "2026 cloud revenue"
+      },
+      "value": {
+        "it": "505,5 milioni al centro, +24%",
+        "en": "$505.5 million at the midpoint, +24%"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "RPO a fine 2026",
+        "en": "RPO at end-2026"
+      },
+      "value": {
+        "it": "verso la parte alta di 2,62-2,68 miliardi (+18-20%)",
+        "en": "towards the top of $2.62-2.68 billion (+18-20%)"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Ricavi da servizi 2026",
+        "en": "2026 services revenue"
+      },
+      "value": {
+        "it": "+2% a 513,5 milioni, 4,5 milioni in meno per cambi e progetti europei",
+        "en": "+2% to $513.5 million, $4.5 million lower on currency and European projects"
+      },
+      "direction": "ridotta"
+    }
+  ],
+  "qa": [
+    {
+      "question": {
+        "it": "Quanto varranno gli abbonamenti agli agenti di AI nel secondo semestre?",
+        "en": "How much will AI agent subscriptions be worth in the second half?"
+      },
+      "answer_summary": {
+        "it": "Troppo presto per dirlo: un solo trimestre di vendite; circa il 10% della base è in prova o abbonata e il contributo resta piccolo nel 2026.",
+        "en": "Too early to say: only one quarter of selling; about 10% of the base is piloting or subscribed and the contribution stays small in 2026."
+      },
+      "directness": 2
+    },
+    {
+      "question": {
+        "it": "Le Editions rischiano di disturbare la forza vendita?",
+        "en": "Could Editions disrupt the sales force?"
+      },
+      "answer_summary": {
+        "it": "No: si vendono le stesse operazioni agli stessi clienti, ma sulla piattaforma Active invece del prodotto Scale; con il tempo si apre la fascia più piccola del mercato.",
+        "en": "No: the same deals go to the same customers, but on the Active platform instead of the Scale product; over time the smaller end of the market opens up."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Avete anticipato ordini nel secondo trimestre?",
+        "en": "Did you pull deals into the second quarter?"
+      },
+      "answer_summary": {
+        "it": "No, nessun effetto di calendario: crescono il numero di operazioni grazie agli investimenti commerciali di un anno fa.",
+        "en": "No timing effect: deal volume is growing thanks to the sales investments made a year ago."
+      },
+      "directness": 5
+    },
+    {
+      "question": {
+        "it": "Quanta strada resta nel passaggio dei clienti al cloud?",
+        "en": "How much is left in the customer move to the cloud?"
+      },
+      "answer_summary": {
+        "it": "Le conversioni sono oltre il 40% dei nuovi ordini cloud ma meno del 2% della base; meno del 25% ha iniziato il passaggio.",
+        "en": "Conversions are over 40% of new cloud bookings but under 2% of the base; under 25% has started the move."
+      },
+      "directness": 5
+    },
+    {
+      "question": {
+        "it": "I risparmi della ristrutturazione arriveranno al margine?",
+        "en": "Will restructuring savings reach the margin?"
+      },
+      "answer_summary": {
+        "it": "Non nel 2026: vengono reinvestiti in vendite e marketing e assorbiti da premi più alti; sul 2027 indicazioni più avanti.",
+        "en": "Not in 2026: they are reinvested in sales and marketing and absorbed by higher bonuses; guidance on 2027 later."
+      },
+      "directness": 4
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {
+        "it": "Offerta",
+        "en": "Offering"
+      },
+      "from": {
+        "it": "un unico prodotto completo per le catene logistiche più complesse",
+        "en": "one full product for the most complex supply chains"
+      },
+      "to": {
+        "it": "tre «Editions» (Essentials, Enterprise, Enterprise Premier) sulla stessa piattaforma",
+        "en": "three \"Editions\" (Essentials, Enterprise, Enterprise Premier) on the same platform"
+      },
+      "note": {
+        "it": "Si allarga il mercato servibile alle aziende e ai siti più piccoli.",
+        "en": "The serviceable market widens to smaller companies and sites."
+      }
+    },
+    {
+      "topic": {
+        "it": "Intelligenza artificiale",
+        "en": "Artificial intelligence"
+      },
+      "from": {
+        "it": "un programma di prova per i primi clienti",
+        "en": "an early adopter programme"
+      },
+      "to": {
+        "it": "il 10% della base in prova o abbonata, conversione del 100%, oltre 50 agenti di base",
+        "en": "10% of the base piloting or subscribed, 100% conversion, over 50 base agents"
+      },
+      "note": {
+        "it": "L'AI diventa un prodotto che si vende.",
+        "en": "AI becomes a product that sells."
+      }
+    },
+    {
+      "topic": {
+        "it": "Ordini",
+        "en": "Bookings"
+      },
+      "from": {
+        "it": "dubbi sui cambi nella forza vendita",
+        "en": "doubts over the sales force changes"
+      },
+      "to": {
+        "it": "tre trimestri di fila di ordini record",
+        "en": "three straight quarters of record bookings"
+      },
+      "note": {
+        "it": "La riorganizzazione commerciale dà risultati.",
+        "en": "The sales reorganisation is paying off."
+      }
+    },
+    {
+      "topic": {
+        "it": "Partner",
+        "en": "Partners"
+      },
+      "from": {
+        "it": "vendita diretta",
+        "en": "direct selling"
+      },
+      "to": {
+        "it": "operazioni portate dai partner quadruplicate nel semestre, consulenti certificati raddoppiati",
+        "en": "partner-sourced deals up fourfold in the half, certified consultants doubled"
+      },
+      "note": {
+        "it": "I partner diventano un canale per il mercato medio.",
+        "en": "Partners become a channel to the mid-market."
+      }
+    }
+  ],
+  "file": "MANH_2026Q2.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}

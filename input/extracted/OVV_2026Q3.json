@@ -1,0 +1,212 @@
+{
+  "ticker": "OVV",
+  "quarter": "T3 '26",
+  "call_date": "2026-11-03",
+  "tone": 72,
+  "tone_why": {
+    "it": "Un buon trimestre e un'acquisizione a buon prezzo. Flusso di cassa 4,51 $ per azione e cassa libera 680 milioni di dollari, entrambi sopra le attese, investimenti sotto la guida e produzione totale appena sopra il centro; il 69% della cassa libera torna agli azionisti. Comprata Logan Energy nel Montney: 420 pozzi potenziali a 1,5 milioni ciascuno, 20.000 barili equivalenti al giorno e circa 60 milioni l'anno di sinergie. Guida 2026 invariata, petrolio per azione +8-9% grazie ai riacquisti e un nuovo sconto fiscale canadese da circa 100 milioni nel 2027. Note negative: petrolio e condensati appena sotto la guida per royalty canadesi più alte e un impianto di terzi fermo, debito netto salito a 3,4 miliardi.",
+    "en": "A good quarter and a well-priced acquisition. Cash flow $4.51 a share and free cash flow $680 million, both above expectations, capital below guidance and total output just above the midpoint; 69% of free cash goes back to shareholders. Logan Energy bought in the Montney: 420 potential wells at $1.5 million each, 20,000 barrels of oil equivalent a day and about $60 million a year of synergies. 2026 guidance unchanged, oil per share +8-9% thanks to buybacks and a new Canadian tax deduction worth about $100 million in 2027. Negatives: oil and condensate just below guidance on higher Canadian royalties and a third-party plant outage, net debt up to $3.4 billion."
+  },
+  "guidance": [
+    {
+      "metric": {
+        "it": "Petrolio e condensati 2026",
+        "en": "2026 oil and condensate"
+      },
+      "value": {
+        "it": "210.000-212.000 barili al giorno",
+        "en": "210,000-212,000 barrels a day"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Produzione quarto trimestre",
+        "en": "Q4 production"
+      },
+      "value": {
+        "it": "circa 628.000 barili equivalenti al giorno, di cui 205.000 di petrolio e condensati",
+        "en": "about 628,000 barrels of oil equivalent a day, 205,000 of oil and condensate"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Investimenti",
+        "en": "Capital"
+      },
+      "value": {
+        "it": "programma 2026 invariato, circa 575 milioni nel quarto trimestre, 50 milioni spostati dal Montney al Permiano",
+        "en": "2026 programme unchanged, about $575 million in Q4, $50 million moved from the Montney to the Permian"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Restituzione agli azionisti 2026",
+        "en": "2026 shareholder returns"
+      },
+      "value": {
+        "it": "almeno il 60% della cassa libera, anche dopo Logan",
+        "en": "at least 60% of free cash flow, even after Logan"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Debito netto",
+        "en": "Net debt"
+      },
+      "value": {
+        "it": "sotto i 4 miliardi a fine primo trimestre 2027, dopo la chiusura di Logan",
+        "en": "below $4 billion at end-Q1 2027, after Logan closes"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Imposte 2027",
+        "en": "2027 taxes"
+      },
+      "value": {
+        "it": "circa 100 milioni di risparmio dalla nuova deduzione canadese",
+        "en": "about $100 million saved from the new Canadian deduction"
+      },
+      "direction": "prima"
+    }
+  ],
+  "qa": [
+    {
+      "question": {
+        "it": "Su Logan metterete una o due trivelle in più?",
+        "en": "Will you put one or two extra rigs on Logan?"
+      },
+      "answer_summary": {
+        "it": "Una subito dopo la chiusura, una seconda in valutazione per il 2027: porterebbe a otto nel Montney e a crescita della produzione; circa 200 milioni l'anno per trivella.",
+        "en": "One right after closing, a second under review for 2027: it would mean eight in the Montney and production growth; about $200 million a year per rig."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Quando riparte l'impianto Albright e quanto vi costa?",
+        "en": "When does the Albright plant restart and what does it cost you?"
+      },
+      "answer_summary": {
+        "it": "Dovrebbe ripartire entro fine anno; l'effetto è stato limitato a circa 3.000 barili al giorno e la guida ipotizza che resti fermo fino a dicembre.",
+        "en": "It should restart by year end; the effect was held to about 3,000 barrels a day and guidance assumes it stays down until December."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Che crescita volete nel 2027?",
+        "en": "What growth do you want in 2027?"
+      },
+      "answer_summary": {
+        "it": "Crescita bassa a una cifra della produzione con l'efficienza, portata a una cifra alta per azione con i riacquisti; contratti dei servizi 2027 già fissati in anticipo.",
+        "en": "Low single-digit production growth from efficiency, lifted to high single digits per share with buybacks; 2027 service contracts already locked in early."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Alzerete il dividendo di base?",
+        "en": "Will you raise the base dividend?"
+      },
+      "answer_summary": {
+        "it": "La capacità c'è, finora si sono preferiti riacquisti, acquisizioni piccole e riduzione del debito; il consiglio ne parla ogni trimestre.",
+        "en": "The capacity is there; so far buybacks, small acquisitions and debt reduction have been preferred; the board discusses it every quarter."
+      },
+      "directness": 3
+    },
+    {
+      "question": {
+        "it": "Quanto durerà il guadagno extra dallo zolfo?",
+        "en": "How long will the extra sulphur gain last?"
+      },
+      "answer_summary": {
+        "it": "Dipende dai flussi interrotti nel Golfo Persico: nel quarto trimestre resta una parte dei 75 milioni del terzo, ma meno.",
+        "en": "It depends on disrupted Persian Gulf flows: Q4 keeps part of Q3's $75 million, but less."
+      },
+      "directness": 3
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {
+        "it": "Inventario",
+        "en": "Inventory"
+      },
+      "from": {
+        "it": "mantenere la durata dei pozzi disponibili",
+        "en": "sustaining drilling inventory life"
+      },
+      "to": {
+        "it": "quasi 1.600 nuovi pozzi potenziali aggiunti nel 2026 a costi bassi",
+        "en": "almost 1,600 new potential wells added in 2026 at low cost"
+      },
+      "note": {
+        "it": "La società si presenta come compratore disciplinato con un vantaggio sui costi.",
+        "en": "The company presents itself as a disciplined buyer with a cost edge."
+      }
+    },
+    {
+      "topic": {
+        "it": "Dati",
+        "en": "Data"
+      },
+      "from": {
+        "it": "innovazione nelle operazioni",
+        "en": "innovation in operations"
+      },
+      "to": {
+        "it": "un archivio privato su quasi metà dei pozzi del Midland Basin e modelli di AI come «fossato» difficile da copiare",
+        "en": "a private dataset on almost half the Midland Basin's wells and AI models as a \"moat\" hard to copy"
+      },
+      "note": {
+        "it": "Il vantaggio competitivo viene spiegato con i dati.",
+        "en": "The competitive edge is explained through data."
+      }
+    },
+    {
+      "topic": {
+        "it": "Canada",
+        "en": "Canada"
+      },
+      "from": {
+        "it": "rischi regolatori da gestire",
+        "en": "regulatory risks to manage"
+      },
+      "to": {
+        "it": "riforme favorevoli, una nuova deduzione fiscale e il condensato canadese «mai così favorevole»",
+        "en": "favourable reforms, a new tax deduction and Canadian condensate \"never more favourable\""
+      },
+      "note": {
+        "it": "Il Canada passa da rischio a vantaggio.",
+        "en": "Canada moves from risk to advantage."
+      }
+    },
+    {
+      "topic": {
+        "it": "Crescita",
+        "en": "Growth"
+      },
+      "from": {
+        "it": "nessuna crescita, solo efficienza",
+        "en": "no growth, efficiency only"
+      },
+      "to": {
+        "it": "una seconda trivella su Logan porterebbe crescita della produzione nel Montney",
+        "en": "a second rig on Logan would bring Montney production growth"
+      },
+      "note": {
+        "it": "Si apre la porta a crescere, non solo a mantenere.",
+        "en": "The door opens to growing, not just sustaining."
+      }
+    }
+  ],
+  "file": "OVV_2026Q3.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}

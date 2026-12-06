@@ -1,0 +1,212 @@
+{
+  "ticker": "PRVA",
+  "quarter": "T3 '26",
+  "call_date": "2026-11-05",
+  "tone": 77,
+  "tone_why": {
+    "it": "Un trimestre forte e una guida alzata su tutto. Medici collegati +12,2% (5.893), vite in contratti a valore +19,2%, incassi degli studi +12% e EBITDA rettificato +21,9% nei nove mesi, al 28,8% del margine di cura. Le stime 2026 salgono sopra la parte alta di quelle iniziali per tutte le voci, con un EBITDA atteso +23,9%. Acquisita per 36 milioni un'organizzazione con 36.000 assistiti Medicare; esce dal Montana con Surgery Partners senza effetti sull'EBITDA. Oltre 520 milioni di cassa a fine anno e nessun debito, con la porta aperta a restituire capitale. Unico ritocco: la conversione in cassa scende al 70% dell'EBITDA.",
+    "en": "A strong quarter and guidance raised across the board. Implemented providers +12.2% (5,893), value-based lives +19.2%, practice collections +12% and adjusted EBITDA +21.9% over nine months, at 28.8% of care margin. 2026 guidance rises above the top of the initial range for every line, with EBITDA expected +23.9%. A Medicare organisation with 36,000 attributed lives bought for $36 million; the Montana partnership with Surgery Partners ends with no EBITDA impact. Over $520 million of cash at year end and no debt, with the door open to returning capital. One trim: cash conversion drops to 70% of EBITDA."
+  },
+  "guidance": [
+    {
+      "metric": {
+        "it": "EBITDA rettificato 2026",
+        "en": "2026 adjusted EBITDA"
+      },
+      "value": {
+        "it": "+23,9% al centro, sopra la parte alta della guida iniziale",
+        "en": "+23.9% at the midpoint, above the top of the initial guidance"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Incassi degli studi e margine di cura 2026",
+        "en": "2026 practice collections and care margin"
+      },
+      "value": {
+        "it": "+13,1% e +16,3% al centro",
+        "en": "+13.1% and +16.3% at the midpoint"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Medici collegati a fine 2026",
+        "en": "Implemented providers at end-2026"
+      },
+      "value": {
+        "it": "6.000, la parte alta della guida iniziale (+11,5%)",
+        "en": "6,000, the top of the initial guidance (+11.5%)"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Vite attribuite 2026",
+        "en": "2026 attributed lives"
+      },
+      "value": {
+        "it": "+9,2% al centro",
+        "en": "+9.2% at the midpoint"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Conversione in cassa",
+        "en": "Cash conversion"
+      },
+      "value": {
+        "it": "circa il 70% dell'EBITDA, poi 70-75% come contribuente pieno (prima 70-80%)",
+        "en": "about 70% of EBITDA, then 70-75% as a full taxpayer (previously 70-80%)"
+      },
+      "direction": "ridotta"
+    },
+    {
+      "metric": {
+        "it": "Cassa a fine 2026",
+        "en": "Cash at end-2026"
+      },
+      "value": {
+        "it": "almeno 520 milioni di dollari, senza debito",
+        "en": "at least $520 million, with no debt"
+      },
+      "direction": "prima"
+    }
+  ],
+  "qa": [
+    {
+      "question": {
+        "it": "Perché l'acquisizione di American Choice e perché uscire dal Montana?",
+        "en": "Why buy American Choice, and why leave Montana?"
+      },
+      "answer_summary": {
+        "it": "Venditori in difficoltà offrono attività a multipli molto bassi; il Montana era piccolo, senza la densità voluta, e il partner ha cambiato priorità con la sua vendita.",
+        "en": "Sellers under pressure offer assets at very low multiples; Montana was small, without the desired density, and the partner changed priorities with its sale."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Quali attività vicine o acquisizioni trasformative avete in mente?",
+        "en": "Which adjacent businesses or transformative deals do you have in mind?"
+      },
+      "answer_summary": {
+        "it": "Gruppi con medici dipendenti, servizi ambulatoriali, cure a domicilio e virtuali; capacità di 800-900 milioni per acquisizioni, ma l'asticella per operazioni grandi è altissima.",
+        "en": "Groups with employed physicians, ambulatory services, home and virtual care; $800-900 million of capacity for deals, but the bar for large ones is very high."
+      },
+      "directness": 3
+    },
+    {
+      "question": {
+        "it": "L'EBITDA può crescere oltre il 20% anche l'anno prossimo?",
+        "en": "Can EBITDA grow over 20% again next year?"
+      },
+      "answer_summary": {
+        "it": "Nessuna cifra per il 2027, ma il margine sul margine di cura va verso il 30% a breve e verso la parte alta del 30-35% nel tempo; nessun motivo per tornare indietro.",
+        "en": "No 2027 figure, but the margin on care margin heads to 30% soon and to the top of 30-35% over time; no reason to go backwards."
+      },
+      "directness": 3
+    },
+    {
+      "question": {
+        "it": "Perché la conversione dell'EBITDA in cassa scende al 70%?",
+        "en": "Why does EBITDA-to-cash conversion drop to 70%?"
+      },
+      "answer_summary": {
+        "it": "Tempi dei pagamenti del programma MSSP e una società che ora paga tutte le tasse (aliquota circa 27%); obiettivo 70-75% in futuro.",
+        "en": "Timing of MSSP payments and a company now paying full tax (about a 27% rate); a 70-75% target going forward."
+      },
+      "directness": 5
+    },
+    {
+      "question": {
+        "it": "Con le azioni a questi multipli, pensate di restituire capitale?",
+        "en": "With the shares at these multiples, will you return capital?"
+      },
+      "answer_summary": {
+        "it": "Le acquisizioni restano l'uso migliore, ma senza operazioni l'asticella per restituire capitale è più bassa; deciderà il consiglio.",
+        "en": "Acquisitions remain the best use, but without deals the bar for returning capital is lower; the board will decide."
+      },
+      "directness": 3
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {
+        "it": "Crescita",
+        "en": "Growth"
+      },
+      "from": {
+        "it": "crescita organica come motore",
+        "en": "organic growth as the engine"
+      },
+      "to": {
+        "it": "cinque pilastri, fra cui acquisizioni e nuove linee di attività, anche trasformative",
+        "en": "five pillars, including acquisitions and new lines of business, even transformative ones"
+      },
+      "note": {
+        "it": "Si apre la strada a un'espansione oltre il modello di oggi.",
+        "en": "The way opens to expansion beyond today's model."
+      }
+    },
+    {
+      "topic": {
+        "it": "Partner",
+        "en": "Partners"
+      },
+      "from": {
+        "it": "partnership con gruppi ospedalieri e chirurgici per entrare negli stati",
+        "en": "partnerships with hospital and surgical groups to enter states"
+      },
+      "to": {
+        "it": "«l'asticella per diluire la proprietà in un mercato è altissima»: si preferisce fare da soli",
+        "en": "\"the bar to dilute ownership in a market is very high\": going alone is preferred"
+      },
+      "note": {
+        "it": "Con più cassa, la società vuole controllare i mercati da sola.",
+        "en": "With more cash, the company wants to control markets on its own."
+      }
+    },
+    {
+      "topic": {
+        "it": "Capitale",
+        "en": "Capital"
+      },
+      "from": {
+        "it": "cassa per acquisizioni",
+        "en": "cash for acquisitions"
+      },
+      "to": {
+        "it": "senza acquisizioni, restituire capitale diventa un'opzione concreta",
+        "en": "without acquisitions, returning capital becomes a real option"
+      },
+      "note": {
+        "it": "Primo segnale di possibili riacquisti.",
+        "en": "A first sign of possible buybacks."
+      }
+    },
+    {
+      "topic": {
+        "it": "Medicare Advantage",
+        "en": "Medicare Advantage"
+      },
+      "from": {
+        "it": "prudenza dopo anni di scossoni",
+        "en": "caution after years of upheaval"
+      },
+      "to": {
+        "it": "«molto proiettati in avanti» ora che i pagatori si sono assestati",
+        "en": "\"very forward-leaning\" now that payers have settled"
+      },
+      "note": {
+        "it": "Più disponibilità a prendere rischio nei contratti con le assicurazioni.",
+        "en": "More willingness to take risk in insurer contracts."
+      }
+    }
+  ],
+  "file": "PRVA_2026Q3.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}

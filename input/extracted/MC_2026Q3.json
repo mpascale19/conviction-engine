@@ -1,0 +1,201 @@
+{
+  "ticker": "MC",
+  "quarter": "T3 '26",
+  "call_date": "2026-11-05",
+  "tone": 70,
+  "tone_why": {
+    "it": "Un buon trimestre in un mercato nervoso. Ricavi 426 milioni di dollari (+13%), primi nove mesi record a 1,15 miliardi (+10%), fusioni e acquisizioni +40% e ristrutturazioni fra i trimestri migliori di sempre; commissione media per operazione record. Nuovi mandati e operazioni annunciate +20% sull'anno, portafoglio totale ai massimi, 24 nuovi managing director nell'anno. Il tono resta prudente: mercati dei capitali più deboli per la volatilità, rapporto dei compensi fermo al 65,8%, costi non legati al personale +19% e un'aliquota fiscale che dal 2027 salirà di qualche punto. La call cade due giorni dopo le elezioni di metà mandato, con la borsa in calo sui timori per l'AI.",
+    "en": "A good quarter in a nervous market. Revenue $426 million (+13%), a record first nine months at $1.15 billion (+10%), M&A +40% and restructuring among its best quarters ever; record average fee per deal. New business and announced deals +20% on the year, total pipeline at a high, 24 new managing directors this year. The tone stays cautious: capital markets weaker on volatility, the compensation ratio stuck at 65.8%, non-compensation costs +19% and a tax rate that will rise a few points from 2027. The call comes two days after the midterm elections, with stocks falling on AI fears."
+  },
+  "guidance": [
+    {
+      "metric": {
+        "it": "Costi non legati al personale 2026",
+        "en": "2026 non-compensation expenses"
+      },
+      "value": {
+        "it": "circa +19% sull'anno, nella fascia «high teens» detta da inizio anno",
+        "en": "about +19% on the year, in the high teens flagged since the start of the year"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Rapporto dei compensi 2026",
+        "en": "2026 compensation ratio"
+      },
+      "value": {
+        "it": "in calo entro fine anno rispetto al 65,8% dei nove mesi",
+        "en": "lower by year end than the nine-month 65.8%"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Aliquota fiscale 2027",
+        "en": "2027 tax rate"
+      },
+      "value": {
+        "it": "qualche punto in più per la norma 162(m), con un margine di un paio di punti",
+        "en": "a few points higher from the 162(m) rule, give or take a point or two"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Dividendo trimestrale",
+        "en": "Quarterly dividend"
+      },
+      "value": {
+        "it": "0,65 $ per azione, invariato",
+        "en": "$0.65 per share, unchanged"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Assunzioni",
+        "en": "Hiring"
+      },
+      "value": {
+        "it": "11 managing director ancora in arrivo fra fine 2026 e 2027",
+        "en": "11 more managing directors arriving between late 2026 and 2027"
+      },
+      "direction": "prima"
+    }
+  ],
+  "qa": [
+    {
+      "question": {
+        "it": "La volatilità di questi giorni allunga i tempi di chiusura delle operazioni?",
+        "en": "Does this week's volatility lengthen deal timelines?"
+      },
+      "answer_summary": {
+        "it": "Dipende dal tipo: le operazioni annunciate e le ristrutturazioni si chiudono quasi sempre, i mercati dei capitali dipendono dal mercato; si stanno ancora valutando le ultime 48 ore.",
+        "en": "It depends on the type: announced deals and restructurings almost always close, capital markets depend on the market; the last 48 hours are still being assessed."
+      },
+      "directness": 3
+    },
+    {
+      "question": {
+        "it": "Le ristrutturazioni passeranno dalla gestione del debito ai fallimenti veri?",
+        "en": "Will restructuring shift from liability management to real bankruptcies?"
+      },
+      "answer_summary": {
+        "it": "Con i finanziatori meno disposti a prorogare le scadenze ci si aspetta più ristrutturazioni tradizionali; lo stesso team segue entrambe.",
+        "en": "With lenders less willing to extend maturities, more traditional restructurings are expected; the same team handles both."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Riuscirete a ridurre il rapporto dei compensi quest'anno e nel 2027?",
+        "en": "Will you lower the compensation ratio this year and in 2027?"
+      },
+      "answer_summary": {
+        "it": "Per il 2026 sì, entro fine anno; sul 2027 nessuna indicazione.",
+        "en": "For 2026 yes, by year end; no indication for 2027."
+      },
+      "directness": 3
+    },
+    {
+      "question": {
+        "it": "Quanto pesa la nuova norma fiscale 162(m) dal 2027?",
+        "en": "How much will the new 162(m) tax rule weigh from 2027?"
+      },
+      "answer_summary": {
+        "it": "Qualche punto in più sull'aliquota, con un margine di un paio di punti; dettagli alla prossima call.",
+        "en": "A few more points on the tax rate, give or take a point or two; details at the next call."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Cosa succede se rallentano gli investimenti nei data center?",
+        "en": "What happens if data-center investment slows?"
+      },
+      "answer_summary": {
+        "it": "Ne soffrirebbero finanziamenti e alcune fusioni, ne guadagnerebbero le ristrutturazioni e i settori tradizionali, oggi oscurati dall'AI.",
+        "en": "Financing and some M&A would suffer, restructuring and traditional sectors, now overshadowed by AI, would gain."
+      },
+      "directness": 3
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {
+        "it": "Rischi",
+        "en": "Risks"
+      },
+      "from": {
+        "it": "fondamentali delle fusioni solidi",
+        "en": "solid M&A fundamentals"
+      },
+      "to": {
+        "it": "attenzione a volatilità, tensioni geopolitiche, tassi più alti e dubbi sul finanziamento delle infrastrutture AI",
+        "en": "watching volatility, geopolitical tension, higher rates and doubts over AI infrastructure financing"
+      },
+      "note": {
+        "it": "L'elenco dei rischi si allunga, anche se l'attività resta forte.",
+        "en": "The list of risks grows, even though activity stays strong."
+      }
+    },
+    {
+      "topic": {
+        "it": "Portafoglio",
+        "en": "Pipeline"
+      },
+      "from": {
+        "it": "crescita molto forte rispetto all'anno prima",
+        "en": "very strong growth on the year before"
+      },
+      "to": {
+        "it": "nuovi mandati e operazioni annunciate +20%, portafoglio totale record",
+        "en": "new business and announced deals +20%, total pipeline at a record"
+      },
+      "note": {
+        "it": "La crescita del portafoglio rallenta ma resta ai massimi.",
+        "en": "Pipeline growth slows but stays at a high."
+      }
+    },
+    {
+      "topic": {
+        "it": "Software",
+        "en": "Software"
+      },
+      "from": {
+        "it": "il «SaaSpocalypse» di inizio anno",
+        "en": "the early-year \"SaaSpocalypse\""
+      },
+      "to": {
+        "it": "differenziazione fra società di software, prime operazioni nella cybersicurezza e lavoro preparatorio sul debito delle più indebitate",
+        "en": "differentiation between software companies, first deals in cybersecurity and preparatory work on the debt of the most leveraged"
+      },
+      "note": {
+        "it": "Il settore si riapre a pezzi e porta lavoro di ristrutturazione.",
+        "en": "The sector reopens in pieces and brings restructuring work."
+      }
+    },
+    {
+      "topic": {
+        "it": "Intelligenza artificiale",
+        "en": "Artificial intelligence"
+      },
+      "from": {
+        "it": "investimenti nell'AI",
+        "en": "investing in AI"
+      },
+      "to": {
+        "it": "costi in crescita da tenere sotto controllo, consumo a token in arrivo, efficienze nell'organizzazione",
+        "en": "rising costs to keep in check, token-based consumption ahead, efficiencies in the organisation"
+      },
+      "note": {
+        "it": "L'AI passa da promessa a voce di costo da giustificare.",
+        "en": "AI moves from promise to a cost line to justify."
+      }
+    }
+  ],
+  "file": "MC_2026Q3.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}

@@ -1,0 +1,212 @@
+{
+  "ticker": "KN",
+  "quarter": "T3 '26",
+  "call_date": "2026-10-22",
+  "tone": 79,
+  "tone_why": {
+    "it": "Un trimestre molto forte. Ricavi 184 milioni di dollari (+20% sull'anno, sopra la parte alta della forchetta), utile per azione 0,38 $ e cassa operativa 45 milioni, entrambi in cima alla guida. Precision Devices +33% con un rapporto ordini/fatturato di 1,5 e quasi 180 milioni di ordini. La società aggiunge capacità perché è vicina al limite, alza la spesa in investimenti al 5-7% dei ricavi nel 2027 e dice che la crescita supererà i target dell'Investor Day 2025. Unico freno: il primo semestre 2027 sarà piatto in sequenza per mancanza di capacità e per la fine della fornitura di stampaggio.",
+    "en": "A very strong quarter. Revenue $184 million (+20% on the year, above the top of the range), EPS $0.38 and operating cash $45 million, both at the top of guidance. Precision Devices +33% with a 1.5 book-to-bill and nearly $180 million of orders. The company is adding capacity because it is close to its limit, raises capital spending to 5-7% of revenue in 2027 and says growth will beat its 2025 Investor Day targets. The one brake: the first half of 2027 will be flat sequentially for lack of capacity and the end of the stamping supply."
+  },
+  "guidance": [
+    {
+      "metric": {
+        "it": "Ricavi quarto trimestre 2026",
+        "en": "Q4 2026 revenue"
+      },
+      "value": {
+        "it": "180-190 milioni di dollari, +14% sull'anno al centro",
+        "en": "$180-190 million, +14% on the year at the midpoint"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Utile per azione quarto trimestre 2026",
+        "en": "Q4 2026 EPS"
+      },
+      "value": {
+        "it": "0,39-0,43 $, +14% al centro",
+        "en": "$0.39-0.43, +14% at the midpoint"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Crescita 2026",
+        "en": "2026 growth"
+      },
+      "value": {
+        "it": "ricavi +16% e EBITDA rettificato +24%, ben sopra i target dell'Investor Day",
+        "en": "revenue +16% and adjusted EBITDA +24%, well above the Investor Day targets"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Crescita organica 2027",
+        "en": "2027 organic growth"
+      },
+      "value": {
+        "it": "sopra i target di ricavi dell'Investor Day di maggio 2025",
+        "en": "above the May 2025 Investor Day revenue targets"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Investimenti 2027",
+        "en": "2027 capital spending"
+      },
+      "value": {
+        "it": "5-7% dei ricavi, sopra il 3-5% storico, per la capacità",
+        "en": "5-7% of revenue, above the historic 3-5%, for capacity"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Cassa operativa quarto trimestre 2026",
+        "en": "Q4 2026 operating cash"
+      },
+      "value": {
+        "it": "60-70 milioni di dollari",
+        "en": "$60-70 million"
+      },
+      "direction": "prima"
+    }
+  ],
+  "qa": [
+    {
+      "question": {
+        "it": "Che visibilità avete sul primo semestre 2027?",
+        "en": "What visibility do you have on the first half of 2027?"
+      },
+      "answer_summary": {
+        "it": "Ordini già programmati nel primo semestre, ma la capacità è al limite: forte crescita sull'anno, sequenza piatta per Precision Devices e un po' in calo per MSA, che perde lo stampaggio (2-3% di ricavi).",
+        "en": "Orders already scheduled into the first half, but capacity is at its limit: strong growth on the year, flat sequentially for Precision Devices and slightly down for MSA, which loses stamping (2-3% of revenue)."
+      },
+      "directness": 5
+    },
+    {
+      "question": {
+        "it": "Quanto di questa domanda è scorta di sicurezza dei clienti, come nel 2022?",
+        "en": "How much of this demand is customer safety stock, as in 2022?"
+      },
+      "answer_summary": {
+        "it": "Poca: medicale e difesa (circa il 60%) sono sostenibili, la difesa può accelerare, i distributori non hanno scorte in eccesso; l'unico dubbio è l'industriale, come i macchinari per semiconduttori.",
+        "en": "Little: medical and defence (about 60%) are sustainable, defence may accelerate, distributors hold no excess inventory; the only doubt is industrial, such as semiconductor equipment."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Come si muovono i margini lordi verso il 2027?",
+        "en": "How do gross margins move into 2027?"
+      },
+      "answer_summary": {
+        "it": "Fine 2026 appena sopra il 46%, obiettivo +100 punti base l'anno con prezzi, utilizzo degli impianti e produttività; EBITDA dal 25% al 30% in due-tre anni.",
+        "en": "End of 2026 just above 46%, a target of +100 basis points a year from price, utilisation and productivity; EBITDA from 25% to 30% in two to three years."
+      },
+      "directness": 5
+    },
+    {
+      "question": {
+        "it": "Quali nuove piattaforme porteranno ricavi per prime?",
+        "en": "Which new platforms will bring revenue first?"
+      },
+      "answer_summary": {
+        "it": "Micro Solutions: da circa 3 milioni nel 2026 a oltre 5 nel 2027 e oltre 10 nel 2028; poi condensatori pulse power, attenuatori e induttori. Numeri più precisi nel nuovo anno.",
+        "en": "Micro Solutions: from about $3 million in 2026 to over $5 million in 2027 and over $10 million in 2028; then pulse power capacitors, attenuators and inductors. Firmer numbers in the new year."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Dopo l'ordine dell'energia da 75 milioni ne arriveranno altri?",
+        "en": "After the $75 million energy order, will more follow?"
+      },
+      "answer_summary": {
+        "it": "Probabile un altro ordine simile, forse con una piccola pausa; restano 6-7 trimestri di consegne e il potenziale è nel 2028-2029.",
+        "en": "Another similar order is likely, perhaps after a small gap; 6-7 quarters of deliveries remain and the upside is in 2028-2029."
+      },
+      "directness": 3
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {
+        "it": "Capacità",
+        "en": "Capacity"
+      },
+      "from": {
+        "it": "crescita della domanda",
+        "en": "demand growth"
+      },
+      "to": {
+        "it": "«vicini al limite di capacità», impianti in aggiunta su quasi tutte le linee",
+        "en": "\"close to capacity constraint\", capacity being added on almost every line"
+      },
+      "note": {
+        "it": "La domanda supera ciò che la società riesce a produrre fino al 2027.",
+        "en": "Demand exceeds what the company can produce until 2027."
+      }
+    },
+    {
+      "topic": {
+        "it": "Target",
+        "en": "Targets"
+      },
+      "from": {
+        "it": "i target dell'Investor Day di maggio 2025",
+        "en": "the May 2025 Investor Day targets"
+      },
+      "to": {
+        "it": "crescita 2026 e 2027 ben oltre quei target",
+        "en": "2026 and 2027 growth well beyond those targets"
+      },
+      "note": {
+        "it": "Gli obiettivi di medio periodo sono superati in anticipo.",
+        "en": "The medium-term goals are beaten early."
+      }
+    },
+    {
+      "topic": {
+        "it": "Investimenti",
+        "en": "Capital spending"
+      },
+      "from": {
+        "it": "3-5% dei ricavi, il livello storico",
+        "en": "3-5% of revenue, the historic level"
+      },
+      "to": {
+        "it": "5-7% dei ricavi nel 2027",
+        "en": "5-7% of revenue in 2027"
+      },
+      "note": {
+        "it": "Più spesa per la capacità, segno di fiducia nella domanda.",
+        "en": "More spending on capacity, a sign of confidence in demand."
+      }
+    },
+    {
+      "topic": {
+        "it": "Crescita",
+        "en": "Growth"
+      },
+      "from": {
+        "it": "il nucleo dei prodotti e dei mercati",
+        "en": "the core products and markets"
+      },
+      "to": {
+        "it": "«la prossima fase di crescita oltre il nucleo», con un mercato servibile più grande",
+        "en": "\"the next phase of growth beyond the core\", with a larger serviceable market"
+      },
+      "note": {
+        "it": "Si prepara un racconto nuovo per il prossimo Investor Day.",
+        "en": "A new story is being prepared for the next Investor Day."
+      }
+    }
+  ],
+  "file": "KN_2026Q3.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}
