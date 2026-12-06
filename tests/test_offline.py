@@ -2675,7 +2675,14 @@ sources.submissions = lambda cik: {"addresses": {"business": {"city": "HAMILTON"
 _h2 = sources.hq("2")
 sources.submissions = lambda cik: {}
 _h3 = sources.hq("3")
+sources.submissions = lambda cik: {"addresses": {"business": {"city": "GALWAY", "stateOrCountry": None, "stateOrCountryDescription": None,
+                                                              "isForeignLocation": 1, "country": "Ireland", "countryCode": "L2"}}}
+_h4 = sources.hq("4")
+sources.submissions = lambda cik: {"addresses": {"business": {"city": "SAN JUAN", "stateOrCountry": "PR", "stateOrCountryDescription": "PR"}}}
+_h5 = sources.hq("5")
 sources.submissions = _subs_bak
+check("fuori dagli Stati Uniti il paese viene da «country»; Porto Rico ha il suo nome",
+      _h4 == {"city": "Galway", "st": None, "country": "Ireland"} and _h5["country"] == "Puerto Rico", (_h4, _h5))
 check("la sede: stato e città negli Stati Uniti, il paese fuori, niente se manca",
       _h1 == {"city": "Santa Clara", "st": "CA", "country": "United States"} and _h2["st"] is None and _h2["country"] == "Bermuda"
       and _h3 is None, (_h1, _h2, _h3))

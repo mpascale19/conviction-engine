@@ -756,16 +756,17 @@ try { var ceT = localStorage.getItem('ce-theme'); if (ceT === 'dark' || ceT === 
     background:rgba(0,0,0,.14);border:0;border-block:1px solid var(--navyline);border-radius:0;color:var(--navyink2);font-size:12.5px}
   .tape-lbl{flex:none;display:flex;align-items:center;gap:8px;padding:0 16px 0 max(16px,calc((100vw - 940px)/2));
     color:var(--navyink);font-weight:650;font-size:12px;letter-spacing:.01em;border-right:1px solid var(--navyline);white-space:nowrap}
+  .tape-lbl .hq{margin-left:2px;width:17px;height:17px;font-size:10.5px;vertical-align:0;background:transparent;border-color:var(--navyline);color:var(--navyink2)}
   .tape-lbl::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--gold);box-shadow:0 0 0 3px rgba(212,170,80,.18)}
   .tape-vp{flex:1;min-width:0;overflow:hidden;display:flex;align-items:center;
     -webkit-mask-image:linear-gradient(90deg,transparent,#000 4%,#000 92%,transparent);mask-image:linear-gradient(90deg,transparent,#000 4%,#000 92%,transparent)}
   .tape-run{display:flex;width:max-content;animation:tape var(--tdur,140s) linear infinite}
   .tape:hover .tape-run,.tape:focus-within .tape-run{animation-play-state:paused}
-  .tape a{display:inline-flex;align-items:baseline;gap:8px;padding:0 20px;color:inherit;text-decoration:none;white-space:nowrap;
+  .tape-run a{display:inline-flex;align-items:baseline;gap:8px;padding:0 20px;color:inherit;text-decoration:none;white-space:nowrap;
     border-right:1px solid rgba(255,255,255,.07)}
-  .tape a:hover b{text-decoration:underline;text-underline-offset:3px}
-  .tape a b{color:var(--navyink);font-weight:700;letter-spacing:.03em}
-  .tape a i{font-style:normal;font-weight:700}
+  .tape-run a:hover b{text-decoration:underline;text-underline-offset:3px}
+  .tape-run a b{color:var(--navyink);font-weight:700;letter-spacing:.03em}
+  .tape-run a i{font-style:normal;font-weight:700}
   .tape .up{color:var(--buy)}.tape .dn{color:var(--sell)}
   @keyframes tape{to{transform:translateX(-50%)}}
   @media (prefers-reduced-motion:reduce){.tape-vp{overflow-x:auto}.tape-run{animation:none}}
@@ -813,6 +814,8 @@ try { var ceT = localStorage.getItem('ce-theme'); if (ceT === 'dark' || ceT === 
   .mp{margin-top:18px}
   .mpbar{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
   .mpbar .btn{min-width:150px}
+  .mpbar .hq{margin-left:0}
+  .mphd .hq{vertical-align:2px}
   .mpcap{margin:14px 0 6px;font-size:15px;color:var(--ink2);min-height:24px}
   .mpcap b{color:var(--ink)}
   .mpgrid{display:grid;grid-template-columns:minmax(0,1fr) 260px;gap:22px;align-items:start}
@@ -5200,6 +5203,23 @@ var HELP = [
      'would be specks. The colour says how much insiders at the companies based there bought, in dollars: over the last 90 days, or month by month ' +
      'since 2016. Each dot is a company, coloured by its verdict; month by month it turns gold if its insiders bought that month. The purchases are ' +
      'those of the Insiders page: sales are not included. Companies based outside the United States are listed below the map.']],
+  ['stati-mesi', 'home', ['La mappa mese per mese', '«Ultimi 90 giorni» colora ogni stato con gli acquisti degli ultimi tre mesi. «Mese per ' +
+     'mese» mostra un mese solo; ▶ li fa scorrere dal primo mese con dati a oggi, a una, due o quattro velocità. Le barre sotto la mappa sono i ' +
+     'dollari comprati in ogni mese da tutti gli insider delle aziende seguite (in radice quadrata, perché i mesi eccezionali non schiaccino gli ' +
+     'altri): si può cliccare o trascinare per andare a un mese, o usare le frecce. Il bordo dorato che pulsa segna gli stati dove quel mese qualcuno ' +
+     'ha comprato.'],
+    ['The map month by month', '“Last 90 days” colours each state by the purchases of the last three months. “Month by month” shows a single month; ' +
+     '▶ plays them from the first month with data to today, at one, two or four times speed. The bars under the map are the dollars bought each ' +
+     'month by all insiders at the companies followed (on a square-root scale, so exceptional months do not flatten the rest): click or drag to go ' +
+     'to a month, or use the arrow keys. The pulsing gold edge marks the states where someone bought that month.']],
+  ['nastro', 'home', ['Il nastro in testata', 'Scorre come le quotazioni di borsa. Per ogni azienda: il ticker, il punteggio di oggi (colorato con il ' +
+     'verdetto) e gli acquisti meno le vendite degli insider negli ultimi 90 giorni, in verde se prevalgono gli acquisti e in rosso se prevalgono le ' +
+     'vendite. Ci sono tutte le aziende con acquisti recenti e le quattordici con le vendite nette più grandi, alternate. Si ferma sotto il mouse e ' +
+     'ogni voce apre la scheda; con «riduci movimento» attivo resta fermo e si scorre a mano.'],
+    ['The ticker tape', 'It scrolls like stock quotes. For each company: the ticker, today’s score (coloured by the verdict) and insider buys minus ' +
+     'sales over the last 90 days, green when buying prevails and red when selling does. It holds every company with recent purchases and the ' +
+     'fourteen with the largest net sales, alternating. It stops under the mouse and each item opens the company page; with “reduce motion” on it ' +
+     'stays still and scrolls by hand.']],
   ['confronto', 'home', ['Confronta due aziende', 'Gli stessi sei sotto-punteggi di due aziende, uno accanto all’altro. Il totale si somiglia quasi ' +
      'sempre, perché quasi tutte stanno fra 45 e 60: conta la riga in cui differiscono di più, che dice perché una è più convincente ' +
      'dell’altra. L’indirizzo della pagina si può condividere.'],
@@ -5408,6 +5428,26 @@ var HELP = [
      'first) counts as the stock’s return against its sector over the next 60 sessions. The ranking uses the cautious average: the sum divided by the ' +
      'number of campaigns plus three, so three lucky shots are not enough to reach the top. Below, the test: the ranking redone with campaigns up to the ' +
      'end of 2021 only, and how the top and bottom twenty did afterwards. If the lines converge, earlier skill does not repeat.']],
+  ['hall-sfortunati', 'ins', ['I più sfortunati', 'L’altro capo della stessa classifica: le tre persone con la media prudente più bassa, fra chi ha almeno tre ' +
+     'campagne misurate. Il blocco scende invece di salire, e il numero è il rendimento medio a campagna contro il settore. Sfortunati, non incapaci: ' +
+     'la prova in fondo alla pagina dice quanto di questi risultati sia caso.'],
+    ['The unluckiest', 'The other end of the same ranking: the three people with the lowest cautious average, among those with at least three ' +
+     'measured campaigns. The block goes down instead of up, and the number is the average return per campaign against the sector. Unlucky, not ' +
+     'inept: the test at the bottom of the page says how much of these results is chance.']],
+  ['hall-carriere', 'ins', ['Le carriere', 'Una riga per persona, dal 2016 a oggi. Ogni punto è una campagna (acquisti entro 90 giorni dal primo): sopra la ' +
+     'linea tratteggiata il titolo ha fatto meglio del suo settore nelle 60 sedute dopo, sotto peggio; più in alto o più in basso, più grande la ' +
+     'differenza (fino a ±60%); più grande il punto, più dollari spesi. A destra la media a campagna. Si può passare ai dieci ultimi della classifica.'],
+    ['The careers', 'One row per person, from 2016 to today. Each dot is a campaign (purchases within 90 days of the first): above the dashed line ' +
+     'the stock beat its sector over the next 60 sessions, below it trailed; the higher or lower, the bigger the gap (up to ±60%); the bigger the ' +
+     'dot, the more dollars spent. On the right, the average per campaign. You can switch to the bottom ten of the ranking.']],
+  ['hall-prova', 'ins', ['La prova onesta', 'Si rifà la classifica come si sarebbe fatta a fine 2021, con le sole campagne finite entro quella data, fra chi ' +
+     'ne aveva almeno tre e ne ha fatte altre dal 2022. Poi si guardano le campagne dal 2022 dei primi venti e degli ultimi venti di allora. Se la ' +
+     'bravura durasse, le due linee resterebbero lontane. Il t confronta le campagne dopo dei due gruppi: sotto 2 il distacco che resta non si ' +
+     'distingue dal caso. È una prova più piccola di quella della pagina Insider, che usa ogni campagna con il passato noto quel giorno.'],
+    ['The honest test', 'The ranking is redone as it would have been at the end of 2021, with only the campaigns finished by then, among people who ' +
+     'had at least three and made more from 2022. Then the 2022-onward campaigns of the top twenty and bottom twenty of that time are compared. If ' +
+     'skill lasted, the two lines would stay apart. The t compares the later campaigns of the two groups: below 2 the remaining gap cannot be told ' +
+     'apart from chance. It is a smaller test than the one on the Insiders page, which uses every campaign with the record known on that day.']],
   ['ins-prova', 'ins', ['Chi ha comprato bene continua?', 'Per ogni campagna si guarda solo il passato già noto quel giorno (le campagne finite ' +
      'da almeno 91 giorni) e la si mette in un gruppo: senza passato, passato positivo, passato negativo. Se il passato positivo non fa meglio, ' +
      'la bravura non dura, e la formula non pesa gli acquisti con lo storico. L’errore standard è raggruppato per persona.'],
@@ -6255,15 +6295,17 @@ function analogCard(d){
   var A = d.analogs, tk = (d.company || {}).ticker || '';
   if (!A || !A.near || !A.near.length) return '';
   var m0 = A.now, w = A.wide || {}, R = A.rules || {};
-  var lead = (m0.recent ? T('L’ultimo acquisto degli insider di ' + tk + ' è del ', 'The latest insider purchase at ' + tk + ' was on ')
-                        : T('Negli ultimi 90 giorni gli insider di ' + tk + ' non hanno comprato; l’ultimo acquisto è del ',
-                            'Insiders at ' + tk + ' have not bought in the last 90 days; the latest purchase was on ')) +
-    day(m0.anchor) + ': ' + m0.people + ' ' + (m0.people === 1 ? T('persona', 'person') : T('persone', 'people')) +
+  var one = m0.start === m0.anchor, ppl = m0.people + ' ' + (m0.people === 1 ? T('persona', 'person') : T('persone', 'people'));
+  var lead = (m0.recent ? '' : T('Negli ultimi 90 giorni gli insider di ' + tk + ' non hanno comprato. ', 'Insiders at ' + tk + ' have not bought in the last 90 days. ')) +
+    (one ? T('L’ultimo episodio di acquisti degli insider di ' + tk + ' è del ' + day(m0.anchor) + ': ' + ppl,
+             'The latest insider buying episode at ' + tk + ' was on ' + day(m0.anchor) + ': ' + ppl)
+         : T('L’ultimo episodio di acquisti degli insider di ' + tk + ' comincia il ' + day(m0.start) + ': fino al ' + day(m0.anchor) + ', nei suoi primi 30 giorni, ' + ppl,
+             'The latest insider buying episode at ' + tk + ' starts on ' + day(m0.start) + ': up to ' + day(m0.anchor) + ', within its first 30 days, ' + ppl)) +
     (m0.senior ? T(', con un dirigente apicale', ', including a top executive') : '') + ', ' + mny(m0.value) +
     T(', con il titolo a ' + pc(m0.mom6) + ' nei sei mesi prima e a ' + pc(m0.dd) + ' dal massimo dell’anno. ',
       ', with the stock at ' + pc(m0.mom6) + ' over the six months before and ' + pc(m0.dd) + ' from its one-year high. ') +
-    T('Fra gli acquisti di tutte le aziende seguite, ecco i cinque che più gli somigliano e com’è andata nei tre mesi dopo.',
-      'Among the purchases at every company followed, here are the five most like it, and how the next three months went.');
+    T('Fra gli episodi di tutte le aziende seguite, ecco i cinque che più gli somigliano e com’è andata nei tre mesi dopo.',
+      'Among the episodes at every company followed, here are the five most like it, and how the next three months went.');
   var tiles = '<div class="antile now"><div class="anhd"><b>' + esc(tk) + '</b><span>' + T('oggi', 'now') + '</span></div>' +
     '<div class="annm">' + esc(monthYear(m0.anchor)) + '</div>' +
     anMini(A.now_path || A.near[0].path.map(function(){ return 100; }), 0, '', true) + anFacts(m0) +
@@ -6879,7 +6921,7 @@ function mpData(){
   cs.forEach(function(c){
     var h = c.hq;
     if (!h) { nohq++; return; }
-    if (!h.st || !USG[h.st]) { (abroad[h.country || '?'] = abroad[h.country || '?'] || []).push(c.ticker); return; }
+    if (!h.st || !USG[h.st]) { var where = h.country || h.city || '?'; (abroad[where] = abroad[where] || []).push(c.ticker); return; }
     (st[h.st] = st[h.st] || []).push(c.ticker);
   });
   var tot = list.map(function(m){
@@ -6972,7 +7014,7 @@ function mpPanel(){
   var rank = Object.keys(USG).map(function(k){ return [k, mpState(k)]; }).filter(function(r){ return r[1].v > 0; })
     .sort(function(a, b){ return b[1].v - a[1].v; }).slice(0, 8);
   var top = rank.length ? rank[0][1].v : 1;
-  return '<div class="mphd"><b>' + T('Dove si compra di più', 'Where buying is heaviest') + '</b></div>' +
+  return '<div class="mphd"><b>' + T('Dove si compra di più', 'Where buying is heaviest') + hq('stati') + '</b></div>' +
     '<p class="mpsub">' + T('Tocca uno stato per vedere le sue aziende.', 'Tap a state to see its companies.') + '</p>' +
     (rank.length ? '<div class="mprank">' + rank.map(function(r, i){
       return '<button type="button" data-st="' + r[0] + '" style="animation-delay:' + (i * 50) + 'ms"><span>' + esc(usName(r[0])) + '</span>' +
@@ -7065,7 +7107,7 @@ function renderMap(){
       '<button type="button" class="gf" data-mode="m">' + T('Mese per mese', 'Month by month') + '</button></div>' +
       '<button type="button" class="btn" id="mpplay"></button>' +
       '<div class="evp" role="group" aria-label="' + esc(T('Velocità', 'Speed')) + '">' + [1, 2, 4].map(function(v){
-        return '<button type="button" class="gf" data-sp="' + v + '" aria-pressed="' + (MP.speed === v) + '">' + v + '×</button>'; }).join('') + '</div></div>' +
+        return '<button type="button" class="gf" data-sp="' + v + '" aria-pressed="' + (MP.speed === v) + '">' + v + '×</button>'; }).join('') + '</div>' + hq('stati-mesi') + '</div>' +
     '<p class="mpcap" id="mpcap" aria-live="polite"></p>' +
     '<div class="mpgrid"><div class="mpmap" id="mpmap"><div class="gmload">' + T('Carico gli acquisti…', 'Loading the purchases…') + '</div></div>' +
       '<aside class="mppanel" id="mppanel"></aside></div>' +
@@ -7212,16 +7254,16 @@ function renderHall(){
         'Among the ' + R.length.toLocaleString(LOC) + ' people with at least ' + HF_MIN + ' measured buying campaigns since 2016, who bought best: the stock against its sector ' +
         'over the 60 sessions after each purchase, with a cautious average that does not reward one lucky shot.') + '</p>' +
       hfPodium(best) + '</div>' +
-      '<div class="card"><h2>' + T('I più sfortunati', 'The unluckiest') + '</h2><p class="sub">' +
+      '<div class="card"><h2>' + T('I più sfortunati', 'The unluckiest') + hq('hall-sfortunati') + '</h2><p class="sub">' +
         T('L’altro capo della classifica: chi ha comprato e ha visto il titolo fare peggio del suo settore, campagna dopo campagna.',
           'The other end of the ranking: those who bought and watched the stock trail its sector, campaign after campaign.') + '</p>' + hfPodium(worst, true) + '</div>' +
-      '<div class="card"><div class="top"><div><h2>' + T('Le carriere', 'The careers') + '</h2><p class="sub">' +
+      '<div class="card"><div class="top"><div><h2>' + T('Le carriere', 'The careers') + hq('hall-carriere') + '</h2><p class="sub">' +
         T('Ogni punto è una campagna: sopra la linea il titolo ha battuto il settore, sotto no; più grande, più soldi. Passa sopra un punto per i dettagli.',
           'Each dot is a campaign: above the line the stock beat its sector, below it did not; bigger, more money. Hover a dot for details.') + '</p></div>' +
         '<div class="evp" id="hfs" role="group"><button type="button" class="gf" data-s="best" aria-pressed="' + (HF.side === 'best') + '">' + T('I primi dieci', 'The top ten') + '</button>' +
         '<button type="button" class="gf" data-s="worst" aria-pressed="' + (HF.side === 'worst') + '">' + T('Gli ultimi dieci', 'The bottom ten') + '</button></div></div>' +
         hfCareer(list) + '</div>' +
-      (P ? '<div class="card hfproof"><h2>' + T('La prova onesta: la bravura si ripete?', 'The honest test: does skill repeat?') + '</h2>' +
+      (P ? '<div class="card hfproof"><h2>' + T('La prova onesta: la bravura si ripete?', 'The honest test: does skill repeat?') + hq('hall-prova') + '</h2>' +
         '<p class="sub">' + T('Se la hall of fame dicesse qualcosa sul futuro, i suoi membri continuerebbero a comprare bene. Proviamo: la classifica fatta con le sole campagne fino a fine 2021, ' +
           'e le campagne degli stessi dal 2022. I ' + P.k + ' migliori di allora facevano ' + sg(P.top.b, 1) + '% a campagna; dopo, ' + sg(P.top.a, 1) + '%. I ' + P.k + ' peggiori ' +
           sg(P.bot.b, 1) + '%; dopo, ' + sg(P.bot.a, 1) + '%. Tutti i ' + P.n + ' insider confrontabili, dopo: ' + sg(P.all.a, 1) + '%.',
@@ -7346,7 +7388,7 @@ function tapeMount(){
   }
   var one = list.map(function(c){ return item(c); }).join(''), two = list.map(function(c){ return item(c, true); }).join('');
   el.innerHTML = '<div class="tape-lbl" title="' + esc(T('Punteggio di oggi e acquisti meno vendite degli insider negli ultimi 90 giorni',
-      'Today\u2019s score and insider buys minus sales over the last 90 days')) + '"><span>' + T('Insider, 90 giorni', 'Insiders, 90 days') + '</span></div>' +
+      'Today\u2019s score and insider buys minus sales over the last 90 days')) + '"><span>' + T('Insider, 90 giorni', 'Insiders, 90 days') + '</span>' + hq('nastro') + '</div>' +
     '<div class="tape-vp"><div class="tape-run" style="--tdur:' + Math.round(list.length * 3.2) + 's">' +
     '<div style="display:flex">' + one + '</div><div style="display:flex" aria-hidden="true">' + two + '</div></div></div>';
   el.hidden = false;

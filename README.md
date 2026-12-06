@@ -1001,6 +1001,11 @@ rifatta con le sole campagne fino al 2021, e com'è andata dopo, con il t del
 distacco. Corretto anche un errore in `persone.py`: più operazioni della stessa
 persona nello stesso giorno contavano come più acquisti, ciascuno con l'importo
 dell'intera giornata, e gonfiavano i totali e il numero di acquisti delle persone.
+Ogni sezione nuova ha il suo punto interrogativo verso la guida (la scheda, la
+mappa e i suoi mesi, il nastro, la hall of fame e le sue tre parti). Dopo il primo
+giro: per le sedi fuori dagli Stati Uniti la SEC scrive il paese nel campo
+`country` e lascia vuota la sigla, e per Porto Rico scrive solo «PR»;
+`sources.hq` ora legge `country` e conosce le sigle più comuni.
 
 **Il palco a tutta larghezza e il nastro (5 dicembre 2026).** La fascia blu
 della testata ora scende e abbraccia la prima scheda di ogni pagina da un bordo

@@ -322,13 +322,26 @@ def hq(cik):
     `st` è la sigla dello stato per le sedi negli Stati Uniti, None fuori; `country` è
     il nome che la SEC dà al paese o allo stato. None se il JSON non ha l'indirizzo.
     """
-    a = ((submissions(cik).get("addresses") or {}).get("business") or {})
+    adr = submissions(cik).get("addresses") or {}
+    a = adr.get("business") or {}
+    if not (a.get("stateOrCountry") or a.get("country") or a.get("city")):
+        a = adr.get("mailing") or {}      # senza indirizzo della sede, quello per la posta
     code, city = (a.get("stateOrCountry") or "").strip().upper(), (a.get("city") or "").strip()
     if not code and not city:
         return None
     us = code in US_STATES
-    return {"city": city.title() if city.isupper() else city, "st": code if us else None,
-            "country": "United States" if us else (a.get("stateOrCountryDescription") or code or "").title()}
+    # Fuori dagli Stati Uniti la SEC scrive il paese in "country" (i JSON nuovi) e lascia vuoti
+    # stateOrCountry e la sua descrizione (Medtronic, Galway: visto il 5/12/2026). Per Porto Rico
+    # scrive solo la sigla "PR".
+    country = "United States" if us else (a.get("country") or COUNTRY_CODES.get(code) or
+                                          a.get("stateOrCountryDescription") or code or "")
+    country = country.title() if country.isupper() and len(country) > 3 else country
+    return {"city": city.title() if city.isupper() else city, "st": code if us else None, "country": country}
+
+
+# le sigle che la SEC usa per i territori e per i paesi più comuni fra le sedi delle aziende seguite
+COUNTRY_CODES = {"PR": "Puerto Rico", "VI": "U.S. Virgin Islands", "GU": "Guam", "L2": "Ireland", "X0": "United Kingdom",
+                 "V8": "Switzerland", "D0": "Bermuda", "E9": "Cayman Islands"}
 
 
 US_STATES = set("AL AK AZ AR CA CO CT DE DC FL GA HI ID IL IN IA KS KY LA ME MD MA MI MN MS MO MT NE NV NH NJ NM NY "
