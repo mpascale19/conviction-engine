@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-07T07:59:16+00:00",
- "changed_at": "2026-12-07T07:59:16+00:00",
+ "generated_at": "2026-12-07T09:23:50+00:00",
+ "changed_at": "2026-12-07T09:23:50+00:00",
  "groups": [
   {
    "nome": {
@@ -358,59 +358,59 @@
   "hi": 2.0,
   "top": 10,
   "equal": {
-   "rho": 0.965,
+   "rho": 0.966,
    "shift": 1.0,
    "top": 7
   },
   "drop": [
    {
     "id": "guid",
-    "n": 104,
-    "rho": 0.603,
+    "n": 112,
+    "rho": 0.613,
     "shift": 4.1
    },
    {
     "id": "market",
     "n": 400,
-    "rho": 0.808,
+    "rho": 0.818,
     "shift": 2.6
    },
    {
     "id": "insider",
     "n": 400,
-    "rho": 0.893,
-    "shift": 3.0
+    "rho": 0.896,
+    "shift": 3.1
    },
    {
     "id": "sector",
     "n": 400,
-    "rho": 0.974,
+    "rho": 0.975,
     "shift": 0.9
    },
    {
     "id": "events",
     "n": 400,
     "rho": 0.988,
-    "shift": 0.7
+    "shift": 0.8
    },
    {
     "id": "price",
     "n": 399,
     "rho": 0.995,
-    "shift": 1.2
+    "shift": 1.1
    }
   ],
   "rho": {
    "med": 0.978,
-   "p5": 0.935,
-   "min": 0.91
+   "p5": 0.936,
+   "min": 0.911
   },
   "top_overlap": {
    "med": 7,
    "min": 5
   },
   "width_med": 4,
-  "kept_avg": 87
+  "kept_avg": 86
  },
  "ic": {
   "horizon": 60,
@@ -22072,12 +22072,12 @@
   ]
  },
  "calls": {
-  "companies": 104,
+  "companies": 112,
   "total": 400,
-  "extractions": 123,
-  "recent": 102,
+  "extractions": 131,
+  "recent": 110,
   "recent_days": 135,
-  "latest": "2026-11-24"
+  "latest": "2026-12-01"
  },
  "spy_m": [
   [
@@ -28595,7 +28595,7 @@
   "with_quotes": 16797,
   "from": "2016-11-29",
   "pending": 0,
-  "updated": "2026-12-07T05:00:08+00:00",
+  "updated": "2026-12-07T08:29:20+00:00",
   "now": {
    "up": 56,
    "down": 66,
@@ -30667,6 +30667,45 @@
    }
   },
   {
+   "ticker": "VNT",
+   "name": "Vontier Corp",
+   "group": {
+    "it": "Medie capitalizzazioni USA",
+    "en": "US mid caps"
+   },
+   "score": 58,
+   "verdict": {
+    "it": "Leggermente rialzista",
+    "en": "Mildly bullish"
+   },
+   "confidence": "Alta",
+   "covered_pct": 100,
+   "driver": {
+    "name": {
+     "it": "Guidance e tono",
+     "en": "Guidance and tone"
+    },
+    "up": true
+   },
+   "last": {
+    "d": "2026-12-04",
+    "c": 45.77,
+    "v": 1935500
+   },
+   "tx": 250,
+   "buyers": 0,
+   "sellers": 0,
+   "net_musd": 0.0,
+   "cluster": false,
+   "errors": 0,
+   "next_report": null,
+   "hq": {
+    "city": "Raleigh",
+    "st": "NC",
+    "country": "United States"
+   }
+  },
+  {
    "ticker": "AVTR",
    "name": "Avantor, Inc.",
    "group": {
@@ -30974,6 +31013,45 @@
    "next_report": null,
    "hq": {
     "city": "Sunnyvale",
+    "st": "CA",
+    "country": "United States"
+   }
+  },
+  {
+   "ticker": "AMGN",
+   "name": "AMGEN INC",
+   "group": {
+    "it": "Sanità",
+    "en": "Health care"
+   },
+   "score": 57,
+   "verdict": {
+    "it": "Leggermente rialzista",
+    "en": "Mildly bullish"
+   },
+   "confidence": "Alta",
+   "covered_pct": 100,
+   "driver": {
+    "name": {
+     "it": "Guidance e tono",
+     "en": "Guidance and tone"
+    },
+    "up": true
+   },
+   "last": {
+    "d": "2026-12-04",
+    "c": 485.35,
+    "v": 2302200
+   },
+   "tx": 959,
+   "buyers": 0,
+   "sellers": 0,
+   "net_musd": 0.0,
+   "cluster": false,
+   "errors": 0,
+   "next_report": null,
+   "hq": {
+    "city": "Thousand Oaks",
     "st": "CA",
     "country": "United States"
    }
@@ -31915,6 +31993,45 @@
    }
   },
   {
+   "ticker": "VECO",
+   "name": "VEECO INSTRUMENTS INC",
+   "group": {
+    "it": "Semiconduttori e apparecchiature",
+    "en": "Semiconductors and equipment"
+   },
+   "score": 55,
+   "verdict": {
+    "it": "Leggermente rialzista",
+    "en": "Mildly bullish"
+   },
+   "confidence": "Alta",
+   "covered_pct": 100,
+   "driver": {
+    "name": {
+     "it": "Guidance e tono",
+     "en": "Guidance and tone"
+    },
+    "up": true
+   },
+   "last": {
+    "d": "2026-12-04",
+    "c": 39.59,
+    "v": 570400
+   },
+   "tx": 551,
+   "buyers": 0,
+   "sellers": 1,
+   "net_musd": -0.08,
+   "cluster": false,
+   "errors": 0,
+   "next_report": null,
+   "hq": {
+    "city": "Plainview",
+    "st": "NY",
+    "country": "United States"
+   }
+  },
+  {
    "ticker": "MTB",
    "name": "M&T BANK CORP",
    "group": {
@@ -32340,6 +32457,45 @@
    "hq": {
     "city": "Stamford",
     "st": "CT",
+    "country": "United States"
+   }
+  },
+  {
+   "ticker": "TREX",
+   "name": "TREX CO INC",
+   "group": {
+    "it": "Medie capitalizzazioni USA",
+    "en": "US mid caps"
+   },
+   "score": 55,
+   "verdict": {
+    "it": "Leggermente rialzista",
+    "en": "Mildly bullish"
+   },
+   "confidence": "Alta",
+   "covered_pct": 100,
+   "driver": {
+    "name": {
+     "it": "Guidance e tono",
+     "en": "Guidance and tone"
+    },
+    "up": true
+   },
+   "last": {
+    "d": "2026-12-04",
+    "c": 54.21,
+    "v": 1775000
+   },
+   "tx": 912,
+   "buyers": 0,
+   "sellers": 3,
+   "net_musd": -0.215,
+   "cluster": false,
+   "errors": 0,
+   "next_report": null,
+   "hq": {
+    "city": "Winchester",
+    "st": "VA",
     "country": "United States"
    }
   },
@@ -33124,6 +33280,45 @@
    }
   },
   {
+   "ticker": "UFPT",
+   "name": "UFP TECHNOLOGIES INC",
+   "group": {
+    "it": "Piccole capitalizzazioni USA",
+    "en": "US small caps"
+   },
+   "score": 54,
+   "verdict": {
+    "it": "Nessuna convinzione chiara",
+    "en": "No clear conviction"
+   },
+   "confidence": "Media",
+   "covered_pct": 100,
+   "driver": {
+    "name": {
+     "it": "Guidance e tono",
+     "en": "Guidance and tone"
+    },
+    "up": true
+   },
+   "last": {
+    "d": "2026-12-04",
+    "c": 307.74,
+    "v": 92100
+   },
+   "tx": 622,
+   "buyers": 0,
+   "sellers": 0,
+   "net_musd": 0.0,
+   "cluster": false,
+   "errors": 0,
+   "next_report": null,
+   "hq": {
+    "city": "Newburyport",
+    "st": "MA",
+    "country": "United States"
+   }
+  },
+  {
    "ticker": "GFF",
    "name": "GRIFFON CORP",
    "group": {
@@ -33358,6 +33553,45 @@
    }
   },
   {
+   "ticker": "WAL",
+   "name": "WESTERN ALLIANCE BANCORPORATION",
+   "group": {
+    "it": "Banche regionali",
+    "en": "Regional banks"
+   },
+   "score": 53,
+   "verdict": {
+    "it": "Nessuna convinzione chiara",
+    "en": "No clear conviction"
+   },
+   "confidence": "Alta",
+   "covered_pct": 100,
+   "driver": {
+    "name": {
+     "it": "Guidance e tono",
+     "en": "Guidance and tone"
+    },
+    "up": true
+   },
+   "last": {
+    "d": "2026-12-04",
+    "c": 66.1,
+    "v": 1078900
+   },
+   "tx": 1912,
+   "buyers": 0,
+   "sellers": 0,
+   "net_musd": 0.0,
+   "cluster": false,
+   "errors": 0,
+   "next_report": "2027-01-25",
+   "hq": {
+    "city": "Phoenix",
+    "st": "AZ",
+    "country": "United States"
+   }
+  },
+  {
    "ticker": "PEP",
    "name": "PEPSICO INC",
    "group": {
@@ -33471,6 +33705,45 @@
    "hq": {
     "city": "Atlanta",
     "st": "GA",
+    "country": "United States"
+   }
+  },
+  {
+   "ticker": "PSN",
+   "name": "PARSONS CORP",
+   "group": {
+    "it": "Medie capitalizzazioni USA",
+    "en": "US mid caps"
+   },
+   "score": 53,
+   "verdict": {
+    "it": "Nessuna convinzione chiara",
+    "en": "No clear conviction"
+   },
+   "confidence": "Alta",
+   "covered_pct": 100,
+   "driver": {
+    "name": {
+     "it": "Guidance e tono",
+     "en": "Guidance and tone"
+    },
+    "up": true
+   },
+   "last": {
+    "d": "2026-12-04",
+    "c": 58.59,
+    "v": 1078800
+   },
+   "tx": 334,
+   "buyers": 0,
+   "sellers": 0,
+   "net_musd": 0.0,
+   "cluster": false,
+   "errors": 0,
+   "next_report": null,
+   "hq": {
+    "city": "Centreville",
+    "st": "VA",
     "country": "United States"
    }
   },
@@ -33787,6 +34060,45 @@
    }
   },
   {
+   "ticker": "BMI",
+   "name": "BADGER METER INC",
+   "group": {
+    "it": "Piccole capitalizzazioni USA",
+    "en": "US small caps"
+   },
+   "score": 52,
+   "verdict": {
+    "it": "Nessuna convinzione chiara",
+    "en": "No clear conviction"
+   },
+   "confidence": "Media",
+   "covered_pct": 100,
+   "driver": {
+    "name": {
+     "it": "Guidance e tono",
+     "en": "Guidance and tone"
+    },
+    "up": true
+   },
+   "last": {
+    "d": "2026-12-04",
+    "c": 165.0,
+    "v": 247100
+   },
+   "tx": 581,
+   "buyers": 0,
+   "sellers": 0,
+   "net_musd": 0.0,
+   "cluster": false,
+   "errors": 0,
+   "next_report": "2027-01-27",
+   "hq": {
+    "city": "Milwaukee",
+    "st": "WI",
+    "country": "United States"
+   }
+  },
+  {
    "ticker": "ABR",
    "name": "ARBOR REALTY TRUST INC",
    "group": {
@@ -34021,45 +34333,6 @@
    }
   },
   {
-   "ticker": "VECO",
-   "name": "VEECO INSTRUMENTS INC",
-   "group": {
-    "it": "Semiconduttori e apparecchiature",
-    "en": "Semiconductors and equipment"
-   },
-   "score": 51,
-   "verdict": {
-    "it": "Nessuna convinzione chiara",
-    "en": "No clear conviction"
-   },
-   "confidence": "Media",
-   "covered_pct": 80,
-   "driver": {
-    "name": {
-     "it": "Contesto di prezzo",
-     "en": "Price context"
-    },
-    "up": true
-   },
-   "last": {
-    "d": "2026-12-04",
-    "c": 39.59,
-    "v": 570400
-   },
-   "tx": 551,
-   "buyers": 0,
-   "sellers": 1,
-   "net_musd": -0.08,
-   "cluster": false,
-   "errors": 0,
-   "next_report": null,
-   "hq": {
-    "city": "Plainview",
-    "st": "NY",
-    "country": "United States"
-   }
-  },
-  {
    "ticker": "JPM",
    "name": "JPMORGAN CHASE & CO",
    "group": {
@@ -34134,45 +34407,6 @@
    "hq": {
     "city": "Chicago",
     "st": "IL",
-    "country": "United States"
-   }
-  },
-  {
-   "ticker": "WAL",
-   "name": "WESTERN ALLIANCE BANCORPORATION",
-   "group": {
-    "it": "Banche regionali",
-    "en": "Regional banks"
-   },
-   "score": 51,
-   "verdict": {
-    "it": "Nessuna convinzione chiara",
-    "en": "No clear conviction"
-   },
-   "confidence": "Media",
-   "covered_pct": 80,
-   "driver": {
-    "name": {
-     "it": "Settore",
-     "en": "Sector"
-    },
-    "up": true
-   },
-   "last": {
-    "d": "2026-12-04",
-    "c": 66.1,
-    "v": 1078900
-   },
-   "tx": 1912,
-   "buyers": 0,
-   "sellers": 0,
-   "net_musd": 0.0,
-   "cluster": false,
-   "errors": 0,
-   "next_report": "2027-01-25",
-   "hq": {
-    "city": "Phoenix",
-    "st": "AZ",
     "country": "United States"
    }
   },
@@ -34255,45 +34489,6 @@
    }
   },
   {
-   "ticker": "VNT",
-   "name": "Vontier Corp",
-   "group": {
-    "it": "Medie capitalizzazioni USA",
-    "en": "US mid caps"
-   },
-   "score": 51,
-   "verdict": {
-    "it": "Nessuna convinzione chiara",
-    "en": "No clear conviction"
-   },
-   "confidence": "Media",
-   "covered_pct": 80,
-   "driver": {
-    "name": {
-     "it": "Contesto di prezzo",
-     "en": "Price context"
-    },
-    "up": true
-   },
-   "last": {
-    "d": "2026-12-04",
-    "c": 45.77,
-    "v": 1935500
-   },
-   "tx": 250,
-   "buyers": 0,
-   "sellers": 0,
-   "net_musd": 0.0,
-   "cluster": false,
-   "errors": 0,
-   "next_report": null,
-   "hq": {
-    "city": "Raleigh",
-    "st": "NC",
-    "country": "United States"
-   }
-  },
-  {
    "ticker": "STWD",
    "name": "STARWOOD PROPERTY TRUST, INC.",
    "group": {
@@ -34333,45 +34528,6 @@
    }
   },
   {
-   "ticker": "PSN",
-   "name": "PARSONS CORP",
-   "group": {
-    "it": "Medie capitalizzazioni USA",
-    "en": "US mid caps"
-   },
-   "score": 51,
-   "verdict": {
-    "it": "Nessuna convinzione chiara",
-    "en": "No clear conviction"
-   },
-   "confidence": "Media",
-   "covered_pct": 80,
-   "driver": {
-    "name": {
-     "it": "Contesto di prezzo",
-     "en": "Price context"
-    },
-    "up": true
-   },
-   "last": {
-    "d": "2026-12-04",
-    "c": 58.59,
-    "v": 1078800
-   },
-   "tx": 334,
-   "buyers": 0,
-   "sellers": 0,
-   "net_musd": 0.0,
-   "cluster": false,
-   "errors": 0,
-   "next_report": null,
-   "hq": {
-    "city": "Centreville",
-    "st": "VA",
-    "country": "United States"
-   }
-  },
-  {
    "ticker": "SPXC",
    "name": "SPX Technologies, Inc.",
    "group": {
@@ -34407,84 +34563,6 @@
    "hq": {
     "city": "Charlotte",
     "st": "NC",
-    "country": "United States"
-   }
-  },
-  {
-   "ticker": "TREX",
-   "name": "TREX CO INC",
-   "group": {
-    "it": "Medie capitalizzazioni USA",
-    "en": "US mid caps"
-   },
-   "score": 51,
-   "verdict": {
-    "it": "Nessuna convinzione chiara",
-    "en": "No clear conviction"
-   },
-   "confidence": "Media",
-   "covered_pct": 80,
-   "driver": {
-    "name": {
-     "it": "Mercato",
-     "en": "Market"
-    },
-    "up": true
-   },
-   "last": {
-    "d": "2026-12-04",
-    "c": 54.21,
-    "v": 1775000
-   },
-   "tx": 912,
-   "buyers": 0,
-   "sellers": 3,
-   "net_musd": -0.215,
-   "cluster": false,
-   "errors": 0,
-   "next_report": null,
-   "hq": {
-    "city": "Winchester",
-    "st": "VA",
-    "country": "United States"
-   }
-  },
-  {
-   "ticker": "UFPT",
-   "name": "UFP TECHNOLOGIES INC",
-   "group": {
-    "it": "Piccole capitalizzazioni USA",
-    "en": "US small caps"
-   },
-   "score": 51,
-   "verdict": {
-    "it": "Nessuna convinzione chiara",
-    "en": "No clear conviction"
-   },
-   "confidence": "Media",
-   "covered_pct": 80,
-   "driver": {
-    "name": {
-     "it": "Mercato",
-     "en": "Market"
-    },
-    "up": true
-   },
-   "last": {
-    "d": "2026-12-04",
-    "c": 307.74,
-    "v": 92100
-   },
-   "tx": 622,
-   "buyers": 0,
-   "sellers": 0,
-   "net_musd": 0.0,
-   "cluster": false,
-   "errors": 0,
-   "next_report": null,
-   "hq": {
-    "city": "Newburyport",
-    "st": "MA",
     "country": "United States"
    }
   },
@@ -34797,45 +34875,6 @@
    "hq": {
     "city": "New York",
     "st": "NY",
-    "country": "United States"
-   }
-  },
-  {
-   "ticker": "AMGN",
-   "name": "AMGEN INC",
-   "group": {
-    "it": "Sanità",
-    "en": "Health care"
-   },
-   "score": 50,
-   "verdict": {
-    "it": "Nessuna convinzione chiara",
-    "en": "No clear conviction"
-   },
-   "confidence": "Media",
-   "covered_pct": 80,
-   "driver": {
-    "name": {
-     "it": "Mercato",
-     "en": "Market"
-    },
-    "up": false
-   },
-   "last": {
-    "d": "2026-12-04",
-    "c": 485.35,
-    "v": 2302200
-   },
-   "tx": 959,
-   "buyers": 0,
-   "sellers": 0,
-   "net_musd": 0.0,
-   "cluster": false,
-   "errors": 0,
-   "next_report": null,
-   "hq": {
-    "city": "Thousand Oaks",
-    "st": "CA",
     "country": "United States"
    }
   },
@@ -35499,45 +35538,6 @@
    "hq": {
     "city": "Atlanta",
     "st": "GA",
-    "country": "United States"
-   }
-  },
-  {
-   "ticker": "BMI",
-   "name": "BADGER METER INC",
-   "group": {
-    "it": "Piccole capitalizzazioni USA",
-    "en": "US small caps"
-   },
-   "score": 50,
-   "verdict": {
-    "it": "Nessuna convinzione chiara",
-    "en": "No clear conviction"
-   },
-   "confidence": "Media",
-   "covered_pct": 80,
-   "driver": {
-    "name": {
-     "it": "Contesto di prezzo",
-     "en": "Price context"
-    },
-    "up": true
-   },
-   "last": {
-    "d": "2026-12-04",
-    "c": 165.0,
-    "v": 247100
-   },
-   "tx": 581,
-   "buyers": 0,
-   "sellers": 0,
-   "net_musd": 0.0,
-   "cluster": false,
-   "errors": 0,
-   "next_report": "2027-01-27",
-   "hq": {
-    "city": "Milwaukee",
-    "st": "WI",
     "country": "United States"
    }
   },
