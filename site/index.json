@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-07T09:23:50+00:00",
- "changed_at": "2026-12-07T09:23:50+00:00",
+ "generated_at": "2026-12-07T09:55:00+00:00",
+ "changed_at": "2026-12-07T09:55:00+00:00",
  "groups": [
   {
    "nome": {
@@ -45016,7 +45016,7 @@
   }
  ],
  "errors": [
-  "Prezzi di VAL: nessuna fonte di prezzi ha risposto -> yahoo: solo 2 righe utili; yahoo-2: solo 2 righe utili; stooq: solo 0 righe utili",
+  "Prezzi di VAL: nessuna fonte di prezzi ha risposto -> yahoo: solo 2 righe utili; yahoo-2: solo 2 righe utili; stooq: richiesta fallita: HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/d/l/?s=val.us&i=d (Caused by ConnectTimeoutError(<HTTPSConnection(host='stooq.com', port=443) at 0x73a819998320>, 'Connection to stooq.com timed out. (connect timeout=30)'))",
   "SUPN non compare fra i titoli quotati nell'elenco Alpha Vantage del 2026-12-02: controlla se è stato tolto dalla borsa o ha cambiato ticker, e nel caso sostituiscilo in config.json.",
   "VAL non compare fra i titoli quotati nell'elenco Alpha Vantage del 2026-12-02: controlla se è stato tolto dalla borsa o ha cambiato ticker, e nel caso sostituiscilo in config.json."
  ]
