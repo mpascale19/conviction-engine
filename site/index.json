@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-07T11:31:37+00:00",
- "changed_at": "2026-12-07T11:31:37+00:00",
+ "generated_at": "2026-12-07T13:44:35+00:00",
+ "changed_at": "2026-12-07T13:44:35+00:00",
  "groups": [
   {
    "nome": {
@@ -366,7 +366,7 @@
    {
     "id": "guid",
     "n": 112,
-    "rho": 0.613,
+    "rho": 0.61,
     "shift": 4.1
    },
    {
@@ -397,7 +397,7 @@
     "id": "price",
     "n": 399,
     "rho": 0.995,
-    "shift": 1.1
+    "shift": 1.2
    }
   ],
   "rho": {
@@ -31603,6 +31603,45 @@
    }
   },
   {
+   "ticker": "OVV",
+   "name": "Ovintiv Inc.",
+   "group": {
+    "it": "Energia",
+    "en": "Energy"
+   },
+   "score": 56,
+   "verdict": {
+    "it": "Leggermente rialzista",
+    "en": "Mildly bullish"
+   },
+   "confidence": "Media",
+   "covered_pct": 100,
+   "driver": {
+    "name": {
+     "it": "Guidance e tono",
+     "en": "Guidance and tone"
+    },
+    "up": true
+   },
+   "last": {
+    "d": "2026-12-04",
+    "c": 62.22,
+    "v": 2055700
+   },
+   "tx": 465,
+   "buyers": 0,
+   "sellers": 0,
+   "net_musd": 0.0,
+   "cluster": false,
+   "errors": 0,
+   "next_report": null,
+   "hq": {
+    "city": "Denver",
+    "st": "CO",
+    "country": "United States"
+   }
+  },
+  {
    "ticker": "EQH",
    "name": "Equitable Holdings, Inc.",
    "group": {
@@ -32106,45 +32145,6 @@
    "hq": {
     "city": "Pittsburgh",
     "st": "PA",
-    "country": "United States"
-   }
-  },
-  {
-   "ticker": "OVV",
-   "name": "Ovintiv Inc.",
-   "group": {
-    "it": "Energia",
-    "en": "Energy"
-   },
-   "score": 55,
-   "verdict": {
-    "it": "Leggermente rialzista",
-    "en": "Mildly bullish"
-   },
-   "confidence": "Media",
-   "covered_pct": 100,
-   "driver": {
-    "name": {
-     "it": "Guidance e tono",
-     "en": "Guidance and tone"
-    },
-    "up": true
-   },
-   "last": {
-    "d": "2026-12-04",
-    "c": 62.22,
-    "v": 2055700
-   },
-   "tx": 465,
-   "buyers": 0,
-   "sellers": 0,
-   "net_musd": 0.0,
-   "cluster": false,
-   "errors": 0,
-   "next_report": null,
-   "hq": {
-    "city": "Denver",
-    "st": "CO",
     "country": "United States"
    }
   },
