@@ -1,0 +1,212 @@
+{
+  "ticker": "TREX",
+  "quarter": "T3 '26",
+  "call_date": "2026-12-01",
+  "tone": 70,
+  "tone_why": {
+    "it": "Vendite record e una guida alzata, con margini sotto pressione. Vendite nette circa 360 milioni di dollari (+26%), di cui circa 30 milioni dal primo carico dei nuovi distributori: la crescita sottostante, intorno al 15%, è più del doppio del mercato dei pavimenti per esterni (+6%). EBITDA rettificato +10% a circa 100 milioni e 135 milioni di cassa libera. Alzate le stime 2026 di vendite (+11%) ed EBITDA, nuovo obiettivo di 2 miliardi di ricavi entro il 2030. Note negative: margine lordo rettificato 36,9%, in calo per ammortamenti, inefficienze, gasolio caro e un guasto nel nuovo stabilimento di Little Rock (risolto).",
+    "en": "Record sales and raised guidance, with margins under pressure. Net sales about $360 million (+26%), of which about $30 million from the initial load-in of new distributors: underlying growth, around 15%, is more than double the decking market (+6%). Adjusted EBITDA +10% to about $100 million and $135 million of free cash flow. 2026 sales (+11%) and EBITDA guidance raised, a new goal of $2 billion of revenue by 2030. Negatives: adjusted gross margin 36.9%, down on depreciation, inefficiencies, costly diesel and a breakdown at the new Little Rock plant (since fixed)."
+  },
+  "guidance": [
+    {
+      "metric": {
+        "it": "Vendite nette 2026",
+        "en": "2026 net sales"
+      },
+      "value": {
+        "it": "1,296-1,306 miliardi di dollari, +11% al centro",
+        "en": "$1.296-1.306 billion, +11% at the midpoint"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "EBITDA rettificato 2026",
+        "en": "2026 adjusted EBITDA"
+      },
+      "value": {
+        "it": "355-360 milioni di dollari",
+        "en": "$355-360 million"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Vendite quarto trimestre 2026",
+        "en": "Q4 2026 net sales"
+      },
+      "value": {
+        "it": "175-185 milioni, con 5 milioni di carico iniziale; margine lordo implicito 34-35%",
+        "en": "$175-185 million, with $5 million of initial load-in; implied gross margin 34-35%"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Ricavi 2030",
+        "en": "2030 revenue"
+      },
+      "value": {
+        "it": "obiettivo di 2 miliardi di dollari l'anno",
+        "en": "a goal of $2 billion a year"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Little Rock",
+        "en": "Little Rock"
+      },
+      "value": {
+        "it": "metà della capacità di pavimenti operativa entro fine anno; benefici nella seconda metà del 2027",
+        "en": "half of decking capacity running by year end; benefits in the second half of 2027"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Riacquisti",
+        "en": "Buybacks"
+      },
+      "value": {
+        "it": "150 milioni nel secondo semestre 2026, 97 già fatti a fine ottobre",
+        "en": "$150 million in the second half of 2026, $97 million done by end-October"
+      },
+      "direction": "confermata"
+    }
+  ],
+  "qa": [
+    {
+      "question": {
+        "it": "Quanto sono cresciute davvero le vendite nel trimestre?",
+        "en": "How much did sales really grow in the quarter?"
+      },
+      "answer_summary": {
+        "it": "Tolto il carico iniziale, vendite verso i distributori e dai distributori sono cresciute fra il 10 e il 20%, più del doppio del mercato.",
+        "en": "Excluding the load-in, sales into and out of distribution grew in the teens, more than double the market."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "I tassi più alti hanno frenato la domanda?",
+        "en": "Have higher rates slowed demand?"
+      },
+      "answer_summary": {
+        "it": "Al contrario, secondo un sondaggio su 2.000 proprietari: chi non trasloca investe nella casa, e lo spazio esterno è fra i primi lavori.",
+        "en": "The opposite, according to a survey of 2,000 homeowners: those who don't move invest in their home, and outdoor space is among the first projects."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Cosa fa migliorare il margine lordo nel quarto trimestre?",
+        "en": "What lifts gross margin in Q4?"
+      },
+      "answer_summary": {
+        "it": "Più produzione (crescita a doppia cifra) che assorbe i costi fissi e un mix più spostato sui pavimenti; gli ammortamenti pesano circa 3,5 punti.",
+        "en": "More production (double-digit growth) absorbing fixed costs and a mix tilted to decking; depreciation weighs about 3.5 points."
+      },
+      "directness": 5
+    },
+    {
+      "question": {
+        "it": "Ci saranno aumenti di prezzo nel 2027?",
+        "en": "Will there be price increases in 2027?"
+      },
+      "answer_summary": {
+        "it": "Sì, ci saranno, ma in modo mirato e senza date: la priorità è far girare le fabbriche con i volumi.",
+        "en": "Yes, there will be, but targeted and with no dates: the priority is to run the factories on volume."
+      },
+      "directness": 3
+    },
+    {
+      "question": {
+        "it": "Il margine lordo di lungo periodo del 43-44% resta valido?",
+        "en": "Does the long-term 43-44% gross margin still hold?"
+      },
+      "answer_summary": {
+        "it": "Ogni 100 milioni di vendite in più valgono circa 100 punti base di margine, ma dal 2028; il 2027 è ancora di avvio per Little Rock.",
+        "en": "Each extra $100 million of sales is worth about 100 basis points of margin, but from 2028; 2027 is still a start-up year for Little Rock."
+      },
+      "directness": 4
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {
+        "it": "Ambizione",
+        "en": "Ambition"
+      },
+      "from": {
+        "it": "difendere la posizione di leader",
+        "en": "defending leadership"
+      },
+      "to": {
+        "it": "2 miliardi di ricavi entro il 2030 e l'intera «vita all'aperto»",
+        "en": "$2 billion of revenue by 2030 and all of \"outdoor living\""
+      },
+      "note": {
+        "it": "Un obiettivo di crescita nuovo e concreto.",
+        "en": "A new, concrete growth target."
+      }
+    },
+    {
+      "topic": {
+        "it": "Strategia",
+        "en": "Strategy"
+      },
+      "from": {
+        "it": "prezzi come leva",
+        "en": "price as a lever"
+      },
+      "to": {
+        "it": "volume prima dei prezzi: convertire il legno e servire ogni fascia di reddito",
+        "en": "volume before price: converting wood and serving every income level"
+      },
+      "note": {
+        "it": "La crescita viene dalla quota di mercato, non dai rincari.",
+        "en": "Growth comes from market share, not price rises."
+      }
+    },
+    {
+      "topic": {
+        "it": "Distribuzione",
+        "en": "Distribution"
+      },
+      "from": {
+        "it": "un distributore storico",
+        "en": "a legacy distributor"
+      },
+      "to": {
+        "it": "una nuova rete di distributori regionali e nazionali, «esecuzione impeccabile»",
+        "en": "a new network of regional and national distributors, \"flawless execution\""
+      },
+      "note": {
+        "it": "Il cambio di distributori è riuscito senza interruzioni.",
+        "en": "The distributor switch happened without disruption."
+      }
+    },
+    {
+      "topic": {
+        "it": "Costi",
+        "en": "Costs"
+      },
+      "from": {
+        "it": "margini in espansione",
+        "en": "expanding margins"
+      },
+      "to": {
+        "it": "gasolio, ammortamenti e avvio di Little Rock che pesano sul margine",
+        "en": "diesel, depreciation and the Little Rock start-up weighing on margin"
+      },
+      "note": {
+        "it": "Margini più bassi accettati per investire nella crescita.",
+        "en": "Lower margins accepted to invest in growth."
+      }
+    }
+  ],
+  "file": "TREX_2026Q3.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}

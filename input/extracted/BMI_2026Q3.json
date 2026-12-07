@@ -1,0 +1,212 @@
+{
+  "ticker": "BMI",
+  "quarter": "T3 '26",
+  "call_date": "2026-10-22",
+  "tone": 58,
+  "tone_why": {
+    "it": "Un trimestre piatto ma con margini forti e la ripresa in vista. Vendite 235,9 milioni di dollari, come un anno prima; senza l'acquisizione UDlive -2% sull'anno ma +5% sul trimestre, con i grandi progetti di contatori intelligenti che partono. Margine lordo 41,9% (+120 punti base), margine operativo 20,2% e utile per azione 1,24 $ (+4%); 55 milioni di riacquisti e dividendo +10%. Per il quarto trimestre crescita sia sul trimestre sia sull'anno, ma l'anno 2026 chiude in calo «low single digit» organico; la direzione conta di tornare a una crescita alta a una cifra nel 2027. Pesano i costi e la scarsità dei componenti elettronici legati ai data center, e una cassa libera più bassa (40 milioni contro 48).",
+    "en": "A flat quarter but with strong margins and a recovery in sight. Sales $235.9 million, the same as a year earlier; excluding the UDlive acquisition, -2% on the year but +5% on the quarter, as the large smart-metering projects start. Gross margin 41.9% (+120 basis points), operating margin 20.2% and EPS $1.24 (+4%); $55 million of buybacks and dividend +10%. For Q4, growth both on the quarter and on the year, but 2026 ends down low single digits organically; management expects to return to high single-digit growth in 2027. Electronic component costs and scarcity tied to data centres weigh, and free cash flow is lower ($40 million against $48 million)."
+  },
+  "guidance": [
+    {
+      "metric": {
+        "it": "Vendite quarto trimestre 2026",
+        "en": "Q4 2026 sales"
+      },
+      "value": {
+        "it": "in crescita sul trimestre e sull'anno, «moderatamente», nonostante meno giorni lavorativi",
+        "en": "up on the quarter and on the year, \"modestly\", despite fewer working days"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Vendite organiche 2026",
+        "en": "2026 organic sales"
+      },
+      "value": {
+        "it": "in calo «low single digit» sull'anno; il caso migliore detto a maggio era «piatto»",
+        "en": "down low single digits on the year; the best case flagged in May was \"flat\""
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Crescita 2027",
+        "en": "2027 growth"
+      },
+      "value": {
+        "it": "ritorno verso la crescita alta a una cifra, con i progetti in avvio e confronti più facili",
+        "en": "a return towards high single-digit growth, with projects ramping and easier comparisons"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Margine lordo",
+        "en": "Gross margin"
+      },
+      "value": {
+        "it": "dentro la fascia 39-42%",
+        "en": "within the 39-42% range"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Dividendo",
+        "en": "Dividend"
+      },
+      "value": {
+        "it": "+10% annuo, 34° anno consecutivo di aumento",
+        "en": "+10% annually, the 34th straight year of increases"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Riacquisti",
+        "en": "Buybacks"
+      },
+      "value": {
+        "it": "circa 35 milioni ancora disponibili nell'autorizzazione",
+        "en": "about $35 million left on the authorisation"
+      },
+      "direction": "prima"
+    }
+  ],
+  "qa": [
+    {
+      "question": {
+        "it": "Quanto crescerà il quarto trimestre e dove chiude l'anno?",
+        "en": "How much will Q4 grow and where does the year end?"
+      },
+      "answer_summary": {
+        "it": "Crescita moderata sul trimestre e sull'anno, senza una cifra; l'anno organico chiude in calo «low single digit».",
+        "en": "Modest growth on the quarter and on the year, with no figure; the organic year ends down low single digits."
+      },
+      "directness": 3
+    },
+    {
+      "question": {
+        "it": "Perché il margine lordo è stato così buono?",
+        "en": "Why was gross margin so good?"
+      },
+      "answer_summary": {
+        "it": "Più contatori a ultrasuoni e più software, con prezzi gestiti bene; nessun effetto una tantum come rimborsi di dazi.",
+        "en": "More ultrasonic meters and more software, with pricing well managed; no one-off such as tariff refunds."
+      },
+      "directness": 5
+    },
+    {
+      "question": {
+        "it": "Il 2027 può tornare a una crescita organica alta a una cifra?",
+        "en": "Can 2027 return to high single-digit organic growth?"
+      },
+      "answer_summary": {
+        "it": "Il ragionamento torna e la direzione è fiduciosa, ma non si impegna su una cifra per l'irregolarità dei progetti.",
+        "en": "The maths works and management is confident, but it will not commit to a figure given project unevenness."
+      },
+      "directness": 3
+    },
+    {
+      "question": {
+        "it": "Le pressioni sui componenti elettronici sono aumentate?",
+        "en": "Have electronic component pressures increased?"
+      },
+      "answer_summary": {
+        "it": "Sì: prezzi in salita e problemi di disponibilità, finora compensati con il valore dei prodotti e i prezzi.",
+        "en": "Yes: rising prices and availability problems, so far offset through product value and pricing."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Quanto ha contribuito il progetto di Porto Rico (PRASA)?",
+        "en": "How much did the Puerto Rico (PRASA) project contribute?"
+      },
+      "answer_summary": {
+        "it": "Nessun dato per singolo progetto; spedizioni partite, installazioni previste dal quarto trimestre.",
+        "en": "No per-project figures; shipments have started, installations expected from Q4."
+      },
+      "directness": 2
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {
+        "it": "Andamento",
+        "en": "Trend"
+      },
+      "from": {
+        "it": "un 2026 «piatto» nel caso migliore",
+        "en": "a 2026 \"flat-ish\" at best"
+      },
+      "to": {
+        "it": "uscire dall'anno «con slancio» e crescita nel quarto trimestre",
+        "en": "exiting the year \"with momentum\" and growth in Q4"
+      },
+      "note": {
+        "it": "Il peggio sembra passato.",
+        "en": "The worst seems to be over."
+      }
+    },
+    {
+      "topic": {
+        "it": "Componenti",
+        "en": "Components"
+      },
+      "from": {
+        "it": "pressioni sui costi elettronici segnalate",
+        "en": "electronic cost pressures flagged"
+      },
+      "to": {
+        "it": "pressioni «aumentate», con prezzi e disponibilità ancora difficili",
+        "en": "pressures \"escalated\", with price and availability still tough"
+      },
+      "note": {
+        "it": "Un rischio di costo che non si allenta.",
+        "en": "A cost risk that is not easing."
+      }
+    },
+    {
+      "topic": {
+        "it": "Software",
+        "en": "Software"
+      },
+      "from": {
+        "it": "AMI e software come motore",
+        "en": "AMI and software as the engine"
+      },
+      "to": {
+        "it": "OneNetwork: un'unica piattaforma per contatori, rete e qualità dell'acqua",
+        "en": "OneNetwork: a single platform for meters, network and water quality"
+      },
+      "note": {
+        "it": "L'offerta si allarga «oltre il contatore».",
+        "en": "The offering widens \"beyond the meter\"."
+      }
+    },
+    {
+      "topic": {
+        "it": "Capitale",
+        "en": "Capital"
+      },
+      "from": {
+        "it": "riacquisti occasionali",
+        "en": "occasional buybacks"
+      },
+      "to": {
+        "it": "55 milioni nel trimestre e oltre 130 in dodici mesi",
+        "en": "$55 million in the quarter and over $130 million in twelve months"
+      },
+      "note": {
+        "it": "Più cassa restituita agli azionisti in un anno debole.",
+        "en": "More cash returned to shareholders in a weak year."
+      }
+    }
+  ],
+  "file": "BMI_2026Q3.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}

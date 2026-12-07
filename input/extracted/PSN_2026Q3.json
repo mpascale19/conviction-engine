@@ -1,0 +1,212 @@
+{
+  "ticker": "PSN",
+  "quarter": "T3 '26",
+  "call_date": "2026-10-28",
+  "tone": 60,
+  "tone_why": {
+    "it": "Un trimestre sopra gli impegni ma con crescita lenta e qualche rischio. Ricavi +2% (+5% senza il contratto riservato finito a inizio anno, +2% organico), margine EBITDA record del 10,2% e cassa operativa di 269 milioni di dollari. Ordini +14%, Federal Solutions +53%, portafoglio ordini record di 9,4 miliardi (73% già finanziato) e 12 miliardi di contratti vinti ma non ancora registrati. La guida 2026 resta però solo ristretta, non alzata, per prudenza sul Medio Oriente; il CFO lascia l'azienda; il rallentamento in Arabia Saudita, 850 milioni di contratti fermi per ricorsi e il progetto in joint venture in Canada (75% completato) restano da gestire. Prodotti attesi +20-30% nel 2027.",
+    "en": "A quarter ahead of commitments but with slow growth and some risks. Revenue +2% (+5% excluding the confidential contract that ended early in the year, +2% organic), a record 10.2% EBITDA margin and $269 million of operating cash. Awards +14%, Federal Solutions +53%, a record $9.4 billion backlog (73% funded) and $12 billion of contracts won but not yet booked. 2026 guidance is only narrowed, not raised, out of caution over the Middle East; the CFO is leaving; the slowdown in Saudi Arabia, $850 million of contracts held up by protests and the Canadian joint-venture project (75% complete) remain to be managed. Products expected +20-30% in 2027."
+  },
+  "guidance": [
+    {
+      "metric": {
+        "it": "Ricavi 2026",
+        "en": "2026 revenue"
+      },
+      "value": {
+        "it": "6,25-6,45 miliardi di dollari, forchetta ristretta",
+        "en": "$6.25-6.45 billion, range narrowed"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "EBITDA rettificato 2026",
+        "en": "2026 adjusted EBITDA"
+      },
+      "value": {
+        "it": "510-515 milioni, forchetta ristretta",
+        "en": "$510-515 million, range narrowed"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Cassa operativa 2026",
+        "en": "2026 operating cash flow"
+      },
+      "value": {
+        "it": "430-490 milioni, mantenuta per l'incertezza in Medio Oriente",
+        "en": "$430-490 million, kept for Middle East uncertainty"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Prodotti 2027",
+        "en": "2027 products"
+      },
+      "value": {
+        "it": "+20-30% dai circa 350 milioni del 2026, con margini oltre il 20%",
+        "en": "+20-30% from about $350 million in 2026, with margins above 20%"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Obiettivi al 2028",
+        "en": "2028 targets"
+      },
+      "value": {
+        "it": "crescita a una cifra media o più e margini a doppia cifra",
+        "en": "mid-single-digit or better growth and double-digit margins"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Acquisizioni",
+        "en": "Acquisitions"
+      },
+      "value": {
+        "it": "da due a quattro l'anno, per capacità e non per dimensione",
+        "en": "two to four a year, for capabilities, not scale"
+      },
+      "direction": "confermata"
+    }
+  ],
+  "qa": [
+    {
+      "question": {
+        "it": "Perché la crescita organica di Federal Solutions resta bassa con ordini così forti?",
+        "en": "Why does Federal Solutions organic growth stay low with such strong awards?"
+      },
+      "answer_summary": {
+        "it": "Trasformare gli ordini in ricavi richiede tempo e 850 milioni sono fermi per ricorsi; la direzione si aspetta un'accelerazione e una guida 2027 a febbraio.",
+        "en": "Turning awards into revenue takes time and $850 million is held up by protests; management expects acceleration and 2027 guidance in February."
+      },
+      "directness": 3
+    },
+    {
+      "question": {
+        "it": "Cosa porterebbe in alto o in basso nella guida 2026?",
+        "en": "What would land 2026 high or low in the range?"
+      },
+      "answer_summary": {
+        "it": "In alto: ricorsi risolti prima e cassa come nel terzo trimestre; in basso: problemi di esecuzione; il quarto trimestre rallenta per la stagionalità.",
+        "en": "High: protests resolved sooner and cash like Q3; low: execution issues; Q4 slows on seasonality."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Ci sono rischi di altre perdite sul progetto in joint venture in Canada?",
+        "en": "Is there a risk of further charges on the Canadian joint-venture project?"
+      },
+      "answer_summary": {
+        "it": "Nessuna perdita prevista nel quarto trimestre; se la fine slittasse oltre giugno 2028 o emergessero altri rischi potrebbero servire più costi.",
+        "en": "No charge assumed in Q4; if completion slipped past June 2028 or other risks emerged, more costs could be needed."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Perché il Medio Oriente ha rallentato?",
+        "en": "Why did the Middle East slow?"
+      },
+      "answer_summary": {
+        "it": "In Arabia Saudita (65% dell'area) il fondo sovrano ha ripianificato i programmi verso Riad, Expo 2030 e Mondiali 2034; è una questione di tempi.",
+        "en": "In Saudi Arabia (65% of the region) the sovereign fund rephased programmes towards Riyadh, Expo 2030 and the 2034 World Cup; it is timing."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Gli accordi OTA possono migliorare i margini?",
+        "en": "Can OTA agreements lift margins?"
+      },
+      "answer_summary": {
+        "it": "Sì: sono per lo più a prezzo fisso e il margine si guadagna su tutto il programma; 26 accordi per 1,6 miliardi e altri 2 in arrivo.",
+        "en": "Yes: they are mostly fixed-price and margin is earned across the whole programme; 26 agreements worth $1.6 billion and $2 billion more in the pipeline."
+      },
+      "directness": 4
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {
+        "it": "Prodotti",
+        "en": "Products"
+      },
+      "from": {
+        "it": "società di servizi",
+        "en": "a services company"
+      },
+      "to": {
+        "it": "350 milioni di prodotti in sei famiglie, attesi +20-30%",
+        "en": "$350 million of products in six families, expected +20-30%"
+      },
+      "note": {
+        "it": "Si sposta il mix verso prodotti a margine più alto.",
+        "en": "The mix shifts towards higher-margin products."
+      }
+    },
+    {
+      "topic": {
+        "it": "Contratti",
+        "en": "Contracts"
+      },
+      "from": {
+        "it": "contratti tradizionali",
+        "en": "traditional contracts"
+      },
+      "to": {
+        "it": "accordi OTA (26, di cui 12 quest'anno) come strada rapida verso la produzione",
+        "en": "OTA agreements (26, 12 this year) as a fast track to production"
+      },
+      "note": {
+        "it": "Più contratti flessibili e a prezzo fisso.",
+        "en": "More flexible, fixed-price contracts."
+      }
+    },
+    {
+      "topic": {
+        "it": "Rischi",
+        "en": "Risks"
+      },
+      "from": {
+        "it": "crescita sostenuta",
+        "en": "steady growth"
+      },
+      "to": {
+        "it": "ricorsi, tempi di conversione più lunghi, Medio Oriente e incertezza sul bilancio federale",
+        "en": "protests, longer conversion times, the Middle East and federal budget uncertainty"
+      },
+      "note": {
+        "it": "Più prudenza sul ritmo di crescita.",
+        "en": "More caution on the pace of growth."
+      }
+    },
+    {
+      "topic": {
+        "it": "Dirigenza",
+        "en": "Leadership"
+      },
+      "from": {
+        "it": "un CFO stabile da cinque anni",
+        "en": "a CFO in place for five years"
+      },
+      "to": {
+        "it": "il CFO lascia, torna ad interim l'ex CFO George Ball",
+        "en": "the CFO leaves, former CFO George Ball returns on an interim basis"
+      },
+      "note": {
+        "it": "Un cambio al vertice finanziario.",
+        "en": "A change at the top of finance."
+      }
+    }
+  ],
+  "file": "PSN_2026Q3.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}

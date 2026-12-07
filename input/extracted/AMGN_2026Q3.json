@@ -1,0 +1,212 @@
+{
+  "ticker": "AMGN",
+  "quarter": "T3 '26",
+  "call_date": "2026-11-03",
+  "tone": 80,
+  "tone_why": {
+    "it": "Un trimestre forte e una guida alzata, con tre studi di fase III positivi. Ricavi 10,4 miliardi di dollari (+8%), i sei farmaci di punta +27% e oltre il 70% delle vendite, 17 prodotti sopra 1 miliardo l'anno; Repatha +37%, Evenity +39%, Tezspire +43%, Uplizna +191%, Imdelltra più che raddoppiato. Cassa libera 3,7 miliardi, margine operativo 47%. Alzate le stime 2026 di ricavi (38,9-39,7 miliardi) e utile per azione (22,90-23,70 $), nessun calo di margine atteso nel 2027. Imdelltra in prima linea porta 8 mesi di vita in più nel tumore del polmone a piccole cellule; positivi anche Tezspire nell'esofagite eosinofila e dazodalibep nel Sjögren. Note caute: Tepezza -6% e nessun dato anticipato su MariTide.",
+    "en": "A strong quarter and raised guidance, with three positive Phase III studies. Revenue $10.4 billion (+8%), the six key drivers +27% and over 70% of sales, 17 products above $1 billion a year; Repatha +37%, Evenity +39%, Tezspire +43%, Uplizna +191%, Imdelltra more than doubled. Free cash flow $3.7 billion, operating margin 47%. 2026 revenue ($38.9-39.7 billion) and EPS ($22.90-23.70) guidance raised, no margin step-down expected in 2027. First-line Imdelltra adds 8 months of life in small cell lung cancer; Tezspire in eosinophilic esophagitis and dazodalibep in Sjögren's also positive. Cautious notes: Tepezza -6% and no early read on MariTide."
+  },
+  "guidance": [
+    {
+      "metric": {
+        "it": "Ricavi 2026",
+        "en": "2026 revenue"
+      },
+      "value": {
+        "it": "38,9-39,7 miliardi di dollari",
+        "en": "$38.9-39.7 billion"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Utile per azione rettificato 2026",
+        "en": "2026 non-GAAP EPS"
+      },
+      "value": {
+        "it": "22,90-23,70 $",
+        "en": "$22.90-23.70"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Margine operativo 2026",
+        "en": "2026 operating margin"
+      },
+      "value": {
+        "it": "circa 45-46% delle vendite di prodotti",
+        "en": "roughly 45-46% of product sales"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Investimenti 2026",
+        "en": "2026 capital expenditure"
+      },
+      "value": {
+        "it": "circa 2,6 miliardi, anche per preparare MariTide",
+        "en": "about $2.6 billion, partly to prepare for MariTide"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Margine 2027",
+        "en": "2027 margin"
+      },
+      "value": {
+        "it": "nessun calo del margine operativo rispetto al 2026",
+        "en": "no step-down in operating margin from 2026"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Riacquisti 2026",
+        "en": "2026 buybacks"
+      },
+      "value": {
+        "it": "non oltre 3 miliardi di dollari",
+        "en": "no more than $3 billion"
+      },
+      "direction": "prima"
+    }
+  ],
+  "qa": [
+    {
+      "question": {
+        "it": "Quanto può valere Imdelltra in prima linea?",
+        "en": "How much could first-line Imdelltra be worth?"
+      },
+      "answer_summary": {
+        "it": "Nessuna guida per singolo prodotto; circa 35.000 pazienti negli Stati Uniti, 23.000 nel mantenimento di prima linea, e un'adozione attesa rapida.",
+        "en": "No product-level guidance; about 35,000 US patients, 23,000 in first-line maintenance, and rapid adoption expected."
+      },
+      "directness": 3
+    },
+    {
+      "question": {
+        "it": "Avete visto in anteprima i dati di tollerabilità di MariTide?",
+        "en": "Have you seen blinded MariTide tolerability data?"
+      },
+      "answer_summary": {
+        "it": "Nessun commento: gli studi seguono le buone pratiche cliniche e i dati arriveranno alla lettura dei risultati.",
+        "en": "No comment: the studies follow good clinical practice and data will come at readout."
+      },
+      "directness": 1
+    },
+    {
+      "question": {
+        "it": "Il risultato del Sjögren sistemico anticipa quello dello studio sui sintomi?",
+        "en": "Does the systemic Sjögren's result predict the symptomatic study?"
+      },
+      "answer_summary": {
+        "it": "Difficile trarne conclusioni: popolazioni diverse; risultati del secondo studio nel quarto trimestre.",
+        "en": "Hard to read through: different populations; the second study reads out in Q4."
+      },
+      "directness": 3
+    },
+    {
+      "question": {
+        "it": "Perché Amgen fa poche acquisizioni in un periodo di record?",
+        "en": "Why is Amgen making few deals in a record period?"
+      },
+      "answer_summary": {
+        "it": "La strategia resta la stessa: affari nelle quattro aree terapeutiche, solo se il rendimento va anche agli azionisti di Amgen.",
+        "en": "The strategy is unchanged: deals in the four therapy areas, only if the return also goes to Amgen shareholders."
+      },
+      "directness": 3
+    },
+    {
+      "question": {
+        "it": "Quanto pesava il monitoraggio sull'uso di Imdelltra?",
+        "en": "How much did monitoring hold back Imdelltra?"
+      },
+      "answer_summary": {
+        "it": "Il monitoraggio è sceso da 22-24 ore a meno di 6, e nello studio di prima linea a 1-2 ore; questo apre le cliniche oncologiche sul territorio.",
+        "en": "Monitoring dropped from 22-24 hours to under 6, and to 1-2 hours in the first-line study; this opens community oncology clinics."
+      },
+      "directness": 5
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {
+        "it": "Imdelltra",
+        "en": "Imdelltra"
+      },
+      "from": {
+        "it": "un farmaco per la seconda linea",
+        "en": "a second-line medicine"
+      },
+      "to": {
+        "it": "«terapia cardine» in più fasi del tumore del polmone a piccole cellule",
+        "en": "a \"cornerstone therapy\" across stages of small cell lung cancer"
+      },
+      "note": {
+        "it": "Il farmaco diventa un motore di crescita importante.",
+        "en": "The medicine becomes an important growth driver."
+      }
+    },
+    {
+      "topic": {
+        "it": "Crescita",
+        "en": "Growth"
+      },
+      "from": {
+        "it": "crescita durevole",
+        "en": "durable growth"
+      },
+      "to": {
+        "it": "crescita «ben dentro il prossimo decennio» con sei farmaci di punta",
+        "en": "growth \"well into the next decade\" with six key drivers"
+      },
+      "note": {
+        "it": "Si risponde ai timori sulle scadenze dei brevetti.",
+        "en": "It answers fears about patent expiries."
+      }
+    },
+    {
+      "topic": {
+        "it": "Margini",
+        "en": "Margins"
+      },
+      "from": {
+        "it": "margini stabili nel 2026",
+        "en": "stable margins in 2026"
+      },
+      "to": {
+        "it": "nessun calo dei margini nel 2027, nonostante più ricerca",
+        "en": "no margin step-down in 2027, despite more research"
+      },
+      "note": {
+        "it": "Un impegno nuovo sulla redditività futura.",
+        "en": "A new commitment on future profitability."
+      }
+    },
+    {
+      "topic": {
+        "it": "Pipeline",
+        "en": "Pipeline"
+      },
+      "from": {
+        "it": "molti studi in corso",
+        "en": "many studies under way"
+      },
+      "to": {
+        "it": "tre fase III positive in un trimestre e daxdilimab che passa in fase III",
+        "en": "three positive Phase IIIs in one quarter and daxdilimab moving to Phase III"
+      },
+      "note": {
+        "it": "La ricerca comincia a consegnare risultati.",
+        "en": "Research is starting to deliver."
+      }
+    }
+  ],
+  "file": "AMGN_2026Q3.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}

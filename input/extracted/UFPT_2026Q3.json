@@ -1,0 +1,212 @@
+{
+  "ticker": "UFPT",
+  "quarter": "T3 '26",
+  "call_date": "2026-11-03",
+  "tone": 68,
+  "tone_why": {
+    "it": "Un buon trimestre, con un ritardo da sistemare. Vendite 172,4 milioni di dollari (+11,6%, +11,1% organico), margine lordo dal 27,7% al 29,4%, utile per azione rettificato 2,88 $ e 38,5 milioni di cassa operativa. La crescita è larga: medicale +12,5%, con letti per pazienti, cardiovascolare, controllo delle infezioni e ortopedia tutti a doppia cifra. Nuova capacità in DAS Medical in vista di una crescita a doppia cifra nel 2027, un'acquisizione piccola (CI Medical) e una linea di credito più ampia per comprare aziende più grandi. Pesano il trasferimento in ritardo delle produzioni di AJR nella Repubblica Dominicana e spese generali +20%, in parte per un doppio costo del CEO. Nessuna guida trimestrale o annuale.",
+    "en": "A good quarter, with a delay to fix. Sales $172.4 million (+11.6%, +11.1% organic), gross margin up from 27.7% to 29.4%, adjusted EPS $2.88 and $38.5 million of operating cash. Growth is broad: medical +12.5%, with patient beds, cardiovascular, infection control and orthopaedics all at double digits. New capacity at DAS Medical ahead of double-digit growth in 2027, a small acquisition (CI Medical) and a larger credit line to buy bigger companies. The AJR transfer to the Dominican Republic running late and SG&A +20%, partly from a duplicate CEO cost, weigh. No quarterly or annual guidance."
+  },
+  "guidance": [
+    {
+      "metric": {
+        "it": "Crescita organica di lungo periodo",
+        "en": "Long-term organic growth"
+      },
+      "value": {
+        "it": "6-9% l'anno, la direzione si dice a suo agio",
+        "en": "6-9% a year, management says it is comfortable"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Crescita totale di lungo periodo",
+        "en": "Long-term total growth"
+      },
+      "value": {
+        "it": "12-18% l'anno con le acquisizioni",
+        "en": "12-18% a year with acquisitions"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Margine lordo",
+        "en": "Gross margin"
+      },
+      "value": {
+        "it": "nella fascia 28-31%, assestato intorno al 29%",
+        "en": "within 28-31%, settling around 29%"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Chirurgia robotica 2026",
+        "en": "2026 robotic surgery"
+      },
+      "value": {
+        "it": "anno piatto o in calo, come detto da inizio anno",
+        "en": "a flat-to-down year, as flagged since the start of the year"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "DAS Medical 2027",
+        "en": "DAS Medical 2027"
+      },
+      "value": {
+        "it": "crescita a doppia cifra con la nuova capacità",
+        "en": "double-digit growth with the new capacity"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Quarto trimestre",
+        "en": "Fourth quarter"
+      },
+      "value": {
+        "it": "di solito più debole, con più chiusure festive nella Repubblica Dominicana",
+        "en": "usually softer, with more holiday shutdowns in the Dominican Republic"
+      },
+      "direction": "prima"
+    }
+  ],
+  "qa": [
+    {
+      "question": {
+        "it": "Come va la chirurgia robotica?",
+        "en": "How is robotic surgery doing?"
+      },
+      "answer_summary": {
+        "it": "In linea con le attese di un 2026 piatto o in calo; la crescita è venuta da letti, cardiovascolare, controllo delle infezioni e ortopedia.",
+        "en": "In line with a flat-to-down 2026; growth came from beds, cardiovascular, infection control and orthopaedics."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Quando finiranno i trasferimenti di AJR nella Repubblica Dominicana?",
+        "en": "When will the AJR transfers to the Dominican Republic finish?"
+      },
+      "answer_summary": {
+        "it": "Dipendono dalle approvazioni dei clienti e dalle loro priorità; altri trasferimenti sono attesi nel 2027, senza una data precisa.",
+        "en": "They depend on customer qualification and priorities; more transfers are expected in 2027, with no precise date."
+      },
+      "directness": 2
+    },
+    {
+      "question": {
+        "it": "La crescita organica del 6-9% resta la base giusta dopo due trimestri a doppia cifra?",
+        "en": "Is 6-9% organic growth still the right baseline after two double-digit quarters?"
+      },
+      "answer_summary": {
+        "it": "Sì, nessuna guida trimestrale o annuale; il quarto trimestre è di solito più debole per le chiusure festive.",
+        "en": "Yes, no quarterly or annual guidance; Q4 is usually softer because of holiday shutdowns."
+      },
+      "directness": 3
+    },
+    {
+      "question": {
+        "it": "Le spese generali continueranno a salire nel 2027?",
+        "en": "Will SG&A keep rising in 2027?"
+      },
+      "answer_summary": {
+        "it": "Il doppio costo del CEO sparisce, la sicurezza informatica resta; il resto si diluirà con la crescita e le acquisizioni.",
+        "en": "The duplicate CEO cost goes away, cybersecurity stays; the rest will be diluted by growth and acquisitions."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Quanto debito siete disposti a prendere per un'acquisizione più grande?",
+        "en": "How much debt will you take on for a larger deal?"
+      },
+      "answer_summary": {
+        "it": "Lo stesso metodo di sempre, su scala più grande: la linea di credito permette fino a 3,25 volte l'EBITDA.",
+        "en": "The same playbook, at a larger scale: the credit line allows up to 3.25 times EBITDA."
+      },
+      "directness": 4
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {
+        "it": "Acquisizioni",
+        "en": "Acquisitions"
+      },
+      "from": {
+        "it": "acquisizioni di piccole aziende",
+        "en": "acquisitions of small companies"
+      },
+      "to": {
+        "it": "linea di credito ampliata per «aziende più grandi»",
+        "en": "an expanded credit line for \"larger businesses\""
+      },
+      "note": {
+        "it": "Si prepara un salto di dimensione nelle acquisizioni.",
+        "en": "A step up in deal size is being prepared."
+      }
+    },
+    {
+      "topic": {
+        "it": "AJR",
+        "en": "AJR"
+      },
+      "from": {
+        "it": "trasferimenti nella Repubblica Dominicana in corso",
+        "en": "transfers to the Dominican Republic under way"
+      },
+      "to": {
+        "it": "«in ritardo», con il completamento spostato al 2027",
+        "en": "\"behind schedule\", with completion pushed to 2027"
+      },
+      "note": {
+        "it": "Un ritardo ammesso apertamente.",
+        "en": "A delay admitted openly."
+      }
+    },
+    {
+      "topic": {
+        "it": "Plastica",
+        "en": "Plastics"
+      },
+      "from": {
+        "it": "scala in film, schiume e tessuti",
+        "en": "scale in films, foams and fabrics"
+      },
+      "to": {
+        "it": "stampaggio a iniezione e stampa su componenti come nuova area di crescita",
+        "en": "injection moulding and printing on components as a new growth area"
+      },
+      "note": {
+        "it": "La società allarga le sue capacità tecniche.",
+        "en": "The company broadens its technical capabilities."
+      }
+    },
+    {
+      "topic": {
+        "it": "Spese",
+        "en": "Expenses"
+      },
+      "from": {
+        "it": "spese contenute",
+        "en": "contained expenses"
+      },
+      "to": {
+        "it": "«investimenti in anticipo sulla crescita» nella squadra e nella sicurezza informatica",
+        "en": "\"investing ahead of growth\" in the team and cybersecurity"
+      },
+      "note": {
+        "it": "Margini sacrificati oggi per crescere domani.",
+        "en": "Margins sacrificed today to grow tomorrow."
+      }
+    }
+  ],
+  "file": "UFPT_2026Q3.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}

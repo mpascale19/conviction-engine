@@ -1,0 +1,212 @@
+{
+  "ticker": "VNT",
+  "quarter": "T3 '26",
+  "call_date": "2026-11-05",
+  "tone": 75,
+  "tone_why": {
+    "it": "Un trimestre sopra la guida su tutto e stime alzate. Vendite 737 milioni di dollari, crescita organica quasi 6% (guida 5%), margine operativo rettificato oltre il 24% (+300 punti base contro i +110 attesi) e cassa libera 133 milioni. Distributori di carburante +13% organico, margine di Mobility Technologies +740 punti base grazie alla semplificazione dei prodotti; risparmi strutturali saliti da 15 a circa 20 milioni l'anno. Alzate le stime 2026 di vendite, margine e utile per azione (3,60-3,64 $, sopra la parte alta della guida precedente); riacquistato il 6% delle azioni nell'anno. Restano deboli Matco Tools (meccanici con meno soldi, credito più severo) e qualche costo di memorie in salita.",
+    "en": "A quarter above guidance on every line and raised estimates. Sales $737 million, organic growth nearly 6% (5% guided), adjusted operating margin above 24% (+300 basis points against +110 expected) and free cash flow $133 million. Fuel dispensers +13% organic, Mobility Technologies margin +740 basis points from product simplification; structural savings up from $15 million to about $20 million a year. 2026 sales, margin and EPS guidance raised ($3.60-3.64, above the top of the previous range); 6% of shares bought back this year. Matco Tools stays weak (cash-strapped mechanics, tighter credit), and some memory costs are rising."
+  },
+  "guidance": [
+    {
+      "metric": {
+        "it": "Utile per azione rettificato 2026",
+        "en": "2026 adjusted EPS"
+      },
+      "value": {
+        "it": "3,60-3,64 $, sopra la parte alta della guida precedente",
+        "en": "$3.60-3.64, above the top of the previous range"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Vendite 2026",
+        "en": "2026 sales"
+      },
+      "value": {
+        "it": "circa 3,03 miliardi, centro alzato, crescita organica circa 3%",
+        "en": "about $3.03 billion, midpoint raised, organic growth about 3%"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Margine operativo rettificato 2026",
+        "en": "2026 adjusted operating margin"
+      },
+      "value": {
+        "it": "+180 punti base al centro, poco sopra il 23%",
+        "en": "+180 basis points at the midpoint, just above 23%"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Quarto trimestre 2026",
+        "en": "Q4 2026"
+      },
+      "value": {
+        "it": "vendite 780-790 milioni, utile per azione 0,99-1,03 $, margine +280 punti base",
+        "en": "sales $780-790 million, EPS $0.99-1.03, margin +280 basis points"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Risparmi strutturali",
+        "en": "Structural savings"
+      },
+      "value": {
+        "it": "circa 20 milioni l'anno invece di 15",
+        "en": "about $20 million a year instead of $15 million"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Crescita organica 2027",
+        "en": "2027 organic growth"
+      },
+      "value": {
+        "it": "indicativamente 3-4%, con i distributori di carburante e le flotte al 4-5%",
+        "en": "roughly 3-4%, with convenience retail and fleet at 4-5%"
+      },
+      "direction": "prima"
+    }
+  ],
+  "qa": [
+    {
+      "question": {
+        "it": "Il margine potrà crescere molto anche nel 2027?",
+        "en": "Can the margin grow a lot again in 2027?"
+      },
+      "answer_summary": {
+        "it": "Nessuna guida, ma margini incrementali oltre il 30% sulla crescita più circa 10 milioni dall'effetto pieno dei risparmi; i vincoli dei fornitori sono un nuovo freno.",
+        "en": "No guidance, but incremental margins above 30% on growth plus about $10 million from the full-year savings; supplier constraints are a new headwind."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "La crescita dei distributori di carburante è duratura?",
+        "en": "Is fuel-dispenser growth durable?"
+      },
+      "answer_summary": {
+        "it": "Sì: le grandi catene pianificano aperture a 18-36 mesi e il nuovo sistema di pagamento spinge a cambiare l'intero distributore.",
+        "en": "Yes: large chains plan openings 18-36 months ahead and the new payment system pushes them to replace the whole dispenser."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Ci sono effetti una tantum nel margine del trimestre?",
+        "en": "Are there one-offs in the quarter's margin?"
+      },
+      "answer_summary": {
+        "it": "Circa 4 milioni di mix favorevole non si ripetono; restano i 2 milioni a trimestre di risparmi in più, i 4 della semplificazione e la leva sui volumi.",
+        "en": "About $4 million of favourable mix will not repeat; the extra $2 million a quarter of savings, $4 million from simplification and volume leverage stay."
+      },
+      "directness": 5
+    },
+    {
+      "question": {
+        "it": "Come va Matco Tools con il gasolio caro?",
+        "en": "How is Matco Tools doing with expensive diesel?"
+      },
+      "answer_summary": {
+        "it": "Vendite a parità di negozi in lieve crescita, ma meccanici con meno soldi; il calo viene dal credito più severo; c'è ancora lavoro da fare.",
+        "en": "Same-store sales up slightly, but mechanics have less money; the decline comes from tighter credit; there is more work to do."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Perché Mobility Technologies sarà piatta nel quarto trimestre?",
+        "en": "Why will Mobility Technologies be flat in Q4?"
+      },
+      "answer_summary": {
+        "it": "I clienti comprano il distributore intero invece del solo kit di pagamento, e il ricavo finisce nell'altro segmento; nel 2027 dovrebbe tornare a crescere.",
+        "en": "Customers buy the whole dispenser rather than just the payment kit, so revenue lands in the other segment; it should grow again in 2027."
+      },
+      "directness": 4
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {
+        "it": "Organizzazione",
+        "en": "Organisation"
+      },
+      "from": {
+        "it": "società separate per ogni attività",
+        "en": "separate operating companies"
+      },
+      "to": {
+        "it": "«una sola Vontier» con un'unica presenza verso i clienti",
+        "en": "\"one Vontier\" with a single customer-facing presence"
+      },
+      "note": {
+        "it": "La vendita integrata diventa la strategia centrale.",
+        "en": "Integrated selling becomes the core strategy."
+      }
+    },
+    {
+      "topic": {
+        "it": "Margini",
+        "en": "Margins"
+      },
+      "from": {
+        "it": "risparmi strutturali per 15 milioni",
+        "en": "$15 million of structural savings"
+      },
+      "to": {
+        "it": "semplificazione e 80/20 che portano margini «sostenibili», circa 20 milioni di risparmi",
+        "en": "simplification and 80/20 bringing \"sustainable\" margins, about $20 million of savings"
+      },
+      "note": {
+        "it": "Il miglioramento dei margini viene presentato come strutturale.",
+        "en": "Margin improvement is presented as structural."
+      }
+    },
+    {
+      "topic": {
+        "it": "Ricavi ricorrenti",
+        "en": "Recurring revenue"
+      },
+      "from": {
+        "it": "vendita di apparecchi",
+        "en": "selling equipment"
+      },
+      "to": {
+        "it": "700.000 apparecchi collegati, pagamenti, gestione degli impianti e dati",
+        "en": "700,000 connected assets, payments, asset management and data"
+      },
+      "note": {
+        "it": "Si punta su ricavi più ricorrenti e di qualità.",
+        "en": "The aim is more recurring, higher-quality revenue."
+      }
+    },
+    {
+      "topic": {
+        "it": "Fornitori",
+        "en": "Suppliers"
+      },
+      "from": {
+        "it": "nessun accenno",
+        "en": "no mention"
+      },
+      "to": {
+        "it": "«nuovi freni» dai vincoli dei fornitori e dal costo delle memorie",
+        "en": "\"new headwinds\" from supply constraints and memory costs"
+      },
+      "note": {
+        "it": "Compare un rischio di costi per il 2027.",
+        "en": "A cost risk for 2027 appears."
+      }
+    }
+  ],
+  "file": "VNT_2026Q3.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}

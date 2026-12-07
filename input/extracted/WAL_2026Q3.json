@@ -1,0 +1,212 @@
+{
+  "ticker": "WAL",
+  "quarter": "T3 '26",
+  "call_date": "2026-10-19",
+  "tone": 63,
+  "tone_why": {
+    "it": "Progressi chiari su credito e costi, con una crescita più lenta. Utile per azione 2,45 $ (+7,5%), utile netto 277 milioni di dollari (+6%), margine di interesse in salita; crediti deteriorati -14% a 485 milioni, perdite nette scese al 30 punti base e copertura degli accantonamenti dal 96% al 118%. Tre miliardi di depositi costosi spostati fuori bilancio in un trimestre senza far calare il totale, costi dei depositi -14 milioni e 92 milioni di azioni riacquistate. Ma per far posto a questa pulizia la banca abbassa la crescita del margine di interesse 2026 (da 12-14% a 11-12%), dei prestiti (-1 miliardo) e dei depositi, mentre alza le commissioni. Il mutuo resta debole con i tassi in salita.",
+    "en": "Clear progress on credit and costs, with slower growth. EPS $2.45 (+7.5%), net income $277 million (+6%), net interest margin up; non-accrual loans -14% to $485 million, net charge-offs down to 30 basis points and reserve coverage up from 96% to 118%. Three billion dollars of costly deposits moved off balance sheet in one quarter without total deposits falling, deposit costs -$14 million and $92 million of shares bought back. But to make room for this clean-up the bank lowers 2026 growth in net interest income (from 12-14% to 11-12%), loans (-$1 billion) and deposits, while raising fees. Mortgage stays weak as rates rise."
+  },
+  "guidance": [
+    {
+      "metric": {
+        "it": "Margine di interesse 2026",
+        "en": "2026 net interest income"
+      },
+      "value": {
+        "it": "+11-12% (prima +12-14%), con un rialzo dei tassi di 25 punti base a dicembre",
+        "en": "+11-12% (previously +12-14%), assuming a 25 basis-point rate hike in December"
+      },
+      "direction": "ridotta"
+    },
+    {
+      "metric": {
+        "it": "Prestiti 2026",
+        "en": "2026 loans"
+      },
+      "value": {
+        "it": "crescita ridotta di 1 miliardo; depositi +3,5-4 miliardi invece di 6",
+        "en": "growth cut by $1 billion; deposits +$3.5-4 billion instead of $6 billion"
+      },
+      "direction": "ridotta"
+    },
+    {
+      "metric": {
+        "it": "Ricavi da commissioni 2026",
+        "en": "2026 non-interest income"
+      },
+      "value": {
+        "it": "+18-21% (prima +13-17%)",
+        "en": "+18-21% (previously +13-17%)"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Depositi costosi spostati fuori bilancio",
+        "en": "Costly deposits moved off balance sheet"
+      },
+      "value": {
+        "it": "almeno 5 miliardi entro fine anno (prima 3)",
+        "en": "at least $5 billion by year end (previously $3 billion)"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Perdite nette su crediti",
+        "en": "Net charge-offs"
+      },
+      "value": {
+        "it": "25-35 punti base, quarto trimestre simile al terzo",
+        "en": "25-35 basis points, Q4 similar to Q3"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Spese operative 2026",
+        "en": "2026 operating expenses"
+      },
+      "value": {
+        "it": "1,60-1,65 miliardi, verso la parte alta",
+        "en": "$1.60-1.65 billion, towards the top end"
+      },
+      "direction": "confermata"
+    }
+  ],
+  "qa": [
+    {
+      "question": {
+        "it": "Dopo la pulizia dei depositi, come finanzierete la crescita dei prestiti?",
+        "en": "After the deposit clean-up, how will you fund loan growth?"
+      },
+      "answer_summary": {
+        "it": "Con canali di depositi a costo più basso (condomini, trust, escrow) e una crescita dei prestiti più moderata; i depositi dei mutui potrebbero rallentare nel 2027.",
+        "en": "Through lower-cost deposit channels (homeowner associations, trust, escrow) and more moderate loan growth; mortgage deposits may slow in 2027."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Ci sono parti del portafoglio prestiti che vi preoccupano con tassi più alti?",
+        "en": "Are there parts of the loan book that worry you with higher rates?"
+      },
+      "answer_summary": {
+        "it": "Nessuna «bolla»: ogni prestito è provato con tassi più alti di 150 punti base; deteriorati e perdite dovrebbero scendere ancora nel quarto trimestre.",
+        "en": "No \"bubble\": every loan is stress-tested at rates 150 basis points higher; non-accruals and losses should fall again in Q4."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Come si sono risolti i crediti problematici?",
+        "en": "How were the problem credits resolved?"
+      },
+      "answer_summary": {
+        "it": "Con la vendita degli attivi fuori dalla banca, senza finanziamento del venditore; gli ultimi due entro inizio dicembre.",
+        "en": "Through sales of the assets out of the bank, without seller financing; the last two by early December."
+      },
+      "directness": 5
+    },
+    {
+      "question": {
+        "it": "Quando arriverete al rendimento del capitale del 16-17%?",
+        "en": "When will you reach the 16-17% return on tangible equity?"
+      },
+      "answer_summary": {
+        "it": "Tra due e due anni e mezzo, con commissioni di tesoreria e depositi meno costosi; oggi si è al 15,5%.",
+        "en": "In two to two and a half years, through treasury fees and cheaper deposits; today it is 15.5%."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Potete mantenere questo ritmo di riacquisti?",
+        "en": "Can you keep up this pace of buybacks?"
+      },
+      "answer_summary": {
+        "it": "Dipende dalle regole finali di Basilea III e da un CET1 vicino all'11%, utile per un rating migliore; al prezzo attuale la banca resta compratrice.",
+        "en": "It depends on the final Basel III rules and a CET1 near 11%, useful for a better rating; at today's price the bank remains a buyer."
+      },
+      "directness": 4
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {
+        "it": "Crescita",
+        "en": "Growth"
+      },
+      "from": {
+        "it": "crescita di bilancio sopra quella dei concorrenti",
+        "en": "balance-sheet growth above peers"
+      },
+      "to": {
+        "it": "crescita «più moderata» dei prestiti e meno bisogno di depositi",
+        "en": "\"more moderate\" loan growth and less need for deposits"
+      },
+      "note": {
+        "it": "Si punta su redditività invece che dimensione.",
+        "en": "Profitability is favoured over size."
+      }
+    },
+    {
+      "topic": {
+        "it": "Credito",
+        "en": "Credit"
+      },
+      "from": {
+        "it": "sei crediti problematici da risolvere",
+        "en": "six problem credits to resolve"
+      },
+      "to": {
+        "it": "quattro risolti e due quasi chiusi, perdite «sul sentiero di discesa»",
+        "en": "four resolved and two nearly closed, losses \"on a glide path\" down"
+      },
+      "note": {
+        "it": "Il problema del credito di inizio anno sembra rientrato.",
+        "en": "The early-year credit problem seems to be easing."
+      }
+    },
+    {
+      "topic": {
+        "it": "Depositi",
+        "en": "Deposits"
+      },
+      "from": {
+        "it": "ottimizzazione da 3 miliardi",
+        "en": "a $3 billion optimisation"
+      },
+      "to": {
+        "it": "almeno 5 miliardi, «senza perdere un solo cliente»",
+        "en": "at least $5 billion, \"without losing a single customer\""
+      },
+      "note": {
+        "it": "Costi di finanziamento più bassi in modo duraturo.",
+        "en": "Lastingly lower funding costs."
+      }
+    },
+    {
+      "topic": {
+        "it": "Spese",
+        "en": "Expenses"
+      },
+      "from": {
+        "it": "contenimento dei costi",
+        "en": "cost containment"
+      },
+      "to": {
+        "it": "investimenti in nuovi canali di depositi, AI e sostituzione dei consulenti",
+        "en": "investment in new deposit channels, AI and replacing consultants"
+      },
+      "note": {
+        "it": "Le spese restano alte nel breve per risparmiare dopo.",
+        "en": "Expenses stay high near-term to save later."
+      }
+    }
+  ],
+  "file": "WAL_2026Q3.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}

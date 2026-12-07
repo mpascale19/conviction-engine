@@ -1,0 +1,212 @@
+{
+  "ticker": "VECO",
+  "quarter": "T3 '26",
+  "call_date": "2026-11-04",
+  "tone": 72,
+  "tone_why": {
+    "it": "Un trimestre nella guida e prospettive molto forti per il 2027. Ricavi 209 milioni di dollari, utile per azione rettificato 0,36 $, semiconduttori +4% sul trimestre e semiconduttori composti +96%; anticipi dei clienti saliti di 58 milioni a 169, segno di ordini solidi. La direzione vede oltre 1 miliardo di ricavi nel 2027 e una crescita vicina al 40%, già tenendo conto dei limiti dei fornitori, e raddoppierà la capacità produttiva con due produttori in conto terzi. Per il quarto trimestre ricavi 230-260 milioni e margine lordo 43-44%; stima annuale aggiornata a 790-820 milioni. Note negative: margine lordo del 39% sotto le attese per costi della catena di fornitura, carenze di componenti e la fusione con Axcelis ancora in attesa del via libera cinese.",
+    "en": "A quarter within guidance and a very strong outlook for 2027. Revenue $209 million, adjusted EPS $0.36, semiconductor +4% on the quarter and compound semiconductor +96%; customer deposits up $58 million to $169 million, a sign of solid orders. Management sees over $1 billion of revenue in 2027 and growth close to 40%, already allowing for supplier limits, and will double manufacturing capacity with two contract manufacturers. For Q4, revenue $230-260 million and gross margin 43-44%; full-year estimate updated to $790-820 million. Negatives: a 39% gross margin below expectations on supply-chain costs, component shortages and the Axcelis merger still awaiting Chinese clearance."
+  },
+  "guidance": [
+    {
+      "metric": {
+        "it": "Ricavi quarto trimestre 2026",
+        "en": "Q4 2026 revenue"
+      },
+      "value": {
+        "it": "230-260 milioni di dollari, margine lordo 43-44%",
+        "en": "$230-260 million, gross margin 43-44%"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Utile per azione quarto trimestre 2026",
+        "en": "Q4 2026 EPS"
+      },
+      "value": {
+        "it": "0,50-0,70 $ rettificato",
+        "en": "$0.50-0.70 adjusted"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Ricavi 2027",
+        "en": "2027 revenue"
+      },
+      "value": {
+        "it": "oltre 1 miliardo di dollari, crescita vicina al 40% anche con i limiti dei fornitori",
+        "en": "over $1 billion, growth close to 40% even with supplier limits"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Semiconduttori 2026",
+        "en": "2026 semiconductor"
+      },
+      "value": {
+        "it": "crescita fra «low» e «mid teens» sull'anno; semiconduttori composti circa il doppio",
+        "en": "growth in the low to mid teens on the year; compound semiconductor roughly double"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Archiviazione dati",
+        "en": "Data storage"
+      },
+      "value": {
+        "it": "circa il doppio nel 2026, circa +20% nel 2027",
+        "en": "roughly double in 2026, about +20% in 2027"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Fusione con Axcelis",
+        "en": "Axcelis merger"
+      },
+      "value": {
+        "it": "chiusura entro fine primo trimestre 2027, in attesa del via libera cinese",
+        "en": "closing by end-Q1 2027, pending Chinese clearance"
+      },
+      "direction": "confermata"
+    }
+  ],
+  "qa": [
+    {
+      "question": {
+        "it": "Le carenze di componenti limitano il 2027?",
+        "en": "Do component shortages cap 2027?"
+      },
+      "answer_summary": {
+        "it": "Tempi più lunghi e alcune carenze, gestiti con ordini anticipati, fornitori alternativi e anticipi; la crescita vicina al 40% tiene già conto di questi limiti.",
+        "en": "Longer lead times and some shortages, handled with earlier orders, alternative suppliers and advance payments; growth near 40% already allows for these limits."
+      },
+      "directness": 5
+    },
+    {
+      "question": {
+        "it": "Quando arrivano gli ordini ripetuti per il GaN su silicio?",
+        "en": "When do repeat orders for GaN on silicon arrive?"
+      },
+      "answer_summary": {
+        "it": "Un ordine di produzione per la linea pilota da spedire nel 2027; probabile avvio nella seconda metà del 2027 e aumento nel 2028, secondo la stima della direzione.",
+        "en": "A production order for the pilot line ships in 2027; likely start in the second half of 2027 and ramp in 2028, by management's estimate."
+      },
+      "directness": 3
+    },
+    {
+      "question": {
+        "it": "L'archiviazione dati tornerà ai livelli del picco passato?",
+        "en": "Will data storage return to the previous peak?"
+      },
+      "answer_summary": {
+        "it": "Probabilmente no: i clienti chiedono circa +20% nel 2027 con visibilità fino al 2028, senza segnali di ritorno al picco.",
+        "en": "Probably not: customers ask for about +20% in 2027 with visibility into 2028, with no signs of a return to peak."
+      },
+      "directness": 5
+    },
+    {
+      "question": {
+        "it": "Raddoppiare la capacità basta per il packaging avanzato?",
+        "en": "Is doubling capacity enough for advanced packaging?"
+      },
+      "answer_summary": {
+        "it": "Il packaging avanzato dovrebbe quasi raddoppiare nel 2027 dal livello già alto; la fabbrica è piena, arrivano produttori in conto terzi nel Sud-Est asiatico e negli Stati Uniti.",
+        "en": "Advanced packaging should almost double in 2027 from an already high level; the factory is full, contract manufacturers in Southeast Asia and the US are coming."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Cosa manca per i primi ordini di IBD dai produttori di DRAM?",
+        "en": "What is missing for the first IBD orders from DRAM makers?"
+      },
+      "answer_summary": {
+        "it": "La qualità dei film piace, mancava la robustezza del sistema: ora i clienti chiedono altri strumenti per le linee pilota da spedire nel 2027.",
+        "en": "Film quality is liked, system robustness was the gap: customers now ask for more tools for pilot lines shipping in 2027."
+      },
+      "directness": 4
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {
+        "it": "Crescita",
+        "en": "Growth"
+      },
+      "from": {
+        "it": "crescita sostenuta dall'AI",
+        "en": "AI-driven growth"
+      },
+      "to": {
+        "it": "«una strada chiara» oltre 1 miliardo nel 2027, vicino al 40%",
+        "en": "\"a clear path\" past $1 billion in 2027, close to 40%"
+      },
+      "note": {
+        "it": "La direzione si impegna su un salto di dimensione.",
+        "en": "Management commits to a step change in size."
+      }
+    },
+    {
+      "topic": {
+        "it": "Capacità",
+        "en": "Capacity"
+      },
+      "from": {
+        "it": "produzione interna",
+        "en": "in-house manufacturing"
+      },
+      "to": {
+        "it": "capacità più che raddoppiata con produttori in conto terzi",
+        "en": "capacity more than doubled with contract manufacturers"
+      },
+      "note": {
+        "it": "La domanda supera la fabbrica attuale.",
+        "en": "Demand exceeds the current factory."
+      }
+    },
+    {
+      "topic": {
+        "it": "Cina",
+        "en": "China"
+      },
+      "from": {
+        "it": "un mercato importante in calo",
+        "en": "an important market declining"
+      },
+      "to": {
+        "it": "«sempre meno rilevante», 12% dei ricavi",
+        "en": "\"less and less relevant\", 12% of revenue"
+      },
+      "note": {
+        "it": "Il peso della Cina si riduce a favore dei clienti avanzati.",
+        "en": "China's weight shrinks in favour of leading-edge customers."
+      }
+    },
+    {
+      "topic": {
+        "it": "Fornitori",
+        "en": "Suppliers"
+      },
+      "from": {
+        "it": "catena di fornitura sotto controllo",
+        "en": "supply chain under control"
+      },
+      "to": {
+        "it": "carenze di componenti e tempi più lunghi, margine colpito nel trimestre",
+        "en": "component shortages and longer lead times, margin hit in the quarter"
+      },
+      "note": {
+        "it": "Il rischio si sposta dalla domanda all'esecuzione.",
+        "en": "Risk shifts from demand to execution."
+      }
+    }
+  ],
+  "file": "VECO_2026Q3.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}
