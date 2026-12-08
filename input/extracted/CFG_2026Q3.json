@@ -1,0 +1,212 @@
+{
+  "ticker": "CFG",
+  "quarter": "T3 '26",
+  "call_date": "2026-10-16",
+  "tone": 74,
+  "tone_why": {
+    "it": "Trimestre da record per i ricavi e redditività in salita, con dividendo alzato del 13%. Utile per azione di 1,41 $ (+8,5% sul trimestre, +34% sull'anno), rendimento del patrimonio tangibile al 15,1% e margine d'interesse in crescita al 3,19%; costi fermi e indice di efficienza al 60%. La banca privata continua a correre (prestiti +2 miliardi nel trimestre) e il programma di efficienza «Reimagine the Bank» viene alzato a 225 milioni di risparmi entro il 2027. Sullo sfondo, il rialzo dei tassi pesa sul capitale rettificato, le commissioni sono in lieve calo per alcune operazioni slittate e il credito immobiliare commerciale è ancora in riduzione.",
+    "en": "A record-revenue quarter and rising profitability, with the dividend raised 13%. EPS of $1.41 (+8.5% on the quarter, +34% on the year), return on tangible equity of 15.1% and net interest margin up to 3.19%; flat costs and a 60% efficiency ratio. The private bank keeps racing (loans +$2 billion in the quarter) and the \"Reimagine the Bank\" efficiency programme is raised to $225 million of savings by 2027. In the background, rising rates weigh on adjusted capital, fees dip slightly as some deals slip and commercial real estate is still being run down."
+  },
+  "guidance": [
+    {
+      "metric": {
+        "it": "Margine d'interesse netto quarto trimestre",
+        "en": "Fourth-quarter net interest income"
+      },
+      "value": {
+        "it": "+2,5-3%, con margine al 3,23-3,26%",
+        "en": "+2.5-3%, with margin at 3.23-3.26%"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Commissioni quarto trimestre",
+        "en": "Fourth-quarter fee income"
+      },
+      "value": {
+        "it": "+4-5%, trainate da mercati dei capitali e gestione patrimoniale",
+        "en": "+4-5%, led by capital markets and wealth"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Margine d'interesse fine 2027",
+        "en": "End-2027 net interest margin"
+      },
+      "value": {
+        "it": "3,30-3,50% nel quarto trimestre 2027",
+        "en": "3.30-3.50% in the fourth quarter of 2027"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Rendimento del patrimonio tangibile",
+        "en": "Return on tangible equity"
+      },
+      "value": {
+        "it": "16-18% entro fine 2027",
+        "en": "16-18% by end of 2027"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Programma «Reimagine the Bank»",
+        "en": "\"Reimagine the Bank\" programme"
+      },
+      "value": {
+        "it": "225 milioni di benefici annui a fine 2027 (prima 200), almeno 450 a fine 2028",
+        "en": "$225 million annual benefit by end-2027 (previously $200 million), at least $450 million by end-2028"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Dividendo e riacquisti",
+        "en": "Dividend and buybacks"
+      },
+      "value": {
+        "it": "dividendo +13% a 0,52 $; capacità di riacquisto a 1,95 miliardi",
+        "en": "dividend +13% to $0.52; buyback capacity raised to $1.95 billion"
+      },
+      "direction": "alzata"
+    }
+  ],
+  "qa": [
+    {
+      "question": {
+        "it": "Con i tassi cambiati, il margine 3,30-3,50% del 2027 resta raggiungibile?",
+        "en": "With rates changed, is the 3.30-3.50% 2027 margin still achievable?"
+      },
+      "answer_summary": {
+        "it": "Sì: benefici dalla scadenza dei vecchi swap, rinnovo degli attivi a tassi più alti e depositi stabili; e la banca guadagna dal rialzo dei tassi.",
+        "en": "Yes: benefits from old swaps rolling off, assets repricing higher and stable deposits; and the bank gains from rising rates."
+      },
+      "directness": 5
+    },
+    {
+      "question": {
+        "it": "Perché il margine d'interesse dovrebbe crescere meno nel 2027?",
+        "en": "Why would net interest income grow less in 2027?"
+      },
+      "answer_summary": {
+        "it": "Nessuna guida fino a gennaio; i benefici legati al tempo si riducono, ma anche una crescita intorno al 10% sarebbe ottima.",
+        "en": "No guidance until January; time-based benefits shrink, but even growth around 10% would be very good."
+      },
+      "directness": 2
+    },
+    {
+      "question": {
+        "it": "Quanto pesa il rialzo dei tassi sul capitale e sui riacquisti?",
+        "en": "How much do higher rates weigh on capital and buybacks?"
+      },
+      "answer_summary": {
+        "it": "Il capitale rettificato è calato di 60 punti base, ma se ne generano oltre 30 a trimestre; almeno 200 milioni di riacquisti, «l'azione è a sconto».",
+        "en": "Adjusted capital fell 60 basis points, but over 30 are generated each quarter; at least $200 million of buybacks, \"the stock is cheap\"."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Quanto partecipate al finanziamento dei data center?",
+        "en": "How much do you take part in data-centre financing?"
+      },
+      "answer_summary": {
+        "it": "In modo disciplinato: credito alla costruzione poi ceduto al mercato, con limiti e coperture; per lo più con inquilini di alta qualità.",
+        "en": "In a disciplined way: construction lending later moved to the bond market, with limits and hedges; mostly with high-quality tenants."
+      },
+      "directness": 3
+    },
+    {
+      "question": {
+        "it": "La redditività della banca privata calerà con la crescita?",
+        "en": "Will private-bank returns fall as it grows?"
+      },
+      "answer_summary": {
+        "it": "Forse un poco, con più prestiti e investimenti, ma resterà nella fascia 20-25% grazie alla gestione patrimoniale.",
+        "en": "Perhaps slightly, with more lending and investment, but it will stay in the 20-25% range thanks to wealth management."
+      },
+      "directness": 4
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {
+        "it": "Tassi",
+        "en": "Rates"
+      },
+      "from": {
+        "it": "tassi in discesa",
+        "en": "falling rates"
+      },
+      "to": {
+        "it": "un nuovo ciclo di rialzi, con un aumento previsto a dicembre",
+        "en": "a new hiking cycle, with a hike expected in December"
+      },
+      "note": {
+        "it": "Lo scenario si capovolge e la banca lo presenta come un vantaggio.",
+        "en": "The backdrop flips and the bank presents it as an advantage."
+      }
+    },
+    {
+      "topic": {
+        "it": "Azioni",
+        "en": "Shares"
+      },
+      "from": {
+        "it": "riacquisti regolari",
+        "en": "steady buybacks"
+      },
+      "to": {
+        "it": "«l'azione è sotto il suo valore»",
+        "en": "\"the stock is below its fair value\""
+      },
+      "note": {
+        "it": "La direzione dichiara che il titolo è a sconto.",
+        "en": "Management says the stock is cheap."
+      }
+    },
+    {
+      "topic": {
+        "it": "Data center",
+        "en": "Data centres"
+      },
+      "from": {
+        "it": "settore come altri",
+        "en": "a sector like others"
+      },
+      "to": {
+        "it": "«sembra impossibile sbagliare», ma ci si chiede se la bolla scoppierà",
+        "en": "\"it seems you cannot miss\", yet one wonders if the bubble bursts"
+      },
+      "note": {
+        "it": "Entusiasmo e prudenza insieme sull'intelligenza artificiale.",
+        "en": "Enthusiasm and caution together on artificial intelligence."
+      }
+    },
+    {
+      "topic": {
+        "it": "Credito immobiliare",
+        "en": "Real-estate credit"
+      },
+      "from": {
+        "it": "perdite sugli uffici",
+        "en": "office losses"
+      },
+      "to": {
+        "it": "«il maiale è quasi passato nel pitone»",
+        "en": "\"the pig is almost through the python\""
+      },
+      "note": {
+        "it": "Le perdite sugli uffici stanno finendo.",
+        "en": "Office losses are nearly done."
+      }
+    }
+  ],
+  "file": "CFG_2026Q3.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}

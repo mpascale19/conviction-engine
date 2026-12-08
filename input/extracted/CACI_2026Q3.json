@@ -1,0 +1,201 @@
+{
+  "ticker": "CACI",
+  "quarter": "T3 '26",
+  "call_date": "2026-10-21",
+  "tone": 76,
+  "tone_why": {
+    "it": "Trimestre solido e guida alzata grazie all'acquisizione di ARKA. Ricavi di 2,4 miliardi di dollari (+8,5%, di cui 6,8% organico), margine EBITDA al 12,3% (+60 punti base) nonostante 17 milioni di costi dell'operazione, utile rettificato per azione +17% a 7,27 $ e cassa libera di 221 milioni. ARKA porta sensori spaziali e software di intelligenza artificiale: il business spaziale supera ora il miliardo. Il programma navale SPECTRAL entra in produzione e la domanda anti-drone accelera. Il punto debole sono i nuovi contratti: book-to-bill di 0,9 nel trimestre, con le assegnazioni pubbliche ancora lente dopo gli shutdown; il debito sale a 4,2 volte l'EBITDA.",
+    "en": "A solid quarter and raised guidance thanks to the ARKA acquisition. Revenue of $2.4 billion (+8.5%, 6.8% organic), EBITDA margin of 12.3% (+60 basis points) despite $17 million of deal costs, adjusted EPS +17% to $7.27 and free cash flow of $221 million. ARKA brings space sensors and artificial intelligence software: the space business now exceeds a billion. The SPECTRAL naval programme enters production and counter-drone demand is accelerating. The weak spot is new contracts: a 0.9 book-to-bill in the quarter, with government awards still slow after the shutdowns; debt rises to 4.2 times EBITDA."
+  },
+  "guidance": [
+    {
+      "metric": {
+        "it": "Ricavi anno fiscale 2026",
+        "en": "Fiscal 2026 revenue"
+      },
+      "value": {
+        "it": "9,5-9,6 miliardi di dollari, circa 150 milioni da ARKA",
+        "en": "$9.5-9.6 billion, about $150 million from ARKA"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Margine EBITDA anno fiscale 2026",
+        "en": "Fiscal 2026 EBITDA margin"
+      },
+      "value": {
+        "it": "11,8-11,9%, inclusi circa 22 milioni di costi dell'operazione",
+        "en": "11.8-11.9%, including about $22 million of deal costs"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Cassa libera anno fiscale 2026",
+        "en": "Fiscal 2026 free cash flow"
+      },
+      "value": {
+        "it": "almeno 725 milioni di dollari",
+        "en": "at least $725 million"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Leva finanziaria",
+        "en": "Leverage"
+      },
+      "value": {
+        "it": "ritorno a poco più di 3 volte l'EBITDA entro sei trimestri",
+        "en": "back to the low threes times EBITDA within six quarters"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Obiettivi a tre anni",
+        "en": "Three-year targets"
+      },
+      "value": {
+        "it": "confermati",
+        "en": "reaffirmed"
+      },
+      "direction": "confermata"
+    }
+  ],
+  "qa": [
+    {
+      "question": {
+        "it": "Quanto pesa oggi lo spazio dopo ARKA?",
+        "en": "How big is space after ARKA?"
+      },
+      "answer_summary": {
+        "it": "Oltre un miliardo di dollari di attività, più 2 miliardi di programmi ARKA senza concorrenza non ancora a portafoglio.",
+        "en": "Over $1 billion of business, plus $2 billion of uncontested ARKA programmes not yet in backlog."
+      },
+      "directness": 5
+    },
+    {
+      "question": {
+        "it": "Che differenza di margine c'è fra tecnologia e servizi dopo le acquisizioni?",
+        "en": "What is the margin gap between technology and expertise after the deals?"
+      },
+      "answer_summary": {
+        "it": "Non viene quantificata; si ammette che i margini saranno irregolari e che il quarto trimestre sarà più debole.",
+        "en": "It is not quantified; management admits margins will be lumpy and the fourth quarter weaker."
+      },
+      "directness": 2
+    },
+    {
+      "question": {
+        "it": "Perché le offerte crescono ma le assegnazioni no?",
+        "en": "Why are bids growing but awards are not?"
+      },
+      "answer_summary": {
+        "it": "Ritardi temporanei del governo dopo gli shutdown; il portafoglio finanziato sale del 19% e i pagamenti procedono regolari.",
+        "en": "Temporary government delays after the shutdowns; funded backlog is up 19% and payments flow normally."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "La crescita del quarto trimestre continuerà nel 2027?",
+        "en": "Will fourth-quarter growth carry into 2027?"
+      },
+      "answer_summary": {
+        "it": "Non va presa come ritmo di uscita: l'anno è stagionalmente concentrato a fine periodo; gli obiettivi a tre anni restano.",
+        "en": "It should not be read as an exit rate: the year is seasonally back-end weighted; the three-year targets stand."
+      },
+      "directness": 3
+    },
+    {
+      "question": {
+        "it": "Quanto dipendete dai fondi straordinari rispetto al bilancio ordinario?",
+        "en": "How much do you rely on reconciliation funds versus the base budget?"
+      },
+      "answer_summary": {
+        "it": "Per lo più bilancio ordinario; i fondi straordinari iniziano ad arrivare su Golden Dome, confini e anti-drone. Nessuna cifra.",
+        "en": "Mostly the base budget; reconciliation money is starting to flow to Golden Dome, border security and counter-drone. No figures."
+      },
+      "directness": 3
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {
+        "it": "Portafoglio",
+        "en": "Portfolio"
+      },
+      "from": {
+        "it": "società di servizi e tecnologia",
+        "en": "services and technology company"
+      },
+      "to": {
+        "it": "«un'azienda fondamentalmente diversa» da dieci anni fa, guidata dal software",
+        "en": "\"a fundamentally different company\" from ten years ago, software-led"
+      },
+      "note": {
+        "it": "Si rivendica il passaggio verso la tecnologia a margine più alto.",
+        "en": "The shift toward higher-margin technology is claimed."
+      }
+    },
+    {
+      "topic": {
+        "it": "Spazio",
+        "en": "Space"
+      },
+      "from": {
+        "it": "spazio come nicchia (comunicazioni ottiche)",
+        "en": "space as a niche (optical communications)"
+      },
+      "to": {
+        "it": "ARKA «asset nazionale» e sensori in tutti i domini",
+        "en": "ARKA a \"national asset\" and sensors in every domain"
+      },
+      "note": {
+        "it": "Lo spazio diventa un pilastro della crescita.",
+        "en": "Space becomes a growth pillar."
+      }
+    },
+    {
+      "topic": {
+        "it": "Assegnazioni",
+        "en": "Awards"
+      },
+      "from": {
+        "it": "contratti in arrivo regolari",
+        "en": "steady contract awards"
+      },
+      "to": {
+        "it": "«una fase di stanca delle assegnazioni» da superare",
+        "en": "\"an awards trough\" to get through"
+      },
+      "note": {
+        "it": "Si ammette il rallentamento, presentato come temporaneo.",
+        "en": "The slowdown is admitted and framed as temporary."
+      }
+    },
+    {
+      "topic": {
+        "it": "Anti-drone",
+        "en": "Counter-drone"
+      },
+      "from": {
+        "it": "anti-drone come parte della guerra elettronica",
+        "en": "counter-drone as part of electronic warfare"
+      },
+      "to": {
+        "it": "sistema Merlin schierato al confine e trattative con 16 agenzie e paesi del Golfo",
+        "en": "Merlin deployed at the border and talks with 16 agencies and Gulf countries"
+      },
+      "note": {
+        "it": "Un nuovo motore commerciale, anche all'estero.",
+        "en": "A new commercial engine, abroad too."
+      }
+    }
+  ],
+  "file": "CACI_2026Q3.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}

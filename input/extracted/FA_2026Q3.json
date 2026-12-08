@@ -1,0 +1,212 @@
+{
+  "ticker": "FA",
+  "quarter": "T3 '26",
+  "call_date": "2026-11-05",
+  "tone": 82,
+  "tone_why": {
+    "it": "Il miglior trimestre della storia della società e guida alzata su tutte le voci. Ricavi di 466 milioni di dollari (+14%), margine EBITDA rettificato al 29,3% e utile rettificato per azione +27% a 0,38 $; la crescita è diffusa a quasi tutti i settori clienti, con trasporti, logistica e commercio in testa. Il punto basso della nuova guida supera il punto alto della precedente. L'integrazione di Sterling è praticamente conclusa, con sinergie al vertice dell'obiettivo, e arriva l'acquisizione di Data Diver (125 milioni) per ampliare i dati proprietari sui precedenti penali. Uniche ombre: internazionale in calo del 4% per il Medio Oriente, confronto difficile nel quarto trimestre e meno contratti grandi firmati (14 contro 20).",
+    "en": "The best quarter in company history and guidance raised on every line. Revenue of $466 million (+14%), adjusted EBITDA margin of 29.3% and adjusted EPS +27% to $0.38; growth is broad across almost every customer sector, led by transport, logistics and retail. The low end of the new guidance exceeds the top of the previous one. The Sterling integration is essentially complete, with synergies at the top of the target, and the Data Diver acquisition ($125 million) expands proprietary criminal-record data. The only shadows: international down 4% due to the Middle East, a tough fourth-quarter comparison and fewer large deals signed (14 versus 20)."
+  },
+  "guidance": [
+    {
+      "metric": {
+        "it": "Ricavi 2026",
+        "en": "2026 revenue"
+      },
+      "value": {
+        "it": "1,72-1,745 miliardi di dollari (circa +10% al centro)",
+        "en": "$1.72-1.745 billion (about +10% at the midpoint)"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "EBITDA rettificato 2026",
+        "en": "2026 adjusted EBITDA"
+      },
+      "value": {
+        "it": "488-498 milioni di dollari",
+        "en": "$488-498 million"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Utile rettificato per azione 2026",
+        "en": "2026 adjusted EPS"
+      },
+      "value": {
+        "it": "1,30-1,33 $ (circa +26%)",
+        "en": "$1.30-1.33 (about +26%)"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Sinergie Sterling",
+        "en": "Sterling synergies"
+      },
+      "value": {
+        "it": "chiusura a fine anno al vertice dell'obiettivo",
+        "en": "finish at year end at the top of the target range"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Leva finanziaria",
+        "en": "Leverage"
+      },
+      "value": {
+        "it": "obiettivi 2028 confermati; debito per Data Diver ripagato entro febbraio",
+        "en": "2028 targets reaffirmed; Data Diver borrowing repaid by February"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Margine EBITDA quarto trimestre",
+        "en": "Fourth-quarter EBITDA margin"
+      },
+      "value": {
+        "it": "in linea con il circa 28,5% da inizio anno",
+        "en": "in line with the roughly 28.5% year to date"
+      },
+      "direction": "prima"
+    }
+  ],
+  "qa": [
+    {
+      "question": {
+        "it": "Quanto della guida alzata viene da Data Diver?",
+        "en": "How much of the raised guidance comes from Data Diver?"
+      },
+      "answer_summary": {
+        "it": "Pochissimo: due mesi su circa 20 milioni annui, circa l'1% del quarto trimestre; il resto è il terzo trimestre forte.",
+        "en": "Very little: two months of about $20 million a year, roughly 1% of the fourth quarter; the rest is the strong third quarter."
+      },
+      "directness": 5
+    },
+    {
+      "question": {
+        "it": "La guida del quarto trimestre è più prudente di prima?",
+        "en": "Is the fourth-quarter guidance more cautious than before?"
+      },
+      "answer_summary": {
+        "it": "No: la base va meglio delle attese di inizio anno; la forchetta è larga per la geopolitica, ma con questi trend si chiude sopra il centro.",
+        "en": "No: the base is better than expected at the start of the year; the range is wide for geopolitics, but on current trends it ends above the midpoint."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Perché i grandi contratti firmati sono scesi da 20 a 14?",
+        "en": "Why did large bookings fall from 20 to 14?"
+      },
+      "answer_summary": {
+        "it": "Questione di tempi e di contratti più grandi e complessi, con più prodotti subito; il portafoglio in chiusura cresce.",
+        "en": "A timing matter and larger, more complex deals with more products up front; the late-stage pipeline is growing."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Quanto fatturato viene dall'intelligenza artificiale?",
+        "en": "How much revenue comes from artificial intelligence?"
+      },
+      "answer_summary": {
+        "it": "Non si può isolare: è ovunque nei prodotti e alza soddisfazione, fidelizzazione, vittorie e margini.",
+        "en": "It cannot be isolated: it is everywhere in the products and lifts satisfaction, retention, wins and margins."
+      },
+      "directness": 2
+    },
+    {
+      "question": {
+        "it": "Come cambierà la crescita nel 2027?",
+        "en": "How will growth change in 2027?"
+      },
+      "answer_summary": {
+        "it": "Nessuna guida: confronti più difficili, ma il modello di crescita (nuovi clienti, vendite aggiuntive, fidelizzazione al 96%) resta lo stesso.",
+        "en": "No guidance: tougher comparisons, but the growth model (new logos, upsell, 96% retention) stays the same."
+      },
+      "directness": 3
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {
+        "it": "Risultati",
+        "en": "Results"
+      },
+      "from": {
+        "it": "risultati sopra le attese",
+        "en": "results above expectations"
+      },
+      "to": {
+        "it": "«il miglior trimestre della storia della società»",
+        "en": "\"the best quarter in company history\""
+      },
+      "note": {
+        "it": "Il tono si fa celebrativo.",
+        "en": "The tone turns celebratory."
+      }
+    },
+    {
+      "topic": {
+        "it": "Sterling",
+        "en": "Sterling"
+      },
+      "from": {
+        "it": "integrazione in corso",
+        "en": "integration under way"
+      },
+      "to": {
+        "it": "«un giro d'onore»: integrazione conclusa, se ne smetterà di parlare",
+        "en": "\"a victory lap\": integration complete, no longer to be discussed"
+      },
+      "note": {
+        "it": "Si chiude il capitolo della grande acquisizione.",
+        "en": "The big-acquisition chapter is closed."
+      }
+    },
+    {
+      "topic": {
+        "it": "Frode d'identità",
+        "en": "Identity fraud"
+      },
+      "from": {
+        "it": "un prodotto fra gli altri",
+        "en": "one product among others"
+      },
+      "to": {
+        "it": "«la punta di lancia» delle vendite e «un campo nuovo»",
+        "en": "\"the tip of the spear\" of sales and \"a whole new ballpark\""
+      },
+      "note": {
+        "it": "La frode d'identità diventa il motore della crescita.",
+        "en": "Identity fraud becomes the growth engine."
+      }
+    },
+    {
+      "topic": {
+        "it": "Mercato del lavoro",
+        "en": "Labour market"
+      },
+      "from": {
+        "it": "clienti da neutrali a positivi",
+        "en": "customers neutral to positive"
+      },
+      "to": {
+        "it": "assunzioni diffuse e «l'economia americana va bene»",
+        "en": "broad hiring and \"the American economy is doing well\""
+      },
+      "note": {
+        "it": "Più fiducia sul contesto, con prudenza per la geopolitica.",
+        "en": "More confidence in the backdrop, with caution on geopolitics."
+      }
+    }
+  ],
+  "file": "FA_2026Q3.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}

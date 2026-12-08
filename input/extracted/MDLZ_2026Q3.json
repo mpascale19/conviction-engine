@@ -1,0 +1,212 @@
+{
+  "ticker": "MDLZ",
+  "quarter": "T3 '26",
+  "call_date": "2026-10-29",
+  "tone": 66,
+  "tone_why": {
+    "it": "Un buon trimestre trainato dai volumi, in un mercato difficile. Utile per azione sopra le attese di circa l'8% grazie a un margine lordo forte (volumi, produttività e cacao più economico), reinvestito in pubblicità. Volumi in crescita in Europa (+1,6 punti) nonostante il caldo, quote di mercato in aumento in Nord America senza tagliare i prezzi, mercati emergenti robusti con l'India oltre il +20%. Guida 2026 mantenuta su ricavi e utile, e ribadita una «forte crescita» dell'utile per azione nel 2027. Pesano consumatori deboli in Nord America, prezzi in calo sul cioccolato in Europa e nuova inflazione su trasporti, latte, petrolio e imballaggi. Acquistata la maggioranza di Undercover Snacks.",
+    "en": "A good, volume-led quarter in a difficult market. EPS about 8% above expectations on strong gross profit (volume, productivity and cheaper cocoa), reinvested in advertising. Volume up in Europe (+1.6 points) despite the heat, market share rising in North America without price cuts, robust emerging markets with India above +20%. 2026 revenue and EPS guidance maintained, and \"strong\" EPS growth in 2027 reiterated. Weak North American consumers, falling chocolate prices in Europe and new inflation in freight, dairy, oil and packaging weigh. A majority stake in Undercover Snacks bought."
+  },
+  "guidance": [
+    {
+      "metric": {
+        "it": "Ricavi 2026",
+        "en": "2026 revenue"
+      },
+      "value": {
+        "it": "prospettive mantenute, crescita organica di almeno il 2%",
+        "en": "outlook maintained, organic growth of at least 2%"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Utile per azione 2026",
+        "en": "2026 EPS"
+      },
+      "value": {
+        "it": "prospettive mantenute, i guadagni extra reinvestiti nel business",
+        "en": "outlook maintained, any upside reinvested in the business"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Utile per azione 2027",
+        "en": "2027 EPS"
+      },
+      "value": {
+        "it": "«forte crescita», trainata dai volumi e dalla produttività nonostante l'inflazione",
+        "en": "\"strong growth\", driven by volume and productivity despite inflation"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Prezzi in Europa",
+        "en": "European pricing"
+      },
+      "value": {
+        "it": "negativi ancora per un paio di trimestri sul cioccolato",
+        "en": "negative for a couple more quarters on chocolate"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Undercover Snacks",
+        "en": "Undercover Snacks"
+      },
+      "value": {
+        "it": "chiusura attesa a inizio 2027, effetto piccolo sul 2027",
+        "en": "closing expected in early 2027, small effect on 2027"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Acquisizioni",
+        "en": "Acquisitions"
+      },
+      "value": {
+        "it": "solo integrazioni mirate, al massimo intorno a 0,5-1 miliardo di vendite",
+        "en": "bolt-ons only, up to around $0.5-1 billion of sales"
+      },
+      "direction": "confermata"
+    }
+  ],
+  "qa": [
+    {
+      "question": {
+        "it": "Come stanno i consumatori nelle aree principali?",
+        "en": "How are consumers doing in the key regions?"
+      },
+      "answer_summary": {
+        "it": "Emergenti resilienti (India molto positiva, Cina più debole), Europa stabile ma prudente, Nord America debole con un'economia «a K» che non migliorerà presto.",
+        "en": "Emerging markets resilient (India very positive, China softer), Europe stable but cautious, North America soft with a \"K-shaped\" economy that won't improve soon."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Cosa sostiene la crescita dell'utile nel 2027?",
+        "en": "What supports 2027 EPS growth?"
+      },
+      "answer_summary": {
+        "it": "Volumi in crescita negli emergenti, stabilizzazione in Europa, slancio in Nord America e un forte programma di produttività, nonostante l'inflazione.",
+        "en": "Volume growth in emerging markets, stabilisation in Europe, momentum in North America and a strong productivity programme, despite inflation."
+      },
+      "directness": 3
+    },
+    {
+      "question": {
+        "it": "Il cacao torna a salire: è un problema?",
+        "en": "Cocoa is rising again: is that a problem?"
+      },
+      "answer_summary": {
+        "it": "No: il mercato chiude l'anno con un'eccedenza record di circa 500.000 tonnellate, che copre il deficit atteso di 190.000; le coperture sono a circa nove mesi.",
+        "en": "No: the market ends the year with a record surplus of about 500,000 tonnes, covering the expected 190,000 deficit; coverage is about nine months."
+      },
+      "directness": 5
+    },
+    {
+      "question": {
+        "it": "In Nord America alzerete i prezzi nel 2027?",
+        "en": "Will you raise prices in North America in 2027?"
+      },
+      "answer_summary": {
+        "it": "Con molta selettività, soprattutto tramite formati e confezioni, per proteggere volumi e quote.",
+        "en": "Very selectively, mostly through pack and price architecture, to protect volume and share."
+      },
+      "directness": 3
+    },
+    {
+      "question": {
+        "it": "Quanto spazio resta per la distribuzione nei mercati emergenti?",
+        "en": "How much distribution runway is left in emerging markets?"
+      },
+      "answer_summary": {
+        "it": "Ancora circa il 25% di distribuzione numerica da conquistare in Cina, India e Brasile, più punti vendita nuovi e più prodotti per negozio.",
+        "en": "Still about 25% numeric distribution to win in China, India and Brazil, plus new outlets and more items per store."
+      },
+      "directness": 4
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {
+        "it": "Prezzi",
+        "en": "Pricing"
+      },
+      "from": {
+        "it": "forti aumenti nel 2025",
+        "en": "heavy increases in 2025"
+      },
+      "to": {
+        "it": "aggiustamenti selettivi e promozioni più precise, priorità ai volumi",
+        "en": "selective adjustments and more precise promotions, volume first"
+      },
+      "note": {
+        "it": "La crescita torna a venire dai volumi, non dai prezzi.",
+        "en": "Growth comes from volume again, not price."
+      }
+    },
+    {
+      "topic": {
+        "it": "Costi",
+        "en": "Costs"
+      },
+      "from": {
+        "it": "cacao in calo come vantaggio",
+        "en": "falling cocoa as a tailwind"
+      },
+      "to": {
+        "it": "inflazione su trasporti, latte, petrolio e imballaggi, costi della guerra in Medio Oriente",
+        "en": "inflation in freight, dairy, oil and packaging, costs of the Middle East war"
+      },
+      "note": {
+        "it": "Il vantaggio dei costi si restringe.",
+        "en": "The cost tailwind narrows."
+      }
+    },
+    {
+      "topic": {
+        "it": "Portafoglio",
+        "en": "Portfolio"
+      },
+      "from": {
+        "it": "marchi classici di snack",
+        "en": "classic snack brands"
+      },
+      "to": {
+        "it": "snack più sani, come Undercover, per i consumatori più giovani",
+        "en": "healthier snacks, like Undercover, for younger consumers"
+      },
+      "note": {
+        "it": "Il portafoglio si sposta verso prodotti più sani.",
+        "en": "The portfolio shifts towards healthier products."
+      }
+    },
+    {
+      "topic": {
+        "it": "Nord America",
+        "en": "North America"
+      },
+      "from": {
+        "it": "una regione in difficoltà",
+        "en": "a struggling region"
+      },
+      "to": {
+        "it": "quote in crescita e reddito operativo positivo atteso nel 2027",
+        "en": "share gains and positive operating income expected in 2027"
+      },
+      "note": {
+        "it": "Il Nord America torna a contribuire.",
+        "en": "North America starts contributing again."
+      }
+    }
+  ],
+  "file": "MDLZ_2026Q3.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}

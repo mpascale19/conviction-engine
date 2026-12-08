@@ -1,0 +1,212 @@
+{
+  "ticker": "EMR",
+  "quarter": "T4 '26 (anno fiscale)",
+  "call_date": "2026-11-04",
+  "tone": 76,
+  "tone_why": {
+    "it": "Chiusura d'anno sopra le attese e ordini in forte accelerazione. Nel quarto trimestre ordini +14% (Medio Oriente +42%, Nord America +15%), vendite +7%, margine EBITDA di segmento al 29,1% (+160 punti base) e utile rettificato per azione +15% a 1,86 $; nell'anno utile per azione +10% a 6,59 $, sesto anno di fila a doppia cifra, e cassa libera di 3,5 miliardi. Energia elettrica, gas liquefatto, semiconduttori e difesa trainano: i settori in crescita salgono del 21% e il portafoglio ordini dell'11%. La guida 2027 (vendite +5%, utile per azione 7,25 $) appare prudente rispetto agli ordini, per la debolezza persistente di Europa e Cina; 3,8 miliardi tornano agli azionisti.",
+    "en": "A year-end above expectations and sharply accelerating orders. In the fourth quarter orders +14% (Middle East +42%, North America +15%), sales +7%, segment EBITDA margin of 29.1% (+160 basis points) and adjusted EPS +15% to $1.86; for the year EPS +10% to $6.59, a sixth straight double-digit year, and free cash flow of $3.5 billion. Power, LNG, semiconductors and defence lead: growth verticals rise 21% and backlog 11%. The 2027 guidance (sales +5%, EPS $7.25) looks cautious relative to orders, given persistent weakness in Europe and China; $3.8 billion goes back to shareholders."
+  },
+  "guidance": [
+    {
+      "metric": {
+        "it": "Vendite 2027",
+        "en": "2027 sales"
+      },
+      "value": {
+        "it": "crescita organica circa +5%, con il 2% di prezzo",
+        "en": "underlying growth about +5%, with 2% price"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Margine EBITDA di segmento 2027",
+        "en": "2027 segment EBITDA margin"
+      },
+      "value": {
+        "it": "29% (+80 punti base)",
+        "en": "29% (+80 basis points)"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Utile rettificato per azione 2027",
+        "en": "2027 adjusted EPS"
+      },
+      "value": {
+        "it": "7,25 $ (+10%)",
+        "en": "$7.25 (+10%)"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Cassa libera 2027",
+        "en": "2027 free cash flow"
+      },
+      "value": {
+        "it": "3,8-3,9 miliardi di dollari",
+        "en": "$3.8-3.9 billion"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Dividendo",
+        "en": "Dividend"
+      },
+      "value": {
+        "it": "+7% (+0,16 $ per azione), 71° anno di aumenti; riacquisti per 2,5 miliardi",
+        "en": "+7% (+$0.16 a share), 71st year of increases; $2.5 billion of buybacks"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Obiettivi 2028",
+        "en": "2028 targets"
+      },
+      "value": {
+        "it": "in linea con il piano presentato agli investitori",
+        "en": "on track with the investor-day plan"
+      },
+      "direction": "confermata"
+    }
+  ],
+  "qa": [
+    {
+      "question": {
+        "it": "Con ordini +14%, perché la guida delle vendite è solo +5%?",
+        "en": "With orders +14%, why is sales guidance only +5%?"
+      },
+      "answer_summary": {
+        "it": "Prudenza su Europa e Cina, ancora deboli; e una parte del portafoglio ordini è ormai a più lungo termine.",
+        "en": "Caution on Europe and China, still weak; and part of the backlog is now longer-dated."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Perché i costi centrali sono saliti nel quarto trimestre?",
+        "en": "Why did corporate costs rise in the fourth quarter?"
+      },
+      "answer_summary": {
+        "it": "Circa 45 milioni di voci una tantum (cambi, una svalutazione, spese mediche) che non si ripeteranno; 25 milioni di investimenti digitali nel 2027.",
+        "en": "About $45 million of one-offs (currency, an impairment, medical claims) that will not repeat; $25 million of digital investment in 2027."
+      },
+      "directness": 5
+    },
+    {
+      "question": {
+        "it": "Il forte riacquisto di azioni esclude acquisizioni?",
+        "en": "Does the large buyback rule out acquisitions?"
+      },
+      "answer_summary": {
+        "it": "Niente grandi operazioni in questo piano; spazio per acquisizioni mirate sotto il miliardo, per questo i riacquisti sono anticipati.",
+        "en": "No large deals in this plan; room for bolt-ons under a billion, which is why buybacks are front-loaded."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Cosa serve perché i dispositivi tornino a crescere molto?",
+        "en": "What would get Intelligent Devices back to high growth?"
+      },
+      "answer_summary": {
+        "it": "Una svolta in Europa e in Cina, dove il 40% delle vendite dipende da chimica e raffinazione in sovraccapacità; oggi non si vede.",
+        "en": "A turn in Europe and China, where 40% of sales depend on over-capacity chemicals and refining; not visible today."
+      },
+      "directness": 5
+    },
+    {
+      "question": {
+        "it": "La crescita del Medio Oriente è recupero o domanda nuova?",
+        "en": "Is Middle East growth catch-up or new demand?"
+      },
+      "answer_summary": {
+        "it": "Soprattutto tempi dei progetti e buona manutenzione; il piano presuppone che la guerra non si aggravi.",
+        "en": "Mostly project timing and solid maintenance demand; the plan assumes the war does not escalate."
+      },
+      "directness": 3
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {
+        "it": "Ordini",
+        "en": "Orders"
+      },
+      "from": {
+        "it": "ordini +7%",
+        "en": "orders +7%"
+      },
+      "to": {
+        "it": "ordini +14% con un'accelerazione dei settori in crescita",
+        "en": "orders +14% with accelerating growth verticals"
+      },
+      "note": {
+        "it": "La domanda accelera nettamente.",
+        "en": "Demand accelerates clearly."
+      }
+    },
+    {
+      "topic": {
+        "it": "Europa e Cina",
+        "en": "Europe and China"
+      },
+      "from": {
+        "it": "debolezza in Europa e Cina",
+        "en": "weakness in Europe and China"
+      },
+      "to": {
+        "it": "«non è tutto rose e fiori»: Europa e Cina restano preoccupanti",
+        "en": "\"it is not all roses\": Europe and China remain concerning"
+      },
+      "note": {
+        "it": "La prudenza della guida viene spiegata apertamente.",
+        "en": "The caution in guidance is openly explained."
+      }
+    },
+    {
+      "topic": {
+        "it": "AspenTech",
+        "en": "AspenTech"
+      },
+      "from": {
+        "it": "integrazione in corso",
+        "en": "integration under way"
+      },
+      "to": {
+        "it": "integrazione conclusa con due anni di anticipo e 100 milioni di sinergie",
+        "en": "integration complete two years early with $100 million of synergies"
+      },
+      "note": {
+        "it": "Capitolo chiuso, focus sui nuovi prodotti software.",
+        "en": "Chapter closed, focus on new software products."
+      }
+    },
+    {
+      "topic": {
+        "it": "Capitale",
+        "en": "Capital"
+      },
+      "from": {
+        "it": "ritorno di cassa agli azionisti",
+        "en": "returning cash to shareholders"
+      },
+      "to": {
+        "it": "nessuna grande acquisizione «in questo piano»",
+        "en": "no large acquisitions \"in this plan\""
+      },
+      "note": {
+        "it": "Disciplina confermata, con spazio solo per operazioni piccole.",
+        "en": "Discipline confirmed, with room only for small deals."
+      }
+    }
+  ],
+  "file": "EMR_2026Q4.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}

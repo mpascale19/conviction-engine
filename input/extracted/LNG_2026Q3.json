@@ -1,0 +1,212 @@
+{
+  "ticker": "LNG",
+  "quarter": "T3 '26",
+  "call_date": "2026-10-29",
+  "tone": 84,
+  "tone_why": {
+    "it": "Un trimestre eccezionale e la terza guida alzata dell'anno. EBITDA rettificato circa 1,9 miliardi di dollari, flusso di cassa distribuibile e utile netto circa 1,2 miliardi ciascuno, record di 188 carichi (+17%) e completato in anticipo e nel budget l'ultimo treno di Corpus Christi Stage 3. La guerra con l'Iran tiene chiuso in parte lo Stretto di Hormuz e spinge i prezzi del gas oltre i 20 dollari: EBITDA 2026 alzato di 850 milioni a 8,75-9,25 miliardi (+2 miliardi da febbraio). Firmati contratti ventennali con QatarEnergy (4 milioni di tonnellate) e Petrobras, dividendo +12% e 730 milioni di riacquisti; nel 2027 produzione di 56-58 milioni di tonnellate, quasi tutta già venduta.",
+    "en": "An exceptional quarter and the third guidance raise of the year. Adjusted EBITDA about $1.9 billion, distributable cash flow and net income about $1.2 billion each, a record 188 cargoes (+17%) and the last train of Corpus Christi Stage 3 completed early and on budget. The war with Iran keeps the Strait of Hormuz partly closed and pushes gas prices above $20: 2026 EBITDA raised by $850 million to $8.75-9.25 billion (+$2 billion since February). Twenty-year-plus contracts signed with QatarEnergy (4 million tonnes) and Petrobras, dividend +12% and $730 million of buybacks; 2027 production of 56-58 million tonnes, almost all already sold."
+  },
+  "guidance": [
+    {
+      "metric": {
+        "it": "EBITDA rettificato 2026",
+        "en": "2026 adjusted EBITDA"
+      },
+      "value": {
+        "it": "8,75-9,25 miliardi di dollari, +850 milioni, terzo aumento dell'anno",
+        "en": "$8.75-9.25 billion, +$850 million, the third raise this year"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Flusso di cassa distribuibile 2026",
+        "en": "2026 distributable cash flow"
+      },
+      "value": {
+        "it": "6,05-6,55 miliardi, oltre 30 $ per azione",
+        "en": "$6.05-6.55 billion, over $30 a share"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Distribuzione di CQP 2026",
+        "en": "2026 CQP distribution"
+      },
+      "value": {
+        "it": "3,30-3,40 $ per unità, centro +0,10 $",
+        "en": "$3.30-3.40 per unit, midpoint +$0.10"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Produzione 2027",
+        "en": "2027 production"
+      },
+      "value": {
+        "it": "56-58 milioni di tonnellate, circa 52 sotto contratti lunghi e solo circa 1 ancora da vendere",
+        "en": "56-58 million tonnes, about 52 under long-term contracts and only about 1 still unsold"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Dividendo",
+        "en": "Dividend"
+      },
+      "value": {
+        "it": "0,625 $ a trimestre (+12%), almeno +10% l'anno fino al 2030",
+        "en": "$0.625 a quarter (+12%), at least +10% a year through 2030"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Espansione di Sabine Pass",
+        "en": "Sabine Pass expansion"
+      },
+      "value": {
+        "it": "decisione finale di investimento subito dopo i permessi attesi verso fine anno",
+        "en": "final investment decision right after permits expected around year end"
+      },
+      "direction": "confermata"
+    }
+  ],
+  "qa": [
+    {
+      "question": {
+        "it": "Cosa dice di U.S. LNG il fatto che QatarEnergy, un concorrente, sia diventata cliente?",
+        "en": "What does QatarEnergy, a competitor, becoming a customer say about US LNG?"
+      },
+      "answer_summary": {
+        "it": "Che il gas americano diventa sempre più prezioso per diversificare; QatarEnergy vuole diventare un grande trader e Cheniere un fornitore affidabile.",
+        "en": "That US gas is increasingly valuable for diversification; QatarEnergy wants to become a large trader and Cheniere a reliable supplier."
+      },
+      "directness": 3
+    },
+    {
+      "question": {
+        "it": "A che margini avete venduto in anticipo i volumi del 2027?",
+        "en": "At what margins have you pre-sold 2027 volumes?"
+      },
+      "answer_summary": {
+        "it": "Circa 4 dei 5 milioni di tonnellate libere, intorno ai 10 $ per MMBtu; ogni dollaro di margine sul resto vale circa 50 milioni di EBITDA.",
+        "en": "About 4 of the 5 million free tonnes, around $10 per MMBtu; each dollar of margin on the rest is worth about $50 million of EBITDA."
+      },
+      "directness": 5
+    },
+    {
+      "question": {
+        "it": "Da dove viene l'aumento così grande della guida?",
+        "en": "Where does such a large guidance raise come from?"
+      },
+      "answer_summary": {
+        "it": "Circa 250 milioni da prezzi più alti sui volumi liberi, 250 da carichi spostati nel 2026, 150 dall'ottimizzazione e circa 100 dal treno completato prima.",
+        "en": "About $250 million from higher prices on open volume, $250 million from cargoes moved into 2026, $150 million from optimisation and about $100 million from the early train."
+      },
+      "directness": 5
+    },
+    {
+      "question": {
+        "it": "Ci saranno altri clienti nuovi dopo QatarEnergy e Petrobras?",
+        "en": "Will there be more new customers after QatarEnergy and Petrobras?"
+      },
+      "answer_summary": {
+        "it": "Sì, ma soprattutto clienti già esistenti; i contratti fino agli anni '50 mostrano che il mercato a lungo termine è solido.",
+        "en": "Yes, but mostly repeat customers; contracts into the 2050s show the long-term market is solid."
+      },
+      "directness": 3
+    },
+    {
+      "question": {
+        "it": "La domanda della Cina è scesa solo per i prezzi alti?",
+        "en": "Did Chinese demand fall only because of high prices?"
+      },
+      "answer_summary": {
+        "it": "Sì e no: la Cina è molto sensibile ai prezzi e ben coperta da contratti; con prezzi più bassi le importazioni potrebbero salire a 130-140 milioni di tonnellate.",
+        "en": "Yes and no: China is very price-sensitive and well contracted; at lower prices imports could rise to 130-140 million tonnes."
+      },
+      "directness": 4
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {
+        "it": "Mercato",
+        "en": "Market"
+      },
+      "from": {
+        "it": "un mercato del gas in via di normalizzazione",
+        "en": "a gas market normalising"
+      },
+      "to": {
+        "it": "offerta limitata dalla chiusura di Hormuz, Europa con le scorte più basse dal 2011",
+        "en": "supply constrained by the Hormuz closure, Europe with its lowest storage since 2011"
+      },
+      "note": {
+        "it": "La crisi rende più preziosi i contratti di lungo periodo.",
+        "en": "The crisis makes long-term contracts more valuable."
+      }
+    },
+    {
+      "topic": {
+        "it": "Clienti",
+        "en": "Customers"
+      },
+      "from": {
+        "it": "acquirenti asiatici ed europei",
+        "en": "Asian and European buyers"
+      },
+      "to": {
+        "it": "QatarEnergy, prima concorrente, e Petrobras come nuovi clienti",
+        "en": "QatarEnergy, formerly a competitor, and Petrobras as new customers"
+      },
+      "note": {
+        "it": "La base di clienti si allarga a nuove regioni.",
+        "en": "The customer base widens to new regions."
+      }
+    },
+    {
+      "topic": {
+        "it": "Crescita",
+        "en": "Growth"
+      },
+      "from": {
+        "it": "espansioni in sviluppo",
+        "en": "expansions in development"
+      },
+      "to": {
+        "it": "decisione su Sabine Pass imminente e capacità totale verso 75 milioni di tonnellate (+25%)",
+        "en": "a Sabine Pass decision imminent and total capacity heading to 75 million tonnes (+25%)"
+      },
+      "note": {
+        "it": "La crescita diventa concreta e vicina.",
+        "en": "Growth becomes concrete and near."
+      }
+    },
+    {
+      "topic": {
+        "it": "Riacquisti",
+        "en": "Buybacks"
+      },
+      "from": {
+        "it": "un piano di riacquisti fino al 2030",
+        "en": "a buyback plan through 2030"
+      },
+      "to": {
+        "it": "riacquisti «più veloci» e probabilmente da ampliare",
+        "en": "buybacks \"faster\" and probably to be enlarged"
+      },
+      "note": {
+        "it": "Più cassa restituita agli azionisti.",
+        "en": "More cash returned to shareholders."
+      }
+    }
+  ],
+  "file": "LNG_2026Q3.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}

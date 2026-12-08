@@ -1,0 +1,212 @@
+{
+  "ticker": "CORT",
+  "quarter": "T3 '26",
+  "call_date": "2026-11-03",
+  "tone": 78,
+  "tone_why": {
+    "it": "Un trimestre molto forte. Ricavi 340,5 milioni di dollari (+33% sul trimestre, +64% sull'anno) e utile netto 126,8 milioni contro 19,7 un anno prima; cassa e investimenti a 662 milioni (+118) dopo 44 milioni di riacquisti. Lifyorli, nel tumore ovarico resistente al platino, fa 91,4 milioni nel suo secondo trimestre (+92%) con oltre 2.300 pazienti; la società lo vede sopra 1 miliardo l'anno. L'American Diabetes Association ora raccomanda lo screening dell'ipercortisolismo, che spinge l'attività sulla sindrome di Cushing. Guida 2026 confermata a 1,1-1,2 miliardi, non alzata nonostante il trimestre; decisione della FDA su relacorilant il 17 dicembre, dopo un primo rifiuto.",
+    "en": "A very strong quarter. Revenue $340.5 million (+33% on the quarter, +64% on the year) and net income $126.8 million against $19.7 million a year earlier; cash and investments at $662 million (+$118 million) after $44 million of buybacks. Lifyorli, in platinum-resistant ovarian cancer, makes $91.4 million in its second quarter (+92%) with over 2,300 patients; the company sees it above $1 billion a year. The American Diabetes Association now recommends screening for hypercortisolism, which lifts the Cushing's business. 2026 guidance reaffirmed at $1.1-1.2 billion, not raised despite the quarter; the FDA decision on relacorilant is due on 17 December, after an earlier rejection."
+  },
+  "guidance": [
+    {
+      "metric": {
+        "it": "Ricavi 2026",
+        "en": "2026 revenue"
+      },
+      "value": {
+        "it": "1,1-1,2 miliardi di dollari, ribadita dopo alcuni aumenti nell'anno",
+        "en": "$1.1-1.2 billion, reiterated after several raises this year"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Lifyorli",
+        "en": "Lifyorli"
+      },
+      "value": {
+        "it": "oltre 1 miliardo di ricavi annui e leadership nel tumore ovarico resistente al platino",
+        "en": "over $1 billion of annual revenue and leadership in platinum-resistant ovarian cancer"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Sindrome di Cushing al 2030",
+        "en": "Cushing's syndrome by 2030"
+      },
+      "value": {
+        "it": "almeno 2 miliardi l'anno con i farmaci attuali, 3-5 miliardi con relacorilant",
+        "en": "at least $2 billion a year with current drugs, $3-5 billion with relacorilant"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Relacorilant nella sindrome di Cushing",
+        "en": "Relacorilant in Cushing's syndrome"
+      },
+      "value": {
+        "it": "decisione della FDA attesa entro il 17 dicembre 2026",
+        "en": "FDA decision expected by 17 December 2026"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Studi in oncologia",
+        "en": "Oncology trials"
+      },
+      "value": {
+        "it": "risultati di BELLA, TRIDENT, SYNERGY e dello studio sulla prostata entro fine 2027",
+        "en": "results from BELLA, TRIDENT, SYNERGY and the prostate study by end-2027"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "SLA e MASH",
+        "en": "ALS and MASH"
+      },
+      "value": {
+        "it": "fase III nella SLA dal 2027; nuova fase II in MASH a dose più alta da inizio anno",
+        "en": "a Phase III in ALS from 2027; a new Phase II in MASH at a higher dose from early next year"
+      },
+      "direction": "prima"
+    }
+  ],
+  "qa": [
+    {
+      "question": {
+        "it": "Come evolverà la relazione fra nuovi pazienti, durata della cura e ricavi di Lifyorli?",
+        "en": "How will new patients, treatment duration and Lifyorli revenue relate as the launch matures?"
+      },
+      "answer_summary": {
+        "it": "I primi pazienti erano molto avanzati; ora crescono l'uso nelle linee precedenti e le prescrizioni ripetute, e la società resta fiduciosa sul miliardo.",
+        "en": "The first patients were very advanced; now use in earlier lines and repeat prescribing are growing, and the company remains confident in the billion."
+      },
+      "directness": 3
+    },
+    {
+      "question": {
+        "it": "Perché non avete alzato la guida con un trimestre così forte?",
+        "en": "Why not raise guidance after such a strong quarter?"
+      },
+      "answer_summary": {
+        "it": "Il centro della forchetta è la stima migliore, ragionata in modo probabilistico; la guida è già stata alzata più volte quest'anno.",
+        "en": "The midpoint is the best estimate, built probabilistically; guidance has already been raised several times this year."
+      },
+      "directness": 2
+    },
+    {
+      "question": {
+        "it": "I nuovi farmaci della concorrenza, come quello di Genmab, minacciano Lifyorli?",
+        "en": "Do competing drugs such as Genmab's threaten Lifyorli?"
+      },
+      "answer_summary": {
+        "it": "Nessuno guarisce la malattia, Lifyorli ha un meccanismo diverso che agisce sul sistema immunitario e si può combinare con altri farmaci.",
+        "en": "None cures the disease, Lifyorli has a different mechanism acting on the immune system and can be combined with other drugs."
+      },
+      "directness": 3
+    },
+    {
+      "question": {
+        "it": "Avete segnali dalla FDA prima della decisione su relacorilant?",
+        "en": "Do you have signals from the FDA ahead of the relacorilant decision?"
+      },
+      "answer_summary": {
+        "it": "Nessun commento oltre la storia: dopo il primo rifiuto la FDA ha chiesto un'analisi statistica globale, positiva, e la domanda è stata ripresentata a giugno.",
+        "en": "No comment beyond the history: after the first rejection the FDA asked for a global statistical analysis, which was positive, and the application was resubmitted in June."
+      },
+      "directness": 2
+    },
+    {
+      "question": {
+        "it": "Perché passare a una dose giornaliera di miricorilant in MASH?",
+        "en": "Why move to daily miricorilant dosing in MASH?"
+      },
+      "answer_summary": {
+        "it": "Lo studio ha mostrato un effetto che cresce con la dose; si proverà 100 mg al giorno, tre settimane sì e una no, per limitare l'aumento degli enzimi epatici.",
+        "en": "The study showed an effect that rises with dose; 100 mg daily will be tested, three weeks on and one off, to limit liver enzyme rises."
+      },
+      "directness": 5
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {
+        "it": "Ipercortisolismo",
+        "en": "Hypercortisolism"
+      },
+      "from": {
+        "it": "una malattia sottodiagnosticata",
+        "en": "an underdiagnosed disease"
+      },
+      "to": {
+        "it": "screening raccomandato dall'American Diabetes Association nel diabete difficile",
+        "en": "screening recommended by the American Diabetes Association in hard-to-treat diabetes"
+      },
+      "note": {
+        "it": "Le linee guida mediche aprono un mercato più grande.",
+        "en": "Medical guidelines open up a larger market."
+      }
+    },
+    {
+      "topic": {
+        "it": "Oncologia",
+        "en": "Oncology"
+      },
+      "from": {
+        "it": "un farmaco per il tumore ovarico avanzato",
+        "en": "a drug for advanced ovarian cancer"
+      },
+      "to": {
+        "it": "una piattaforma per «qualsiasi tumore solido» che esprime il recettore",
+        "en": "a platform for \"any solid tumour\" expressing the receptor"
+      },
+      "note": {
+        "it": "L'ambizione si allarga a molti tumori.",
+        "en": "The ambition widens to many cancers."
+      }
+    },
+    {
+      "topic": {
+        "it": "Obiettivi",
+        "en": "Targets"
+      },
+      "from": {
+        "it": "ricavi annuali",
+        "en": "annual revenue"
+      },
+      "to": {
+        "it": "3-5 miliardi nel 2030 nella sola sindrome di Cushing, oltre 1 miliardo per Lifyorli",
+        "en": "$3-5 billion in 2030 in Cushing's alone, over $1 billion for Lifyorli"
+      },
+      "note": {
+        "it": "Obiettivi di lungo periodo molto ambiziosi.",
+        "en": "Very ambitious long-term targets."
+      }
+    },
+    {
+      "topic": {
+        "it": "Linee di terapia",
+        "en": "Lines of therapy"
+      },
+      "from": {
+        "it": "pazienti già trattati molte volte",
+        "en": "heavily pretreated patients"
+      },
+      "to": {
+        "it": "uso sempre più precoce, «prima è, meglio è»",
+        "en": "ever earlier use, \"the earlier, the better\""
+      },
+      "note": {
+        "it": "Più pazienti e cure più lunghe.",
+        "en": "More patients and longer treatment."
+      }
+    }
+  ],
+  "file": "CORT_2026Q3.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}

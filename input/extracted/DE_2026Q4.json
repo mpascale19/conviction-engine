@@ -1,0 +1,212 @@
+{
+  "ticker": "DE",
+  "quarter": "T4 '26 (anno fiscale)",
+  "call_date": "2026-11-25",
+  "tone": 62,
+  "tone_why": {
+    "it": "Un anno chiuso bene nel punto basso dell'agricoltura e una guida 2027 prudente. Utile netto 2026 di 4,86 miliardi di dollari (17,95 $ per azione) e margine operativo delle attrezzature al 12,2%, oltre 400 punti base sopra il 2016 in una fase simile del ciclo; costruzioni +22% e piccola agricoltura +15%. La direzione dice che il ciclo agricolo ha toccato il fondo nel 2026: ordini anticipati in Nord America in crescita a doppia cifra e scorte di macchine usate in forte calo. Ma l'utile 2027 previsto (4,5-5,25 miliardi) è al centro come il 2026, appesantito da circa mezzo miliardo di costi pensionistici e 300 milioni di dazi in più; Europa e Brasile restano deboli e a fine anno scade il contratto con il sindacato UAW.",
+    "en": "A year closed well at the bottom of the farm cycle and cautious 2027 guidance. 2026 net income of $4.86 billion ($17.95 a share) and an equipment operating margin of 12.2%, over 400 basis points above 2016 at a similar point in the cycle; construction +22% and small ag +15%. Management says the ag cycle troughed in 2026: North American early orders up double digits and used machine inventories sharply lower. But expected 2027 net income ($4.5-5.25 billion) is flat with 2026 at the midpoint, weighed by about half a billion of pension costs and $300 million more of tariffs; Europe and Brazil stay weak and the UAW contract expires at year end."
+  },
+  "guidance": [
+    {
+      "metric": {
+        "it": "Utile netto 2027",
+        "en": "2027 net income"
+      },
+      "value": {
+        "it": "4,5-5,25 miliardi di dollari, con circa 0,5 miliardi di costi pensionistici in più",
+        "en": "$4.5-5.25 billion, with about $0.5 billion of extra pension costs"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Grande agricoltura 2027",
+        "en": "2027 production and precision ag"
+      },
+      "value": {
+        "it": "vendite +5-15%, margine operativo 12,5-14,5%",
+        "en": "sales +5-15%, operating margin 12.5-14.5%"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Piccola agricoltura e giardinaggio 2027",
+        "en": "2027 small ag and turf"
+      },
+      "value": {
+        "it": "vendite circa piatte, margine 12,5-13,5%",
+        "en": "sales about flat, margin 12.5-13.5%"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Costruzioni e silvicoltura 2027",
+        "en": "2027 construction and forestry"
+      },
+      "value": {
+        "it": "vendite da piatte a +10%, margine 9,5-11,5%",
+        "en": "sales flat to +10%, margin 9.5-11.5%"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Cassa operativa 2027",
+        "en": "2027 operating cash flow"
+      },
+      "value": {
+        "it": "4,5-5,5 miliardi di dollari",
+        "en": "$4.5-5.5 billion"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Servizi finanziari 2027",
+        "en": "2027 financial services"
+      },
+      "value": {
+        "it": "utile netto circa 900 milioni (885 nel 2026)",
+        "en": "net income about $900 million ($885 million in 2026)"
+      },
+      "direction": "prima"
+    }
+  ],
+  "qa": [
+    {
+      "question": {
+        "it": "Come peserà sui conti la preparazione al rinnovo del contratto con il sindacato?",
+        "en": "How will preparing for the union contract renewal affect the numbers?"
+      },
+      "answer_summary": {
+        "it": "Soprattutto sul capitale circolante nella seconda metà del 2027, con più scorte; poco sul conto economico. Piani dettagliati per produrre anche con uno sciopero.",
+        "en": "Mostly on working capital in the second half of 2027, with more inventory; little on the income statement. Detailed plans to keep producing even through a strike."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Perché i margini incrementali sono bassi in piccola agricoltura e costruzioni?",
+        "en": "Why are incremental margins low in small ag and construction?"
+      },
+      "answer_summary": {
+        "it": "Per i dazi senza i rimborsi del 2026 e per gli investimenti in crescita (Orchard AI, Tenna); tolti questi, gli incrementali sarebbero normali.",
+        "en": "Because of tariffs without the 2026 refunds and growth investments (Orchard AI, Tenna); excluding those, incrementals would be normal."
+      },
+      "directness": 5
+    },
+    {
+      "question": {
+        "it": "Come pensate di guadagnare con l'intelligenza artificiale?",
+        "en": "How do you plan to monetise artificial intelligence?"
+      },
+      "answer_summary": {
+        "it": "L'assistente JD è un'evoluzione dell'Operations Center; il modo di farlo pagare si deciderà vedendo come lo usano i clienti.",
+        "en": "The JD assistant is an evolution of Operations Center; how to charge for it will be decided by watching how customers use it."
+      },
+      "directness": 2
+    },
+    {
+      "question": {
+        "it": "Gli obiettivi al 2030 restano raggiungibili?",
+        "en": "Are the 2030 targets still achievable?"
+      },
+      "answer_summary": {
+        "it": "Sì: servono il ritorno della grande agricoltura e la tecnologia portata anche in frutteti, vigneti e cantieri, motivo degli investimenti di oggi.",
+        "en": "Yes: they need large ag to return and technology carried into orchards, vineyards and job sites, which is why investments are being made now."
+      },
+      "directness": 3
+    },
+    {
+      "question": {
+        "it": "Cosa porterebbe alla parte alta della guida delle vendite?",
+        "en": "What would take sales to the top of the guidance?"
+      },
+      "answer_summary": {
+        "it": "Ordini di trattori in Nord America al ritmo dei programmi anticipati, una buona chiusura delle mietitrebbie o una ripresa del Brasile nella seconda metà.",
+        "en": "North American tractor orders at the pace of the early programmes, a strong combine finish or a Brazil recovery in the second half."
+      },
+      "directness": 4
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {
+        "it": "Ciclo agricolo",
+        "en": "Farm cycle"
+      },
+      "from": {
+        "it": "un mercato agricolo sotto il minimo",
+        "en": "a farm market below trough"
+      },
+      "to": {
+        "it": "«il ciclo ha toccato il fondo nel 2026», con il Nord America in testa alla ripresa",
+        "en": "\"the ag cycle troughed in 2026\", with North America leading the recovery"
+      },
+      "note": {
+        "it": "Si dichiara l'inizio della risalita.",
+        "en": "The start of the upturn is declared."
+      }
+    },
+    {
+      "topic": {
+        "it": "Incertezza",
+        "en": "Uncertainty"
+      },
+      "from": {
+        "it": "forchette di guida normali",
+        "en": "normal guidance ranges"
+      },
+      "to": {
+        "it": "forchette più larghe per l'incertezza su Europa, Brasile e data center",
+        "en": "wider ranges for uncertainty over Europe, Brazil and data centres"
+      },
+      "note": {
+        "it": "Prudenza esplicita sul 2027.",
+        "en": "Explicit caution on 2027."
+      }
+    },
+    {
+      "topic": {
+        "it": "Tecnologia",
+        "en": "Technology"
+      },
+      "from": {
+        "it": "tecnologia per la grande agricoltura",
+        "en": "technology for large ag"
+      },
+      "to": {
+        "it": "assistente AI «JD» e tecnologia estesa a frutteti, vigneti e cantieri",
+        "en": "the \"JD\" AI assistant and technology extended to orchards, vineyards and job sites"
+      },
+      "note": {
+        "it": "La tecnologia diventa il motore della crescita in tutti i segmenti.",
+        "en": "Technology becomes the growth engine in every segment."
+      }
+    },
+    {
+      "topic": {
+        "it": "Lavoro",
+        "en": "Labour"
+      },
+      "from": {
+        "it": "rapporti con il sindacato",
+        "en": "union relations"
+      },
+      "to": {
+        "it": "piani «mai così dettagliati» per uno sciopero alla scadenza del contratto",
+        "en": "plans \"never more detailed\" for a strike when the contract expires"
+      },
+      "note": {
+        "it": "Un rischio operativo concreto per fine 2027.",
+        "en": "A concrete operational risk for late 2027."
+      }
+    }
+  ],
+  "file": "DE_2026Q4.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}
