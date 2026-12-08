@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-07T23:28:16+00:00",
- "changed_at": "2026-12-07T23:28:16+00:00",
+ "generated_at": "2026-12-08T00:20:19+00:00",
+ "changed_at": "2026-12-08T00:20:19+00:00",
  "groups": [
   {
    "nome": {
@@ -366,19 +366,19 @@
    {
     "id": "guid",
     "n": 112,
-    "rho": 0.601,
+    "rho": 0.595,
     "shift": 4.1
    },
    {
     "id": "market",
     "n": 400,
-    "rho": 0.822,
+    "rho": 0.821,
     "shift": 2.6
    },
    {
     "id": "insider",
     "n": 400,
-    "rho": 0.896,
+    "rho": 0.897,
     "shift": 3.1
    },
    {
@@ -403,7 +403,7 @@
   "rho": {
    "med": 0.978,
    "p5": 0.934,
-   "min": 0.91
+   "min": 0.911
   },
   "top_overlap": {
    "med": 7,
@@ -21986,16 +21986,6 @@
     "last": "2026-09-14"
    },
    {
-    "k": "cheng-lawrence",
-    "name": "Cheng Lawrence",
-    "co": [
-     "GME"
-    ],
-    "score": 14.34,
-    "nc": 7,
-    "last": "2026-09-08"
-   },
-   {
     "k": "foran-joseph-wm",
     "name": "Foran Joseph Wm",
     "co": [
@@ -22076,6 +22066,16 @@
     "score": 3.04,
     "nc": 10,
     "last": "2026-11-10"
+   },
+   {
+    "k": "appel-shelley-f",
+    "name": "Appel Shelley F",
+    "co": [
+     "MTDR"
+    ],
+    "score": 2.88,
+    "nc": 4,
+    "last": "2026-11-09"
    }
   ]
  },
@@ -25236,7 +25236,7 @@
     "s": 4554,
     "co": 1,
     "from": "2026-10-01",
-    "to": "2026-12-07",
+    "to": "2026-12-08",
     "pct": 41,
     "median": 28.4
    },
@@ -26294,7 +26294,7 @@
    "s": 389,
    "co": 400,
    "from": "2026-10-01",
-   "to": "2026-12-07",
+   "to": "2026-12-08",
    "pct": 78,
    "median": 13.9
   },
@@ -26378,8 +26378,8 @@
   "items": 100
  },
  "radar": {
-  "n": 616,
-  "clusters": 154,
+  "n": 611,
+  "clusters": 151,
   "through": "2026-12-04",
   "pending": 0,
   "top": [
@@ -32222,7 +32222,7 @@
     "c": 38.56,
     "v": 383337
    },
-   "tx": 551,
+   "tx": 552,
    "buyers": 0,
    "sellers": 1,
    "net_musd": -0.08,
@@ -32612,7 +32612,7 @@
     "c": 287.68,
     "v": 184826
    },
-   "tx": 648,
+   "tx": 646,
    "buyers": 0,
    "sellers": 2,
    "net_musd": -0.147,
@@ -32700,6 +32700,45 @@
    "hq": {
     "city": "San Diego",
     "st": "CA",
+    "country": "United States"
+   }
+  },
+  {
+   "ticker": "UFPT",
+   "name": "UFP TECHNOLOGIES INC",
+   "group": {
+    "it": "Piccole capitalizzazioni USA",
+    "en": "US small caps"
+   },
+   "score": 55,
+   "verdict": {
+    "it": "Leggermente rialzista",
+    "en": "Mildly bullish"
+   },
+   "confidence": "Media",
+   "covered_pct": 100,
+   "driver": {
+    "name": {
+     "it": "Guidance e tono",
+     "en": "Guidance and tone"
+    },
+    "up": true
+   },
+   "last": {
+    "d": "2026-12-07",
+    "c": 299.87,
+    "v": 87846
+   },
+   "tx": 622,
+   "buyers": 0,
+   "sellers": 0,
+   "net_musd": 0.0,
+   "cluster": false,
+   "errors": 0,
+   "next_report": null,
+   "hq": {
+    "city": "Newburyport",
+    "st": "MA",
     "country": "United States"
    }
   },
@@ -33285,45 +33324,6 @@
    "hq": {
     "city": "Carlsbad",
     "st": "CA",
-    "country": "United States"
-   }
-  },
-  {
-   "ticker": "UFPT",
-   "name": "UFP TECHNOLOGIES INC",
-   "group": {
-    "it": "Piccole capitalizzazioni USA",
-    "en": "US small caps"
-   },
-   "score": 54,
-   "verdict": {
-    "it": "Nessuna convinzione chiara",
-    "en": "No clear conviction"
-   },
-   "confidence": "Media",
-   "covered_pct": 100,
-   "driver": {
-    "name": {
-     "it": "Guidance e tono",
-     "en": "Guidance and tone"
-    },
-    "up": true
-   },
-   "last": {
-    "d": "2026-12-07",
-    "c": 299.87,
-    "v": 87846
-   },
-   "tx": 622,
-   "buyers": 0,
-   "sellers": 0,
-   "net_musd": 0.0,
-   "cluster": false,
-   "errors": 0,
-   "next_report": null,
-   "hq": {
-    "city": "Newburyport",
-    "st": "MA",
     "country": "United States"
    }
   },
@@ -36877,6 +36877,45 @@
    }
   },
   {
+   "ticker": "LGIH",
+   "name": "LGI Homes, Inc.",
+   "group": {
+    "it": "Piccole capitalizzazioni USA",
+    "en": "US small caps"
+   },
+   "score": 49,
+   "verdict": {
+    "it": "Nessuna convinzione chiara",
+    "en": "No clear conviction"
+   },
+   "confidence": "Media",
+   "covered_pct": 80,
+   "driver": {
+    "name": {
+     "it": "Mercato",
+     "en": "Market"
+    },
+    "up": false
+   },
+   "last": {
+    "d": "2026-12-07",
+    "c": 37.42,
+    "v": 338924
+   },
+   "tx": 458,
+   "buyers": 0,
+   "sellers": 0,
+   "net_musd": 0.0,
+   "cluster": false,
+   "errors": 0,
+   "next_report": null,
+   "hq": {
+    "city": "The Woodlands",
+    "st": "TX",
+    "country": "United States"
+   }
+  },
+  {
    "ticker": "UAA",
    "name": "Under Armour, Inc.",
    "group": {
@@ -37721,7 +37760,7 @@
     "c": 47.05,
     "v": 906776
    },
-   "tx": 537,
+   "tx": 542,
    "buyers": 0,
    "sellers": 0,
    "net_musd": 0.0,
@@ -37965,45 +38004,6 @@
    "hq": {
     "city": "Lancaster",
     "st": "PA",
-    "country": "United States"
-   }
-  },
-  {
-   "ticker": "LGIH",
-   "name": "LGI Homes, Inc.",
-   "group": {
-    "it": "Piccole capitalizzazioni USA",
-    "en": "US small caps"
-   },
-   "score": 48,
-   "verdict": {
-    "it": "Nessuna convinzione chiara",
-    "en": "No clear conviction"
-   },
-   "confidence": "Media",
-   "covered_pct": 80,
-   "driver": {
-    "name": {
-     "it": "Mercato",
-     "en": "Market"
-    },
-    "up": false
-   },
-   "last": {
-    "d": "2026-12-07",
-    "c": 37.42,
-    "v": 338924
-   },
-   "tx": 458,
-   "buyers": 0,
-   "sellers": 0,
-   "net_musd": 0.0,
-   "cluster": false,
-   "errors": 0,
-   "next_report": null,
-   "hq": {
-    "city": "The Woodlands",
-    "st": "TX",
     "country": "United States"
    }
   },
@@ -38618,7 +38618,7 @@
     "c": 30.02,
     "v": 5093033
    },
-   "tx": 1606,
+   "tx": 1592,
    "buyers": 0,
    "sellers": 3,
    "net_musd": -1.71,
@@ -38980,45 +38980,6 @@
     "city": "Dublin",
     "st": null,
     "country": "Ireland"
-   }
-  },
-  {
-   "ticker": "AEO",
-   "name": "AMERICAN EAGLE OUTFITTERS INC",
-   "group": {
-    "it": "Piccole capitalizzazioni USA",
-    "en": "US small caps"
-   },
-   "score": 47,
-   "verdict": {
-    "it": "Nessuna convinzione chiara",
-    "en": "No clear conviction"
-   },
-   "confidence": "Media",
-   "covered_pct": 80,
-   "driver": {
-    "name": {
-     "it": "Mercato",
-     "en": "Market"
-    },
-    "up": false
-   },
-   "last": {
-    "d": "2026-12-07",
-    "c": 20.07,
-    "v": 6302538
-   },
-   "tx": 806,
-   "buyers": 0,
-   "sellers": 2,
-   "net_musd": -0.13,
-   "cluster": false,
-   "errors": 0,
-   "next_report": null,
-   "hq": {
-    "city": "Pittsburgh",
-    "st": "PA",
-    "country": "United States"
    }
   },
   {
@@ -40656,6 +40617,45 @@
    "hq": {
     "city": "Milwaukee",
     "st": "WI",
+    "country": "United States"
+   }
+  },
+  {
+   "ticker": "AEO",
+   "name": "AMERICAN EAGLE OUTFITTERS INC",
+   "group": {
+    "it": "Piccole capitalizzazioni USA",
+    "en": "US small caps"
+   },
+   "score": 46,
+   "verdict": {
+    "it": "Nessuna convinzione chiara",
+    "en": "No clear conviction"
+   },
+   "confidence": "Media",
+   "covered_pct": 80,
+   "driver": {
+    "name": {
+     "it": "Mercato",
+     "en": "Market"
+    },
+    "up": false
+   },
+   "last": {
+    "d": "2026-12-07",
+    "c": 20.07,
+    "v": 6302538
+   },
+   "tx": 806,
+   "buyers": 0,
+   "sellers": 2,
+   "net_musd": -0.13,
+   "cluster": false,
+   "errors": 0,
+   "next_report": null,
+   "hq": {
+    "city": "Pittsburgh",
+    "st": "PA",
     "country": "United States"
    }
   },
@@ -43805,7 +43805,7 @@
     "c": 313.87,
     "v": 2292454
    },
-   "tx": 1117,
+   "tx": 1116,
    "buyers": 0,
    "sellers": 4,
    "net_musd": -181.524,
