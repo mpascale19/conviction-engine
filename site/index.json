@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-08T09:32:56+00:00",
- "changed_at": "2026-12-08T09:32:56+00:00",
+ "generated_at": "2026-12-08T11:18:10+00:00",
+ "changed_at": "2026-12-08T11:18:10+00:00",
  "groups": [
   {
    "nome": {
@@ -365,26 +365,26 @@
   "drop": [
    {
     "id": "guid",
-    "n": 112,
-    "rho": 0.598,
-    "shift": 4.1
+    "n": 120,
+    "rho": 0.566,
+    "shift": 4.2
    },
    {
     "id": "market",
     "n": 400,
-    "rho": 0.819,
+    "rho": 0.835,
     "shift": 2.6
    },
    {
     "id": "insider",
     "n": 400,
-    "rho": 0.897,
+    "rho": 0.9,
     "shift": 3.1
    },
    {
     "id": "sector",
     "n": 400,
-    "rho": 0.974,
+    "rho": 0.975,
     "shift": 0.9
    },
    {
@@ -401,15 +401,15 @@
    }
   ],
   "rho": {
-   "med": 0.977,
-   "p5": 0.934,
-   "min": 0.911
+   "med": 0.978,
+   "p5": 0.939,
+   "min": 0.914
   },
   "top_overlap": {
    "med": 7,
    "min": 4
   },
-  "width_med": 4,
+  "width_med": 5,
   "kept_avg": 86
  },
  "ic": {
@@ -22080,10 +22080,10 @@
   ]
  },
  "calls": {
-  "companies": 112,
+  "companies": 120,
   "total": 400,
-  "extractions": 131,
-  "recent": 110,
+  "extractions": 139,
+  "recent": 118,
   "recent_days": 135,
   "latest": "2026-12-01"
  },
@@ -28603,7 +28603,7 @@
   "with_quotes": 16800,
   "from": "2016-11-29",
   "pending": 0,
-  "updated": "2026-12-08T08:18:27+00:00",
+  "updated": "2026-12-08T10:45:52+00:00",
   "now": {
    "up": 56,
    "down": 66,
@@ -30130,6 +30130,45 @@
    }
   },
   {
+   "ticker": "LNG",
+   "name": "Cheniere Energy, Inc.",
+   "group": {
+    "it": "Energia",
+    "en": "Energy"
+   },
+   "score": 59,
+   "verdict": {
+    "it": "Leggermente rialzista",
+    "en": "Mildly bullish"
+   },
+   "confidence": "Alta",
+   "covered_pct": 100,
+   "driver": {
+    "name": {
+     "it": "Guidance e tono",
+     "en": "Guidance and tone"
+    },
+    "up": true
+   },
+   "last": {
+    "d": "2026-12-07",
+    "c": 320.56,
+    "v": 5860800
+   },
+   "tx": 663,
+   "buyers": 0,
+   "sellers": 0,
+   "net_musd": 0.0,
+   "cluster": false,
+   "errors": 0,
+   "next_report": null,
+   "hq": {
+    "city": "Houston",
+    "st": "TX",
+    "country": "United States"
+   }
+  },
+  {
    "ticker": "MO",
    "name": "ALTRIA GROUP, INC.",
    "group": {
@@ -30871,6 +30910,45 @@
    }
   },
   {
+   "ticker": "FA",
+   "name": "FIRST ADVANTAGE CORP",
+   "group": {
+    "it": "Piccole capitalizzazioni USA",
+    "en": "US small caps"
+   },
+   "score": 58,
+   "verdict": {
+    "it": "Leggermente rialzista",
+    "en": "Mildly bullish"
+   },
+   "confidence": "Alta",
+   "covered_pct": 100,
+   "driver": {
+    "name": {
+     "it": "Guidance e tono",
+     "en": "Guidance and tone"
+    },
+    "up": true
+   },
+   "last": {
+    "d": "2026-12-07",
+    "c": 22.85,
+    "v": 1170200
+   },
+   "tx": 143,
+   "buyers": 0,
+   "sellers": 2,
+   "net_musd": -324.588,
+   "cluster": false,
+   "errors": 0,
+   "next_report": null,
+   "hq": {
+    "city": "Atlanta",
+    "st": "GA",
+    "country": "United States"
+   }
+  },
+  {
    "ticker": "ACLS",
    "name": "AXCELIS TECHNOLOGIES INC",
    "group": {
@@ -31456,6 +31534,45 @@
    }
   },
   {
+   "ticker": "CFG",
+   "name": "CITIZENS FINANCIAL GROUP INC/RI",
+   "group": {
+    "it": "Banche regionali",
+    "en": "Regional banks"
+   },
+   "score": 56,
+   "verdict": {
+    "it": "Leggermente rialzista",
+    "en": "Mildly bullish"
+   },
+   "confidence": "Alta",
+   "covered_pct": 100,
+   "driver": {
+    "name": {
+     "it": "Guidance e tono",
+     "en": "Guidance and tone"
+    },
+    "up": true
+   },
+   "last": {
+    "d": "2026-12-07",
+    "c": 58.35,
+    "v": 4142700
+   },
+   "tx": 957,
+   "buyers": 0,
+   "sellers": 0,
+   "net_musd": 0.0,
+   "cluster": false,
+   "errors": 0,
+   "next_report": "2027-01-20",
+   "hq": {
+    "city": "Providence",
+    "st": "RI",
+    "country": "United States"
+   }
+  },
+  {
    "ticker": "ISRG",
    "name": "INTUITIVE SURGICAL INC",
    "group": {
@@ -31491,6 +31608,45 @@
    "hq": {
     "city": "Sunnyvale",
     "st": "CA",
+    "country": "United States"
+   }
+  },
+  {
+   "ticker": "EMR",
+   "name": "EMERSON ELECTRIC CO",
+   "group": {
+    "it": "Industria",
+    "en": "Industrials"
+   },
+   "score": 56,
+   "verdict": {
+    "it": "Leggermente rialzista",
+    "en": "Mildly bullish"
+   },
+   "confidence": "Alta",
+   "covered_pct": 100,
+   "driver": {
+    "name": {
+     "it": "Guidance e tono",
+     "en": "Guidance and tone"
+    },
+    "up": true
+   },
+   "last": {
+    "d": "2026-12-07",
+    "c": 163.09,
+    "v": 2700600
+   },
+   "tx": 709,
+   "buyers": 0,
+   "sellers": 1,
+   "net_musd": -2.937,
+   "cluster": false,
+   "errors": 0,
+   "next_report": null,
+   "hq": {
+    "city": "St Louis",
+    "st": "MO",
     "country": "United States"
    }
   },
@@ -31764,6 +31920,45 @@
    "hq": {
     "city": "Dallas",
     "st": "TX",
+    "country": "United States"
+   }
+  },
+  {
+   "ticker": "CACI",
+   "name": "CACI INTERNATIONAL INC /DE/",
+   "group": {
+    "it": "Medie capitalizzazioni USA",
+    "en": "US mid caps"
+   },
+   "score": 56,
+   "verdict": {
+    "it": "Leggermente rialzista",
+    "en": "Mildly bullish"
+   },
+   "confidence": "Alta",
+   "covered_pct": 100,
+   "driver": {
+    "name": {
+     "it": "Guidance e tono",
+     "en": "Guidance and tone"
+    },
+    "up": true
+   },
+   "last": {
+    "d": "2026-12-07",
+    "c": 719.04,
+    "v": 298100
+   },
+   "tx": 969,
+   "buyers": 0,
+   "sellers": 2,
+   "net_musd": -0.294,
+   "cluster": false,
+   "errors": 0,
+   "next_report": "2027-01-20",
+   "hq": {
+    "city": "Reston",
+    "st": "VA",
     "country": "United States"
    }
   },
@@ -32349,6 +32544,45 @@
    "hq": {
     "city": "Billerica",
     "st": "MA",
+    "country": "United States"
+   }
+  },
+  {
+   "ticker": "CORT",
+   "name": "CORCEPT THERAPEUTICS INC",
+   "group": {
+    "it": "Medie capitalizzazioni USA",
+    "en": "US mid caps"
+   },
+   "score": 55,
+   "verdict": {
+    "it": "Leggermente rialzista",
+    "en": "Mildly bullish"
+   },
+   "confidence": "Alta",
+   "covered_pct": 100,
+   "driver": {
+    "name": {
+     "it": "Guidance e tono",
+     "en": "Guidance and tone"
+    },
+    "up": true
+   },
+   "last": {
+    "d": "2026-12-07",
+    "c": 71.62,
+    "v": 1143200
+   },
+   "tx": 1136,
+   "buyers": 0,
+   "sellers": 0,
+   "net_musd": 0.0,
+   "cluster": false,
+   "errors": 0,
+   "next_report": null,
+   "hq": {
+    "city": "Redwood City",
+    "st": "CA",
     "country": "United States"
    }
   },
@@ -33055,6 +33289,45 @@
    }
   },
   {
+   "ticker": "MDLZ",
+   "name": "Mondelez International, Inc.",
+   "group": {
+    "it": "Beni di prima necessità",
+    "en": "Consumer staples"
+   },
+   "score": 54,
+   "verdict": {
+    "it": "Nessuna convinzione chiara",
+    "en": "No clear conviction"
+   },
+   "confidence": "Alta",
+   "covered_pct": 100,
+   "driver": {
+    "name": {
+     "it": "Guidance e tono",
+     "en": "Guidance and tone"
+    },
+    "up": true
+   },
+   "last": {
+    "d": "2026-12-07",
+    "c": 66.4,
+    "v": 8844700
+   },
+   "tx": 549,
+   "buyers": 0,
+   "sellers": 0,
+   "net_musd": 0.0,
+   "cluster": false,
+   "errors": 0,
+   "next_report": null,
+   "hq": {
+    "city": "Chicago",
+    "st": "IL",
+    "country": "United States"
+   }
+  },
+  {
    "ticker": "BAH",
    "name": "Booz Allen Hamilton Holding Corp",
    "group": {
@@ -33597,6 +33870,45 @@
    "hq": {
     "city": "Indianapolis",
     "st": "IN",
+    "country": "United States"
+   }
+  },
+  {
+   "ticker": "DE",
+   "name": "DEERE & CO",
+   "group": {
+    "it": "Industria",
+    "en": "Industrials"
+   },
+   "score": 53,
+   "verdict": {
+    "it": "Nessuna convinzione chiara",
+    "en": "No clear conviction"
+   },
+   "confidence": "Alta",
+   "covered_pct": 100,
+   "driver": {
+    "name": {
+     "it": "Guidance e tono",
+     "en": "Guidance and tone"
+    },
+    "up": true
+   },
+   "last": {
+    "d": "2026-12-07",
+    "c": 661.22,
+    "v": 1005400
+   },
+   "tx": 920,
+   "buyers": 0,
+   "sellers": 0,
+   "net_musd": 0.0,
+   "cluster": false,
+   "errors": 0,
+   "next_report": null,
+   "hq": {
+    "city": "Moline",
+    "st": "IL",
     "country": "United States"
    }
   },
@@ -34810,45 +35122,6 @@
    }
   },
   {
-   "ticker": "CFG",
-   "name": "CITIZENS FINANCIAL GROUP INC/RI",
-   "group": {
-    "it": "Banche regionali",
-    "en": "Regional banks"
-   },
-   "score": 50,
-   "verdict": {
-    "it": "Nessuna convinzione chiara",
-    "en": "No clear conviction"
-   },
-   "confidence": "Media",
-   "covered_pct": 80,
-   "driver": {
-    "name": {
-     "it": "Fatti rilevanti (8-K)",
-     "en": "Material events (8-K)"
-    },
-    "up": false
-   },
-   "last": {
-    "d": "2026-12-07",
-    "c": 58.35,
-    "v": 4142700
-   },
-   "tx": 957,
-   "buyers": 0,
-   "sellers": 0,
-   "net_musd": 0.0,
-   "cluster": false,
-   "errors": 0,
-   "next_report": "2027-01-20",
-   "hq": {
-    "city": "Providence",
-    "st": "RI",
-    "country": "United States"
-   }
-  },
-  {
    "ticker": "PFE",
    "name": "PFIZER INC",
    "group": {
@@ -34927,45 +35200,6 @@
    }
   },
   {
-   "ticker": "DE",
-   "name": "DEERE & CO",
-   "group": {
-    "it": "Industria",
-    "en": "Industrials"
-   },
-   "score": 50,
-   "verdict": {
-    "it": "Nessuna convinzione chiara",
-    "en": "No clear conviction"
-   },
-   "confidence": "Media",
-   "covered_pct": 80,
-   "driver": {
-    "name": {
-     "it": "Settore",
-     "en": "Sector"
-    },
-    "up": true
-   },
-   "last": {
-    "d": "2026-12-07",
-    "c": 661.22,
-    "v": 1005400
-   },
-   "tx": 920,
-   "buyers": 0,
-   "sellers": 0,
-   "net_musd": 0.0,
-   "cluster": false,
-   "errors": 0,
-   "next_report": null,
-   "hq": {
-    "city": "Moline",
-    "st": "IL",
-    "country": "United States"
-   }
-  },
-  {
    "ticker": "ADP",
    "name": "AUTOMATIC DATA PROCESSING INC",
    "group": {
@@ -35005,84 +35239,6 @@
    }
   },
   {
-   "ticker": "EMR",
-   "name": "EMERSON ELECTRIC CO",
-   "group": {
-    "it": "Industria",
-    "en": "Industrials"
-   },
-   "score": 50,
-   "verdict": {
-    "it": "Nessuna convinzione chiara",
-    "en": "No clear conviction"
-   },
-   "confidence": "Media",
-   "covered_pct": 80,
-   "driver": {
-    "name": {
-     "it": "Mercato",
-     "en": "Market"
-    },
-    "up": true
-   },
-   "last": {
-    "d": "2026-12-07",
-    "c": 163.09,
-    "v": 2700600
-   },
-   "tx": 709,
-   "buyers": 0,
-   "sellers": 1,
-   "net_musd": -2.937,
-   "cluster": false,
-   "errors": 0,
-   "next_report": null,
-   "hq": {
-    "city": "St Louis",
-    "st": "MO",
-    "country": "United States"
-   }
-  },
-  {
-   "ticker": "LNG",
-   "name": "Cheniere Energy, Inc.",
-   "group": {
-    "it": "Energia",
-    "en": "Energy"
-   },
-   "score": 50,
-   "verdict": {
-    "it": "Nessuna convinzione chiara",
-    "en": "No clear conviction"
-   },
-   "confidence": "Media",
-   "covered_pct": 80,
-   "driver": {
-    "name": {
-     "it": "Settore",
-     "en": "Sector"
-    },
-    "up": false
-   },
-   "last": {
-    "d": "2026-12-07",
-    "c": 320.56,
-    "v": 5860800
-   },
-   "tx": 663,
-   "buyers": 0,
-   "sellers": 0,
-   "net_musd": 0.0,
-   "cluster": false,
-   "errors": 0,
-   "next_report": null,
-   "hq": {
-    "city": "Houston",
-    "st": "TX",
-    "country": "United States"
-   }
-  },
-  {
    "ticker": "PHM",
    "name": "PULTEGROUP INC/MI/",
    "group": {
@@ -35118,45 +35274,6 @@
    "hq": {
     "city": "Atlanta",
     "st": "GA",
-    "country": "United States"
-   }
-  },
-  {
-   "ticker": "MDLZ",
-   "name": "Mondelez International, Inc.",
-   "group": {
-    "it": "Beni di prima necessità",
-    "en": "Consumer staples"
-   },
-   "score": 50,
-   "verdict": {
-    "it": "Nessuna convinzione chiara",
-    "en": "No clear conviction"
-   },
-   "confidence": "Media",
-   "covered_pct": 80,
-   "driver": {
-    "name": {
-     "it": "Fatti rilevanti (8-K)",
-     "en": "Material events (8-K)"
-    },
-    "up": false
-   },
-   "last": {
-    "d": "2026-12-07",
-    "c": 66.4,
-    "v": 8844700
-   },
-   "tx": 549,
-   "buyers": 0,
-   "sellers": 0,
-   "net_musd": 0.0,
-   "cluster": false,
-   "errors": 0,
-   "next_report": null,
-   "hq": {
-    "city": "Chicago",
-    "st": "IL",
     "country": "United States"
    }
   },
@@ -35235,84 +35352,6 @@
    "hq": {
     "city": "Miami Beach",
     "st": "FL",
-    "country": "United States"
-   }
-  },
-  {
-   "ticker": "CORT",
-   "name": "CORCEPT THERAPEUTICS INC",
-   "group": {
-    "it": "Medie capitalizzazioni USA",
-    "en": "US mid caps"
-   },
-   "score": 50,
-   "verdict": {
-    "it": "Nessuna convinzione chiara",
-    "en": "No clear conviction"
-   },
-   "confidence": "Media",
-   "covered_pct": 80,
-   "driver": {
-    "name": {
-     "it": "Settore",
-     "en": "Sector"
-    },
-    "up": false
-   },
-   "last": {
-    "d": "2026-12-07",
-    "c": 71.62,
-    "v": 1143200
-   },
-   "tx": 1136,
-   "buyers": 0,
-   "sellers": 0,
-   "net_musd": 0.0,
-   "cluster": false,
-   "errors": 0,
-   "next_report": null,
-   "hq": {
-    "city": "Redwood City",
-    "st": "CA",
-    "country": "United States"
-   }
-  },
-  {
-   "ticker": "CACI",
-   "name": "CACI INTERNATIONAL INC /DE/",
-   "group": {
-    "it": "Medie capitalizzazioni USA",
-    "en": "US mid caps"
-   },
-   "score": 50,
-   "verdict": {
-    "it": "Nessuna convinzione chiara",
-    "en": "No clear conviction"
-   },
-   "confidence": "Media",
-   "covered_pct": 80,
-   "driver": {
-    "name": {
-     "it": "Mercato",
-     "en": "Market"
-    },
-    "up": true
-   },
-   "last": {
-    "d": "2026-12-07",
-    "c": 719.04,
-    "v": 298100
-   },
-   "tx": 969,
-   "buyers": 0,
-   "sellers": 2,
-   "net_musd": -0.294,
-   "cluster": false,
-   "errors": 0,
-   "next_report": "2027-01-20",
-   "hq": {
-    "city": "Reston",
-    "st": "VA",
     "country": "United States"
    }
   },
@@ -35586,45 +35625,6 @@
    "hq": {
     "city": "Boston",
     "st": "MA",
-    "country": "United States"
-   }
-  },
-  {
-   "ticker": "FA",
-   "name": "FIRST ADVANTAGE CORP",
-   "group": {
-    "it": "Piccole capitalizzazioni USA",
-    "en": "US small caps"
-   },
-   "score": 50,
-   "verdict": {
-    "it": "Nessuna convinzione chiara",
-    "en": "No clear conviction"
-   },
-   "confidence": "Media",
-   "covered_pct": 80,
-   "driver": {
-    "name": {
-     "it": "Mercato",
-     "en": "Market"
-    },
-    "up": true
-   },
-   "last": {
-    "d": "2026-12-07",
-    "c": 22.85,
-    "v": 1170200
-   },
-   "tx": 143,
-   "buyers": 0,
-   "sellers": 2,
-   "net_musd": -324.588,
-   "cluster": false,
-   "errors": 0,
-   "next_report": null,
-   "hq": {
-    "city": "Atlanta",
-    "st": "GA",
     "country": "United States"
    }
   },
@@ -38944,45 +38944,6 @@
    }
   },
   {
-   "ticker": "CBRL",
-   "name": "CRACKER BARREL OLD COUNTRY STORE, INC",
-   "group": {
-    "it": "Piccole capitalizzazioni USA",
-    "en": "US small caps"
-   },
-   "score": 47,
-   "verdict": {
-    "it": "Nessuna convinzione chiara",
-    "en": "No clear conviction"
-   },
-   "confidence": "Media",
-   "covered_pct": 80,
-   "driver": {
-    "name": {
-     "it": "Mercato",
-     "en": "Market"
-    },
-    "up": false
-   },
-   "last": {
-    "d": "2026-12-07",
-    "c": 73.7,
-    "v": 954900
-   },
-   "tx": 566,
-   "buyers": 0,
-   "sellers": 1,
-   "net_musd": -0.182,
-   "cluster": false,
-   "errors": 0,
-   "next_report": null,
-   "hq": {
-    "city": "Lebanon",
-    "st": "TN",
-    "country": "United States"
-   }
-  },
-  {
    "ticker": "MNRO",
    "name": "MONRO, INC.",
    "group": {
@@ -40695,6 +40656,45 @@
    "hq": {
     "city": "Newton",
     "st": "MA",
+    "country": "United States"
+   }
+  },
+  {
+   "ticker": "CBRL",
+   "name": "CRACKER BARREL OLD COUNTRY STORE, INC",
+   "group": {
+    "it": "Piccole capitalizzazioni USA",
+    "en": "US small caps"
+   },
+   "score": 46,
+   "verdict": {
+    "it": "Nessuna convinzione chiara",
+    "en": "No clear conviction"
+   },
+   "confidence": "Media",
+   "covered_pct": 80,
+   "driver": {
+    "name": {
+     "it": "Mercato",
+     "en": "Market"
+    },
+    "up": false
+   },
+   "last": {
+    "d": "2026-12-07",
+    "c": 73.7,
+    "v": 954900
+   },
+   "tx": 566,
+   "buyers": 0,
+   "sellers": 1,
+   "net_musd": -0.182,
+   "cluster": false,
+   "errors": 0,
+   "next_report": null,
+   "hq": {
+    "city": "Lebanon",
+    "st": "TN",
     "country": "United States"
    }
   },
