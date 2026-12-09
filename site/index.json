@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-09T11:28:32+00:00",
- "changed_at": "2026-12-09T11:28:32+00:00",
+ "generated_at": "2026-12-09T12:04:11+00:00",
+ "changed_at": "2026-12-09T12:04:11+00:00",
  "groups": [
   {
    "nome": {
@@ -28608,11 +28608,11 @@
  },
  "statements": {
   "companies": 399,
-  "releases": 27160,
-  "with_quotes": 16809,
+  "releases": 27161,
+  "with_quotes": 16810,
   "from": "2016-11-29",
   "pending": 0,
-  "updated": "2026-12-09T08:55:29+00:00",
+  "updated": "2026-12-09T11:31:41+00:00",
   "now": {
    "up": 58,
    "down": 65,
