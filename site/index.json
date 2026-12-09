@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-08T23:23:00+00:00",
- "changed_at": "2026-12-08T23:23:00+00:00",
+ "generated_at": "2026-12-09T00:23:24+00:00",
+ "changed_at": "2026-12-09T00:23:24+00:00",
  "groups": [
   {
    "nome": {
@@ -366,7 +366,7 @@
    {
     "id": "guid",
     "n": 120,
-    "rho": 0.569,
+    "rho": 0.573,
     "shift": 4.2
    },
    {
@@ -25236,7 +25236,7 @@
     "s": 4554,
     "co": 1,
     "from": "2026-10-01",
-    "to": "2026-12-08",
+    "to": "2026-12-09",
     "pct": 41,
     "median": 28.4
    },
@@ -25323,7 +25323,7 @@
     "b": 75,
     "s": 826,
     "r": 8.3,
-    "co": 396,
+    "co": 395,
     "part": false
    },
    {
@@ -26294,7 +26294,7 @@
    "s": 399,
    "co": 400,
    "from": "2026-10-01",
-   "to": "2026-12-08",
+   "to": "2026-12-09",
    "pct": 75,
    "median": 13.9
   },
@@ -26378,8 +26378,8 @@
   "items": 100
  },
  "radar": {
-  "n": 611,
-  "clusters": 151,
+  "n": 604,
+  "clusters": 148,
   "through": "2026-12-04",
   "pending": 1,
   "top": [
@@ -30470,7 +30470,7 @@
     "c": 623.01,
     "v": 679495
    },
-   "tx": 683,
+   "tx": 713,
    "buyers": 0,
    "sellers": 1,
    "net_musd": 0.0,
@@ -30714,6 +30714,45 @@
    "hq": {
     "city": "Atlanta",
     "st": "GA",
+    "country": "United States"
+   }
+  },
+  {
+   "ticker": "QLYS",
+   "name": "QUALYS, INC.",
+   "group": {
+    "it": "Medie capitalizzazioni USA",
+    "en": "US mid caps"
+   },
+   "score": 58,
+   "verdict": {
+    "it": "Leggermente rialzista",
+    "en": "Mildly bullish"
+   },
+   "confidence": "Alta",
+   "covered_pct": 100,
+   "driver": {
+    "name": {
+     "it": "Guidance e tono",
+     "en": "Guidance and tone"
+    },
+    "up": true
+   },
+   "last": {
+    "d": "2026-12-08",
+    "c": 251.35,
+    "v": 1027419
+   },
+   "tx": 2004,
+   "buyers": 0,
+   "sellers": 0,
+   "net_musd": 0.0,
+   "cluster": false,
+   "errors": 0,
+   "next_report": null,
+   "hq": {
+    "city": "Foster City",
+    "st": "CA",
     "country": "United States"
    }
   },
@@ -31342,45 +31381,6 @@
    }
   },
   {
-   "ticker": "QLYS",
-   "name": "QUALYS, INC.",
-   "group": {
-    "it": "Medie capitalizzazioni USA",
-    "en": "US mid caps"
-   },
-   "score": 57,
-   "verdict": {
-    "it": "Leggermente rialzista",
-    "en": "Mildly bullish"
-   },
-   "confidence": "Alta",
-   "covered_pct": 100,
-   "driver": {
-    "name": {
-     "it": "Guidance e tono",
-     "en": "Guidance and tone"
-    },
-    "up": true
-   },
-   "last": {
-    "d": "2026-12-08",
-    "c": 251.35,
-    "v": 1027419
-   },
-   "tx": 2004,
-   "buyers": 0,
-   "sellers": 0,
-   "net_musd": 0.0,
-   "cluster": false,
-   "errors": 0,
-   "next_report": null,
-   "hq": {
-    "city": "Foster City",
-    "st": "CA",
-    "country": "United States"
-   }
-  },
-  {
    "ticker": "SANM",
    "name": "SANMINA CORP",
    "group": {
@@ -31878,45 +31878,6 @@
    "buyers": 0,
    "sellers": 4,
    "net_musd": -6.18,
-   "cluster": false,
-   "errors": 0,
-   "next_report": null,
-   "hq": {
-    "city": "Dallas",
-    "st": "TX",
-    "country": "United States"
-   }
-  },
-  {
-   "ticker": "ACM",
-   "name": "AECOM",
-   "group": {
-    "it": "Medie capitalizzazioni USA",
-    "en": "US mid caps"
-   },
-   "score": 56,
-   "verdict": {
-    "it": "Leggermente rialzista",
-    "en": "Mildly bullish"
-   },
-   "confidence": "Media",
-   "covered_pct": 100,
-   "driver": {
-    "name": {
-     "it": "Guidance e tono",
-     "en": "Guidance and tone"
-    },
-    "up": true
-   },
-   "last": {
-    "d": "2026-12-08",
-    "c": 85.24,
-    "v": 1538811
-   },
-   "tx": 440,
-   "buyers": 0,
-   "sellers": 0,
-   "net_musd": 0.0,
    "cluster": false,
    "errors": 0,
    "next_report": null,
@@ -32625,6 +32586,45 @@
    "hq": {
     "city": "Bedford",
     "st": "MA",
+    "country": "United States"
+   }
+  },
+  {
+   "ticker": "ACM",
+   "name": "AECOM",
+   "group": {
+    "it": "Medie capitalizzazioni USA",
+    "en": "US mid caps"
+   },
+   "score": 55,
+   "verdict": {
+    "it": "Leggermente rialzista",
+    "en": "Mildly bullish"
+   },
+   "confidence": "Media",
+   "covered_pct": 100,
+   "driver": {
+    "name": {
+     "it": "Guidance e tono",
+     "en": "Guidance and tone"
+    },
+    "up": true
+   },
+   "last": {
+    "d": "2026-12-08",
+    "c": 85.24,
+    "v": 1538811
+   },
+   "tx": 440,
+   "buyers": 0,
+   "sellers": 0,
+   "net_musd": 0.0,
+   "cluster": false,
+   "errors": 0,
+   "next_report": null,
+   "hq": {
+    "city": "Dallas",
+    "st": "TX",
     "country": "United States"
    }
   },
@@ -39284,7 +39284,7 @@
     "c": 476.88,
     "v": 26398709
    },
-   "tx": 1067,
+   "tx": 1069,
    "buyers": 0,
    "sellers": 2,
    "net_musd": -31.381,
@@ -41170,6 +41170,45 @@
    }
   },
   {
+   "ticker": "AAMI",
+   "name": "Acadian Asset Management Inc.",
+   "group": {
+    "it": "Piccole capitalizzazioni USA",
+    "en": "US small caps"
+   },
+   "score": 45,
+   "verdict": {
+    "it": "Leggermente ribassista",
+    "en": "Mildly bearish"
+   },
+   "confidence": "Media",
+   "covered_pct": 80,
+   "driver": {
+    "name": {
+     "it": "Mercato",
+     "en": "Market"
+    },
+    "up": false
+   },
+   "last": {
+    "d": "2026-12-08",
+    "c": 89.7,
+    "v": 193761
+   },
+   "tx": 122,
+   "buyers": 0,
+   "sellers": 0,
+   "net_musd": 0.0,
+   "cluster": false,
+   "errors": 0,
+   "next_report": null,
+   "hq": {
+    "city": "Boston",
+    "st": "MA",
+    "country": "United States"
+   }
+  },
+  {
    "ticker": "NWBI",
    "name": "Northwest Bancshares, Inc.",
    "group": {
@@ -42613,45 +42652,6 @@
    }
   },
   {
-   "ticker": "AAMI",
-   "name": "Acadian Asset Management Inc.",
-   "group": {
-    "it": "Piccole capitalizzazioni USA",
-    "en": "US small caps"
-   },
-   "score": 44,
-   "verdict": {
-    "it": "Leggermente ribassista",
-    "en": "Mildly bearish"
-   },
-   "confidence": "Media",
-   "covered_pct": 80,
-   "driver": {
-    "name": {
-     "it": "Mercato",
-     "en": "Market"
-    },
-    "up": false
-   },
-   "last": {
-    "d": "2026-12-08",
-    "c": 89.7,
-    "v": 193761
-   },
-   "tx": 122,
-   "buyers": 0,
-   "sellers": 0,
-   "net_musd": 0.0,
-   "cluster": false,
-   "errors": 0,
-   "next_report": null,
-   "hq": {
-    "city": "Boston",
-    "st": "MA",
-    "country": "United States"
-   }
-  },
-  {
    "ticker": "FCF",
    "name": "FIRST COMMONWEALTH FINANCIAL CORP /PA/",
    "group": {
@@ -43666,6 +43666,45 @@
    }
   },
   {
+   "ticker": "ADBE",
+   "name": "ADOBE INC.",
+   "group": {
+    "it": "Software",
+    "en": "Software"
+   },
+   "score": 42,
+   "verdict": {
+    "it": "Leggermente ribassista",
+    "en": "Mildly bearish"
+   },
+   "confidence": "Media",
+   "covered_pct": 80,
+   "driver": {
+    "name": {
+     "it": "Insider",
+     "en": "Insiders"
+    },
+    "up": false
+   },
+   "last": {
+    "d": "2026-12-08",
+    "c": 220.58,
+    "v": 3815404
+   },
+   "tx": 2368,
+   "buyers": 0,
+   "sellers": 1,
+   "net_musd": -31.345,
+   "cluster": false,
+   "errors": 0,
+   "next_report": "2026-12-09",
+   "hq": {
+    "city": "San Jose",
+    "st": "CA",
+    "country": "United States"
+   }
+  },
+  {
    "ticker": "ROP",
    "name": "ROPER TECHNOLOGIES INC",
    "group": {
@@ -44204,45 +44243,6 @@
    "hq": {
     "city": "Dallas",
     "st": "TX",
-    "country": "United States"
-   }
-  },
-  {
-   "ticker": "ADBE",
-   "name": "ADOBE INC.",
-   "group": {
-    "it": "Software",
-    "en": "Software"
-   },
-   "score": 41,
-   "verdict": {
-    "it": "Leggermente ribassista",
-    "en": "Mildly bearish"
-   },
-   "confidence": "Media",
-   "covered_pct": 80,
-   "driver": {
-    "name": {
-     "it": "Insider",
-     "en": "Insiders"
-    },
-    "up": false
-   },
-   "last": {
-    "d": "2026-12-08",
-    "c": 220.58,
-    "v": 3815404
-   },
-   "tx": 2368,
-   "buyers": 0,
-   "sellers": 1,
-   "net_musd": -31.345,
-   "cluster": false,
-   "errors": 0,
-   "next_report": "2026-12-09",
-   "hq": {
-    "city": "San Jose",
-    "st": "CA",
     "country": "United States"
    }
   },
