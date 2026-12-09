@@ -1,0 +1,212 @@
+{
+  "ticker": "QCOM",
+  "quarter": "T4 '26 (anno fiscale)",
+  "call_date": "2026-11-04",
+  "tone": 72,
+  "tone_why": {
+    "it": "Fine anno fiscale nella parte alta della guida e una società che cambia pelle. Ricavi rettificati di 10,4 miliardi di dollari e utile per azione di 2,17 $; l'auto fa il primo trimestre da 2 miliardi (+89%) e chiude l'anno a un ritmo di 8 miliardi, uno in più del previsto. Rinnovate le licenze con Apple e Huawei senza toccare le royalty, partono le spedizioni di chip per data center a due grandi gruppi cloud (5 miliardi attesi nel 2027) e arriva l'accordo con SpaceX per una rete 5G negli Stati Uniti. Pesano però gli smartphone: mercato in calo per il costo delle memorie, l'uscita graduale di Apple e margini lordi sotto pressione finché non arrivano gli aumenti di prezzo.",
+    "en": "A fiscal year-end at the top of guidance and a company changing shape. Adjusted revenue of $10.4 billion and EPS of $2.17; automotive posts its first $2 billion quarter (+89%) and exits the year at an $8 billion run rate, one billion above expectations. Licences with Apple and Huawei renewed without touching royalties, data-centre chip shipments start to two large cloud groups ($5 billion expected in 2027) and a deal with SpaceX for a US 5G network arrives. Smartphones weigh, though: a market shrinking on memory costs, Apple's gradual exit and gross margins under pressure until price increases kick in."
+  },
+  "guidance": [
+    {
+      "metric": {
+        "it": "Ricavi primo trimestre fiscale 2027",
+        "en": "Fiscal Q1 2027 revenue"
+      },
+      "value": {
+        "it": "10,4-11,2 miliardi di dollari",
+        "en": "$10.4-11.2 billion"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Utile rettificato per azione primo trimestre",
+        "en": "Fiscal Q1 adjusted EPS"
+      },
+      "value": {
+        "it": "2,15-2,35 $",
+        "en": "$2.15-2.35"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Data center anno fiscale 2027",
+        "en": "Fiscal 2027 data centre"
+      },
+      "value": {
+        "it": "5 miliardi di dollari, uscendo a un ritmo di 7 miliardi; oltre 650 milioni nel primo trimestre",
+        "en": "$5 billion, exiting at a $7 billion run rate; over $650 million in the first quarter"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Ricavi fuori dagli smartphone 2027",
+        "en": "2027 non-handset revenue"
+      },
+      "value": {
+        "it": "oltre +60% e più di metà dei ricavi dei chip",
+        "en": "over +60% and more than half of chip revenue"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Obiettivi anno fiscale 2029",
+        "en": "Fiscal 2029 targets"
+      },
+      "value": {
+        "it": "40 miliardi fuori dagli smartphone, di cui oltre 15 dal data center",
+        "en": "$40 billion non-handset, over $15 billion from data centre"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Margine operativo dei chip",
+        "en": "Chip operating margin"
+      },
+      "value": {
+        "it": "obiettivo di lungo periodo al 30%",
+        "en": "long-term target of 30%"
+      },
+      "direction": "confermata"
+    }
+  ],
+  "qa": [
+    {
+      "question": {
+        "it": "I margini lordi continueranno a scendere con la crescita del data center?",
+        "en": "Will gross margins keep falling as data centre grows?"
+      },
+      "answer_summary": {
+        "it": "Gli aumenti di prezzo riportano la base al 40-50% (parte bassa) nella seconda metà; i chip su misura abbassano il margine lordo ma alzano quello operativo.",
+        "en": "Price increases bring the baseline back to 40-50% (low end) in the second half; custom chips dilute gross margin but lift operating margin."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Come si distribuiscono i 5 miliardi del data center fra i clienti?",
+        "en": "How is the $5 billion data-centre figure split across customers?"
+      },
+      "answer_summary": {
+        "it": "Per lo più due grandi gruppi cloud, uno è Amazon; un terzo cliente e altri sui processori sono per il 2028-2029. L'offerta, non la domanda, limita il rialzo.",
+        "en": "Mostly two hyperscalers, one being Amazon; a third customer and CPU prospects are for 2028-29. Supply, not demand, limits upside."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Con i nuovi contratti di licenza la royalty per telefono è cambiata?",
+        "en": "Did the per-device royalty change with the new licences?"
+      },
+      "answer_summary": {
+        "it": "I contratti sono riservati, ma il ritmo dei ricavi invariato significa che tariffe e royalty sono state mantenute.",
+        "en": "Contracts are confidential, but an unchanged run rate means rates and royalties were held."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Come può il mercato dei telefoni essere piatto nel 2027?",
+        "en": "How can the handset market be flat in 2027?"
+      },
+      "answer_summary": {
+        "it": "È un'ipotesi prudente: le scorte nei canali sono basse e la Cina Android ha toccato il fondo a giugno; nessun acquisto anticipato rilevante.",
+        "en": "It is a prudent assumption: channel inventory is thin and China Android bottomed in June; no meaningful pre-buying."
+      },
+      "directness": 3
+    },
+    {
+      "question": {
+        "it": "Il marzo sarà in crescita?",
+        "en": "Will the March quarter grow?"
+      },
+      "answer_summary": {
+        "it": "Nessuna guida per marzo; il data center cresce trimestre dopo trimestre e dicembre non sarà più il trimestre più forte.",
+        "en": "No March guidance; data centre grows quarter by quarter and December will no longer be the strongest quarter."
+      },
+      "directness": 2
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {
+        "it": "Incertezze",
+        "en": "Uncertainties"
+      },
+      "from": {
+        "it": "rinnovi delle licenze, uscita di Apple, memorie",
+        "en": "licence renewals, Apple's exit, memory"
+      },
+      "to": {
+        "it": "molte incertezze ormai «alle spalle»",
+        "en": "many uncertainties now \"behind us\""
+      },
+      "note": {
+        "it": "La società dichiara chiusa la fase di dubbi.",
+        "en": "The company declares the period of doubt over."
+      }
+    },
+    {
+      "topic": {
+        "it": "Identità",
+        "en": "Identity"
+      },
+      "from": {
+        "it": "fornitore di chip per smartphone",
+        "en": "smartphone chip supplier"
+      },
+      "to": {
+        "it": "«una Qualcomm più ampia e diversificata», azienda completa hardware e software",
+        "en": "\"a broader, more diversified Qualcomm\", a full-stack company"
+      },
+      "note": {
+        "it": "Gli smartphone scendono sotto metà dei ricavi.",
+        "en": "Handsets drop below half of revenue."
+      }
+    },
+    {
+      "topic": {
+        "it": "Data center",
+        "en": "Data centre"
+      },
+      "from": {
+        "it": "relazioni con i clienti",
+        "en": "customer engagements"
+      },
+      "to": {
+        "it": "inizio dei ricavi e target di 5 miliardi ribadito",
+        "en": "revenue starting and the $5 billion target reiterated"
+      },
+      "note": {
+        "it": "Il data center passa dalle promesse ai numeri.",
+        "en": "Data centre moves from promises to numbers."
+      }
+    },
+    {
+      "topic": {
+        "it": "Smartphone",
+        "en": "Smartphones"
+      },
+      "from": {
+        "it": "telefoni come mercato maturo",
+        "en": "phones as a mature market"
+      },
+      "to": {
+        "it": "lo smartphone «il dispositivo che ti conosce meglio» per gli agenti AI",
+        "en": "the smartphone \"the device that knows people best\" for AI agents"
+      },
+      "note": {
+        "it": "Gli agenti AI diventano il nuovo argomento per il telefono.",
+        "en": "AI agents become the new story for the phone."
+      }
+    }
+  ],
+  "file": "QCOM_2026Q4.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}

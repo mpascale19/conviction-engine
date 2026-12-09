@@ -1,0 +1,212 @@
+{
+  "ticker": "R",
+  "quarter": "T3 '26",
+  "call_date": "2026-10-22",
+  "tone": 80,
+  "tone_why": {
+    "it": "Ottavo trimestre di fila con utili in crescita e guida alzata, all'inizio di una ripresa del trasporto merci. Ricavi di 2,8 miliardi di dollari (+6%), utile rettificato per azione +21% a 4,33 $ e rendimento del capitale al 18%; cassa libera quasi raddoppiata a 992 milioni da inizio anno. Migliorano gli usati (trattori +19% sull'anno) e il noleggio (utilizzo al 77%, il più alto dal 2022), e le vendite di contratti accelerano in tutti e tre i settori. La società alza l'utile dell'anno e raddoppia a 40 milioni i benefici attesi dalla ripresa del ciclo, investendo 300 milioni in più nella flotta a noleggio. Rischi: salari degli autisti in alcune zone, rincari dei camion nel 2027 e incertezza geopolitica.",
+    "en": "An eighth straight quarter of earnings growth and raised guidance, at the start of a freight recovery. Revenue of $2.8 billion (+6%), adjusted EPS +21% to $4.33 and return on equity of 18%; free cash flow nearly doubled to $992 million year to date. Used vehicles (tractors +19% on the year) and rental (77% utilisation, the highest since 2022) improve, and contract sales accelerate across all three segments. The company raises full-year earnings and doubles expected cycle-upturn benefits to $40 million, investing $300 million more in the rental fleet. Risks: driver wages in some regions, truck price increases in 2027 and geopolitical uncertainty."
+  },
+  "guidance": [
+    {
+      "metric": {
+        "it": "Utile rettificato per azione 2026",
+        "en": "2026 comparable EPS"
+      },
+      "value": {
+        "it": "14,85-15,05 $ (prima 14,40-14,80)",
+        "en": "$14.85-15.05 (previously $14.40-14.80)"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Rendimento del capitale 2026",
+        "en": "2026 return on equity"
+      },
+      "value": {
+        "it": "18-19%",
+        "en": "18-19%"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Utile per azione quarto trimestre",
+        "en": "Fourth-quarter comparable EPS"
+      },
+      "value": {
+        "it": "4,25-4,45 $ (3,59 un anno fa)",
+        "en": "$4.25-4.45 ($3.59 a year ago)"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Benefici dalla ripresa del ciclo 2026",
+        "en": "2026 cycle-upturn benefits"
+      },
+      "value": {
+        "it": "circa 40 milioni di dollari (prima 20), su un potenziale di 250 milioni o più al picco",
+        "en": "about $40 million (previously $20 million), out of a potential $250 million or more at the peak"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Cassa libera 2026",
+        "en": "2026 free cash flow"
+      },
+      "value": {
+        "it": "700-800 milioni di dollari",
+        "en": "$700-800 million"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Investimenti 2026",
+        "en": "2026 capital expenditure"
+      },
+      "value": {
+        "it": "2,4 miliardi di dollari; noleggio salito a 500 milioni, leasing sceso a 1,7 miliardi",
+        "en": "$2.4 billion; rental raised to $500 million, lease lowered to $1.7 billion"
+      },
+      "direction": "confermata"
+    }
+  ],
+  "qa": [
+    {
+      "question": {
+        "it": "I rincari dei salari degli autisti pesano sui margini del trasporto dedicato?",
+        "en": "Do rising driver wages hurt dedicated margins?"
+      },
+      "answer_summary": {
+        "it": "Poco: aumenti a una cifra media solo in alcune zone, e i contratti hanno clausole di adeguamento a inflazione e salari, con un po' di ritardo.",
+        "en": "Little: mid-single-digit increases only in some regions, and contracts carry inflation and wage adjusters, with some lag."
+      },
+      "directness": 5
+    },
+    {
+      "question": {
+        "it": "Il margine della gestione flotte al 13% è sostenibile?",
+        "en": "Is the 13% fleet-management margin sustainable?"
+      },
+      "answer_summary": {
+        "it": "Sì: per la prima volta dal 2022 leasing, manutenzione e noleggio crescono tutti, e questo sembra il punto di svolta del noleggio.",
+        "en": "Yes: for the first time since 2022 lease, maintenance and rental all grow, and this looks like the rental inflection point."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Quanta parte dei 250 milioni di benefici ciclici arriverà nel secondo anno?",
+        "en": "How much of the $250 million cycle benefit comes in year two?"
+      },
+      "answer_summary": {
+        "it": "Nessuna cifra: 40 milioni è tipico di inizio ciclo; il numero sale molto quando accelera il noleggio, poi rallenta verso il picco.",
+        "en": "No figure: $40 million is typical early in a cycle; the number jumps when rental accelerates, then slows near the peak."
+      },
+      "directness": 2
+    },
+    {
+      "question": {
+        "it": "Come userete la capacità di bilancio?",
+        "en": "How will you use balance-sheet capacity?"
+      },
+      "answer_summary": {
+        "it": "Prima la crescita della flotta, ricostruendo il noleggio ancora del 30% sotto il picco; poi acquisizioni mirate e ritorno agli azionisti.",
+        "en": "Fleet growth first, rebuilding rental still 30% below peak; then targeted acquisitions and shareholder returns."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Quanto del rialzo dei prezzi degli usati è dovuto al canale di vendita?",
+        "en": "How much of the used-price rise is channel mix?"
+      },
+      "answer_summary": {
+        "it": "Circa 700 punti base sui trattori vengono dalla maggiore vendita al dettaglio; a parità di condizioni i prezzi salgono comunque.",
+        "en": "About 700 basis points on tractors come from more retail sales; like-for-like prices are still rising."
+      },
+      "directness": 5
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {
+        "it": "Ciclo",
+        "en": "Cycle"
+      },
+      "from": {
+        "it": "mercato merci debole",
+        "en": "weak freight market"
+      },
+      "to": {
+        "it": "«i primi stadi di una ripresa»",
+        "en": "\"the early stages of a recovery\""
+      },
+      "note": {
+        "it": "Si dichiara l'inizio della ripresa del trasporto.",
+        "en": "The start of the freight recovery is declared."
+      }
+    },
+    {
+      "topic": {
+        "it": "Noleggio",
+        "en": "Rental"
+      },
+      "from": {
+        "it": "riduzione della flotta a noleggio",
+        "en": "shrinking the rental fleet"
+      },
+      "to": {
+        "it": "«il punto di svolta» del noleggio e una flotta in crescita del 10% nel trimestre",
+        "en": "rental's \"inflection point\" and a fleet up 10% in the quarter"
+      },
+      "note": {
+        "it": "Si torna a investire per la domanda del 2027.",
+        "en": "Investment resumes for 2027 demand."
+      }
+    },
+    {
+      "topic": {
+        "it": "Modello",
+        "en": "Model"
+      },
+      "from": {
+        "it": "società di leasing di camion",
+        "en": "truck-leasing company"
+      },
+      "to": {
+        "it": "modello «trasformato», 60% dei ricavi da attività leggere di capitale",
+        "en": "a \"transformed\" model, 60% of revenue from asset-light businesses"
+      },
+      "note": {
+        "it": "Si rivendica una maggiore resilienza rispetto ai cicli passati.",
+        "en": "Greater resilience than past cycles is claimed."
+      }
+    },
+    {
+      "topic": {
+        "it": "Clienti",
+        "en": "Customers"
+      },
+      "from": {
+        "it": "clienti che scambiavano servizio per prezzo",
+        "en": "customers trading service for price"
+      },
+      "to": {
+        "it": "clienti che tornano a cercare capacità affidabile",
+        "en": "customers returning to seek reliable capacity"
+      },
+      "note": {
+        "it": "La domanda di servizio dedicato riprende.",
+        "en": "Demand for dedicated service picks up."
+      }
+    }
+  ],
+  "file": "R_2026Q3.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}

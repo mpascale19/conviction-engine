@@ -1,0 +1,212 @@
+{
+  "ticker": "PFE",
+  "quarter": "T3 '26",
+  "call_date": "2026-11-03",
+  "tone": 70,
+  "tone_why": {
+    "it": "Trimestre sopra le attese e guida 2026 alzata, mentre si avvicina la scadenza dei brevetti. Ricavi di 16,7 miliardi di dollari, con i prodotti non legati al Covid in crescita del 7% e quelli lanciati o acquisiti del 32% (Padcev, Nurtec, Lorbrena); utile rettificato di 0,87 $ per azione pur assorbendo 0,10 $ per l'accordo con Innovent, margine lordo al 77%. Si alzano ricavi (62-64 miliardi) e utile per azione dell'anno. Buone notizie dalla ricerca: il farmaco per il mieloma Elrexfio supera un secondo studio decisivo e il programma sull'obesità avanza. Restano le scadenze dei brevetti dal 2027, la pressione sui prezzi (negoziazione Medicare, MFN) e il rinvio al 2027 di un risultato atteso sul cancro alla prostata.",
+    "en": "A quarter above expectations and raised 2026 guidance as patent expiries approach. Revenue of $16.7 billion, with non-Covid products up 7% and launched or acquired products up 32% (Padcev, Nurtec, Lorbrena); adjusted EPS of $0.87 despite absorbing $0.10 for the Innovent deal, gross margin at 77%. Full-year revenue ($62-64 billion) and EPS are raised. Good news from research: the myeloma drug Elrexfio clears a second pivotal trial and the obesity programme advances. Patent expiries from 2027, pricing pressure (Medicare negotiation, MFN) and a prostate-cancer readout pushed into 2027 remain."
+  },
+  "guidance": [
+    {
+      "metric": {
+        "it": "Ricavi 2026",
+        "en": "2026 revenue"
+      },
+      "value": {
+        "it": "62-64 miliardi di dollari (+1,5 miliardi al centro)",
+        "en": "$62-64 billion (+$1.5 billion at the midpoint)"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Utile rettificato per azione 2026",
+        "en": "2026 adjusted EPS"
+      },
+      "value": {
+        "it": "2,95-3,05 $ (+0,10 $ al centro, assorbendo Innovent)",
+        "en": "$2.95-3.05 (+$0.10 at the midpoint, absorbing Innovent)"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Prodotti Covid 2026",
+        "en": "2026 Covid products"
+      },
+      "value": {
+        "it": "circa 4 miliardi di dollari, soprattutto nel quarto trimestre",
+        "en": "about $4 billion, mostly in the fourth quarter"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Margine lordo rettificato 2026",
+        "en": "2026 adjusted gross margin"
+      },
+      "value": {
+        "it": "intorno a metà del 70%",
+        "en": "in the mid-70% range"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Risparmi sui costi",
+        "en": "Cost savings"
+      },
+      "value": {
+        "it": "quasi tutti i 7,2 miliardi entro fine 2026, poi altri 2,5 miliardi nel 2027-2029",
+        "en": "nearly all $7.2 billion by end-2026, then a further $2.5 billion in 2027-2029"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Crescita di lungo periodo",
+        "en": "Long-term growth"
+      },
+      "value": {
+        "it": "ricavi in crescita annua a una cifra alta dal 2028 al 2033, corretta per il rischio",
+        "en": "risk-adjusted high-single-digit revenue growth from 2028 to 2033"
+      },
+      "direction": "confermata"
+    }
+  ],
+  "qa": [
+    {
+      "question": {
+        "it": "Il trimestre ha beneficiato di sconti o prezzi netti più favorevoli?",
+        "en": "Did the quarter benefit from better net pricing?"
+      },
+      "answer_summary": {
+        "it": "No, a parte il taglio di prezzo di Eliquis: la crescita viene dai volumi; nel 2027 peseranno negoziazione Medicare, 340B e MFN.",
+        "en": "No, apart from the Eliquis price cut: growth comes from volume; in 2027 Medicare negotiation, 340B and MFN will weigh."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Perché i costi operativi complessivi sono fermi da anni nonostante i risparmi?",
+        "en": "Why are total operating costs flat for years despite the savings?"
+      },
+      "answer_summary": {
+        "it": "I risparmi sono stati reinvestiti in ricerca; le spese commerciali caleranno nell'anno e la nuova fase da 2,5 miliardi protegge i margini.",
+        "en": "Savings were reinvested in research; commercial spending will fall this year and the new $2.5 billion phase protects margins."
+      },
+      "directness": 3
+    },
+    {
+      "question": {
+        "it": "Perché non fare un'altra grande acquisizione?",
+        "en": "Why not make another big acquisition?"
+      },
+      "answer_summary": {
+        "it": "Le grandi operazioni recenti stanno già rendendo; ora solo acquisizioni mirate e coerenti con le quattro aree terapeutiche.",
+        "en": "Recent large deals are already paying off; now only targeted bolt-ons aligned with the four therapeutic areas."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Ci sono rischi politici dopo le elezioni?",
+        "en": "Are there policy risks after the elections?"
+      },
+      "answer_summary": {
+        "it": "Il presidente non prevede cambi: con un governo diviso le leggi si muovono poco e gli accordi sui prezzi restano validi.",
+        "en": "The CEO expects no changes: with a split government little moves legislatively and pricing agreements stand."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Dove sbagliano gli analisti rispetto alle vostre previsioni?",
+        "en": "Where are analysts wrong versus your forecasts?"
+      },
+      "answer_summary": {
+        "it": "Non in un singolo prodotto: pipeline e prodotti già lanciati; Nurtec ed Elrexfio sono citati come sottostimati.",
+        "en": "Not in one product: pipeline and already-launched products; Nurtec and Elrexfio are cited as underestimated."
+      },
+      "directness": 3
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {
+        "it": "Crescita",
+        "en": "Growth"
+      },
+      "from": {
+        "it": "ritorno alla crescita a fine decennio",
+        "en": "return to growth late in the decade"
+      },
+      "to": {
+        "it": "«visibilità» su una crescita a una cifra alta 2028-2033",
+        "en": "\"line of sight\" to high-single-digit growth 2028-2033"
+      },
+      "note": {
+        "it": "L'obiettivo di lungo periodo diventa più deciso.",
+        "en": "The long-term goal is stated more firmly."
+      }
+    },
+    {
+      "topic": {
+        "it": "Politica",
+        "en": "Policy"
+      },
+      "from": {
+        "it": "timori su dazi e prezzi MFN",
+        "en": "worries over tariffs and MFN pricing"
+      },
+      "to": {
+        "it": "una stabilità che «ha riportato fiducia» negli investitori",
+        "en": "a stability that \"has brought confidence back\" to investors"
+      },
+      "note": {
+        "it": "Il rischio politico viene ridimensionato.",
+        "en": "Political risk is played down."
+      }
+    },
+    {
+      "topic": {
+        "it": "Obesità",
+        "en": "Obesity"
+      },
+      "from": {
+        "it": "ingresso nel mercato dell'obesità",
+        "en": "entering the obesity market"
+      },
+      "to": {
+        "it": "modello commerciale come «ai tempi del lancio del Viagra»",
+        "en": "a commercial model like \"the times of the Viagra launch\""
+      },
+      "note": {
+        "it": "Obesità vista come mercato di consumo, anche online.",
+        "en": "Obesity seen as a consumer market, online too."
+      }
+    },
+    {
+      "topic": {
+        "it": "Analisti",
+        "en": "Analysts"
+      },
+      "from": {
+        "it": "previsioni del mercato",
+        "en": "market forecasts"
+      },
+      "to": {
+        "it": "una «discrepanza» con le stime degli analisti che dovrà ridursi",
+        "en": "a \"discrepancy\" with analyst estimates that should converge"
+      },
+      "note": {
+        "it": "La società contesta apertamente il consenso.",
+        "en": "The company openly challenges consensus."
+      }
+    }
+  ],
+  "file": "PFE_2026Q3.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}

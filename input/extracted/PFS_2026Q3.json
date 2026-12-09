@@ -1,0 +1,201 @@
+{
+  "ticker": "PFS",
+  "quarter": "T3 '26",
+  "call_date": "2026-10-29",
+  "tone": 70,
+  "tone_why": {
+    "it": "Un trimestre solido e senza sorprese per questa banca regionale del New Jersey. Utile rettificato di 84 milioni di dollari (0,65 $ per azione, +17,5% sull'anno), ricavi record di 238 milioni e rendimento del patrimonio tangibile sopra il 16% per il sesto trimestre di fila; il margine d'interesse rettificato sale al 3,16%. Il cambio del sistema informatico centrale è riuscito e i crediti problematici restano bassi (perdite dello 0,05%). L'utile contabile scende però a 0,53 $ per costi una tantum, i depositi costano di più con il rialzo dei tassi e la crescita dei prestiti nel trimestre è modesta (+2,5% annualizzato).",
+    "en": "A solid, surprise-free quarter for this New Jersey regional bank. Adjusted net income of $84 million ($0.65 a share, +17.5% on the year), record revenue of $238 million and return on tangible equity above 16% for the sixth straight quarter; the core net interest margin rises to 3.16%. The core system conversion went well and problem loans stay low (0.05% charge-offs). Reported EPS falls to $0.53, however, on one-off costs, deposits cost more as rates rise and loan growth in the quarter is modest (+2.5% annualised)."
+  },
+  "guidance": [
+    {
+      "metric": {
+        "it": "Prestiti e depositi 2026",
+        "en": "2026 loans and deposits"
+      },
+      "value": {
+        "it": "crescita del 5-6% nell'anno",
+        "en": "growth of 5-6% for the year"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Margine d'interesse rettificato quarto trimestre",
+        "en": "Fourth-quarter core net interest margin"
+      },
+      "value": {
+        "it": "+1-2 punti base, con un rialzo dei tassi a dicembre",
+        "en": "+1-2 basis points, with a rate hike in December"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Costi operativi quarto trimestre",
+        "en": "Fourth-quarter operating expenses"
+      },
+      "value": {
+        "it": "118-120 milioni di dollari, più circa 1 milione per il cambio di sistema",
+        "en": "$118-120 million, plus about $1 million for the system conversion"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Commissioni quarto trimestre",
+        "en": "Fourth-quarter fee income"
+      },
+      "value": {
+        "it": "circa 29 milioni di dollari",
+        "en": "about $29 million"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Redditività",
+        "en": "Profitability"
+      },
+      "value": {
+        "it": "rendimento degli attivi 1,2-1,3%, patrimonio tangibile intorno al 15%",
+        "en": "return on assets of 1.2-1.3%, tangible equity in the mid-teens"
+      },
+      "direction": "confermata"
+    }
+  ],
+  "qa": [
+    {
+      "question": {
+        "it": "I depositi senza interessi possono crescere ancora con i tassi in salita?",
+        "en": "Can non-interest-bearing deposits keep growing as rates rise?"
+      },
+      "answer_summary": {
+        "it": "Sì, grazie a tesoreria e clienti commerciali, ma senza promettere il +5%: i tassi più alti potrebbero spostarne una parte.",
+        "en": "Yes, thanks to treasury and commercial clients, but without promising +5%: higher rates may shift some of them."
+      },
+      "directness": 3
+    },
+    {
+      "question": {
+        "it": "Quanto cresceranno i costi nel 2027?",
+        "en": "How much will costs grow in 2027?"
+      },
+      "answer_summary": {
+        "it": "Circa il 3,5-3,75% sui 474 milioni del 2026, con investimenti coperti dai ricavi.",
+        "en": "About 3.5-3.75% on 2026's $474 million, with investment matched by revenue."
+      },
+      "directness": 5
+    },
+    {
+      "question": {
+        "it": "Il rinnovo dei prestiti aiuterà il margine nel 2027?",
+        "en": "Will loan repricing help the margin in 2027?"
+      },
+      "answer_summary": {
+        "it": "Sì: 3,3 miliardi di prestiti si rinnovano in 12 mesi passando da circa 5,75% a 6,5% o più.",
+        "en": "Yes: $3.3 billion of loans reprice over 12 months, from about 5.75% to 6.5% or more."
+      },
+      "directness": 5
+    },
+    {
+      "question": {
+        "it": "Che crescita dei prestiti nel 2027?",
+        "en": "What loan growth in 2027?"
+      },
+      "answer_summary": {
+        "it": "Anche per il 2027 il 5-6%, forse di più, senza allentare la disciplina sul credito.",
+        "en": "Again 5-6% for 2027, possibly more, without loosening credit discipline."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Le conversazioni su fusioni sono in aumento?",
+        "en": "Are merger conversations picking up?"
+      },
+      "answer_summary": {
+        "it": "Sono normali, nessun aumento; la priorità resta la crescita interna e non si è costretti a fare nulla.",
+        "en": "Business as usual, no pickup; the priority remains organic growth and nothing is forced."
+      },
+      "directness": 3
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {
+        "it": "Sistema informatico",
+        "en": "Core system"
+      },
+      "from": {
+        "it": "cambio di sistema in arrivo",
+        "en": "upcoming system conversion"
+      },
+      "to": {
+        "it": "«esecuzione brillante» del cambio di sistema",
+        "en": "\"brilliant execution\" of the conversion"
+      },
+      "note": {
+        "it": "Il grande progetto è alle spalle.",
+        "en": "The big project is behind them."
+      }
+    },
+    {
+      "topic": {
+        "it": "Tassi",
+        "en": "Rates"
+      },
+      "from": {
+        "it": "tassi in calo",
+        "en": "falling rates"
+      },
+      "to": {
+        "it": "un rialzo a dicembre messo nel modello",
+        "en": "a December hike built into the model"
+      },
+      "note": {
+        "it": "Lo scenario dei tassi si inverte.",
+        "en": "The rate backdrop reverses."
+      }
+    },
+    {
+      "topic": {
+        "it": "Credito",
+        "en": "Credit"
+      },
+      "from": {
+        "it": "un credito per residenze per anziani in sofferenza",
+        "en": "a troubled senior-housing credit"
+      },
+      "to": {
+        "it": "risoluzione «soddisfacente» attesa entro fine anno",
+        "en": "a \"satisfactory\" resolution expected by year end"
+      },
+      "note": {
+        "it": "Il problema di credito si avvia a chiusura.",
+        "en": "The credit issue is heading to closure."
+      }
+    },
+    {
+      "topic": {
+        "it": "Azioni proprie",
+        "en": "Buybacks"
+      },
+      "from": {
+        "it": "riacquisti fermi",
+        "en": "buybacks on hold"
+      },
+      "to": {
+        "it": "acquisti sotto una soglia di circa 22 $",
+        "en": "purchases below a threshold of about $22"
+      },
+      "note": {
+        "it": "Riacquisti legati al prezzo.",
+        "en": "Buybacks tied to the share price."
+      }
+    }
+  ],
+  "file": "PFS_2026Q3.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}

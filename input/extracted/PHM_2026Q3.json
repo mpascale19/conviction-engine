@@ -1,0 +1,212 @@
+{
+  "ticker": "PHM",
+  "quarter": "T3 '26",
+  "call_date": "2026-10-22",
+  "tone": 42,
+  "tone_why": {
+    "it": "Margini tenuti, ma la domanda di case si è fermata a settembre con il balzo dei mutui. Consegnate 6.880 case (-9%), ricavi di 3,9 miliardi di dollari e utile di 2,53 $ per azione contro 2,96 un anno fa; margine lordo comunque al 24,8%. Le visite nei cantieri calano del 14% sull'anno, soprattutto fra chi compra la prima casa, e la frenata continua in ottobre; ordini -6%, con i pensionati attivi (+11%) unica categoria in crescita. La società abbassa le consegne dell'anno, rinuncia a 8.000 lotti in opzione e non insegue i volumi con altri sconti. Restano un bilancio molto solido (debito netto al 3% del capitale) e 1,2 miliardi restituiti agli azionisti da inizio anno.",
+    "en": "Margins held, but housing demand stalled in September as mortgage rates jumped. 6,880 homes delivered (-9%), revenue of $3.9 billion and EPS of $2.53 versus $2.96 a year ago; gross margin still 24.8%. Community traffic fell 14% year on year, mostly among first-time buyers, and the slowdown continued into October; orders -6%, with active adults (+11%) the only growing group. The company lowers full-year closings, walks away from 8,000 option lots and will not chase volume with more discounts. A very strong balance sheet (net debt at 3% of capital) and $1.2 billion returned to shareholders year to date remain."
+  },
+  "guidance": [
+    {
+      "metric": {
+        "it": "Consegne 2026",
+        "en": "2026 closings"
+      },
+      "value": {
+        "it": "27.000-27.500 case, per le minori vendite di case già costruite",
+        "en": "27,000-27,500 homes, on lower spec sales"
+      },
+      "direction": "ridotta"
+    },
+    {
+      "metric": {
+        "it": "Consegne quarto trimestre",
+        "en": "Fourth-quarter closings"
+      },
+      "value": {
+        "it": "7.000-7.500 case",
+        "en": "7,000-7,500 homes"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Margine lordo 2026",
+        "en": "2026 gross margin"
+      },
+      "value": {
+        "it": "24,5-25,0%",
+        "en": "24.5-25.0%"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Margine lordo quarto trimestre",
+        "en": "Fourth-quarter gross margin"
+      },
+      "value": {
+        "it": "24,0-24,5%, con più sconti sulle case pronte",
+        "en": "24.0-24.5%, with more discounts on spec homes"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Prezzo medio di consegna",
+        "en": "Average closing price"
+      },
+      "value": {
+        "it": "550.000-560.000 $ nel quarto trimestre e nell'anno",
+        "en": "$550,000-560,000 in the fourth quarter and the year"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Cassa operativa 2026",
+        "en": "2026 operating cash flow"
+      },
+      "value": {
+        "it": "circa 1 miliardo di dollari",
+        "en": "about $1 billion"
+      },
+      "direction": "confermata"
+    }
+  ],
+  "qa": [
+    {
+      "question": {
+        "it": "Il calo delle visite riguarda tutte le fasce di acquirenti?",
+        "en": "Did the traffic drop hit every buyer group?"
+      },
+      "answer_summary": {
+        "it": "Tutte, ma soprattutto chi compra la prima casa e dipende dal mutuo; chi cambia casa e i pensionati, spesso in contanti, tengono meglio.",
+        "en": "All of them, but mostly first-time buyers who need a mortgage; move-up and active-adult buyers, often paying cash, hold up better."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Fin dove siete disposti ad alzare gli sconti?",
+        "en": "How far are you willing to raise incentives?"
+      },
+      "answer_summary": {
+        "it": "Non molto: oggi più sconti non portano più vendite, rendono solo le vendite meno redditizie; serve però far girare le scorte.",
+        "en": "Not much: more discounts do not bring more sales today, they only make sales less profitable; inventory still has to turn."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Quanto sono calati gli ordini a settembre e ottobre?",
+        "en": "How much did orders fall in September and October?"
+      },
+      "answer_summary": {
+        "it": "Nessun dato mensile: solo un cambiamento «evidente» a settembre, proseguito in ottobre; la pianificazione 2027 è più difficile.",
+        "en": "No monthly data: only a \"noticeable\" change in September that continued into October; 2027 planning is harder."
+      },
+      "directness": 2
+    },
+    {
+      "question": {
+        "it": "La situazione favorisce acquisizioni di concorrenti in difficoltà?",
+        "en": "Does this favour buying stressed competitors?"
+      },
+      "answer_summary": {
+        "it": "Il bilancio lo permetterebbe, ma si compra solo se serve alla strategia, non per diventare più grandi.",
+        "en": "The balance sheet would allow it, but only deals that serve the strategy, not growth for its own sake."
+      },
+      "directness": 3
+    },
+    {
+      "question": {
+        "it": "I prezzi dei terreni stanno scendendo?",
+        "en": "Are land prices falling?"
+      },
+      "answer_summary": {
+        "it": "Nelle zone migliori no; nelle zone secondarie qualcosa si muove, ma «non siamo ai saldi di fine stagione».",
+        "en": "Not in the best locations; something is moving in secondary areas, but \"not end-of-season clearance\" yet."
+      },
+      "directness": 3
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {
+        "it": "Domanda",
+        "en": "Demand"
+      },
+      "from": {
+        "it": "acquirenti cauti ma attivi",
+        "en": "cautious but active buyers"
+      },
+      "to": {
+        "it": "più consumatori hanno «messo in pausa» la ricerca",
+        "en": "more consumers \"put their search on pause\""
+      },
+      "note": {
+        "it": "Il calo della domanda viene ammesso apertamente.",
+        "en": "The drop in demand is openly admitted."
+      }
+    },
+    {
+      "topic": {
+        "it": "Tono",
+        "en": "Tone"
+      },
+      "from": {
+        "it": "risultati in un mercato competitivo",
+        "en": "results in a competitive market"
+      },
+      "to": {
+        "it": "«non è un messaggio molto positivo per una call sui risultati»",
+        "en": "\"not a very upbeat message for an earnings call\""
+      },
+      "note": {
+        "it": "La direzione stessa avverte che il tono è negativo.",
+        "en": "Management itself warns the tone is negative."
+      }
+    },
+    {
+      "topic": {
+        "it": "Terreni",
+        "en": "Land"
+      },
+      "from": {
+        "it": "investimenti in terreni per crescere",
+        "en": "land investment for growth"
+      },
+      "to": {
+        "it": "pronti a ridurre la spesa in terreni nel 2027 e a lasciare lotti in opzione",
+        "en": "ready to cut 2027 land spend and drop option lots"
+      },
+      "note": {
+        "it": "Si passa alla difesa del capitale.",
+        "en": "The focus moves to protecting capital."
+      }
+    },
+    {
+      "topic": {
+        "it": "Costi",
+        "en": "Costs"
+      },
+      "from": {
+        "it": "costi di costruzione in calo",
+        "en": "falling construction costs"
+      },
+      "to": {
+        "it": "«siamo di nuovo in un contesto inflazionistico», carburante e manodopera",
+        "en": "\"we seem to clearly be back in\" an inflationary environment, fuel and labour"
+      },
+      "note": {
+        "it": "Il vantaggio sui costi rischia di finire.",
+        "en": "The cost tailwind may be ending."
+      }
+    }
+  ],
+  "file": "PHM_2026Q3.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}
