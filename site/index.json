@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-09T12:04:11+00:00",
- "changed_at": "2026-12-09T12:04:11+00:00",
+ "generated_at": "2026-12-09T14:02:17+00:00",
+ "changed_at": "2026-12-09T14:02:17+00:00",
  "groups": [
   {
    "nome": {
@@ -36577,45 +36577,6 @@
    }
   },
   {
-   "ticker": "AWI",
-   "name": "ARMSTRONG WORLD INDUSTRIES INC",
-   "group": {
-    "it": "Piccole capitalizzazioni USA",
-    "en": "US small caps"
-   },
-   "score": 49,
-   "verdict": {
-    "it": "Nessuna convinzione chiara",
-    "en": "No clear conviction"
-   },
-   "confidence": "Media",
-   "covered_pct": 80,
-   "driver": {
-    "name": {
-     "it": "Mercato",
-     "en": "Market"
-    },
-    "up": false
-   },
-   "last": {
-    "d": "2026-12-08",
-    "c": 178.99,
-    "v": 389600
-   },
-   "tx": 340,
-   "buyers": 0,
-   "sellers": 0,
-   "net_musd": 0.0,
-   "cluster": false,
-   "errors": 0,
-   "next_report": null,
-   "hq": {
-    "city": "Lancaster",
-    "st": "PA",
-    "country": "United States"
-   }
-  },
-  {
    "ticker": "HCSG",
    "name": "HEALTHCARE SERVICES GROUP INC",
    "group": {
@@ -38055,6 +38016,45 @@
    "hq": {
     "city": "New York",
     "st": "NY",
+    "country": "United States"
+   }
+  },
+  {
+   "ticker": "AWI",
+   "name": "ARMSTRONG WORLD INDUSTRIES INC",
+   "group": {
+    "it": "Piccole capitalizzazioni USA",
+    "en": "US small caps"
+   },
+   "score": 48,
+   "verdict": {
+    "it": "Nessuna convinzione chiara",
+    "en": "No clear conviction"
+   },
+   "confidence": "Media",
+   "covered_pct": 80,
+   "driver": {
+    "name": {
+     "it": "Fatti rilevanti (8-K)",
+     "en": "Material events (8-K)"
+    },
+    "up": false
+   },
+   "last": {
+    "d": "2026-12-08",
+    "c": 178.99,
+    "v": 389600
+   },
+   "tx": 340,
+   "buyers": 0,
+   "sellers": 0,
+   "net_musd": 0.0,
+   "cluster": false,
+   "errors": 0,
+   "next_report": null,
+   "hq": {
+    "city": "Lancaster",
+    "st": "PA",
     "country": "United States"
    }
   },
