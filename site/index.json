@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-09T10:13:42+00:00",
- "changed_at": "2026-12-09T10:13:42+00:00",
+ "generated_at": "2026-12-09T11:28:32+00:00",
+ "changed_at": "2026-12-09T11:28:32+00:00",
  "groups": [
   {
    "nome": {
@@ -358,33 +358,33 @@
   "hi": 2.0,
   "top": 10,
   "equal": {
-   "rho": 0.967,
+   "rho": 0.968,
    "shift": 1.0,
    "top": 8
   },
   "drop": [
    {
     "id": "guid",
-    "n": 120,
-    "rho": 0.57,
-    "shift": 4.2
+    "n": 125,
+    "rho": 0.571,
+    "shift": 4.3
    },
    {
     "id": "market",
     "n": 400,
-    "rho": 0.838,
+    "rho": 0.844,
     "shift": 2.5
    },
    {
     "id": "insider",
     "n": 400,
-    "rho": 0.899,
+    "rho": 0.9,
     "shift": 3.1
    },
    {
     "id": "sector",
     "n": 400,
-    "rho": 0.975,
+    "rho": 0.976,
     "shift": 0.9
    },
    {
@@ -402,15 +402,15 @@
   ],
   "rho": {
    "med": 0.978,
-   "p5": 0.94,
-   "min": 0.91
+   "p5": 0.942,
+   "min": 0.912
   },
   "top_overlap": {
    "med": 7,
    "min": 3
   },
   "width_med": 4,
-  "kept_avg": 86
+  "kept_avg": 85
  },
  "ic": {
   "horizon": 60,
@@ -22089,10 +22089,10 @@
   ]
  },
  "calls": {
-  "companies": 120,
+  "companies": 125,
   "total": 400,
-  "extractions": 139,
-  "recent": 118,
+  "extractions": 144,
+  "recent": 123,
   "recent_days": 135,
   "latest": "2026-12-01"
  },
@@ -30922,6 +30922,45 @@
    }
   },
   {
+   "ticker": "R",
+   "name": "RYDER SYSTEM INC",
+   "group": {
+    "it": "Medie capitalizzazioni USA",
+    "en": "US mid caps"
+   },
+   "score": 58,
+   "verdict": {
+    "it": "Leggermente rialzista",
+    "en": "Mildly bullish"
+   },
+   "confidence": "Alta",
+   "covered_pct": 100,
+   "driver": {
+    "name": {
+     "it": "Guidance e tono",
+     "en": "Guidance and tone"
+    },
+    "up": true
+   },
+   "last": {
+    "d": "2026-12-08",
+    "c": 294.68,
+    "v": 199900
+   },
+   "tx": 1096,
+   "buyers": 0,
+   "sellers": 4,
+   "net_musd": -12.523,
+   "cluster": false,
+   "errors": 0,
+   "next_report": null,
+   "hq": {
+    "city": "Miami",
+    "st": "FL",
+    "country": "United States"
+   }
+  },
+  {
    "ticker": "AR",
    "name": "ANTERO RESOURCES Corp",
    "group": {
@@ -32521,6 +32560,45 @@
    }
   },
   {
+   "ticker": "PFE",
+   "name": "PFIZER INC",
+   "group": {
+    "it": "Sanità",
+    "en": "Health care"
+   },
+   "score": 55,
+   "verdict": {
+    "it": "Leggermente rialzista",
+    "en": "Mildly bullish"
+   },
+   "confidence": "Media",
+   "covered_pct": 100,
+   "driver": {
+    "name": {
+     "it": "Guidance e tono",
+     "en": "Guidance and tone"
+    },
+    "up": true
+   },
+   "last": {
+    "d": "2026-12-08",
+    "c": 28.73,
+    "v": 26422100
+   },
+   "tx": 1191,
+   "buyers": 0,
+   "sellers": 0,
+   "net_musd": 0.0,
+   "cluster": false,
+   "errors": 0,
+   "next_report": "2027-02-02",
+   "hq": {
+    "city": "New York",
+    "st": "NY",
+    "country": "United States"
+   }
+  },
+  {
    "ticker": "TJX",
    "name": "TJX COMPANIES INC /DE/",
    "group": {
@@ -32985,6 +33063,45 @@
    "hq": {
     "city": "Kingwood",
     "st": "TX",
+    "country": "United States"
+   }
+  },
+  {
+   "ticker": "QCOM",
+   "name": "QUALCOMM INC/DE",
+   "group": {
+    "it": "Semiconduttori e apparecchiature",
+    "en": "Semiconductors and equipment"
+   },
+   "score": 54,
+   "verdict": {
+    "it": "Nessuna convinzione chiara",
+    "en": "No clear conviction"
+   },
+   "confidence": "Alta",
+   "covered_pct": 100,
+   "driver": {
+    "name": {
+     "it": "Guidance e tono",
+     "en": "Guidance and tone"
+    },
+    "up": true
+   },
+   "last": {
+    "d": "2026-12-08",
+    "c": 156.7,
+    "v": 6419400
+   },
+   "tx": 1508,
+   "buyers": 0,
+   "sellers": 2,
+   "net_musd": -0.035,
+   "cluster": false,
+   "errors": 0,
+   "next_report": null,
+   "hq": {
+    "city": "San Diego",
+    "st": "CA",
     "country": "United States"
    }
   },
@@ -33570,6 +33687,45 @@
    "hq": {
     "city": "Carlsbad",
     "st": "CA",
+    "country": "United States"
+   }
+  },
+  {
+   "ticker": "PFS",
+   "name": "PROVIDENT FINANCIAL SERVICES INC",
+   "group": {
+    "it": "Piccole capitalizzazioni USA",
+    "en": "US small caps"
+   },
+   "score": 54,
+   "verdict": {
+    "it": "Nessuna convinzione chiara",
+    "en": "No clear conviction"
+   },
+   "confidence": "Alta",
+   "covered_pct": 100,
+   "driver": {
+    "name": {
+     "it": "Guidance e tono",
+     "en": "Guidance and tone"
+    },
+    "up": true
+   },
+   "last": {
+    "d": "2026-12-08",
+    "c": 20.54,
+    "v": 1129000
+   },
+   "tx": 1081,
+   "buyers": 0,
+   "sellers": 3,
+   "net_musd": -0.27,
+   "cluster": false,
+   "errors": 0,
+   "next_report": "2027-01-26",
+   "hq": {
+    "city": "Jersey City",
+    "st": "NJ",
     "country": "United States"
    }
   },
@@ -34705,45 +34861,6 @@
    }
   },
   {
-   "ticker": "PHM",
-   "name": "PULTEGROUP INC/MI/",
-   "group": {
-    "it": "Consumi discrezionali",
-    "en": "Consumer discretionary"
-   },
-   "score": 51,
-   "verdict": {
-    "it": "Nessuna convinzione chiara",
-    "en": "No clear conviction"
-   },
-   "confidence": "Media",
-   "covered_pct": 80,
-   "driver": {
-    "name": {
-     "it": "Mercato",
-     "en": "Market"
-    },
-    "up": false
-   },
-   "last": {
-    "d": "2026-12-08",
-    "c": 123.12,
-    "v": 2362500
-   },
-   "tx": 420,
-   "buyers": 0,
-   "sellers": 0,
-   "net_musd": 0.0,
-   "cluster": false,
-   "errors": 0,
-   "next_report": "2027-01-28",
-   "hq": {
-    "city": "Atlanta",
-    "st": "GA",
-    "country": "United States"
-   }
-  },
-  {
    "ticker": "CPB",
    "name": "CAMPBELL'S Co",
    "group": {
@@ -35017,45 +35134,6 @@
    }
   },
   {
-   "ticker": "QCOM",
-   "name": "QUALCOMM INC/DE",
-   "group": {
-    "it": "Semiconduttori e apparecchiature",
-    "en": "Semiconductors and equipment"
-   },
-   "score": 50,
-   "verdict": {
-    "it": "Nessuna convinzione chiara",
-    "en": "No clear conviction"
-   },
-   "confidence": "Media",
-   "covered_pct": 80,
-   "driver": {
-    "name": {
-     "it": "Contesto di prezzo",
-     "en": "Price context"
-    },
-    "up": true
-   },
-   "last": {
-    "d": "2026-12-08",
-    "c": 156.7,
-    "v": 6419400
-   },
-   "tx": 1508,
-   "buyers": 0,
-   "sellers": 2,
-   "net_musd": -0.035,
-   "cluster": false,
-   "errors": 0,
-   "next_report": null,
-   "hq": {
-    "city": "San Diego",
-    "st": "CA",
-    "country": "United States"
-   }
-  },
-  {
    "ticker": "JPM",
    "name": "JPMORGAN CHASE & CO",
    "group": {
@@ -35247,45 +35325,6 @@
    "hq": {
     "city": "Minneapolis",
     "st": "MN",
-    "country": "United States"
-   }
-  },
-  {
-   "ticker": "PFE",
-   "name": "PFIZER INC",
-   "group": {
-    "it": "Sanità",
-    "en": "Health care"
-   },
-   "score": 50,
-   "verdict": {
-    "it": "Nessuna convinzione chiara",
-    "en": "No clear conviction"
-   },
-   "confidence": "Media",
-   "covered_pct": 80,
-   "driver": {
-    "name": {
-     "it": "Fatti rilevanti (8-K)",
-     "en": "Material events (8-K)"
-    },
-    "up": false
-   },
-   "last": {
-    "d": "2026-12-08",
-    "c": 28.73,
-    "v": 26422100
-   },
-   "tx": 1191,
-   "buyers": 0,
-   "sellers": 0,
-   "net_musd": 0.0,
-   "cluster": false,
-   "errors": 0,
-   "next_report": "2027-02-02",
-   "hq": {
-    "city": "New York",
-    "st": "NY",
     "country": "United States"
    }
   },
@@ -35485,45 +35524,6 @@
    }
   },
   {
-   "ticker": "R",
-   "name": "RYDER SYSTEM INC",
-   "group": {
-    "it": "Medie capitalizzazioni USA",
-    "en": "US mid caps"
-   },
-   "score": 50,
-   "verdict": {
-    "it": "Nessuna convinzione chiara",
-    "en": "No clear conviction"
-   },
-   "confidence": "Media",
-   "covered_pct": 80,
-   "driver": {
-    "name": {
-     "it": "Insider",
-     "en": "Insiders"
-    },
-    "up": false
-   },
-   "last": {
-    "d": "2026-12-08",
-    "c": 294.68,
-    "v": 199900
-   },
-   "tx": 1096,
-   "buyers": 0,
-   "sellers": 4,
-   "net_musd": -12.523,
-   "cluster": false,
-   "errors": 0,
-   "next_report": null,
-   "hq": {
-    "city": "Miami",
-    "st": "FL",
-    "country": "United States"
-   }
-  },
-  {
    "ticker": "AN",
    "name": "AUTONATION, INC.",
    "group": {
@@ -35637,45 +35637,6 @@
    "hq": {
     "city": "Atlanta",
     "st": "GA",
-    "country": "United States"
-   }
-  },
-  {
-   "ticker": "PFS",
-   "name": "PROVIDENT FINANCIAL SERVICES INC",
-   "group": {
-    "it": "Piccole capitalizzazioni USA",
-    "en": "US small caps"
-   },
-   "score": 50,
-   "verdict": {
-    "it": "Nessuna convinzione chiara",
-    "en": "No clear conviction"
-   },
-   "confidence": "Media",
-   "covered_pct": 80,
-   "driver": {
-    "name": {
-     "it": "Fatti rilevanti (8-K)",
-     "en": "Material events (8-K)"
-    },
-    "up": false
-   },
-   "last": {
-    "d": "2026-12-08",
-    "c": 20.54,
-    "v": 1129000
-   },
-   "tx": 1081,
-   "buyers": 0,
-   "sellers": 3,
-   "net_musd": -0.27,
-   "cluster": false,
-   "errors": 0,
-   "next_report": "2027-01-26",
-   "hq": {
-    "city": "Jersey City",
-    "st": "NJ",
     "country": "United States"
    }
   },
@@ -37509,6 +37470,45 @@
    "hq": {
     "city": "Arlington",
     "st": "TX",
+    "country": "United States"
+   }
+  },
+  {
+   "ticker": "PHM",
+   "name": "PULTEGROUP INC/MI/",
+   "group": {
+    "it": "Consumi discrezionali",
+    "en": "Consumer discretionary"
+   },
+   "score": 48,
+   "verdict": {
+    "it": "Nessuna convinzione chiara",
+    "en": "No clear conviction"
+   },
+   "confidence": "Alta",
+   "covered_pct": 100,
+   "driver": {
+    "name": {
+     "it": "Guidance e tono",
+     "en": "Guidance and tone"
+    },
+    "up": false
+   },
+   "last": {
+    "d": "2026-12-08",
+    "c": 123.12,
+    "v": 2362500
+   },
+   "tx": 420,
+   "buyers": 0,
+   "sellers": 0,
+   "net_musd": 0.0,
+   "cluster": false,
+   "errors": 0,
+   "next_report": "2027-01-28",
+   "hq": {
+    "city": "Atlanta",
+    "st": "GA",
     "country": "United States"
    }
   },
