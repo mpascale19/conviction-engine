@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-09T22:39:35+00:00",
- "changed_at": "2026-12-09T22:39:35+00:00",
+ "generated_at": "2026-12-10T00:31:59+00:00",
+ "changed_at": "2026-12-10T00:31:59+00:00",
  "groups": [
   {
    "nome": {
@@ -366,7 +366,7 @@
    {
     "id": "guid",
     "n": 125,
-    "rho": 0.59,
+    "rho": 0.586,
     "shift": 4.3
    },
    {
@@ -403,7 +403,7 @@
   "rho": {
    "med": 0.978,
    "p5": 0.944,
-   "min": 0.911
+   "min": 0.912
   },
   "top_overlap": {
    "med": 8,
@@ -16685,7 +16685,7 @@
       305.39,
       322.44,
       322.33,
-      317.48
+      320.86
      ]
     },
     "strat": {
@@ -16697,8 +16697,8 @@
      "mdd_from": "2020-01-16",
      "mdd_to": "2020-03-18",
      "beta": 1.08,
-     "alpha": 3.8,
-     "alpha_t": 0.98
+     "alpha": 3.7,
+     "alpha_t": 0.95
     },
     "hedged": {
      "total": 96.1,
@@ -16713,8 +16713,8 @@
      "alpha_t": 3.46
     },
     "market": {
-     "total": 217.5,
-     "cagr": 12.3,
+     "total": 220.9,
+     "cagr": 12.4,
      "vol": 18.2,
      "sharpe": 0.73,
      "mdd": -34.1,
@@ -16800,7 +16800,7 @@
       "days": 236,
       "s": 15.3,
       "h": 0.1,
-      "m": 5.2
+      "m": 6.3
      }
     ],
     "trades": {
@@ -19299,7 +19299,7 @@
       304.22,
       321.2,
       321.09,
-      316.26
+      319.63
      ]
     },
     "strat": {
@@ -19311,8 +19311,8 @@
      "mdd_from": "2018-08-27",
      "mdd_to": "2020-03-18",
      "beta": 1.15,
-     "alpha": 6.5,
-     "alpha_t": 0.88
+     "alpha": 6.4,
+     "alpha_t": 0.86
     },
     "hedged": {
      "total": 91.0,
@@ -19327,10 +19327,10 @@
      "alpha_t": 1.25
     },
     "market": {
-     "total": 216.3,
-     "cagr": 12.4,
+     "total": 219.6,
+     "cagr": 12.5,
      "vol": 18.3,
-     "sharpe": 0.73,
+     "sharpe": 0.74,
      "mdd": -34.1,
      "mdd_from": "2020-02-19",
      "mdd_to": "2020-03-23",
@@ -19407,7 +19407,7 @@
       "days": 236,
       "s": 25.9,
       "h": 3.7,
-      "m": 5.2
+      "m": 6.3
      }
     ],
     "trades": {
@@ -21614,7 +21614,7 @@
       306.53,
       323.64,
       323.53,
-      318.67
+      322.05
      ]
     },
     "strat": {
@@ -21626,8 +21626,8 @@
      "mdd_from": "2018-01-22",
      "mdd_to": "2020-03-18",
      "beta": 1.11,
-     "alpha": 3.0,
-     "alpha_t": 0.55
+     "alpha": 2.8,
+     "alpha_t": 0.53
     },
     "hedged": {
      "total": 58.4,
@@ -21642,10 +21642,10 @@
      "alpha_t": 1.3
     },
     "market": {
-     "total": 218.7,
-     "cagr": 12.4,
+     "total": 222.1,
+     "cagr": 12.5,
      "vol": 18.2,
-     "sharpe": 0.73,
+     "sharpe": 0.74,
      "mdd": -34.1,
      "mdd_from": "2020-02-19",
      "mdd_to": "2020-03-23",
@@ -21729,7 +21729,7 @@
       "days": 236,
       "s": 17.3,
       "h": -0.6,
-      "m": 5.2
+      "m": 6.3
      }
     ],
     "trades": {
@@ -23124,7 +23124,7 @@
   ],
   [
    "2026-12",
-   717.13
+   724.75
   ]
  ],
  "habits": {
@@ -25218,7 +25218,7 @@
     "s": 4554,
     "co": 1,
     "from": "2026-10-01",
-    "to": "2026-12-09",
+    "to": "2026-12-10",
     "pct": 41,
     "median": 28.4
    },
@@ -26268,7 +26268,7 @@
    "s": 409,
    "co": 400,
    "from": "2026-10-01",
-   "to": "2026-12-09",
+   "to": "2026-12-10",
    "pct": 77,
    "median": 14.0
   },
@@ -26352,8 +26352,8 @@
   "items": 100
  },
  "radar": {
-  "n": 604,
-  "clusters": 148,
+  "n": 595,
+  "clusters": 146,
   "through": "2026-12-04",
   "pending": 2,
   "top": [
@@ -28573,11 +28573,11 @@
  },
  "statements": {
   "companies": 399,
-  "releases": 27165,
-  "with_quotes": 16811,
+  "releases": 27168,
+  "with_quotes": 16813,
   "from": "2016-11-29",
   "pending": 0,
-  "updated": "2026-12-09T20:01:01+00:00",
+  "updated": "2026-12-09T22:54:24+00:00",
   "now": {
    "up": 58,
    "down": 65,
@@ -30717,7 +30717,7 @@
     "c": 63.76,
     "v": 3362856
    },
-   "tx": 554,
+   "tx": 556,
    "buyers": 1,
    "sellers": 0,
    "net_musd": 0.197,
@@ -44285,10 +44285,10 @@
     "c": 178.28,
     "v": 2251977
    },
-   "tx": 2525,
+   "tx": 2542,
    "buyers": 0,
    "sellers": 1,
-   "net_musd": -103.678,
+   "net_musd": -109.106,
    "cluster": false,
    "errors": 0,
    "next_report": null,
@@ -44441,7 +44441,7 @@
     "c": 651.17,
     "v": 12221872
    },
-   "tx": 17212,
+   "tx": 17215,
    "buyers": 0,
    "sellers": 2,
    "net_musd": -14.14,
@@ -44636,7 +44636,7 @@
     "c": 255.33,
     "v": 568544
    },
-   "tx": 1006,
+   "tx": 1007,
    "buyers": 0,
    "sellers": 2,
    "net_musd": -16.826,
@@ -45002,7 +45002,7 @@
   }
  ],
  "errors": [
-  "Prezzi di VAL: nessuna fonte di prezzi ha risposto -> yahoo: solo 2 righe utili; yahoo-2: solo 2 righe utili; stooq: richiesta fallita: HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/d/l/?s=val.us&i=d (Caused by ConnectTimeoutError(<HTTPSConnection(host='stooq.com', port=443) at 0x78137eb51550>, 'Connection to stooq.com timed out. (connect timeout=30)'))",
+  "Prezzi di VAL: nessuna fonte di prezzi ha risposto -> yahoo: solo 2 righe utili; yahoo-2: solo 2 righe utili; stooq: solo 0 righe utili",
   "SUPN non compare fra i titoli quotati nell'elenco Alpha Vantage del 2026-12-09: controlla se è stato tolto dalla borsa o ha cambiato ticker, e nel caso sostituiscilo in config.json.",
   "VAL non compare fra i titoli quotati nell'elenco Alpha Vantage del 2026-12-09: controlla se è stato tolto dalla borsa o ha cambiato ticker, e nel caso sostituiscilo in config.json."
  ]
