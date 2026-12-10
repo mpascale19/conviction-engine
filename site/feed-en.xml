@@ -5,8 +5,224 @@
   <link>https://mpascale19.github.io/conviction-engine/?lang=en</link>
   <description>Open-market insider purchases at the US companies the site follows, from the Form 4 filings at the SEC, with the conviction score at that moment. A teaching tool, not investment advice.</description>
   <language>en</language>
-  <lastBuildDate>Thu, 10 Dec 2026 18:00:49 GMT</lastBuildDate>
+  <lastBuildDate>Thu, 10 Dec 2026 19:51:32 GMT</lastBuildDate>
   <atom:link href="https://mpascale19.github.io/conviction-engine/feed-en.xml" rel="self" type="application/rss+xml" />
+  <item>
+   <title>WMB: Turner Robb E (Director) buys $646,500</title>
+   <link>https://mpascale19.github.io/conviction-engine/?lang=en#WMB</link>
+   <description>WILLIAMS COMPANIES, INC. Open-market purchase on November 20, 2026: 10,000 shares at $64.65 on average, $646,500 in total. Company score at that moment: 50/100, no clear conviction.</description>
+   <category>purchase</category>
+   <guid isPermaLink="false">WMB-2026-11-20-turner-robb-e-buy</guid>
+   <pubDate>Thu, 10 Dec 2026 19:51:32 GMT</pubDate>
+  </item>
+  <item>
+   <title>WMB: Tyson Jesse J (Director) buys $4,841</title>
+   <link>https://mpascale19.github.io/conviction-engine/?lang=en#WMB</link>
+   <description>WILLIAMS COMPANIES, INC. Open-market purchase on November 19, 2026: 72 shares at $67.23 on average, $4,841 in total. Company score at that moment: 50/100, no clear conviction.</description>
+   <category>purchase</category>
+   <guid isPermaLink="false">WMB-2026-11-19-tyson-jesse-j-buy</guid>
+   <pubDate>Thu, 10 Dec 2026 19:51:32 GMT</pubDate>
+  </item>
+  <item>
+   <title>TJX: PINTOFF CRAIG ADAM (Director) buys $199,823</title>
+   <link>https://mpascale19.github.io/conviction-engine/?lang=en#TJX</link>
+   <description>TJX COMPANIES INC. Open-market purchase on November 20, 2026: 1,427 shares at $140.03 on average, $199,823 in total. Company score at that moment: 55/100, mildly bullish.</description>
+   <category>purchase</category>
+   <guid isPermaLink="false">TJX-2026-11-20-pintoff-craig-adam-buy</guid>
+   <pubDate>Thu, 10 Dec 2026 19:51:32 GMT</pubDate>
+  </item>
+  <item>
+   <title>TEAM: Cannon-Brookes Michael (CEO, Co-Founder) buys $2.0m</title>
+   <link>https://mpascale19.github.io/conviction-engine/?lang=en#TEAM</link>
+   <description>Atlassian Corp. Open-market purchase on December 2, 2026: 13,400 shares at $149.11 on average, $2.0m in total. Company score at that moment: 64/100, mildly bullish.</description>
+   <category>purchase</category>
+   <guid isPermaLink="false">TEAM-2026-12-02-cannon-brookes-michael-buy</guid>
+   <pubDate>Thu, 10 Dec 2026 19:51:32 GMT</pubDate>
+  </item>
+  <item>
+   <title>SPXC: Deck Brian A (Director) buys $493,020</title>
+   <link>https://mpascale19.github.io/conviction-engine/?lang=en#SPXC</link>
+   <description>SPX Technologies, Inc. Open-market purchase on November 3, 2026: 3,000 shares at $164.34 on average, $493,020 in total. Company score at that moment: 51/100, no clear conviction.</description>
+   <category>purchase</category>
+   <guid isPermaLink="false">SPXC-2026-11-03-deck-brian-a-buy</guid>
+   <pubDate>Thu, 10 Dec 2026 19:51:32 GMT</pubDate>
+  </item>
+  <item>
+   <title>SANM: Loparco Michael J (Director) buys $148,686</title>
+   <link>https://mpascale19.github.io/conviction-engine/?lang=en#SANM</link>
+   <description>SANMINA CORP. Open-market purchase on November 24, 2026: 1,066 shares at $139.48 on average, $148,686 in total. Company score at that moment: 57/100, mildly bullish.</description>
+   <category>purchase</category>
+   <guid isPermaLink="false">SANM-2026-11-24-loparco-michael-j-buy</guid>
+   <pubDate>Thu, 10 Dec 2026 19:51:32 GMT</pubDate>
+  </item>
+  <item>
+   <title>SANM: Trivedi Shanker (Director) buys $23,160</title>
+   <link>https://mpascale19.github.io/conviction-engine/?lang=en#SANM</link>
+   <description>SANMINA CORP. Open-market purchase on November 16, 2026: 150 shares at $154.40 on average, $23,160 in total. Company score at that moment: 57/100, mildly bullish.</description>
+   <category>purchase</category>
+   <guid isPermaLink="false">SANM-2026-11-16-trivedi-shanker-buy</guid>
+   <pubDate>Thu, 10 Dec 2026 19:51:32 GMT</pubDate>
+  </item>
+  <item>
+   <title>SANM: Trivedi Shanker (Director) buys $29,950</title>
+   <link>https://mpascale19.github.io/conviction-engine/?lang=en#SANM</link>
+   <description>SANMINA CORP. Open-market purchase on November 13, 2026: 190 shares at $157.63 on average, $29,950 in total. Company score at that moment: 57/100, mildly bullish.</description>
+   <category>purchase</category>
+   <guid isPermaLink="false">SANM-2026-11-13-trivedi-shanker-buy</guid>
+   <pubDate>Thu, 10 Dec 2026 19:51:32 GMT</pubDate>
+  </item>
+  <item>
+   <title>PNFP: INGRAM DAVID B (Director) buys $991,600</title>
+   <link>https://mpascale19.github.io/conviction-engine/?lang=en#PNFP</link>
+   <description>Pinnacle Financial Partners, Inc. Open-market purchase on October 28, 2026: 10,000 shares at $99.16 on average, $991,600 in total. Company score at that moment: 54/100, no clear conviction.</description>
+   <category>purchase</category>
+   <guid isPermaLink="false">PNFP-2026-10-28-ingram-david-b-buy</guid>
+   <pubDate>Thu, 10 Dec 2026 19:51:32 GMT</pubDate>
+  </item>
+  <item>
+   <title>PLTR: THIEL PETER (Director) buys $122.3m</title>
+   <link>https://mpascale19.github.io/conviction-engine/?lang=en#PLTR</link>
+   <description>Palantir Technologies Inc. Open-market purchase on November 20, 2026: 850,100 shares at $143.81 on average, $122.3m in total. Company score at that moment: 62/100, mildly bullish.</description>
+   <category>purchase</category>
+   <guid isPermaLink="false">PLTR-2026-11-20-thiel-peter-buy</guid>
+   <pubDate>Thu, 10 Dec 2026 19:51:32 GMT</pubDate>
+  </item>
+  <item>
+   <title>PEP: POHLAD ROBERT C (Director) buys $23.7m</title>
+   <link>https://mpascale19.github.io/conviction-engine/?lang=en#PEP</link>
+   <description>PEPSICO INC. Open-market purchase on October 14, 2026: 184,646 shares at $128.28 on average, $23.7m in total. Company score at that moment: 53/100, no clear conviction.</description>
+   <category>purchase</category>
+   <guid isPermaLink="false">PEP-2026-10-14-pohlad-robert-c-buy</guid>
+   <pubDate>Thu, 10 Dec 2026 19:51:32 GMT</pubDate>
+  </item>
+  <item>
+   <title>MTDR: Foran Joseph Wm (Chairman and CEO) buys $98,400</title>
+   <link>https://mpascale19.github.io/conviction-engine/?lang=en#MTDR</link>
+   <description>Matador Resources Co. Open-market purchase on November 20, 2026: 2,000 shares at $49.20 on average, $98,400 in total. Part of a cluster of purchases. Company score at that moment: 54/100, no clear conviction.</description>
+   <category>purchase</category>
+   <guid isPermaLink="false">MTDR-2026-11-20-foran-joseph-wm-buy</guid>
+   <pubDate>Thu, 10 Dec 2026 19:51:32 GMT</pubDate>
+  </item>
+  <item>
+   <title>MTDR: Foran Joseph Wm (Chairman and CEO) buys $123,050</title>
+   <link>https://mpascale19.github.io/conviction-engine/?lang=en#MTDR</link>
+   <description>Matador Resources Co. Open-market purchase on November 18, 2026: 2,500 shares at $49.22 on average, $123,050 in total. Part of a cluster of purchases. Company score at that moment: 54/100, no clear conviction.</description>
+   <category>purchase</category>
+   <guid isPermaLink="false">MTDR-2026-11-18-foran-joseph-wm-buy</guid>
+   <pubDate>Thu, 10 Dec 2026 19:51:32 GMT</pubDate>
+  </item>
+  <item>
+   <title>MTDR: Foran Joseph Wm (Chairman and CEO) buys $127,450</title>
+   <link>https://mpascale19.github.io/conviction-engine/?lang=en#MTDR</link>
+   <description>Matador Resources Co. Open-market purchase on November 17, 2026: 2,500 shares at $50.98 on average, $127,450 in total. Part of a cluster of purchases. Company score at that moment: 54/100, no clear conviction.</description>
+   <category>purchase</category>
+   <guid isPermaLink="false">MTDR-2026-11-17-foran-joseph-wm-buy</guid>
+   <pubDate>Thu, 10 Dec 2026 19:51:32 GMT</pubDate>
+  </item>
+  <item>
+   <title>MTDR: 9 insiders buy within 30 days</title>
+   <link>https://mpascale19.github.io/conviction-engine/?lang=en#MTDR</link>
+   <description>Matador Resources Co. Since November 5, 2026 these people have bought shares on the open market: Harvey Paul W, Foran Joseph Wm, Elsener William Thomas, Erman Bryan A, Colodney Benjamin T, Calvert Christopher P, Stetson Glenn W, Appel Shelley F, Ehrman Monika U. Several people buying together is the signal the score calls a cluster. Company score at that moment: 54/100, no clear conviction.</description>
+   <category>cluster</category>
+   <guid isPermaLink="false">MTDR-2026-11-05-cluster</guid>
+   <pubDate>Thu, 10 Dec 2026 19:51:32 GMT</pubDate>
+  </item>
+  <item>
+   <title>MTDR: Calvert Christopher P (EVP and CFO) buys $105,140</title>
+   <link>https://mpascale19.github.io/conviction-engine/?lang=en#MTDR</link>
+   <description>Matador Resources Co. Open-market purchase on November 5, 2026: 2,000 shares at $52.57 on average, $105,140 in total. Part of a cluster of purchases. Company score at that moment: 54/100, no clear conviction.</description>
+   <category>purchase</category>
+   <guid isPermaLink="false">MTDR-2026-11-05-calvert-christopher-p-buy</guid>
+   <pubDate>Thu, 10 Dec 2026 19:51:32 GMT</pubDate>
+  </item>
+  <item>
+   <title>KMI: KINDER RICHARD D (Executive Chairman) buys $15.0m</title>
+   <link>https://mpascale19.github.io/conviction-engine/?lang=en#KMI</link>
+   <description>KINDER MORGAN, INC. Open-market purchase on November 6, 2026: 500,000 shares at $29.99 on average, $15.0m in total. Company score at that moment: 66/100, moderate bullish conviction.</description>
+   <category>purchase</category>
+   <guid isPermaLink="false">KMI-2026-11-06-kinder-richard-d-buy</guid>
+   <pubDate>Thu, 10 Dec 2026 19:51:32 GMT</pubDate>
+  </item>
+  <item>
+   <title>ITT: Berryman Kevin C (Director) buys $501,561</title>
+   <link>https://mpascale19.github.io/conviction-engine/?lang=en#ITT</link>
+   <description>ITT INC. Open-market purchase on November 18, 2026: 2,390 shares at $209.86 on average, $501,561 in total. Company score at that moment: 56/100, mildly bullish.</description>
+   <category>purchase</category>
+   <guid isPermaLink="false">ITT-2026-11-18-berryman-kevin-c-buy</guid>
+   <pubDate>Thu, 10 Dec 2026 19:51:32 GMT</pubDate>
+  </item>
+  <item>
+   <title>INTC: TAN LIP BU (CEO) buys $9.7m</title>
+   <link>https://mpascale19.github.io/conviction-engine/?lang=en#INTC</link>
+   <description>INTEL CORP. Open-market purchase on November 2, 2026: 150,000 shares at $64.73 on average, $9.7m in total. Company score at that moment: 55/100, mildly bullish.</description>
+   <category>purchase</category>
+   <guid isPermaLink="false">INTC-2026-11-02-tan-lip-bu-buy</guid>
+   <pubDate>Thu, 10 Dec 2026 19:51:32 GMT</pubDate>
+  </item>
+  <item>
+   <title>CVS: Shah Prem S (EVP and Group President) buys $2.0m</title>
+   <link>https://mpascale19.github.io/conviction-engine/?lang=en#CVS</link>
+   <description>CVS HEALTH Corp. Open-market purchase on November 6, 2026: 23,855 shares at $83.89 on average, $2.0m in total. Company score at that moment: 62/100, mildly bullish.</description>
+   <category>purchase</category>
+   <guid isPermaLink="false">CVS-2026-11-06-shah-prem-s-buy</guid>
+   <pubDate>Thu, 10 Dec 2026 19:51:32 GMT</pubDate>
+  </item>
+  <item>
+   <title>BBT: Polito Karyn (Director) buys $30,680</title>
+   <link>https://mpascale19.github.io/conviction-engine/?lang=en#BBT</link>
+   <description>Beacon Financial Corp. Open-market purchase on October 26, 2026: 1,000 shares at $30.68 on average, $30,680 in total. Part of a cluster of purchases. Company score at that moment: 52/100, no clear conviction.</description>
+   <category>purchase</category>
+   <guid isPermaLink="false">BBT-2026-10-26-polito-karyn-buy</guid>
+   <pubDate>Thu, 10 Dec 2026 19:51:32 GMT</pubDate>
+  </item>
+  <item>
+   <title>BBT: Hollister Thomas J (Director) buys $104,984</title>
+   <link>https://mpascale19.github.io/conviction-engine/?lang=en#BBT</link>
+   <description>Beacon Financial Corp. Open-market purchase on October 26, 2026: 3,450 shares at $30.43 on average, $104,984 in total. Part of a cluster of purchases. Company score at that moment: 52/100, no clear conviction.</description>
+   <category>purchase</category>
+   <guid isPermaLink="false">BBT-2026-10-26-hollister-thomas-j-buy</guid>
+   <pubDate>Thu, 10 Dec 2026 19:51:32 GMT</pubDate>
+  </item>
+  <item>
+   <title>BBT: 8 insiders buy within 30 days</title>
+   <link>https://mpascale19.github.io/conviction-engine/?lang=en#BBT</link>
+   <description>Beacon Financial Corp. Since October 26, 2026 these people have bought shares on the open market: Polito Karyn, Hollister Thomas J, Fitzgerald Margaret Boles, Callahan Mary Anne, Rosengren Eric S, Hughes William H III, Charnley Nina A, Pustake Sumant S. Several people buying together is the signal the score calls a cluster. Company score at that moment: 52/100, no clear conviction.</description>
+   <category>cluster</category>
+   <guid isPermaLink="false">BBT-2026-10-26-cluster</guid>
+   <pubDate>Thu, 10 Dec 2026 19:51:32 GMT</pubDate>
+  </item>
+  <item>
+   <title>AVTR: MEHRA SANJEEV K (Director) buys $1.5m</title>
+   <link>https://mpascale19.github.io/conviction-engine/?lang=en#AVTR</link>
+   <description>Avantor, Inc. Open-market purchase on December 8, 2026: 102,047 shares at $14.25 on average, $1.5m in total. Company score at that moment: 64/100, mildly bullish.</description>
+   <category>purchase</category>
+   <guid isPermaLink="false">AVTR-2026-12-08-mehra-sanjeev-k-buy</guid>
+   <pubDate>Thu, 10 Dec 2026 19:51:32 GMT</pubDate>
+  </item>
+  <item>
+   <title>AVTR: LUCIER GREGORY T (Director) buys $142,500</title>
+   <link>https://mpascale19.github.io/conviction-engine/?lang=en#AVTR</link>
+   <description>Avantor, Inc. Open-market purchase on December 8, 2026: 10,000 shares at $14.25 on average, $142,500 in total. Company score at that moment: 64/100, mildly bullish.</description>
+   <category>purchase</category>
+   <guid isPermaLink="false">AVTR-2026-12-08-lucier-gregory-t-buy</guid>
+   <pubDate>Thu, 10 Dec 2026 19:51:32 GMT</pubDate>
+  </item>
+  <item>
+   <title>AIG: Inglis John C (Director) buys $10,000</title>
+   <link>https://mpascale19.github.io/conviction-engine/?lang=en#AIG</link>
+   <description>AMERICAN INTERNATIONAL GROUP, INC. Open-market purchase on November 9, 2026: 128 shares at $78.41 on average, $10,000 in total. Company score at that moment: 49/100, no clear conviction.</description>
+   <category>purchase</category>
+   <guid isPermaLink="false">AIG-2026-11-09-inglis-john-c-buy</guid>
+   <pubDate>Thu, 10 Dec 2026 19:51:32 GMT</pubDate>
+  </item>
+  <item>
+   <title>ADM: McAtee David R II (Director) buys $196,756</title>
+   <link>https://mpascale19.github.io/conviction-engine/?lang=en#ADM</link>
+   <description>Archer-Daniels-Midland Co. Open-market purchase on November 5, 2026: 2,800 shares at $70.27 on average, $196,756 in total. Company score at that moment: 58/100, mildly bullish.</description>
+   <category>purchase</category>
+   <guid isPermaLink="false">ADM-2026-11-05-mcatee-david-r-ii-buy</guid>
+   <pubDate>Thu, 10 Dec 2026 19:51:32 GMT</pubDate>
+  </item>
   <item>
    <title>UVV: Wigner Preston Douglas (Chairman, President &amp; CEO) buys $200,861</title>
    <link>https://mpascale19.github.io/conviction-engine/?lang=en#UVV</link>
@@ -590,222 +806,6 @@
    <category>purchase</category>
    <guid isPermaLink="false">CLH-2026-10-29-polito-karyn-buy</guid>
    <pubDate>Thu, 10 Dec 2026 14:11:08 GMT</pubDate>
-  </item>
-  <item>
-   <title>BBT: Pustake Sumant S (Chief Operating Officer) buys $50,034</title>
-   <link>https://mpascale19.github.io/conviction-engine/?lang=en#BBT</link>
-   <description>Beacon Financial Corp. Open-market purchase on November 23, 2026: 1,679 shares at $29.80 on average, $50,034 in total. Part of a cluster of purchases. Company score at that moment: 52/100, no clear conviction.</description>
-   <category>purchase</category>
-   <guid isPermaLink="false">BBT-2026-11-23-pustake-sumant-s-buy</guid>
-   <pubDate>Thu, 10 Dec 2026 14:11:08 GMT</pubDate>
-  </item>
-  <item>
-   <title>BBT: Charnley Nina A (Director) buys $10,700</title>
-   <link>https://mpascale19.github.io/conviction-engine/?lang=en#BBT</link>
-   <description>Beacon Financial Corp. Open-market purchase on October 30, 2026: 350 shares at $30.57 on average, $10,700 in total. Part of a cluster of purchases. Company score at that moment: 52/100, no clear conviction.</description>
-   <category>purchase</category>
-   <guid isPermaLink="false">BBT-2026-10-30-charnley-nina-a-buy</guid>
-   <pubDate>Thu, 10 Dec 2026 14:11:08 GMT</pubDate>
-  </item>
-  <item>
-   <title>BBT: Hughes William H III (Director) buys $6,146</title>
-   <link>https://mpascale19.github.io/conviction-engine/?lang=en#BBT</link>
-   <description>Beacon Financial Corp. Open-market purchase on October 29, 2026: 200 shares at $30.73 on average, $6,146 in total. Part of a cluster of purchases. Company score at that moment: 52/100, no clear conviction.</description>
-   <category>purchase</category>
-   <guid isPermaLink="false">BBT-2026-10-29-hughes-william-h-iii-buy</guid>
-   <pubDate>Thu, 10 Dec 2026 14:11:08 GMT</pubDate>
-  </item>
-  <item>
-   <title>BA: Buckley Mortimer J (Director) buys $998,421</title>
-   <link>https://mpascale19.github.io/conviction-engine/?lang=en#BA</link>
-   <description>BOEING CO. Open-market purchase on October 30, 2026: 5,820 shares at $171.55 on average, $998,421 in total. Part of a cluster of purchases. Company score at that moment: 54/100, no clear conviction.</description>
-   <category>purchase</category>
-   <guid isPermaLink="false">BA-2026-10-30-buckley-mortimer-j-buy</guid>
-   <pubDate>Thu, 10 Dec 2026 14:11:08 GMT</pubDate>
-  </item>
-  <item>
-   <title>AVTR: MEHRA SANJEEV K (Director) buys $1.4m</title>
-   <link>https://mpascale19.github.io/conviction-engine/?lang=en#AVTR</link>
-   <description>Avantor, Inc. Open-market purchase on December 9, 2026: 97,953 shares at $13.96 on average, $1.4m in total. Company score at that moment: 64/100, mildly bullish.</description>
-   <category>purchase</category>
-   <guid isPermaLink="false">AVTR-2026-12-09-mehra-sanjeev-k-buy</guid>
-   <pubDate>Thu, 10 Dec 2026 14:11:08 GMT</pubDate>
-  </item>
-  <item>
-   <title>AN: 4 insiders buy within 30 days</title>
-   <link>https://mpascale19.github.io/conviction-engine/?lang=en#AN</link>
-   <description>AUTONATION, INC. Since November 2, 2026 these people have bought shares on the open market: Szlosek Thomas A, Manley Michael Mark, EDMUNDS C COLEMAN, TRAVISANO JACQUELINE A. Several people buying together is the signal the score calls a cluster. Company score at that moment: 50/100, no clear conviction.</description>
-   <category>cluster</category>
-   <guid isPermaLink="false">AN-2026-11-02-cluster</guid>
-   <pubDate>Thu, 10 Dec 2026 14:11:08 GMT</pubDate>
-  </item>
-  <item>
-   <title>AMG: Cates G. Staley (Director) buys $1.0m</title>
-   <link>https://mpascale19.github.io/conviction-engine/?lang=en#AMG</link>
-   <description>AFFILIATED MANAGERS GROUP, INC. Open-market purchase on November 12, 2026: 2,500 shares at $400.00 on average, $1.0m in total. Company score at that moment: 55/100, mildly bullish.</description>
-   <category>purchase</category>
-   <guid isPermaLink="false">AMG-2026-11-12-cates-g-staley-buy</guid>
-   <pubDate>Thu, 10 Dec 2026 14:11:08 GMT</pubDate>
-  </item>
-  <item>
-   <title>ALG: Bauer Robert P (Director) buys $132,580</title>
-   <link>https://mpascale19.github.io/conviction-engine/?lang=en#ALG</link>
-   <description>ALAMO GROUP INC. Open-market purchase on November 23, 2026: 1,000 shares at $132.58 on average, $132,580 in total. Company score at that moment: 51/100, no clear conviction.</description>
-   <category>purchase</category>
-   <guid isPermaLink="false">ALG-2026-11-23-bauer-robert-p-buy</guid>
-   <pubDate>Thu, 10 Dec 2026 14:11:08 GMT</pubDate>
-  </item>
-  <item>
-   <title>WMB: Turner Robb E (Director) buys $978,650</title>
-   <link>https://mpascale19.github.io/conviction-engine/?lang=en#WMB</link>
-   <description>WILLIAMS COMPANIES, INC. Open-market purchase on November 24, 2026: 15,000 shares at $65.24 on average, $978,650 in total. Company score at that moment: 50/100, no clear conviction.</description>
-   <category>purchase</category>
-   <guid isPermaLink="false">WMB-2026-11-24-turner-robb-e-buy</guid>
-   <pubDate>Thu, 10 Dec 2026 12:08:02 GMT</pubDate>
-  </item>
-  <item>
-   <title>URI: Taussig Alexander R. (Director) buys $150,086</title>
-   <link>https://mpascale19.github.io/conviction-engine/?lang=en#URI</link>
-   <description>UNITED RENTALS, INC. Open-market purchase on November 20, 2026: 149 shares at $1,007.29 on average, $150,086 in total. Company score at that moment: 62/100, mildly bullish.</description>
-   <category>purchase</category>
-   <guid isPermaLink="false">URI-2026-11-20-taussig-alexander-r-buy</guid>
-   <pubDate>Thu, 10 Dec 2026 12:08:02 GMT</pubDate>
-  </item>
-  <item>
-   <title>STWD: ZELNICK STRAUSS (Director) buys $2.0m</title>
-   <link>https://mpascale19.github.io/conviction-engine/?lang=en#STWD</link>
-   <description>STARWOOD PROPERTY TRUST, INC. Open-market purchase on November 16, 2026: 172,711 shares at $11.71 on average, $2.0m in total. Part of a cluster of purchases. Company score at that moment: 51/100, no clear conviction.</description>
-   <category>purchase</category>
-   <guid isPermaLink="false">STWD-2026-11-16-zelnick-strauss-buy</guid>
-   <pubDate>Thu, 10 Dec 2026 12:08:02 GMT</pubDate>
-  </item>
-  <item>
-   <title>STWD: STERNLICHT BARRY S (CEO, Chairman of the Board) buys $4.8m</title>
-   <link>https://mpascale19.github.io/conviction-engine/?lang=en#STWD</link>
-   <description>STARWOOD PROPERTY TRUST, INC. Open-market purchase on November 12, 2026: 415,000 shares at $11.59 on average, $4.8m in total. Part of a cluster of purchases. Company score at that moment: 51/100, no clear conviction.</description>
-   <category>purchase</category>
-   <guid isPermaLink="false">STWD-2026-11-12-sternlicht-barry-s-buy</guid>
-   <pubDate>Thu, 10 Dec 2026 12:08:02 GMT</pubDate>
-  </item>
-  <item>
-   <title>STWD: STERNLICHT BARRY S (CEO, Chairman of the Board) buys $9.9m</title>
-   <link>https://mpascale19.github.io/conviction-engine/?lang=en#STWD</link>
-   <description>STARWOOD PROPERTY TRUST, INC. Open-market purchase on November 11, 2026: 830,000 shares at $11.91 on average, $9.9m in total. Part of a cluster of purchases. Company score at that moment: 51/100, no clear conviction.</description>
-   <category>purchase</category>
-   <guid isPermaLink="false">STWD-2026-11-11-sternlicht-barry-s-buy</guid>
-   <pubDate>Thu, 10 Dec 2026 12:08:02 GMT</pubDate>
-  </item>
-  <item>
-   <title>STWD: Pollack Jonathan Lee (Director) buys $2.0m</title>
-   <link>https://mpascale19.github.io/conviction-engine/?lang=en#STWD</link>
-   <description>STARWOOD PROPERTY TRUST, INC. Open-market purchase on November 11, 2026: 169,800 shares at $11.86 on average, $2.0m in total. Part of a cluster of purchases. Company score at that moment: 51/100, no clear conviction.</description>
-   <category>purchase</category>
-   <guid isPermaLink="false">STWD-2026-11-11-pollack-jonathan-lee-buy</guid>
-   <pubDate>Thu, 10 Dec 2026 12:08:02 GMT</pubDate>
-  </item>
-  <item>
-   <title>STWD: 3 insiders buy within 30 days</title>
-   <link>https://mpascale19.github.io/conviction-engine/?lang=en#STWD</link>
-   <description>STARWOOD PROPERTY TRUST, INC. Since November 11, 2026 these people have bought shares on the open market: Pollack Jonathan Lee, STERNLICHT BARRY S, ZELNICK STRAUSS. Several people buying together is the signal the score calls a cluster. Company score at that moment: 51/100, no clear conviction.</description>
-   <category>cluster</category>
-   <guid isPermaLink="false">STWD-2026-11-11-cluster</guid>
-   <pubDate>Thu, 10 Dec 2026 12:08:02 GMT</pubDate>
-  </item>
-  <item>
-   <title>SPXC: Deck Brian A (Director) buys $140,750</title>
-   <link>https://mpascale19.github.io/conviction-engine/?lang=en#SPXC</link>
-   <description>SPX Technologies, Inc. Open-market purchase on November 6, 2026: 1,000 shares at $140.75 on average, $140,750 in total. Company score at that moment: 51/100, no clear conviction.</description>
-   <category>purchase</category>
-   <guid isPermaLink="false">SPXC-2026-11-06-deck-brian-a-buy</guid>
-   <pubDate>Thu, 10 Dec 2026 12:08:02 GMT</pubDate>
-  </item>
-  <item>
-   <title>NE: APMH Invest A/S (10% owner) buys $16.2m</title>
-   <link>https://mpascale19.github.io/conviction-engine/?lang=en#NE</link>
-   <description>Noble Corp plc. Open-market purchase on December 8, 2026: 400,000 shares at $40.45 on average, $16.2m in total. Company score at that moment: 58/100, mildly bullish.</description>
-   <category>purchase</category>
-   <guid isPermaLink="false">NE-2026-12-08-apmh-invest-a-s-buy</guid>
-   <pubDate>Thu, 10 Dec 2026 12:08:02 GMT</pubDate>
-  </item>
-  <item>
-   <title>NE: APMH Invest A/S (10% owner) buys $19.7m</title>
-   <link>https://mpascale19.github.io/conviction-engine/?lang=en#NE</link>
-   <description>Noble Corp plc. Open-market purchase on December 7, 2026: 500,000 shares at $39.39 on average, $19.7m in total. Company score at that moment: 58/100, mildly bullish.</description>
-   <category>purchase</category>
-   <guid isPermaLink="false">NE-2026-12-07-apmh-invest-a-s-buy</guid>
-   <pubDate>Thu, 10 Dec 2026 12:08:02 GMT</pubDate>
-  </item>
-  <item>
-   <title>MTDR: Foran Joseph Wm (Chairman and CEO) buys $143,490</title>
-   <link>https://mpascale19.github.io/conviction-engine/?lang=en#MTDR</link>
-   <description>Matador Resources Co. Open-market purchase on November 23, 2026: 3,000 shares at $47.83 on average, $143,490 in total. Part of a cluster of purchases. Company score at that moment: 54/100, no clear conviction.</description>
-   <category>purchase</category>
-   <guid isPermaLink="false">MTDR-2026-11-23-foran-joseph-wm-buy</guid>
-   <pubDate>Thu, 10 Dec 2026 12:08:02 GMT</pubDate>
-  </item>
-  <item>
-   <title>MTDR: Erman Bryan A (President) buys $46,473</title>
-   <link>https://mpascale19.github.io/conviction-engine/?lang=en#MTDR</link>
-   <description>Matador Resources Co. Open-market purchase on November 5, 2026: 915 shares at $50.79 on average, $46,473 in total. Part of a cluster of purchases. Company score at that moment: 54/100, no clear conviction.</description>
-   <category>purchase</category>
-   <guid isPermaLink="false">MTDR-2026-11-05-erman-bryan-a-buy</guid>
-   <pubDate>Thu, 10 Dec 2026 12:08:02 GMT</pubDate>
-  </item>
-  <item>
-   <title>MTDR: Elsener William Thomas (EVP, Reservoir Engineering) buys $46,332</title>
-   <link>https://mpascale19.github.io/conviction-engine/?lang=en#MTDR</link>
-   <description>Matador Resources Co. Open-market purchase on November 5, 2026: 900 shares at $51.48 on average, $46,332 in total. Part of a cluster of purchases. Company score at that moment: 54/100, no clear conviction.</description>
-   <category>purchase</category>
-   <guid isPermaLink="false">MTDR-2026-11-05-elsener-william-thomas-buy</guid>
-   <pubDate>Thu, 10 Dec 2026 12:08:02 GMT</pubDate>
-  </item>
-  <item>
-   <title>MTDR: Colodney Benjamin T (SVP &amp; Chief Accounting Officer) buys $25,760</title>
-   <link>https://mpascale19.github.io/conviction-engine/?lang=en#MTDR</link>
-   <description>Matador Resources Co. Open-market purchase on November 5, 2026: 500 shares at $51.52 on average, $25,760 in total. Part of a cluster of purchases. Company score at that moment: 54/100, no clear conviction.</description>
-   <category>purchase</category>
-   <guid isPermaLink="false">MTDR-2026-11-05-colodney-benjamin-t-buy</guid>
-   <pubDate>Thu, 10 Dec 2026 12:08:02 GMT</pubDate>
-  </item>
-  <item>
-   <title>ETN: 4 insiders buy within 30 days</title>
-   <link>https://mpascale19.github.io/conviction-engine/?lang=en#ETN</link>
-   <description>Eaton Corp plc. Since November 16, 2026 these people have bought shares on the open market: Johnson Gerald, Foster David B, RUIZ STERNADT PAULO, Trabacchin Andrea. Several people buying together is the signal the score calls a cluster. Company score at that moment: 60/100, mildly bullish.</description>
-   <category>cluster</category>
-   <guid isPermaLink="false">ETN-2026-11-16-cluster</guid>
-   <pubDate>Thu, 10 Dec 2026 12:08:02 GMT</pubDate>
-  </item>
-  <item>
-   <title>ELV: PERU RAMIRO G (Director) buys $383,860</title>
-   <link>https://mpascale19.github.io/conviction-engine/?lang=en#ELV</link>
-   <description>Elevance Health, Inc. Open-market purchase on November 19, 2026: 1,000 shares at $383.86 on average, $383,860 in total. Company score at that moment: 54/100, no clear conviction.</description>
-   <category>purchase</category>
-   <guid isPermaLink="false">ELV-2026-11-19-peru-ramiro-g-buy</guid>
-   <pubDate>Thu, 10 Dec 2026 12:08:02 GMT</pubDate>
-  </item>
-  <item>
-   <title>BBT: Rosengren Eric S (Director) buys $21,168</title>
-   <link>https://mpascale19.github.io/conviction-engine/?lang=en#BBT</link>
-   <description>Beacon Financial Corp. Open-market purchase on October 28, 2026: 700 shares at $30.24 on average, $21,168 in total. Part of a cluster of purchases. Company score at that moment: 52/100, no clear conviction.</description>
-   <category>purchase</category>
-   <guid isPermaLink="false">BBT-2026-10-28-rosengren-eric-s-buy</guid>
-   <pubDate>Thu, 10 Dec 2026 12:08:02 GMT</pubDate>
-  </item>
-  <item>
-   <title>BBT: Callahan Mary Anne (Director) buys $96,672</title>
-   <link>https://mpascale19.github.io/conviction-engine/?lang=en#BBT</link>
-   <description>Beacon Financial Corp. Open-market purchase on October 28, 2026: 3,200 shares at $30.21 on average, $96,672 in total. Part of a cluster of purchases. Company score at that moment: 52/100, no clear conviction.</description>
-   <category>purchase</category>
-   <guid isPermaLink="false">BBT-2026-10-28-callahan-mary-anne-buy</guid>
-   <pubDate>Thu, 10 Dec 2026 12:08:02 GMT</pubDate>
-  </item>
-  <item>
-   <title>BBT: Fitzgerald Margaret Boles (Director) buys $10,123</title>
-   <link>https://mpascale19.github.io/conviction-engine/?lang=en#BBT</link>
-   <description>Beacon Financial Corp. Open-market purchase on October 27, 2026: 329 shares at $30.77 on average, $10,123 in total. Part of a cluster of purchases. Company score at that moment: 52/100, no clear conviction.</description>
-   <category>purchase</category>
-   <guid isPermaLink="false">BBT-2026-10-27-fitzgerald-margaret-boles-buy</guid>
-   <pubDate>Thu, 10 Dec 2026 12:08:02 GMT</pubDate>
   </item>
  </channel>
 </rss>
