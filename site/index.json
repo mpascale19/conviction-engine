@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-10T12:08:04+00:00",
- "changed_at": "2026-12-10T12:08:04+00:00",
+ "generated_at": "2026-12-10T14:11:10+00:00",
+ "changed_at": "2026-12-10T14:11:10+00:00",
  "groups": [
   {
    "nome": {
@@ -21975,7 +21975,7 @@
     ],
     "score": 13.7,
     "nc": 15,
-    "last": "2026-12-01"
+    "last": "2026-12-09"
    },
    {
     "k": "stewart-david-raymond",
@@ -26255,7 +26255,7 @@
    {
     "m": "2026-12",
     "b": 88,
-    "s": 409,
+    "s": 410,
     "r": 17.7,
     "co": 400,
     "part": true
@@ -26265,7 +26265,7 @@
    "m": "2026-12",
    "r": 17.7,
    "b": 88,
-   "s": 409,
+   "s": 410,
    "co": 400,
    "from": "2026-10-01",
    "to": "2026-12-10",
@@ -33564,10 +33564,10 @@
     "c": 47.85,
     "v": 1852100
    },
-   "tx": 821,
+   "tx": 822,
    "buyers": 9,
    "sellers": 0,
-   "net_musd": 1.397,
+   "net_musd": 1.492,
    "cluster": true,
    "errors": 0,
    "next_report": null,
@@ -44860,8 +44860,8 @@
    "covered_pct": 80,
    "driver": {
     "name": {
-     "it": "Mercato",
-     "en": "Market"
+     "it": "Insider",
+     "en": "Insiders"
     },
     "up": false
    },
@@ -44870,10 +44870,10 @@
     "c": 106.28,
     "v": 784400
    },
-   "tx": 692,
+   "tx": 696,
    "buyers": 0,
    "sellers": 3,
-   "net_musd": -4.631,
+   "net_musd": -7.335,
    "cluster": false,
    "errors": 0,
    "next_report": "2027-01-27",
