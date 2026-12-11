@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-11T10:09:25+00:00",
- "changed_at": "2026-12-11T10:09:25+00:00",
+ "generated_at": "2026-12-11T11:05:30+00:00",
+ "changed_at": "2026-12-11T11:05:30+00:00",
  "groups": [
   {
    "nome": {
@@ -358,33 +358,33 @@
   "hi": 2.0,
   "top": 10,
   "equal": {
-   "rho": 0.969,
+   "rho": 0.97,
    "shift": 1.0,
    "top": 9
   },
   "drop": [
    {
     "id": "guid",
-    "n": 125,
-    "rho": 0.586,
-    "shift": 4.3
+    "n": 129,
+    "rho": 0.601,
+    "shift": 4.2
    },
    {
     "id": "market",
     "n": 400,
-    "rho": 0.847,
-    "shift": 2.6
+    "rho": 0.85,
+    "shift": 2.5
    },
    {
     "id": "insider",
     "n": 400,
-    "rho": 0.901,
+    "rho": 0.902,
     "shift": 3.1
    },
    {
     "id": "sector",
     "n": 400,
-    "rho": 0.978,
+    "rho": 0.979,
     "shift": 0.8
    },
    {
@@ -396,17 +396,17 @@
    {
     "id": "price",
     "n": 399,
-    "rho": 0.994,
+    "rho": 0.995,
     "shift": 1.2
    }
   ],
   "rho": {
    "med": 0.979,
-   "p5": 0.942,
-   "min": 0.913
+   "p5": 0.943,
+   "min": 0.912
   },
   "top_overlap": {
-   "med": 8,
+   "med": 7,
    "min": 4
   },
   "width_med": 5,
@@ -22062,10 +22062,10 @@
   ]
  },
  "calls": {
-  "companies": 125,
+  "companies": 129,
   "total": 400,
-  "extractions": 144,
-  "recent": 122,
+  "extractions": 148,
+  "recent": 126,
   "recent_days": 135,
   "latest": "2026-12-01"
  },
@@ -30029,6 +30029,45 @@
    }
   },
   {
+   "ticker": "NE",
+   "name": "Noble Corp plc",
+   "group": {
+    "it": "Piccole capitalizzazioni USA",
+    "en": "US small caps"
+   },
+   "score": 60,
+   "verdict": {
+    "it": "Leggermente rialzista",
+    "en": "Mildly bullish"
+   },
+   "confidence": "Alta",
+   "covered_pct": 100,
+   "driver": {
+    "name": {
+     "it": "Insider",
+     "en": "Insiders"
+    },
+    "up": true
+   },
+   "last": {
+    "d": "2026-12-10",
+    "c": 41.25,
+    "v": 977500
+   },
+   "tx": 310,
+   "buyers": 1,
+   "sellers": 0,
+   "net_musd": 35.874,
+   "cluster": false,
+   "errors": 0,
+   "next_report": null,
+   "hq": {
+    "city": "Houston",
+    "st": "TX",
+    "country": "United States"
+   }
+  },
+  {
    "ticker": "CHEF",
    "name": "Chefs' Warehouse, Inc.",
    "group": {
@@ -31121,45 +31160,6 @@
    }
   },
   {
-   "ticker": "NE",
-   "name": "Noble Corp plc",
-   "group": {
-    "it": "Piccole capitalizzazioni USA",
-    "en": "US small caps"
-   },
-   "score": 58,
-   "verdict": {
-    "it": "Leggermente rialzista",
-    "en": "Mildly bullish"
-   },
-   "confidence": "Media",
-   "covered_pct": 80,
-   "driver": {
-    "name": {
-     "it": "Insider",
-     "en": "Insiders"
-    },
-    "up": true
-   },
-   "last": {
-    "d": "2026-12-10",
-    "c": 41.25,
-    "v": 977500
-   },
-   "tx": 310,
-   "buyers": 1,
-   "sellers": 0,
-   "net_musd": 35.874,
-   "cluster": false,
-   "errors": 0,
-   "next_report": null,
-   "hq": {
-    "city": "Houston",
-    "st": "TX",
-    "country": "United States"
-   }
-  },
-  {
    "ticker": "ACLS",
    "name": "AXCELIS TECHNOLOGIES INC",
    "group": {
@@ -31663,6 +31663,45 @@
    "hq": {
     "city": "Austin",
     "st": "TX",
+    "country": "United States"
+   }
+  },
+  {
+   "ticker": "USB",
+   "name": "US BANCORP \\DE\\",
+   "group": {
+    "it": "Finanza",
+    "en": "Financials"
+   },
+   "score": 56,
+   "verdict": {
+    "it": "Leggermente rialzista",
+    "en": "Mildly bullish"
+   },
+   "confidence": "Media",
+   "covered_pct": 100,
+   "driver": {
+    "name": {
+     "it": "Guidance e tono",
+     "en": "Guidance and tone"
+    },
+    "up": true
+   },
+   "last": {
+    "d": "2026-12-10",
+    "c": 53.42,
+    "v": 10447600
+   },
+   "tx": 918,
+   "buyers": 0,
+   "sellers": 0,
+   "net_musd": 0.0,
+   "cluster": false,
+   "errors": 0,
+   "next_report": "2027-01-15",
+   "hq": {
+    "city": "Minneapolis",
+    "st": "MN",
     "country": "United States"
    }
   },
@@ -32482,6 +32521,45 @@
    "hq": {
     "city": "Plainview",
     "st": "NY",
+    "country": "United States"
+   }
+  },
+  {
+   "ticker": "WFC",
+   "name": "WELLS FARGO & COMPANY/MN",
+   "group": {
+    "it": "Finanza",
+    "en": "Financials"
+   },
+   "score": 55,
+   "verdict": {
+    "it": "Leggermente rialzista",
+    "en": "Mildly bullish"
+   },
+   "confidence": "Alta",
+   "covered_pct": 100,
+   "driver": {
+    "name": {
+     "it": "Guidance e tono",
+     "en": "Guidance and tone"
+    },
+    "up": true
+   },
+   "last": {
+    "d": "2026-12-10",
+    "c": 76.81,
+    "v": 15017900
+   },
+   "tx": 1266,
+   "buyers": 0,
+   "sellers": 0,
+   "net_musd": 0.0,
+   "cluster": false,
+   "errors": 0,
+   "next_report": "2027-01-13",
+   "hq": {
+    "city": "San Francisco",
+    "st": "CA",
     "country": "United States"
    }
   },
@@ -35255,84 +35333,6 @@
    }
   },
   {
-   "ticker": "WFC",
-   "name": "WELLS FARGO & COMPANY/MN",
-   "group": {
-    "it": "Finanza",
-    "en": "Financials"
-   },
-   "score": 50,
-   "verdict": {
-    "it": "Nessuna convinzione chiara",
-    "en": "No clear conviction"
-   },
-   "confidence": "Media",
-   "covered_pct": 80,
-   "driver": {
-    "name": {
-     "it": "Settore",
-     "en": "Sector"
-    },
-    "up": true
-   },
-   "last": {
-    "d": "2026-12-10",
-    "c": 76.81,
-    "v": 15017900
-   },
-   "tx": 1266,
-   "buyers": 0,
-   "sellers": 0,
-   "net_musd": 0.0,
-   "cluster": false,
-   "errors": 0,
-   "next_report": "2027-01-13",
-   "hq": {
-    "city": "San Francisco",
-    "st": "CA",
-    "country": "United States"
-   }
-  },
-  {
-   "ticker": "USB",
-   "name": "US BANCORP \\DE\\",
-   "group": {
-    "it": "Finanza",
-    "en": "Financials"
-   },
-   "score": 50,
-   "verdict": {
-    "it": "Nessuna convinzione chiara",
-    "en": "No clear conviction"
-   },
-   "confidence": "Media",
-   "covered_pct": 80,
-   "driver": {
-    "name": {
-     "it": "Mercato",
-     "en": "Market"
-    },
-    "up": false
-   },
-   "last": {
-    "d": "2026-12-10",
-    "c": 53.42,
-    "v": 10447600
-   },
-   "tx": 918,
-   "buyers": 0,
-   "sellers": 0,
-   "net_musd": 0.0,
-   "cluster": false,
-   "errors": 0,
-   "next_report": "2027-01-15",
-   "hq": {
-    "city": "Minneapolis",
-    "st": "MN",
-    "country": "United States"
-   }
-  },
-  {
    "ticker": "ZTS",
    "name": "Zoetis Inc.",
    "group": {
@@ -35407,6 +35407,45 @@
    "hq": {
     "city": "Roseland",
     "st": "NJ",
+    "country": "United States"
+   }
+  },
+  {
+   "ticker": "CMI",
+   "name": "CUMMINS INC",
+   "group": {
+    "it": "Industria",
+    "en": "Industrials"
+   },
+   "score": 50,
+   "verdict": {
+    "it": "Nessuna convinzione chiara",
+    "en": "No clear conviction"
+   },
+   "confidence": "Alta",
+   "covered_pct": 100,
+   "driver": {
+    "name": {
+     "it": "Mercato",
+     "en": "Market"
+    },
+    "up": false
+   },
+   "last": {
+    "d": "2026-12-10",
+    "c": 422.62,
+    "v": 1587600
+   },
+   "tx": 1117,
+   "buyers": 1,
+   "sellers": 0,
+   "net_musd": 0.016,
+   "cluster": false,
+   "errors": 0,
+   "next_report": null,
+   "hq": {
+    "city": "Columbus",
+    "st": "IN",
     "country": "United States"
    }
   },
@@ -37240,45 +37279,6 @@
    "hq": {
     "city": "Houston",
     "st": "TX",
-    "country": "United States"
-   }
-  },
-  {
-   "ticker": "CMI",
-   "name": "CUMMINS INC",
-   "group": {
-    "it": "Industria",
-    "en": "Industrials"
-   },
-   "score": 48,
-   "verdict": {
-    "it": "Nessuna convinzione chiara",
-    "en": "No clear conviction"
-   },
-   "confidence": "Media",
-   "covered_pct": 80,
-   "driver": {
-    "name": {
-     "it": "Mercato",
-     "en": "Market"
-    },
-    "up": false
-   },
-   "last": {
-    "d": "2026-12-10",
-    "c": 422.62,
-    "v": 1587600
-   },
-   "tx": 1117,
-   "buyers": 1,
-   "sellers": 0,
-   "net_musd": 0.016,
-   "cluster": false,
-   "errors": 0,
-   "next_report": null,
-   "hq": {
-    "city": "Columbus",
-    "st": "IN",
     "country": "United States"
    }
   },
