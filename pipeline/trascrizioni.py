@@ -264,6 +264,15 @@ def refresh_fy(state, cards, ua, fetch_fy=None):
     return changed
 
 
+def hide_key(text, key):
+    """La chiave fuori dal riepilogo: Alpha Vantage la ripete nel messaggio del limite.
+
+    Il riepilogo finisce nel pacchetto del giro, che in un repository pubblico può
+    scaricare chiunque abbia un account GitHub; GitHub nasconde i segreti solo nei log.
+    """
+    return text.replace(key, "***") if key else text
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--limit", type=int, default=PER_DAY)
@@ -358,9 +367,9 @@ def main():
     head = (f"{date.today()}: {got} trascrizioni, {used} richieste ad Alpha Vantage su {a.limit} "
             f"({av_used} per calendario, elenco dei titoli e utili).")
     with open(os.path.join(a.out, "riepilogo.txt"), "w", encoding="utf-8") as f:
-        f.write(head + "\n\n" + "\n".join(log) + "\n")
+        f.write(hide_key(head + "\n\n" + "\n".join(log) + "\n", key))
     print(head)
-    print("\n".join(log))
+    print(hide_key("\n".join(log), key))
 
 
 if __name__ == "__main__":

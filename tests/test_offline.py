@@ -2728,6 +2728,12 @@ check("dalla più simile alla meno simile, e accanto le cinquanta (o quante ce n
 check("un'azienda senza acquisti non ha situazioni simili",
       "EEE" not in AN.run(_res + [{"company": {"ticker": "EEE"}, "tx": [], "_px_long": _walk(600)}], _scfg))
 
+# 11 dicembre 2026: il messaggio del limite di Alpha Vantage ripete la chiave, e
+# il riepilogo finisce nel pacchetto del giro, scaricabile da chiunque.
+_msg = "STOP  Alpha Vantage: We have detected your API key as ABC123XYZ and our standard API rate limit is 25"
+check("la chiave non finisce nel riepilogo", "ABC123XYZ" not in TR.hide_key(_msg, "ABC123XYZ")
+      and "***" in TR.hide_key(_msg, "ABC123XYZ") and TR.hide_key("niente", "") == "niente")
+
 # il riepilogo deve contare ogni fallimento: l'elenco non va mai sostituito
 check("l'elenco dei fallimenti è ancora quello di partenza", bad is _BAD0)
 print(f"\n{ok} controlli passati, {len(bad)} falliti")

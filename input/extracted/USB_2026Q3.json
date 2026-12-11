@@ -1,0 +1,212 @@
+{
+  "ticker": "USB",
+  "quarter": "T3 '26",
+  "call_date": "2026-10-15",
+  "tone": 76,
+  "tone_why": {
+    "it": "Ricavi record e guida dell'anno alzata. Ricavi netti di circa 8 miliardi di dollari (+8,7%), utile di 1,34 $ per azione (+10%, +16% senza l'accantonamento per crediti) e margine d'interesse in salita al 2,84%; le commissioni valgono il 44% dei ricavi, con i mercati dei capitali +69% grazie all'acquisizione di BTIG. I costi crescono meno dei ricavi e la leva operativa dell'anno sale a circa 300 punti base. Il credito resta sano. Ombre: il rialzo dei tassi ha pesato sul capitale rettificato e i riacquisti di azioni restano in pausa per uno o due trimestri; immobiliare commerciale e mutui sono deboli.",
+    "en": "Record revenue and raised full-year guidance. Net revenue of about $8 billion (+8.7%), EPS of $1.34 (+10%, +16% excluding the reserve build) and net interest margin up to 2.84%; fees are 44% of revenue, with capital markets +69% thanks to the BTIG acquisition. Costs grow more slowly than revenue and full-year operating leverage rises to about 300 basis points. Credit stays healthy. Shadows: higher rates weighed on adjusted capital and buybacks stay paused for one or two quarters; commercial real estate and mortgages are weak."
+  },
+  "guidance": [
+    {
+      "metric": {
+        "it": "Ricavi netti 2026",
+        "en": "2026 net revenue"
+      },
+      "value": {
+        "it": "+8-9%, +6-7% senza BTIG (prima +5-7%)",
+        "en": "+8-9%, +6-7% excluding BTIG (previously +5-7%)"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Leva operativa 2026",
+        "en": "2026 operating leverage"
+      },
+      "value": {
+        "it": "circa 300 punti base, 400 senza BTIG (prima 200 e 300)",
+        "en": "about 300 basis points, 400 excluding BTIG (previously 200 and 300)"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Margine d'interesse netto quarto trimestre",
+        "en": "Fourth-quarter net interest income"
+      },
+      "value": {
+        "it": "+6-7% sull'anno, margine in salita di circa 5 punti base",
+        "en": "+6-7% on the year, margin up about 5 basis points"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Commissioni quarto trimestre",
+        "en": "Fourth-quarter fee revenue"
+      },
+      "value": {
+        "it": "+13-14% sull'anno, metà della crescita da BTIG",
+        "en": "+13-14% on the year, half of the growth from BTIG"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Margine d'interesse 2027",
+        "en": "2027 net interest margin"
+      },
+      "value": {
+        "it": "un percorso verso il 3% nel corso del 2027",
+        "en": "a path to 3% at some point in 2027"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Distribuzione del capitale",
+        "en": "Capital distribution"
+      },
+      "value": {
+        "it": "70-75% degli utili; riacquisti di nuovo entro uno o due trimestri",
+        "en": "70-75% of earnings; buybacks resuming within one or two quarters"
+      },
+      "direction": "confermata"
+    }
+  ],
+  "qa": [
+    {
+      "question": {
+        "it": "Come incidono i tassi in salita sul margine d'interesse?",
+        "en": "How do rising rates affect the margin?"
+      },
+      "answer_summary": {
+        "it": "Il bilancio è più legato ai tassi variabili; circa 10 miliardi a trimestre si rinnovano con 125 punti base in più; beta dei depositi intorno al 50%.",
+        "en": "The balance sheet is more floating-rate; about $10 billion a quarter reprices 125 basis points higher; deposit beta around 50%."
+      },
+      "directness": 5
+    },
+    {
+      "question": {
+        "it": "Quando ripartono i riacquisti di azioni?",
+        "en": "When will buybacks restart?"
+      },
+      "answer_summary": {
+        "it": "Fra uno e due trimestri, secondo domanda di prestiti, tassi e nuove regole; si generano oltre 30 punti base di capitale a trimestre.",
+        "en": "In one or two quarters, depending on loan demand, rates and new rules; over 30 basis points of capital are generated each quarter."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Perché i prestiti alle imprese sono fermi nel trimestre?",
+        "en": "Why were commercial loans flat in the quarter?"
+      },
+      "answer_summary": {
+        "it": "Uscite da prestiti a intermediari non bancari e operazioni scartate perché poco redditizie; la domanda di fondo resta forte.",
+        "en": "Run-off in non-bank financial loans and deals declined as unprofitable; underlying demand stays strong."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Quanto contribuisce davvero l'intelligenza artificiale all'efficienza?",
+        "en": "How much does AI really add to efficiency?"
+      },
+      "answer_summary": {
+        "it": "È una leva importante ma non l'unica; nessuna cifra, e più prudenza sulle applicazioni rivolte ai clienti.",
+        "en": "An important lever but not the only one; no figure, and more caution on client-facing uses."
+      },
+      "directness": 2
+    },
+    {
+      "question": {
+        "it": "C'è domanda per la stablecoin della banca?",
+        "en": "Is there demand for the bank's stablecoin?"
+      },
+      "answer_summary": {
+        "it": "Pochissima: per ora c'è solo curiosità; è un progetto pilota per essere pronti, soprattutto nei pagamenti aziendali.",
+        "en": "Very little: for now only curiosity; it is a pilot to be ready, mainly in corporate payments."
+      },
+      "directness": 5
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {
+        "it": "Priorità",
+        "en": "Priority"
+      },
+      "from": {
+        "it": "commissioni e costi",
+        "en": "fees and costs"
+      },
+      "to": {
+        "it": "attenzione «crescente» al margine d'interesse",
+        "en": "\"increasingly\" turning to net interest income"
+      },
+      "note": {
+        "it": "Il margine d'interesse diventa la priorità.",
+        "en": "Net interest income becomes the priority."
+      }
+    },
+    {
+      "topic": {
+        "it": "Capitale",
+        "en": "Capital"
+      },
+      "from": {
+        "it": "riacquisti regolari",
+        "en": "steady buybacks"
+      },
+      "to": {
+        "it": "una pausa decisa per prudenza dopo il balzo dei tassi",
+        "en": "a prudent pause after the jump in rates"
+      },
+      "note": {
+        "it": "Il capitale torna al centro dell'attenzione.",
+        "en": "Capital moves back into focus."
+      }
+    },
+    {
+      "topic": {
+        "it": "Filiali",
+        "en": "Branches"
+      },
+      "from": {
+        "it": "rinnovo della rete esistente",
+        "en": "renovating the existing network"
+      },
+      "to": {
+        "it": "nuove filiali e 300 milioni l'anno per crescere nel proprio territorio",
+        "en": "new branches and $300 million a year to grow in footprint"
+      },
+      "note": {
+        "it": "Si torna ad aprire sportelli.",
+        "en": "The bank returns to opening branches."
+      }
+    },
+    {
+      "topic": {
+        "it": "Mercati dei capitali",
+        "en": "Capital markets"
+      },
+      "from": {
+        "it": "attività secondaria",
+        "en": "a secondary business"
+      },
+      "to": {
+        "it": "obiettivo del 10% o più dei ricavi in tre-cinque anni",
+        "en": "a target of 10% or more of revenue in three to five years"
+      },
+      "note": {
+        "it": "Un nuovo motore di crescita dichiarato.",
+        "en": "A newly stated growth engine."
+      }
+    }
+  ],
+  "file": "USB_2026Q3.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}

@@ -1,0 +1,212 @@
+{
+  "ticker": "CMI",
+  "quarter": "T3 '26",
+  "call_date": "2026-11-05",
+  "tone": 64,
+  "tone_why": {
+    "it": "Profitti record grazie ai data center, ma ricavi sotto le attese e guida limata. Ricavi di 9,4 miliardi di dollari (+13%), EBITDA record di 1,8 miliardi (18,9% delle vendite) e utile di 8,25 $ per azione; i generatori per data center trainano, con ordini fino al 2028 e ricavi in Cina +42%. Però un fornitore ha bloccato circa 200 milioni di consegne, che dovrebbero slittare al quarto trimestre, e i motori per pick-up calano per il caro gasolio e i tassi. La crescita 2026 scende a circa il 10%, nella parte bassa della forchetta, con meno camion medi e pick-up; margine confermato. Pesano anche l'incertezza sulle nuove regole EPA per i camion e lo stop all'uso degli elettrolizzatori a idrogeno, il cui costo non è ancora stimato.",
+    "en": "Record profits on data centres, but revenue below expectations and trimmed guidance. Revenue of $9.4 billion (+13%), record EBITDA of $1.8 billion (18.9% of sales) and EPS of $8.25; data-centre generators lead, with orders out to 2028 and China power generation +42%. But a supplier blocked about $200 million of shipments, expected to slip into the fourth quarter, and pickup engines fall on high diesel prices and rates. 2026 growth drops to about 10%, at the low end of the range, with fewer medium-duty trucks and pickups; margin confirmed. Uncertainty over new EPA truck rules and a stop-use order on hydrogen electrolysers, whose cost is not yet estimated, also weigh."
+  },
+  "guidance": [
+    {
+      "metric": {
+        "it": "Ricavi 2026",
+        "en": "2026 revenue"
+      },
+      "value": {
+        "it": "crescita di circa il 10% (prima 10-13%)",
+        "en": "growth of about 10% (previously 10-13%)"
+      },
+      "direction": "ridotta"
+    },
+    {
+      "metric": {
+        "it": "Margine EBITDA 2026",
+        "en": "2026 EBITDA margin"
+      },
+      "value": {
+        "it": "circa 18,2%, dentro la forchetta precedente del 18-18,5%",
+        "en": "about 18.2%, within the previous 18-18.5% range"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Motori per pick-up 2026",
+        "en": "2026 pickup engine shipments"
+      },
+      "value": {
+        "it": "118.000-122.000 (prima 125.000-140.000)",
+        "en": "118,000-122,000 (previously 125,000-140,000)"
+      },
+      "direction": "ridotta"
+    },
+    {
+      "metric": {
+        "it": "Camion medi Nord America 2026",
+        "en": "2026 North America medium-duty trucks"
+      },
+      "value": {
+        "it": "125.000-130.000 unità (prima 130.000-140.000)",
+        "en": "125,000-130,000 units (previously 130,000-140,000)"
+      },
+      "direction": "ridotta"
+    },
+    {
+      "metric": {
+        "it": "Generazione di energia 2026",
+        "en": "2026 power generation"
+      },
+      "value": {
+        "it": "ricavi globali +15-25%",
+        "en": "global revenue +15-25%"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Ritorno agli azionisti",
+        "en": "Shareholder returns"
+      },
+      "value": {
+        "it": "circa il 50% della cassa operativa, anche nel 2027",
+        "en": "about 50% of operating cash flow, in 2027 too"
+      },
+      "direction": "confermata"
+    }
+  ],
+  "qa": [
+    {
+      "question": {
+        "it": "L'EPA deciderà sulle nuove regole prima del 2027?",
+        "en": "Will the EPA rule on the new standards before 2027?"
+      },
+      "answer_summary": {
+        "it": "Probabilmente a dicembre; l'incertezza è sull'importo delle penali, che verranno passate ai clienti; nel 2027 si venderanno soprattutto i motori attuali.",
+        "en": "Likely in December; the uncertainty is the size of the penalties, which will be passed to customers; 2027 will mostly sell current engines."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Il dibattito sui data center sta frenando gli ordini?",
+        "en": "Is the data-centre debate slowing orders?"
+      },
+      "answer_summary": {
+        "it": "No: ordini sopra le attese, consegne prenotate fino alla seconda metà del 2028 e impegni contrattuali con i grandi gruppi cloud.",
+        "en": "No: orders above expectations, deliveries booked into the second half of 2028 and contractual commitments with hyperscalers."
+      },
+      "directness": 5
+    },
+    {
+      "question": {
+        "it": "Il calo dei margini della generazione nel quarto trimestre è un nuovo livello?",
+        "en": "Is the fourth-quarter power-generation margin dip a new run rate?"
+      },
+      "answer_summary": {
+        "it": "No: effetto di investimenti, nuova capacità e meno giorni lavorativi; la tendenza di fondo non cambia.",
+        "en": "No: an effect of investment, new capacity and fewer working days; the underlying trend does not change."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "I margini del 2026 sono la base per il 2027 e gli obiettivi al 2030?",
+        "en": "Are 2026 margins the base for 2027 and the 2030 targets?"
+      },
+      "answer_summary": {
+        "it": "Si parte da una base forte e si procede verso gli obiettivi 2030; dettagli solo a febbraio, con il passaggio ai nuovi motori da gestire.",
+        "en": "A strong base going toward the 2030 targets; details only in February, with the move to new engines to manage."
+      },
+      "directness": 2
+    },
+    {
+      "question": {
+        "it": "Come va il rapporto fra prezzi e costi?",
+        "en": "How is price versus cost trending?"
+      },
+      "answer_summary": {
+        "it": "Costi in lento aumento (trasporti, materiali): nella seconda metà è un leggero freno; i margini salgono per volumi ed efficienza.",
+        "en": "Costs creeping up (freight, materials): a slight headwind in the second half; margins rise on volume and execution."
+      },
+      "directness": 5
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {
+        "it": "Data center",
+        "en": "Data centres"
+      },
+      "from": {
+        "it": "domanda forte nel Nord America",
+        "en": "strong North American demand"
+      },
+      "to": {
+        "it": "ordini internazionali ormai pari o superiori a quelli Usa",
+        "en": "international orders now at or above US levels"
+      },
+      "note": {
+        "it": "La domanda di energia diventa globale.",
+        "en": "Power demand becomes global."
+      }
+    },
+    {
+      "topic": {
+        "it": "Forniture",
+        "en": "Supply"
+      },
+      "from": {
+        "it": "capacità come freno",
+        "en": "capacity as a constraint"
+      },
+      "to": {
+        "it": "un fornitore che ha bloccato le consegne del trimestre",
+        "en": "a supplier that held back the quarter's shipments"
+      },
+      "note": {
+        "it": "La catena di fornitura diventa il limite principale.",
+        "en": "The supply chain becomes the main limit."
+      }
+    },
+    {
+      "topic": {
+        "it": "Camion",
+        "en": "Trucks"
+      },
+      "from": {
+        "it": "domanda in ripresa",
+        "en": "recovering demand"
+      },
+      "to": {
+        "it": "acquisti rinviati per l'incertezza sulle regole EPA",
+        "en": "purchases delayed by EPA rule uncertainty"
+      },
+      "note": {
+        "it": "La regolamentazione frena il mercato.",
+        "en": "Regulation holds the market back."
+      }
+    },
+    {
+      "topic": {
+        "it": "Idrogeno",
+        "en": "Hydrogen"
+      },
+      "from": {
+        "it": "elettrolizzatori come attività in perdita",
+        "en": "electrolysers as a loss-making business"
+      },
+      "to": {
+        "it": "raccomandazione di non usarli e impatto ancora da valutare",
+        "en": "a stop-use recommendation and an impact still being assessed"
+      },
+      "note": {
+        "it": "Un nuovo rischio non incluso nella guida.",
+        "en": "A new risk not included in guidance."
+      }
+    }
+  ],
+  "file": "CMI_2026Q3.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}

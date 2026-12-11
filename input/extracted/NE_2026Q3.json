@@ -1,0 +1,201 @@
+{
+  "ticker": "NE",
+  "quarter": "T3 '26",
+  "call_date": "2026-10-26",
+  "tone": 62,
+  "tone_why": {
+    "it": "Trimestre debole ma mercato in netto miglioramento. EBITDA rettificato di 201 milioni di dollari (-5% sul trimestre) e cassa libera negativa per 48 milioni, per diverse piattaforme ferme fra un contratto e l'altro e partenze in ritardo; la guida dell'EBITDA 2026 scende nella parte bassa. Ma i nuovi contratti valgono circa 560 milioni, il portafoglio è di 6,7 miliardi e le tariffe giornaliere delle migliori navi di perforazione salgono fra 450.000 e 500.000 dollari, con il 99% della flotta mondiale già impegnata. Nella seconda metà del 2027 Noble ha il 20% di capacità in più sotto contratto rispetto alla prima, e la direzione intravede un mercato «tutto esaurito» entro un anno circa. Il dividendo resta a 0,50 $.",
+    "en": "A weak quarter but a clearly improving market. Adjusted EBITDA of $201 million (-5% on the quarter) and free cash flow of minus $48 million, as several rigs sat between contracts and start-ups slipped; 2026 EBITDA guidance moves to the low end. But new awards total about $560 million, backlog is $6.7 billion and day rates for top drillships rise to $450,000-500,000, with 99% of the global fleet already committed. Noble has 20% more capacity under contract in the second half of 2027 than the first, and management sees a \"sold-out\" market within a year or so. The dividend stays at $0.50."
+  },
+  "guidance": [
+    {
+      "metric": {
+        "it": "Ricavi 2026",
+        "en": "2026 revenue"
+      },
+      "value": {
+        "it": "2,85-2,9 miliardi di dollari (prima 2,8-2,9), per più ricavi rimborsabili",
+        "en": "$2.85-2.9 billion (previously $2.8-2.9 billion), on higher reimbursable revenue"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "EBITDA rettificato 2026",
+        "en": "2026 adjusted EBITDA"
+      },
+      "value": {
+        "it": "850-900 milioni di dollari (prima 850-925), per le partenze ritardate di Voyager e Valiant",
+        "en": "$850-900 million (previously $850-925 million), on later Voyager and Valiant starts"
+      },
+      "direction": "ridotta"
+    },
+    {
+      "metric": {
+        "it": "Investimenti 2026",
+        "en": "2026 capital expenditure"
+      },
+      "value": {
+        "it": "680-705 milioni di dollari (prima 615-665), soprattutto spese rimborsate dai clienti",
+        "en": "$680-705 million (previously $615-665 million), mostly customer-reimbursed"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Dividendo",
+        "en": "Dividend"
+      },
+      "value": {
+        "it": "0,50 $ a trimestre",
+        "en": "$0.50 a quarter"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "EBITDA 2027",
+        "en": "2027 EBITDA"
+      },
+      "value": {
+        "it": "primo trimestre simile al quarto 2026, poi in crescita trimestre dopo trimestre",
+        "en": "first quarter similar to Q4 2026, then rising each quarter"
+      },
+      "direction": "prima"
+    }
+  ],
+  "qa": [
+    {
+      "question": {
+        "it": "Cosa è cambiato nel mercato negli ultimi tre mesi?",
+        "en": "What has changed in the market over the last three months?"
+      },
+      "answer_summary": {
+        "it": "Due o tre opportunità più concrete nel Golfo del Messico e una domanda in India per circa quattro navi dal 2027-2028.",
+        "en": "Two or three firmer opportunities in the US Gulf and demand in India for about four drillships from 2027-2028."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Che utilizzo avranno le navi ancora senza contratto nel 2027?",
+        "en": "What utilisation for the rigs still uncontracted in 2027?"
+      },
+      "answer_summary": {
+        "it": "Per la Viking forse intorno al 50%; per le altre molte opportunità da fine 2027, ma i contratti vanno ancora vinti.",
+        "en": "Perhaps around 50% for the Viking; many opportunities from late 2027 for the others, but contracts still need winning."
+      },
+      "directness": 3
+    },
+    {
+      "question": {
+        "it": "Come funziona il contratto della Globetrotter I?",
+        "en": "How does the Globetrotter I contract work?"
+      },
+      "answer_summary": {
+        "it": "Tre anni con un minimo di 150 giorni l'anno, circa in pareggio; il guadagno viene dai giorni in più, in media forse poco oltre 200.",
+        "en": "Three years with a 150-day annual minimum, roughly break-even; profit comes from extra days, perhaps just over 200 on average."
+      },
+      "directness": 5
+    },
+    {
+      "question": {
+        "it": "Perché il petrolio più caro non ha portato più domanda?",
+        "en": "Why have higher oil prices not brought more demand?"
+      },
+      "answer_summary": {
+        "it": "I clienti restano disciplinati e guardano ai prezzi di medio periodo; il rialzo di quest'anno potrebbe sparire subito.",
+        "en": "Customers stay disciplined and look at mid-curve prices; this year's spike could vanish overnight."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Gli investimenti scenderanno nei prossimi anni?",
+        "en": "Will capital spending fall in coming years?"
+      },
+      "answer_summary": {
+        "it": "Sì dopo metà 2027: circa 400 milioni l'anno in condizioni normali, più poco oltre metà dei lavori sulla Claus Bachmann nel 2027.",
+        "en": "Yes after mid-2027: about $400 million a year normally, plus just over half of the Claus Bachmann work in 2027."
+      },
+      "directness": 5
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {
+        "it": "Mercato",
+        "en": "Market"
+      },
+      "from": {
+        "it": "una pausa nei contratti d'estate",
+        "en": "a summer lull in contracting"
+      },
+      "to": {
+        "it": "una linea retta verso un mercato «tutto esaurito» entro un anno circa",
+        "en": "a straight line to a \"fully sold-out market\" within a year or so"
+      },
+      "note": {
+        "it": "Il tono sul ciclo si fa molto più deciso.",
+        "en": "The tone on the cycle becomes much firmer."
+      }
+    },
+    {
+      "topic": {
+        "it": "Portafoglio",
+        "en": "Backlog"
+      },
+      "from": {
+        "it": "mesi scoperti nella seconda metà dell'anno",
+        "en": "white space in the second half"
+      },
+      "to": {
+        "it": "il 20% di capacità in più sotto contratto nella seconda metà del 2027",
+        "en": "20% more capacity under contract in H2 2027"
+      },
+      "note": {
+        "it": "La forma del portafoglio si capovolge.",
+        "en": "The shape of the backlog flips."
+      }
+    },
+    {
+      "topic": {
+        "it": "Norvegia",
+        "en": "Norway"
+      },
+      "from": {
+        "it": "piattaforme di perforazione in acque basse in difficoltà",
+        "en": "struggling jackups"
+      },
+      "to": {
+        "it": "quattro su cinque sotto contratto in Norvegia «per la prima volta»",
+        "en": "four of five contracted in Norway \"for the first time\""
+      },
+      "note": {
+        "it": "Un'area debole diventa un punto di forza.",
+        "en": "A weak area becomes a bright spot."
+      }
+    },
+    {
+      "topic": {
+        "it": "Esplorazione",
+        "en": "Exploration"
+      },
+      "from": {
+        "it": "solo progetti di sviluppo",
+        "en": "development projects only"
+      },
+      "to": {
+        "it": "attesa di nuova esplorazione pura nel 2027",
+        "en": "hope for new wildcat exploration in 2027"
+      },
+      "note": {
+        "it": "L'esplorazione è vista come la prossima fase.",
+        "en": "Exploration is seen as the next phase."
+      }
+    }
+  ],
+  "file": "NE_2026Q3.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}

@@ -1,0 +1,212 @@
+{
+  "ticker": "WFC",
+  "quarter": "T3 '26",
+  "call_date": "2026-10-13",
+  "tone": 72,
+  "tone_why": {
+    "it": "Utili in forte crescita e redditività in salita, ma ricavi appena sopra l'anno scorso. Utile di 1,87 $ per azione (+13%) e rendimento del patrimonio tangibile al 16,3%, vicino all'obiettivo del 17-18%; prestiti e depositi medi +11% sull'anno. Crescono tutte le divisioni (gestione patrimoniale +12%, banca commerciale +6%, banca al dettaglio +5%) e le fusioni e acquisizioni +30%, mentre i costi calano e il personale scende per il 24° trimestre di fila. Però i ricavi totali salgono solo del 2%: mancano le plusvalenze sugli investimenti in startup e il trading ha rallentato a fine settembre con il balzo dei tassi. Le previsioni dell'anno sono confermate.",
+    "en": "Strong earnings growth and rising returns, but revenue only just above last year. EPS of $1.87 (+13%) and return on tangible equity of 16.3%, close to the 17-18% target; average loans and deposits +11% on the year. Every division grows (wealth +12%, commercial banking +6%, consumer +5%) and M&A fees +30%, while costs fall and headcount drops for a 24th straight quarter. But total revenue rises only 2%: venture-capital gains are missing and trading slowed in late September as rates jumped. Full-year guidance is confirmed."
+  },
+  "guidance": [
+    {
+      "metric": {
+        "it": "Margine d'interesse netto 2026",
+        "en": "2026 net interest income"
+      },
+      "value": {
+        "it": "circa 50 miliardi di dollari, più o meno",
+        "en": "about $50 billion, plus or minus"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Margine d'interesse netto quarto trimestre",
+        "en": "Fourth-quarter net interest income"
+      },
+      "value": {
+        "it": "circa 13 miliardi, con margine stabile sul terzo trimestre",
+        "en": "about $13 billion, with margin stable on the third quarter"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Costi 2026",
+        "en": "2026 noninterest expense"
+      },
+      "value": {
+        "it": "circa 55,7 miliardi di dollari, assorbendo 400 milioni di compensi legati ai ricavi",
+        "en": "about $55.7 billion, absorbing $400 million of revenue-related pay"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Rendimento del patrimonio tangibile",
+        "en": "Return on tangible equity"
+      },
+      "value": {
+        "it": "obiettivo 17-18%, poi più alto nel tempo",
+        "en": "17-18% target, then higher over time"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Capitale CET1",
+        "en": "CET1 capital"
+      },
+      "value": {
+        "it": "fra 10% e 10,5%, con riacquisti come leva finale",
+        "en": "between 10% and 10.5%, with buybacks as the last lever"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Plusvalenze su partecipazioni quarto trimestre",
+        "en": "Fourth-quarter equity gains"
+      },
+      "value": {
+        "it": "basse, dopo oltre 1 miliardo nel primo semestre",
+        "en": "low, after over $1 billion in the first half"
+      },
+      "direction": "prima"
+    }
+  ],
+  "qa": [
+    {
+      "question": {
+        "it": "Cosa spinge il margine d'interesse nel quarto trimestre e nel 2027?",
+        "en": "What drives net interest income in Q4 and 2027?"
+      },
+      "answer_summary": {
+        "it": "Più prestiti e depositi, rinnovo degli attivi a tassi più alti; nel trading l'effetto dei tassi è negativo ma compensato dalle commissioni. Si parte dal 2027 in una posizione migliore.",
+        "en": "More loans and deposits, assets repricing higher; in trading the rate effect is negative but offset by fees. 2027 starts from a better place."
+      },
+      "directness": 5
+    },
+    {
+      "question": {
+        "it": "Gli agenti AI svuoteranno i depositi verso conti più remunerativi?",
+        "en": "Will AI agents drain deposits toward higher-yield accounts?"
+      },
+      "answer_summary": {
+        "it": "Un timore «completamente esagerato»: le alternative esistono già e i clienti restano per i pagamenti e il servizio.",
+        "en": "A \"completely overdone\" fear: alternatives already exist and clients stay for payments and service."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Il giudizio di Moody's limita i riacquisti di azioni?",
+        "en": "Does Moody's view limit buybacks?"
+      },
+      "answer_summary": {
+        "it": "No: il capitale resta nella forchetta del 10-10,5% e la banca guadagna circa 6 miliardi a trimestre; i riacquisti dipendono da crescita e rischi.",
+        "en": "No: capital stays in the 10-10.5% range and the bank earns about $6 billion a quarter; buybacks depend on growth and risks."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "La crescita del margine d'interesse del 4-5% vale anche per il 2027?",
+        "en": "Does 4-5% net interest income growth hold for 2027?"
+      },
+      "answer_summary": {
+        "it": "Nessuna guida fino a gennaio; un quarto trimestre forte prepara bene l'anno.",
+        "en": "No guidance until January; a strong fourth quarter sets the year up well."
+      },
+      "directness": 2
+    },
+    {
+      "question": {
+        "it": "Il rialzo dei tassi sta creando stress nell'immobiliare commerciale?",
+        "en": "Are higher rates causing commercial real-estate stress?"
+      },
+      "answer_summary": {
+        "it": "Le valutazioni scenderanno per forza, ma è presto per vedere stress; dipenderà dai singoli immobili e gli accantonamenti sono adeguati.",
+        "en": "Valuations must fall, but it is too early to see stress; it will depend on individual properties and reserves are adequate."
+      },
+      "directness": 4
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {
+        "it": "Redditività",
+        "en": "Returns"
+      },
+      "from": {
+        "it": "obiettivo del 17-18% da raggiungere",
+        "en": "a 17-18% target to reach"
+      },
+      "to": {
+        "it": "«gli obiettivi dovrebbero essere più alti»",
+        "en": "\"ultimately, our targets should be higher\""
+      },
+      "note": {
+        "it": "Si annuncia che l'asticella salirà.",
+        "en": "The bar is signalled to rise."
+      }
+    },
+    {
+      "topic": {
+        "it": "Intelligenza artificiale",
+        "en": "Artificial intelligence"
+      },
+      "from": {
+        "it": "uno strumento per i programmatori",
+        "en": "a tool for programmers"
+      },
+      "to": {
+        "it": "agenti autonomi e «la scala conta ancora di più»",
+        "en": "autonomous agents and \"scale matters even more\""
+      },
+      "note": {
+        "it": "L'AI diventa un vantaggio delle banche grandi.",
+        "en": "AI becomes a big-bank advantage."
+      }
+    },
+    {
+      "topic": {
+        "it": "Investimenti AI",
+        "en": "AI investment"
+      },
+      "from": {
+        "it": "spesa tecnologica come motore della crescita",
+        "en": "tech spending as a growth driver"
+      },
+      "to": {
+        "it": "un boom simile a quelli infrastrutturali, con molta leva e rischi",
+        "en": "a boom like past infrastructure booms, with heavy leverage and risks"
+      },
+      "note": {
+        "it": "Prudenza esplicita sul finanziamento dei data center.",
+        "en": "Explicit caution on data-centre financing."
+      }
+    },
+    {
+      "topic": {
+        "it": "Pagamenti",
+        "en": "Payments"
+      },
+      "from": {
+        "it": "pagamenti tradizionali",
+        "en": "traditional payments"
+      },
+      "to": {
+        "it": "depositi tokenizzati e una stablecoin con altre 20 banche dal 2027",
+        "en": "tokenised deposits and a stablecoin with 20 other banks from 2027"
+      },
+      "note": {
+        "it": "Ingresso nei pagamenti su blockchain.",
+        "en": "Entry into blockchain payments."
+      }
+    }
+  ],
+  "file": "WFC_2026Q3.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}
