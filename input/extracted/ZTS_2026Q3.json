@@ -1,0 +1,212 @@
+{
+  "ticker": "ZTS",
+  "quarter": "T3 '26",
+  "call_date": "2026-11-05",
+  "tone": 44,
+  "tone_why": {
+    "it": "Un trimestre in calo come previsto, con gli animali da compagnia sotto pressione. Ricavi di 2,4 miliardi di dollari (-1%) e utile rettificato di 1,75 $ per azione (+1% solo grazie ai riacquisti), con l'utile netto rettificato -7%. Pesano i farmaci per la pelle dei cani (-16%, Apoquel perde quote), i generici di Convenia e Cerenia, il calo delle visite veterinarie negli Stati Uniti (-3%) e padroni più attenti ai costi. Tengono gli animali da allevamento (+7%) e la diagnostica (+13%). La guida dell'anno viene stretta verso l'alto e l'utile alzato, ma per il 2027 la direzione avverte che pianificherà con prudenza, senza contare su un miglioramento del mercato né della concorrenza.",
+    "en": "A quarter down as expected, with companion animals under pressure. Revenue of $2.4 billion (-1%) and adjusted EPS of $1.75 (+1% only thanks to buybacks), with adjusted net income -7%. Dog dermatology drugs (-16%, Apoquel losing share), generics of Convenia and Cerenia, fewer US vet visits (-3%) and more cost-conscious owners weigh. Livestock (+7%) and diagnostics (+13%) hold up. Full-year guidance is narrowed toward the top and earnings raised, but for 2027 management warns it will plan prudently, assuming no improvement in the market or in competition."
+  },
+  "guidance": [
+    {
+      "metric": {
+        "it": "Ricavi 2026",
+        "en": "2026 revenue"
+      },
+      "value": {
+        "it": "9,22-9,32 miliardi di dollari, calo organico dell'1-2%, nella parte alta della forchetta precedente",
+        "en": "$9.22-9.32 billion, organic decline of 1-2%, at the top of the previous range"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Utile netto rettificato 2026",
+        "en": "2026 adjusted net income"
+      },
+      "value": {
+        "it": "2,6-2,64 miliardi di dollari (calo organico del 5-7%)",
+        "en": "$2.6-2.64 billion (organic decline of 5-7%)"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Utile rettificato per azione 2026",
+        "en": "2026 adjusted EPS"
+      },
+      "value": {
+        "it": "6,25-6,35 $",
+        "en": "$6.25-6.35"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Cytopoint a lunga durata",
+        "en": "Long-acting Cytopoint"
+      },
+      "value": {
+        "it": "approvazione negli Usa nel quarto trimestre, lancio nel primo semestre 2027",
+        "en": "US approval in the fourth quarter, launch in the first half of 2027"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Lenivia negli Stati Uniti",
+        "en": "Lenivia in the US"
+      },
+      "value": {
+        "it": "approvazione attesa nel 2027",
+        "en": "approval expected in 2027"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Impostazione 2027",
+        "en": "2027 planning"
+      },
+      "value": {
+        "it": "piano prudente: nessun miglioramento del mercato o della concorrenza; nuovi prodotti con poco peso nel 2027",
+        "en": "a prudent plan: no improvement in the market or competition; new products contribute little in 2027"
+      },
+      "direction": "prima"
+    }
+  ],
+  "qa": [
+    {
+      "question": {
+        "it": "Gli sconti di quest'anno stanno funzionando?",
+        "en": "Are this year's promotions working?"
+      },
+      "answer_summary": {
+        "it": "Sì: la perdita di quota nei farmaci per la pelle negli Usa scende da 7 a 4 punti e Simparica Trio tiene il 22,5%; l'obiettivo è arrivare a zero.",
+        "en": "Yes: US dermatology share loss slows from 7 to 4 points and Simparica Trio holds 22.5%; the goal is to get to zero."
+      },
+      "directness": 5
+    },
+    {
+      "question": {
+        "it": "Le stime degli analisti per il 2027 sono corrette?",
+        "en": "Are analyst estimates for 2027 right?"
+      },
+      "answer_summary": {
+        "it": "Nessun commento sulle stime: il bilancio di previsione è in corso e sarà prudente.",
+        "en": "No comment on estimates: budgeting is under way and will be prudent."
+      },
+      "directness": 1
+    },
+    {
+      "question": {
+        "it": "Gli sconti resteranno per sempre e peseranno sui margini?",
+        "en": "Will the discounts stay forever and weigh on margins?"
+      },
+      "answer_summary": {
+        "it": "No: di solito le quote si stabilizzano in 12-18 mesi; quando restano ferme per due trimestri si rivedono gli sconti. Nessuna cifra sui margini.",
+        "en": "No: shares usually settle in 12-18 months; once they hold for two quarters the discounts are revisited. No margin figure."
+      },
+      "directness": 3
+    },
+    {
+      "question": {
+        "it": "Gli allevamenti possono continuare a crescere così?",
+        "en": "Can livestock keep growing like this?"
+      },
+      "answer_summary": {
+        "it": "Resteranno un contributo solido grazie alla domanda di proteine, ma con più variabilità per malattie, clima e cicli locali.",
+        "en": "They will stay a solid contributor thanks to protein demand, but with more variability from disease, weather and local cycles."
+      },
+      "directness": 3
+    },
+    {
+      "question": {
+        "it": "Quanto del calo dei farmaci per la pelle è prezzo e quanto volume?",
+        "en": "How much of the dermatology decline is price versus volume?"
+      },
+      "answer_summary": {
+        "it": "Soprattutto volume; il prezzo pesa più della media del gruppo, solo tramite sconti e non sul listino.",
+        "en": "Mostly volume; price weighs more than the group average, only through discounts and not list price."
+      },
+      "directness": 3
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {
+        "it": "Mercato",
+        "en": "Market"
+      },
+      "from": {
+        "it": "un settore in crescita strutturale",
+        "en": "a structurally growing industry"
+      },
+      "to": {
+        "it": "visite veterinarie +50% di costo dal 2022 e padroni «più attenti»",
+        "en": "vet costs up 50% since 2022 and owners \"more value-conscious\""
+      },
+      "note": {
+        "it": "Il calo della domanda per gli animali da compagnia è ammesso apertamente.",
+        "en": "Weaker companion-animal demand is openly admitted."
+      }
+    },
+    {
+      "topic": {
+        "it": "Concorrenza",
+        "en": "Competition"
+      },
+      "from": {
+        "it": "nuovi concorrenti che allargano il mercato",
+        "en": "new entrants that expand the market"
+      },
+      "to": {
+        "it": "nuovi entranti che questa volta non allargano il mercato",
+        "en": "new entrants that this time do not expand the market"
+      },
+      "note": {
+        "it": "Si passa alla difesa delle quote con gli sconti.",
+        "en": "The focus shifts to defending share with discounts."
+      }
+    },
+    {
+      "topic": {
+        "it": "2027",
+        "en": "2027"
+      },
+      "from": {
+        "it": "ritorno alla crescita",
+        "en": "return to growth"
+      },
+      "to": {
+        "it": "pianificazione «prudente», senza contare su miglioramenti",
+        "en": "\"prudent\" planning, assuming no improvement"
+      },
+      "note": {
+        "it": "Si preparano aspettative basse per l'anno prossimo.",
+        "en": "Expectations for next year are being lowered."
+      }
+    },
+    {
+      "topic": {
+        "it": "Innovazione",
+        "en": "Innovation"
+      },
+      "from": {
+        "it": "nuovi prodotti come motore",
+        "en": "new products as the engine"
+      },
+      "to": {
+        "it": "lanci che peseranno soprattutto nel 2028",
+        "en": "launches that matter mainly in 2028"
+      },
+      "note": {
+        "it": "La ripresa grazie ai nuovi prodotti è rinviata.",
+        "en": "The new-product recovery is pushed out."
+      }
+    }
+  ],
+  "file": "ZTS_2026Q3.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}

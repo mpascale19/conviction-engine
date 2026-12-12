@@ -1,0 +1,201 @@
+{
+  "ticker": "TGTX",
+  "quarter": "T3 '26",
+  "call_date": "2026-11-09",
+  "tone": 86,
+  "tone_why": {
+    "it": "Crescita forte e guida alzata: il farmaco per la sclerosi multipla Briumvi supera il miliardo l'anno. Ricavi Usa di Briumvi di 233 milioni di dollari (+52%), 14° trimestre di fila in crescita, ricavi totali di circa 260 milioni (+61%) e utile netto di 55,5 milioni (0,35 $ per azione); margine lordo all'87%. Nuovi pazienti in accelerazione, ottobre record per numero di medici prescrittori e mesi migliori di sempre negli ospedali. A metà 2027 è attesa una dose iniziale unica in infusione, e entro fine anno o inizio 2027 i risultati della versione sottocutanea, che aprirebbe il 35% del mercato oggi precluso. Riacquistate azioni per 100 milioni nel trimestre. Unico punto aperto: la pressione sugli sconti ai pagatori.",
+    "en": "Strong growth and raised guidance: the multiple sclerosis drug Briumvi passes a billion a year. US Briumvi revenue of $233 million (+52%), a 14th straight quarter of growth, total revenue of about $260 million (+61%) and net income of $55.5 million ($0.35 a share); gross margin at 87%. New patient starts are accelerating, October was a record for prescribers and hospital months were the best since launch. A single initiation infusion is expected in mid-2027, and subcutaneous Phase III results by year-end or early 2027, which would open the 35% of the market it cannot reach today. $100 million of shares bought back in the quarter. The only open point: pressure on payer discounts."
+  },
+  "guidance": [
+    {
+      "metric": {
+        "it": "Ricavi Usa di Briumvi 2026",
+        "en": "2026 US Briumvi revenue"
+      },
+      "value": {
+        "it": "915-920 milioni di dollari (prima 890-905), oltre 260 nel quarto trimestre",
+        "en": "$915-920 million (previously $890-905 million), over $260 million in the fourth quarter"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Ricavi globali 2026",
+        "en": "2026 global revenue"
+      },
+      "value": {
+        "it": "circa 1 miliardo di dollari, inclusi i pagamenti del partner estero",
+        "en": "about $1 billion, including ex-US partner payments"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Costi operativi 2026",
+        "en": "2026 operating expenses"
+      },
+      "value": {
+        "it": "450-500 milioni di dollari di ricerca e spese generali",
+        "en": "$450-500 million of R&D and SG&A"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Dose iniziale unica",
+        "en": "Single initiation dose"
+      },
+      "value": {
+        "it": "approvazione attesa intorno a metà 2027, nessuna modifica di prezzo",
+        "en": "approval expected around mid-2027, no price change"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Briumvi sottocutaneo",
+        "en": "Subcutaneous Briumvi"
+      },
+      "value": {
+        "it": "risultati di fase III a fine anno o inizio 2027, lancio con autoiniettore nel 2028",
+        "en": "Phase III results at year-end or early 2027, launch with an auto-injector in 2028"
+      },
+      "direction": "confermata"
+    }
+  ],
+  "qa": [
+    {
+      "question": {
+        "it": "Un concorrente dice che guadagnate quote con sconti aggressivi: sono sostenibili?",
+        "en": "A competitor says you gain share with aggressive contracting: is that sustainable?"
+      },
+      "answer_summary": {
+        "it": "«Sostenibili al 100%»; gli sconti aumenteranno comunque nel tempo, ma si compensano con aumenti di listino. Nessuna cifra sul 2027.",
+        "en": "\"100% sustainable\"; discounts will rise over time anyway, offset with list-price increases. No 2027 figure."
+      },
+      "directness": 3
+    },
+    {
+      "question": {
+        "it": "I farmaci BTK sono una minaccia?",
+        "en": "Are BTK inhibitors a threat?"
+      },
+      "answer_summary": {
+        "it": "No: competeranno con le pillole, non con le terapie ad alta efficacia; l'efficacia mostrata finora delude.",
+        "en": "No: they will compete with oral drugs, not high-efficacy therapy; efficacy so far disappoints."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Con quale slancio entrate nel 2027?",
+        "en": "What momentum going into 2027?"
+      },
+      "answer_summary": {
+        "it": "Nessuna guida; nuovi pazienti record la settimana scorsa e una base di pazienti ricorrente più ampia.",
+        "en": "No guidance; record new patient enrolments last week and a larger recurring patient base."
+      },
+      "directness": 2
+    },
+    {
+      "question": {
+        "it": "Quando si vedrà l'effetto della dose iniziale unica?",
+        "en": "When will the single initiation dose show up?"
+      },
+      "answer_summary": {
+        "it": "Se approvata a metà 2027, l'impatto arriverebbe soprattutto nel quarto trimestre, dopo l'adozione nei centri.",
+        "en": "If approved in mid-2027, the impact would come mostly in the fourth quarter, after centres adopt it."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Quanto pesano le nuove regole 340B?",
+        "en": "How much do the new 340B rules weigh?"
+      },
+      "answer_summary": {
+        "it": "Poco: riguardano circa il 5% del business; in alcuni casi potrebbero perfino aiutare.",
+        "en": "Little: about 5% of the business; in some scenarios they could even help."
+      },
+      "directness": 5
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {
+        "it": "Traguardo",
+        "en": "Milestone"
+      },
+      "from": {
+        "it": "crescita del lancio",
+        "en": "launch growth"
+      },
+      "to": {
+        "it": "1 miliardo di ricavi annui «non definisce» le possibilità",
+        "en": "$1 billion of annual revenue \"doesn't come close to defining\" the opportunity"
+      },
+      "note": {
+        "it": "La società si presenta come una piattaforma, non un solo farmaco.",
+        "en": "The company casts itself as a platform, not one drug."
+      }
+    },
+    {
+      "topic": {
+        "it": "Sottocutaneo",
+        "en": "Subcutaneous"
+      },
+      "from": {
+        "it": "nuova formulazione in sviluppo",
+        "en": "a new formulation in development"
+      },
+      "to": {
+        "it": "un'opportunità da «diversi miliardi» che può raddoppiare il picco delle vendite",
+        "en": "a \"multibillion-dollar\" opportunity that can double peak sales"
+      },
+      "note": {
+        "it": "Il sottocutaneo diventa il motore principale di crescita.",
+        "en": "Subcutaneous becomes the main growth driver."
+      }
+    },
+    {
+      "topic": {
+        "it": "Differenze",
+        "en": "Differentiation"
+      },
+      "from": {
+        "it": "un anti-CD20 come gli altri",
+        "en": "an anti-CD20 like the others"
+      },
+      "to": {
+        "it": "«non tutti gli anti-CD20 sono uguali»",
+        "en": "\"not all anti-CD20 therapies are the same\""
+      },
+      "note": {
+        "it": "Si punta a diventare il più prescritto fra i nuovi pazienti.",
+        "en": "The aim is to become the most prescribed for new patients."
+      }
+    },
+    {
+      "topic": {
+        "it": "Pipeline",
+        "en": "Pipeline"
+      },
+      "from": {
+        "it": "una sola malattia",
+        "en": "a single disease"
+      },
+      "to": {
+        "it": "CAR T nella sclerosi progressiva, miastenia e schizofrenia",
+        "en": "CAR T in progressive MS, myasthenia gravis and schizophrenia"
+      },
+      "note": {
+        "it": "Si allarga l'ambizione oltre la sclerosi multipla recidivante.",
+        "en": "Ambition widens beyond relapsing MS."
+      }
+    }
+  ],
+  "file": "TGTX_2026Q3.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}

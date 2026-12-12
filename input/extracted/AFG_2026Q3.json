@@ -1,0 +1,201 @@
+{
+  "ticker": "AFG",
+  "quarter": "T3 '26",
+  "call_date": "2026-11-04",
+  "tone": 78,
+  "tone_why": {
+    "it": "Il miglior terzo trimestre della storia per questo assicuratore specializzato, con un dividendo straordinario. Utile operativo di 3,97 $ per azione (+48%) e rendimento del capitale al 26%, aiutato per 1,21 $ dalla vendita di un resort a Charleston; record anche senza questa voce. Premi netti +9%, tariffe in aumento per il 41° trimestre di fila (circa +5%) e indice combinato al 93,8%; l'auto commerciale è in utile per il terzo trimestre consecutivo. Dividendo ordinario +10,2% e dividendo straordinario di 3,50 $ per azione. Ombre: un grosso sinistro in Europa ha ridotto l'utile della divisione finanziaria, e restano le pressioni dei sinistri da trauma cumulativo nella copertura infortuni sul lavoro in California.",
+    "en": "The best third quarter in history for this specialty insurer, with a special dividend. Core operating EPS of $3.97 (+48%) and return on equity of 26%, helped by $1.21 from selling a Charleston resort; a record even without it. Net premiums +9%, rate increases for a 41st straight quarter (about +5%) and a 93.8% combined ratio; commercial auto is profitable for a third quarter in a row. Regular dividend +10.2% and a special dividend of $3.50 a share. Shadows: a large European loss cut the financial segment's profit, and cumulative-trauma claims in California workers' comp remain a pressure."
+  },
+  "guidance": [
+    {
+      "metric": {
+        "it": "Dividendo ordinario",
+        "en": "Regular dividend"
+      },
+      "value": {
+        "it": "+10,2% rispetto a 0,97 $ a trimestre",
+        "en": "+10.2% over $0.97 a quarter"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Dividendo straordinario",
+        "en": "Special dividend"
+      },
+      "value": {
+        "it": "3,50 $ per azione (circa 290 milioni), pagato il 25 novembre",
+        "en": "$3.50 a share (about $290 million), paid on 25 November"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Capitale in eccesso",
+        "en": "Excess capital"
+      },
+      "value": {
+        "it": "forte generazione fino al 2027, per acquisizioni, dividendi straordinari o riacquisti",
+        "en": "strong generation into 2027, for acquisitions, special dividends or buybacks"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Assicurazione dei raccolti",
+        "en": "Crop insurance"
+      },
+      "value": {
+        "it": "un'annata nella media, con gran parte dell'utile nel quarto trimestre",
+        "en": "an average crop year, with most profit booked in the fourth quarter"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Investimenti alternativi",
+        "en": "Alternative investments"
+      },
+      "value": {
+        "it": "rendimento medio annuo del 10% o più nel lungo periodo",
+        "en": "average annual return of 10% or better over the long term"
+      },
+      "direction": "confermata"
+    }
+  ],
+  "qa": [
+    {
+      "question": {
+        "it": "State vedendo più denunce nella copertura infortuni sul lavoro?",
+        "en": "Are you seeing more workers' comp claims?"
+      },
+      "answer_summary": {
+        "it": "Frequenza piatta o in lieve calo, tranne la California per i traumi cumulativi, dove c'è una moderata perdita tecnica.",
+        "en": "Frequency flat to slightly down, except California on cumulative trauma, where there is a moderate underwriting loss."
+      },
+      "directness": 5
+    },
+    {
+      "question": {
+        "it": "Si può mantenere una crescita dei premi a una cifra media o più?",
+        "en": "Can mid-single-digit premium growth be sustained?"
+      },
+      "answer_summary": {
+        "it": "Sì: 35 attività specializzate, non tutte legate al ciclo; raccolti, auto commerciale ed eccedenze crescono ancora.",
+        "en": "Yes: 35 specialty businesses, not all tied to the cycle; crop, commercial auto and excess liability keep growing."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Da dove viene il rilascio di riserve nelle responsabilità civili?",
+        "en": "Where did the casualty reserve release come from?"
+      },
+      "answer_summary": {
+        "it": "Meno sviluppo avverso nelle linee esposte all'inflazione legale, risultate favorevoli in netto; prudenza mantenuta sull'anno in corso.",
+        "en": "Less adverse development in social-inflation-exposed lines, which were favourable on a net basis; current-year picks stay cautious."
+      },
+      "directness": 5
+    },
+    {
+      "question": {
+        "it": "Quanto vale il grosso sinistro europeo?",
+        "en": "How big was the large European loss?"
+      },
+      "answer_summary": {
+        "it": "Nessuna cifra: un incendio con fermo attività; senza di esso l'indice combinato della divisione sarebbe sotto il 90%.",
+        "en": "No figure: a fire and business-interruption claim; without it the segment's combined ratio would be in the high 80s."
+      },
+      "directness": 2
+    },
+    {
+      "question": {
+        "it": "Quando ripartirà il mercato degli immobili residenziali in affitto?",
+        "en": "When will the multifamily market recover?"
+      },
+      "answer_summary": {
+        "it": "Più lentamente del previsto, ma siamo agli inizi della ripresa: cantieri a metà del picco del 2023 e costi di costruzione alti.",
+        "en": "More slowly than expected, but in the early stages: construction at half the 2023 peak and high building costs."
+      },
+      "directness": 4
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {
+        "it": "Risultati",
+        "en": "Results"
+      },
+      "from": {
+        "it": "risultati solidi",
+        "en": "solid results"
+      },
+      "to": {
+        "it": "utile operativo da record per un terzo trimestre",
+        "en": "record core operating earnings for a third quarter"
+      },
+      "note": {
+        "it": "Il tono è celebrativo.",
+        "en": "The tone is celebratory."
+      }
+    },
+    {
+      "topic": {
+        "it": "Auto commerciale",
+        "en": "Commercial auto"
+      },
+      "from": {
+        "it": "una linea da risanare",
+        "en": "a line to fix"
+      },
+      "to": {
+        "it": "terzo trimestre consecutivo in utile, tariffe +15%",
+        "en": "a third straight profitable quarter, rates +15%"
+      },
+      "note": {
+        "it": "Una linea problematica diventa un'opportunità di crescita.",
+        "en": "A problem line becomes a growth opportunity."
+      }
+    },
+    {
+      "topic": {
+        "it": "Tariffe",
+        "en": "Pricing"
+      },
+      "from": {
+        "it": "aumenti in rallentamento",
+        "en": "slowing rate increases"
+      },
+      "to": {
+        "it": "aumenti di nuovo in salita di circa un punto",
+        "en": "rate increases up again by about a point"
+      },
+      "note": {
+        "it": "Il ciclo dei prezzi resta favorevole.",
+        "en": "The pricing cycle stays favourable."
+      }
+    },
+    {
+      "topic": {
+        "it": "Capitale",
+        "en": "Capital"
+      },
+      "from": {
+        "it": "dividendi straordinari ricorrenti",
+        "en": "recurring special dividends"
+      },
+      "to": {
+        "it": "quasi 5 miliardi di dividendi straordinari dal 2021",
+        "en": "nearly $5 billion of special dividends since 2021"
+      },
+      "note": {
+        "it": "La restituzione di capitale resta una priorità.",
+        "en": "Returning capital stays a priority."
+      }
+    }
+  ],
+  "file": "AFG_2026Q3.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}
