@@ -1,0 +1,212 @@
+{
+  "ticker": "HCSG",
+  "quarter": "T3 '26",
+  "call_date": "2026-10-21",
+  "tone": 80,
+  "tone_why": {
+    "it": "Trimestre solido, un'acquisizione e una guida 2027 alzata. Ricavi di 480 milioni di dollari, nono aumento sequenziale in dieci trimestri, costo dei servizi all'83,2% (sotto l'obiettivo dell'86%) e utile di 0,36 $ per azione; clienti mantenuti oltre il 90%. Il 6 ottobre è arrivata NEXDINE Hospitality, ristorazione per residenze per anziani, con oltre 150 milioni di ricavi annui e utili subito in aumento. Il tribunale ha approvato la vendita di Genesis, cliente fallito: recuperati per ora 6,1 milioni dei crediti. La crescita 2027 sale da una cifra media a doppia cifra bassa, spinta anche dall'invecchiamento dei baby boomer. Il quarto trimestre peserà sulla cassa per il calendario degli stipendi.",
+    "en": "A solid quarter, an acquisition and raised 2027 guidance. Revenue of $480 million, the ninth sequential increase in ten quarters, cost of services at 83.2% (below the 86% target) and EPS of $0.36; client retention above 90%. On 6 October NEXDINE Hospitality, a senior-living dining business, was added, with over $150 million of annual revenue and immediately accretive. The court approved the sale of Genesis, a bankrupt client: $6.1 million of claims recovered so far. 2027 growth rises from mid-single digits to low double digits, also driven by ageing baby boomers. The fourth quarter will weigh on cash because of the payroll calendar."
+  },
+  "guidance": [
+    {
+      "metric": {
+        "it": "Ricavi quarto trimestre",
+        "en": "Fourth-quarter revenue"
+      },
+      "value": {
+        "it": "535-545 milioni di dollari, inclusa NEXDINE",
+        "en": "$535-545 million, including NEXDINE"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Crescita dei ricavi 2027",
+        "en": "2027 revenue growth"
+      },
+      "value": {
+        "it": "doppia cifra bassa (prima una cifra media), con crescita interna a una cifra media",
+        "en": "low double digits (previously mid-single digits), with mid-single-digit organic growth"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Costo dei servizi",
+        "en": "Cost of services"
+      },
+      "value": {
+        "it": "intorno all'86% dei ricavi",
+        "en": "around 86% of revenue"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Spese generali",
+        "en": "SG&A"
+      },
+      "value": {
+        "it": "9,5-10,5% dei ricavi, poi 8,5-9,5% nel lungo periodo",
+        "en": "9.5-10.5% of revenue, then 8.5-9.5% longer term"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Aliquota fiscale 2026",
+        "en": "2026 tax rate"
+      },
+      "value": {
+        "it": "circa 25%",
+        "en": "about 25%"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Riacquisti di azioni",
+        "en": "Share buybacks"
+      },
+      "value": {
+        "it": "75 milioni in 12 mesi; 56,6 già spesi da inizio anno",
+        "en": "$75 million over 12 months; $56.6 million spent year to date"
+      },
+      "direction": "confermata"
+    }
+  ],
+  "qa": [
+    {
+      "question": {
+        "it": "La crescita interna potrebbe accelerare oltre la cifra media?",
+        "en": "Could organic growth accelerate beyond mid-single digits?"
+      },
+      "answer_summary": {
+        "it": "La guida include crescita interna media più NEXDINE; slancio forte, ma la velocità dipende da quanti manager si formano e dai tempi dei clienti.",
+        "en": "Guidance includes mid-single-digit organic growth plus NEXDINE; momentum is strong, but pace depends on manager training and client start dates."
+      },
+      "directness": 3
+    },
+    {
+      "question": {
+        "it": "Quanto si può recuperare da Genesis oltre i 6,1 milioni?",
+        "en": "How much more can be recovered from Genesis beyond $6.1 million?"
+      },
+      "answer_summary": {
+        "it": "Possibile di più, ma mai il 100%: oggi la perdita resta oltre il 90% dell'esposizione; tempi non stimabili.",
+        "en": "More is possible, but never 100%: the write-off still exceeds 90% of exposure; timing cannot be estimated."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Perché non abbassate l'obiettivo dell'86% se siete sotto da mesi?",
+        "en": "Why not lower the 86% target if you've been below it for months?"
+      },
+      "answer_summary": {
+        "it": "Mancano dati sufficienti: crediti inesigibili e infortuni sul lavoro sono irregolari; la media dei tre anni prima era circa 87%.",
+        "en": "Not enough data: bad debt and workers' comp are lumpy; the prior three-year average was about 87%."
+      },
+      "directness": 5
+    },
+    {
+      "question": {
+        "it": "Quanto conta NEXDINE nel salto dei ricavi del quarto trimestre?",
+        "en": "How much does NEXDINE add to the fourth-quarter jump?"
+      },
+      "answer_summary": {
+        "it": "Oltre 150 milioni annui; il resto dell'aumento è crescita interna.",
+        "en": "Over $150 million a year; the rest of the increase is organic momentum."
+      },
+      "directness": 3
+    },
+    {
+      "question": {
+        "it": "Quanto peseranno ammortamenti e pagamenti differiti di NEXDINE?",
+        "en": "How much will NEXDINE amortisation and earn-out weigh?"
+      },
+      "answer_summary": {
+        "it": "Cifre non ancora pronte, al prossimo trimestre; l'operazione resta accrescitiva anche perdendo gli interessi su circa 90-100 milioni di cassa.",
+        "en": "Figures not ready yet, next quarter; the deal stays accretive even after losing interest on about $90-100 million of cash."
+      },
+      "directness": 2
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {
+        "it": "Crescita",
+        "en": "Growth"
+      },
+      "from": {
+        "it": "ripresa della crescita interna",
+        "en": "organic growth recovery"
+      },
+      "to": {
+        "it": "la svolta della crescita «pianificata e ora realizzata»",
+        "en": "the growth inflection \"we planned for and are now delivering\""
+      },
+      "note": {
+        "it": "Si dichiara raggiunto l'obiettivo di crescita.",
+        "en": "The growth goal is declared achieved."
+      }
+    },
+    {
+      "topic": {
+        "it": "Demografia",
+        "en": "Demographics"
+      },
+      "from": {
+        "it": "domanda stabile",
+        "en": "steady demand"
+      },
+      "to": {
+        "it": "una spinta demografica di decenni con i baby boomer a 80 anni",
+        "en": "a multi-decade demographic tailwind with boomers turning 80"
+      },
+      "note": {
+        "it": "Il mercato viene presentato come in espansione strutturale.",
+        "en": "The market is framed as structurally expanding."
+      }
+    },
+    {
+      "topic": {
+        "it": "Identità",
+        "en": "Identity"
+      },
+      "from": {
+        "it": "pulizie e mense per case di cura",
+        "en": "cleaning and dining for nursing homes"
+      },
+      "to": {
+        "it": "piattaforma unica di «salute e ospitalità»",
+        "en": "a unified \"health and hospitality\" platform"
+      },
+      "note": {
+        "it": "La società si allarga a residenze per anziani e università.",
+        "en": "The company widens into senior living and campuses."
+      }
+    },
+    {
+      "topic": {
+        "it": "Genesis",
+        "en": "Genesis"
+      },
+      "from": {
+        "it": "esposizione incerta a un cliente fallito",
+        "en": "uncertain exposure to a bankrupt client"
+      },
+      "to": {
+        "it": "«chiarezza sul bilancio» e un cliente più solido",
+        "en": "\"balance sheet clarity\" and a healthier client"
+      },
+      "note": {
+        "it": "Il rischio principale viene archiviato.",
+        "en": "The main risk is put to rest."
+      }
+    }
+  ],
+  "file": "HCSG_2026Q3.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}

@@ -1,0 +1,212 @@
+{
+  "ticker": "CSX",
+  "quarter": "T3 '26",
+  "call_date": "2026-10-21",
+  "tone": 80,
+  "tone_why": {
+    "it": "Trimestre forte per la ferrovia: più volumi, costi in calo e margini in netta salita. Utile di 0,57 $ per azione (+30% sul dato rettificato di un anno fa), ricavi +12% (metà per il sovrapprezzo del gasolio), volumi +5% e margine operativo al 39,1% (+420 punti base); i costi esclusi il carburante scendono del 3%. Trainano il trasporto combinato strada-ferrovia, record storico, e la scarsità di camion che spinge i clienti verso il treno; deboli i fertilizzanti (-13%). La guida dei ricavi 2026 sale a una crescita a una cifra alta, con cassa libera in aumento di oltre l'80%. Esce il capo delle operazioni e il presidente ne assume il controllo diretto; servizio migliorato ma ancora da rafforzare, con assunzioni previste nel 2027.",
+    "en": "A strong quarter for the railroad: more volume, lower costs and sharply higher margins. EPS of $0.57 (+30% on last year's adjusted figure), revenue +12% (half from fuel surcharge), volume +5% and operating margin at 39.1% (+420 basis points); non-fuel costs fall 3%. Intermodal, at an all-time record, and tight truck capacity pushing shippers to rail lead the way; fertilisers are weak (-13%). 2026 revenue guidance rises to high-single-digit growth, with free cash flow up over 80%. The operations chief retires and the CEO takes direct control; service improved but still needs strengthening, with hiring planned for 2027."
+  },
+  "guidance": [
+    {
+      "metric": {
+        "it": "Ricavi 2026",
+        "en": "2026 revenue"
+      },
+      "value": {
+        "it": "crescita a una cifra alta (prima da media ad alta)",
+        "en": "high-single-digit growth (previously mid to high)"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Margine operativo 2026",
+        "en": "2026 operating margin"
+      },
+      "value": {
+        "it": "oltre +350 punti base nell'anno",
+        "en": "over +350 basis points for the year"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Cassa libera 2026",
+        "en": "2026 free cash flow"
+      },
+      "value": {
+        "it": "crescita di oltre l'80%",
+        "en": "growth of more than 80%"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Investimenti 2026",
+        "en": "2026 capital expenditure"
+      },
+      "value": {
+        "it": "sotto i 2,4 miliardi di dollari",
+        "en": "below $2.4 billion"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Margine quarto trimestre",
+        "en": "Fourth-quarter margin"
+      },
+      "value": {
+        "it": "oltre +350 punti base sull'anno, nonostante la stagionalità invernale",
+        "en": "over +350 basis points year on year, despite winter seasonality"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Produttività 2027",
+        "en": "2027 productivity"
+      },
+      "value": {
+        "it": "oltre 100 iniziative già pronte; meno del 2026 ma «significativa»",
+        "en": "over 100 initiatives already lined up; less than 2026 but \"significant\""
+      },
+      "direction": "prima"
+    }
+  ],
+  "qa": [
+    {
+      "question": {
+        "it": "Quanto margine di produttività resta per il 2027?",
+        "en": "How much productivity is left for 2027?"
+      },
+      "answer_summary": {
+        "it": "Oltre 100 iniziative già nel piano; meno del 2026, ma comunque un numero importante. Nessuna cifra.",
+        "en": "Over 100 initiatives already in the plan; less than 2026, but still a significant number. No figure."
+      },
+      "directness": 3
+    },
+    {
+      "question": {
+        "it": "Come cambia la guida delle operazioni dopo il ritiro del responsabile?",
+        "en": "How do operations change after the COO retires?"
+      },
+      "answer_summary": {
+        "it": "I due vice continuano con le stesse responsabilità e rispondono direttamente al presidente, che ha esperienza operativa.",
+        "en": "The two deputies keep their roles and report directly to the CEO, who has an operating background."
+      },
+      "directness": 5
+    },
+    {
+      "question": {
+        "it": "Che spazio c'è per i prezzi nel 2027 con l'inflazione?",
+        "en": "What room is there for pricing in 2027 with inflation?"
+      },
+      "answer_summary": {
+        "it": "Approccio «chirurgico»; prezzi a parità di contratto più forti del 2025, con i rinnovi in accelerazione nel merci varie.",
+        "en": "A \"surgical\" approach; same-store pricing stronger than 2025, with renewals accelerating in merchandise."
+      },
+      "directness": 3
+    },
+    {
+      "question": {
+        "it": "Come si muoverà il margine dal terzo al quarto trimestre?",
+        "en": "How will the margin move from Q3 to Q4?"
+      },
+      "answer_summary": {
+        "it": "Di solito cala di 200-300 punti base per l'inverno; si cercherà di compensarne il più possibile.",
+        "en": "It usually drops 200-300 basis points for winter; the aim is to offset as much as possible."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Quanto ha pesato il gasolio sul margine del trimestre?",
+        "en": "How much did diesel weigh on the quarter's margin?"
+      },
+      "answer_summary": {
+        "it": "Poco più di 100 punti base rispetto a quanto previsto, per il picco dei prezzi.",
+        "en": "A little over 100 basis points versus plan, because of the price peak."
+      },
+      "directness": 5
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {
+        "it": "Obiettivo",
+        "en": "Goal"
+      },
+      "from": {
+        "it": "migliorare il servizio",
+        "en": "improving service"
+      },
+      "to": {
+        "it": "essere «la ferrovia migliore del Nord America»",
+        "en": "to be \"the best-performing railroad in North America\""
+      },
+      "note": {
+        "it": "Ambizione dichiarata di primato.",
+        "en": "A declared ambition to lead."
+      }
+    },
+    {
+      "topic": {
+        "it": "Volumi",
+        "en": "Volumes"
+      },
+      "from": {
+        "it": "crescita modesta nei piani",
+        "en": "modest growth in plans"
+      },
+      "to": {
+        "it": "terzo anno di fila di crescita e slancio per il 2027",
+        "en": "a third straight year of growth and momentum for 2027"
+      },
+      "note": {
+        "it": "Si comincia a contare sulla crescita dei volumi.",
+        "en": "Volume growth starts to be counted on."
+      }
+    },
+    {
+      "topic": {
+        "it": "Camion",
+        "en": "Trucking"
+      },
+      "from": {
+        "it": "concorrenza dei camion",
+        "en": "truck competition"
+      },
+      "to": {
+        "it": "camion scarsi e costosi che spingono i clienti sul treno",
+        "en": "scarce, costly trucks pushing shippers to rail"
+      },
+      "note": {
+        "it": "Il mercato dei camion diventa un vantaggio.",
+        "en": "The trucking market becomes a tailwind."
+      }
+    },
+    {
+      "topic": {
+        "it": "Personale",
+        "en": "Workforce"
+      },
+      "from": {
+        "it": "riduzione del personale",
+        "en": "headcount reduction"
+      },
+      "to": {
+        "it": "nuove assunzioni di macchinisti per sostenere la crescita",
+        "en": "new train-crew hiring to support growth"
+      },
+      "note": {
+        "it": "Si passa dai tagli al potenziamento.",
+        "en": "The shift is from cuts to building capacity."
+      }
+    }
+  ],
+  "file": "CSX_2026Q3.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}

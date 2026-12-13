@@ -1,0 +1,212 @@
+{
+  "ticker": "JNJ",
+  "quarter": "T3 '26",
+  "call_date": "2026-10-13",
+  "tone": 74,
+  "tone_why": {
+    "it": "Farmaci in forte crescita e guida alzata, ma dispositivi medici deludenti e utile contabile azzerato dall'accordo sul talco. Vendite di 25,4 miliardi di dollari (+6%), con i farmaci +7,9% (oncologia +17%, Tremfya +68%, Caplyta oltre il miliardo); i dispositivi crescono solo del 2,5%, sotto le attese, per Abiomed, la Cina e il Medio Oriente. L'utile rettificato scende a 2,59 $ per azione (-7,5%) per le acquisizioni di Firefly Bio e Cell BioMedicines; quello contabile crolla a 0,09 $ per l'accordo da 5,5 miliardi sulle cause per il talco. La società alza la guida 2026, supererà per la prima volta i 100 miliardi di vendite e conferma una crescita a doppia cifra entro fine decennio; nel 2027 le due operazioni peseranno 1,36 $ per azione.",
+    "en": "Pharma growing strongly and raised guidance, but disappointing medtech and reported earnings wiped out by the talc settlement. Sales of $25.4 billion (+6%), with pharma +7.9% (oncology +17%, Tremfya +68%, Caplyta over a billion); medtech grows only 2.5%, below expectations, on Abiomed, China and the Middle East. Adjusted EPS falls to $2.59 (-7.5%) on the Firefly Bio and Cell BioMedicines deals; reported EPS collapses to $0.09 on the $5.5 billion talc settlement. The company raises 2026 guidance, will pass $100 billion of sales for the first time and confirms double-digit growth by the end of the decade; in 2027 the two deals will cost $1.36 a share."
+  },
+  "guidance": [
+    {
+      "metric": {
+        "it": "Vendite 2026",
+        "en": "2026 sales"
+      },
+      "value": {
+        "it": "crescita operativa 6,7-7,1% (100,7 miliardi al centro), centro alzato",
+        "en": "operational growth of 6.7-7.1% ($100.7 billion at the midpoint), midpoint raised"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Utile rettificato per azione 2026",
+        "en": "2026 adjusted EPS"
+      },
+      "value": {
+        "it": "11,05-11,15 $ riportato (10,95-11,05 operativo)",
+        "en": "$11.05-11.15 reported ($10.95-11.05 operational)"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Margine operativo 2026",
+        "en": "2026 operating margin"
+      },
+      "value": {
+        "it": "calo di circa 60 punti base (prima 75), per le due acquisizioni",
+        "en": "a decline of about 60 basis points (previously 75), due to the two deals"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Cassa libera 2026",
+        "en": "2026 free cash flow"
+      },
+      "value": {
+        "it": "21 miliardi di dollari",
+        "en": "$21 billion"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Separazione degli ortopedici",
+        "en": "Orthopaedics separation"
+      },
+      "value": {
+        "it": "DePuy Synthes separata entro metà 2027, probabilmente con uno scorporo",
+        "en": "DePuy Synthes separated by mid-2027, most likely via a spin-off"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Effetto delle acquisizioni nel 2027",
+        "en": "2027 deal dilution"
+      },
+      "value": {
+        "it": "Firefly Bio e Cell BioMedicines: -1,36 $ per azione",
+        "en": "Firefly Bio and Cell BioMedicines: -$1.36 a share"
+      },
+      "direction": "prima"
+    }
+  ],
+  "qa": [
+    {
+      "question": {
+        "it": "La crescita a doppia cifra a fine decennio include acquisizioni?",
+        "en": "Does double-digit growth by decade-end include acquisitions?"
+      },
+      "answer_summary": {
+        "it": "No: si basa solo sugli investimenti interni; nei dispositivi l'urgenza è sistemare ciò che c'è.",
+        "en": "No: it rests on internal investment only; in medtech the urgency is fixing what exists."
+      },
+      "directness": 5
+    },
+    {
+      "question": {
+        "it": "Come pensare la crescita di utili e vendite nel 2027?",
+        "en": "How to think about 2027 sales and earnings growth?"
+      },
+      "answer_summary": {
+        "it": "L'utile di solito cresce un po' più delle vendite, dopo l'effetto di 1,36 $; dettagli all'incontro dell'8 dicembre.",
+        "en": "Earnings usually grow a bit faster than sales, after the $1.36 effect; details at the 8 December event."
+      },
+      "directness": 3
+    },
+    {
+      "question": {
+        "it": "Quanto vale Icotyde, il nuovo farmaco orale per la psoriasi?",
+        "en": "How big is Icotyde, the new oral psoriasis drug?"
+      },
+      "answer_summary": {
+        "it": "Oltre 20.000 pazienti e quasi 9.000 medici; sarà fra i prodotti maggiori, ma vendite non comunicate.",
+        "en": "Over 20,000 patients and nearly 9,000 prescribers; it will be among the biggest products, but sales are not disclosed."
+      },
+      "directness": 2
+    },
+    {
+      "question": {
+        "it": "Cosa non va nei dispositivi medici?",
+        "en": "What is wrong in medtech?"
+      },
+      "answer_summary": {
+        "it": "Risultati sotto gli standard: problemi fuori dagli Usa (Cina, Asia, Medio Oriente) e Abiomed; negli Usa crescita quasi al 5%.",
+        "en": "Results below standard: issues outside the US (China, Asia, Middle East) and Abiomed; US growth near 5%."
+      },
+      "directness": 5
+    },
+    {
+      "question": {
+        "it": "Quanto pesano Medio Oriente e acquisti centralizzati cinesi?",
+        "en": "How much do the Middle East and China procurement weigh?"
+      },
+      "answer_summary": {
+        "it": "Nessuna cifra; il Medio Oriente si è allargato a più paesi, ma gli ordini dovrebbero essere rinviati, non persi.",
+        "en": "No figure; the Middle East has spread to more countries, but orders should be deferred, not lost."
+      },
+      "directness": 2
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {
+        "it": "Dimensione",
+        "en": "Scale"
+      },
+      "from": {
+        "it": "crescita oltre le scadenze dei brevetti",
+        "en": "growth beyond patent expiries"
+      },
+      "to": {
+        "it": "oltre 100 miliardi di vendite per la prima volta in 140 anni",
+        "en": "over $100 billion of sales for the first time in 140 years"
+      },
+      "note": {
+        "it": "Il traguardo diventa il messaggio principale.",
+        "en": "The milestone becomes the headline."
+      }
+    },
+    {
+      "topic": {
+        "it": "Dispositivi",
+        "en": "Medtech"
+      },
+      "from": {
+        "it": "dispositivi in crescita solida",
+        "en": "steady medtech growth"
+      },
+      "to": {
+        "it": "«possiamo fare meglio e lo faremo»",
+        "en": "\"we can do better, and we absolutely will\""
+      },
+      "note": {
+        "it": "Ammissione esplicita di un trimestre deludente.",
+        "en": "An explicit admission of a disappointing quarter."
+      }
+    },
+    {
+      "topic": {
+        "it": "Oncologia",
+        "en": "Oncology"
+      },
+      "from": {
+        "it": "leader nel mieloma multiplo",
+        "en": "multiple myeloma leader"
+      },
+      "to": {
+        "it": "obiettivo di diventare la prima azienda oncologica entro il 2030, oltre 50 miliardi",
+        "en": "aiming to be the top oncology company by 2030, over $50 billion"
+      },
+      "note": {
+        "it": "Ambizione dichiarata di primato nel cancro.",
+        "en": "A declared ambition to lead in cancer."
+      }
+    },
+    {
+      "topic": {
+        "it": "Crescita",
+        "en": "Growth"
+      },
+      "from": {
+        "it": "crescita a una cifra media",
+        "en": "mid-single-digit growth"
+      },
+      "to": {
+        "it": "«una delle storie di crescita più pulite della sanità»",
+        "en": "\"one of the cleanest growth stories in health care\""
+      },
+      "note": {
+        "it": "Si presenta il gruppo come titolo di crescita.",
+        "en": "The group is pitched as a growth stock."
+      }
+    }
+  ],
+  "file": "JNJ_2026Q3.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}

@@ -1,0 +1,212 @@
+{
+  "ticker": "HAL",
+  "quarter": "T3 '26",
+  "call_date": "2026-10-20",
+  "tone": 72,
+  "tone_why": {
+    "it": "Ricavi sopra le attese e una prima guida 2027 insolitamente anticipata e positiva. Ricavi di 5,7 miliardi di dollari, margine operativo rettificato al 12,8% e utile di 0,60 $ per azione; estero +3%, Nord America -9% per una fratturazione idraulica più debole del previsto. Per il 2027 la società vede ricavi in crescita a una cifra media e margini al 15% circa (+200 punti base), per metà grazie ai tagli di costo, senza contare su una ripresa della fratturazione in Nord America, presentata come «puro rialzo». Sullo sfondo, una delle maggiori crisi di offerta di petrolio della storia, che secondo la direzione sosterrà la domanda per anni. Riapre il Venezuela; acquistate azioni per 250 milioni.",
+    "en": "Revenue above expectations and an unusually early, positive first look at 2027. Revenue of $5.7 billion, adjusted operating margin of 12.8% and EPS of $0.60; international +3%, North America -9% as fracking was weaker than expected. For 2027 the company sees mid-single-digit revenue growth and margins of about 15% (+200 basis points), half from cost cuts, without counting on a North American frac recovery, presented as \"purely upside\". In the background, one of the largest oil supply disruptions in history, which management says will support demand for years. Venezuela reopens; $250 million of shares bought back."
+  },
+  "guidance": [
+    {
+      "metric": {
+        "it": "Ricavi 2027",
+        "en": "2027 revenue"
+      },
+      "value": {
+        "it": "crescita a una cifra media, con Nord America piatto e Medio Oriente come nel secondo semestre 2026",
+        "en": "mid-single-digit growth, with flat North America and Middle East at the H2 2026 level"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Margine operativo 2027",
+        "en": "2027 operating margin"
+      },
+      "value": {
+        "it": "circa 15% (+200 punti base), per metà da 250-300 milioni di risparmi",
+        "en": "about 15% (+200 basis points), half from $250-300 million of savings"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Quarto trimestre 2026",
+        "en": "Fourth quarter 2026"
+      },
+      "value": {
+        "it": "ricavi circa 5,7 miliardi, utile per azione 0,62-0,64 $",
+        "en": "revenue about $5.7 billion, EPS $0.62-0.64"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Cassa libera 2026",
+        "en": "2026 free cash flow"
+      },
+      "value": {
+        "it": "circa 1,6 miliardi di dollari",
+        "en": "about $1.6 billion"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Investimenti 2026",
+        "en": "2026 capital expenditure"
+      },
+      "value": {
+        "it": "circa 1,1 miliardi di dollari",
+        "en": "about $1.1 billion"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Motori di crescita internazionali",
+        "en": "International growth engines"
+      },
+      "value": {
+        "it": "3 miliardi di ricavi annui in più entro il 2028, in anticipo sui tempi",
+        "en": "$3 billion of added annual revenue by 2028, ahead of schedule"
+      },
+      "direction": "confermata"
+    }
+  ],
+  "qa": [
+    {
+      "question": {
+        "it": "Da dove vengono i 200 punti base di margine in più?",
+        "en": "Where do the 200 basis points of margin come from?"
+      },
+      "answer_summary": {
+        "it": "Circa metà da tagli di costo (100-150 milioni) e fine dei costi del nuovo sistema SAP (120-150 milioni); il resto da margini del 20-30% sui ricavi aggiuntivi.",
+        "en": "About half from cost cuts ($100-150 million) and the end of SAP system costs ($120-150 million); the rest from 20-30% incrementals on added revenue."
+      },
+      "directness": 5
+    },
+    {
+      "question": {
+        "it": "Perché date indicazioni sul 2027 così presto?",
+        "en": "Why give a 2027 view so early?"
+      },
+      "answer_summary": {
+        "it": "Per mostrare che i margini saliranno anche senza la ripresa della fratturazione in Nord America; fiducia in estero, tecnologia e costi.",
+        "en": "To show margins will rise even without a North American frac recovery; confidence in international, technology and costs."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Quando la ripresa delle trivelle diventerà domanda di fratturazione?",
+        "en": "When will the rig rebound turn into frac demand?"
+      },
+      "answer_summary": {
+        "it": "Segnali concreti: gare con un solo concorrente, flotte rinnovate a prezzi più alti; i grandi clienti stanno pianificando il 2027.",
+        "en": "Concrete signs: tenders with one bidder, fleets renewed at higher prices; big customers are planning 2027."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Se il conflitto in Medio Oriente finisse, quanto crescereste?",
+        "en": "If the Middle East conflict ended, how much would you grow?"
+      },
+      "answer_summary": {
+        "it": "Crescita solida, ma non quantificabile; la guida si basa solo su ciò che si vede oggi.",
+        "en": "Solid growth, but not quantifiable; guidance only reflects what is visible today."
+      },
+      "directness": 2
+    },
+    {
+      "question": {
+        "it": "Quanto può valere il Venezuela?",
+        "en": "How big could Venezuela be?"
+      },
+      "answer_summary": {
+        "it": "Prima dell'uscita valeva oltre 5 miliardi; tornerà un paese importante, ma non subito.",
+        "en": "Before leaving it was over $5 billion; it will become a sizable country again, but not overnight."
+      },
+      "directness": 4
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {
+        "it": "Mercato",
+        "en": "Market"
+      },
+      "from": {
+        "it": "attività internazionale stabile",
+        "en": "steady international activity"
+      },
+      "to": {
+        "it": "«una delle più grandi crisi energetiche della storia» e domanda per più anni",
+        "en": "\"one of the largest energy disruptions in history\" and multiyear demand"
+      },
+      "note": {
+        "it": "Si prepara un ciclo espansivo.",
+        "en": "An upcycle is being framed."
+      }
+    },
+    {
+      "topic": {
+        "it": "Fratturazione Usa",
+        "en": "US fracking"
+      },
+      "from": {
+        "it": "ripresa attesa del mercato",
+        "en": "an expected market recovery"
+      },
+      "to": {
+        "it": "una ripresa che è «puro rialzo» e non serve al piano",
+        "en": "a recovery that is \"purely upside\" and not needed for the plan"
+      },
+      "note": {
+        "it": "Il piano non dipende più dal Nord America.",
+        "en": "The plan no longer depends on North America."
+      }
+    },
+    {
+      "topic": {
+        "it": "Margini",
+        "en": "Margins"
+      },
+      "from": {
+        "it": "margini da migliorare",
+        "en": "margins to improve"
+      },
+      "to": {
+        "it": "«non mi piace dove sono i margini oggi»",
+        "en": "\"I do not like where margins are today\""
+      },
+      "note": {
+        "it": "Ammissione esplicita e impegno al recupero.",
+        "en": "Explicit admission and commitment to recovery."
+      }
+    },
+    {
+      "topic": {
+        "it": "Prezzi",
+        "en": "Pricing"
+      },
+      "from": {
+        "it": "prezzi sotto pressione",
+        "en": "pricing under pressure"
+      },
+      "to": {
+        "it": "mercato «stretto», attrezzature contese fra clienti",
+        "en": "a \"tight\" market, with tools contested between customers"
+      },
+      "note": {
+        "it": "Il potere di prezzo torna dalla parte dei fornitori.",
+        "en": "Pricing power swings back to suppliers."
+      }
+    }
+  ],
+  "file": "HAL_2026Q3.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}

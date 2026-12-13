@@ -1,0 +1,212 @@
+{
+  "ticker": "CI",
+  "quarter": "T3 '26",
+  "call_date": "2026-11-05",
+  "tone": 70,
+  "tone_why": {
+    "it": "Trimestre solido e guida alzata, ma il 2027 parte da una base più bassa. Ricavi rettificati di 73,8 miliardi di dollari e utile di 7,98 $ per azione; la parte assicurativa (+15% di utile) e i farmaci specialistici (+15%) trainano, mentre la gestione delle prescrizioni è in transizione verso il nuovo modello Signature, senza sconti nascosti, che partirà davvero nel 2028. L'utile per azione 2026 sale ad almeno 30,60 $; per il 2027 Cigna promette almeno +10%, ma su una base di circa 30 $ per l'uscita dal mercato dell'Obamacare, con la gestione delle prescrizioni in calo per sconti dei produttori più bassi e minore copertura dei farmaci GLP-1 per il peso. Debito in calo verso il 40% del capitale; piano di risparmi da 3 miliardi entro il 2030.",
+    "en": "A solid quarter and raised guidance, but 2027 starts from a lower base. Adjusted revenue of $73.8 billion and EPS of $7.98; insurance (+15% earnings) and specialty pharmacy (+15%) lead, while pharmacy benefit management transitions to the new rebate-free Signature model, which will truly launch in 2028. 2026 EPS rises to at least $30.60; for 2027 Cigna promises at least +10%, but on a base of about $30 because of the ACA exchange exit, with pharmacy benefits down on lower manufacturer rebates and less GLP-1 weight-loss coverage. Debt falling toward 40% of capital; a $3 billion savings plan by 2030."
+  },
+  "guidance": [
+    {
+      "metric": {
+        "it": "Utile rettificato per azione 2026",
+        "en": "2026 adjusted EPS"
+      },
+      "value": {
+        "it": "almeno 30,60 $",
+        "en": "at least $30.60"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Utile Cigna Healthcare 2026",
+        "en": "2026 Cigna Healthcare earnings"
+      },
+      "value": {
+        "it": "almeno 4,6 miliardi di dollari prima delle imposte",
+        "en": "at least $4.6 billion pre-tax"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Utile Evernorth 2026",
+        "en": "2026 Evernorth earnings"
+      },
+      "value": {
+        "it": "almeno 6,9 miliardi di dollari prima delle imposte",
+        "en": "at least $6.9 billion pre-tax"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Utile per azione 2027",
+        "en": "2027 EPS"
+      },
+      "value": {
+        "it": "almeno +10% su una base di circa 30 $ (senza l'Obamacare)",
+        "en": "at least +10% on a base of about $30 (excluding ACA exchanges)"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Evernorth 2027",
+        "en": "2027 Evernorth"
+      },
+      "value": {
+        "it": "utile in crescita a una cifra bassa; gestione prescrizioni in calo a una cifra",
+        "en": "earnings up low single digits; pharmacy benefits down single digits"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Obiettivo 2030",
+        "en": "2030 target"
+      },
+      "value": {
+        "it": "utile per azione di almeno 45 $ e 3 miliardi di risparmi lordi",
+        "en": "EPS of at least $45 and $3 billion of gross savings"
+      },
+      "direction": "confermata"
+    }
+  ],
+  "qa": [
+    {
+      "question": {
+        "it": "Come procede il nuovo modello Signature e cosa cambia nel 2027?",
+        "en": "How is the Signature model progressing and what changes in 2027?"
+      },
+      "answer_summary": {
+        "it": "Progettazione finita, contratti con produttori e farmacie in corso; parte sul portafoglio assicurato a gennaio, adozione ampia nel 2028.",
+        "en": "Design done, manufacturer and pharmacy contracts under way; starts on the insured book in January, broad adoption in 2028."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Quanto pesa l'uscita dall'Obamacare e quanto si recupera?",
+        "en": "How much does the ACA exit weigh and how much comes back?"
+      },
+      "answer_summary": {
+        "it": "Circa 200 milioni tra margini persi e costi residui; nel 2028 si punta a eliminare i costi rimasti.",
+        "en": "About $200 million between lost margin and stranded costs; 2028 aims to remove the remaining costs."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Quanto pesano i tre ostacoli del 2027?",
+        "en": "How big are the three 2027 headwinds?"
+      },
+      "answer_summary": {
+        "it": "Cifre solo al quarto trimestre; sconti dei produttori e farmaci GLP-1 pesano più o meno uguale.",
+        "en": "Figures only in Q4; rebates and GLP-1s weigh roughly equally."
+      },
+      "directness": 2
+    },
+    {
+      "question": {
+        "it": "Quanti risparmi del piano da 3 miliardi arrivano nel 2027?",
+        "en": "How much of the $3 billion plan lands in 2027?"
+      },
+      "answer_summary": {
+        "it": "Nessuna cifra annua: 70-80% da automazione e personale, il resto dai fornitori; una parte sarà reinvestita.",
+        "en": "No annual figure: 70-80% from automation and talent, the rest from vendors; part will be reinvested."
+      },
+      "directness": 2
+    },
+    {
+      "question": {
+        "it": "Le nuove regole sul 340B vi danneggiano?",
+        "en": "Do the new 340B rules hurt you?"
+      },
+      "answer_summary": {
+        "it": "Poco: Accredo ha molte meno farmacie coinvolte dei grandi gruppi; una leggera pressione nel 2027, compensata dal resto.",
+        "en": "Little: Accredo has far fewer contract pharmacies than big chains; slight 2027 pressure, offset elsewhere."
+      },
+      "directness": 4
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {
+        "it": "Visione",
+        "en": "Vision"
+      },
+      "from": {
+        "it": "società sanitaria integrata",
+        "en": "an integrated health company"
+      },
+      "to": {
+        "it": "«Lead to 1»: personalizzazione su scala per i pazienti più complessi",
+        "en": "\"Lead to 1\": personalisation at scale for the most complex patients"
+      },
+      "note": {
+        "it": "Nuovo racconto strategico dopo l'incontro con gli investitori.",
+        "en": "A new strategic narrative after Investor Day."
+      }
+    },
+    {
+      "topic": {
+        "it": "Prescrizioni",
+        "en": "Pharmacy benefits"
+      },
+      "from": {
+        "it": "modello basato sugli sconti dei produttori",
+        "en": "a rebate-based model"
+      },
+      "to": {
+        "it": "anni «di transizione» verso un modello a commissione fissa",
+        "en": "\"transitional\" years toward a fixed-fee model"
+      },
+      "note": {
+        "it": "Si ammette un biennio debole nella gestione delle prescrizioni.",
+        "en": "A weak two years in pharmacy benefits is admitted."
+      }
+    },
+    {
+      "topic": {
+        "it": "2027",
+        "en": "2027"
+      },
+      "from": {
+        "it": "crescita sull'utile riportato",
+        "en": "growth on reported earnings"
+      },
+      "to": {
+        "it": "crescita su una base «prudente» di circa 30 $",
+        "en": "growth on a \"prudent\" base of about $30"
+      },
+      "note": {
+        "it": "La base viene abbassata prima della guida ufficiale.",
+        "en": "The base is lowered ahead of formal guidance."
+      }
+    },
+    {
+      "topic": {
+        "it": "Integrazione",
+        "en": "Integration"
+      },
+      "from": {
+        "it": "assicurazione e farmacia insieme",
+        "en": "insurance and pharmacy together"
+      },
+      "to": {
+        "it": "la composizione attuale del gruppo è «ottimale» nonostante le pressioni politiche",
+        "en": "the current composition is \"optimal\" despite political pressure"
+      },
+      "note": {
+        "it": "Difesa del modello integrato contro i regolatori.",
+        "en": "The integrated model is defended against regulators."
+      }
+    }
+  ],
+  "file": "CI_2026Q3.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}

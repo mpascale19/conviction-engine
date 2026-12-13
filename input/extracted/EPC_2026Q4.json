@@ -1,0 +1,212 @@
+{
+  "ticker": "EPC",
+  "quarter": "T4 '26 (anno fiscale)",
+  "call_date": "2026-11-12",
+  "tone": 64,
+  "tone_why": {
+    "it": "Un buon finale d'anno e un 2027 di crescita modesta, con un ritardo sui risparmi. Nel quarto trimestre vendite organiche +3,1%, margine lordo +510 punti base e utile rettificato di 0,78 $ per azione contro 0,52; nell'anno utile per azione +6,6% a 1,93 $. Crescono i prodotti per la cura maschile (Cremo +50%) e i rasoi di marca, mentre calano i rasoi a marchio dei distributori per i problemi di produzione legati all'accorpamento degli stabilimenti. Per il 2027 la società prevede vendite +1-3% e utile per azione 1,85-2,15 $ (circa +3,5% al centro), con più pubblicità e forte inflazione energetica; l'accorpamento slitta di sei mesi e i risparmi arriveranno solo nel 2028. Debito a 3,4 volte l'EBITDA.",
+    "en": "A good year-end and a modest-growth 2027, with a delay in savings. In the fourth quarter organic sales +3.1%, gross margin +510 basis points and adjusted EPS of $0.78 versus $0.52; for the year EPS +6.6% to $1.93. Men's grooming (Cremo +50%) and branded razors grow, while private-label razors fall because of production problems tied to the plant consolidation. For 2027 the company expects sales +1-3% and EPS of $1.85-2.15 (about +3.5% at the midpoint), with more advertising and heavy energy inflation; the consolidation slips six months and savings will come only in 2028. Debt at 3.4 times EBITDA."
+  },
+  "guidance": [
+    {
+      "metric": {
+        "it": "Vendite organiche 2027",
+        "en": "Fiscal 2027 organic sales"
+      },
+      "value": {
+        "it": "+1-3%, primo trimestre fermo o -1%",
+        "en": "+1-3%, first quarter flat to -1%"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Utile operativo rettificato 2027",
+        "en": "Fiscal 2027 adjusted operating profit"
+      },
+      "value": {
+        "it": "circa +10%, margine +70 punti base",
+        "en": "about +10%, margin +70 basis points"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Utile rettificato per azione 2027",
+        "en": "Fiscal 2027 adjusted EPS"
+      },
+      "value": {
+        "it": "1,85-2,15 $, circa 80% nel secondo semestre",
+        "en": "$1.85-2.15, about 80% in the second half"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "EBITDA rettificato 2027",
+        "en": "Fiscal 2027 adjusted EBITDA"
+      },
+      "value": {
+        "it": "250-270 milioni di dollari",
+        "en": "$250-270 million"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Cassa libera rettificata 2027",
+        "en": "Fiscal 2027 adjusted free cash flow"
+      },
+      "value": {
+        "it": "100-120 milioni di dollari, con circa 55 milioni di costi di ristrutturazione",
+        "en": "$100-120 million, with about $55 million of restructuring charges"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Risparmi dall'accorpamento degli stabilimenti",
+        "en": "Plant consolidation savings"
+      },
+      "value": {
+        "it": "slittamento di circa sei mesi: risparmi solo dal 2028",
+        "en": "delayed by about six months: savings only from fiscal 2028"
+      },
+      "direction": "ridotta"
+    }
+  ],
+  "qa": [
+    {
+      "question": {
+        "it": "Che consumatore avete messo nella guida?",
+        "en": "What consumer is built into the guidance?"
+      },
+      "answer_summary": {
+        "it": "Categorie stabili come negli ultimi 6-12 mesi; consumatori sotto pressione e distributori poco disposti ad accettare aumenti di prezzo.",
+        "en": "Categories steady as in the last 6-12 months; stretched consumers and retailers unwilling to accept price increases."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Fin dove possono arrivare i margini nel lungo periodo?",
+        "en": "How far can margins go over the long term?"
+      },
+      "answer_summary": {
+        "it": "Tre leve: prezzi, costo del venduto con l'accorpamento, spese generali; c'è un obiettivo interno ma non viene comunicato.",
+        "en": "Three levers: pricing, cost of goods with the consolidation, SG&A; there is an internal target but it is not disclosed."
+      },
+      "directness": 2
+    },
+    {
+      "question": {
+        "it": "Quanta inflazione c'è nella guida?",
+        "en": "How much inflation is built into guidance?"
+      },
+      "answer_summary": {
+        "it": "Circa 300 punti base (inflazione di fondo, dazi, petrolio intorno a metà degli 80 dollari), compensati da oltre 250 di produttività.",
+        "en": "About 300 basis points (core inflation, tariffs, oil in the mid-80s), offset by over 250 of productivity."
+      },
+      "directness": 5
+    },
+    {
+      "question": {
+        "it": "Quando finiranno i problemi di produzione dei rasoi a marchio dei distributori?",
+        "en": "When will the private-label razor supply problems end?"
+      },
+      "answer_summary": {
+        "it": "Il primo trimestre è il più colpito, poi miglioramento; ritorno alla crescita nella seconda metà del 2027. Accorpamento a metà strada.",
+        "en": "The first quarter is the worst, then improvement; return to growth in the second half of 2027. Consolidation halfway done."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "La spesa in pubblicità al 13% è il livello giusto?",
+        "en": "Is 13% advertising spend the right level?"
+      },
+      "answer_summary": {
+        "it": "Nessun obiettivo fisso; dopo il 2027 l'aumento rallenterà e conterà il rendimento della spesa.",
+        "en": "No fixed target; after 2027 the step-up will moderate and return on spend will matter."
+      },
+      "directness": 3
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {
+        "it": "Crescita",
+        "en": "Growth"
+      },
+      "from": {
+        "it": "ritorno alla crescita da dimostrare",
+        "en": "a return to growth still to prove"
+      },
+      "to": {
+        "it": "«tutto sta crescendo»: marchi, segmenti e aree geografiche",
+        "en": "\"everything is growing\": brands, segments and regions"
+      },
+      "note": {
+        "it": "Si rivendica una crescita diffusa.",
+        "en": "Broad-based growth is claimed."
+      }
+    },
+    {
+      "topic": {
+        "it": "Stabilimenti",
+        "en": "Plants"
+      },
+      "from": {
+        "it": "accorpamento in corso secondo i piani",
+        "en": "consolidation on plan"
+      },
+      "to": {
+        "it": "accorpamento «più difficile del previsto», sei mesi di ritardo",
+        "en": "consolidation \"more challenging than anticipated\", six months late"
+      },
+      "note": {
+        "it": "Ammissione di un ritardo operativo.",
+        "en": "An operational delay is admitted."
+      }
+    },
+    {
+      "topic": {
+        "it": "Promozioni",
+        "en": "Promotions"
+      },
+      "from": {
+        "it": "buoni sconto e promozioni",
+        "en": "coupons and promotions"
+      },
+      "to": {
+        "it": "investimento costante sul marchio e meno buoni sconto",
+        "en": "always-on brand investment and fewer coupons"
+      },
+      "note": {
+        "it": "Cambia il modo di spendere per il marketing.",
+        "en": "Marketing spend changes shape."
+      }
+    },
+    {
+      "topic": {
+        "it": "Portafoglio",
+        "en": "Portfolio"
+      },
+      "from": {
+        "it": "un insieme di marchi diversi",
+        "en": "a mix of different brands"
+      },
+      "to": {
+        "it": "un unico scopo: «nutrire, proteggere ed elevare la pelle»",
+        "en": "one purpose: \"nurturing, protecting and elevating skin\""
+      },
+      "note": {
+        "it": "Dopo la cessione dell'igiene femminile, un'identità più semplice.",
+        "en": "After the feminine care sale, a simpler identity."
+      }
+    }
+  ],
+  "file": "EPC_2026Q4.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}

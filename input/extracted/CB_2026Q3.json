@@ -1,0 +1,201 @@
+{
+  "ticker": "CB",
+  "quarter": "T3 '26",
+  "call_date": "2026-10-20",
+  "tone": 72,
+  "tone_why": {
+    "it": "Utile per azione record, margini tecnici molto alti, ma premi quasi fermi in un mercato che si fa più competitivo. Utile operativo di 2,98 miliardi di dollari, 7,66 $ per azione (record), indice combinato all'84,1% e reddito da investimenti record di 1,89 miliardi; nei nove mesi utile per azione +24,5%. I premi danni crescono solo dell'1,9%: Chubb rinuncia a coperture immobiliari e finanziarie in Nord America a prezzi giudicati inadeguati, mentre l'estero cresce del 6,7% e la vita in Asia del 15,5%. Il rialzo dei tassi aumenta i rendimenti (nuovi investimenti al 6,2%) ma produce 4,5 miliardi di minusvalenze contabili, definite «effimere». Il presidente avverte sulla troppa capacità «ingenua» che entra nel settore.",
+    "en": "Record EPS and very high underwriting margins, but premiums nearly flat in an increasingly competitive market. Core operating income of $2.98 billion, a record $7.66 a share, an 84.1% combined ratio and record net investment income of $1.89 billion; nine-month EPS +24.5%. P&C premiums grow only 1.9%: Chubb walks away from North American property and financial lines at inadequate prices, while international grows 6.7% and Asian life 15.5%. Rising rates lift yields (new money at 6.2%) but create $4.5 billion of mark-to-market losses, called \"ephemeral\". The chairman warns about too much \"naive\" capacity entering the industry."
+  },
+  "guidance": [
+    {
+      "metric": {
+        "it": "Crescita Nord America commerciale",
+        "en": "North America Commercial growth"
+      },
+      "value": {
+        "it": "in miglioramento «significativo» nei prossimi trimestri",
+        "en": "to improve \"materially\" in coming quarters"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Aliquota fiscale operativa 2026",
+        "en": "2026 core operating tax rate"
+      },
+      "value": {
+        "it": "19,5-20%",
+        "en": "19.5-20%"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Vendita di USI ad Aon",
+        "en": "Sale of USI to Aon"
+      },
+      "value": {
+        "it": "plusvalenza attesa di 460 milioni su un investimento di 740",
+        "en": "expected gain of $460 million on a $740 million investment"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Valore contabile tangibile",
+        "en": "Tangible book value"
+      },
+      "value": {
+        "it": "crescita a doppia cifra nel medio periodo, al netto di catastrofi e cambi",
+        "en": "double-digit growth over the medium term, catastrophes and FX aside"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Restituzione del capitale",
+        "en": "Capital return"
+      },
+      "value": {
+        "it": "circa il 50% degli utili, come esito e non come regola",
+        "en": "around 50% of earnings, as an outcome rather than a rule"
+      },
+      "direction": "confermata"
+    }
+  ],
+  "qa": [
+    {
+      "question": {
+        "it": "Come pensate di assicurare i rischi legati all'intelligenza artificiale?",
+        "en": "How will you insure AI liability?"
+      },
+      "answer_summary": {
+        "it": "Un rischio nuovo non previsto oggi nelle polizze: chiarimenti, esclusioni e coperture dedicate, con standard di certificazione dei modelli.",
+        "en": "A new exposure not contemplated today: clarifications, exclusions and dedicated coverages, with model certification standards."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Il capitale alternativo che entra nel settore pesa sul mercato?",
+        "en": "Is alternative capital entering the industry affecting the market?"
+      },
+      "answer_summary": {
+        "it": "Sì: squilibra domanda e offerta; molta di quella capacità è «ingenua» e non capisce il rapporto fra prezzi e costo dei sinistri.",
+        "en": "Yes: it unbalances supply and demand; much of that capacity is \"naive\" and does not understand pricing versus loss costs."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Quanto manca alla fine delle uscite da immobili e linee finanziarie?",
+        "en": "How far along are the property and financial-lines exits?"
+      },
+      "answer_summary": {
+        "it": "Nessun dettaglio in più: «bel tentativo».",
+        "en": "No further detail: \"nice try\"."
+      },
+      "directness": 1
+    },
+    {
+      "question": {
+        "it": "Come cambierà il margine in Nord America con meno immobili?",
+        "en": "How will the North American margin move with less property?"
+      },
+      "answer_summary": {
+        "it": "Nessuna guida sui margini; il peggioramento è solo effetto del minor peso degli immobili.",
+        "en": "No margin guidance; the deterioration is only the lower weight of property."
+      },
+      "directness": 2
+    },
+    {
+      "question": {
+        "it": "Come userete il capitale in questo mercato?",
+        "en": "How will you use capital in this market?"
+      },
+      "answer_summary": {
+        "it": "Circa metà torna agli azionisti; il resto è tenuto per rischio e opportunità, ben remunerato dagli investimenti; nessuna acquisizione in vista.",
+        "en": "About half returns to shareholders; the rest is held for risk and opportunity, well paid by investments; no acquisition on the horizon."
+      },
+      "directness": 4
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {
+        "it": "Mercato",
+        "en": "Market"
+      },
+      "from": {
+        "it": "prezzi in calo negli immobili",
+        "en": "falling property prices"
+      },
+      "to": {
+        "it": "concorrenza che si estende alle responsabilità civili, prezzi sotto il costo dei sinistri",
+        "en": "competition spreading to casualty, pricing below loss costs"
+      },
+      "note": {
+        "it": "Si ammette un ammorbidimento più ampio del mercato.",
+        "en": "A broader market softening is admitted."
+      }
+    },
+    {
+      "topic": {
+        "it": "Capitale",
+        "en": "Capital"
+      },
+      "from": {
+        "it": "concorrenti tradizionali",
+        "en": "traditional competitors"
+      },
+      "to": {
+        "it": "capacità «affamata ed estremamente ingenua»",
+        "en": "\"hungry and extremely naive capacity\""
+      },
+      "note": {
+        "it": "Critica diretta a nuovi capitali e strutture.",
+        "en": "Direct criticism of new capital and structures."
+      }
+    },
+    {
+      "topic": {
+        "it": "Tassi",
+        "en": "Rates"
+      },
+      "from": {
+        "it": "tassi come rischio sulle valutazioni",
+        "en": "rates as a valuation risk"
+      },
+      "to": {
+        "it": "minusvalenze «effimere» e nuovi investimenti al 6,2%",
+        "en": "\"ephemeral\" losses and new money at 6.2%"
+      },
+      "note": {
+        "it": "Il rialzo dei tassi viene presentato come un vantaggio.",
+        "en": "Rising rates are framed as a benefit."
+      }
+    },
+    {
+      "topic": {
+        "it": "Asia",
+        "en": "Asia"
+      },
+      "from": {
+        "it": "crescita regionale",
+        "en": "regional growth"
+      },
+      "to": {
+        "it": "«ottimista sull'Asia» nel breve, medio e lungo periodo",
+        "en": "\"bullish on Asia\" in the short, medium and long term"
+      },
+      "note": {
+        "it": "L'Asia diventa un pilastro esplicito della crescita.",
+        "en": "Asia becomes an explicit growth pillar."
+      }
+    }
+  ],
+  "file": "CB_2026Q3.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}
