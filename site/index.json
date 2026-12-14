@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-14T11:13:49+00:00",
- "changed_at": "2026-12-14T11:13:49+00:00",
+ "generated_at": "2026-12-14T13:10:20+00:00",
+ "changed_at": "2026-12-14T13:10:20+00:00",
  "groups": [
   {
    "nome": {
@@ -366,7 +366,7 @@
    {
     "id": "guid",
     "n": 139,
-    "rho": 0.612,
+    "rho": 0.613,
     "shift": 4.4
    },
    {
@@ -21947,7 +21947,7 @@
     ],
     "score": 13.7,
     "nc": 15,
-    "last": "2026-12-09"
+    "last": "2026-12-11"
    },
    {
     "k": "coliseum-capital-management-llc",
@@ -28555,11 +28555,11 @@
  },
  "statements": {
   "companies": 399,
-  "releases": 27178,
+  "releases": 27179,
   "with_quotes": 16816,
   "from": "2016-11-29",
   "pending": 0,
-  "updated": "2026-12-14T09:23:09+00:00",
+  "updated": "2026-12-14T11:43:01+00:00",
   "now": {
    "up": 58,
    "down": 65,
@@ -32195,6 +32195,45 @@
    }
   },
   {
+   "ticker": "MTDR",
+   "name": "Matador Resources Co",
+   "group": {
+    "it": "Medie capitalizzazioni USA",
+    "en": "US mid caps"
+   },
+   "score": 56,
+   "verdict": {
+    "it": "Leggermente rialzista",
+    "en": "Mildly bullish"
+   },
+   "confidence": "Alta",
+   "covered_pct": 100,
+   "driver": {
+    "name": {
+     "it": "Guidance e tono",
+     "en": "Guidance and tone"
+    },
+    "up": true
+   },
+   "last": {
+    "d": "2026-12-11",
+    "c": 42.61,
+    "v": 2417200
+   },
+   "tx": 825,
+   "buyers": 10,
+   "sellers": 0,
+   "net_musd": 2.373,
+   "cluster": true,
+   "errors": 0,
+   "next_report": null,
+   "hq": {
+    "city": "Dallas",
+    "st": "TX",
+    "country": "United States"
+   }
+  },
+  {
    "ticker": "UFCS",
    "name": "UNITED FIRE GROUP INC",
    "group": {
@@ -33010,45 +33049,6 @@
    "hq": {
     "city": "Winchester",
     "st": "VA",
-    "country": "United States"
-   }
-  },
-  {
-   "ticker": "MTDR",
-   "name": "Matador Resources Co",
-   "group": {
-    "it": "Medie capitalizzazioni USA",
-    "en": "US mid caps"
-   },
-   "score": 55,
-   "verdict": {
-    "it": "Leggermente rialzista",
-    "en": "Mildly bullish"
-   },
-   "confidence": "Alta",
-   "covered_pct": 100,
-   "driver": {
-    "name": {
-     "it": "Guidance e tono",
-     "en": "Guidance and tone"
-    },
-    "up": true
-   },
-   "last": {
-    "d": "2026-12-11",
-    "c": 42.61,
-    "v": 2417200
-   },
-   "tx": 823,
-   "buyers": 10,
-   "sellers": 0,
-   "net_musd": 1.732,
-   "cluster": true,
-   "errors": 0,
-   "next_report": null,
-   "hq": {
-    "city": "Dallas",
-    "st": "TX",
     "country": "United States"
    }
   },
@@ -44984,7 +44984,7 @@
   }
  ],
  "errors": [
-  "Prezzi di VAL: nessuna fonte di prezzi ha risposto -> yahoo: solo 2 righe utili; yahoo-2: solo 2 righe utili; stooq: solo 0 righe utili",
+  "Prezzi di VAL: nessuna fonte di prezzi ha risposto -> yahoo: solo 2 righe utili; yahoo-2: solo 2 righe utili; stooq: richiesta fallita: HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/d/l/?s=val.us&i=d (Caused by ConnectTimeoutError(<HTTPSConnection(host='stooq.com', port=443) at 0x71a6583605c0>, 'Connection to stooq.com timed out. (connect timeout=30)'))",
   "SUPN non compare fra i titoli quotati nell'elenco Alpha Vantage del 2026-12-09: controlla se è stato tolto dalla borsa o ha cambiato ticker, e nel caso sostituiscilo in config.json.",
   "VAL non compare fra i titoli quotati nell'elenco Alpha Vantage del 2026-12-09: controlla se è stato tolto dalla borsa o ha cambiato ticker, e nel caso sostituiscilo in config.json."
  ]
