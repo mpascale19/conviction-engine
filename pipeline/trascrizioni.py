@@ -47,7 +47,7 @@ import os
 import time
 from datetime import date, timedelta
 
-from . import alphavantage
+from . import alphavantage, calltest
 
 AV = "https://www.alphavantage.co/query"
 PER_DAY = 25
@@ -321,6 +321,7 @@ def main():
         log.append("ANNO  chiusura dell'anno fiscale corretta per " + ", ".join(fixed) +
                    ": le loro call vuote si chiedono di nuovo")
     used, got = av_used, 0
+    diz = calltest.load_dict()          # il tono col dizionario di ogni call arrivata (calltest.py)
     for t, day in ([] if stopped else wanted(index, cards, have, a.per_company)):
         if used >= a.limit:
             break
@@ -347,6 +348,7 @@ def main():
             if rows:
                 name = (cards[t].get("company") or {}).get("name") or t
                 to_docx(os.path.join(a.out, f"{t}_{lab}.docx"), t, name, lab, day, rows)
+                diz[calltest.dict_key(t, day)] = calltest.counts_of_rows(rows)
                 state.setdefault("done", []).append([t, day])
                 got += 1
                 log.append(f"OK    {t} {lab} (call del {day}): {len(rows)} interventi")
@@ -357,14 +359,45 @@ def main():
                            f"({empty[f'{t}|{day}']} di {EMPTY_TRIES} tentativi)")
         except Limit as e:
             log.append(f"STOP  Alpha Vantage: {e}")
+            stopped = True
             break
         except Exception as e:            # un'azienda che non va non ferma le altre
             log.append(f"ERR   {t} call del {day}: {str(e)[:200]}")
 
+    # Con le richieste che avanzano, il tono col dizionario delle call già estratte che
+    # non ce l'hanno ancora (arrivate prima del 15 dicembre 2026): si conta e basta,
+    # niente Word. Dalla più recente.
+    filled = 0
+    if not stopped and used < a.limit:
+        missing = sorted(((t, day) for t, day in extracted_pairs("input/extracted", cards, fy_end)
+                          if calltest.dict_key(t, day) not in diz
+                          and empty.get(f"{t}|{day}|diz", 0) < EMPTY_TRIES),
+                         key=lambda x: x[1], reverse=True)
+        for t, day in missing:
+            if used >= a.limit:
+                break
+            try:
+                lab = fiscal_label(day, fy_end.get(t, 12))
+                used += 1
+                rows = fetch(t, lab, key)
+                time.sleep(1.5)
+                if rows and call_matches(rows, lab):
+                    diz[calltest.dict_key(t, day)] = calltest.counts_of_rows(rows)
+                    filled += 1
+                    log.append(f"CONTA {t} {lab} (call del {day}): tono col dizionario")
+                else:
+                    empty[f"{t}|{day}|diz"] = empty.get(f"{t}|{day}|diz", 0) + 1
+            except Limit as e:
+                log.append(f"STOP  Alpha Vantage: {e}")
+                break
+            except Exception as e:
+                log.append(f"ERR   {t} call del {day} (dizionario): {str(e)[:200]}")
+    calltest.save_dict(diz)
+
     state["fy_end"] = fy_end
     os.makedirs(os.path.dirname(STATE), exist_ok=True)
     json.dump(state, open(STATE, "w", encoding="utf-8"))
-    head = (f"{date.today()}: {got} trascrizioni, {used} richieste ad Alpha Vantage su {a.limit} "
+    head = (f"{date.today()}: {got} trascrizioni, {filled} call già estratte contate col dizionario, {used} richieste ad Alpha Vantage su {a.limit} "
             f"({av_used} per calendario, elenco dei titoli e utili).")
     with open(os.path.join(a.out, "riepilogo.txt"), "w", encoding="utf-8") as f:
         f.write(hide_key(head + "\n\n" + "\n".join(log) + "\n", key))

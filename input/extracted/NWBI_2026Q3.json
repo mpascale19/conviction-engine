@@ -206,6 +206,12 @@
       }
     }
   ],
+  "dictionary": {
+    "w": 6480,
+    "p": 135,
+    "n": 43,
+    "u": 60
+  },
   "file": "NWBI_2026Q3.json",
   "source": "Alpha Vantage transcript (non ridistribuito)",
   "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"

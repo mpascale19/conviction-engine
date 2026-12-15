@@ -195,6 +195,12 @@
       }
     }
   ],
+  "dictionary": {
+    "w": 9249,
+    "p": 148,
+    "n": 67,
+    "u": 66
+  },
   "file": "MA_2026Q3.json",
   "source": "Alpha Vantage transcript (non ridistribuito)",
   "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"

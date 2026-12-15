@@ -206,6 +206,12 @@
       }
     }
   ],
+  "dictionary": {
+    "w": 7715,
+    "p": 172,
+    "n": 35,
+    "u": 49
+  },
   "file": "RAL_2026Q3.json",
   "source": "Alpha Vantage transcript (non ridistribuito)",
   "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"

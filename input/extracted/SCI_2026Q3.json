@@ -195,6 +195,12 @@
       }
     }
   ],
+  "dictionary": {
+    "w": 8102,
+    "p": 136,
+    "n": 72,
+    "u": 90
+  },
   "file": "SCI_2026Q3.json",
   "source": "Alpha Vantage transcript (non ridistribuito)",
   "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"

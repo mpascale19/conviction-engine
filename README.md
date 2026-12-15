@@ -152,6 +152,21 @@ scarica dalla pagina del giro (sezione *Artifacts*) e resta lì tre giorni, con
 un `riepilogo.txt` di che cosa è arrivato e che cosa no. **Non entra nel
 repository né sul sito**: sono testi protetti, e il repository è pubblico.
 
+Per non scaricarli a mano dalla pagina di ogni giro c'è
+`strumenti/scarica_trascrizioni.py`: si lancia sul proprio computer (serve solo
+Python 3), cerca su GitHub tutti i pacchetti `trascrizioni-N` ancora
+disponibili e scarica in `~/Conviction Engine/trascrizioni/` quelli che mancano,
+già aperti. La prima volta chiede un token di GitHub con il solo permesso
+*Actions: Read-only*; le istruzioni sono in cima al file.
+
+Quando una trascrizione arriva, il giro conta anche le parole positive e
+negative del dizionario di Loughran e McDonald (`calltest.counts_of_rows`) e
+salva solo i quattro numeri in `cache-alphavantage/dizionario.json`: servono
+alla prova "Il tono delle call alla prova" (`pipeline/calltest.py`), che
+confronta il tono letto dall'LLM con il conteggio delle parole. Con le
+richieste che avanzano, il giro conta anche le call estratte prima del 15
+dicembre 2026, dalla più recente.
+
 Il passo dopo è a mano, e per questo è gratis: i file Word si danno a Claude in
 una conversazione, Claude ne estrae i fatti con lo schema qui sotto, e il JSON
 che ne esce si carica in `input/extracted/`. Le 24 estrazioni di prima sono

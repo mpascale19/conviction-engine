@@ -17,7 +17,7 @@ import os
 import time
 from datetime import date, datetime, timedelta, timezone
 
-from . import (alphavantage, analoghi, attivisti, bonus, comunicati, eventstudy, feed, finra, fondi, habits, history, market,
+from . import (alphavantage, analoghi, attivisti, bonus, calltest, comunicati, eventstudy, feed, finra, fondi, habits, history, market,
                mercato, persone, predict, rules, score, strategia, stress, thermometer)
 from .rules import L
 from .extract import extract_all
@@ -346,7 +346,7 @@ def build_one(cfg, raw, extracted=None):
                    "events": len(raw["events"]) if raw.get("events") is not None else None},
         "insider_90d": summary,
         "calls": [{k: e[k] for k in ("quarter", "call_date", "tone", "tone_why",
-                                     "guidance", "qa", "language_changes") if k in e}
+                                     "guidance", "qa", "language_changes", "dictionary") if k in e}
                   for e in (extracted or [])],
         "si_series": [[r["date"], round(r["si"]), r["dtc"]] for r in si[-48:]],
         "si_source": si_src if si else None,
@@ -753,6 +753,13 @@ def write_all(results, cfg, outdir=OUTDIR, forward=None, si_status=None, av=None
         print(f"! abituali o opportunisti: {e}")
         hb = None
 
+    # Il tono delle call alla prova, e l'LLM contro il dizionario: pipeline/calltest.py.
+    try:
+        ct = calltest.run(results)
+    except Exception as e:
+        print(f"! tono delle call alla prova: {e}")
+        ct = None
+
     # Che cosa succede dopo un acquisto, seduta per seduta: pipeline/eventstudy.py.
     try:
         ev = eventstudy.run(results, cfg)
@@ -932,6 +939,7 @@ def write_all(results, cfg, outdir=OUTDIR, forward=None, si_status=None, av=None
         "spy_m": month_closes(spy),
         # insider abituali o opportunisti (Cohen, Malloy e Pomorski 2012), alla prova
         "habits": hb,
+        "calltest": ct,
         # quanti insider comprano e quanti vendono, tutte le aziende insieme, e che cosa
         # ha fatto la borsa dopo
         "thermometer": th,
@@ -1023,6 +1031,7 @@ def main():
 
     print("Estrazione dalle trascrizioni")
     extracted = extract_all()
+    diz = calltest.load_dict()
 
     results, bench_closes, groups_built = [], {}, []
     # Il tetto della storia vecchia: un numero di documenti e un orario. Il
@@ -1090,6 +1099,12 @@ def main():
                 if gone:
                     raw["errors"] = list(raw.get("errors") or []) + [gone]
                 mine = [e for e in extracted if e.get("ticker") == t.upper()]
+                # il tono col dizionario, contato quando è arrivata la trascrizione (calltest.py)
+                for e in mine:
+                    if not e.get("dictionary"):
+                        c = diz.get(calltest.dict_key(t.upper(), (e.get("call_date") or "")[:10]))
+                        if c:
+                            e["dictionary"] = c
                 d = build_one(cfg, raw, mine)
                 d["group"] = group_name(g)
                 d["benchmark"] = g["benchmark"]

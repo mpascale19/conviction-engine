@@ -206,6 +206,12 @@
       }
     }
   ],
+  "dictionary": {
+    "w": 7268,
+    "p": 128,
+    "n": 56,
+    "u": 113
+  },
   "file": "TXRH_2026Q3.json",
   "source": "Alpha Vantage transcript (non ridistribuito)",
   "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"

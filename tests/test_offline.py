@@ -2734,6 +2734,46 @@ _msg = "STOP  Alpha Vantage: We have detected your API key as ABC123XYZ and our 
 check("la chiave non finisce nel riepilogo", "ABC123XYZ" not in TR.hide_key(_msg, "ABC123XYZ")
       and "***" in TR.hide_key(_msg, "ABC123XYZ") and TR.hide_key("niente", "") == "niente")
 
+# 15 dicembre 2026: il tono delle call alla prova (pipeline/calltest.py).
+print("\nIl tono delle call alla prova")
+from pipeline import calltest as CT
+check("ranghi con i pari merito", CT.ranks([3, 1, 3, 2]) == [3.5, 1.0, 3.5, 2.0], CT.ranks([3, 1, 3, 2]))
+_sp = CT.spearman(list(range(20)), [x * x for x in range(20)])
+check("Spearman: una relazione monotona vale 1", _sp and _sp["r"] == 1.0, _sp)
+import random as _rnd
+_rnd.seed(7)
+_x1 = [_rnd.gauss(0, 1) for _ in range(200)]
+_x2 = [_rnd.gauss(0, 1) for _ in range(200)]
+_y = [2 * a + 0.0 * b + _rnd.gauss(0, 1) for a, b in zip(_x1, _x2)]
+_ols = CT.ols(_y, {"a": _x1, "b": _x2})
+check("la regressione ritrova il coefficiente vero e il t di quello nullo resta piccolo",
+      _ols and abs(_ols["a"]["b"] - 2) < 0.25 and abs(_ols["b"]["t"]) < 2.5, _ols)
+_tg, _hl = CT.terciles(list(range(30)), list(range(30)))
+check("terzili: tre gruppi uguali e l'alto batte il basso", [g["n"] for g in _tg] == [10, 10, 10] and _hl["mean"] == 20.0,
+      (_tg, _hl))
+_rows = CT.rows_of_text("AAA — Azienda\nCall del ...\nOperator (Operator)\nGood morning, we expect strong growth\n"
+                        "Jane Doe (CEO)\nWe achieved strong record growth.\nIt was not easy, with losses in one unit.")
+check("il testo in Word si rilegge per interventi", [r["speaker"] for r in _rows] == ["Operator", "Jane Doe"], _rows)
+_c = CT.counts_of_rows(_rows)
+check("il dizionario non conta l'operatore", _c["w"] == 14 and _c["p"] >= 2 and _c["n"] >= 1, _c)
+check("la sorpresa è quella della trimestrale entro tre giorni dalla call",
+      CT.surprise_at([{"date": "2026-10-20", "sp": 5.0}, {"date": "2026-07-20", "sp": -3.0}], "2026-10-21") == 5.0
+      and CT.surprise_at([{"date": "2026-10-10", "sp": 5.0}], "2026-10-21") is None)
+check("la guidance netta: alzate meno ridotte",
+      CT.guidance_net([{"direction": "alzata"}, {"direction": "alzata"}, {"direction": "ridotta"}, {"direction": "prima"}]) == 1)
+_px = [[(date(2026, 1, 1) + timedelta(days=i)).isoformat(), 100.0 + i] for i in range(200)]
+_bn = [{"d": x[0], "c": 100.0} for x in _px]
+_res = [{"company": {"ticker": f"T{k}"}, "_px_long": _px, "_bench_long": _bn, "_earn_long": [],
+         "calls": [{"call_date": "2026-03-02", "tone": k, "guidance": [{"direction": "alzata"}],
+                    "dictionary": {"w": 1000, "p": 20 + k, "n": 10, "u": 5}}]} for k in range(40)]
+_ct = CT.run(_res)
+check("il blocco della pagina: le call misurate e i tre orizzonti",
+      _ct and _ct["calls"] == 40 and _ct["with_dict"] == 40 and set(_ct["h"]) == {"1", "20", "60"}
+      and _ct["h"]["20"]["n"] == 40 and len(_ct["pts"]) == 40, _ct and {k: _ct[k] for k in ("calls", "with_dict")})
+check("la stessa call contata due volte entra una volta sola",
+      CT.run([dict(_res[0], calls=_res[0]["calls"] * 2)])["calls"] == 1)
+check("un'estrazione senza prezzi non rompe niente", CT.run([{"company": {"ticker": "X"}, "calls": [{"tone": 50}]}]) is None)
+
 # il riepilogo deve contare ogni fallimento: l'elenco non va mai sostituito
 check("l'elenco dei fallimenti è ancora quello di partenza", bad is _BAD0)
 print(f"\n{ok} controlli passati, {len(bad)} falliti")

@@ -195,6 +195,12 @@
       }
     }
   ],
+  "dictionary": {
+    "w": 8564,
+    "p": 134,
+    "n": 119,
+    "u": 84
+  },
   "file": "ADNT_2026Q4.json",
   "source": "Alpha Vantage transcript (non ridistribuito)",
   "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"

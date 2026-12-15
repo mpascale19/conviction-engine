@@ -2689,6 +2689,166 @@ window.addEventListener('resize', function(){
   evResize = setTimeout(function(){ if (document.getElementById('evw')) evDraw(); }, 120);
 });
 
+/* ------------------------------------------------------------------ il tono delle call alla prova
+   Dopo una call col tono più alto il titolo va meglio? E l'LLM dice più di un
+   dizionario di parole? I numeri li calcola pipeline/calltest.py; qui si
+   mostrano, e la lettura nasce dai numeri. */
+function callCard(){
+  var ct = IDX.calltest;
+  if (!ct || !ct.h) return '';
+  var H = ct.horizons || [1, 20, 60];
+  var hs = function(h){ return ct.h[String(h)] || {}; };
+  var dd = function(x){ return String(x).slice(8, 10) + '/' + String(x).slice(5, 7) + '/' + String(x).slice(0, 4); };
+  var cell = function(s){
+    if (!s || s.mean == null) return '<td class="num">—</td>';
+    return '<td class="num">' + sg(s.mean, 1) + '%<div class="nm">' + s.n + ' ' + T('call', 'calls') + '</div></td>';
+  };
+  var dcell = function(d){
+    if (!d || d.mean == null) return '<td class="num">—</td>';
+    var col = (d.t != null && Math.abs(d.t) >= 2) ? (d.mean > 0 ? 'var(--bull)' : 'var(--bear)') : 'inherit';
+    return '<td class="num"><b style="color:' + col + '">' + sg(d.mean, 1) + '</b><div class="nm">t ' +
+      (d.t == null ? '—' : sg(d.t, 1)) + '</div></td>';
+  };
+  var rcell = function(r){
+    if (!r) return '<td class="num">—</td>';
+    var col = (r.t != null && Math.abs(r.t) >= 2) ? (r.r > 0 ? 'var(--bull)' : 'var(--bear)') : 'inherit';
+    return '<td class="num"><b style="color:' + col + '">' + nu(r.r.toFixed(2)) + '</b><div class="nm">t ' +
+      sg(r.t, 1) + '</div></td>';
+  };
+  var bcell = function(c){
+    if (!c) return '<td class="num">—</td>';
+    var col = (c.t != null && Math.abs(c.t) >= 2) ? (c.b > 0 ? 'var(--bull)' : 'var(--bear)') : 'inherit';
+    return '<td class="num"><b style="color:' + col + '">' + sg(c.b, 1) + '</b><div class="nm">t ' +
+      (c.t == null ? '—' : sg(c.t, 1)) + '</div></td>';
+  };
+  var few = function(h){ return '<td class="num nm">' + T('solo ' + (hs(h).n || 0), 'only ' + (hs(h).n || 0)) + '</td>'; };
+  var row = function(label, note, f){
+    return '<tr style="cursor:default"><td><b>' + esc(label) + '</b>' + (note ? '<div class="nm">' + esc(note) + '</div>' : '') +
+      '</td>' + H.map(function(h){ return hs(h).terc ? f(hs(h)) : few(h); }).join('') + '</tr>';
+  };
+  var head = function(first){
+    return '<thead><tr><th>' + first + '</th>' + H.map(function(h){
+      return '<th class="num">' + (h === 1 ? T('1 seduta', '1 session') : h + ' ' + T('sedute', 'sessions')) + '</th>';
+    }).join('') + '</tr></thead>';
+  };
+  var sec = function(t){ return '<tr><td colspan="' + (H.length + 1) + '" class="nm" style="padding-top:14px"><b>' + esc(t) + '</b></td></tr>'; };
+  var tr = function(i, s){
+    var g = s.terc[i];
+    return g && g.from != null ? T('tono da ' + g.from + ' a ' + g.to, 'tone ' + g.from + ' to ' + g.to) : '';
+  };
+
+  // la lettura, dai numeri dell'orizzonte principale
+  var M = hs(20).terc ? 20 : (hs(1).terc ? 1 : null);
+  var read = '';
+  if (M) {
+    var s = hs(M), hl = s.hl, big = hl && hl.t != null && Math.abs(hl.t) >= 2;
+    read = hl ? T(
+      'A ' + M + (M === 1 ? ' seduta' : ' sedute') + ' le call col tono più alto hanno fatto ' + sg(hl.mean, 1) +
+      ' punti rispetto a quelle col tono più basso (t = ' + nu(hl.t.toFixed(1)) + '): ' +
+      (big ? 'più di quanto il caso spieghi di solito.' : 'una differenza che il caso può ancora spiegare.'),
+      'At ' + M + (M === 1 ? ' session' : ' sessions') + ' the calls with the highest tone did ' + sg(hl.mean, 1) +
+      ' points relative to those with the lowest (t = ' + hl.t.toFixed(1) + '): ' +
+      (big ? 'more than chance usually explains.' : 'a gap that chance can still explain.')) : '';
+    var race = (s.dict || {}).race;
+    if (race && race.llm && race.dict) read += ' ' + T(
+      'Messi insieme, l’LLM vale ' + sg(race.llm.b, 1) + ' punti per deviazione standard (t = ' + nu(race.llm.t.toFixed(1)) +
+      ') e il dizionario ' + sg(race.dict.b, 1) + ' (t = ' + nu(race.dict.t.toFixed(1)) + ').',
+      'Taken together, the LLM is worth ' + sg(race.llm.b, 1) + ' points per standard deviation (t = ' + race.llm.t.toFixed(1) +
+      ') and the dictionary ' + sg(race.dict.b, 1) + ' (t = ' + race.dict.t.toFixed(1) + ').');
+    else read += ' ' + T(
+      'Il confronto con il dizionario parte quando ci sono almeno ' + ct.min + ' call contate con entrambe le misure (ora ' +
+      ((s.dict || {}).n || 0) + ').',
+      'The comparison with the dictionary starts once at least ' + ct.min + ' calls are counted with both measures (now ' +
+      ((s.dict || {}).n || 0) + ').');
+  }
+
+  // il grafico a punti: tono dell'LLM contro rendimento a scatter_h sedute
+  var pts = ct.pts || [], svg = '';
+  if (pts.length >= 10) {
+    var W = 640, Hh = 260, l = 44, r = 12, t = 12, b = 34;
+    var ys = pts.map(function(p){ return p[2]; });
+    var ymax = Math.max(10, Math.ceil(Math.max.apply(null, ys.map(Math.abs)) / 10) * 10);
+    var X = function(v){ return l + (v / 100) * (W - l - r); };
+    var Y = function(v){ return t + (ymax - v) / (2 * ymax) * (Hh - t - b); };
+    var grid = [-ymax, -ymax / 2, 0, ymax / 2, ymax].map(function(v){
+      return '<line x1="' + l + '" x2="' + (W - r) + '" y1="' + Y(v) + '" y2="' + Y(v) + '" stroke="' +
+        (v === 0 ? 'var(--axis)' : 'var(--line)') + '"/><text x="' + (l - 6) + '" y="' + (Y(v) + 4) +
+        '" text-anchor="end" font-size="11" fill="var(--ink3)">' + sg(v, 0) + '%</text>';
+    }).join('') + [0, 25, 50, 75, 100].map(function(v){
+      return '<text x="' + X(v) + '" y="' + (Hh - b + 16) + '" text-anchor="middle" font-size="11" fill="var(--ink3)">' + v + '</text>';
+    }).join('') + '<text x="' + ((l + W - r) / 2) + '" y="' + (Hh - 4) + '" text-anchor="middle" font-size="11" fill="var(--ink2)">' +
+      esc(T('tono della call letto dall’LLM', 'call tone read by the LLM')) + '</text>';
+    var dots = pts.map(function(p){
+      return '<circle cx="' + X(p[1]).toFixed(1) + '" cy="' + Y(p[2]).toFixed(1) + '" r="3.6" fill="' +
+        (p[2] >= 0 ? 'var(--bull2)' : 'var(--bear2)') + '" fill-opacity=".75" stroke="var(--card)" stroke-width="1"><title>' +
+        esc(p[0] + ': ' + T('tono ', 'tone ') + p[1] + ', ' + sg(p[2], 1) + '%') + '</title></circle>';
+    }).join('');
+    svg = '<div class="scroll" style="margin-top:12px"><svg viewBox="0 0 ' + W + ' ' + Hh + '" style="width:100%;min-width:420px;height:auto" role="img" aria-label="' +
+      esc(T('Ogni punto è una call: tono dell’LLM e rendimento oltre il settore a ' + ct.scatter_h + ' sedute',
+            'Each dot is a call: LLM tone and return over the sector at ' + ct.scatter_h + ' sessions')) + '">' + grid + dots + '</svg></div>' +
+      '<p class="sub" style="margin-top:4px">' + T(
+        'Ogni punto è una call (' + pts.length + '): a destra il tono più alto, in alto il titolo che ha fatto meglio del suo settore nelle ' +
+        ct.scatter_h + ' sedute dopo. Se il tono contasse, i punti salirebbero da sinistra a destra.',
+        'Each dot is a call (' + pts.length + '): to the right the highest tone, at the top the stock that beat its sector in the ' +
+        ct.scatter_h + ' sessions after. If tone mattered, the dots would rise from left to right.') + '</p>';
+  }
+
+  return '<div class="card"><h2>' + T('Il tono delle call alla prova', 'Call tone put to the test') + hq('bt-call') + '</h2><p class="sub">' + T(
+      'Ogni call trimestrale estratta ha un tono da 0 a 100, letto dall’LLM, e la direzione di ogni voce di guidance. Qui si guarda ' +
+      'se dicono qualcosa su quello che fa il titolo dopo: il rendimento oltre l’ETF di settore dalla chiusura prima della call a 1, 20 ' +
+      'e 60 sedute dopo. Le call sono ' + ct.calls + ', dal ' + dd(ct.from) + ' al ' + dd(ct.to) + '. Poi lo stesso tono misurato nel ' +
+      'modo classico, contando le parole positive e negative del dizionario finanziario di Loughran e McDonald: se l’LLM legge ' +
+      'qualcosa che il conteggio delle parole non vede, deve prevedere meglio.',
+      'Each extracted quarterly call has a tone from 0 to 100, read by the LLM, and the direction of each guidance item. Here we check ' +
+      'whether they say anything about what the stock does afterwards: the return over the sector ETF from the close before the call to ' +
+      '1, 20 and 60 sessions after. There are ' + ct.calls + ' calls, from ' + dd(ct.from) + ' to ' + dd(ct.to) + '. Then the same tone ' +
+      'measured the classic way, counting the positive and negative words of the Loughran and McDonald financial dictionary: if the LLM ' +
+      'reads something the word count misses, it should predict better.') + '</p>' +
+    '<div class="scroll" style="margin-top:12px"><table class="t-narrow">' + head(T('Call', 'Calls')) + '<tbody>' +
+    sec(T('Tono dell’LLM, in tre gruppi uguali', 'LLM tone, in three equal groups')) +
+    row(T('Terzo basso', 'Bottom third'), M ? tr(0, hs(M)) : '', function(s){ return cell(s.terc[0]); }) +
+    row(T('Terzo medio', 'Middle third'), M ? tr(1, hs(M)) : '', function(s){ return cell(s.terc[1]); }) +
+    row(T('Terzo alto', 'Top third'), M ? tr(2, hs(M)) : '', function(s){ return cell(s.terc[2]); }) +
+    row(T('Alto meno basso', 'Top minus bottom'), T('punti, con il t', 'points, with the t'), function(s){ return dcell(s.hl); }) +
+    row(T('Correlazione di rango', 'Rank correlation'), T('tono e rendimento', 'tone and return'), function(s){ return rcell(s.rho); }) +
+    sec(T('Guidance', 'Guidance')) +
+    row(T('Alzano', 'Raise'), T('più voci alzate che ridotte', 'more items raised than cut'), function(s){ return cell(s.guid.up); }) +
+    row(T('Tagliano', 'Cut'), T('più voci ridotte che alzate', 'more items cut than raised'), function(s){ return cell(s.guid.down); }) +
+    row(T('Alzano meno tagliano', 'Raise minus cut'), '', function(s){ return dcell(s.guid.diff); }) +
+    sec(T('L’LLM contro il dizionario, sulle stesse call', 'The LLM against the dictionary, on the same calls')) +
+    row(T('Correlazione: LLM', 'Correlation: LLM'), '', function(s){ return (s.dict || {}).rho_llm ? rcell(s.dict.rho_llm) : few2(s); }) +
+    row(T('Correlazione: dizionario', 'Correlation: dictionary'), T('parole positive meno negative, per 100 parole', 'positive minus negative words, per 100 words'),
+        function(s){ return (s.dict || {}).rho ? rcell(s.dict.rho) : few2(s); }) +
+    row(T('Insieme: LLM', 'Together: LLM'), T('punti per deviazione standard', 'points per standard deviation'),
+        function(s){ return bcell(((s.dict || {}).race || {}).llm); }) +
+    row(T('Insieme: dizionario', 'Together: dictionary'), '', function(s){ return bcell(((s.dict || {}).race || {}).dict); }) +
+    sec(T('Oltre i numeri: il tono con la sorpresa sugli utili', 'Beyond the numbers: tone with the earnings surprise')) +
+    row(T('Insieme: LLM', 'Together: LLM'), '', function(s){ return bcell(((s.surp || {}).race || {}).llm); }) +
+    row(T('Insieme: sorpresa', 'Together: surprise'), T('risultato contro attese', 'result against estimates'),
+        function(s){ return bcell(((s.surp || {}).race || {}).sp); }) +
+    '</tbody></table></div>' +
+    (read ? '<p class="evr">' + esc(read) + '</p>' : '') + svg +
+    '<p class="sub" style="margin-top:10px">' + T(
+      'Come leggerla. "Insieme" vuol dire una regressione con le due misure dentro: se il coefficiente dell’LLM resta lontano da ' +
+      'zero anche accanto al dizionario (o alla sorpresa sugli utili), l’LLM dice qualcosa in più. Le misure entrano come ranghi, ' +
+      'così un caso estremo non decide da solo. Il colore compare solo se t supera 2 in valore assoluto. ' +
+      (ct.agree ? 'Le due misure del tono vanno d’accordo con una correlazione di ' + nu(ct.agree.r.toFixed(2)) + ' su ' + ct.agree.n + ' call. ' : '') +
+      'I limiti: le call sono poche e quasi tutte degli stessi mesi, quindi vivono la stessa borsa e non sono prove indipendenti, e il t ' +
+      'va letto con prudenza. Il dizionario si conta sul testo, che resta fuori dal sito: c’è per ' + ct.with_dict + ' call su ' + ct.calls +
+      ' e cresce ogni giorno. A 60 sedute i numeri arrivano col tempo. Il tono non sposta punti nel punteggio per questa prova: ' +
+      'la prova serve a dire se dovrebbe.',
+      'How to read it. "Together" means a regression with both measures in it: if the LLM coefficient stays away from zero even next ' +
+      'to the dictionary (or the earnings surprise), the LLM says something more. Measures enter as ranks, so one extreme case does ' +
+      'not decide alone. Colour appears only if t exceeds 2 in absolute value. ' +
+      (ct.agree ? 'The two tone measures agree with a correlation of ' + ct.agree.r.toFixed(2) + ' over ' + ct.agree.n + ' calls. ' : '') +
+      'The limits: the calls are few and almost all from the same months, so they live through the same market and are not independent ' +
+      'tests; read the t with caution. The dictionary is counted on the text, which stays off the site: it is available for ' +
+      ct.with_dict + ' of ' + ct.calls + ' calls and grows every day. At 60 sessions the numbers arrive over time. Tone moves no points in ' +
+      'the score because of this test: the test is there to say whether it should.') + '</p></div>';
+
+  function few2(s){ return '<td class="num nm">' + T('solo ' + ((s.dict || {}).n || 0), 'only ' + ((s.dict || {}).n || 0)) + '</td>'; }
+}
+
 /* ------------------------------------------------------------------ abituali o opportunisti
    Cohen, Malloy e Pomorski (2012): chi compra o vende ogni anno nello stesso
    mese segue il calendario, non quello che sa. I numeri li calcola
@@ -3487,7 +3647,7 @@ function renderBacktest(){
       'Counting individual purchases, as this page did until 22 November 2026, the median would be ' +
       sg(bp.med, 1) + '% over ' + bp.n + ' purchases. It was an inflated number: a few campaigns ' +
       'counted many times.') + '</p>' : '') +
-    distChart(bt) + '</div>' + evCard() + habitsCard() + thCard() + actCard() + fwdCard() +
+    distChart(bt) + '</div>' + evCard() + habitsCard() + callCard() + thCard() + actCard() + fwdCard() +
 
     '<div class="card"><h2>' + T('Le regole della formula, messe alla prova',
       'The formula’s rules, put to the test') + '' + hq('bt-regole') + '</h2><p class="sub">' +
@@ -5366,6 +5526,14 @@ var HELP = [
     ['The other inputs, put to the test', 'The inputs that can be rebuilt in the past without inventing anything, measured with the ' +
      'information coefficient: the rank correlation between the input’s value on a day and the return over the next 60 days. An IC of 0.05 ' +
      'is already interesting; the t says whether it beats chance.']],
+  ['bt-call', 'backtest', ['Il tono delle call alla prova', 'Ogni call estratta ha un tono letto dall’LLM e la direzione della ' +
+     'guidance. Qui si guarda se dopo una call col tono più alto, o che alza la guidance, il titolo fa meglio del suo settore, a 1, 20 e ' +
+     '60 sedute. Poi si confronta l’LLM con il modo classico, il conteggio delle parole positive e negative del dizionario di Loughran e ' +
+     'McDonald, e con la sorpresa sugli utili: l’LLM vale qualcosa se dice più di loro.'],
+    ['Call tone put to the test', 'Each extracted call has a tone read by the LLM and the direction of its guidance. Here we check ' +
+     'whether after a call with a higher tone, or one that raises guidance, the stock beats its sector, at 1, 20 and 60 sessions. Then ' +
+     'the LLM is compared with the classic way, counting the positive and negative words of the Loughran and McDonald dictionary, and ' +
+     'with the earnings surprise: the LLM is worth something if it says more than they do.']],
   ['bt-abitudini', 'backtest', ['Abituali o opportunisti', 'Cohen, Malloy e Pomorski (2012): chi compra o vende sempre nello stesso mese ' +
      'segue il calendario, non quello che sa. Qui le operazioni sono divise in abituali e opportuniste, e si confronta che cosa fa il titolo ' +
      'dopo ciascuna.'],
