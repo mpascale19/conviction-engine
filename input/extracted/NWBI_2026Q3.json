@@ -1,0 +1,212 @@
+{
+  "ticker": "NWBI",
+  "quarter": "T3 '26",
+  "call_date": "2026-10-26",
+  "tone": 68,
+  "tone_why": {
+    "it": "Ricavi e margine d'interesse da record per questa banca regionale della Pennsylvania, con utile leggermente in calo sul trimestre. Ricavi di 185 milioni di dollari (+9,9% sull'anno), utile per azione di 0,35 $ rettificato (0,37 nel trimestre precedente) e indice di efficienza migliorato di 184 punti base sull'anno. I prestiti alle imprese crescono del 31% sull'anno grazie alle divisioni nazionali specializzate, la gestione patrimoniale del 26% e le perdite sui crediti restano basse (0,15%). Il margine d'interesse scende al 3,70% per più debito a breve, ma dovrebbe risalire al 3,73% con il rialzo dei tassi. Apertura di cinque nuove filiali a Columbus; niente acquisizioni in vista e riacquisti di azioni possibili solo nel 2027.",
+    "en": "Record revenue and net interest income for this Pennsylvania regional bank, with earnings slightly lower on the quarter. Revenue of $185 million (+9.9% on the year), adjusted EPS of $0.35 ($0.37 the previous quarter) and an efficiency ratio 184 basis points better year on year. Business loans grow 31% on the year thanks to national specialty verticals, wealth management 26%, and credit losses stay low (0.15%). The margin dips to 3.70% on more short-term borrowing but should recover to 3.73% with the rate hike. Five new branches opening in Columbus; no acquisitions in sight and buybacks possible only in 2027."
+  },
+  "guidance": [
+    {
+      "metric": {
+        "it": "Ricavi 2026",
+        "en": "2026 revenue"
+      },
+      "value": {
+        "it": "nella parte alta della forchetta",
+        "en": "at the high end of the range"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Commissioni 2026",
+        "en": "2026 noninterest income"
+      },
+      "value": {
+        "it": "oltre la parte alta della forchetta, circa 7-8 milioni a trimestre dalle voci varie",
+        "en": "above the high end of the range, about $7-8 million a quarter from other items"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Margine d'interesse",
+        "en": "Net interest margin"
+      },
+      "value": {
+        "it": "3,73% nel quarto trimestre e 3,71% nell'anno",
+        "en": "3.73% in the fourth quarter and 3.71% for the year"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Costi 2026",
+        "en": "2026 noninterest expense"
+      },
+      "value": {
+        "it": "nella parte alta della forchetta, con gli investimenti nelle nuove filiali",
+        "en": "at the high end of the range, with new-branch investment"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Perdite sui crediti 2026",
+        "en": "2026 net charge-offs"
+      },
+      "value": {
+        "it": "nella parte bassa della forchetta",
+        "en": "at the low end of the range"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Leva operativa",
+        "en": "Operating leverage"
+      },
+      "value": {
+        "it": "obiettivo di +200 punti base l'anno, anche nel 2027",
+        "en": "target of +200 basis points a year, in 2027 too"
+      },
+      "direction": "confermata"
+    }
+  ],
+  "qa": [
+    {
+      "question": {
+        "it": "Come si muoverà il margine d'interesse verso il 2027?",
+        "en": "How will the margin move into 2027?"
+      },
+      "answer_summary": {
+        "it": "Benefici dal rialzo di settembre e dal rimborso del debito subordinato (2 punti base); incertezza sugli effetti contabili dell'acquisizione.",
+        "en": "Benefits from the September hike and the sub-debt payoff (2 basis points); uncertainty on acquisition accounting effects."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Nel 2027 crescerete con acquisizioni o nuove filiali?",
+        "en": "Will 2027 growth come from deals or new branches?"
+      },
+      "answer_summary": {
+        "it": "Acquisizioni solo se molto accrescitive, ma il mercato è fermo; priorità a Columbus e all'efficienza interna.",
+        "en": "Deals only if highly accretive, but the market is quiet; priority to Columbus and internal efficiency."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Le perdite sui crediti saliranno nel quarto trimestre?",
+        "en": "Will charge-offs rise in the fourth quarter?"
+      },
+      "answer_summary": {
+        "it": "Nessun problema specifico in vista: la parte bassa della forchetta è una stima prudente.",
+        "en": "No specific problem in sight: the low end of the range is a cautious estimate."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "La concorrenza sui depositi farà scendere i margini nel 2027?",
+        "en": "Will deposit competition squeeze 2027 margins?"
+      },
+      "answer_summary": {
+        "it": "La concorrenza è sempre forte, ma la base di depositi è fedele; un paio di punti base di costo in più sono sostenibili.",
+        "en": "Competition is always strong, but the deposit base is loyal; a couple of basis points of extra cost are affordable."
+      },
+      "directness": 3
+    },
+    {
+      "question": {
+        "it": "Quando userete i riacquisti di azioni?",
+        "en": "When will you use buybacks?"
+      },
+      "answer_summary": {
+        "it": "Probabilmente nel 2027, dopo aver chiarito le regole sul capitale; oggi oltre metà degli utili va in dividendi.",
+        "en": "Probably in 2027, once capital rules are clearer; today over half of earnings goes to dividends."
+      },
+      "directness": 3
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {
+        "it": "Risultati",
+        "en": "Results"
+      },
+      "from": {
+        "it": "crescita dei ricavi",
+        "en": "revenue growth"
+      },
+      "to": {
+        "it": "ricavi e margine d'interesse «record nella storia della società»",
+        "en": "revenue and net interest income \"records in the company's history\""
+      },
+      "note": {
+        "it": "Si sottolineano i massimi storici.",
+        "en": "All-time highs are emphasised."
+      }
+    },
+    {
+      "topic": {
+        "it": "Filiali",
+        "en": "Branches"
+      },
+      "from": {
+        "it": "rete di filiali tradizionale",
+        "en": "a traditional branch network"
+      },
+      "to": {
+        "it": "filiali basate su ospitalità e consulenza, con sponsorizzazione dei Columbus Crew",
+        "en": "hospitality- and advice-led branches, with a Columbus Crew sponsorship"
+      },
+      "note": {
+        "it": "Columbus diventa il mercato di crescita.",
+        "en": "Columbus becomes the growth market."
+      }
+    },
+    {
+      "topic": {
+        "it": "Strategia",
+        "en": "Strategy"
+      },
+      "from": {
+        "it": "acquisizioni come leva",
+        "en": "acquisitions as a lever"
+      },
+      "to": {
+        "it": "concentrazione «interna» sull'ottimizzazione nel 2027",
+        "en": "an \"inward\" focus on optimisation in 2027"
+      },
+      "note": {
+        "it": "Le acquisizioni passano in secondo piano.",
+        "en": "Acquisitions move to the background."
+      }
+    },
+    {
+      "topic": {
+        "it": "Immobiliare commerciale",
+        "en": "Commercial real estate"
+      },
+      "from": {
+        "it": "portafoglio in forte riduzione",
+        "en": "a sharply shrinking portfolio"
+      },
+      "to": {
+        "it": "vicini a un «punto di svolta» verso la crescita",
+        "en": "close to an \"inflection point\" toward growth"
+      },
+      "note": {
+        "it": "Si attende la fine del calo.",
+        "en": "The end of the decline is expected."
+      }
+    }
+  ],
+  "file": "NWBI_2026Q3.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}

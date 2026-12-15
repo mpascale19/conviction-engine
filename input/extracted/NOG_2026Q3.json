@@ -1,0 +1,201 @@
+{
+  "ticker": "NOG",
+  "quarter": "T3 '26",
+  "call_date": "2026-11-05",
+  "tone": 74,
+  "tone_why": {
+    "it": "Trimestre record per questo socio non operativo in pozzi di petrolio e gas. Produzione +7% sul trimestre e +19% sull'anno, EBITDA rettificato record (+15% sull'anno) e cassa libera di circa 150 milioni di dollari, 27° trimestre di fila positivo. Migliorano i prezzi realizzati del gas nel Permiano, il debito scende di oltre 100 milioni e la leva va sotto 1,5 volte l'EBITDA con un trimestre di anticipo. La guida della produzione sale a 147.000 barili equivalenti al giorno. La direzione giudica il titolo molto sottovalutato e alza il programma di riacquisti, ma esclude grandi acquisizioni a debito; pesano i dubbi di un operatore sul bacino dell'Uinta (8% della produzione) e costi di produzione sopra la guida.",
+    "en": "A record quarter for this non-operating partner in oil and gas wells. Production +7% on the quarter and +19% on the year, record adjusted EBITDA (+15% on the year) and free cash flow of about $150 million, a 27th straight positive quarter. Permian gas realisations improve, debt falls by over $100 million and leverage drops below 1.5 times EBITDA a quarter early. Production guidance rises to 147,000 barrels of oil equivalent a day. Management sees the stock as deeply undervalued and expands buybacks, but rules out large debt-funded acquisitions; an operator's doubts about the Uinta basin (8% of production) and production costs above guidance weigh."
+  },
+  "guidance": [
+    {
+      "metric": {
+        "it": "Produzione 2026",
+        "en": "2026 production"
+      },
+      "value": {
+        "it": "147.000 barili equivalenti al giorno",
+        "en": "147,000 barrels of oil equivalent a day"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Investimenti 2026",
+        "en": "2026 capital budget"
+      },
+      "value": {
+        "it": "850-900 milioni di dollari, verso la parte alta per più attività",
+        "en": "$850-900 million, toward the high end on higher activity"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Prezzi realizzati del gas",
+        "en": "Gas realisations"
+      },
+      "value": {
+        "it": "guida alzata e differenziali ristretti dopo il miglioramento nel Permiano",
+        "en": "guidance raised and differentials tightened after the Permian improvement"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Leva finanziaria",
+        "en": "Leverage"
+      },
+      "value": {
+        "it": "sotto 1,5 volte l'EBITDA, obiettivo raggiunto con un trimestre di anticipo; altre riduzioni del debito",
+        "en": "below 1.5 times EBITDA, target reached a quarter early; further debt reduction"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Dividendo",
+        "en": "Dividend"
+      },
+      "value": {
+        "it": "0,45 $ per azione a trimestre, coperto più di 3 volte dalla cassa libera",
+        "en": "$0.45 a share per quarter, covered more than 3 times by free cash flow"
+      },
+      "direction": "confermata"
+    }
+  ],
+  "qa": [
+    {
+      "question": {
+        "it": "Quanto spesso rifiutate di partecipare a un pozzo proposto dall'operatore?",
+        "en": "How often do you decline to participate in operator wells?"
+      },
+      "answer_summary": {
+        "it": "Circa il 3%, soprattutto con operatori deboli nel Williston e pozzi sperimentali; meglio investire dove i rendimenti sono più alti.",
+        "en": "About 3%, mostly with weaker Williston operators and experimental wells; better to invest where returns are higher."
+      },
+      "directness": 5
+    },
+    {
+      "question": {
+        "it": "Con il debito sceso, cambia l'uso della cassa?",
+        "en": "With debt lower, does capital allocation change?"
+      },
+      "answer_summary": {
+        "it": "Le azioni sono molto convenienti e i riacquisti sono stati ampliati, ma il debito scenderà ancora: tutto «con moderazione».",
+        "en": "The shares are very attractive and buybacks were expanded, but debt will fall further: everything \"in moderation\"."
+      },
+      "directness": 3
+    },
+    {
+      "question": {
+        "it": "I problemi annunciati da un operatore nell'Uinta vi toccano?",
+        "en": "Do an operator's Uinta problems affect you?"
+      },
+      "answer_summary": {
+        "it": "Poco: l'Uinta vale circa l'8% della produzione, i risultati sono in linea e il problema è «transitorio».",
+        "en": "Little: the Uinta is about 8% of production, results are on track and the issue is \"transitory\"."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Le future acquisizioni andranno finanziate vendendo attività?",
+        "en": "Will future acquisitions need asset sales to fund them?"
+      },
+      "answer_summary": {
+        "it": "«Forse»: niente grandi operazioni a debito né con azioni così sottovalutate; per lo più piccoli acquisti sul territorio.",
+        "en": "\"Maybe\": no large debt- or equity-funded deals at these prices; mostly small ground-game purchases."
+      },
+      "directness": 3
+    },
+    {
+      "question": {
+        "it": "Gli investimenti resteranno alti anche nel 2027?",
+        "en": "Will capital spending stay high in 2027?"
+      },
+      "answer_summary": {
+        "it": "Troppo presto per dirlo: dipende da iniziative ancora da firmare e dai prezzi.",
+        "en": "Too early to say: it depends on initiatives yet to be signed and on prices."
+      },
+      "directness": 1
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {
+        "it": "Debito",
+        "en": "Debt"
+      },
+      "from": {
+        "it": "la leva preoccupa gli investitori",
+        "en": "leverage worries investors"
+      },
+      "to": {
+        "it": "impegno mantenuto: sotto 1,5 volte con un trimestre di anticipo",
+        "en": "commitment met: below 1.5 times a quarter early"
+      },
+      "note": {
+        "it": "Il bilancio smette di essere un problema.",
+        "en": "The balance sheet stops being an issue."
+      }
+    },
+    {
+      "topic": {
+        "it": "Valutazione",
+        "en": "Valuation"
+      },
+      "from": {
+        "it": "titolo correttamente valutato",
+        "en": "a fairly valued stock"
+      },
+      "to": {
+        "it": "azioni a «forte sconto» sul valore delle attività, un'opportunità da cogliere",
+        "en": "shares at a \"deep discount\" to asset value, an opportunity to seize"
+      },
+      "note": {
+        "it": "La direzione annuncia passi per chiudere lo sconto.",
+        "en": "Management signals steps to close the discount."
+      }
+    },
+    {
+      "topic": {
+        "it": "Portafoglio",
+        "en": "Portfolio"
+      },
+      "from": {
+        "it": "crescita tramite acquisizioni",
+        "en": "growth through acquisitions"
+      },
+      "to": {
+        "it": "ottimizzazione su più fronti, comprese possibili cessioni",
+        "en": "optimisation on several fronts, including possible divestitures"
+      },
+      "note": {
+        "it": "Le cessioni entrano nel ventaglio di opzioni.",
+        "en": "Divestitures enter the option set."
+      }
+    },
+    {
+      "topic": {
+        "it": "Investitori",
+        "en": "Investors"
+      },
+      "from": {
+        "it": "comunicazione trimestrale",
+        "en": "quarterly communication"
+      },
+      "to": {
+        "it": "primo incontro con gli investitori nei prossimi mesi",
+        "en": "a first Investor Day in the coming months"
+      },
+      "note": {
+        "it": "Si prepara una nuova strategia di lungo periodo.",
+        "en": "A new long-term strategy is being prepared."
+      }
+    }
+  ],
+  "file": "NOG_2026Q3.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}

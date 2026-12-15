@@ -1,0 +1,201 @@
+{
+  "ticker": "SCI",
+  "quarter": "T3 '26",
+  "call_date": "2026-10-28",
+  "tone": 46,
+  "tone_why": {
+    "it": "Utile in crescita sull'anno ma sotto le attese interne, e guida annuale tagliata per il principale gruppo di pompe funebri e cimiteri degli Stati Uniti. Utile per azione rettificato di 0,97 $ (+11%) e cassa operativa +11% a 297 milioni di dollari; le vendite anticipate di servizi funebri e cimiteriali crescono del 5-6%. Ma i funerali sono stati meno del previsto (-0,5%, e in calo anche a ottobre), i costi fissi sono saliti del 4% per sanità, pubblicità e carburante, e i nuovi contratti dei venditori pesano sui margini. L'utile per azione 2026 scende a circa 3,99 $ al punto medio, contro i 4,20 di febbraio; confermata la cassa. La direzione promette aumenti di prezzo e tagli ai costi e conta di tornare alla crescita prevista nel 2027.",
+    "en": "Earnings up on the year but below internal expectations, and full-year guidance cut for the largest US funeral home and cemetery group. Adjusted EPS of $0.97 (+11%) and operating cash flow +11% to $297 million; preneed funeral and cemetery sales grow 5-6%. But funeral volumes fell short (-0.5%, and down in October too), fixed costs rose 4% on health care, advertising and fuel, and new sales-pay plans weigh on margins. 2026 EPS falls to about $3.99 at the midpoint versus $4.20 in February; cash flow confirmed. Management promises price increases and cost cuts and expects to return to its growth algorithm in 2027."
+  },
+  "guidance": [
+    {
+      "metric": {
+        "it": "Utile per azione 2026",
+        "en": "2026 EPS"
+      },
+      "value": {
+        "it": "circa 3,99 $ al punto medio (4,20 a febbraio); quarto trimestre 1,10-1,20 $",
+        "en": "about $3.99 at the midpoint ($4.20 in February); fourth quarter $1.10-1.20"
+      },
+      "direction": "ridotta"
+    },
+    {
+      "metric": {
+        "it": "Cassa operativa rettificata 2026",
+        "en": "2026 adjusted operating cash flow"
+      },
+      "value": {
+        "it": "1,05-1,11 miliardi di dollari; cassa libera circa 750 milioni (+18%)",
+        "en": "$1.05-1.11 billion; free cash flow about $750 million (+18%)"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Vendite anticipate cimiteriali 2026",
+        "en": "2026 preneed cemetery sales"
+      },
+      "value": {
+        "it": "crescita del 6-7% (inizialmente 4-5%)",
+        "en": "6-7% growth (initially 4-5%)"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Volumi dei funerali 2026",
+        "en": "2026 funeral volumes"
+      },
+      "value": {
+        "it": "circa 200 punti base sotto le attese iniziali; quarto trimestre in lieve calo",
+        "en": "about 200 basis points below initial expectations; fourth quarter slightly down"
+      },
+      "direction": "ridotta"
+    },
+    {
+      "metric": {
+        "it": "Aliquota fiscale e imposte pagate 2026",
+        "en": "2026 tax rate and cash taxes"
+      },
+      "value": {
+        "it": "25-26%; imposte pagate circa 120 milioni",
+        "en": "25-26%; cash taxes about $120 million"
+      },
+      "direction": "confermata"
+    }
+  ],
+  "qa": [
+    {
+      "question": {
+        "it": "Sanità e pubblicità resteranno care anche nel 2027?",
+        "en": "Will health care and advertising costs persist into 2027?"
+      },
+      "answer_summary": {
+        "it": "La sanità sì, ed è poco controllabile; promozioni e costi di vendita dovrebbero scendere, soprattutto nella seconda metà del 2027.",
+        "en": "Health care yes, with little control; promotion and selling costs should fall, especially in the second half of 2027."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Nel 2027 tornerete alla crescita di lungo periodo?",
+        "en": "Will you return to the long-term growth algorithm in 2027?"
+      },
+      "answer_summary": {
+        "it": "Nessuna guida, ma «non vedo perché non dovremmo»: prezzi più alti e tagli ai costi dovrebbero portare una «crescita entusiasmante».",
+        "en": "No guidance, but \"I do not see any reason why we should not\": higher prices and cost cuts should bring \"exciting growth\"."
+      },
+      "directness": 3
+    },
+    {
+      "question": {
+        "it": "Il calo dei funerali è volatilità o qualcosa di più profondo?",
+        "en": "Is the funeral volume softness volatility or something deeper?"
+      },
+      "answer_summary": {
+        "it": "Quote di mercato mantenute; è il tasso di mortalità, con un residuo effetto anticipato del COVID; costo di circa 0,03 $ nel trimestre.",
+        "en": "Market share held; it is the death rate, with some lingering COVID pull-forward; about $0.03 of cost in the quarter."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Quanto in fretta potete trasferire i costi sui prezzi?",
+        "en": "How quickly can you pass costs into prices?"
+      },
+      "answer_summary": {
+        "it": "Prima interventi mirati sulle voci inflazionate, poi le normali revisioni annuali dei prezzi mercato per mercato.",
+        "en": "First targeted moves on inflated items, then the usual rolling annual price reviews market by market."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Perché la cassa regge nonostante il taglio dell'utile?",
+        "en": "Why does cash flow hold despite the EPS cut?"
+      },
+      "answer_summary": {
+        "it": "Rate e anticipi più alti sulle vendite cimiteriali; la cassa libera vale circa 5,50 $ per azione.",
+        "en": "Higher installments and down payments on cemetery sales; free cash flow is worth about $5.50 a share."
+      },
+      "directness": 5
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {
+        "it": "Risultati",
+        "en": "Results"
+      },
+      "from": {
+        "it": "crescita in linea con le attese",
+        "en": "growth in line with expectations"
+      },
+      "to": {
+        "it": "«delusi» dal mancato raggiungimento degli obiettivi originali",
+        "en": "\"disappointed\" at missing the original expectations"
+      },
+      "note": {
+        "it": "Ammissione esplicita della delusione.",
+        "en": "An explicit admission of disappointment."
+      }
+    },
+    {
+      "topic": {
+        "it": "Costi",
+        "en": "Costs"
+      },
+      "from": {
+        "it": "costi fissi in crescita del 3%",
+        "en": "fixed costs growing 3%"
+      },
+      "to": {
+        "it": "«faremo qualcosa», con prezzi più alti e tagli",
+        "en": "\"we are going to do something about this\", with higher prices and cuts"
+      },
+      "note": {
+        "it": "Promessa di reazione sui costi.",
+        "en": "A promise to act on costs."
+      }
+    },
+    {
+      "topic": {
+        "it": "Riconoscimento dei ricavi",
+        "en": "Revenue recognition"
+      },
+      "from": {
+        "it": "vendite trasformate in ricavi",
+        "en": "sales converted to revenue"
+      },
+      "to": {
+        "it": "vendite rinviate al portafoglio, una questione di «tempi»",
+        "en": "sales deferred into backlog, a matter of \"timing\""
+      },
+      "note": {
+        "it": "Si sposta l'attenzione sui ricavi futuri.",
+        "en": "Attention shifts to future revenue."
+      }
+    },
+    {
+      "topic": {
+        "it": "Demografia",
+        "en": "Demographics"
+      },
+      "from": {
+        "it": "volumi legati alla mortalità annuale",
+        "en": "volumes tied to annual mortality"
+      },
+      "to": {
+        "it": "i baby boomer compiono 80 anni: vento favorevole in arrivo",
+        "en": "baby boomers turning 80: tailwinds ahead"
+      },
+      "note": {
+        "it": "Si punta sulle tendenze demografiche.",
+        "en": "The pitch leans on demographics."
+      }
+    }
+  ],
+  "file": "SCI_2026Q3.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}

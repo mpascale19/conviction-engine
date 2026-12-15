@@ -1,0 +1,201 @@
+{
+  "ticker": "MCD",
+  "quarter": "T3 '26",
+  "call_date": "2026-11-04",
+  "tone": 54,
+  "tone_why": {
+    "it": "Trimestre debole negli Stati Uniti ma in miglioramento, mentre l'estero regge. Vendite a parità di ristoranti +1,5% nel mondo e -0,2% negli Stati Uniti, tornate positive a settembre dopo il ripristino di offerte digitali e menu economici; utile per azione rettificato di 3,57 $ (+11% a cambi costanti). Le nuove bevande speciali funzionano in tutti i paesi, Giappone in crescita da 44 trimestri, ma pesano Francia, Ucraina e Cina. La catena sta provando nuovi menu a prezzo d'ingresso in circa 1.900 ristoranti per un lancio nazionale a inizio 2027 e avvia il piano di lungo periodo McDonald's > NEXT. Aperture e investimenti 2026 leggermente sotto le attese; la direzione ammette che la pubblicità non è stata all'altezza.",
+    "en": "A weak but improving quarter in the US, while international holds up. Comparable sales +1.5% globally and -0.2% in the US, turning positive in September after restoring digital offers and value meals; adjusted EPS of $3.57 (+11% in constant currency). New specialty beverages work in every market and Japan has grown for 44 quarters, but France, Ukraine and China weigh. The chain is testing new entry-level menus in about 1,900 restaurants for a national launch in early 2027 and is starting its long-term McDonald's > NEXT plan. 2026 openings and capex are slightly below plan; management admits marketing has not been up to standard."
+  },
+  "guidance": [
+    {
+      "metric": {
+        "it": "Aperture lorde 2026",
+        "en": "2026 gross openings"
+      },
+      "value": {
+        "it": "circa 2.500 (obiettivo 2.600); aperture nette circa 2.100",
+        "en": "about 2,500 (target 2,600); net openings about 2,100"
+      },
+      "direction": "ridotta"
+    },
+    {
+      "metric": {
+        "it": "Investimenti 2026",
+        "en": "2026 capital expenditure"
+      },
+      "value": {
+        "it": "circa 3,7 miliardi di dollari, parte bassa della forchetta 3,7-3,9",
+        "en": "about $3.7 billion, low end of the $3.7-3.9 billion range"
+      },
+      "direction": "ridotta"
+    },
+    {
+      "metric": {
+        "it": "Spese generali 2026",
+        "en": "2026 SG&A"
+      },
+      "value": {
+        "it": "circa 2,2% delle vendite di sistema",
+        "en": "about 2.2% of systemwide sales"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Ristoranti in franchising",
+        "en": "Franchised restaurants"
+      },
+      "value": {
+        "it": "98% del totale entro fine 2028",
+        "en": "98% of the total by end-2028"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Inflazione cibo e confezioni 2027",
+        "en": "2027 food and paper inflation"
+      },
+      "value": {
+        "it": "a una cifra media, sopra la media storica",
+        "en": "mid-single digits, above historical trends"
+      },
+      "direction": "prima"
+    }
+  ],
+  "qa": [
+    {
+      "question": {
+        "it": "I franchisee sono allineati su menu economici e piano NEXT?",
+        "en": "Are franchisees aligned on value and NEXT?"
+      },
+      "answer_summary": {
+        "it": "Forte allineamento sui prezzi d'ingresso (già oltre il 40% della rete); su NEXT d'accordo sugli obiettivi, si discute il come.",
+        "en": "Strong alignment on entry-level value (already over 40% of the system); on NEXT agreed on goals, debating the how."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Le vendite negli Stati Uniti miglioreranno nel quarto trimestre?",
+        "en": "Will US comps improve in the fourth quarter?"
+      },
+      "answer_summary": {
+        "it": "Non lo hanno detto: solo che le tendenze di base migliorano e che l'obiettivo è uscire dal 2026 più forti.",
+        "en": "They did not say so: only that baseline trends are improving and the goal is to exit 2026 stronger."
+      },
+      "directness": 2
+    },
+    {
+      "question": {
+        "it": "Perché i menu da 5-6 dollari non bastano?",
+        "en": "Why aren't existing value meals enough?"
+      },
+      "answer_summary": {
+        "it": "Servono prezzi di listino, menu combinati e prezzi d'ingresso; manca l'ultimo, cruciale per i clienti a basso reddito.",
+        "en": "You need menu prices, bundles and entry-level value; the last is missing, key for low-income customers."
+      },
+      "directness": 5
+    },
+    {
+      "question": {
+        "it": "Quanto pesano proteste e macroeconomia in Europa?",
+        "en": "How much do protests and the macro weigh in Europe?"
+      },
+      "answer_summary": {
+        "it": "Francia e Ucraina pesano e continueranno nel quarto trimestre; quote di mercato mantenute o in crescita nella maggior parte dei paesi.",
+        "en": "France and Ukraine weigh and will into Q4; share held or gained in most markets."
+      },
+      "directness": 3
+    },
+    {
+      "question": {
+        "it": "Perché la pubblicità non ha funzionato?",
+        "en": "Why hasn't marketing cut through?"
+      },
+      "answer_summary": {
+        "it": "«D'accordo»: non è stata all'altezza di McDonald's; nuovo approccio per sfruttare il marchio globale.",
+        "en": "\"We would agree\": it has not met the McDonald's standard; a new approach to leverage the global brand."
+      },
+      "directness": 4
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {
+        "it": "Stati Uniti",
+        "en": "US"
+      },
+      "from": {
+        "it": "vendite in calo e offerte ridotte",
+        "en": "falling sales and reduced offers"
+      },
+      "to": {
+        "it": "«interventi» con offerte digitali ripristinate e vendite positive a settembre",
+        "en": "\"interventions\" restoring digital offers and positive September sales"
+      },
+      "note": {
+        "it": "Si ammettono errori e si corregge la rotta.",
+        "en": "Mistakes are admitted and course corrected."
+      }
+    },
+    {
+      "topic": {
+        "it": "Strategia",
+        "en": "Strategy"
+      },
+      "from": {
+        "it": "piano Accelerating the Arches",
+        "en": "the Accelerating the Arches plan"
+      },
+      "to": {
+        "it": "McDonald's > NEXT: «NEXT è adesso»",
+        "en": "McDonald's > NEXT: \"NEXT is now\""
+      },
+      "note": {
+        "it": "Nuovo piano di lungo periodo in esecuzione.",
+        "en": "A new long-term plan in execution."
+      }
+    },
+    {
+      "topic": {
+        "it": "Bevande",
+        "en": "Beverages"
+      },
+      "from": {
+        "it": "test sulle bevande speciali",
+        "en": "specialty beverage tests"
+      },
+      "to": {
+        "it": "piattaforma di crescita globale in quasi tutta Europa entro il 2027",
+        "en": "a global growth platform across nearly all of Europe by 2027"
+      },
+      "note": {
+        "it": "Le bevande diventano un pilastro.",
+        "en": "Beverages become a pillar."
+      }
+    },
+    {
+      "topic": {
+        "it": "Francia",
+        "en": "France"
+      },
+      "from": {
+        "it": "risultati deboli",
+        "en": "weak results"
+      },
+      "to": {
+        "it": "voto «storico» dei franchisee per semplificare la gestione",
+        "en": "a \"historic\" franchisee vote to simplify governance"
+      },
+      "note": {
+        "it": "Si presenta una soluzione strutturale.",
+        "en": "A structural fix is presented."
+      }
+    }
+  ],
+  "file": "MCD_2026Q3.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}

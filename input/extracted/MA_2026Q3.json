@@ -1,0 +1,201 @@
+{
+  "ticker": "MA",
+  "quarter": "T3 '26",
+  "call_date": "2026-10-29",
+  "tone": 78,
+  "tone_why": {
+    "it": "Trimestre forte e sopra le attese per il circuito di pagamento, con la prima call del nuovo direttore finanziario. Ricavi netti +14% e utile per azione +21% a 5,31 $ a cambi costanti; volumi +7%, pagamenti internazionali +11%, transazioni +9%; servizi a valore aggiunto +19% trainati da sicurezza, dati e fidelizzazione. Una parte del risultato è però un anticipo di progetti dal quarto trimestre. Nuovi accordi in Germania, Scandinavia, Cina e India, una partnership con OpenAI per i pagamenti tramite agenti di intelligenza artificiale e l'integrazione di BVNK per le stablecoin. Guida annuale confermata nella parte alta della crescita a due cifre basse; consumatori «resilienti» nonostante l'incertezza geopolitica.",
+    "en": "A strong quarter above expectations for the payments network, on the new CFO's first call. Net revenue +14% and EPS +21% to $5.31 currency-neutral; volume +7%, cross-border +11%, transactions +9%; value-added services +19% led by security, data and loyalty. Part of the result, however, is projects pulled forward from the fourth quarter. New deals in Germany, the Nordics, China and India, a partnership with OpenAI for AI-agent payments and the BVNK integration for stablecoins. Full-year guidance confirmed at the high end of low double digits; consumers \"resilient\" despite geopolitical uncertainty."
+  },
+  "guidance": [
+    {
+      "metric": {
+        "it": "Ricavi netti 2026",
+        "en": "2026 net revenue"
+      },
+      "value": {
+        "it": "crescita nella parte alta delle due cifre basse a cambi costanti; cambi +1 punto",
+        "en": "growth at the high end of low double digits currency-neutral; FX +1 point"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Costi operativi 2026",
+        "en": "2026 operating expenses"
+      },
+      "value": {
+        "it": "crescita a due cifre basse a cambi costanti",
+        "en": "low double-digit growth currency-neutral"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Ricavi netti quarto trimestre",
+        "en": "Fourth-quarter net revenue"
+      },
+      "value": {
+        "it": "parte alta delle due cifre basse; cambi -1 punto",
+        "en": "high end of low double digits; FX -1 point"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Incentivi ai clienti quarto trimestre",
+        "en": "Fourth-quarter rebates and incentives"
+      },
+      "value": {
+        "it": "in aumento in percentuale dei ricavi lordi rispetto al terzo trimestre",
+        "en": "higher as a share of gross assessments than in Q3"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Aliquota fiscale",
+        "en": "Tax rate"
+      },
+      "value": {
+        "it": "20-21% nell'anno e nel quarto trimestre",
+        "en": "20-21% for the year and the fourth quarter"
+      },
+      "direction": "prima"
+    }
+  ],
+  "qa": [
+    {
+      "question": {
+        "it": "Quanto conta che negli acquisti tramite agenti si usino i vostri token?",
+        "en": "How important is it that agentic purchases use your tokens?"
+      },
+      "answer_summary": {
+        "it": "Fondamentale: le carte virtuali monouso sono solo un ponte e non saranno sostenute; serve che i commercianti siano trovabili dagli agenti.",
+        "en": "Essential: single-use virtual cards are only a bridge and won't be supported; merchants must become discoverable to agents."
+      },
+      "directness": 5
+    },
+    {
+      "question": {
+        "it": "L'accelerazione dei ricavi ha componenti una tantum?",
+        "en": "Did the revenue acceleration include one-offs?"
+      },
+      "answer_summary": {
+        "it": "In parte: progetti e contratti anticipati dal quarto al terzo trimestre, con effetto opposto nel quarto; il resto è forza diffusa.",
+        "en": "Partly: projects and deals pulled from Q4 into Q3, reversing in Q4; the rest is broad strength."
+      },
+      "directness": 5
+    },
+    {
+      "question": {
+        "it": "Come cambia la concorrenza in India e Brasile con i pagamenti istantanei?",
+        "en": "How is competition changing in India and Brazil with instant payments?"
+      },
+      "answer_summary": {
+        "it": "Mercati molto competitivi; eventuali commissioni su UPI sono benvenute; strategia di collaborare e competere, con la vittoria su HDFC.",
+        "en": "Very competitive markets; possible UPI fees are welcome; a partner-and-compete strategy, with the HDFC win."
+      },
+      "directness": 3
+    },
+    {
+      "question": {
+        "it": "Come sta il consumatore europeo?",
+        "en": "How is the European consumer?"
+      },
+      "answer_summary": {
+        "it": "«Molto resiliente»; il calo dei pagamenti intra-europei dipende da tempi e confronti, non da cause strutturali.",
+        "en": "\"Very resilient\"; the dip in intra-Europe volumes reflects timing and comparisons, not structural causes."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Cosa aspettarsi per il 2027?",
+        "en": "What should we expect for 2027?"
+      },
+      "answer_summary": {
+        "it": "Guida formale il prossimo trimestre; troppi fattori in gioco, ma modello di business forte e diversificato.",
+        "en": "Formal guidance next quarter; too many moving parts, but a strong, diversified business model."
+      },
+      "directness": 1
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {
+        "it": "Commercio tramite agenti",
+        "en": "Agentic commerce"
+      },
+      "from": {
+        "it": "tecnologia emergente",
+        "en": "an emerging technology"
+      },
+      "to": {
+        "it": "«la prossima evoluzione del commercio digitale», con OpenAI e Shopify",
+        "en": "\"the next evolution of digital commerce\", with OpenAI and Shopify"
+      },
+      "note": {
+        "it": "Diventa un pilastro della strategia.",
+        "en": "It becomes a strategic pillar."
+      }
+    },
+    {
+      "topic": {
+        "it": "Stablecoin",
+        "en": "Stablecoins"
+      },
+      "from": {
+        "it": "carte co-brand con criptovalute",
+        "en": "crypto co-brand cards"
+      },
+      "to": {
+        "it": "conti in valuta e stablecoin con BVNK",
+        "en": "fiat and stablecoin accounts with BVNK"
+      },
+      "note": {
+        "it": "Ingresso nell'infrastruttura degli asset digitali.",
+        "en": "Entry into digital-asset infrastructure."
+      }
+    },
+    {
+      "topic": {
+        "it": "Inclusione",
+        "en": "Inclusion"
+      },
+      "from": {
+        "it": "focus sui clienti abbienti",
+        "en": "a focus on affluent customers"
+      },
+      "to": {
+        "it": "anche carte di debito di base per 70 milioni di persone senza conto",
+        "en": "also basic debit cards for 70 million unbanked adults"
+      },
+      "note": {
+        "it": "Si allarga lo spettro dei clienti.",
+        "en": "The customer spectrum widens."
+      }
+    },
+    {
+      "topic": {
+        "it": "Sicurezza",
+        "en": "Security"
+      },
+      "from": {
+        "it": "servizi contro le frodi",
+        "en": "fraud services"
+      },
+      "to": {
+        "it": "l'intelligenza artificiale è anche «uno strumento dei truffatori»",
+        "en": "AI is also \"a tool in the hands of fraudsters\""
+      },
+      "note": {
+        "it": "Più domanda per la sicurezza informatica.",
+        "en": "More demand for cybersecurity."
+      }
+    }
+  ],
+  "file": "MA_2026Q3.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}

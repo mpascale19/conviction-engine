@@ -1,0 +1,201 @@
+{
+  "ticker": "LGIH",
+  "quarter": "T3 '26",
+  "call_date": "2026-11-03",
+  "tone": 48,
+  "tone_why": {
+    "it": "Conti buoni, ma gli ordini sono crollati con il rialzo dei mutui. Consegnate 1.220 case (+10%), ricavi +10% a 444 milioni di dollari, margine lordo rettificato al 23,7% e utile per azione di 1,05 $ contro 0,85; spese generali in calo e debito ridotto. Ma gli ordini netti scendono del 61% a 609 case, le cancellazioni salgono al 54% e il portafoglio ordini si dimezza: chi compra la prima casa fatica a ottenere il mutuo. La società restringe la guida delle consegne a 4.600-4.800 case, conferma margini e prezzi, punta su incentivi e case già pronte senza rinunciare ai margini, e prevede oltre 180 cantieri attivi a fine 2027 (+20%).",
+    "en": "Good numbers, but orders collapsed as mortgage rates rose. 1,220 homes delivered (+10%), revenue +10% to $444 million, adjusted gross margin of 23.7% and EPS of $1.05 versus $0.85; overheads down and debt reduced. But net orders fall 61% to 609 homes, cancellations rise to 54% and the backlog halves: first-time buyers struggle to qualify for mortgages. The company narrows closings guidance to 4,600-4,800 homes, confirms margins and prices, leans on incentives and move-in-ready homes without giving up margin, and expects over 180 active communities by end-2027 (+20%)."
+  },
+  "guidance": [
+    {
+      "metric": {
+        "it": "Prezzo medio di vendita 2026",
+        "en": "2026 average selling price"
+      },
+      "value": {
+        "it": "360.000-370.000 $",
+        "en": "$360,000-370,000"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Margine lordo rettificato 2026",
+        "en": "2026 adjusted gross margin"
+      },
+      "value": {
+        "it": "22,5-24,5%; quarto trimestre simile al terzo",
+        "en": "22.5-24.5%; fourth quarter similar to the third"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Spese generali 2026",
+        "en": "2026 SG&A"
+      },
+      "value": {
+        "it": "15-16% dei ricavi",
+        "en": "15-16% of revenue"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Cantieri attivi fine 2026",
+        "en": "Active communities end-2026"
+      },
+      "value": {
+        "it": "150-160",
+        "en": "150-160"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Cantieri attivi fine 2027",
+        "en": "Active communities end-2027"
+      },
+      "value": {
+        "it": "oltre 180 (+20%), senza debito aggiuntivo dedicato",
+        "en": "over 180 (+20%), with no dedicated extra debt"
+      },
+      "direction": "prima"
+    }
+  ],
+  "qa": [
+    {
+      "question": {
+        "it": "Quante consegne del quarto trimestre vanno ancora vendute, e che margine aspettate?",
+        "en": "How many Q4 closings still need selling, and what margin?"
+      },
+      "answer_summary": {
+        "it": "A ottobre circa 300 consegne; basta il ritmo lento attuale per la parte bassa della guida; margine simile al terzo trimestre.",
+        "en": "About 300 closings in October; the current slow pace is enough for the low end of guidance; margin similar to Q3."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Come bilanciate ritmo di vendita e prezzi?",
+        "en": "How do you balance sales pace and price?"
+      },
+      "answer_summary": {
+        "it": "Cantiere per cantiere; incentivi già usati, ma con il balzo dei tassi costa di più offrire la stessa rata.",
+        "en": "Community by community; incentives already in use, but with the rate spike the same payment costs more."
+      },
+      "directness": 3
+    },
+    {
+      "question": {
+        "it": "I 180 cantieri del 2027 sono netti?",
+        "en": "Are the 180 communities for 2027 a net figure?"
+      },
+      "answer_summary": {
+        "it": "Sì, netti, senza contare nuovi lotti finiti o acquisizioni; aperture distribuite in modo uniforme nell'anno.",
+        "en": "Yes, net, excluding new finished lots or acquisitions; openings spread evenly through the year."
+      },
+      "directness": 5
+    },
+    {
+      "question": {
+        "it": "I cantieri attuali sono stati valutati con gli incentivi di oggi?",
+        "en": "Were current communities underwritten at today's incentives?"
+      },
+      "answer_summary": {
+        "it": "Nessuna percentuale; i nuovi sì, i grandi progetti più vecchi hanno margini buoni ma rendimenti più bassi per le vendite lente.",
+        "en": "No percentage; new ones yes, older large projects keep good margins but lower returns on slower sales."
+      },
+      "directness": 2
+    },
+    {
+      "question": {
+        "it": "Avete cambiato prezzi o incentivi per spingere gli ordini?",
+        "en": "Have you changed prices or incentives to boost orders?"
+      },
+      "answer_summary": {
+        "it": "Decisioni cantiere per cantiere, senza mosse affrettate; per il 2027 si aspetta un anno simile al 2026.",
+        "en": "Decisions community by community, no rash moves; 2027 expected to be similar to 2026."
+      },
+      "directness": 3
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {
+        "it": "Mercato",
+        "en": "Market"
+      },
+      "from": {
+        "it": "mercato competitivo",
+        "en": "a competitive market"
+      },
+      "to": {
+        "it": "l'accessibilità economica è «la storia che definisce» il trimestre",
+        "en": "affordability is \"the defining story\" of the quarter"
+      },
+      "note": {
+        "it": "Il problema principale viene detto apertamente.",
+        "en": "The core problem is stated openly."
+      }
+    },
+    {
+      "topic": {
+        "it": "Margini",
+        "en": "Margins"
+      },
+      "from": {
+        "it": "incentivi per sostenere le vendite",
+        "en": "incentives to support sales"
+      },
+      "to": {
+        "it": "«non rinunceremo ai margini solo per inseguire i volumi»",
+        "en": "\"we will not give up margins simply to chase volume\""
+      },
+      "note": {
+        "it": "Priorità alla redditività.",
+        "en": "Profitability comes first."
+      }
+    },
+    {
+      "topic": {
+        "it": "Case pronte",
+        "en": "Spec homes"
+      },
+      "from": {
+        "it": "modello di case già costruite",
+        "en": "a spec-home model"
+      },
+      "to": {
+        "it": "un vantaggio competitivo crescente mentre altri si ritirano",
+        "en": "a growing competitive advantage as others pull back"
+      },
+      "note": {
+        "it": "Il modello viene rivendicato contro il settore.",
+        "en": "The model is defended against the industry."
+      }
+    },
+    {
+      "topic": {
+        "it": "Crescita",
+        "en": "Growth"
+      },
+      "from": {
+        "it": "crescita dei cantieri",
+        "en": "community growth"
+      },
+      "to": {
+        "it": "oltre 180 cantieri a fine 2027 con capitale già investito",
+        "en": "over 180 communities by end-2027 with capital already invested"
+      },
+      "note": {
+        "it": "Si promette crescita senza più debito.",
+        "en": "Growth is promised without more debt."
+      }
+    }
+  ],
+  "file": "LGIH_2026Q3.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}

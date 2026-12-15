@@ -1,0 +1,212 @@
+{
+  "ticker": "ZION",
+  "quarter": "T3 '26",
+  "call_date": "2026-10-19",
+  "tone": 64,
+  "tone_why": {
+    "it": "Trimestre discreto per questa banca regionale dell'Ovest americano, con utile in crescita e credito eccellente. Utile per azione di 1,78 $ (+20% sull'anno), perdite sui crediti quasi nulle (0,02%) e depositi dei clienti in forte crescita (+8,8% annualizzato), usati per ridurre il debito all'ingrosso; il margine d'interesse scende però al 3,23% e i prestiti crescono poco. La banca ha comprato una piattaforma di mutui per immobili residenziali in affitto e punta su mercati dei capitali e gestione patrimoniale. Nuova guida a un anno: margine d'interesse +8-12% grazie a tre rialzi dei tassi attesi; la leva operativa 2026 scende però a 40-50 punti base per i costi dell'acquisizione.",
+    "en": "A decent quarter for this Western US regional bank, with higher earnings and excellent credit. EPS of $1.78 (+20% on the year), near-zero credit losses (0.02%) and strong customer deposit growth (+8.8% annualized), used to cut wholesale funding; but the margin dips to 3.23% and loans grow little. The bank bought a multifamily agency lending platform and is pushing capital markets and wealth management. New one-year guidance: net interest income +8-12% on three expected rate hikes; 2026 operating leverage, however, falls to 40-50 basis points because of acquisition costs."
+  },
+  "guidance": [
+    {
+      "metric": {
+        "it": "Margine d'interesse al T3 2027",
+        "en": "Net interest income by Q3 2027"
+      },
+      "value": {
+        "it": "+8-12% sull'anno, con tre rialzi dei tassi e costo dei depositi verso il 2%",
+        "en": "+8-12% year on year, with three rate hikes and deposit costs toward 2%"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Commissioni dai clienti al T3 2027",
+        "en": "Customer fee income by Q3 2027"
+      },
+      "value": {
+        "it": "+6-9% rispetto ai 182 milioni del T3 2026",
+        "en": "+6-9% versus $182 million in Q3 2026"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Costi al T3 2027",
+        "en": "Noninterest expense by Q3 2027"
+      },
+      "value": {
+        "it": "+4-6% sull'anno",
+        "en": "+4-6% year on year"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Prestiti al T3 2027",
+        "en": "Loans by Q3 2027"
+      },
+      "value": {
+        "it": "+2-4%, con crescita più cauta nell'immobiliare commerciale",
+        "en": "+2-4%, with more cautious commercial real estate growth"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Leva operativa 2026",
+        "en": "2026 operating leverage"
+      },
+      "value": {
+        "it": "circa 40-50 punti base (prima 100-150) per l'acquisizione",
+        "en": "about 40-50 basis points (previously 100-150) due to the acquisition"
+      },
+      "direction": "ridotta"
+    },
+    {
+      "metric": {
+        "it": "Piattaforma di mutui multifamiliari",
+        "en": "Multifamily agency platform"
+      },
+      "value": {
+        "it": "17-20 milioni di ricavi e 12-13 di costi nel 2027; 30-40 milioni di ricavi a medio termine",
+        "en": "$17-20 million revenue and $12-13 million expense in 2027; $30-40 million revenue medium term"
+      },
+      "direction": "prima"
+    }
+  ],
+  "qa": [
+    {
+      "question": {
+        "it": "Quali ipotesi stanno dietro alla crescita del margine d'interesse?",
+        "en": "What assumptions sit behind the NII growth?"
+      },
+      "answer_summary": {
+        "it": "Tre rialzi dei tassi, costo dei depositi +40 punti base con reattività intorno al 50%, rendimenti degli attivi +5-7 punti base.",
+        "en": "Three rate hikes, deposit costs +40 basis points with a beta near 50%, asset yields +5-7 basis points."
+      },
+      "directness": 5
+    },
+    {
+      "question": {
+        "it": "L'obiettivo di margine al 3,5% è ancora valido?",
+        "en": "Is the 3.5% margin goal still valid?"
+      },
+      "answer_summary": {
+        "it": "Sì, raggiungibile nel 2027 con ipotesi ragionevolmente prudenti, ma dipende da tassi e depositi.",
+        "en": "Yes, reachable in 2027 under reasonably conservative assumptions, but it depends on rates and deposits."
+      },
+      "directness": 3
+    },
+    {
+      "question": {
+        "it": "Perché frenate sull'immobiliare commerciale?",
+        "en": "Why temper commercial real estate growth?"
+      },
+      "answer_summary": {
+        "it": "Concorrenza, offerta e tassi più alti; il terzo trimestre è stato debole per la controllata Amegy in Texas, senza preoccupazioni.",
+        "en": "Competition, supply and higher rates; Q3 was soft at the Texas unit Amegy, with no concern."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "La leva operativa può continuare nel 2027?",
+        "en": "Can operating leverage continue in 2027?"
+      },
+      "answer_summary": {
+        "it": "Sì, prospettive molto positive, fino a 6 punti o più nel terzo trimestre 2027 secondo i modelli.",
+        "en": "Yes, very positive prospects, up to 6 points or more in Q3 2027 per their models."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Le acquisizioni di banche in Texas vi danneggiano?",
+        "en": "Do Texas bank acquisitions hurt you?"
+      },
+      "answer_summary": {
+        "it": "No, sono un'opportunità per conquistare clienti, anche se c'è più concorrenza per il personale.",
+        "en": "No, they are an opportunity to win clients, though competition for talent rises."
+      },
+      "directness": 4
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {
+        "it": "Guida",
+        "en": "Guidance"
+      },
+      "from": {
+        "it": "previsioni qualitative come «in moderato aumento»",
+        "en": "qualitative guidance like \"moderately increasing\""
+      },
+      "to": {
+        "it": "intervalli numerici a un anno",
+        "en": "numeric one-year ranges"
+      },
+      "note": {
+        "it": "La banca passa a previsioni quantitative.",
+        "en": "The bank moves to quantitative guidance."
+      }
+    },
+    {
+      "topic": {
+        "it": "Tassi",
+        "en": "Rates"
+      },
+      "from": {
+        "it": "tassi in calo",
+        "en": "falling rates"
+      },
+      "to": {
+        "it": "tre rialzi attesi che favoriscono la banca",
+        "en": "three expected hikes that favor the bank"
+      },
+      "note": {
+        "it": "La sensibilità ai tassi diventa un vantaggio.",
+        "en": "Rate sensitivity becomes an advantage."
+      }
+    },
+    {
+      "topic": {
+        "it": "Raccolta",
+        "en": "Funding"
+      },
+      "from": {
+        "it": "depositi abbondanti",
+        "en": "abundant deposits"
+      },
+      "to": {
+        "it": "riportare in bilancio i fondi dei clienti al posto dei depositi tramite broker",
+        "en": "bringing client funds back on balance sheet instead of brokered deposits"
+      },
+      "note": {
+        "it": "Si riduce il costo complessivo della raccolta.",
+        "en": "Total funding cost falls."
+      }
+    },
+    {
+      "topic": {
+        "it": "Ricavi da commissioni",
+        "en": "Fee revenue"
+      },
+      "from": {
+        "it": "commissioni tradizionali",
+        "en": "traditional fees"
+      },
+      "to": {
+        "it": "piattaforma unica per i mutui multifamiliari e gestione patrimoniale",
+        "en": "a one-stop multifamily platform and wealth management"
+      },
+      "note": {
+        "it": "Nuove fonti di commissioni.",
+        "en": "New fee sources."
+      }
+    }
+  ],
+  "file": "ZION_2026Q3.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}

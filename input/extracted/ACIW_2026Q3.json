@@ -1,0 +1,201 @@
+{
+  "ticker": "ACIW",
+  "quarter": "T3 '26",
+  "call_date": "2026-11-05",
+  "tone": 72,
+  "tone_why": {
+    "it": "Trimestre sopra le attese per questo fornitore di software per pagamenti, anche se in calo sull'anno per i tempi dei rinnovi delle licenze. Ricavi di 427 milioni di dollari (-12%), EBITDA rettificato di 98 milioni (-43%), ma ricavi ricorrenti +4% e cassa operativa +63%. I nuovi contratti ricorrenti salgono dell'86% a circa 24 milioni annui; la piattaforma cloud Kinetic ha il primo cliente operativo e nuovi contratti, tra cui una delle maggiori banche africane, e la divisione pagamento bollette ha superato l'obiettivo annuale di vendite già a settembre. Guida dei ricavi confermata e EBITDA alzato, con un quarto trimestre molto pesante: oltre il 95% dei ricavi dell'anno è già firmato. Riacquisti per 157 milioni da inizio anno.",
+    "en": "A quarter above expectations for this payments software provider, though down on the year because of licence renewal timing. Revenue of $427 million (-12%), adjusted EBITDA of $98 million (-43%), but recurring revenue +4% and operating cash flow +63%. New recurring bookings rise 86% to about $24 million a year; the Kinetic cloud platform has its first live customer and new wins, including one of Africa's largest banks, and the bill-payment unit beat its full-year sales target by September. Revenue guidance confirmed and EBITDA raised, with a very heavy fourth quarter: over 95% of the year's revenue is already contracted. $157 million of buybacks year to date."
+  },
+  "guidance": [
+    {
+      "metric": {
+        "it": "Ricavi 2026",
+        "en": "2026 revenue"
+      },
+      "value": {
+        "it": "1,895-1,925 miliardi di dollari",
+        "en": "$1.895-1.925 billion"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "EBITDA rettificato 2026",
+        "en": "2026 adjusted EBITDA"
+      },
+      "value": {
+        "it": "550-565 milioni di dollari (prima 545-560)",
+        "en": "$550-565 million (previously $545-560 million)"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Visibilità sui ricavi",
+        "en": "Revenue visibility"
+      },
+      "value": {
+        "it": "oltre il 95% dei ricavi 2026 già firmato o legato a rinnovi entro fine anno",
+        "en": "over 95% of 2026 revenue already contracted or tied to renewals by year end"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Nuovi contratti 2026",
+        "en": "2026 bookings"
+      },
+      "value": {
+        "it": "crescita sia dei nuovi contratti ricorrenti sia di licenze e servizi",
+        "en": "growth in both new recurring bookings and licence and services bookings"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Riacquisti di azioni",
+        "en": "Share buybacks"
+      },
+      "value": {
+        "it": "50-60% della cassa operativa dell'anno",
+        "en": "50-60% of full-year operating cash flow"
+      },
+      "direction": "confermata"
+    }
+  ],
+  "qa": [
+    {
+      "question": {
+        "it": "Quando Kinetic comincerà a portare ricavi?",
+        "en": "When will Kinetic start producing revenue?"
+      },
+      "answer_summary": {
+        "it": "Già piccoli ricavi a consumo dal primo cliente; gli altri contratti partono nel 2027 e porteranno ricavi più significativi durante l'anno.",
+        "en": "Small consumption revenue already from the first customer; the other contracts go live in 2027 and bring more meaningful revenue through the year."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Come impostare le stime per il 2027?",
+        "en": "How should we frame 2027?"
+      },
+      "answer_summary": {
+        "it": "Nessuna guida fino a febbraio; domanda sana in tutte le attività e posizione verso la parte alta del modello di crescita a una cifra alta.",
+        "en": "No guidance until February; healthy demand across the business and positioned toward the high end of the high-single-digit model."
+      },
+      "directness": 2
+    },
+    {
+      "question": {
+        "it": "Cosa sta dentro il 95% di visibilità sul quarto trimestre?",
+        "en": "What is inside the 95% Q4 visibility?"
+      },
+      "answer_summary": {
+        "it": "Contratti firmati e rinnovi di licenze; il resto sono nuovi affari, e la forchetta dipende da quanto i clienti pagano subito o a consumo.",
+        "en": "Signed contracts and licence renewals; the rest is new business, and the range depends on upfront versus consumption commitments."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Quanto vale l'acquisizione di Cranium?",
+        "en": "How much does the Cranium deal add?"
+      },
+      "answer_summary": {
+        "it": "Finanziariamente irrilevante nel 2026; conta per la tecnologia delle carte e per le persone che l'hanno costruita.",
+        "en": "Financially immaterial in 2026; it matters for card technology and the people who built it."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Perché la divisione bollette vende così bene?",
+        "en": "Why is the biller unit selling so well?"
+      },
+      "answer_summary": {
+        "it": "Nuova piattaforma Speedpay One e soprattutto una nuova guida commerciale; «ho fissato l'obiettivo troppo basso».",
+        "en": "The new Speedpay One platform and above all new sales leadership; \"I set the quota too low\"."
+      },
+      "directness": 4
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {
+        "it": "Strategia",
+        "en": "Strategy"
+      },
+      "from": {
+        "it": "fornitore di infrastrutture per pagamenti",
+        "en": "a payments infrastructure provider"
+      },
+      "to": {
+        "it": "percorso verso «l'intelligenza dei pagamenti» basata sui dati",
+        "en": "a journey toward data-driven \"payments intelligence\""
+      },
+      "note": {
+        "it": "Nuova ambizione oltre il software tradizionale.",
+        "en": "A new ambition beyond traditional software."
+      }
+    },
+    {
+      "topic": {
+        "it": "Kinetic",
+        "en": "Kinetic"
+      },
+      "from": {
+        "it": "una promessa da dimostrare",
+        "en": "a promise still to prove"
+      },
+      "to": {
+        "it": "primo cliente operativo e domande su «come va Kinetic?»",
+        "en": "a first live customer and questions about \"how's Kinetic going?\""
+      },
+      "note": {
+        "it": "La piattaforma passa dal progetto ai clienti.",
+        "en": "The platform moves from plan to customers."
+      }
+    },
+    {
+      "topic": {
+        "it": "Pagamenti nuovi",
+        "en": "New payments"
+      },
+      "from": {
+        "it": "pagamenti tradizionali",
+        "en": "traditional payments"
+      },
+      "to": {
+        "it": "regolamento in stablecoin con Circle e registro blockchain di Swift",
+        "en": "stablecoin settlement with Circle and Swift's blockchain ledger"
+      },
+      "note": {
+        "it": "Apertura ai nuovi binari di pagamento.",
+        "en": "An opening to new payment rails."
+      }
+    },
+    {
+      "topic": {
+        "it": "Bollette",
+        "en": "Billers"
+      },
+      "from": {
+        "it": "attività stabile",
+        "en": "a steady business"
+      },
+      "to": {
+        "it": "squadra di vendita che «sta stravincendo»",
+        "en": "a sales team \"knocking it out of the park\""
+      },
+      "note": {
+        "it": "La divisione bollette diventa un motore di crescita.",
+        "en": "The biller unit becomes a growth engine."
+      }
+    }
+  ],
+  "file": "ACIW_2026Q3.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}

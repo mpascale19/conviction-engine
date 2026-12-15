@@ -1,0 +1,212 @@
+{
+  "ticker": "FORM",
+  "quarter": "T3 '26",
+  "call_date": "2026-10-28",
+  "tone": 80,
+  "tone_why": {
+    "it": "Quarto trimestre di fila con ricavi record per questo produttore di schede di test per semiconduttori, sopra la guida su tutte le voci. Ricavi di 280,5 milioni di dollari (+9% sul trimestre, quasi +40% sull'anno), margine lordo rettificato al 56,5% e utile per azione rettificato di 1,04 $, gonfiati però di circa 380 punti base da rimborsi dei dazi e voci non ricorrenti. Crescono i chip per server e GPU e i sistemi di test per l'ottica integrata, ora attesi oltre 30 milioni nel 2026 (10-20 a inizio anno). La fabbrica esistente è al limite: la nuova fabbrica in Texas ha spedito la prima scheda in anticipo e a fine 2027 dovrebbe valere 400 milioni di ricavi annui. Teradyne investe 300 milioni; superato il traguardo di 1 miliardo di ricavi nel 2026.",
+    "en": "A fourth straight record-revenue quarter for this semiconductor probe card maker, beating guidance on every line. Revenue of $280.5 million (+9% on the quarter, nearly +40% on the year), adjusted gross margin of 56.5% and adjusted EPS of $1.04, though boosted by about 380 basis points of tariff refunds and one-off items. Server-chip and GPU demand grows, as do co-packaged optics test systems, now expected above $30 million in 2026 ($10-20 million at the start of the year). The existing plant is at its limit: the new Texas factory shipped its first card early and by end-2027 should support $400 million of annual revenue. Teradyne invests $300 million; 2026 revenue crosses $1 billion."
+  },
+  "guidance": [
+    {
+      "metric": {
+        "it": "Ricavi quarto trimestre",
+        "en": "Fourth-quarter revenue"
+      },
+      "value": {
+        "it": "circa 285 milioni di dollari ± 10",
+        "en": "about $285 million ± $10 million"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Margine lordo rettificato",
+        "en": "Adjusted gross margin"
+      },
+      "value": {
+        "it": "54% ± 1,5 punti nel quarto trimestre; base strutturale circa 53% (prima 51-51,5%), simile nel 2027",
+        "en": "54% ± 1.5 points in the fourth quarter; structural baseline about 53% (was 51-51.5%), similar in 2027"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Utile per azione rettificato quarto trimestre",
+        "en": "Fourth-quarter adjusted EPS"
+      },
+      "value": {
+        "it": "0,95 $ ± 0,09",
+        "en": "$0.95 ± $0.09"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Ricavi da sistemi per ottica (TRITON) 2026",
+        "en": "2026 TRITON photonics revenue"
+      },
+      "value": {
+        "it": "oltre 30 milioni di dollari (a inizio anno 10-20)",
+        "en": "over $30 million (10-20 at the start of the year)"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Investimenti nella fabbrica in Texas 2026",
+        "en": "2026 Farmers Branch capex"
+      },
+      "value": {
+        "it": "100-110 milioni di dollari (prima 140-170), solo spostamento di tempi al 2027",
+        "en": "$100-110 million (previously $140-170 million), a timing shift to 2027 only"
+      },
+      "direction": "ridotta"
+    },
+    {
+      "metric": {
+        "it": "Capacità della fabbrica in Texas",
+        "en": "Farmers Branch capacity"
+      },
+      "value": {
+        "it": "circa 400 milioni di ricavi annui a fine 2027, crescita lineare nell'anno",
+        "en": "about $400 million annual revenue capability exiting 2027, ramping linearly"
+      },
+      "direction": "confermata"
+    }
+  ],
+  "qa": [
+    {
+      "question": {
+        "it": "Perché il margine non migliora nel 2027 con volumi più alti?",
+        "en": "Why won't margins improve in 2027 on higher volumes?"
+      },
+      "answer_summary": {
+        "it": "L'avvio della nuova fabbrica porta inefficienze temporanee, che volumi ed efficienza dovrebbero compensare; a regime sarà accrescitiva.",
+        "en": "The new factory ramp brings temporary inefficiencies, offset by volume and efficiency; once ramped it will be accretive."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Le memorie HBM con specifiche ridotte vi danneggiano?",
+        "en": "Does HBM de-specing hurt you?"
+      },
+      "answer_summary": {
+        "it": "Nessun impatto significativo: il calo nel trimestre dipende dal mix dei clienti e le nuove generazioni richiedono più velocità.",
+        "en": "No significant impact: the quarter's drop reflects customer mix and next generations need higher speeds."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Quanto pesano le GPU e i chip su misura?",
+        "en": "How much do GPUs and custom ASICs contribute?"
+      },
+      "answer_summary": {
+        "it": "Prime spedizioni per una GPU da diversi milioni; quote in forte crescita nel 2027, ma oggi frenate dalla capacità produttiva.",
+        "en": "First multimillion-dollar GPU shipments; strong share gains in 2027, but capacity-constrained today."
+      },
+      "directness": 3
+    },
+    {
+      "question": {
+        "it": "Potete accelerare la nuova fabbrica come fanno i concorrenti?",
+        "en": "Can you accelerate the new factory like peers?"
+      },
+      "answer_summary": {
+        "it": "Priorità assoluta, ma senza sacrificare la qualità; 400 milioni a fine 2027 è uno scenario equilibrato, la fabbrica è modulare.",
+        "en": "Top priority, but without sacrificing quality; $400 million exiting 2027 is a balanced scenario, the site is modular."
+      },
+      "directness": 3
+    },
+    {
+      "question": {
+        "it": "Quanto pesano gli aumenti di prezzo sui margini delle memorie?",
+        "en": "How much do price increases drive DRAM margins?"
+      },
+      "answer_summary": {
+        "it": "Molto poco: il miglioramento viene dalla riduzione dei costi; si paga solo per consegne rapide o capacità riservata.",
+        "en": "Very little: the gain comes from cost cuts; customers pay only for expedites or reserved capacity."
+      },
+      "directness": 4
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {
+        "it": "Capacità",
+        "en": "Capacity"
+      },
+      "from": {
+        "it": "più produzione dalla stessa fabbrica",
+        "en": "more output from the same plant"
+      },
+      "to": {
+        "it": "«abbiamo spremuto l'arancia più volte», ora siamo al limite",
+        "en": "\"we've squeezed that orange multiple times\", now at the limit"
+      },
+      "note": {
+        "it": "Il vincolo passa dalla domanda alla capacità.",
+        "en": "The constraint shifts from demand to capacity."
+      }
+    },
+    {
+      "topic": {
+        "it": "Fotonica",
+        "en": "Photonics"
+      },
+      "from": {
+        "it": "investimento di lungo periodo",
+        "en": "a long-term investment"
+      },
+      "to": {
+        "it": "«questione di quando, non di se», con ricavi triplicati",
+        "en": "\"a question of when, not if\", with revenue tripling"
+      },
+      "note": {
+        "it": "L'ottica integrata diventa un motore di crescita.",
+        "en": "Co-packaged optics becomes a growth engine."
+      }
+    },
+    {
+      "topic": {
+        "it": "Margini",
+        "en": "Margins"
+      },
+      "from": {
+        "it": "margini dipendenti dal mix di prodotti",
+        "en": "margins dependent on product mix"
+      },
+      "to": {
+        "it": "un profilo di redditività «molto diverso» dal passato",
+        "en": "a \"very different\" profitability profile from the past"
+      },
+      "note": {
+        "it": "Si rivendica un miglioramento strutturale.",
+        "en": "A structural improvement is claimed."
+      }
+    },
+    {
+      "topic": {
+        "it": "Partner",
+        "en": "Partners"
+      },
+      "from": {
+        "it": "collaborazione con Advantest",
+        "en": "a partnership with Advantest"
+      },
+      "to": {
+        "it": "accordo anche con Teradyne, con investimento di 300 milioni",
+        "en": "a Teradyne deal too, with a $300 million investment"
+      },
+      "note": {
+        "it": "Si consolida un ecosistema aperto.",
+        "en": "An open ecosystem is reinforced."
+      }
+    }
+  ],
+  "file": "FORM_2026Q3.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}

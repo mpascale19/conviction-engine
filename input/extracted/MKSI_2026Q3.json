@@ -1,0 +1,212 @@
+{
+  "ticker": "MKSI",
+  "quarter": "T3 '26",
+  "call_date": "2026-11-04",
+  "tone": 88,
+  "tone_why": {
+    "it": "Trimestre eccezionale, sopra la guida su tutte le voci, per questo fornitore di sottosistemi per macchinari dei semiconduttori e di chimica e macchine per circuiti stampati. Ricavi +43% a 1,41 miliardi di dollari, margine operativo al 27,8% (+700 punti base, il più alto da oltre otto anni) e utile per azione di 4,18 $, più che raddoppiato. Semiconduttori +54% ed elettronica e packaging +43% grazie agli investimenti per l'intelligenza artificiale: le macchine per la chimica dei circuiti sono esaurite fino a tutto il 2027 e si raddoppia la capacità in Cina. Per il quarto trimestre previsti ricavi +44% e utile per azione di circa 5 $; nuovo piano di riacquisti da 500 milioni. La direzione parla di domanda «senza precedenti».",
+    "en": "An exceptional quarter, above guidance on every line, for this supplier of semiconductor equipment subsystems and PCB chemistry and machines. Revenue +43% to $1.41 billion, operating margin of 27.8% (+700 basis points, the highest in over eight years) and EPS of $4.18, more than doubled. Semiconductors +54% and electronics and packaging +43% on AI investment: PCB chemistry equipment is sold out through 2027 and capacity in China is being doubled. Fourth quarter guided to +44% revenue and EPS of about $5; a new $500 million buyback. Management speaks of \"unprecedented\" demand."
+  },
+  "guidance": [
+    {
+      "metric": {
+        "it": "Ricavi quarto trimestre",
+        "en": "Fourth-quarter revenue"
+      },
+      "value": {
+        "it": "1,49 miliardi di dollari ± 40 milioni (+44% sull'anno)",
+        "en": "$1.49 billion ± $40 million (+44% year on year)"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Ricavi per mercato nel quarto trimestre",
+        "en": "Fourth-quarter revenue by market"
+      },
+      "value": {
+        "it": "semiconduttori 700 milioni, elettronica e packaging 430, industria 360",
+        "en": "semiconductors $700 million, electronics and packaging $430 million, industrial $360 million"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Utile per azione quarto trimestre",
+        "en": "Fourth-quarter EPS"
+      },
+      "value": {
+        "it": "5,00 $ ± 0,38",
+        "en": "$5.00 ± $0.38"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Margine lordo quarto trimestre",
+        "en": "Fourth-quarter gross margin"
+      },
+      "value": {
+        "it": "47,5% ± 1 punto, stabile anche nel breve termine",
+        "en": "47.5% ± 1 point, stable in the near term"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Investimenti",
+        "en": "Capital expenditure"
+      },
+      "value": {
+        "it": "3-5% dei ricavi anche con le nuove fabbriche",
+        "en": "3-5% of revenue even with new plants"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Riacquisti di azioni",
+        "en": "Share buybacks"
+      },
+      "value": {
+        "it": "nuovo piano da 500 milioni di dollari",
+        "en": "a new $500 million programme"
+      },
+      "direction": "prima"
+    }
+  ],
+  "qa": [
+    {
+      "question": {
+        "it": "Quanta visibilità vi danno i clienti dei semiconduttori?",
+        "en": "How much visibility do semiconductor customers give you?"
+      },
+      "answer_summary": {
+        "it": "Previsioni fino al 2028; crescita di circa il 40% quest'anno contro il 35% circa del mercato dei macchinari, e lo stesso nel 2027.",
+        "en": "Forecasts out to 2028; about 40% growth this year versus mid-30s for equipment, and the same in 2027."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Le macchine vendute porteranno più ricavi dalla chimica nel 2027?",
+        "en": "Will installed equipment lift chemistry revenue in 2027?"
+      },
+      "answer_summary": {
+        "it": "Sì: la chimica arriva 20-30 mesi dopo l'ordine e ha margini molto più alti; l'effetto accelera nel 2027.",
+        "en": "Yes: chemistry follows 20-30 months after the order with much higher margins; the effect accelerates in 2027."
+      },
+      "directness": 5
+    },
+    {
+      "question": {
+        "it": "Come evolverà il margine lordo nel 2027?",
+        "en": "How will gross margin evolve in 2027?"
+      },
+      "answer_summary": {
+        "it": "Stabile nel breve per mix e investimenti in capacità, che diventeranno poi un vantaggio; dettagli all'investor day.",
+        "en": "Stable near term on mix and capacity investment, which will later become tailwinds; details at investor day."
+      },
+      "directness": 3
+    },
+    {
+      "question": {
+        "it": "C'è il rischio di un eccesso di capacità nei circuiti stampati?",
+        "en": "Is there a risk of PCB overbuild?"
+      },
+      "answer_summary": {
+        "it": "I segnali da guardare sono data center accesi e redditizi, e oggi lo sono; investimenti bassi limitano il rischio.",
+        "en": "The signs to watch are data centers turned on and profitable, and they are; low capex limits the risk."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Siete limitati dai fornitori?",
+        "en": "Are you supply-constrained?"
+      },
+      "answer_summary": {
+        "it": "Pochissimo per ora: i fornitori hanno raddoppiato due volte; il rischio è un componente critico di altri per i clienti.",
+        "en": "Very little so far: suppliers doubled twice; the risk is another vendor's critical part at customers."
+      },
+      "directness": 4
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {
+        "it": "Domanda",
+        "en": "Demand"
+      },
+      "from": {
+        "it": "ripresa dei semiconduttori",
+        "en": "a semiconductor recovery"
+      },
+      "to": {
+        "it": "domanda «senza precedenti» e un «super ciclo» dell'intelligenza artificiale",
+        "en": "\"unprecedented\" demand and an AI \"super cycle\""
+      },
+      "note": {
+        "it": "Il linguaggio diventa molto più espansivo.",
+        "en": "Language becomes far more expansive."
+      }
+    },
+    {
+      "topic": {
+        "it": "Capacità",
+        "en": "Capacity"
+      },
+      "from": {
+        "it": "fabbriche sufficienti",
+        "en": "sufficient plants"
+      },
+      "to": {
+        "it": "preparazione per un mercato dei macchinari da 300 miliardi nel 2028",
+        "en": "preparing for $300 billion of WFE in 2028"
+      },
+      "note": {
+        "it": "Si investe in anticipo sulla domanda.",
+        "en": "Investment runs ahead of demand."
+      }
+    },
+    {
+      "topic": {
+        "it": "Dimensione",
+        "en": "Scale"
+      },
+      "from": {
+        "it": "fornitore di sottosistemi",
+        "en": "a subsystem supplier"
+      },
+      "to": {
+        "it": "«le dimensioni contano»: chi non investe resta indietro",
+        "en": "\"size does matter\": those who don't invest get left behind"
+      },
+      "note": {
+        "it": "La scala diventa un argomento competitivo.",
+        "en": "Scale becomes a competitive argument."
+      }
+    },
+    {
+      "topic": {
+        "it": "Bilancio",
+        "en": "Balance sheet"
+      },
+      "from": {
+        "it": "priorità alla riduzione del debito",
+        "en": "priority on debt reduction"
+      },
+      "to": {
+        "it": "nuova fase con riacquisti di azioni",
+        "en": "a new phase with share buybacks"
+      },
+      "note": {
+        "it": "Il debito non è più l'unica priorità.",
+        "en": "Debt is no longer the only priority."
+      }
+    }
+  ],
+  "file": "MKSI_2026Q3.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}

@@ -1,0 +1,212 @@
+{
+  "ticker": "TXRH",
+  "quarter": "T3 '26",
+  "call_date": "2026-11-05",
+  "tone": 60,
+  "tone_why": {
+    "it": "Trimestre solido ma frenato a settembre da una bufala sui social media. Ricavi +9,5% a 1,6 miliardi di dollari, vendite a parità di ristoranti +4,3% con clienti in aumento (+0,7%) e utile per azione +8,6% a 1,36 $; margine dei ristoranti al 14,6%. Dopo le false accuse di fine agosto, smentite da un'analisi esterna, le vendite di settembre sono salite solo dell'1% e nelle prime cinque settimane del quarto trimestre dell'1,5%, in miglioramento ogni settimana ma più lentamente di quanto il mercato sperasse. Per il 2027 la società prevede inflazione dei costi delle materie prime intorno al 4% e del lavoro intorno al 3%, circa 35 nuovi ristoranti e accordi di franchising in Vietnam e Giappone; gli investimenti 2026 salgono a circa 440 milioni.",
+    "en": "A solid quarter, but held back in September by a social media hoax. Revenue +9.5% to $1.6 billion, same-store sales +4.3% with traffic up (+0.7%) and EPS +8.6% to $1.36; restaurant margin of 14.6%. After false allegations in late August, disproved by an external analysis, September sales rose only 1% and the first five weeks of the fourth quarter 1.5%, improving every week but more slowly than the market hoped. For 2027 the company expects commodity inflation of about 4% and labour inflation of about 3%, about 35 new restaurants and franchise deals in Vietnam and Japan; 2026 capital spending rises to about $440 million."
+  },
+  "guidance": [
+    {
+      "metric": {
+        "it": "Inflazione materie prime",
+        "en": "Commodity inflation"
+      },
+      "value": {
+        "it": "circa 5% nel 2026 (quarto trimestre circa 4,5%, prima 5%); circa 4% nel 2027",
+        "en": "about 5% in 2026 (fourth quarter about 4.5%, was 5%); about 4% in 2027"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Inflazione del lavoro",
+        "en": "Labour inflation"
+      },
+      "value": {
+        "it": "3,5-4% nel 2026 (forchetta ristretta); circa 3% nel 2027",
+        "en": "3.5-4% in 2026 (range narrowed); about 3% in 2027"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Investimenti 2026",
+        "en": "2026 capital expenditure"
+      },
+      "value": {
+        "it": "circa 440 milioni di dollari (prima circa 400)",
+        "en": "about $440 million (previously about $400 million)"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Investimenti 2027",
+        "en": "2027 capital expenditure"
+      },
+      "value": {
+        "it": "circa 425 milioni di dollari",
+        "en": "about $425 million"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Nuovi ristoranti",
+        "en": "New restaurants"
+      },
+      "value": {
+        "it": "circa 35 nel 2026 e circa 35 nel 2027, più circa 10 in franchising",
+        "en": "about 35 in 2026 and about 35 in 2027, plus about 10 franchised"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Aliquota fiscale",
+        "en": "Tax rate"
+      },
+      "value": {
+        "it": "circa 13% nel 2026 e nel 2027",
+        "en": "about 13% in 2026 and 2027"
+      },
+      "direction": "prima"
+    }
+  ],
+  "qa": [
+    {
+      "question": {
+        "it": "Il calo di settembre era concentrato in alcune zone? Cosa fate per recuperare clienti?",
+        "en": "Was the September slowdown regional? What are you doing to win traffic back?"
+      },
+      "answer_summary": {
+        "it": "Nessun dato per zona; il miglioramento riguarda tutti i ristoranti; si punta su servizio, marketing locale e comunità.",
+        "en": "No regional data; the improvement covers all restaurants; the focus is service, local marketing and communities."
+      },
+      "directness": 2
+    },
+    {
+      "question": {
+        "it": "Com'è andato il recupero dopo il punto più basso?",
+        "en": "How has the recovery gone since the trough?"
+      },
+      "answer_summary": {
+        "it": "Nessuna cifra: ogni settimana è migliore della precedente, anche se il recupero è più lento di quanto alcuni si aspettassero.",
+        "en": "No figures: every week better than the last, though the recovery is slower than some expected."
+      },
+      "directness": 2
+    },
+    {
+      "question": {
+        "it": "Da dove viene l'inflazione del 4% nel 2027?",
+        "en": "What drives the 4% commodity inflation in 2027?"
+      },
+      "answer_summary": {
+        "it": "Metà dalla carne di manzo, metà da oli, verdura e trasporti; primo trimestre verso il 5%, poi in calo.",
+        "en": "Half beef, half oils, produce and freight; first quarter near 5%, then lower."
+      },
+      "directness": 5
+    },
+    {
+      "question": {
+        "it": "Il calo dei prezzi della carne nei supermercati vi toglie clienti?",
+        "en": "Does falling retail beef prices take customers from you?"
+      },
+      "answer_summary": {
+        "it": "Non ci credono: la carne resta cara al supermercato e una bistecca al ristorante resta conveniente in proporzione.",
+        "en": "They disagree: beef is still expensive at the grocery store and a restaurant steak remains relatively good value."
+      },
+      "directness": 3
+    },
+    {
+      "question": {
+        "it": "Quando sarà completo il nuovo sistema di ordini su tablet?",
+        "en": "When will handheld ordering be fully rolled out?"
+      },
+      "answer_summary": {
+        "it": "Oggi in 100 ristoranti, circa 200 in più nel 2027 e completamento entro fine 2028 se tutto va bene.",
+        "en": "In 100 restaurants today, about 200 more in 2027 and complete by end-2028 if all goes well."
+      },
+      "directness": 5
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {
+        "it": "Reputazione",
+        "en": "Reputation"
+      },
+      "from": {
+        "it": "nessun problema di immagine",
+        "en": "no reputational issue"
+      },
+      "to": {
+        "it": "accuse «completamente false» di una bufala sui social media",
+        "en": "\"completely false\" allegations from a social media hoax"
+      },
+      "note": {
+        "it": "La società affronta pubblicamente l'episodio.",
+        "en": "The company confronts the episode publicly."
+      }
+    },
+    {
+      "topic": {
+        "it": "Recupero",
+        "en": "Recovery"
+      },
+      "from": {
+        "it": "crescita costante",
+        "en": "steady growth"
+      },
+      "to": {
+        "it": "miglioramento «ogni settimana», ma più lento del previsto",
+        "en": "improvement \"every week\", but slower than expected"
+      },
+      "note": {
+        "it": "Si ammette che il recupero richiede tempo.",
+        "en": "It admits the recovery takes time."
+      }
+    },
+    {
+      "topic": {
+        "it": "Menu",
+        "en": "Menu"
+      },
+      "from": {
+        "it": "bistecche e menu invariato",
+        "en": "steaks and an unchanged menu"
+      },
+      "to": {
+        "it": "pasta Alfredo in tutta la catena e bevande analcoliche",
+        "en": "Chicken Alfredo chainwide and non-alcoholic drinks"
+      },
+      "note": {
+        "it": "Prima novità nazionale da molto tempo.",
+        "en": "The first national addition in a long time."
+      }
+    },
+    {
+      "topic": {
+        "it": "Estero",
+        "en": "International"
+      },
+      "from": {
+        "it": "pochi ristoranti all'estero",
+        "en": "few restaurants abroad"
+      },
+      "to": {
+        "it": "nuovi accordi in Vietnam e Giappone e interesse dopo i Mondiali",
+        "en": "new deals in Vietnam and Japan and interest after the World Cup"
+      },
+      "note": {
+        "it": "L'espansione internazionale prende più spazio.",
+        "en": "International expansion gains prominence."
+      }
+    }
+  ],
+  "file": "TXRH_2026Q3.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}

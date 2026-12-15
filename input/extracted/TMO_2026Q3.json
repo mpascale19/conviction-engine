@@ -1,0 +1,201 @@
+{
+  "ticker": "TMO",
+  "quarter": "T3 '26",
+  "call_date": "2026-10-21",
+  "tone": 80,
+  "tone_why": {
+    "it": "Trimestre ben sopra le attese per il maggiore fornitore mondiale di strumenti e servizi per la ricerca scientifica. Ricavi +9% a 12,14 miliardi di dollari (+6% organico), margine operativo rettificato al 24,5% (+120 punti base) e utile per azione rettificato +15% a 6,68 $, di cui 0,15 $ da rimborsi dei dazi. Il miglioramento dei mercati visto nel secondo trimestre continua: farmaceutica e biotecnologie crescono a una cifra alta, la Cina a due cifre, la microscopia elettronica per i semiconduttori va forte. Guida annuale alzata su ricavi, utile e cassa. Restano deboli università ed enti pubblici e i reagenti per la ricerca; la direzione vede nell'intelligenza artificiale un motore di domanda e punta a tornare al 7% di crescita organica.",
+    "en": "A quarter well above expectations for the world's largest supplier of scientific research tools and services. Revenue +9% to $12.14 billion (+6% organic), adjusted operating margin of 24.5% (+120 basis points) and adjusted EPS +15% to $6.68, of which $0.15 from tariff refunds. The market improvement seen in the second quarter continues: pharma and biotech grow high single digits, China double digits, and electron microscopy for semiconductors is strong. Full-year guidance raised on revenue, earnings and cash. Academic and government and research reagents stay weak; management sees AI as a demand driver and aims to return to 7% organic growth."
+  },
+  "guidance": [
+    {
+      "metric": {
+        "it": "Ricavi 2026",
+        "en": "2026 revenue"
+      },
+      "value": {
+        "it": "47,7-48,2 miliardi di dollari (+7-8%)",
+        "en": "$47.7-48.2 billion (+7-8%)"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Crescita organica 2026",
+        "en": "2026 organic growth"
+      },
+      "value": {
+        "it": "circa 4%, con il quarto trimestre al 4%",
+        "en": "about 4%, with the fourth quarter at 4%"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Utile per azione rettificato 2026",
+        "en": "2026 adjusted EPS"
+      },
+      "value": {
+        "it": "25,13-25,43 $ (+10-11%), +0,15 $ al punto medio",
+        "en": "$25.13-25.43 (+10-11%), +$0.15 at the midpoint"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Cassa libera 2026",
+        "en": "2026 free cash flow"
+      },
+      "value": {
+        "it": "7-7,5 miliardi di dollari",
+        "en": "$7-7.5 billion"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Margine operativo rettificato 2026",
+        "en": "2026 adjusted operating margin"
+      },
+      "value": {
+        "it": "espansione di 80 punti base",
+        "en": "80 basis points of expansion"
+      },
+      "direction": "confermata"
+    }
+  ],
+  "qa": [
+    {
+      "question": {
+        "it": "La ripresa dei mercati è generale o concentrata?",
+        "en": "Is the market recovery broad or concentrated?"
+      },
+      "answer_summary": {
+        "it": "Ampia: farmaceutica e biotecnologie in rafforzamento, industria trainata dai semiconduttori, università stabili, diagnostica in linea.",
+        "en": "Broad: pharma and biotech strengthening, industrials driven by semis, academia stable, diagnostics as expected."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "L'intelligenza artificiale potrà alzare la crescita di lungo periodo?",
+        "en": "Could AI lift the long-term growth algorithm?"
+      },
+      "answer_summary": {
+        "it": "Crea un circolo virtuoso di investimenti; il 7% «non è un tetto», ma la quantificazione arriverà a un futuro investor day.",
+        "en": "It creates a virtuous investment cycle; 7% \"is not the cap\", but quantification will come at a future investor day."
+      },
+      "directness": 2
+    },
+    {
+      "question": {
+        "it": "Perché il quarto trimestre resta al 4% dopo il 6%?",
+        "en": "Why does Q4 stay at 4% after 6%?"
+      },
+      "answer_summary": {
+        "it": "Una parte dei servizi farmaceutici è stata anticipata al terzo trimestre; la seconda metà sale comunque al 5%.",
+        "en": "Some pharma services activity was pulled into Q3; the second half still rises to 5%."
+      },
+      "directness": 5
+    },
+    {
+      "question": {
+        "it": "Il 2027 può portarvi verso la parte alta della forchetta 3-6%?",
+        "en": "Can 2027 move toward the top of the 3-6% range?"
+      },
+      "answer_summary": {
+        "it": "Guida a febbraio; l'obiettivo è tornare a condizioni normali tra fine 2027 e inizio 2028.",
+        "en": "Guidance in February; the goal is a return to normal between late 2027 and early 2028."
+      },
+      "directness": 2
+    },
+    {
+      "question": {
+        "it": "Perché i reagenti per la ricerca crescono solo dell'1%?",
+        "en": "Why are research reagents growing only 1%?"
+      },
+      "answer_summary": {
+        "it": "Le biotecnologie spendono prima in ricerca clinica e laboratori; i reagenti sono la fase successiva, attesa nei prossimi trimestri.",
+        "en": "Biotech spends first on clinical research and labs; reagents are the next phase, expected in coming quarters."
+      },
+      "directness": 4
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {
+        "it": "Mercati",
+        "en": "Markets"
+      },
+      "from": {
+        "it": "mercati in lenta ripresa",
+        "en": "slowly recovering markets"
+      },
+      "to": {
+        "it": "mercati «molto forti» e clienti fiduciosi",
+        "en": "\"very strong\" markets and confident customers"
+      },
+      "note": {
+        "it": "Tono più deciso sulla ripresa.",
+        "en": "A firmer tone on the recovery."
+      }
+    },
+    {
+      "topic": {
+        "it": "Farmaceutica",
+        "en": "Pharma"
+      },
+      "from": {
+        "it": "incertezza sui negoziati con i governi",
+        "en": "uncertainty over government negotiations"
+      },
+      "to": {
+        "it": "negoziati «in gran parte alle spalle»",
+        "en": "negotiations \"largely behind us\""
+      },
+      "note": {
+        "it": "Rimosso un freno agli investimenti dei clienti.",
+        "en": "A brake on customer spending is lifted."
+      }
+    },
+    {
+      "topic": {
+        "it": "Intelligenza artificiale",
+        "en": "AI"
+      },
+      "from": {
+        "it": "strumento interno di produttività",
+        "en": "an internal productivity tool"
+      },
+      "to": {
+        "it": "motore di domanda e di nuovi farmaci per i clienti",
+        "en": "a driver of demand and new medicines for customers"
+      },
+      "note": {
+        "it": "L'intelligenza artificiale entra nella storia di crescita.",
+        "en": "AI enters the growth story."
+      }
+    },
+    {
+      "topic": {
+        "it": "Crescita di lungo periodo",
+        "en": "Long-term growth"
+      },
+      "from": {
+        "it": "ritorno al 7% come obiettivo",
+        "en": "a return to 7% as the goal"
+      },
+      "to": {
+        "it": "il 7% «non è il tetto»",
+        "en": "7% \"is not the cap\""
+      },
+      "note": {
+        "it": "Si lascia spazio a obiettivi più alti.",
+        "en": "Room is left for higher targets."
+      }
+    }
+  ],
+  "file": "TMO_2026Q3.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}

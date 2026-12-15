@@ -1,0 +1,201 @@
+{
+  "ticker": "OSK",
+  "quarter": "T3 '26",
+  "call_date": "2026-10-29",
+  "tone": 40,
+  "tone_why": {
+    "it": "Trimestre sotto le attese e guida tagliata per questo produttore di veicoli speciali, frenato dai camion dei pompieri. Ricavi di 2,8 miliardi di dollari (+5,7%) ma utile per azione rettificato di 2,41 $ e utile operativo in calo di 57 milioni: la trasformazione delle linee Pierce verso una produzione a flusso continuo ha creato problemi nel flusso dei componenti, con consegne di camion dei pompieri circa il 20% sotto l'anno scorso. La guida dell'utile per azione scende a 8,50-9,50 $. Vanno bene le piattaforme aeree per i grandi cantieri dei data center (ordini per 2 miliardi), la ripresa dei camion per rifiuti e la cassa libera, alzata a 600-700 milioni. La direzione ammette che il cambiamento «è stato più difficile del previsto» ma conferma gli obiettivi 2028.",
+    "en": "A quarter below expectations and cut guidance for this specialty-vehicle maker, held back by fire trucks. Revenue of $2.8 billion (+5.7%) but adjusted EPS of $2.41 and operating income down $57 million: moving Pierce lines to high-flow production created parts-flow problems, with fire truck deliveries about 20% below last year. EPS guidance falls to $8.50-9.50. Aerial work platforms for data-center mega projects ($2 billion of orders), the refuse-truck recovery and free cash flow, raised to $600-700 million, do well. Management admits the change \"has been harder than we wanted\" but confirms its 2028 targets."
+  },
+  "guidance": [
+    {
+      "metric": {
+        "it": "Utile per azione rettificato 2026",
+        "en": "2026 adjusted EPS"
+      },
+      "value": {
+        "it": "8,50-9,50 $; la parte bassa ipotizza che l'ordine USPS slitti al 2027",
+        "en": "$8.50-9.50; the low end assumes the USPS order slips into 2027"
+      },
+      "direction": "ridotta"
+    },
+    {
+      "metric": {
+        "it": "Cassa libera 2026",
+        "en": "2026 free cash flow"
+      },
+      "value": {
+        "it": "600-700 milioni di dollari (+50 milioni sulla guida precedente)",
+        "en": "$600-700 million (+$50 million on prior guidance)"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Ricavi trasporti 2026",
+        "en": "2026 Transport revenue"
+      },
+      "value": {
+        "it": "circa 2,3 miliardi con margine operativo circa 4%, per minore produzione di furgoni postali",
+        "en": "about $2.3 billion with about 4% operating margin, on lower delivery-vehicle output"
+      },
+      "direction": "ridotta"
+    },
+    {
+      "metric": {
+        "it": "Produzione camion dei pompieri 2027",
+        "en": "2027 fire truck production"
+      },
+      "value": {
+        "it": "stabile a circa +10% rispetto al 2026",
+        "en": "stable at about +10% versus 2026"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Obiettivi 2028",
+        "en": "2028 targets"
+      },
+      "value": {
+        "it": "crescita dei camion dei pompieri del 25-30% e margini dei veicoli professionali al 16-18%",
+        "en": "25-30% fire truck growth and vocational margins of 16-18%"
+      },
+      "direction": "confermata"
+    }
+  ],
+  "qa": [
+    {
+      "question": {
+        "it": "I problemi nei camion dei pompieri sono gli stessi del trimestre scorso o ne emergono di nuovi?",
+        "en": "Are the fire truck issues the same as last quarter or new ones?"
+      },
+      "answer_summary": {
+        "it": "È il flusso di migliaia di componenti diversi per ogni camion; «più difficile del previsto», ma ora si sa cosa fare.",
+        "en": "It is the flow of thousands of different parts per truck; \"harder than we wanted\", but now they know what to do."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Perché i furgoni postali non sono ancora a pieno ritmo?",
+        "en": "Why aren't postal vans at full rate yet?"
+      },
+      "answer_summary": {
+        "it": "Alcuni fornitori fanno da collo di bottiglia; scorte aggiuntive porteranno la produzione in alto nella fascia 16.000-20.000 entro metà 2027.",
+        "en": "Some suppliers are bottlenecks; extra buffers will take output to the top of the 16,000-20,000 range by mid-2027."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Quanto velocemente risaliranno i margini dei veicoli professionali?",
+        "en": "How fast will vocational margins recover?"
+      },
+      "answer_summary": {
+        "it": "Gradualmente: prima il ritorno ai livelli produttivi del secondo trimestre, poi il 16-18% nel 2028.",
+        "en": "Gradually: first a return to second-quarter output levels, then 16-18% in 2028."
+      },
+      "directness": 3
+    },
+    {
+      "question": {
+        "it": "Gli obiettivi 2028 vanno rinviati?",
+        "en": "Should the 2028 targets be pushed out?"
+      },
+      "answer_summary": {
+        "it": "No: confermati grazie a camion dei pompieri, furgoni postali, piattaforme aeree e contratti militari.",
+        "en": "No: confirmed on fire trucks, postal vans, access equipment and defence contracts."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Arriverà il nuovo ordine di furgoni dalle poste americane?",
+        "en": "Will the new USPS van order come?"
+      },
+      "answer_summary": {
+        "it": "Sì, «è questione di quando, non di se»; può pesare fino a 0,50 $ per azione nel quarto trimestre.",
+        "en": "Yes, \"a question of when, not if\"; it could be worth up to $0.50 a share in the fourth quarter."
+      },
+      "directness": 4
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {
+        "it": "Camion dei pompieri",
+        "en": "Fire trucks"
+      },
+      "from": {
+        "it": "colli di bottiglia risolti",
+        "en": "bottlenecks addressed"
+      },
+      "to": {
+        "it": "«non siamo soddisfatti» del ritmo di miglioramento",
+        "en": "\"we are not satisfied\" with the pace of improvement"
+      },
+      "note": {
+        "it": "Ammissione esplicita del problema.",
+        "en": "An explicit admission of the problem."
+      }
+    },
+    {
+      "topic": {
+        "it": "Piattaforme aeree",
+        "en": "Access equipment"
+      },
+      "from": {
+        "it": "mercato in debole ripresa",
+        "en": "a weak recovering market"
+      },
+      "to": {
+        "it": "ordini per 2 miliardi trainati da data center e grandi cantieri",
+        "en": "$2 billion of orders driven by data centers and mega projects"
+      },
+      "note": {
+        "it": "Il segmento torna a crescere.",
+        "en": "The segment returns to growth."
+      }
+    },
+    {
+      "topic": {
+        "it": "Rifiuti",
+        "en": "Refuse"
+      },
+      "from": {
+        "it": "mercato debole",
+        "en": "a soft market"
+      },
+      "to": {
+        "it": "primi segnali di ripresa con ordini per il 2027",
+        "en": "early signs of recovery with 2027 orders"
+      },
+      "note": {
+        "it": "Tono più positivo sui camion per rifiuti.",
+        "en": "A more positive tone on refuse trucks."
+      }
+    },
+    {
+      "topic": {
+        "it": "Approccio",
+        "en": "Approach"
+      },
+      "from": {
+        "it": "trasformazione rapida della produzione",
+        "en": "a fast production transformation"
+      },
+      "to": {
+        "it": "nuove linee avviate lentamente in parallelo a quelle esistenti",
+        "en": "new lines ramped slowly alongside existing ones"
+      },
+      "note": {
+        "it": "Più prudenza dopo le difficoltà.",
+        "en": "More caution after the setbacks."
+      }
+    }
+  ],
+  "file": "OSK_2026Q3.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}

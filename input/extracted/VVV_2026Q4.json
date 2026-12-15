@@ -1,0 +1,212 @@
+{
+  "ticker": "VVV",
+  "quarter": "T4 '26 (anno fiscale)",
+  "call_date": "2026-11-19",
+  "tone": 66,
+  "tone_why": {
+    "it": "Anno solido per la catena di cambio olio rapido, ma con margini schiacciati dal costo dei lubrificanti. Ventesimo anno di fila di vendite in crescita a parità di negozi (+7,9% nel 2026, +9,4% nel quarto trimestre), vendite di sistema oltre 4 miliardi di dollari, EBITDA rettificato di 557 milioni e cassa libera di 204 milioni, più che quadruplicata. La scarsità di oli base ha fatto salire del 60% il costo dei lubrificanti: gli aumenti di prezzo l'hanno compensato in dollari, ma il margine lordo è sceso di 300 punti base. I clienti tengono, anche se i negozi nelle zone a basso reddito sono più deboli. Per il 2027 prevista crescita ma margini ancora sotto pressione; ripartono i riacquisti di azioni.",
+    "en": "A solid year for the quick-lube chain, but with margins squeezed by lubricant costs. A 20th straight year of same-store sales growth (+7.9% in 2026, +9.4% in the fourth quarter), system sales above $4 billion, adjusted EBITDA of $557 million and free cash flow of $204 million, more than quadrupled. Scarce base oils lifted lubricant costs by 60%: price increases offset this in dollars, but gross margin fell 300 basis points. Customers hold up, although stores in lower-income areas are weaker. 2027 is guided to growth but with margins still under pressure; share buybacks resume."
+  },
+  "guidance": [
+    {
+      "metric": {
+        "it": "Vendite a parità di negozi 2027",
+        "en": "Fiscal 2027 same-store sales"
+      },
+      "value": {
+        "it": "+5-7%, sopra la parte alta all'inizio e verso la parte bassa poi; transazioni circa stabili",
+        "en": "+5-7%, above the top early then toward the low end; transactions roughly flat"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Ricavi netti 2027",
+        "en": "Fiscal 2027 net sales"
+      },
+      "value": {
+        "it": "2,25-2,35 miliardi di dollari",
+        "en": "$2.25-2.35 billion"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "EBITDA e utile per azione rettificati 2027",
+        "en": "Fiscal 2027 adjusted EBITDA and EPS"
+      },
+      "value": {
+        "it": "EBITDA 595-625 milioni; utile per azione 1,85-2,05 $",
+        "en": "EBITDA $595-625 million; EPS $1.85-2.05"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Margine lordo 2027",
+        "en": "Fiscal 2027 gross margin"
+      },
+      "value": {
+        "it": "circa -100 punti base nell'anno, -200-250 nel primo semestre",
+        "en": "about -100 basis points for the year, -200-250 in the first half"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Nuovi negozi e investimenti 2027",
+        "en": "Fiscal 2027 new stores and capex"
+      },
+      "value": {
+        "it": "190-220 negozi, circa metà in franchising; investimenti 245-265 milioni",
+        "en": "190-220 stores, about half franchised; capex $245-265 million"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Obiettivi di medio termine",
+        "en": "Medium-term targets"
+      },
+      "value": {
+        "it": "cassa libera 4-5 volte quella del 2025; margine EBITDA +100-200 punti base",
+        "en": "free cash flow 4-5 times fiscal 2025; EBITDA margin +100-200 basis points"
+      },
+      "direction": "confermata"
+    }
+  ],
+  "qa": [
+    {
+      "question": {
+        "it": "I clienti reagiscono agli aumenti di prezzo?",
+        "en": "Are customers reacting to the price increases?"
+      },
+      "answer_summary": {
+        "it": "Nessun effetto finora: niente passaggi a prodotti più economici e fidelizzazione in crescita ogni mese.",
+        "en": "No effect so far: no trade-down and retention up every month."
+      },
+      "directness": 5
+    },
+    {
+      "question": {
+        "it": "Come si muoverà il margine lordo tra primo e secondo trimestre?",
+        "en": "How will gross margin move between Q1 and Q2?"
+      },
+      "answer_summary": {
+        "it": "Calo più forte nel primo trimestre, verso la parte alta di 200-250 punti base, poi in attenuazione; costi ipotizzati elevati tutto l'anno.",
+        "en": "Steeper drop in Q1, toward the top of 200-250 basis points, then easing; costs assumed elevated all year."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Perché meno aperture in franchising rispetto all'obiettivo di 150?",
+        "en": "Why fewer franchise openings than the 150 target?"
+      },
+      "answer_summary": {
+        "it": "Alcuni franchisee devono rafforzare le squadre per costruire da zero; impegni firmati per 100-110 negozi nel 2027.",
+        "en": "Some franchisees must rebuild teams for ground-up builds; commitments for 100-110 stores in 2027."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Se i costi scendono, terrete i prezzi?",
+        "en": "If costs fall, will you keep prices?"
+      },
+      "answer_summary": {
+        "it": "Non serve ridurli; il margine potrà andare agli utili o a promozioni per acquisire nuovi clienti.",
+        "en": "No need to cut them; the margin can go to profit or to promotions to win new customers."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Cosa vi farebbe cambiare strategia sui prezzi?",
+        "en": "What would make you change pricing strategy?"
+      },
+      "answer_summary": {
+        "it": "Un calo anomalo della fidelizzazione; la prima leva sarebbero promozioni e marketing, non il prezzo di listino.",
+        "en": "An unusual drop in retention; the first lever would be promotions and marketing, not list price."
+      },
+      "directness": 5
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {
+        "it": "Costi",
+        "en": "Costs"
+      },
+      "from": {
+        "it": "costi dei lubrificanti stabili",
+        "en": "stable lubricant costs"
+      },
+      "to": {
+        "it": "scarsità di oli base e costi finiti +60%",
+        "en": "base oil shortage and finished costs +60%"
+      },
+      "note": {
+        "it": "La fornitura diventa il tema principale.",
+        "en": "Supply becomes the main theme."
+      }
+    },
+    {
+      "topic": {
+        "it": "Consumatori",
+        "en": "Consumers"
+      },
+      "from": {
+        "it": "domanda resiliente",
+        "en": "resilient demand"
+      },
+      "to": {
+        "it": "«sacche di debolezza» nelle zone a basso reddito",
+        "en": "\"pockets of softness\" in lower-income areas"
+      },
+      "note": {
+        "it": "Si ammette una pressione sui clienti più deboli.",
+        "en": "Pressure on weaker customers is admitted."
+      }
+    },
+    {
+      "topic": {
+        "it": "Marketing",
+        "en": "Marketing"
+      },
+      "from": {
+        "it": "pubblicità locale",
+        "en": "local advertising"
+      },
+      "to": {
+        "it": "fondo pubblicitario nazionale per tutta la rete",
+        "en": "a national advertising fund for the whole system"
+      },
+      "note": {
+        "it": "Più efficienza nell'acquisizione clienti.",
+        "en": "More efficient customer acquisition."
+      }
+    },
+    {
+      "topic": {
+        "it": "Intelligenza artificiale",
+        "en": "AI"
+      },
+      "from": {
+        "it": "sondaggi propri sulla soddisfazione",
+        "en": "in-house satisfaction surveys"
+      },
+      "to": {
+        "it": "valutazioni Google e contenuti pensati per i modelli linguistici",
+        "en": "Google ratings and content built for language models"
+      },
+      "note": {
+        "it": "Nuovo canale per attirare clienti.",
+        "en": "A new channel to attract customers."
+      }
+    }
+  ],
+  "file": "VVV_2026Q4.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}

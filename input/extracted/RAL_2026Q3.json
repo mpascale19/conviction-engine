@@ -1,0 +1,212 @@
+{
+  "ticker": "RAL",
+  "quarter": "T3 '26",
+  "call_date": "2026-11-04",
+  "tone": 84,
+  "tone_why": {
+    "it": "Trimestre molto forte, sopra la guida su tutte le voci, per questo gruppo di sensori, sistemi di sicurezza e strumenti di misura nato dalla scissione da Fortive. Ricavi di 620 milioni di dollari (+17% organico), margine EBITDA rettificato al 23,5% (+400 punti base) e utile per azione rettificato di 0,93 $ (+64%); ordini superiori alle consegne in entrambe le divisioni. Crescono difesa (portafoglio ordini oltre 1,5 miliardi grazie ai missili THAAD e PAC-3), reti elettriche e strumenti di misura per l'elettronica dell'intelligenza artificiale (+48%). La guida annuale sale più del risultato battuto e il programma di risparmi è in anticipo; parte del margine viene però da rimborsi dei dazi non ripetibili.",
+    "en": "A very strong quarter, above guidance on every line, for this sensors, safety systems and test and measurement group spun off from Fortive. Revenue of $620 million (+17% organic), adjusted EBITDA margin of 23.5% (+400 basis points) and adjusted EPS of $0.93 (+64%); orders above shipments in both segments. Defence (backlog above $1.5 billion on THAAD and PAC-3 missiles), power grid and test equipment for AI electronics (+48%) all grow. Full-year guidance rises by more than the beat and the savings programme is ahead; part of the margin, however, comes from one-off tariff refunds."
+  },
+  "guidance": [
+    {
+      "metric": {
+        "it": "Ricavi 2026",
+        "en": "2026 revenue"
+      },
+      "value": {
+        "it": "2,34-2,36 miliardi di dollari (+75 milioni al punto medio)",
+        "en": "$2.34-2.36 billion (+$75 million at the midpoint)"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Utile per azione rettificato 2026",
+        "en": "2026 adjusted EPS"
+      },
+      "value": {
+        "it": "3,10-3,16 $; margine EBITDA rettificato circa 21,5%",
+        "en": "$3.10-3.16; adjusted EBITDA margin about 21.5%"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Quarto trimestre",
+        "en": "Fourth quarter"
+      },
+      "value": {
+        "it": "ricavi 620-640 milioni, margine EBITDA 23,5-24,5%, utile per azione 0,93-0,99 $",
+        "en": "revenue $620-640 million, EBITDA margin 23.5-24.5%, EPS $0.93-0.99"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Risparmi del programma di produttività",
+        "en": "Enterprise Productivity Program savings"
+      },
+      "value": {
+        "it": "16-18 milioni nel 2026 (prima 10-12); 30-35 milioni annui a fine 2026",
+        "en": "$16-18 million in 2026 (was $10-12 million); $30-35 million run rate by end-2026"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Obiettivo risparmi 2028",
+        "en": "2028 savings target"
+      },
+      "value": {
+        "it": "50-60 milioni di dollari annui",
+        "en": "$50-60 million annual run rate"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Riacquisti di azioni",
+        "en": "Share buybacks"
+      },
+      "value": {
+        "it": "circa il 50% della cassa libera nel tempo",
+        "en": "about 50% of free cash flow over time"
+      },
+      "direction": "confermata"
+    }
+  ],
+  "qa": [
+    {
+      "question": {
+        "it": "Da dove viene l'accelerazione degli ordini?",
+        "en": "Where is the order acceleration coming from?"
+      },
+      "answer_summary": {
+        "it": "Difesa, reti elettriche (ordini record), industria in ripresa e strumenti per l'intelligenza artificiale; segnali solidi per il 2027.",
+        "en": "Defence, power grid (record orders), recovering industrials and AI-driven test; strong signals into 2027."
+      },
+      "directness": 3
+    },
+    {
+      "question": {
+        "it": "C'è motivo per cui la crescita 2027 non superi il modello di lungo periodo?",
+        "en": "Any reason 2027 growth shouldn't beat the long-term model?"
+      },
+      "answer_summary": {
+        "it": "Nessuna guida; portafoglio ordini forte e margini incrementali del 50% confermati, al netto dei rimborsi dei dazi.",
+        "en": "No guidance; strong backlog and 50% incremental margins intact, excluding tariff refunds."
+      },
+      "directness": 3
+    },
+    {
+      "question": {
+        "it": "I margini dei sensori possono salire nel 2027 con più difesa?",
+        "en": "Can sensor margins rise in 2027 with more defence mix?"
+      },
+      "answer_summary": {
+        "it": "La difesa ha margini più bassi ma migliori del previsto; un margine EBITDA intorno al 28-29% nel 2027 è «del tutto ragionevole».",
+        "en": "Defence margins are lower but better than thought; high-20s EBITDA margin in 2027 is \"entirely reasonable\"."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Basta la capacità per la difesa?",
+        "en": "Is defence capacity sufficient?"
+      },
+      "answer_summary": {
+        "it": "Gli impianti attuali bastano per il 2027; il sito in Ohio aggiunge capacità e si valuta un quarto sito.",
+        "en": "Current plants cover 2027; the Ohio site adds capacity and a fourth site is being considered."
+      },
+      "directness": 5
+    },
+    {
+      "question": {
+        "it": "Siamo all'inizio del ciclo della difesa?",
+        "en": "Are we early in the defence cycle?"
+      },
+      "answer_summary": {
+        "it": "Sì, «fasi iniziali»: il portafoglio contiene solo i primi ordini dei contratti settennali; c'è margine di crescita.",
+        "en": "Yes, \"early innings\": backlog holds only the first orders on seven-year contracts; there is upside."
+      },
+      "directness": 5
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {
+        "it": "Difesa",
+        "en": "Defence"
+      },
+      "from": {
+        "it": "domanda per il riassortimento",
+        "en": "replenishment demand"
+      },
+      "to": {
+        "it": "una domanda «generazionale», ciclo di oltre sette anni",
+        "en": "\"generational\" demand, a seven-plus-year cycle"
+      },
+      "note": {
+        "it": "Orizzonte di crescita molto più lungo.",
+        "en": "A much longer growth horizon."
+      }
+    },
+    {
+      "topic": {
+        "it": "Industria",
+        "en": "Industrials"
+      },
+      "from": {
+        "it": "clienti cauti per anni",
+        "en": "years of cautious customers"
+      },
+      "to": {
+        "it": "domanda ampia e in allargamento",
+        "en": "broad and broadening demand"
+      },
+      "note": {
+        "it": "La ripresa industriale si consolida.",
+        "en": "The industrial recovery firms up."
+      }
+    },
+    {
+      "topic": {
+        "it": "Costi",
+        "en": "Costs"
+      },
+      "from": {
+        "it": "programma di risparmi appena annunciato",
+        "en": "a newly announced savings programme"
+      },
+      "to": {
+        "it": "risparmi in anticipo, anche grazie all'intelligenza artificiale",
+        "en": "savings ahead of plan, helped by AI"
+      },
+      "note": {
+        "it": "Il programma viene accelerato.",
+        "en": "The programme is accelerated."
+      }
+    },
+    {
+      "topic": {
+        "it": "Catena di fornitura",
+        "en": "Supply chain"
+      },
+      "from": {
+        "it": "fornitura normale",
+        "en": "normal supply"
+      },
+      "to": {
+        "it": "ambiente «sempre più difficile», con scorte di sicurezza",
+        "en": "an \"increasingly challenging\" environment, with safety stock"
+      },
+      "note": {
+        "it": "La fornitura diventa un tema di gestione.",
+        "en": "Supply becomes a management issue."
+      }
+    }
+  ],
+  "file": "RAL_2026Q3.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}

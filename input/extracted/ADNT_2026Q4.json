@@ -1,0 +1,201 @@
+{
+  "ticker": "ADNT",
+  "quarter": "T4 '26 (anno fiscale)",
+  "call_date": "2026-11-04",
+  "tone": 50,
+  "tone_why": {
+    "it": "Chiusura d'anno solida in un contesto difficile per questo produttore di sedili per auto. Ricavi 2026 di circa 15,2 miliardi di dollari (+4%), EBITDA rettificato stabile a 884 milioni nonostante 41 milioni di costi legati al conflitto in Medio Oriente, cassa libera di 222 milioni, sopra le attese grazie anche ad anticipi di incassi. Per il 2027 la società prevede produzione mondiale di auto in calo, ricavi più bassi e cassa libera di poco oltre 100 milioni, ma EBITDA in lieve crescita grazie a efficienza e recupero dei costi dai clienti. L'Europa resta il mercato più difficile, dove secondo la direzione serve un consolidamento del settore. Ampliato il piano di riacquisti di 400 milioni; cambio del direttore finanziario.",
+    "en": "A solid finish in a tough environment for this car-seat maker. 2026 revenue of about $15.2 billion (+4%), adjusted EBITDA flat at $884 million despite $41 million of Middle East conflict costs, and free cash flow of $222 million, above expectations partly on pulled-forward receipts. For 2027 the company expects lower global vehicle production, lower revenue and free cash flow of just over $100 million, but slightly higher EBITDA on efficiency and customer cost recovery. Europe remains the hardest market, where management says the industry needs consolidation. Buyback authorization raised by $400 million; CFO change."
+  },
+  "guidance": [
+    {
+      "metric": {
+        "it": "Ricavi 2027",
+        "en": "Fiscal 2027 revenue"
+      },
+      "value": {
+        "it": "14,8-15 miliardi di dollari, con produzione mondiale di auto in calo di circa l'1%",
+        "en": "$14.8-15 billion, with global vehicle production down about 1%"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "EBITDA rettificato 2027",
+        "en": "Fiscal 2027 adjusted EBITDA"
+      },
+      "value": {
+        "it": "900-925 milioni di dollari, con lieve aumento dei margini",
+        "en": "$900-925 million, with modest margin expansion"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Cassa libera 2027",
+        "en": "Fiscal 2027 free cash flow"
+      },
+      "value": {
+        "it": "oltre 100 milioni, frenata da 60 milioni anticipati al 2026",
+        "en": "more than $100 million, held back by $60 million pulled into 2026"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Riacquisti di azioni 2027",
+        "en": "Fiscal 2027 share buybacks"
+      },
+      "value": {
+        "it": "circa 100 milioni; autorizzazione ampliata di 400 milioni",
+        "en": "about $100 million; authorization increased by $400 million"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Spese di ristrutturazione 2027",
+        "en": "Fiscal 2027 restructuring spend"
+      },
+      "value": {
+        "it": "circa stabili sull'anno",
+        "en": "roughly flat year on year"
+      },
+      "direction": "prima"
+    }
+  ],
+  "qa": [
+    {
+      "question": {
+        "it": "Come andrà la Cina nel 2027?",
+        "en": "How will China do in 2027?"
+      },
+      "answer_summary": {
+        "it": "Crescita sopra il mercato, ma meno del 2026; la pressione sui margini rinviata quest'anno arriverà in parte nel 2027.",
+        "en": "Growth above market but less than 2026; margin compression deferred this year partly lands in 2027."
+      },
+      "directness": 3
+    },
+    {
+      "question": {
+        "it": "L'Europa ha toccato il fondo?",
+        "en": "Has Europe bottomed?"
+      },
+      "answer_summary": {
+        "it": "Troppo presto per dirlo: è il mercato più difficile e non cambierà a breve; priorità a costi e cassa.",
+        "en": "Too early to say: it is the hardest market and won't change soon; the priority is costs and cash."
+      },
+      "directness": 2
+    },
+    {
+      "question": {
+        "it": "Come si legge la cassa tra 2026 e 2027?",
+        "en": "How should cash be read across 2026 and 2027?"
+      },
+      "answer_summary": {
+        "it": "Va vista sui due anni insieme: circa 320 milioni contro i 280-290 previsti; ristrutturazioni stabili.",
+        "en": "Look at the two years together: about $320 million versus $280-290 million expected; restructuring flat."
+      },
+      "directness": 5
+    },
+    {
+      "question": {
+        "it": "Quali sono state le inefficienze nelle Americhe?",
+        "en": "What were the Americas inefficiencies?"
+      },
+      "answer_summary": {
+        "it": "Nessuna cifra: carburante quasi raddoppiato, fermi imprevisti dei clienti e un nuovo contratto sindacale.",
+        "en": "No figures: fuel nearly doubled, unplanned customer downtime and a new union contract."
+      },
+      "directness": 2
+    },
+    {
+      "question": {
+        "it": "Quanta efficienza serve per raggiungere la guida?",
+        "en": "How much business performance does the guide require?"
+      },
+      "answer_summary": {
+        "it": "Più del 2026, ma senza quantificarla: buona parte è già individuata e «dobbiamo solo andarla a prendere».",
+        "en": "More than in 2026, but unquantified: much is mapped out and \"we just have to actually go get it\"."
+      },
+      "directness": 1
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {
+        "it": "Contesto",
+        "en": "Backdrop"
+      },
+      "from": {
+        "it": "anno di sfide",
+        "en": "a year of challenges"
+      },
+      "to": {
+        "it": "un 2027 «ancora più difficile» per volumi e mix",
+        "en": "an \"even more challenging\" 2027 on volumes and mix"
+      },
+      "note": {
+        "it": "Tono più cauto sul nuovo anno.",
+        "en": "A more cautious tone on the new year."
+      }
+    },
+    {
+      "topic": {
+        "it": "Europa",
+        "en": "Europe"
+      },
+      "from": {
+        "it": "ristrutturazione per migliorare i margini",
+        "en": "restructuring to lift margins"
+      },
+      "to": {
+        "it": "«o consolidi o vieni consolidato»",
+        "en": "\"either consolidate or be consolidated\""
+      },
+      "note": {
+        "it": "Si apre al consolidamento del settore.",
+        "en": "It opens the door to industry consolidation."
+      }
+    },
+    {
+      "topic": {
+        "it": "Cassa",
+        "en": "Cash"
+      },
+      "from": {
+        "it": "generazione di cassa come obiettivo",
+        "en": "cash generation as a goal"
+      },
+      "to": {
+        "it": "cassa come «priorità assoluta», anche vendendo attività non strategiche",
+        "en": "cash as the \"highest priority\", including non-core asset sales"
+      },
+      "note": {
+        "it": "Più enfasi sulle cessioni.",
+        "en": "More emphasis on divestitures."
+      }
+    },
+    {
+      "topic": {
+        "it": "Valore per gli azionisti",
+        "en": "Shareholder value"
+      },
+      "from": {
+        "it": "riacquisti regolari",
+        "en": "regular buybacks"
+      },
+      "to": {
+        "it": "azioni a prezzo «eccellente» da comprare e un piano per proteggere i crediti fiscali",
+        "en": "shares at an \"excellent\" price to buy and a plan to protect tax assets"
+      },
+      "note": {
+        "it": "Il titolo viene presentato come sottovalutato.",
+        "en": "The stock is presented as undervalued."
+      }
+    }
+  ],
+  "file": "ADNT_2026Q4.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}

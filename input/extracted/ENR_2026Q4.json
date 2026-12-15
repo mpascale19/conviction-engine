@@ -1,0 +1,201 @@
+{
+  "ticker": "ENR",
+  "quarter": "T4 '26 (anno fiscale)",
+  "call_date": "2026-11-17",
+  "tone": 64,
+  "tone_why": {
+    "it": "Margini recuperati e cassa in forte aumento, ma vendite ancora ferme. Nel quarto trimestre EBITDA rettificato +13% e utile per azione +30%; nell'anno la cassa libera è più che triplicata a circa 229 milioni di dollari e il debito è sceso di 168 milioni. Il programma di efficienza Project Momentum, concluso, ha prodotto oltre 230 milioni di risparmi. Per il 2027 la società prevede vendite organiche ferme o in lieve calo, EBITDA in crescita del 5-9% e cassa libera di circa 300 milioni (+30%), destinata soprattutto a ridurre il debito. Pesano i costi di zinco, acciaio ed energia (200-300 punti base), le promozioni più aggressive e l'uscita da prodotti a marchio dei distributori a basso margine nella cura dell'auto; le vendite organiche calano in media dell'1% da quattro anni.",
+    "en": "Margins recovered and cash sharply higher, but sales still flat. In the fourth quarter adjusted EBITDA +13% and EPS +30%; for the year free cash flow more than tripled to about $229 million and debt fell by $168 million. The completed Project Momentum efficiency programme delivered over $230 million of savings. For 2027 the company expects organic sales flat to slightly down, EBITDA growth of 5-9% and free cash flow of about $300 million (+30%), mostly for debt reduction. Zinc, steel and energy costs (200-300 basis points), heavier promotions and the exit from low-margin private-label auto care products weigh; organic sales have fallen about 1% a year for four years."
+  },
+  "guidance": [
+    {
+      "metric": {
+        "it": "Vendite organiche 2027",
+        "en": "Fiscal 2027 organic sales"
+      },
+      "value": {
+        "it": "ferme o in calo a una cifra bassa, simili in ogni trimestre",
+        "en": "flat to down low single digits, similar each quarter"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "EBITDA rettificato 2027",
+        "en": "Fiscal 2027 adjusted EBITDA"
+      },
+      "value": {
+        "it": "560-580 milioni di dollari (+5-9% su una base normalizzata di circa 535)",
+        "en": "$560-580 million (+5-9% on a normalised base of about $535 million)"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Cassa libera 2027",
+        "en": "Fiscal 2027 free cash flow"
+      },
+      "value": {
+        "it": "circa 300 milioni di dollari, inclusi circa 45 milioni di rimborsi fiscali slittati dal 2026",
+        "en": "about $300 million, including about $45 million of tax refunds shifted from 2026"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Margine lordo 2027",
+        "en": "Fiscal 2027 gross margin"
+      },
+      "value": {
+        "it": "stabile intorno al 40%, con aumenti di prezzo mirati",
+        "en": "flat at around 40%, with targeted price increases"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Investimenti 2027",
+        "en": "Fiscal 2027 capital expenditure"
+      },
+      "value": {
+        "it": "circa il 2% dei ricavi (circa 60 milioni)",
+        "en": "about 2% of revenue (about $60 million)"
+      },
+      "direction": "prima"
+    }
+  ],
+  "qa": [
+    {
+      "question": {
+        "it": "Cosa porterebbe l'EBITDA alla parte alta della forchetta?",
+        "en": "What would take EBITDA to the top of the range?"
+      },
+      "answer_summary": {
+        "it": "Soprattutto le vendite: il piano proietta i trend di fine 2026 senza miglioramenti, mentre le ultime settimane nelle batterie vanno meglio.",
+        "en": "Mostly sales: the plan extrapolates late-2026 trends with no improvement, while recent battery weeks have been better."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Quanto pesano i costi nel 2027 e come li compensate?",
+        "en": "How much do costs weigh in 2027 and how do you offset them?"
+      },
+      "answer_summary": {
+        "it": "200-300 punti base da materie prime, energia e trasporti, compensati da risparmi residui, efficienza produttiva e aumenti di prezzo mirati.",
+        "en": "200-300 basis points from materials, energy and freight, offset by carry-over savings, plant efficiency and targeted pricing."
+      },
+      "directness": 5
+    },
+    {
+      "question": {
+        "it": "Come sono le promozioni e il peso dei marchi dei distributori?",
+        "en": "What is the promotional and private-label backdrop?"
+      },
+      "answer_summary": {
+        "it": "Promozioni un po' più alte del normale e più interesse per i marchi dei distributori; la società guadagna quote ma protegge i margini.",
+        "en": "Promotions a bit above normal and more private-label interest; the company gains share but protects margins."
+      },
+      "directness": 3
+    },
+    {
+      "question": {
+        "it": "Cosa state abbandonando nella cura dell'auto?",
+        "en": "What are you exiting in auto care?"
+      },
+      "answer_summary": {
+        "it": "Soprattutto refrigeranti a basso margine: pesano sulle vendite ma poco sui margini; risorse spostate sui prodotti premium.",
+        "en": "Mostly low-margin refrigerants: they hit sales but barely margins; resources move to premium products."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Quando la società tornerà a crescere stabilmente?",
+        "en": "When will the company reliably grow again?"
+      },
+      "answer_summary": {
+        "it": "Nessuna data: il mercato delle batterie nel lungo periodo è da fermo a +1-2% e la società punta a fare meglio quando si stabilizza.",
+        "en": "No date: the battery category is flat to low single-digit growth long term and the company aims to beat it once it stabilises."
+      },
+      "directness": 2
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {
+        "it": "Priorità",
+        "en": "Priority"
+      },
+      "from": {
+        "it": "trasformazione e risparmi",
+        "en": "transformation and savings"
+      },
+      "to": {
+        "it": "margini, cassa e riduzione del debito, una storia «semplice»",
+        "en": "margins, cash and debt reduction, a \"simple\" story"
+      },
+      "note": {
+        "it": "Finito il programma di risparmi, il focus passa alla cassa.",
+        "en": "With the savings programme done, focus shifts to cash."
+      }
+    },
+    {
+      "topic": {
+        "it": "Cassa",
+        "en": "Cash"
+      },
+      "from": {
+        "it": "cassa assorbita dalla ristrutturazione",
+        "en": "cash absorbed by restructuring"
+      },
+      "to": {
+        "it": "un salto «strutturale» nella generazione di cassa",
+        "en": "a \"structural\" step-up in cash generation"
+      },
+      "note": {
+        "it": "La cassa diventa il messaggio principale.",
+        "en": "Cash becomes the main message."
+      }
+    },
+    {
+      "topic": {
+        "it": "Cura dell'auto",
+        "en": "Auto care"
+      },
+      "from": {
+        "it": "crescita con tutti i prodotti",
+        "en": "growth across the range"
+      },
+      "to": {
+        "it": "uscita dai marchi dei distributori e puntata sul super-premium",
+        "en": "exit from private label and a push into super-premium"
+      },
+      "note": {
+        "it": "Si sacrificano vendite per i margini.",
+        "en": "Sales are sacrificed for margins."
+      }
+    },
+    {
+      "topic": {
+        "it": "Consumatori",
+        "en": "Consumers"
+      },
+      "from": {
+        "it": "mercato delle batterie stabile",
+        "en": "a stable battery market"
+      },
+      "to": {
+        "it": "promozioni elevate e consumatori attratti dai marchi dei distributori",
+        "en": "elevated promotions and consumers drawn to private label"
+      },
+      "note": {
+        "it": "Si ammette un contesto più competitivo.",
+        "en": "A more competitive backdrop is admitted."
+      }
+    }
+  ],
+  "file": "ENR_2026Q4.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}
