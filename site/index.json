@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-14T22:32:28+00:00",
- "changed_at": "2026-12-14T22:32:28+00:00",
+ "generated_at": "2026-12-15T00:34:11+00:00",
+ "changed_at": "2026-12-15T00:34:11+00:00",
  "groups": [
   {
    "nome": {
@@ -358,7 +358,7 @@
   "hi": 2.0,
   "top": 10,
   "equal": {
-   "rho": 0.97,
+   "rho": 0.969,
    "shift": 1.0,
    "top": 7
   },
@@ -366,7 +366,7 @@
    {
     "id": "guid",
     "n": 139,
-    "rho": 0.622,
+    "rho": 0.619,
     "shift": 4.3
    },
    {
@@ -403,7 +403,7 @@
   "rho": {
    "med": 0.979,
    "p5": 0.947,
-   "min": 0.914
+   "min": 0.915
   },
   "top_overlap": {
    "med": 7,
@@ -7228,12 +7228,12 @@
     }
    },
    "plan": {
-    "camp": 4131,
+    "camp": 4132,
     "curve": {
      "mean": [
       0.0,
       0.02,
-      0.03,
+      0.02,
       0.14,
       0.21,
       0.28,
@@ -7245,7 +7245,7 @@
       0.84,
       0.91,
       0.99,
-      1.05,
+      1.06,
       1.25,
       1.35,
       1.48,
@@ -7384,7 +7384,7 @@
       0.31,
       0.36,
       0.45,
-      0.45,
+      0.46,
       0.64,
       0.68,
       0.75,
@@ -7393,7 +7393,7 @@
       1.06,
       1.16,
       1.38,
-      1.6,
+      1.61,
       2.0,
       2.01,
       1.91,
@@ -7528,14 +7528,14 @@
       0.74,
       0.82,
       0.88,
-      1.04,
+      1.05,
       1.13,
       1.24,
       1.32,
       1.52,
       1.65,
       1.79,
-      1.98,
+      1.99,
       2.26,
       2.72,
       2.74,
@@ -7660,29 +7660,29 @@
       4.85
      ],
      "n": [
-      4131,
-      4131,
-      4131,
-      4131,
-      4131,
-      4131,
-      4131,
-      4131,
-      4131,
-      4131,
-      4131,
-      4131,
-      4131,
-      4131,
-      4131,
-      4131,
-      4131,
-      4131,
-      4131,
-      4131,
-      4131,
-      4131,
-      4131,
+      4132,
+      4132,
+      4132,
+      4132,
+      4132,
+      4132,
+      4132,
+      4132,
+      4132,
+      4132,
+      4132,
+      4132,
+      4132,
+      4132,
+      4132,
+      4132,
+      4132,
+      4132,
+      4132,
+      4132,
+      4132,
+      4132,
+      4132,
       4130,
       4130,
       4129,
@@ -7807,16 +7807,16 @@
      "before": {
       "mean": 1.93,
       "se": 0.17,
-      "t": 11.51,
-      "n": 4131,
+      "t": 11.52,
+      "n": 4132,
       "blocks": 43,
       "pos": 59
      },
      "first": {
       "mean": 0.44,
       "se": 0.06,
-      "t": 7.72,
-      "n": 4131,
+      "t": 7.71,
+      "n": 4132,
       "blocks": 43,
       "pos": 53
      },
@@ -16685,7 +16685,7 @@
       322.94,
       322.83,
       312.73,
-      311.3
+      309.24
      ]
     },
     "strat": {
@@ -16697,8 +16697,8 @@
      "mdd_from": "2020-01-16",
      "mdd_to": "2020-03-18",
      "beta": 1.08,
-     "alpha": 3.6,
-     "alpha_t": 0.93
+     "alpha": 3.7,
+     "alpha_t": 0.95
     },
     "hedged": {
      "total": 97.2,
@@ -16713,10 +16713,10 @@
      "alpha_t": 3.49
     },
     "market": {
-     "total": 211.3,
-     "cagr": 12.1,
+     "total": 209.2,
+     "cagr": 12.0,
      "vol": 18.3,
-     "sharpe": 0.72,
+     "sharpe": 0.71,
      "mdd": -34.1,
      "mdd_from": "2020-02-19",
      "mdd_to": "2020-03-23",
@@ -16800,7 +16800,7 @@
       "days": 239,
       "s": 10.3,
       "h": -0.0,
-      "m": 3.0
+      "m": 2.3
      }
     ],
     "trades": {
@@ -19303,7 +19303,7 @@
       321.2,
       321.09,
       311.04,
-      309.62
+      307.58
      ]
     },
     "strat": {
@@ -19315,8 +19315,8 @@
      "mdd_from": "2018-08-27",
      "mdd_to": "2020-03-18",
      "beta": 1.15,
-     "alpha": 6.3,
-     "alpha_t": 0.85
+     "alpha": 6.4,
+     "alpha_t": 0.86
     },
     "hedged": {
      "total": 90.0,
@@ -19331,10 +19331,10 @@
      "alpha_t": 1.25
     },
     "market": {
-     "total": 209.6,
-     "cagr": 12.1,
+     "total": 207.6,
+     "cagr": 12.0,
      "vol": 18.3,
-     "sharpe": 0.72,
+     "sharpe": 0.71,
      "mdd": -34.1,
      "mdd_from": "2020-02-19",
      "mdd_to": "2020-03-23",
@@ -19411,7 +19411,7 @@
       "days": 239,
       "s": 20.4,
       "h": 3.2,
-      "m": 3.0
+      "m": 2.3
      }
     ],
     "trades": {
@@ -21613,7 +21613,7 @@
       322.94,
       322.83,
       312.73,
-      311.3
+      309.24
      ]
     },
     "strat": {
@@ -21625,8 +21625,8 @@
      "mdd_from": "2018-01-22",
      "mdd_to": "2020-03-18",
      "beta": 1.11,
-     "alpha": 2.8,
-     "alpha_t": 0.52
+     "alpha": 2.9,
+     "alpha_t": 0.54
     },
     "hedged": {
      "total": 58.8,
@@ -21641,10 +21641,10 @@
      "alpha_t": 1.32
     },
     "market": {
-     "total": 211.3,
-     "cagr": 12.1,
+     "total": 209.2,
+     "cagr": 12.0,
      "vol": 18.3,
-     "sharpe": 0.72,
+     "sharpe": 0.71,
      "mdd": -34.1,
      "mdd_from": "2020-02-19",
      "mdd_to": "2020-03-23",
@@ -21728,7 +21728,7 @@
       "days": 239,
       "s": 11.9,
       "h": -0.7,
-      "m": 3.0
+      "m": 2.3
      }
     ],
     "trades": {
@@ -21929,16 +21929,6 @@
     "last": "2026-10-13"
    },
    {
-    "k": "kravitz-hal",
-    "name": "Kravitz Hal",
-    "co": [
-     "CELH"
-    ],
-    "score": 22.54,
-    "nc": 4,
-    "last": "2026-09-15"
-   },
-   {
     "k": "foran-joseph-wm",
     "name": "Foran Joseph Wm",
     "co": [
@@ -21957,16 +21947,6 @@
     "score": 9.87,
     "nc": 3,
     "last": "2026-12-10"
-   },
-   {
-    "k": "stewart-david-raymond",
-    "name": "Stewart David Raymond",
-    "co": [
-     "AAON"
-    ],
-    "score": 6.79,
-    "nc": 4,
-    "last": "2026-09-15"
    },
    {
     "k": "szlosek-thomas-a",
@@ -22039,6 +22019,27 @@
     "score": 2.88,
     "nc": 4,
     "last": "2026-11-09"
+   },
+   {
+    "k": "milligan-george-d",
+    "name": "Milligan George D",
+    "co": [
+     "UFCS"
+    ],
+    "score": 2.77,
+    "nc": 7,
+    "last": "2026-11-06"
+   },
+   {
+    "k": "simonelli-lorenzo",
+    "name": "Simonelli Lorenzo",
+    "co": [
+     "BKR",
+     "CNH"
+    ],
+    "score": 2.73,
+    "nc": 4,
+    "last": "2026-11-12"
    }
   ]
  },
@@ -23105,7 +23106,7 @@
   ],
   [
    "2026-12",
-   702.07
+   697.43
   ]
  ],
  "habits": {
@@ -25199,7 +25200,7 @@
     "s": 4554,
     "co": 1,
     "from": "2026-10-01",
-    "to": "2026-12-14",
+    "to": "2026-12-15",
     "pct": 41,
     "median": 28.4
    },
@@ -26249,7 +26250,7 @@
    "s": 415,
    "co": 400,
    "from": "2026-10-01",
-   "to": "2026-12-14",
+   "to": "2026-12-15",
    "pct": 79,
    "median": 14.0
   },
@@ -26333,8 +26334,8 @@
   "items": 100
  },
  "radar": {
-  "n": 573,
-  "clusters": 140,
+  "n": 562,
+  "clusters": 134,
   "through": "2026-12-04",
   "pending": 2,
   "top": [
@@ -26547,9 +26548,10 @@
   "quarters": 48,
   "from": "2014-12-31",
   "to": "2026-09-30",
-  "found": 399,
+  "found": 398,
   "missing": [
-   "FBP"
+   "FBP",
+   "VAL"
   ],
   "map": {
    "AAL": [
@@ -28417,11 +28419,6 @@
     "VISA INC",
     4643
    ],
-   "VAL": [
-    "G9460G101",
-    "VALARIS LTD",
-    347
-   ],
    "VECO": [
     "922417100",
     "VEECO INSTRS INC DEL",
@@ -28551,11 +28548,11 @@
  },
  "statements": {
   "companies": 399,
-  "releases": 27181,
+  "releases": 27182,
   "with_quotes": 16818,
   "from": "2016-11-29",
   "pending": 0,
-  "updated": "2026-12-14T20:04:19+00:00",
+  "updated": "2026-12-14T23:01:08+00:00",
   "now": {
    "up": 58,
    "down": 65,
@@ -31987,6 +31984,45 @@
    }
   },
   {
+   "ticker": "BILL",
+   "name": "BILL Holdings, Inc.",
+   "group": {
+    "it": "Medie capitalizzazioni USA",
+    "en": "US mid caps"
+   },
+   "score": 56,
+   "verdict": {
+    "it": "Leggermente rialzista",
+    "en": "Mildly bullish"
+   },
+   "confidence": "Media",
+   "covered_pct": 80,
+   "driver": {
+    "name": {
+     "it": "Mercato",
+     "en": "Market"
+    },
+    "up": true
+   },
+   "last": {
+    "d": "2026-12-14",
+    "c": 61.66,
+    "v": 1633173
+   },
+   "tx": 2606,
+   "buyers": 0,
+   "sellers": 0,
+   "net_musd": 0.0,
+   "cluster": false,
+   "errors": 0,
+   "next_report": null,
+   "hq": {
+    "city": "San Jose",
+    "st": "CA",
+    "country": "United States"
+   }
+  },
+  {
    "ticker": "QLYS",
    "name": "QUALYS, INC.",
    "group": {
@@ -32845,45 +32881,6 @@
    }
   },
   {
-   "ticker": "BILL",
-   "name": "BILL Holdings, Inc.",
-   "group": {
-    "it": "Medie capitalizzazioni USA",
-    "en": "US mid caps"
-   },
-   "score": 55,
-   "verdict": {
-    "it": "Leggermente rialzista",
-    "en": "Mildly bullish"
-   },
-   "confidence": "Media",
-   "covered_pct": 80,
-   "driver": {
-    "name": {
-     "it": "Mercato",
-     "en": "Market"
-    },
-    "up": true
-   },
-   "last": {
-    "d": "2026-12-14",
-    "c": 61.66,
-    "v": 1633173
-   },
-   "tx": 2606,
-   "buyers": 0,
-   "sellers": 0,
-   "net_musd": 0.0,
-   "cluster": false,
-   "errors": 0,
-   "next_report": null,
-   "hq": {
-    "city": "San Jose",
-    "st": "CA",
-    "country": "United States"
-   }
-  },
-  {
    "ticker": "EQH",
    "name": "Equitable Holdings, Inc.",
    "group": {
@@ -32987,7 +32984,7 @@
     "c": 75.6,
     "v": 1063012
    },
-   "tx": 1136,
+   "tx": 1142,
    "buyers": 0,
    "sellers": 0,
    "net_musd": 0.0,
@@ -35185,6 +35182,45 @@
    }
   },
   {
+   "ticker": "CPB",
+   "name": "CAMPBELL'S Co",
+   "group": {
+    "it": "Beni di prima necessità",
+    "en": "Consumer staples"
+   },
+   "score": 51,
+   "verdict": {
+    "it": "Nessuna convinzione chiara",
+    "en": "No clear conviction"
+   },
+   "confidence": "Media",
+   "covered_pct": 80,
+   "driver": {
+    "name": {
+     "it": "Mercato",
+     "en": "Market"
+    },
+    "up": false
+   },
+   "last": {
+    "d": "2026-12-14",
+    "c": 21.15,
+    "v": 6405091
+   },
+   "tx": 534,
+   "buyers": 0,
+   "sellers": 0,
+   "net_musd": 0.0,
+   "cluster": false,
+   "errors": 0,
+   "next_report": null,
+   "hq": {
+    "city": "Camden",
+    "st": "NJ",
+    "country": "United States"
+   }
+  },
+  {
    "ticker": "MKSI",
    "name": "MKS INC",
    "group": {
@@ -36000,45 +36036,6 @@
    "hq": {
     "city": "Mooresville",
     "st": "NC",
-    "country": "United States"
-   }
-  },
-  {
-   "ticker": "CPB",
-   "name": "CAMPBELL'S Co",
-   "group": {
-    "it": "Beni di prima necessità",
-    "en": "Consumer staples"
-   },
-   "score": 50,
-   "verdict": {
-    "it": "Nessuna convinzione chiara",
-    "en": "No clear conviction"
-   },
-   "confidence": "Media",
-   "covered_pct": 80,
-   "driver": {
-    "name": {
-     "it": "Mercato",
-     "en": "Market"
-    },
-    "up": false
-   },
-   "last": {
-    "d": "2026-12-14",
-    "c": 21.15,
-    "v": 6405091
-   },
-   "tx": 534,
-   "buyers": 0,
-   "sellers": 0,
-   "net_musd": 0.0,
-   "cluster": false,
-   "errors": 0,
-   "next_report": null,
-   "hq": {
-    "city": "Camden",
-    "st": "NJ",
     "country": "United States"
    }
   },
@@ -37628,7 +37625,7 @@
     "c": 93.36,
     "v": 10574855
    },
-   "tx": 856,
+   "tx": 858,
    "buyers": 0,
    "sellers": 1,
    "net_musd": -0.139,
@@ -38301,6 +38298,45 @@
    "hq": {
     "city": "New York",
     "st": "NY",
+    "country": "United States"
+   }
+  },
+  {
+   "ticker": "PGR",
+   "name": "PROGRESSIVE CORP/OH/",
+   "group": {
+    "it": "Finanza",
+    "en": "Financials"
+   },
+   "score": 47,
+   "verdict": {
+    "it": "Nessuna convinzione chiara",
+    "en": "No clear conviction"
+   },
+   "confidence": "Media",
+   "covered_pct": 80,
+   "driver": {
+    "name": {
+     "it": "Mercato",
+     "en": "Market"
+    },
+    "up": false
+   },
+   "last": {
+    "d": "2026-12-14",
+    "c": 220.11,
+    "v": 2843607
+   },
+   "tx": 1171,
+   "buyers": 0,
+   "sellers": 0,
+   "net_musd": 0.0,
+   "cluster": false,
+   "errors": 0,
+   "next_report": "2027-01-27",
+   "hq": {
+    "city": "Mayfield Village",
+    "st": "OH",
     "country": "United States"
    }
   },
@@ -39383,7 +39419,7 @@
     "c": 43.27,
     "v": 970891
    },
-   "tx": 1271,
+   "tx": 1270,
    "buyers": 0,
    "sellers": 0,
    "net_musd": 0.0,
@@ -39461,7 +39497,7 @@
     "c": 305.74,
     "v": 2470159
    },
-   "tx": 1964,
+   "tx": 1978,
    "buyers": 0,
    "sellers": 1,
    "net_musd": -0.252,
@@ -39510,45 +39546,6 @@
    "hq": {
     "city": "Plano",
     "st": "TX",
-    "country": "United States"
-   }
-  },
-  {
-   "ticker": "PGR",
-   "name": "PROGRESSIVE CORP/OH/",
-   "group": {
-    "it": "Finanza",
-    "en": "Financials"
-   },
-   "score": 46,
-   "verdict": {
-    "it": "Nessuna convinzione chiara",
-    "en": "No clear conviction"
-   },
-   "confidence": "Media",
-   "covered_pct": 80,
-   "driver": {
-    "name": {
-     "it": "Mercato",
-     "en": "Market"
-    },
-    "up": false
-   },
-   "last": {
-    "d": "2026-12-14",
-    "c": 220.11,
-    "v": 2843607
-   },
-   "tx": 1171,
-   "buyers": 0,
-   "sellers": 0,
-   "net_musd": 0.0,
-   "cluster": false,
-   "errors": 0,
-   "next_report": "2027-01-27",
-   "hq": {
-    "city": "Mayfield Village",
-    "st": "OH",
     "country": "United States"
    }
   },
@@ -43946,7 +43943,7 @@
     "c": 241.74,
     "v": 441562
    },
-   "tx": 1007,
+   "tx": 1008,
    "buyers": 0,
    "sellers": 2,
    "net_musd": -16.826,
