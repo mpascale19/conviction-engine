@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-15T12:02:10+00:00",
- "changed_at": "2026-12-15T12:02:10+00:00",
+ "generated_at": "2026-12-15T14:04:09+00:00",
+ "changed_at": "2026-12-15T14:04:09+00:00",
  "groups": [
   {
    "nome": {
@@ -373,7 +373,7 @@
     "id": "market",
     "n": 400,
     "rho": 0.86,
-    "shift": 2.6
+    "shift": 2.7
    },
    {
     "id": "insider",
@@ -403,7 +403,7 @@
   "rho": {
    "med": 0.978,
    "p5": 0.948,
-   "min": 0.914
+   "min": 0.915
   },
   "top_overlap": {
    "med": 7,
@@ -32438,10 +32438,10 @@
     "c": 42.58,
     "v": 2492300
    },
-   "tx": 826,
+   "tx": 827,
    "buyers": 10,
    "sellers": 0,
-   "net_musd": 2.413,
+   "net_musd": 2.445,
    "cluster": true,
    "errors": 0,
    "next_report": null,
