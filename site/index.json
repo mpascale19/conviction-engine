@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-15T08:18:44+00:00",
- "changed_at": "2026-12-15T08:18:44+00:00",
+ "generated_at": "2026-12-15T10:16:35+00:00",
+ "changed_at": "2026-12-15T10:16:35+00:00",
  "groups": [
   {
    "nome": {
@@ -365,26 +365,26 @@
   "drop": [
    {
     "id": "guid",
-    "n": 139,
-    "rho": 0.619,
+    "n": 156,
+    "rho": 0.613,
     "shift": 4.3
    },
    {
     "id": "market",
     "n": 400,
-    "rho": 0.851,
+    "rho": 0.86,
     "shift": 2.6
    },
    {
     "id": "insider",
     "n": 399,
-    "rho": 0.91,
-    "shift": 3.1
+    "rho": 0.913,
+    "shift": 3.2
    },
    {
     "id": "sector",
     "n": 399,
-    "rho": 0.979,
+    "rho": 0.98,
     "shift": 0.9
    },
    {
@@ -397,17 +397,17 @@
     "id": "price",
     "n": 399,
     "rho": 0.995,
-    "shift": 1.2
+    "shift": 1.1
    }
   ],
   "rho": {
-   "med": 0.979,
-   "p5": 0.947,
-   "min": 0.915
+   "med": 0.978,
+   "p5": 0.948,
+   "min": 0.914
   },
   "top_overlap": {
    "med": 7,
-   "min": 5
+   "min": 4
   },
   "width_med": 5,
   "kept_avg": 84
@@ -460,9 +460,9 @@
    },
    {
     "id": "breadth",
-    "ic": 0.004,
+    "ic": 0.005,
     "se": 0.015,
-    "t": 0.3,
+    "t": 0.31,
     "blocks": 40,
     "dates": 5580
    },
@@ -22044,10 +22044,10 @@
   ]
  },
  "calls": {
-  "companies": 139,
+  "companies": 156,
   "total": 400,
-  "extractions": 158,
-  "recent": 136,
+  "extractions": 175,
+  "recent": 153,
   "recent_days": 135,
   "latest": "2026-12-01"
  },
@@ -28552,7 +28552,7 @@
   "with_quotes": 16818,
   "from": "2016-11-29",
   "pending": 0,
-  "updated": "2026-12-15T05:25:30+00:00",
+  "updated": "2026-12-15T08:53:24+00:00",
   "now": {
    "up": 58,
    "down": 65,
@@ -30190,6 +30190,45 @@
    "hq": null
   },
   {
+   "ticker": "RAL",
+   "name": "Ralliant Corp",
+   "group": {
+    "it": "Piccole capitalizzazioni USA",
+    "en": "US small caps"
+   },
+   "score": 59,
+   "verdict": {
+    "it": "Leggermente rialzista",
+    "en": "Mildly bullish"
+   },
+   "confidence": "Alta",
+   "covered_pct": 100,
+   "driver": {
+    "name": {
+     "it": "Guidance e tono",
+     "en": "Guidance and tone"
+    },
+    "up": true
+   },
+   "last": {
+    "d": "2026-12-14",
+    "c": 70.66,
+    "v": 991600
+   },
+   "tx": 89,
+   "buyers": 0,
+   "sellers": 0,
+   "net_musd": 0.0,
+   "cluster": false,
+   "errors": 0,
+   "next_report": "2027-02-03",
+   "hq": {
+    "city": "Raleigh",
+    "st": "NC",
+    "country": "United States"
+   }
+  },
+  {
    "ticker": "PRVA",
    "name": "Privia Health Group, Inc.",
    "group": {
@@ -30502,6 +30541,45 @@
    }
   },
   {
+   "ticker": "TMO",
+   "name": "THERMO FISHER SCIENTIFIC INC.",
+   "group": {
+    "it": "Sanità",
+    "en": "Health care"
+   },
+   "score": 58,
+   "verdict": {
+    "it": "Leggermente rialzista",
+    "en": "Mildly bullish"
+   },
+   "confidence": "Alta",
+   "covered_pct": 100,
+   "driver": {
+    "name": {
+     "it": "Guidance e tono",
+     "en": "Guidance and tone"
+    },
+    "up": true
+   },
+   "last": {
+    "d": "2026-12-14",
+    "c": 672.39,
+    "v": 1614200
+   },
+   "tx": 2205,
+   "buyers": 0,
+   "sellers": 1,
+   "net_musd": -2.0,
+   "cluster": false,
+   "errors": 0,
+   "next_report": "2027-02-04",
+   "hq": {
+    "city": "Waltham",
+    "st": "MA",
+    "country": "United States"
+   }
+  },
+  {
    "ticker": "GILD",
    "name": "GILEAD SCIENCES, INC.",
    "group": {
@@ -30654,6 +30732,45 @@
    "hq": {
     "city": "Exton",
     "st": "PA",
+    "country": "United States"
+   }
+  },
+  {
+   "ticker": "MKSI",
+   "name": "MKS INC",
+   "group": {
+    "it": "Medie capitalizzazioni USA",
+    "en": "US mid caps"
+   },
+   "score": 58,
+   "verdict": {
+    "it": "Leggermente rialzista",
+    "en": "Mildly bullish"
+   },
+   "confidence": "Alta",
+   "covered_pct": 100,
+   "driver": {
+    "name": {
+     "it": "Guidance e tono",
+     "en": "Guidance and tone"
+    },
+    "up": true
+   },
+   "last": {
+    "d": "2026-12-14",
+    "c": 195.06,
+    "v": 1245500
+   },
+   "tx": 823,
+   "buyers": 0,
+   "sellers": 0,
+   "net_musd": 0.0,
+   "cluster": false,
+   "errors": 0,
+   "next_report": null,
+   "hq": {
+    "city": "Andover",
+    "st": "MA",
     "country": "United States"
    }
   },
@@ -31434,6 +31551,45 @@
    "hq": {
     "city": "Irving",
     "st": "TX",
+    "country": "United States"
+   }
+  },
+  {
+   "ticker": "FORM",
+   "name": "FORMFACTOR INC",
+   "group": {
+    "it": "Semiconduttori e apparecchiature",
+    "en": "Semiconductors and equipment"
+   },
+   "score": 56,
+   "verdict": {
+    "it": "Leggermente rialzista",
+    "en": "Mildly bullish"
+   },
+   "confidence": "Alta",
+   "covered_pct": 100,
+   "driver": {
+    "name": {
+     "it": "Guidance e tono",
+     "en": "Guidance and tone"
+    },
+    "up": true
+   },
+   "last": {
+    "d": "2026-12-14",
+    "c": 72.98,
+    "v": 1150500
+   },
+   "tx": 583,
+   "buyers": 0,
+   "sellers": 0,
+   "net_musd": 0.0,
+   "cluster": false,
+   "errors": 0,
+   "next_report": "2027-02-03",
+   "hq": {
+    "city": "Livermore",
+    "st": "CA",
     "country": "United States"
    }
   },
@@ -32491,6 +32647,45 @@
    }
   },
   {
+   "ticker": "NOG",
+   "name": "NORTHERN OIL & GAS, INC.",
+   "group": {
+    "it": "Piccole capitalizzazioni USA",
+    "en": "US small caps"
+   },
+   "score": 56,
+   "verdict": {
+    "it": "Leggermente rialzista",
+    "en": "Mildly bullish"
+   },
+   "confidence": "Alta",
+   "covered_pct": 100,
+   "driver": {
+    "name": {
+     "it": "Guidance e tono",
+     "en": "Guidance and tone"
+    },
+    "up": true
+   },
+   "last": {
+    "d": "2026-12-14",
+    "c": 19.82,
+    "v": 2528700
+   },
+   "tx": 732,
+   "buyers": 0,
+   "sellers": 0,
+   "net_musd": 0.0,
+   "cluster": false,
+   "errors": 0,
+   "next_report": null,
+   "hq": {
+    "city": "Minnetonka",
+    "st": "MN",
+    "country": "United States"
+   }
+  },
+  {
    "ticker": "QCOM",
    "name": "QUALCOMM INC/DE",
    "group": {
@@ -33154,6 +33349,45 @@
    }
   },
   {
+   "ticker": "ACIW",
+   "name": "ACI WORLDWIDE, INC.",
+   "group": {
+    "it": "Piccole capitalizzazioni USA",
+    "en": "US small caps"
+   },
+   "score": 55,
+   "verdict": {
+    "it": "Leggermente rialzista",
+    "en": "Mildly bullish"
+   },
+   "confidence": "Alta",
+   "covered_pct": 100,
+   "driver": {
+    "name": {
+     "it": "Guidance e tono",
+     "en": "Guidance and tone"
+    },
+    "up": true
+   },
+   "last": {
+    "d": "2026-12-14",
+    "c": 44.44,
+    "v": 1155800
+   },
+   "tx": 548,
+   "buyers": 0,
+   "sellers": 0,
+   "net_musd": 0.0,
+   "cluster": false,
+   "errors": 0,
+   "next_report": null,
+   "hq": {
+    "city": "Elkhorn",
+    "st": "NE",
+    "country": "United States"
+   }
+  },
+  {
    "ticker": "TRMK",
    "name": "TRUSTMARK CORP",
    "group": {
@@ -33423,6 +33657,45 @@
    "hq": {
     "city": "Beverly",
     "st": "MA",
+    "country": "United States"
+   }
+  },
+  {
+   "ticker": "MA",
+   "name": "Mastercard Inc",
+   "group": {
+    "it": "Grandi capitalizzazioni USA",
+    "en": "US large caps"
+   },
+   "score": 54,
+   "verdict": {
+    "it": "Nessuna convinzione chiara",
+    "en": "No clear conviction"
+   },
+   "confidence": "Alta",
+   "covered_pct": 100,
+   "driver": {
+    "name": {
+     "it": "Guidance e tono",
+     "en": "Guidance and tone"
+    },
+    "up": true
+   },
+   "last": {
+    "d": "2026-12-14",
+    "c": 656.65,
+    "v": 2615400
+   },
+   "tx": 1673,
+   "buyers": 0,
+   "sellers": 0,
+   "net_musd": 0.0,
+   "cluster": false,
+   "errors": 0,
+   "next_report": "2027-02-04",
+   "hq": {
+    "city": "Purchase",
+    "st": "NY",
     "country": "United States"
    }
   },
@@ -34051,6 +34324,45 @@
    }
   },
   {
+   "ticker": "ENR",
+   "name": "ENERGIZER HOLDINGS, INC.",
+   "group": {
+    "it": "Piccole capitalizzazioni USA",
+    "en": "US small caps"
+   },
+   "score": 54,
+   "verdict": {
+    "it": "Nessuna convinzione chiara",
+    "en": "No clear conviction"
+   },
+   "confidence": "Alta",
+   "covered_pct": 100,
+   "driver": {
+    "name": {
+     "it": "Mercato",
+     "en": "Market"
+    },
+    "up": true
+   },
+   "last": {
+    "d": "2026-12-14",
+    "c": 26.56,
+    "v": 727400
+   },
+   "tx": 532,
+   "buyers": 0,
+   "sellers": 4,
+   "net_musd": -3.294,
+   "cluster": false,
+   "errors": 0,
+   "next_report": "2027-02-04",
+   "hq": {
+    "city": "Saint Louis",
+    "st": "MO",
+    "country": "United States"
+   }
+  },
+  {
    "ticker": "INTU",
    "name": "INTUIT INC.",
    "group": {
@@ -34480,6 +34792,84 @@
    }
   },
   {
+   "ticker": "VVV",
+   "name": "VALVOLINE INC",
+   "group": {
+    "it": "Medie capitalizzazioni USA",
+    "en": "US mid caps"
+   },
+   "score": 53,
+   "verdict": {
+    "it": "Nessuna convinzione chiara",
+    "en": "No clear conviction"
+   },
+   "confidence": "Alta",
+   "covered_pct": 100,
+   "driver": {
+    "name": {
+     "it": "Guidance e tono",
+     "en": "Guidance and tone"
+    },
+    "up": true
+   },
+   "last": {
+    "d": "2026-12-14",
+    "c": 37.5,
+    "v": 2162400
+   },
+   "tx": 834,
+   "buyers": 0,
+   "sellers": 1,
+   "net_musd": -0.38,
+   "cluster": false,
+   "errors": 0,
+   "next_report": "2027-02-03",
+   "hq": {
+    "city": "Lexington",
+    "st": "KY",
+    "country": "United States"
+   }
+  },
+  {
+   "ticker": "NWBI",
+   "name": "Northwest Bancshares, Inc.",
+   "group": {
+    "it": "Piccole capitalizzazioni USA",
+    "en": "US small caps"
+   },
+   "score": 53,
+   "verdict": {
+    "it": "Nessuna convinzione chiara",
+    "en": "No clear conviction"
+   },
+   "confidence": "Alta",
+   "covered_pct": 100,
+   "driver": {
+    "name": {
+     "it": "Guidance e tono",
+     "en": "Guidance and tone"
+    },
+    "up": true
+   },
+   "last": {
+    "d": "2026-12-14",
+    "c": 12.96,
+    "v": 1556400
+   },
+   "tx": 728,
+   "buyers": 1,
+   "sellers": 0,
+   "net_musd": 0.02,
+   "cluster": false,
+   "errors": 0,
+   "next_report": "2027-01-25",
+   "hq": {
+    "city": "Warren",
+    "st": "PA",
+    "country": "United States"
+   }
+  },
+  {
    "ticker": "DNOW",
    "name": "DNOW Inc.",
    "group": {
@@ -34792,6 +35182,45 @@
    }
   },
   {
+   "ticker": "ZION",
+   "name": "ZIONS BANCORPORATION, NATIONAL ASSOCIATION /UT/",
+   "group": {
+    "it": "Banche regionali",
+    "en": "Regional banks"
+   },
+   "score": 52,
+   "verdict": {
+    "it": "Nessuna convinzione chiara",
+    "en": "No clear conviction"
+   },
+   "confidence": "Alta",
+   "covered_pct": 100,
+   "driver": {
+    "name": {
+     "it": "Guidance e tono",
+     "en": "Guidance and tone"
+    },
+    "up": true
+   },
+   "last": {
+    "d": "2026-12-14",
+    "c": 54.53,
+    "v": 3117100
+   },
+   "tx": 2528,
+   "buyers": 0,
+   "sellers": 1,
+   "net_musd": -0.181,
+   "cluster": false,
+   "errors": 0,
+   "next_report": "2027-01-19",
+   "hq": {
+    "city": "Salt Lake City",
+    "st": "UT",
+    "country": "United States"
+   }
+  },
+  {
    "ticker": "ZTS",
    "name": "Zoetis Inc.",
    "group": {
@@ -34905,45 +35334,6 @@
    "hq": {
     "city": "Tulsa",
     "st": "OK",
-    "country": "United States"
-   }
-  },
-  {
-   "ticker": "MCD",
-   "name": "MCDONALDS CORP",
-   "group": {
-    "it": "Consumi discrezionali",
-    "en": "Consumer discretionary"
-   },
-   "score": 52,
-   "verdict": {
-    "it": "Nessuna convinzione chiara",
-    "en": "No clear conviction"
-   },
-   "confidence": "Media",
-   "covered_pct": 80,
-   "driver": {
-    "name": {
-     "it": "Mercato",
-     "en": "Market"
-    },
-    "up": true
-   },
-   "last": {
-    "d": "2026-12-14",
-    "c": 287.52,
-    "v": 5057300
-   },
-   "tx": 654,
-   "buyers": 0,
-   "sellers": 1,
-   "net_musd": -0.417,
-   "cluster": false,
-   "errors": 0,
-   "next_report": null,
-   "hq": {
-    "city": "Chicago",
-    "st": "IL",
     "country": "United States"
    }
   },
@@ -35143,6 +35533,45 @@
    }
   },
   {
+   "ticker": "MCD",
+   "name": "MCDONALDS CORP",
+   "group": {
+    "it": "Consumi discrezionali",
+    "en": "Consumer discretionary"
+   },
+   "score": 51,
+   "verdict": {
+    "it": "Nessuna convinzione chiara",
+    "en": "No clear conviction"
+   },
+   "confidence": "Alta",
+   "covered_pct": 100,
+   "driver": {
+    "name": {
+     "it": "Mercato",
+     "en": "Market"
+    },
+    "up": true
+   },
+   "last": {
+    "d": "2026-12-14",
+    "c": 287.52,
+    "v": 5057300
+   },
+   "tx": 654,
+   "buyers": 0,
+   "sellers": 1,
+   "net_musd": -0.417,
+   "cluster": false,
+   "errors": 0,
+   "next_report": null,
+   "hq": {
+    "city": "Chicago",
+    "st": "IL",
+    "country": "United States"
+   }
+  },
+  {
    "ticker": "SYY",
    "name": "SYSCO CORP",
    "group": {
@@ -35217,45 +35646,6 @@
    "hq": {
     "city": "Camden",
     "st": "NJ",
-    "country": "United States"
-   }
-  },
-  {
-   "ticker": "MKSI",
-   "name": "MKS INC",
-   "group": {
-    "it": "Medie capitalizzazioni USA",
-    "en": "US mid caps"
-   },
-   "score": 51,
-   "verdict": {
-    "it": "Nessuna convinzione chiara",
-    "en": "No clear conviction"
-   },
-   "confidence": "Media",
-   "covered_pct": 80,
-   "driver": {
-    "name": {
-     "it": "Contesto di prezzo",
-     "en": "Price context"
-    },
-    "up": true
-   },
-   "last": {
-    "d": "2026-12-14",
-    "c": 195.06,
-    "v": 1245500
-   },
-   "tx": 823,
-   "buyers": 0,
-   "sellers": 0,
-   "net_musd": 0.0,
-   "cluster": false,
-   "errors": 0,
-   "next_report": null,
-   "hq": {
-    "city": "Andover",
-    "st": "MA",
     "country": "United States"
    }
   },
@@ -35767,84 +36157,6 @@
    }
   },
   {
-   "ticker": "ENR",
-   "name": "ENERGIZER HOLDINGS, INC.",
-   "group": {
-    "it": "Piccole capitalizzazioni USA",
-    "en": "US small caps"
-   },
-   "score": 51,
-   "verdict": {
-    "it": "Nessuna convinzione chiara",
-    "en": "No clear conviction"
-   },
-   "confidence": "Media",
-   "covered_pct": 80,
-   "driver": {
-    "name": {
-     "it": "Mercato",
-     "en": "Market"
-    },
-    "up": true
-   },
-   "last": {
-    "d": "2026-12-14",
-    "c": 26.56,
-    "v": 727400
-   },
-   "tx": 532,
-   "buyers": 0,
-   "sellers": 4,
-   "net_musd": -3.294,
-   "cluster": false,
-   "errors": 0,
-   "next_report": "2027-02-04",
-   "hq": {
-    "city": "Saint Louis",
-    "st": "MO",
-    "country": "United States"
-   }
-  },
-  {
-   "ticker": "FORM",
-   "name": "FORMFACTOR INC",
-   "group": {
-    "it": "Semiconduttori e apparecchiature",
-    "en": "Semiconductors and equipment"
-   },
-   "score": 50,
-   "verdict": {
-    "it": "Nessuna convinzione chiara",
-    "en": "No clear conviction"
-   },
-   "confidence": "Media",
-   "covered_pct": 80,
-   "driver": {
-    "name": {
-     "it": "Settore",
-     "en": "Sector"
-    },
-    "up": false
-   },
-   "last": {
-    "d": "2026-12-14",
-    "c": 72.98,
-    "v": 1150500
-   },
-   "tx": 583,
-   "buyers": 0,
-   "sellers": 0,
-   "net_musd": 0.0,
-   "cluster": false,
-   "errors": 0,
-   "next_report": "2027-02-03",
-   "hq": {
-    "city": "Livermore",
-    "st": "CA",
-    "country": "United States"
-   }
-  },
-  {
    "ticker": "JPM",
    "name": "JPMORGAN CHASE & CO",
    "group": {
@@ -35880,84 +36192,6 @@
    "hq": {
     "city": "New York",
     "st": "NY",
-    "country": "United States"
-   }
-  },
-  {
-   "ticker": "ZION",
-   "name": "ZIONS BANCORPORATION, NATIONAL ASSOCIATION /UT/",
-   "group": {
-    "it": "Banche regionali",
-    "en": "Regional banks"
-   },
-   "score": 50,
-   "verdict": {
-    "it": "Nessuna convinzione chiara",
-    "en": "No clear conviction"
-   },
-   "confidence": "Media",
-   "covered_pct": 80,
-   "driver": {
-    "name": {
-     "it": "Contesto di prezzo",
-     "en": "Price context"
-    },
-    "up": true
-   },
-   "last": {
-    "d": "2026-12-14",
-    "c": 54.53,
-    "v": 3117100
-   },
-   "tx": 2528,
-   "buyers": 0,
-   "sellers": 1,
-   "net_musd": -0.181,
-   "cluster": false,
-   "errors": 0,
-   "next_report": "2027-01-19",
-   "hq": {
-    "city": "Salt Lake City",
-    "st": "UT",
-    "country": "United States"
-   }
-  },
-  {
-   "ticker": "TMO",
-   "name": "THERMO FISHER SCIENTIFIC INC.",
-   "group": {
-    "it": "Sanità",
-    "en": "Health care"
-   },
-   "score": 50,
-   "verdict": {
-    "it": "Nessuna convinzione chiara",
-    "en": "No clear conviction"
-   },
-   "confidence": "Media",
-   "covered_pct": 80,
-   "driver": {
-    "name": {
-     "it": "Mercato",
-     "en": "Market"
-    },
-    "up": true
-   },
-   "last": {
-    "d": "2026-12-14",
-    "c": 672.39,
-    "v": 1614200
-   },
-   "tx": 2205,
-   "buyers": 0,
-   "sellers": 1,
-   "net_musd": -2.0,
-   "cluster": false,
-   "errors": 0,
-   "next_report": "2027-02-04",
-   "hq": {
-    "city": "Waltham",
-    "st": "MA",
     "country": "United States"
    }
   },
@@ -36035,162 +36269,6 @@
    "next_report": null,
    "hq": {
     "city": "Mooresville",
-    "st": "NC",
-    "country": "United States"
-   }
-  },
-  {
-   "ticker": "OSK",
-   "name": "OSHKOSH CORP",
-   "group": {
-    "it": "Medie capitalizzazioni USA",
-    "en": "US mid caps"
-   },
-   "score": 50,
-   "verdict": {
-    "it": "Nessuna convinzione chiara",
-    "en": "No clear conviction"
-   },
-   "confidence": "Media",
-   "covered_pct": 80,
-   "driver": {
-    "name": {
-     "it": "Settore",
-     "en": "Sector"
-    },
-    "up": false
-   },
-   "last": {
-    "d": "2026-12-14",
-    "c": 130.17,
-    "v": 630800
-   },
-   "tx": 2185,
-   "buyers": 0,
-   "sellers": 0,
-   "net_musd": 0.0,
-   "cluster": false,
-   "errors": 0,
-   "next_report": "2027-02-04",
-   "hq": {
-    "city": "Oshkosh",
-    "st": "WI",
-    "country": "United States"
-   }
-  },
-  {
-   "ticker": "VVV",
-   "name": "VALVOLINE INC",
-   "group": {
-    "it": "Medie capitalizzazioni USA",
-    "en": "US mid caps"
-   },
-   "score": 50,
-   "verdict": {
-    "it": "Nessuna convinzione chiara",
-    "en": "No clear conviction"
-   },
-   "confidence": "Media",
-   "covered_pct": 80,
-   "driver": {
-    "name": {
-     "it": "Contesto di prezzo",
-     "en": "Price context"
-    },
-    "up": true
-   },
-   "last": {
-    "d": "2026-12-14",
-    "c": 37.5,
-    "v": 2162400
-   },
-   "tx": 834,
-   "buyers": 0,
-   "sellers": 1,
-   "net_musd": -0.38,
-   "cluster": false,
-   "errors": 0,
-   "next_report": "2027-02-03",
-   "hq": {
-    "city": "Lexington",
-    "st": "KY",
-    "country": "United States"
-   }
-  },
-  {
-   "ticker": "ACIW",
-   "name": "ACI WORLDWIDE, INC.",
-   "group": {
-    "it": "Piccole capitalizzazioni USA",
-    "en": "US small caps"
-   },
-   "score": 50,
-   "verdict": {
-    "it": "Nessuna convinzione chiara",
-    "en": "No clear conviction"
-   },
-   "confidence": "Media",
-   "covered_pct": 80,
-   "driver": {
-    "name": {
-     "it": "Contesto di prezzo",
-     "en": "Price context"
-    },
-    "up": true
-   },
-   "last": {
-    "d": "2026-12-14",
-    "c": 44.44,
-    "v": 1155800
-   },
-   "tx": 548,
-   "buyers": 0,
-   "sellers": 0,
-   "net_musd": 0.0,
-   "cluster": false,
-   "errors": 0,
-   "next_report": null,
-   "hq": {
-    "city": "Elkhorn",
-    "st": "NE",
-    "country": "United States"
-   }
-  },
-  {
-   "ticker": "RAL",
-   "name": "Ralliant Corp",
-   "group": {
-    "it": "Piccole capitalizzazioni USA",
-    "en": "US small caps"
-   },
-   "score": 50,
-   "verdict": {
-    "it": "Nessuna convinzione chiara",
-    "en": "No clear conviction"
-   },
-   "confidence": "Media",
-   "covered_pct": 80,
-   "driver": {
-    "name": {
-     "it": "Settore",
-     "en": "Sector"
-    },
-    "up": false
-   },
-   "last": {
-    "d": "2026-12-14",
-    "c": 70.66,
-    "v": 991600
-   },
-   "tx": 89,
-   "buyers": 0,
-   "sellers": 0,
-   "net_musd": 0.0,
-   "cluster": false,
-   "errors": 0,
-   "next_report": "2027-02-03",
-   "hq": {
-    "city": "Raleigh",
     "st": "NC",
     "country": "United States"
    }
@@ -36274,45 +36352,6 @@
    }
   },
   {
-   "ticker": "NOG",
-   "name": "NORTHERN OIL & GAS, INC.",
-   "group": {
-    "it": "Piccole capitalizzazioni USA",
-    "en": "US small caps"
-   },
-   "score": 50,
-   "verdict": {
-    "it": "Nessuna convinzione chiara",
-    "en": "No clear conviction"
-   },
-   "confidence": "Media",
-   "covered_pct": 80,
-   "driver": {
-    "name": {
-     "it": "Contesto di prezzo",
-     "en": "Price context"
-    },
-    "up": true
-   },
-   "last": {
-    "d": "2026-12-14",
-    "c": 19.82,
-    "v": 2528700
-   },
-   "tx": 732,
-   "buyers": 0,
-   "sellers": 0,
-   "net_musd": 0.0,
-   "cluster": false,
-   "errors": 0,
-   "next_report": null,
-   "hq": {
-    "city": "Minnetonka",
-    "st": "MN",
-    "country": "United States"
-   }
-  },
-  {
    "ticker": "AAP",
    "name": "ADVANCE AUTO PARTS INC",
    "group": {
@@ -36363,8 +36402,8 @@
     "it": "Nessuna convinzione chiara",
     "en": "No clear conviction"
    },
-   "confidence": "Media",
-   "covered_pct": 80,
+   "confidence": "Alta",
+   "covered_pct": 100,
    "driver": {
     "name": {
      "it": "Fatti rilevanti (8-K)",
@@ -36403,7 +36442,7 @@
     "en": "No clear conviction"
    },
    "confidence": "Media",
-   "covered_pct": 80,
+   "covered_pct": 100,
    "driver": {
     "name": {
      "it": "Settore",
@@ -37093,45 +37132,6 @@
    }
   },
   {
-   "ticker": "NWBI",
-   "name": "Northwest Bancshares, Inc.",
-   "group": {
-    "it": "Piccole capitalizzazioni USA",
-    "en": "US small caps"
-   },
-   "score": 49,
-   "verdict": {
-    "it": "Nessuna convinzione chiara",
-    "en": "No clear conviction"
-   },
-   "confidence": "Media",
-   "covered_pct": 80,
-   "driver": {
-    "name": {
-     "it": "Mercato",
-     "en": "Market"
-    },
-    "up": false
-   },
-   "last": {
-    "d": "2026-12-14",
-    "c": 12.96,
-    "v": 1556400
-   },
-   "tx": 728,
-   "buyers": 1,
-   "sellers": 0,
-   "net_musd": 0.02,
-   "cluster": false,
-   "errors": 0,
-   "next_report": "2027-01-25",
-   "hq": {
-    "city": "Warren",
-    "st": "PA",
-    "country": "United States"
-   }
-  },
-  {
    "ticker": "SAFT",
    "name": "SAFETY INSURANCE GROUP INC",
    "group": {
@@ -37401,45 +37401,6 @@
    "hq": {
     "city": "Poway",
     "st": "CA",
-    "country": "United States"
-   }
-  },
-  {
-   "ticker": "MA",
-   "name": "Mastercard Inc",
-   "group": {
-    "it": "Grandi capitalizzazioni USA",
-    "en": "US large caps"
-   },
-   "score": 48,
-   "verdict": {
-    "it": "Nessuna convinzione chiara",
-    "en": "No clear conviction"
-   },
-   "confidence": "Media",
-   "covered_pct": 80,
-   "driver": {
-    "name": {
-     "it": "Mercato",
-     "en": "Market"
-    },
-    "up": false
-   },
-   "last": {
-    "d": "2026-12-14",
-    "c": 656.65,
-    "v": 2615400
-   },
-   "tx": 1673,
-   "buyers": 0,
-   "sellers": 0,
-   "net_musd": 0.0,
-   "cluster": false,
-   "errors": 0,
-   "next_report": "2027-02-04",
-   "hq": {
-    "city": "Purchase",
-    "st": "NY",
     "country": "United States"
    }
   },
@@ -37912,6 +37873,45 @@
    }
   },
   {
+   "ticker": "OSK",
+   "name": "OSHKOSH CORP",
+   "group": {
+    "it": "Medie capitalizzazioni USA",
+    "en": "US mid caps"
+   },
+   "score": 48,
+   "verdict": {
+    "it": "Nessuna convinzione chiara",
+    "en": "No clear conviction"
+   },
+   "confidence": "Alta",
+   "covered_pct": 100,
+   "driver": {
+    "name": {
+     "it": "Guidance e tono",
+     "en": "Guidance and tone"
+    },
+    "up": false
+   },
+   "last": {
+    "d": "2026-12-14",
+    "c": 130.17,
+    "v": 630800
+   },
+   "tx": 2185,
+   "buyers": 0,
+   "sellers": 0,
+   "net_musd": 0.0,
+   "cluster": false,
+   "errors": 0,
+   "next_report": "2027-02-04",
+   "hq": {
+    "city": "Oshkosh",
+    "st": "WI",
+    "country": "United States"
+   }
+  },
+  {
    "ticker": "BBWI",
    "name": "Bath & Body Works, Inc.",
    "group": {
@@ -37990,8 +37990,8 @@
    }
   },
   {
-   "ticker": "SCI",
-   "name": "SERVICE CORP INTERNATIONAL",
+   "ticker": "TXRH",
+   "name": "Texas Roadhouse, Inc.",
    "group": {
     "it": "Medie capitalizzazioni USA",
     "en": "US mid caps"
@@ -38001,8 +38001,8 @@
     "it": "Nessuna convinzione chiara",
     "en": "No clear conviction"
    },
-   "confidence": "Media",
-   "covered_pct": 80,
+   "confidence": "Alta",
+   "covered_pct": 100,
    "driver": {
     "name": {
      "it": "Mercato",
@@ -38012,19 +38012,19 @@
    },
    "last": {
     "d": "2026-12-14",
-    "c": 72.97,
-    "v": 1240600
+    "c": 189.35,
+    "v": 820700
    },
-   "tx": 779,
+   "tx": 533,
    "buyers": 0,
    "sellers": 1,
-   "net_musd": -0.522,
+   "net_musd": -0.25,
    "cluster": false,
    "errors": 0,
    "next_report": null,
    "hq": {
-    "city": "Houston",
-    "st": "TX",
+    "city": "Louisville",
+    "st": "KY",
     "country": "United States"
    }
   },
@@ -38805,6 +38805,45 @@
    "hq": {
     "city": "Chattanooga",
     "st": "TN",
+    "country": "United States"
+   }
+  },
+  {
+   "ticker": "SCI",
+   "name": "SERVICE CORP INTERNATIONAL",
+   "group": {
+    "it": "Medie capitalizzazioni USA",
+    "en": "US mid caps"
+   },
+   "score": 47,
+   "verdict": {
+    "it": "Nessuna convinzione chiara",
+    "en": "No clear conviction"
+   },
+   "confidence": "Alta",
+   "covered_pct": 100,
+   "driver": {
+    "name": {
+     "it": "Guidance e tono",
+     "en": "Guidance and tone"
+    },
+    "up": false
+   },
+   "last": {
+    "d": "2026-12-14",
+    "c": 72.97,
+    "v": 1240600
+   },
+   "tx": 779,
+   "buyers": 0,
+   "sellers": 1,
+   "net_musd": -0.522,
+   "cluster": false,
+   "errors": 0,
+   "next_report": null,
+   "hq": {
+    "city": "Houston",
+    "st": "TX",
     "country": "United States"
    }
   },
@@ -41339,45 +41378,6 @@
    "next_report": "2027-02-16",
    "hq": {
     "city": "Lexington",
-    "st": "KY",
-    "country": "United States"
-   }
-  },
-  {
-   "ticker": "TXRH",
-   "name": "Texas Roadhouse, Inc.",
-   "group": {
-    "it": "Medie capitalizzazioni USA",
-    "en": "US mid caps"
-   },
-   "score": 45,
-   "verdict": {
-    "it": "Leggermente ribassista",
-    "en": "Mildly bearish"
-   },
-   "confidence": "Media",
-   "covered_pct": 80,
-   "driver": {
-    "name": {
-     "it": "Mercato",
-     "en": "Market"
-    },
-    "up": false
-   },
-   "last": {
-    "d": "2026-12-14",
-    "c": 189.35,
-    "v": 820700
-   },
-   "tx": 533,
-   "buyers": 0,
-   "sellers": 1,
-   "net_musd": -0.25,
-   "cluster": false,
-   "errors": 0,
-   "next_report": null,
-   "hq": {
-    "city": "Louisville",
     "st": "KY",
     "country": "United States"
    }
