@@ -1,0 +1,218 @@
+{
+  "ticker": "SHOO",
+  "quarter": "T3 '26",
+  "call_date": "2026-11-05",
+  "tone": 76,
+  "tone_why": {
+    "it": "Trimestre molto forte per il gruppo di scarpe e accessori Steve Madden. Ricavi +15,7% a 772,6 milioni di dollari e utile per azione +85% a 0,79 $; margine lordo al 44,6% e margine operativo dal 6,9% al 10,2%. Il marchio Steve Madden cresce del 16% a parità di negozi negli Stati Uniti, Dolce Vita fa il terzo trimestre record e Betsey Johnson va bene con la collaborazione con Paris Hilton. La guida annuale di ricavi e utile sale. Rallenta però Kurt Geiger, la cui previsione di crescita scende dalla metà della decina alla decina bassa; i marchi privati per la grande distribuzione restano in calo e il quarto trimestre sarà debole per lo spostamento delle spedizioni dell'anno scorso.",
+    "en": "A very strong quarter for the Steve Madden footwear and accessories group. Revenue +15.7% to $772.6 million and EPS +85% to $0.79; gross margin of 44.6% and operating margin up from 6.9% to 10.2%. The Steve Madden brand comps +16% in the US, Dolce Vita has a record third quarter and Betsey Johnson does well with the Paris Hilton collaboration. Full-year revenue and earnings guidance rises. Kurt Geiger slows, however, with its growth outlook cut from mid-teens to low double digits; private label for mass retailers keeps falling and the fourth quarter will be weak because of last year's shipment shift."
+  },
+  "guidance": [
+    {
+      "metric": {
+        "it": "Ricavi 2026",
+        "en": "2026 revenue"
+      },
+      "value": {
+        "it": "+12-13% (prima +11-13%)",
+        "en": "+12-13% (previously +11-13%)"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Utile per azione 2026",
+        "en": "2026 diluted EPS"
+      },
+      "value": {
+        "it": "2,15-2,20 $ (prima 2,05-2,15)",
+        "en": "$2.15-2.20 (previously $2.05-2.15)"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Ricavi Kurt Geiger 2026",
+        "en": "2026 Kurt Geiger revenue"
+      },
+      "value": {
+        "it": "crescita a due cifre basse (prima metà della decina)",
+        "en": "low double-digit growth (previously mid-teens)"
+      },
+      "direction": "ridotta"
+    },
+    {
+      "metric": {
+        "it": "Ricavi Dolce Vita 2026",
+        "en": "2026 Dolce Vita revenue"
+      },
+      "value": {
+        "it": "crescita a due cifre basse, previsione aumentata",
+        "en": "low double-digit growth, forecast raised"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Ricavi marchio Steve Madden 2026",
+        "en": "2026 Steve Madden brand revenue"
+      },
+      "value": {
+        "it": "crescita a una cifra alta",
+        "en": "high single-digit growth"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Marchi privati 2026",
+        "en": "2026 private label"
+      },
+      "value": {
+        "it": "in calo a metà della decina (prima metà-alta decina)",
+        "en": "down mid-teens (previously down mid- to high-teens)"
+      },
+      "direction": "alzata"
+    }
+  ],
+  "qa": [
+    {
+      "question": {
+        "it": "I ricavi del marchio principale sono stati sotto le attese?",
+        "en": "Did core brand revenue miss expectations?"
+      },
+      "answer_summary": {
+        "it": "Solo di un paio di milioni, per spedizioni slittate al quarto trimestre a causa dei tifoni in Asia; l'utile è stato sopra.",
+        "en": "Only by a couple of million, on shipments slipping into Q4 because of typhoons in Asia; earnings beat."
+      },
+      "directness": 5
+    },
+    {
+      "question": {
+        "it": "Perché la guida di Kurt Geiger scende?",
+        "en": "Why is the Kurt Geiger outlook lower?"
+      },
+      "answer_summary": {
+        "it": "Dopo un primo trimestre eccezionale (+24%) la crescita si è normalizzata al 6-7%; si torna alla guida d'inizio anno.",
+        "en": "After an exceptional first quarter (+24%) growth normalised to 6-7%; the outlook returns to the start-of-year guide."
+      },
+      "directness": 5
+    },
+    {
+      "question": {
+        "it": "Cosa implica la guida del quarto trimestre, tra piatta e +2%?",
+        "en": "What does the flat-to-up-2% Q4 guide imply?"
+      },
+      "answer_summary": {
+        "it": "Ingrosso in calo del 6-7% per il confronto con le spedizioni spostate l'anno scorso; nel semestre +6-7%, marchi a due cifre basse.",
+        "en": "Wholesale down 6-7% against last year's shifted shipments; second half +6-7%, brands up low double digits."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Cosa succede alle concessioni di Kurt Geiger, citate dalla stampa?",
+        "en": "What about the Kurt Geiger concessions reported in the press?"
+      },
+      "answer_summary": {
+        "it": "Nessun commento sulle voci; l'attività è redditizia ma con margini più bassi e ricavi stabili.",
+        "en": "No comment on rumours; the business is profitable but lower-margin with flat revenue."
+      },
+      "directness": 2
+    },
+    {
+      "question": {
+        "it": "I marchi privati si stabilizzeranno nel 2027?",
+        "en": "Will private label stabilise in 2027?"
+      },
+      "answer_summary": {
+        "it": "Obiettivo restare stabili dopo un calo di oltre 110 milioni dal 2024; «non abbiamo ancora trovato la chiave».",
+        "en": "The goal is flat after a drop of over $110 million since 2024; \"we have not cracked the code\"."
+      },
+      "directness": 3
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {
+        "it": "Marchio",
+        "en": "Brand"
+      },
+      "from": {
+        "it": "prodotti di tendenza",
+        "en": "trend-right product"
+      },
+      "to": {
+        "it": "«calore del marchio» in crescita e momenti virali sui social",
+        "en": "rising \"brand heat\" and viral social media moments"
+      },
+      "note": {
+        "it": "Il marketing diventa centrale.",
+        "en": "Marketing becomes central."
+      }
+    },
+    {
+      "topic": {
+        "it": "Kurt Geiger",
+        "en": "Kurt Geiger"
+      },
+      "from": {
+        "it": "crescita eccezionale",
+        "en": "exceptional growth"
+      },
+      "to": {
+        "it": "crescita «normalizzata», ancora sana",
+        "en": "\"normalised\" growth, still healthy"
+      },
+      "note": {
+        "it": "Si ridimensionano le aspettative sull'acquisizione.",
+        "en": "Expectations for the acquisition are scaled back."
+      }
+    },
+    {
+      "topic": {
+        "it": "Promozioni",
+        "en": "Promotions"
+      },
+      "from": {
+        "it": "sconti frequenti",
+        "en": "frequent discounts"
+      },
+      "to": {
+        "it": "meno giorni di saldi, ma sconti profondi per smaltire i sandali",
+        "en": "fewer sale days, but deep markdowns to clear sandals"
+      },
+      "note": {
+        "it": "Più disciplina sui prezzi, con eccezioni.",
+        "en": "More price discipline, with exceptions."
+      }
+    },
+    {
+      "topic": {
+        "it": "Moda maschile",
+        "en": "Menswear"
+      },
+      "from": {
+        "it": "uomini in scarpe da ginnastica",
+        "en": "men in sneakers"
+      },
+      "to": {
+        "it": "passaggio a mocassini e scarpe eleganti, nuova opportunità di crescita",
+        "en": "a shift to loafers and dress shoes, a new growth opportunity"
+      },
+      "note": {
+        "it": "Si apre un nuovo fronte di crescita.",
+        "en": "A new growth front opens."
+      }
+    }
+  ],
+  "dictionary": {
+    "w": 4515,
+    "p": 86,
+    "n": 28,
+    "u": 34
+  },
+  "file": "SHOO_2026Q3.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}

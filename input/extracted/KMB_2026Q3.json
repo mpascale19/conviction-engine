@@ -1,0 +1,218 @@
+{
+  "ticker": "KMB",
+  "quarter": "T3 '26",
+  "call_date": "2026-11-05",
+  "tone": 58,
+  "tone_why": {
+    "it": "Una call dedicata quasi tutta alla chiusura dell'acquisizione di Kenvue (Tylenol, Listerine, Band-Aid), che fa di Kimberly-Clark un gruppo di prodotti per la salute di tutti i giorni. Il trimestre è stato debole per fattori puntuali: scorte più basse dei distributori in Nord America, un lancio rinviato per problemi di qualità, la perdita di distribuzione nei club e il crollo dei pannolini in Cina dopo accuse sui social poi smentite dalle autorità. Kenvue invece migliora (+3% organico). Guida 2026 confermata, sinergie di costo per 1,9 miliardi in linea; nel 2027 l'utile per azione calerà di una cifra media rispetto a Kimberly-Clark da sola, poi tornerà a crescere nel 2028. Pochi numeri nuovi, rinviati alla conferenza di febbraio.",
+    "en": "A call devoted almost entirely to closing the Kenvue acquisition (Tylenol, Listerine, Band-Aid), turning Kimberly-Clark into an everyday health products group. The quarter was weak on discrete factors: lower retailer inventories in North America, a launch delayed over quality, lost club distribution and a collapse in China diapers after social media allegations later refuted by the authorities. Kenvue, by contrast, is improving (+3% organic). 2026 guidance confirmed, $1.9 billion of cost synergies on track; in 2027 EPS will fall mid-single digits versus standalone Kimberly-Clark, then return to growth in 2028. Few new figures, deferred to the February conference."
+  },
+  "guidance": [
+    {
+      "metric": {
+        "it": "Guida 2026 (Kimberly-Clark da sola)",
+        "en": "2026 outlook (standalone Kimberly-Clark)"
+      },
+      "value": {
+        "it": "mantenuta, grazie ad azioni sui costi e a un confronto più facile nel quarto trimestre",
+        "en": "maintained, on cost actions and an easier fourth-quarter comparison"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Utile per azione 2027",
+        "en": "2027 EPS"
+      },
+      "value": {
+        "it": "diluizione non oltre una cifra media rispetto a Kimberly-Clark da sola, ammortamenti inclusi",
+        "en": "dilution of no more than mid-single digits versus standalone Kimberly-Clark, amortisation included"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Utile per azione 2028",
+        "en": "2028 EPS"
+      },
+      "value": {
+        "it": "crescita composta a una cifra media-alta su due anni dalla base 2026",
+        "en": "mid- to high-single-digit compounded growth over two years from the 2026 base"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Sinergie di costo",
+        "en": "Cost synergies"
+      },
+      "value": {
+        "it": "circa 1,9 miliardi: un terzo spese generali, 30-40% costo del venduto, il resto vendite e marketing",
+        "en": "about $1.9 billion: a third G&A, 30-40% cost of goods, the rest sales and marketing"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Debito",
+        "en": "Leverage"
+      },
+      "value": {
+        "it": "circa 2 volte l'EBITDA entro la fine del secondo anno dall'acquisizione",
+        "en": "about 2 times EBITDA by the end of the second year after the deal"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Inflazione dei costi 2026",
+        "en": "2026 cost inflation"
+      },
+      "value": {
+        "it": "circa 250 milioni lordi, invariata da settembre; prezzi circa stabili nell'anno",
+        "en": "about $250 million gross, unchanged since September; pricing roughly flat for the year"
+      },
+      "direction": "confermata"
+    }
+  ],
+  "qa": [
+    {
+      "question": {
+        "it": "Cosa dà fiducia sulla guida 2026 e cosa conta per il 2027?",
+        "en": "What supports 2026 guidance and what matters for 2027?"
+      },
+      "answer_summary": {
+        "it": "Slancio di fondo migliore dei numeri, azioni sui costi e confronto facile; nel 2027 sinergie, rafforzamento dei marchi e nuovi investimenti.",
+        "en": "Underlying momentum better than the headline, cost actions and an easy comparison; in 2027 synergies, stronger brands and new investment."
+      },
+      "directness": 3
+    },
+    {
+      "question": {
+        "it": "Quanto è sano il Nord America con quote e prezzi in calo?",
+        "en": "How healthy is North America with share and price down?"
+      },
+      "answer_summary": {
+        "it": "Solido: pesano scorte dei distributori (130 punti base), un lancio rinviato e la perdita nei club; fazzoletti e carta in crescita.",
+        "en": "Solid: retailer inventories (130 basis points), a postponed launch and club losses weigh; tissue is growing."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Come stanno i marchi di Kenvue?",
+        "en": "How are the Kenvue brands doing?"
+      },
+      "answer_summary": {
+        "it": "In miglioramento: Tylenol, Zyrtec, Nicorette e Rogaine crescono; cura della pelle e Listerine ancora deboli.",
+        "en": "Improving: Tylenol, Zyrtec, Nicorette and Rogaine grow; skincare and Listerine still weak."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Nel 2027 l'utile cala e poi riparte?",
+        "en": "Do earnings dip in 2027 and then snap back?"
+      },
+      "answer_summary": {
+        "it": "Sì, rispetto a Kimberly-Clark da sola; nel 2028 si torna alla crescita prevista su due anni.",
+        "en": "Yes, versus standalone Kimberly-Clark; 2028 returns to the two-year growth algorithm."
+      },
+      "directness": 5
+    },
+    {
+      "question": {
+        "it": "Quando si recupera in Cina dopo le accuse sui pannolini?",
+        "en": "When will China recover after the diaper allegations?"
+      },
+      "answer_summary": {
+        "it": "Domanda stabilizzata ma recupero lento: «le cattive notizie diventano virali, le buone no»; quarto trimestre ancora debole.",
+        "en": "Demand stabilised but recovery is slow: \"bad news goes viral and good news does not\"; Q4 still subdued."
+      },
+      "directness": 3
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {
+        "it": "Identità",
+        "en": "Identity"
+      },
+      "from": {
+        "it": "prodotti di consumo per la casa e l'igiene",
+        "en": "household and hygiene consumer goods"
+      },
+      "to": {
+        "it": "«un nuovo tipo di azienda per la salute e il benessere»",
+        "en": "\"a new kind of health and wellness company\""
+      },
+      "note": {
+        "it": "Kenvue cambia la natura del gruppo.",
+        "en": "Kenvue changes the group's nature."
+      }
+    },
+    {
+      "topic": {
+        "it": "Integrazione",
+        "en": "Integration"
+      },
+      "from": {
+        "it": "pianificazione dell'acquisizione",
+        "en": "acquisition planning"
+      },
+      "to": {
+        "it": "un'integrazione che deve essere «noiosa»",
+        "en": "an integration meant to be \"boring\""
+      },
+      "note": {
+        "it": "Priorità alla continuità operativa.",
+        "en": "Operational continuity comes first."
+      }
+    },
+    {
+      "topic": {
+        "it": "Cina",
+        "en": "China"
+      },
+      "from": {
+        "it": "leader in crescita da cinque anni",
+        "en": "a leader growing for five years"
+      },
+      "to": {
+        "it": "accuse false sui social e lavoro per ricostruire la fiducia",
+        "en": "false social media allegations and work to rebuild trust"
+      },
+      "note": {
+        "it": "Si ammette un danno reputazionale.",
+        "en": "Reputational damage is admitted."
+      }
+    },
+    {
+      "topic": {
+        "it": "Sinergie di ricavo",
+        "en": "Revenue synergies"
+      },
+      "from": {
+        "it": "obiettivo di sinergie di ricavo",
+        "en": "a revenue synergy target"
+      },
+      "to": {
+        "it": "«forse non le avrei rese pubbliche»; si parla di trasformazione",
+        "en": "\"maybe I wouldn't have put them out there\"; talk shifts to transformation"
+      },
+      "note": {
+        "it": "Più cautela sugli obiettivi di crescita.",
+        "en": "More caution on growth targets."
+      }
+    }
+  ],
+  "dictionary": {
+    "w": 8490,
+    "p": 211,
+    "n": 52,
+    "u": 64
+  },
+  "file": "KMB_2026Q3.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}

@@ -1,0 +1,218 @@
+{
+  "ticker": "SBUX",
+  "quarter": "T4 '26 (anno fiscale)",
+  "call_date": "2026-10-29",
+  "tone": 86,
+  "tone_why": {
+    "it": "Trimestre molto forte, e la direzione dice che il rilancio è diventato un piano di crescita. Vendite a parità di locali +7,2% nel mondo e +7,7% negli Stati Uniti (clienti +2,4%), quinto trimestre di fila in crescita; margine operativo +450 punti base al 14% e utile per azione +54% a 0,80 $. Ricavi in calo del 3,9% solo per il passaggio della Cina a un modello in licenza. Nell'anno l'utile per azione sale del 27% a 2,72 $, sopra la guida. Per il 2027 previste vendite in Nord America +4%, margine 13,5-14% (già il minimo dell'obiettivo 2028) e utile per azione 3,15-3,25 $ (+18%), con 1.200 nuovi locali soprattutto all'estero. Pesano solo le poche aperture negli Stati Uniti e il calo della distribuzione nei supermercati.",
+    "en": "A very strong quarter, and management says the turnaround has become a growth plan. Comparable sales +7.2% globally and +7.7% in the US (traffic +2.4%), a fifth straight quarter of growth; operating margin +450 basis points to 14% and EPS +54% to $0.80. Revenue fell 3.9% only because China moved to a licensed model. For the year EPS rose 27% to $2.72, above guidance. For 2027 the company expects North America comps +4%, a 13.5-14% margin (already the low end of the 2028 target) and EPS of $3.15-3.25 (+18%), with 1,200 new stores mostly abroad. Only the few US openings and the decline in grocery channel sales weigh."
+  },
+  "guidance": [
+    {
+      "metric": {
+        "it": "Vendite Nord America 2027",
+        "en": "Fiscal 2027 North America comps"
+      },
+      "value": {
+        "it": "circa +4%, più regolari durante l'anno; prezzi sotto l'inflazione",
+        "en": "about +4%, more even through the year; pricing below CPI"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Margine operativo 2027",
+        "en": "Fiscal 2027 operating margin"
+      },
+      "value": {
+        "it": "13,5-14%, +190 punti base al punto medio",
+        "en": "13.5-14%, +190 basis points at the midpoint"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Utile per azione 2027",
+        "en": "Fiscal 2027 EPS"
+      },
+      "value": {
+        "it": "3,15-3,25 $ (circa +18%), incluso poco più di 0,10 $ dalla 53ª settimana",
+        "en": "$3.15-3.25 (about +18%), including slightly over $0.10 from the 53rd week"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Ricavi 2027",
+        "en": "Fiscal 2027 revenue"
+      },
+      "value": {
+        "it": "circa -1% per la Cina in licenza; distribuzione nei supermercati circa -10%",
+        "en": "about -1% on China licensing; channel development about -10%"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Nuovi locali 2027",
+        "en": "Fiscal 2027 net new stores"
+      },
+      "value": {
+        "it": "circa 1.200, di cui 1.100 all'estero; 90-100 in Nord America",
+        "en": "about 1,200, of which 1,100 international; 90-100 in North America"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Ritorno agli azionisti 2027",
+        "en": "Fiscal 2027 shareholder returns"
+      },
+      "value": {
+        "it": "dividendo a 0,63 $ a trimestre e circa 1 miliardo di riacquisti; investimenti circa 5% dei ricavi",
+        "en": "dividend of $0.63 a quarter and about $1 billion of buybacks; capex about 5% of revenue"
+      },
+      "direction": "prima"
+    }
+  ],
+  "qa": [
+    {
+      "question": {
+        "it": "Il +4% è la crescita normale più effetti speciali?",
+        "en": "Is the 4% comp the normal algorithm plus extras?"
+      },
+      "answer_summary": {
+        "it": "Si basa sui fondamentali (servizio, programma fedeltà, nuovi prodotti); la società è circa un anno avanti sul piano 2028.",
+        "en": "It rests on fundamentals (service, rewards, innovation); the company is about a year ahead of its 2028 plan."
+      },
+      "directness": 3
+    },
+    {
+      "question": {
+        "it": "Come evolvono margini e risparmi di costo?",
+        "en": "How will margins and cost savings evolve?"
+      },
+      "answer_summary": {
+        "it": "Oltre metà dei 2 miliardi di risparmi già ottenuti; ora pesano di più costo del venduto e spese operative.",
+        "en": "Over half of the $2 billion savings already achieved; cost of goods and operating expenses now weigh more."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Quanti nuovi locali negli Stati Uniti e quando ripartono?",
+        "en": "How many US openings and when do they ramp?"
+      },
+      "answer_summary": {
+        "it": "Circa 100 o poco meno nel 2027 dopo il riordino del portafoglio; oltre 300 l'anno dal 2028.",
+        "en": "About 100 or slightly fewer in 2027 after resetting the pipeline; over 300 a year from 2028."
+      },
+      "directness": 5
+    },
+    {
+      "question": {
+        "it": "Quanto pesano le chiusure e cosa compone lo scontrino?",
+        "en": "How much do closures add and what drives ticket?"
+      },
+      "answer_summary": {
+        "it": "Circa 200 punti base dai trasferimenti di clienti dai locali chiusi; scontrino metà prezzi e consegne, metà abbinamenti e mix.",
+        "en": "About 200 basis points from sales transfer; ticket half price and delivery, half attach and mix."
+      },
+      "directness": 5
+    },
+    {
+      "question": {
+        "it": "Potete superare gli obiettivi 2028?",
+        "en": "Can you beat the 2028 targets?"
+      },
+      "answer_summary": {
+        "it": "Vendite, margini e utili sono avanti; gli obiettivi 2028 sono «una tappa», non un punto d'arrivo.",
+        "en": "Sales, margins and earnings are ahead; the 2028 targets are \"a point in time\", not an endpoint."
+      },
+      "directness": 3
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {
+        "it": "Strategia",
+        "en": "Strategy"
+      },
+      "from": {
+        "it": "piano di rilancio",
+        "en": "a turnaround plan"
+      },
+      "to": {
+        "it": "«Back to Starbucks» è ora il piano di crescita",
+        "en": "\"Back to Starbucks\" is now the growth plan"
+      },
+      "note": {
+        "it": "Il linguaggio passa dal recupero alla crescita.",
+        "en": "Language moves from recovery to growth."
+      }
+    },
+    {
+      "topic": {
+        "it": "Obiettivi",
+        "en": "Targets"
+      },
+      "from": {
+        "it": "obiettivi al 2028",
+        "en": "2028 targets"
+      },
+      "to": {
+        "it": "«in anticipo sul programma», già al minimo nel 2027",
+        "en": "\"ahead of schedule\", already at the low end in 2027"
+      },
+      "note": {
+        "it": "Più fiducia nel percorso.",
+        "en": "More confidence in the path."
+      }
+    },
+    {
+      "topic": {
+        "it": "Locali",
+        "en": "Stores"
+      },
+      "from": {
+        "it": "terzo luogo da ricostruire",
+        "en": "a third place to rebuild"
+      },
+      "to": {
+        "it": "oltre 2.000 rinnovi e un nuovo formato più piccolo",
+        "en": "more than 2,000 uplifts and a new smaller format"
+      },
+      "note": {
+        "it": "Si torna a investire nei locali.",
+        "en": "Investment in stores resumes."
+      }
+    },
+    {
+      "topic": {
+        "it": "Tecnologia",
+        "en": "Technology"
+      },
+      "from": {
+        "it": "app e ordini mobili",
+        "en": "app and mobile orders"
+      },
+      "to": {
+        "it": "intelligenza artificiale al drive-through e ordini tramite agenti",
+        "en": "AI in the drive-through and agentic ordering"
+      },
+      "note": {
+        "it": "Nuovi strumenti digitali in prova.",
+        "en": "New digital tools in testing."
+      }
+    }
+  ],
+  "dictionary": {
+    "w": 9766,
+    "p": 248,
+    "n": 42,
+    "u": 85
+  },
+  "file": "SBUX_2026Q4.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}

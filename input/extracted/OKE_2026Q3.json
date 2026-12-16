@@ -1,0 +1,218 @@
+{
+  "ticker": "OKE",
+  "quarter": "T3 '26",
+  "call_date": "2026-10-27",
+  "tone": 82,
+  "tone_why": {
+    "it": "Trimestre forte e guida alzata per la terza volta nell'anno per questo gruppo di gasdotti e infrastrutture energetiche. EBITDA rettificato +6% a 2,24 miliardi di dollari, volumi record nel bacino del Permiano. Nel trimestre ha incassato 9 miliardi da Apollo per una quota di minoranza, ha estinto quasi 5,5 miliardi di debito e ha ottenuto il miglioramento del rating; poi ha chiuso l'acquisizione degli impianti Brazos, con volumi sopra le attese. La direzione dice di essere stata prudente per l'incertezza geopolitica e vede venti favorevoli nel quarto trimestre e nel 2027, anche grazie alle scorte di liquidi da gas che il nuovo impianto di Medford trasformerà in utili. Nuovi contratti di fornitura di gas per centrali elettriche e data center.",
+    "en": "A strong quarter and guidance raised for the third time this year for this pipeline and energy infrastructure group. Adjusted EBITDA +6% to $2.24 billion, record Permian volumes. In the quarter it received $9 billion from Apollo for a minority stake, retired nearly $5.5 billion of debt and won rating upgrades; it then closed the Brazos acquisition, with volumes above expectations. Management says it was cautious because of geopolitics and sees tailwinds in the fourth quarter and 2027, helped by NGL inventory the new Medford plant will turn into earnings. New gas supply deals for power plants and data centers."
+  },
+  "guidance": [
+    {
+      "metric": {
+        "it": "EBITDA rettificato 2026",
+        "en": "2026 adjusted EBITDA"
+      },
+      "value": {
+        "it": "circa 8,55 miliardi al punto medio (+200 milioni sul trimestre scorso, +450 su febbraio)",
+        "en": "about $8.55 billion at the midpoint (+$200 million on last quarter, +$450 million on February)"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Utile netto 2026",
+        "en": "2026 net income"
+      },
+      "value": {
+        "it": "4,18 miliardi di dollari al punto medio",
+        "en": "$4.18 billion at the midpoint"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Investimenti 2026",
+        "en": "2026 capital expenditure"
+      },
+      "value": {
+        "it": "circa 3,5 miliardi (prima verso la parte alta, 3,2), per Brazos e progetti anticipati",
+        "en": "about $3.5 billion (previously near the high end, $3.2 billion), for Brazos and pulled-forward projects"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Investimenti 2027 e oltre",
+        "en": "2027 and later capital expenditure"
+      },
+      "value": {
+        "it": "circa 3,3 miliardi nel 2027, poi 2,5-3 miliardi l'anno",
+        "en": "about $3.3 billion in 2027, then $2.5-3 billion a year"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Leva finanziaria",
+        "en": "Leverage"
+      },
+      "value": {
+        "it": "obiettivo circa 3,25 volte l'EBITDA o meno (prima circa 3,5, ora il tetto); sotto 3 in pochi anni",
+        "en": "target about 3.25 times EBITDA or lower (previously about 3.5, now the ceiling); below 3 within a few years"
+      },
+      "direction": "ridotta"
+    },
+    {
+      "metric": {
+        "it": "Crescita EBITDA di lungo periodo",
+        "en": "Long-term EBITDA growth"
+      },
+      "value": {
+        "it": "a una cifra media-alta per 5-7 anni dalla base 2025, verso la parte alta grazie a Brazos",
+        "en": "mid- to high-single digits for 5-7 years from the 2025 base, toward the high end with Brazos"
+      },
+      "direction": "confermata"
+    }
+  ],
+  "qa": [
+    {
+      "question": {
+        "it": "La guida implica un quarto trimestre piatto: è prudenza?",
+        "en": "Guidance implies a flat Q4: is it conservatism?"
+      },
+      "answer_summary": {
+        "it": "Sì, prudenza per la geopolitica; se le condizioni restano queste, vento favorevole nel quarto trimestre e nel 2027.",
+        "en": "Yes, caution over geopolitics; if conditions hold, a tailwind in Q4 and into 2027."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Quanto possono crescere gli investimenti negli anni?",
+        "en": "How high can run-rate growth capex go?"
+      },
+      "answer_summary": {
+        "it": "Circa 3,3 miliardi nel 2027, poi 2,5-3 miliardi l'anno, lasciando molta cassa per gli azionisti.",
+        "en": "About $3.3 billion in 2027, then $2.5-3 billion a year, leaving plenty of cash for shareholders."
+      },
+      "directness": 5
+    },
+    {
+      "question": {
+        "it": "Perché ora volete un debito più basso?",
+        "en": "Why target lower leverage now?"
+      },
+      "answer_summary": {
+        "it": "Flessibilità nei cicli delle materie prime e richiesta dei grandi azionisti; non solo per il rating.",
+        "en": "Flexibility through commodity cycles and large-shareholder demand; not just for the rating."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Come arrivate ai 590 milioni di EBITDA da Brazos nel 2027?",
+        "en": "How do you get Brazos to $590 million of EBITDA in 2027?"
+      },
+      "answer_summary": {
+        "it": "Nuovi impianti Cassidy 1 e 2, collegamento alla rete esistente e volumi sopra le attese grazie ai risultati nel Barnett.",
+        "en": "New Cassidy 1 and 2 plants, links to the legacy system and volumes above plan on Barnett results."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Le coperture sul 2027 sosterranno la crescita di lungo periodo?",
+        "en": "Will 2027 hedges support the long-term growth path?"
+      },
+      "answer_summary": {
+        "it": "Più coperture del solito sul 2027 a prezzi alti; la crescita di lungo periodo si basa sull'attività di base, i prezzi sono un extra.",
+        "en": "More hedged than usual into 2027 at high prices; long-term growth rests on the base business, prices are a bonus."
+      },
+      "directness": 4
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {
+        "it": "Debito",
+        "en": "Debt"
+      },
+      "from": {
+        "it": "obiettivo di leva intorno a 3,5 volte",
+        "en": "a leverage target around 3.5 times"
+      },
+      "to": {
+        "it": "un «cambio di filosofia» verso una leva più bassa",
+        "en": "a \"change in philosophy\" toward lower leverage"
+      },
+      "note": {
+        "it": "Più prudenza finanziaria.",
+        "en": "More financial conservatism."
+      }
+    },
+    {
+      "topic": {
+        "it": "Crescita",
+        "en": "Growth"
+      },
+      "from": {
+        "it": "crescita a una cifra media-alta",
+        "en": "mid- to high-single-digit growth"
+      },
+      "to": {
+        "it": "verso la parte alta grazie a Brazos e alla domanda di gas",
+        "en": "toward the high end with Brazos and gas demand"
+      },
+      "note": {
+        "it": "Fiducia crescente nel lungo periodo.",
+        "en": "Growing long-term confidence."
+      }
+    },
+    {
+      "topic": {
+        "it": "Domanda di gas",
+        "en": "Gas demand"
+      },
+      "from": {
+        "it": "domanda legata alle esportazioni di GNL",
+        "en": "demand tied to LNG exports"
+      },
+      "to": {
+        "it": "centrali elettriche e data center per l'intelligenza artificiale",
+        "en": "power plants and AI data centers"
+      },
+      "note": {
+        "it": "Nuovi clienti per i gasdotti.",
+        "en": "New customers for the pipelines."
+      }
+    },
+    {
+      "topic": {
+        "it": "Bacini",
+        "en": "Basins"
+      },
+      "from": {
+        "it": "crescita concentrata nel Permiano",
+        "en": "growth concentrated in the Permian"
+      },
+      "to": {
+        "it": "ripresa anche in Bakken, Mid-Continent e Powder River",
+        "en": "recovery also in the Bakken, Mid-Continent and Powder River"
+      },
+      "note": {
+        "it": "La crescita si allarga.",
+        "en": "Growth broadens."
+      }
+    }
+  ],
+  "dictionary": {
+    "w": 8380,
+    "p": 147,
+    "n": 28,
+    "u": 89
+  },
+  "file": "OKE_2026Q3.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}
