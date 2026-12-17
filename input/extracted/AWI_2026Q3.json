@@ -1,0 +1,218 @@
+{
+  "ticker": "AWI",
+  "quarter": "T3 '26",
+  "call_date": "2026-10-27",
+  "tone": 58,
+  "tone_why": {
+    "it": "Vendite record ma margini frenati dai costi per questo produttore di controsoffitti e pannelli. Ricavi +12%, EBITDA rettificato +11% e utile per azione +10%; i controsoffitti in fibra minerale crescono del 7% con margine al 44%, le specialità architettoniche del 22% (+16% organico, un record) con ordini a due cifre. Ma trasporti e materie prime sono saliti al ritmo più veloce dal 2022 e molte vendite sono andate a canali a prezzo più basso, soprattutto in Canada per anticipare i dazi. La guida dei ricavi sale leggermente, mentre quella di EBITDA, utile per azione e cassa libera scende un po'; nuovi aumenti di prezzo a novembre. Bene data center e grandi progetti come aeroporti e stadi.",
+    "en": "Record sales but margins held back by costs for this ceiling and wall panel maker. Revenue +12%, adjusted EBITDA +11% and EPS +10%; mineral fiber ceilings grow 7% with a 44% margin, architectural specialties 22% (+16% organic, a record) with double-digit orders. But freight and raw materials rose at the fastest pace since 2022 and many sales went to lower-priced channels, especially in Canada ahead of tariffs. Revenue guidance edges up, while EBITDA, EPS and free cash flow guidance edges down; new price increases in November. Data centers and large projects such as airports and stadiums do well."
+  },
+  "guidance": [
+    {
+      "metric": {
+        "it": "Ricavi 2026",
+        "en": "2026 net sales"
+      },
+      "value": {
+        "it": "+10-11% (prima +9-11%)",
+        "en": "+10-11% (previously +9-11%)"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "EBITDA rettificato 2026",
+        "en": "2026 adjusted EBITDA"
+      },
+      "value": {
+        "it": "+8-10% (prima +9-12%)",
+        "en": "+8-10% (previously +9-12%)"
+      },
+      "direction": "ridotta"
+    },
+    {
+      "metric": {
+        "it": "Utile per azione rettificato 2026",
+        "en": "2026 adjusted EPS"
+      },
+      "value": {
+        "it": "+12-13% (prima +12-15%)",
+        "en": "+12-13% (previously +12-15%)"
+      },
+      "direction": "ridotta"
+    },
+    {
+      "metric": {
+        "it": "Cassa libera rettificata 2026",
+        "en": "2026 adjusted free cash flow"
+      },
+      "value": {
+        "it": "+10-13% (prima +10-14%)",
+        "en": "+10-13% (previously +10-14%)"
+      },
+      "direction": "ridotta"
+    },
+    {
+      "metric": {
+        "it": "Ricavi specialità architettoniche 2026",
+        "en": "2026 Architectural Specialties sales"
+      },
+      "value": {
+        "it": "+18-19% (prima +15-17%); margine EBITDA circa 19%",
+        "en": "+18-19% (previously +15-17%); EBITDA margin about 19%"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Ricavi fibra minerale 2026",
+        "en": "2026 Mineral Fiber sales"
+      },
+      "value": {
+        "it": "circa +6,5%, abbassata leggermente; margine circa stabile",
+        "en": "about +6.5%, slightly lowered; margin roughly flat"
+      },
+      "direction": "ridotta"
+    }
+  ],
+  "qa": [
+    {
+      "question": {
+        "it": "Come comunicate il valore del portafoglio ad architetti e clienti?",
+        "en": "How do you communicate portfolio value to architects and customers?"
+      },
+      "answer_summary": {
+        "it": "Forza vendita organizzata sull'intero portafoglio ed eventi come NeoCon; ordini a due cifre per più trimestri di fila.",
+        "en": "A sales force organised around the full portfolio and events like NeoCon; double-digit orders for several quarters."
+      },
+      "directness": 3
+    },
+    {
+      "question": {
+        "it": "Quando si normalizza il mix sfavorevole?",
+        "en": "When will the unfavourable mix normalise?"
+      },
+      "answer_summary": {
+        "it": "È un effetto temporaneo legato agli acquisti anticipati in Canada per i dazi; dovrebbe attenuarsi entro fine anno.",
+        "en": "It is a timing effect from Canadian pre-buying ahead of tariffs; it should moderate by year-end."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Tassi e costi più alti stanno frenando i progetti?",
+        "en": "Are higher rates and costs slowing projects?"
+      },
+      "answer_summary": {
+        "it": "Non in modo significativo: offerte stabili, valore dei progetti alto; solo tempi un po' più lunghi tra gara e ordine.",
+        "en": "Not materially: steady bidding, high project values; only slightly longer time from bid to order."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "I prezzi potranno salire di più nel 2027?",
+        "en": "Could pricing be higher in 2027?"
+      },
+      "answer_summary": {
+        "it": "Nessuna guida, ma aumenti già fuori calendario nel 2026 e un nuovo rincaro a novembre preparano il 2027.",
+        "en": "No guidance, but off-cycle increases in 2026 and a new November hike set up 2027."
+      },
+      "directness": 2
+    },
+    {
+      "question": {
+        "it": "Quanto è salita l'inflazione dei costi?",
+        "en": "How much has cost inflation risen?"
+      },
+      "answer_summary": {
+        "it": "Ora nella parte alta di una cifra media, con trasporti +20%; energia e materie prime a una cifra bassa.",
+        "en": "Now high mid-single digits, with freight +20%; energy and raw materials low single digits."
+      },
+      "directness": 5
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {
+        "it": "Costi",
+        "en": "Costs"
+      },
+      "from": {
+        "it": "inflazione moderata",
+        "en": "moderate inflation"
+      },
+      "to": {
+        "it": "l'inflazione più forte dal 2022, soprattutto nei trasporti",
+        "en": "the highest inflation since 2022, especially freight"
+      },
+      "note": {
+        "it": "I costi diventano il tema principale.",
+        "en": "Costs become the main theme."
+      }
+    },
+    {
+      "topic": {
+        "it": "Prezzi",
+        "en": "Pricing"
+      },
+      "from": {
+        "it": "aumenti a febbraio e agosto",
+        "en": "increases in February and August"
+      },
+      "to": {
+        "it": "aumenti fuori calendario a giugno e novembre",
+        "en": "off-cycle increases in June and November"
+      },
+      "note": {
+        "it": "Più aggressività sui prezzi.",
+        "en": "More aggressive pricing."
+      }
+    },
+    {
+      "topic": {
+        "it": "Strategia",
+        "en": "Strategy"
+      },
+      "from": {
+        "it": "produttore di controsoffitti",
+        "en": "a ceiling maker"
+      },
+      "to": {
+        "it": "un partner unico per soffitti e pareti di progetti complessi",
+        "en": "a single partner for ceilings and walls on complex projects"
+      },
+      "note": {
+        "it": "Si allarga l'identità commerciale.",
+        "en": "The commercial identity broadens."
+      }
+    },
+    {
+      "topic": {
+        "it": "Nuovi mercati",
+        "en": "New markets"
+      },
+      "from": {
+        "it": "edilizia commerciale",
+        "en": "commercial construction"
+      },
+      "to": {
+        "it": "data center e soffitti che fanno risparmiare energia (TEMPLOK)",
+        "en": "data centers and energy-saving ceilings (TEMPLOK)"
+      },
+      "note": {
+        "it": "Nuove piattaforme di crescita.",
+        "en": "New growth platforms."
+      }
+    }
+  ],
+  "dictionary": {
+    "w": 9669,
+    "p": 183,
+    "n": 52,
+    "u": 84
+  },
+  "file": "AWI_2026Q3.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}

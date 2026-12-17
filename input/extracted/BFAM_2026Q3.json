@@ -1,0 +1,218 @@
+{
+  "ticker": "BFAM",
+  "quarter": "T3 '26",
+  "call_date": "2026-10-29",
+  "tone": 42,
+  "tone_why": {
+    "it": "Trimestre in linea, ma guida annuale rivista al ribasso per questo gestore di asili aziendali e servizi di assistenza per famiglie. Ricavi +5% a 841 milioni di dollari e utile per azione rettificato +15% a 1,80 $; l'assistenza d'emergenza (Back-Up Care) cresce del 13%. Ma gli asili crescono solo dell'1,3%: meno nuove iscrizioni negli Stati Uniti e soprattutto nel Regno Unito, dove l'autorità di controllo ha imposto un rafforzamento della tutela dei bambini e prolungato la verifica. In Australia il mercato è ai minimi da anni: svalutazione di 294 milioni e valutazione di alternative strategiche. Nel quarto trimestre anche l'assistenza d'emergenza rallenta perché molti utenti hanno esaurito i giorni disponibili.",
+    "en": "An in-line quarter, but full-year guidance cut for this employer-sponsored childcare and family services provider. Revenue +5% to $841 million and adjusted EPS +15% to $1.80; Back-Up Care grows 13%. But childcare centers grow only 1.3%: fewer new enrollments in the US and above all the UK, where the regulator demanded stronger safeguarding and extended its review. Australia is at multiyear lows: a $294 million impairment and a review of strategic alternatives. In the fourth quarter Back-Up Care also slows because many users have used up their annual days."
+  },
+  "guidance": [
+    {
+      "metric": {
+        "it": "Ricavi e utile per azione 2026",
+        "en": "2026 revenue and adjusted EPS"
+      },
+      "value": {
+        "it": "circa 3,07 miliardi; utile per azione 4,98-5,03 $, rivisti per un quarto trimestre più debole",
+        "en": "about $3.07 billion; EPS $4.98-5.03, revised for a weaker fourth quarter"
+      },
+      "direction": "ridotta"
+    },
+    {
+      "metric": {
+        "it": "Quarto trimestre",
+        "en": "Fourth quarter"
+      },
+      "value": {
+        "it": "ricavi 730-740 milioni, utile per azione 1,14-1,19 $",
+        "en": "revenue $730-740 million, EPS $1.14-1.19"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Back-Up Care 2026",
+        "en": "2026 Back-Up Care"
+      },
+      "value": {
+        "it": "ricavi +13%, verso la parte bassa della forchetta precedente; margini 28-30% confermati",
+        "en": "revenue +13%, toward the low end of the prior range; 28-30% margins confirmed"
+      },
+      "direction": "ridotta"
+    },
+    {
+      "metric": {
+        "it": "Asili (Full Service) 2026",
+        "en": "2026 Full Service"
+      },
+      "value": {
+        "it": "ricavi circa +2%; margini circa stabili, -75 punti base nel quarto trimestre",
+        "en": "revenue about +2%; margins roughly flat, -75 basis points in the fourth quarter"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Rette 2027",
+        "en": "2027 tuition"
+      },
+      "value": {
+        "it": "aumenti nella parte bassa della forchetta storica del 3-4%",
+        "en": "increases at the low end of the historical 3-4% range"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Crescita di lungo periodo Back-Up Care",
+        "en": "Long-term Back-Up Care growth"
+      },
+      "value": {
+        "it": "11-13% l'anno",
+        "en": "11-13% a year"
+      },
+      "direction": "confermata"
+    }
+  ],
+  "qa": [
+    {
+      "question": {
+        "it": "Come è andata la stagione delle iscrizioni negli Stati Uniti?",
+        "en": "How did fall enrollment go in the US?"
+      },
+      "answer_summary": {
+        "it": "In lieve calo (circa -50 punti base fuori dall'Australia), per meno nuove famiglie; la fidelizzazione resta buona.",
+        "en": "Slightly down (about -50 basis points excluding Australia), on fewer new starters; retention stays good."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Quanto ci vorrà per recuperare nel Regno Unito dopo l'avviso dell'autorità?",
+        "en": "How fast will the UK recover after the regulator's notice?"
+      },
+      "answer_summary": {
+        "it": "Impossibile saperlo: è un'azione senza precedenti; il recupero è atteso dopo la revoca dell'avviso.",
+        "en": "Impossible to know: the action is unprecedented; recovery is expected once the notice is lifted."
+      },
+      "directness": 2
+    },
+    {
+      "question": {
+        "it": "Perché il rallentamento dell'assistenza d'emergenza è una sorpresa?",
+        "en": "Why is the Back-Up Care slowdown a surprise?"
+      },
+      "answer_summary": {
+        "it": "Più utenti abituali hanno esaurito i giorni prima del previsto; questione di tempi, non di domanda.",
+        "en": "More repeat users exhausted their days earlier than expected; a timing issue, not demand."
+      },
+      "directness": 3
+    },
+    {
+      "question": {
+        "it": "Cosa cambiate per la tutela dei bambini?",
+        "en": "What are you changing on safeguarding?"
+      },
+      "answer_summary": {
+        "it": "Telecamere nei centri di Stati Uniti e Regno Unito, un consulente esterno specializzato e controlli sulla tecnologia in aula.",
+        "en": "Cameras in US and UK centers, an outside safeguarding expert and controls on classroom technology."
+      },
+      "directness": 5
+    },
+    {
+      "question": {
+        "it": "Ci saranno altre chiusure di centri nel 2027?",
+        "en": "Will there be more center closures in 2027?"
+      },
+      "answer_summary": {
+        "it": "Sì, chiusure nette ancora negli Stati Uniti; circa 20 altre entro fine anno dopo le 42 a settembre.",
+        "en": "Yes, still net closures in the US; about 20 more by year-end after 42 through September."
+      },
+      "directness": 5
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {
+        "it": "Tutela dei bambini",
+        "en": "Safeguarding"
+      },
+      "from": {
+        "it": "40 anni di sicurezza",
+        "en": "40 years of safety"
+      },
+      "to": {
+        "it": "avviso dell'autorità britannica e nuove misure di controllo",
+        "en": "a UK regulator notice and new oversight measures"
+      },
+      "note": {
+        "it": "La reputazione diventa un tema centrale.",
+        "en": "Reputation becomes a central issue."
+      }
+    },
+    {
+      "topic": {
+        "it": "Australia",
+        "en": "Australia"
+      },
+      "from": {
+        "it": "mercato difficile",
+        "en": "a challenging market"
+      },
+      "to": {
+        "it": "svalutazione e revisione delle «alternative strategiche»",
+        "en": "an impairment and a review of \"strategic alternatives\""
+      },
+      "note": {
+        "it": "Possibile uscita dal paese.",
+        "en": "A possible exit from the country."
+      }
+    },
+    {
+      "topic": {
+        "it": "Iscrizioni",
+        "en": "Enrollment"
+      },
+      "from": {
+        "it": "crescita moderata delle iscrizioni",
+        "en": "moderate enrollment growth"
+      },
+      "to": {
+        "it": "nuove famiglie «più deboli del previsto»",
+        "en": "new family starts \"softer than we anticipated\""
+      },
+      "note": {
+        "it": "Ammissione esplicita di debolezza.",
+        "en": "An explicit admission of weakness."
+      }
+    },
+    {
+      "topic": {
+        "it": "Ricerca dei clienti",
+        "en": "Customer search"
+      },
+      "from": {
+        "it": "marketing tradizionale",
+        "en": "traditional marketing"
+      },
+      "to": {
+        "it": "farsi trovare dai modelli linguistici e dagli agenti di IA",
+        "en": "being discoverable by language models and AI agents"
+      },
+      "note": {
+        "it": "Adattamento ai nuovi canali.",
+        "en": "Adapting to new channels."
+      }
+    }
+  ],
+  "dictionary": {
+    "w": 6494,
+    "p": 92,
+    "n": 77,
+    "u": 54
+  },
+  "file": "BFAM_2026Q3.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}

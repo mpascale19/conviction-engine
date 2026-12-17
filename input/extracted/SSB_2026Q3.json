@@ -1,0 +1,218 @@
+{
+  "ticker": "SSB",
+  "quarter": "T3 '26",
+  "call_date": "2026-10-21",
+  "tone": 72,
+  "tone_why": {
+    "it": "Trimestre solido per questa banca regionale del Sud-Est e del Texas, con crescita e margine stabili insieme. Prestiti e depositi +9% annualizzato, prestiti alle imprese +12%, perdite sui crediti di soli 9 punti base e margine d'interesse fermo al 3,78%, protetto dalla quota crescente di prestiti a tasso variabile (39%). I nuovi bancari assunti (+10%) hanno già generato circa 1 miliardo di prestiti. La guida del margine sale di 5 punti base al 3,75-3,85% con i rialzi dei tassi e il riprezzamento dei vecchi prestiti a tasso fisso. Pesa il calo delle commissioni da mercati dei capitali per il balzo dei rendimenti dei titoli di Stato, e i costi salgono per le assunzioni.",
+    "en": "A solid quarter for this Southeast and Texas regional bank, with growth and a stable margin together. Loans and deposits +9% annualized, business loans +12%, net charge-offs of only 9 basis points and the margin flat at 3.78%, protected by the rising share of floating-rate loans (39%). Newly hired bankers (+10%) have already originated about $1 billion of loans. Margin guidance rises 5 basis points to 3.75-3.85% on rate hikes and repricing of older fixed-rate loans. Capital markets fees fell with the jump in Treasury yields, and costs rise with hiring."
+  },
+  "guidance": [
+    {
+      "metric": {
+        "it": "Margine d'interesse",
+        "en": "Net interest margin"
+      },
+      "value": {
+        "it": "3,75-3,85% fino al 2027 (prima 3,70-3,80)",
+        "en": "3.75-3.85% through 2027 (previously 3.70-3.80)"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Crescita dei prestiti",
+        "en": "Loan growth"
+      },
+      "value": {
+        "it": "una cifra alta nel 2026; media-alta anche nel 2027",
+        "en": "high single digits in 2026; mid- to high-single digits in 2027 too"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Costi operativi",
+        "en": "Noninterest expense"
+      },
+      "value": {
+        "it": "circa +4% nel 2026; +3,5-4% nel 2027",
+        "en": "about +4% in 2026; +3.5-4% in 2027"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Commissioni da mercati dei capitali",
+        "en": "Correspondent capital markets income"
+      },
+      "value": {
+        "it": "verso i 20 milioni a trimestre (guida precedente 25) finché i tassi non si calmano",
+        "en": "toward $20 million a quarter (prior guide $25 million) until rates settle"
+      },
+      "direction": "ridotta"
+    },
+    {
+      "metric": {
+        "it": "Ritorno agli azionisti 2027",
+        "en": "2027 total payout"
+      },
+      "value": {
+        "it": "parte bassa della forchetta 40-60% degli utili",
+        "en": "low end of the 40-60% range of earnings"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Capitale",
+        "en": "Capital"
+      },
+      "value": {
+        "it": "CET1 tra 11% e 12%; rapporto prestiti/depositi intorno al 90%",
+        "en": "CET1 between 11% and 12%; loan-to-deposit ratio around 90%"
+      },
+      "direction": "confermata"
+    }
+  ],
+  "qa": [
+    {
+      "question": {
+        "it": "Perché sono scese le commissioni da mercati dei capitali e quando torneranno a 25 milioni?",
+        "en": "Why did correspondent income fall and when will it return to $25 million?"
+      },
+      "answer_summary": {
+        "it": "Per lo shock dei tassi (titolo a 5 anni +87 punti base); per un trimestre o due resteranno vicine al livello attuale.",
+        "en": "Because of the rate shock (five-year +87 basis points); for a quarter or two near the current level."
+      },
+      "directness": 5
+    },
+    {
+      "question": {
+        "it": "La crescita dei prestiti può accelerare con i nuovi assunti?",
+        "en": "Can loan growth accelerate with the new hires?"
+      },
+      "answer_summary": {
+        "it": "Produzione +45%, ma la pipeline è calata del 14% con i tassi; quarto trimestre a una cifra media, 2027 media-alta.",
+        "en": "Production +45%, but the pipeline fell 14% with rates; Q4 mid-single digits, 2027 mid-to-high."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Cosa sostiene la nuova guida del margine?",
+        "en": "What drives the new margin guide?"
+      },
+      "answer_summary": {
+        "it": "Due rialzi dei tassi, riprezzamento di circa 1 miliardo a trimestre di prestiti fissi (+150 punti base) e titoli in scadenza.",
+        "en": "Two rate hikes, repricing of about $1 billion a quarter of fixed loans (+150 basis points) and maturing securities."
+      },
+      "directness": 5
+    },
+    {
+      "question": {
+        "it": "Come raccogliete depositi a costi così bassi?",
+        "en": "How are you gathering deposits so cheaply?"
+      },
+      "answer_summary": {
+        "it": "Nessuna nuova strategia: più conti di tesoreria aziendale e incentivi interni sui conti correnti; nuovo denaro a circa il 2,95%.",
+        "en": "No new strategy: more treasury management accounts and internal incentives on checking; new money at about 2.95%."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "I prestiti immobiliari soffriranno al rinnovo con tassi più alti?",
+        "en": "Will commercial real estate loans suffer at reset?"
+      },
+      "answer_summary": {
+        "it": "Per ora no: rapporto medio prestito/valore intorno al 55%; problemi solo se i tassi lunghi salissero molto ancora.",
+        "en": "Not for now: average loan-to-value around 55%; issues only if long rates rise much further."
+      },
+      "directness": 4
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {
+        "it": "Crescita e margine",
+        "en": "Growth and margin"
+      },
+      "from": {
+        "it": "scelta tra crescere e proteggere il margine",
+        "en": "a trade-off between growth and margin"
+      },
+      "to": {
+        "it": "«abbiamo fatto entrambe le cose»",
+        "en": "\"SouthState did both\""
+      },
+      "note": {
+        "it": "Si rivendica una differenza rispetto ai concorrenti.",
+        "en": "A differentiation from peers is claimed."
+      }
+    },
+    {
+      "topic": {
+        "it": "Tassi",
+        "en": "Rates"
+      },
+      "from": {
+        "it": "più prestiti a tasso fisso",
+        "en": "more fixed-rate loans"
+      },
+      "to": {
+        "it": "39% a tasso variabile e il 55-60% dei nuovi prestiti",
+        "en": "39% floating-rate and 55-60% of new loans"
+      },
+      "note": {
+        "it": "La banca beneficia dei rialzi.",
+        "en": "The bank benefits from hikes."
+      }
+    },
+    {
+      "topic": {
+        "it": "Investimenti",
+        "en": "Investment"
+      },
+      "from": {
+        "it": "tecnologia e infrastrutture",
+        "en": "technology and infrastructure"
+      },
+      "to": {
+        "it": "persone e forza vendita, «molto più divertente»",
+        "en": "people and the sales force, \"a lot more fun\""
+      },
+      "note": {
+        "it": "Spinta sulla crescita commerciale.",
+        "en": "A push on commercial growth."
+      }
+    },
+    {
+      "topic": {
+        "it": "Riacquisti",
+        "en": "Buybacks"
+      },
+      "from": {
+        "it": "riacquisti sopra la media",
+        "en": "above-range buybacks"
+      },
+      "to": {
+        "it": "parte bassa nel 2027, priorità alla crescita",
+        "en": "the low end in 2027, priority to growth"
+      },
+      "note": {
+        "it": "Meno riacquisti in arrivo.",
+        "en": "Fewer buybacks ahead."
+      }
+    }
+  ],
+  "dictionary": {
+    "w": 6637,
+    "p": 95,
+    "n": 33,
+    "u": 91
+  },
+  "file": "SSB_2026Q3.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}

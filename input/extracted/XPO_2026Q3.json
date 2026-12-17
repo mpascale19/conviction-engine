@@ -1,0 +1,218 @@
+{
+  "ticker": "XPO",
+  "quarter": "T3 '26",
+  "call_date": "2026-10-29",
+  "tone": 86,
+  "tone_why": {
+    "it": "Trimestre molto forte per questo trasportatore di carichi parziali (LTL), con crescita e margini in accelerazione. Ricavi +12% a 2,4 miliardi di dollari, EBITDA rettificato +27% e utile per azione rettificato +59% a 1,70 $; nel trasporto nordamericano utile operativo record (+35%) e rapporto costi/ricavi migliorato di 260 punti base all'80,1%, ben oltre la stagionalità normale. Spedizioni +5,8% con altre accelerazioni a ottobre, prezzi in rafforzamento, danni ai carichi sotto lo 0,2% e strumenti di intelligenza artificiale per percorsi e magazzini. La cassa libera 2026 raddoppia a circa 800 milioni, con riacquisti e riduzione del debito. Unico neo: prezzi del terzo trimestre un po' frenati dal mix di carichi più pesanti.",
+    "en": "A very strong quarter for this less-than-truckload (LTL) carrier, with growth and margins accelerating. Revenue +12% to $2.4 billion, adjusted EBITDA +27% and adjusted EPS +59% to $1.70; in North American LTL record operating income (+35%) and the operating ratio improved 260 basis points to 80.1%, well ahead of normal seasonality. Shipments +5.8% with further acceleration in October, firming pricing, damage claims below 0.2% and AI tools for routing and docks. 2026 free cash flow doubles to about $800 million, with buybacks and debt reduction. The only blemish: third-quarter yields slightly held back by heavier-freight mix."
+  },
+  "guidance": [
+    {
+      "metric": {
+        "it": "Rapporto costi/ricavi LTL quarto trimestre",
+        "en": "Fourth-quarter LTL operating ratio"
+      },
+      "value": {
+        "it": "sotto l'82%, contro circa l'83% della stagionalità normale",
+        "en": "below 82%, versus about 83% under normal seasonality"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Miglioramento del rapporto costi/ricavi 2026",
+        "en": "2026 operating ratio improvement"
+      },
+      "value": {
+        "it": "250 punti base o più (prima oltre 200)",
+        "en": "250 basis points or better (previously above 200)"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Prezzi quarto trimestre",
+        "en": "Fourth-quarter yield"
+      },
+      "value": {
+        "it": "rendimento e ricavo per spedizione senza carburante in aumento sul trimestre e in accelerazione sull'anno",
+        "en": "yield and revenue per shipment ex-fuel up sequentially and accelerating year on year"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Cassa libera 2026",
+        "en": "2026 free cash flow"
+      },
+      "value": {
+        "it": "almeno il doppio del 2025, circa 800 milioni di dollari",
+        "en": "at least double 2025, about $800 million"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Europa quarto trimestre",
+        "en": "Fourth-quarter Europe"
+      },
+      "value": {
+        "it": "EBITDA in crescita di quasi il 40% sull'anno",
+        "en": "EBITDA up nearly 40% year on year"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Rapporto costi/ricavi di lungo periodo",
+        "en": "Long-term operating ratio"
+      },
+      "value": {
+        "it": "intorno al 70-73% o meglio",
+        "en": "low seventies or better"
+      },
+      "direction": "confermata"
+    }
+  ],
+  "qa": [
+    {
+      "question": {
+        "it": "Perché i prezzi sono rallentati e da dove verranno i guadagni?",
+        "en": "Why did yield slow and where will gains come from?"
+      },
+      "answer_summary": {
+        "it": "Effetto mix (carichi più pesanti e tratte più corte); al netto i prezzi accelerano, a ottobre +5% e in crescita nel quarto trimestre.",
+        "en": "Mix effects (heavier freight, shorter hauls); normalised, pricing accelerates, +5% in October and rising in Q4."
+      },
+      "directness": 5
+    },
+    {
+      "question": {
+        "it": "Cosa aspettarsi per i margini nel quarto trimestre e nel 2027?",
+        "en": "What about Q4 margins and 2027?"
+      },
+      "answer_summary": {
+        "it": "Rapporto sotto l'82% nel quarto trimestre e miglioramento 2026 di almeno 250 punti base; per il 2027 «un altro anno forte», dettagli a febbraio.",
+        "en": "Ratio below 82% in Q4 and 2026 improvement of 250 basis points or more; 2027 \"another strong year\", details in February."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Quanta cassa libera nel medio periodo e cosa farete con la cessione dell'Europa?",
+        "en": "How much medium-term free cash flow, and the Europe sale?"
+      },
+      "answer_summary": {
+        "it": "Circa 800 milioni nel 2026 e «miliardi» negli anni seguenti per riacquisti e debito; cessione dell'Europa ancora prioritaria ma senza fretta.",
+        "en": "About $800 million in 2026 and \"billions\" in coming years for buybacks and debt; the Europe sale remains a priority but without haste."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Le quote di mercato le comprate a caro prezzo?",
+        "en": "Are share gains coming at a high price?"
+      },
+      "answer_summary": {
+        "it": "No: prezzi e volumi crescono insieme, soprattutto con piccole e medie imprese e servizi premium, a margini più alti.",
+        "en": "No: price and volume grow together, mainly with small and mid-sized customers and premium services, at higher margins."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Quanto della crescita viene dal mercato e quanto da voi?",
+        "en": "How much growth is market versus you?"
+      },
+      "answer_summary": {
+        "it": "Circa un terzo il mercato e due terzi quote conquistate dalla società.",
+        "en": "Roughly one-third market and two-thirds share gains by the company."
+      },
+      "directness": 5
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {
+        "it": "Intelligenza artificiale",
+        "en": "AI"
+      },
+      "from": {
+        "it": "tecnologia proprietaria",
+        "en": "proprietary technology"
+      },
+      "to": {
+        "it": "strumenti di intelligenza artificiale per percorsi, carichi e personale",
+        "en": "AI tools for routing, loading and staffing"
+      },
+      "note": {
+        "it": "L'efficienza viene attribuita sempre più all'IA.",
+        "en": "Efficiency is increasingly credited to AI."
+      }
+    },
+    {
+      "topic": {
+        "it": "Mercato",
+        "en": "Market"
+      },
+      "from": {
+        "it": "recessione dei trasporti",
+        "en": "a freight recession"
+      },
+      "to": {
+        "it": "ripresa dei volumi e carichi che tornano dai camion completi",
+        "en": "a volume recovery and freight returning from truckload"
+      },
+      "note": {
+        "it": "Il ciclo sembra girare.",
+        "en": "The cycle appears to turn."
+      }
+    },
+    {
+      "topic": {
+        "it": "Servizio",
+        "en": "Service"
+      },
+      "from": {
+        "it": "servizio in miglioramento",
+        "en": "improving service"
+      },
+      "to": {
+        "it": "obiettivo di diventare il «numero uno nel servizio»",
+        "en": "a goal to become \"number one in service\""
+      },
+      "note": {
+        "it": "Ambizione più alta sulla qualità.",
+        "en": "Higher ambition on quality."
+      }
+    },
+    {
+      "topic": {
+        "it": "Cassa",
+        "en": "Cash"
+      },
+      "from": {
+        "it": "investimenti pesanti in capacità",
+        "en": "heavy capacity investment"
+      },
+      "to": {
+        "it": "«miliardi» di cassa libera nei prossimi anni",
+        "en": "\"billions\" of free cash flow in coming years"
+      },
+      "note": {
+        "it": "Il ciclo degli investimenti lascia spazio alla cassa.",
+        "en": "The investment cycle gives way to cash."
+      }
+    }
+  ],
+  "dictionary": {
+    "w": 9641,
+    "p": 278,
+    "n": 39,
+    "u": 48
+  },
+  "file": "XPO_2026Q3.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}

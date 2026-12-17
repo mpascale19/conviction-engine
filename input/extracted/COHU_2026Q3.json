@@ -1,0 +1,218 @@
+{
+  "ticker": "COHU",
+  "quarter": "T3 '26",
+  "call_date": "2026-10-28",
+  "tone": 84,
+  "tone_why": {
+    "it": "Trimestre forte per questo produttore di macchine per il collaudo dei semiconduttori, trainato dai chip per l'intelligenza artificiale. Ricavi +37% a 173 milioni di dollari, ordini +126% (sistemi +318%), margine lordo al 45,7% e utile per azione di 0,43 $. Le opportunità per il suo sistema di collaudo termico Eclipse salgono a circa 1 miliardo annuo, con 13 programmi di clienti tra cui hyperscaler; la produzione di Eclipse triplicherà nel 2027. Guida 2026 alzata (ricavi +38%, calcolo ad alte prestazioni circa 120 milioni) e prima stima 2027 di crescita del 30-40%. Pesano solo componenti più cari e scarsi e il calo del margine nel quarto trimestre.",
+    "en": "A strong quarter for this semiconductor test equipment maker, driven by AI chips. Revenue +37% to $173 million, bookings +126% (systems +318%), gross margin of 45.7% and EPS of $0.43. The opportunity pipeline for its Eclipse thermal test handler rises to about $1 billion a year, with 13 customer programs including hyperscalers; Eclipse output will triple in 2027. 2026 guidance raised (revenue +38%, high-performance computing about $120 million) and a first 2027 view of 30-40% growth. Only pricier, scarcer components and a lower fourth-quarter margin weigh."
+  },
+  "guidance": [
+    {
+      "metric": {
+        "it": "Ricavi quarto trimestre",
+        "en": "Fourth-quarter revenue"
+      },
+      "value": {
+        "it": "circa 178 milioni ± 7 (+46% sull'anno); margine lordo circa 44%",
+        "en": "about $178 million ± $7 million (+46% year on year); gross margin about 44%"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Ricavi 2026",
+        "en": "2026 revenue"
+      },
+      "value": {
+        "it": "circa +38% sul 2025",
+        "en": "about +38% over 2025"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Ricavi da calcolo ad alte prestazioni 2026",
+        "en": "2026 high-performance computing revenue"
+      },
+      "value": {
+        "it": "circa 120 milioni di dollari (prima circa 105)",
+        "en": "about $120 million (previously about $105 million)"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Ricavi 2027",
+        "en": "2027 revenue"
+      },
+      "value": {
+        "it": "+30-40%, con margine lordo 46-48%",
+        "en": "+30-40%, with 46-48% gross margin"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Costi operativi 2027",
+        "en": "2027 operating expenses"
+      },
+      "value": {
+        "it": "54-56 milioni a trimestre; circa il 50% dei ricavi aggiuntivi all'utile operativo",
+        "en": "$54-56 million a quarter; about 50% of incremental revenue to operating income"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Produzione Eclipse 2027",
+        "en": "2027 Eclipse output"
+      },
+      "value": {
+        "it": "circa 3 volte le unità del 2026",
+        "en": "about 3 times 2026 units"
+      },
+      "direction": "prima"
+    }
+  ],
+  "qa": [
+    {
+      "question": {
+        "it": "Come si distribuiranno le consegne di Eclipse nel 2027?",
+        "en": "How will Eclipse shipments be shaped in 2027?"
+      },
+      "answer_summary": {
+        "it": "In crescita durante l'anno, con un picco tra secondo e terzo trimestre; poca visibilità sul quarto.",
+        "en": "Ramping through the year, peaking in Q2-Q3; little visibility on Q4."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Quanto della crescita 2027 viene dal calcolo ad alte prestazioni?",
+        "en": "How much of 2027 growth is high-performance computing?"
+      },
+      "answer_summary": {
+        "it": "Verso la parte alta della stima di 200-250 milioni, triplicando la produzione di Eclipse.",
+        "en": "Toward the high end of the $200-250 million estimate, tripling Eclipse output."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Perché la pipeline è salita a 1 miliardo?",
+        "en": "Why did the pipeline rise to $1 billion?"
+      },
+      "answer_summary": {
+        "it": "Più visibilità: i clienti già qualificati e quelli in fase avanzata hanno fornito previsioni 2027 più alte.",
+        "en": "More visibility: qualified and late-stage customers gave higher 2027 forecasts."
+      },
+      "directness": 5
+    },
+    {
+      "question": {
+        "it": "Ci sono problemi di fornitura dei componenti?",
+        "en": "Are there component supply problems?"
+      },
+      "answer_summary": {
+        "it": "Qualche scarsità di componenti speciali, gestita con fornitori alternativi; per ora non limita le vendite.",
+        "en": "Some specialty component tightness, managed with alternative suppliers; not constraining sales so far."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "I clienti cercheranno due fornitori?",
+        "en": "Will customers want two suppliers?"
+      },
+      "answer_summary": {
+        "it": "Troppo presto per dirlo: finora chi vince una famiglia di chip la prende tutta.",
+        "en": "Too early to tell: so far whoever wins a device family takes all of it."
+      },
+      "directness": 3
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {
+        "it": "Mercato",
+        "en": "Market"
+      },
+      "from": {
+        "it": "ripresa del mercato tradizionale",
+        "en": "a recovery in the core market"
+      },
+      "to": {
+        "it": "il calcolo per l'intelligenza artificiale come motore principale",
+        "en": "AI computing as the main engine"
+      },
+      "note": {
+        "it": "La società si riposiziona sui data center.",
+        "en": "The company repositions toward data centers."
+      }
+    },
+    {
+      "topic": {
+        "it": "Pipeline",
+        "en": "Pipeline"
+      },
+      "from": {
+        "it": "opportunità per 850 milioni",
+        "en": "an $850 million opportunity"
+      },
+      "to": {
+        "it": "circa 1 miliardo, «potenzialmente oltre»",
+        "en": "about $1 billion, \"potentially $1 billion-plus\""
+      },
+      "note": {
+        "it": "Le opportunità si allargano.",
+        "en": "The opportunity widens."
+      }
+    },
+    {
+      "topic": {
+        "it": "Capacità",
+        "en": "Capacity"
+      },
+      "from": {
+        "it": "capacità raddoppiata",
+        "en": "doubled capacity"
+      },
+      "to": {
+        "it": "produzione di Eclipse triplicata nel 2027",
+        "en": "Eclipse output tripling in 2027"
+      },
+      "note": {
+        "it": "Investimenti per seguire la domanda.",
+        "en": "Investment to follow demand."
+      }
+    },
+    {
+      "topic": {
+        "it": "Mercati tradizionali",
+        "en": "Core markets"
+      },
+      "from": {
+        "it": "auto più grande dell'industria",
+        "en": "auto larger than industrial"
+      },
+      "to": {
+        "it": "industria quasi alla pari con l'auto, trainata dai data center",
+        "en": "industrial nearly at parity with auto, driven by data center power"
+      },
+      "note": {
+        "it": "Cambia il mix dei mercati tradizionali.",
+        "en": "The core market mix shifts."
+      }
+    }
+  ],
+  "dictionary": {
+    "w": 6264,
+    "p": 83,
+    "n": 27,
+    "u": 47
+  },
+  "file": "COHU_2026Q3.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}
