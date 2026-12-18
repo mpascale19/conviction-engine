@@ -22,8 +22,15 @@ on:
       earnings:
         description: "Di quante aziende leggere gli utili contro le attese (il resto va alle trascrizioni)"
         default: "12"
+  # GitHub, quando è carico, salta gli orari programmati senza avvisare. Per
+  # questo ci sono tre orari di riserva (UTC): il primo che parte fa il giro,
+  # gli altri vedono che oggi è già fatto e si fermano subito, senza usare la
+  # quota di Alpha Vantage. A mano parte sempre.
   schedule:
     - cron: "41 5 * * *"
+    - cron: "41 9 * * *"
+    - cron: "41 13 * * *"
+    - cron: "41 17 * * *"
 
 permissions:
   contents: read
@@ -64,7 +71,22 @@ jobs:
           restore-keys: |
             alphavantage-
 
+      # il file ultimo-giro nella cache dice la data (UTC) dell'ultimo giro
+      # andato a buon fine
+      - name: Oggi è già fatto?
+        id: oggi
+        run: |
+          today=$(date -u +%F)
+          last=$(cat cache-trascrizioni/ultimo-giro 2>/dev/null || true)
+          if [ "${{ github.event_name }}" = "schedule" ] && [ "$last" = "$today" ]; then
+            echo "Giro di oggi ($today) già fatto: mi fermo."
+            echo "fatto=si" >> "$GITHUB_OUTPUT"
+          else
+            echo "fatto=no" >> "$GITHUB_OUTPUT"
+          fi
+
       - name: Scarica
+        if: steps.oggi.outputs.fatto != 'si'
         env:
           ALPHAVANTAGE_KEY: ${{ secrets.ALPHAVANTAGE_KEY }}
           SEC_UA: ${{ secrets.SEC_UA }}
@@ -73,7 +95,12 @@ jobs:
           --limit "${{ github.event.inputs.limit || '25' }}"
           --earnings "${{ github.event.inputs.earnings || '12' }}"
 
+      - name: Segna il giro di oggi
+        if: steps.oggi.outputs.fatto != 'si'
+        run: mkdir -p cache-trascrizioni && date -u +%F > cache-trascrizioni/ultimo-giro
+
       - uses: actions/upload-artifact@v4
+        if: steps.oggi.outputs.fatto != 'si'
         with:
           name: trascrizioni-${{ github.run_number }}
           path: trascrizioni/
