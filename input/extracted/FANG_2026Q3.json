@@ -1,0 +1,207 @@
+{
+  "ticker": "FANG",
+  "quarter": "T3 '26",
+  "call_date": "2026-11-02",
+  "tone": 70,
+  "tone_why": {
+    "it": "Call breve e sicura per questo produttore di petrolio del bacino del Permiano, che rimanda i numeri alla lettera agli azionisti. Con il petrolio intorno ai 95-100 dollari la società reinveste solo circa il 30% della cassa, meno delle grandi compagnie, e usa il resto per riacquisti, dividendo e riduzione del debito (circa 4 miliardi in meno). Risultati molto buoni dai nuovi pozzi nella formazione Barnett, che passa allo sviluppo su larga scala, test chimici per estrarre più petrolio dai giacimenti, intelligenza artificiale nei pozzi e un progetto di centrale elettrica quasi pronto. Nessuna guida per il 2027: produzione circa stabile come base e prudenza sui costi in aumento.",
+    "en": "A short, confident call for this Permian Basin oil producer, which leaves the numbers to its shareholder letter. With oil around $95-100 the company reinvests only about 30% of cash flow, less than the majors, and uses the rest for buybacks, the dividend and debt reduction (about $4 billion lower). Very strong results from new Barnett wells, now moving to full-field development, chemical tests to recover more oil, AI in the field and a power plant project nearly ready. No 2027 guidance: roughly flat production as the base case and caution on rising costs."
+  },
+  "guidance": [
+    {
+      "metric": {
+        "it": "Investimenti quarto trimestre",
+        "en": "Fourth-quarter capex"
+      },
+      "value": {
+        "it": "simili al terzo trimestre, verso la parte alta della forchetta annuale",
+        "en": "similar to Q3, toward the high end of the full-year range"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Programma 2027 di base",
+        "en": "2027 base program"
+      },
+      "value": {
+        "it": "19-20 impianti di perforazione e 5 squadre di completamento; metri completati circa stabili",
+        "en": "19-20 rigs and 5 frac crews; completed footage roughly flat"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Produzione di petrolio",
+        "en": "Oil production"
+      },
+      "value": {
+        "it": "stabile nella parte alta della forchetta; crescita 2027 da decidere a febbraio",
+        "en": "flat at the high end of the range; 2027 growth to be decided in February"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Test di recupero chimico",
+        "en": "Chemical EOR tests"
+      },
+      "value": {
+        "it": "50-100 milioni di dollari su un budget di oltre 4 miliardi",
+        "en": "$50-100 million within a budget above $4 billion"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Dividendo di base",
+        "en": "Base dividend"
+      },
+      "value": {
+        "it": "protetto anche con petrolio sotto i 40 dollari, con spazio per crescere",
+        "en": "protected below $40 oil, with room to grow"
+      },
+      "direction": "confermata"
+    }
+  ],
+  "qa": [
+    {
+      "question": {
+        "it": "Cambia l'allocazione del capitale con un reinvestimento così basso?",
+        "en": "Does capital allocation change with such a low reinvestment rate?"
+      },
+      "answer_summary": {
+        "it": "Prima i pozzi migliori, poi molta cassa libera per proteggersi dalla volatilità; il reinvestimento resterà basso.",
+        "en": "Best wells first, then plenty of free cash to guard against volatility; reinvestment will stay low."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Diamondback deve diversificarsi fuori dal Permiano?",
+        "en": "Should Diamondback diversify beyond the Permian?"
+      },
+      "answer_summary": {
+        "it": "No: «sappi cosa non sai»; si cresce nel bacino con minerali, infrastrutture e data center.",
+        "en": "No: \"know what you do not know\"; growth comes within the basin via minerals, midstream and data centers."
+      },
+      "directness": 5
+    },
+    {
+      "question": {
+        "it": "Gli investimenti del quarto trimestre sono la base per il 2027?",
+        "en": "Is fourth-quarter capex the base for 2027?"
+      },
+      "answer_summary": {
+        "it": "Bastano a mantenere stabile la produzione; per crescere servirebbe spendere un po' di più, ancora da decidere.",
+        "en": "Enough to hold production flat; growth would need a bit more spending, still to be decided."
+      },
+      "directness": 3
+    },
+    {
+      "question": {
+        "it": "Perché siete cauti sul 2027?",
+        "en": "Why the caution on 2027?"
+      },
+      "answer_summary": {
+        "it": "Personalmente nel campo «prezzi alti più a lungo», ma la società si prepara al ribasso; piano formale a febbraio.",
+        "en": "Personally in the higher-for-longer camp, but the company prepares for a downturn; formal plan in February."
+      },
+      "directness": 3
+    },
+    {
+      "question": {
+        "it": "Quanto petrolio in più possono estrarre i test chimici?",
+        "en": "How much more oil can chemical tests recover?"
+      },
+      "answer_summary": {
+        "it": "Da definire: anche +1-2% di recupero varrebbe 50.000-100.000 barili per pozzo; arrivare all'11% è realistico in pochi anni.",
+        "en": "TBD: even +1-2% recovery would mean 50,000-100,000 barrels per well; reaching 11% is realistic within a few years."
+      },
+      "directness": 3
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {
+        "it": "Orizzonte",
+        "en": "Horizon"
+      },
+      "from": {
+        "it": "piano del prossimo trimestre",
+        "en": "next-quarter planning"
+      },
+      "to": {
+        "it": "«megatemi» per il Permiano negli anni 2030",
+        "en": "\"mega themes\" for the Permian in the 2030s"
+      },
+      "note": {
+        "it": "La comunicazione guarda al lungo periodo.",
+        "en": "Communication looks long term."
+      }
+    },
+    {
+      "topic": {
+        "it": "Gas",
+        "en": "Gas"
+      },
+      "from": {
+        "it": "gas come sottoprodotto",
+        "en": "gas as a by-product"
+      },
+      "to": {
+        "it": "da «spinta dell'offerta» a «traino della domanda» con GNL e centrali",
+        "en": "from \"supply push\" to \"demand pull\" with LNG and power"
+      },
+      "note": {
+        "it": "Il gas diventa una fonte di valore.",
+        "en": "Gas becomes a value source."
+      }
+    },
+    {
+      "topic": {
+        "it": "Barnett",
+        "en": "Barnett"
+      },
+      "from": {
+        "it": "successo geologico",
+        "en": "a geologic success"
+      },
+      "to": {
+        "it": "valore concreto e sviluppo su larga scala",
+        "en": "real value and full-field development"
+      },
+      "note": {
+        "it": "La nuova formazione entra nei piani.",
+        "en": "The new formation enters plans."
+      }
+    },
+    {
+      "topic": {
+        "it": "Recupero del petrolio",
+        "en": "Oil recovery"
+      },
+      "from": {
+        "it": "teoria",
+        "en": "theory"
+      },
+      "to": {
+        "it": "test chimici e un nuovo gruppo dedicato",
+        "en": "chemical tests and a new dedicated group"
+      },
+      "note": {
+        "it": "Si punta a durare più a lungo.",
+        "en": "The aim is longer duration."
+      }
+    }
+  ],
+  "dictionary": {
+    "w": 9873,
+    "p": 154,
+    "n": 55,
+    "u": 109
+  },
+  "file": "FANG_2026Q3.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}

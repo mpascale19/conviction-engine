@@ -1,0 +1,218 @@
+{
+  "ticker": "BMY",
+  "quarter": "T3 '26",
+  "call_date": "2026-10-29",
+  "tone": 72,
+  "tone_why": {
+    "it": "Trimestre solido e guida alzata per il gruppo farmaceutico, con molte sperimentazioni andate bene. Ricavi +7% a 13,1 miliardi di dollari, portafoglio in crescita +12% (Breyanzi +48%, Camzyos +42%, Reblozyl +22%) ed Eliquis +26%; otto farmaci di crescita superano ormai 1 miliardo annuo. Approvato Symvexis per il mieloma e quattro studi registrativi positivi in due mesi (fibrosi polmonare, tumori neuroendocrini, CAR-T Arlocel). Guida dei ricavi alzata; utile per azione 6,35-6,55 $ dopo 0,58 $ di costi per acquisizioni di ricerca. Restano dubbi su Cobenfy, che cresce lentamente, e sul calo di Eliquis nel 2027 (1,5-2 miliardi in meno); attese le prove decisive di milvexian.",
+    "en": "A solid quarter and raised guidance for the drugmaker, with many trials succeeding. Revenue +7% to $13.1 billion, growth portfolio +12% (Breyanzi +48%, Camzyos +42%, Reblozyl +22%) and Eliquis +26%; eight growth products now exceed $1 billion a year. Symvexis was approved for myeloma and four registrational studies read out positive in two months (pulmonary fibrosis, neuroendocrine tumors, the CAR-T Arlocel). Revenue guidance raised; EPS $6.35-6.55 after $0.58 of acquired R&D charges. Doubts remain on slow-growing Cobenfy and the 2027 Eliquis decline ($1.5-2 billion less); key milvexian readouts are awaited."
+  },
+  "guidance": [
+    {
+      "metric": {
+        "it": "Ricavi 2026",
+        "en": "2026 revenue"
+      },
+      "value": {
+        "it": "guida aumentata grazie ai risultati da inizio anno",
+        "en": "guidance increased on year-to-date results"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Utile per azione 2026",
+        "en": "2026 non-GAAP EPS"
+      },
+      "value": {
+        "it": "6,35-6,55 $ dopo 0,58 $ di costi di ricerca acquisita; senza questi, +0,15 $ al punto medio",
+        "en": "$6.35-6.55 after $0.58 of acquired R&D; excluding it, +$0.15 at the midpoint"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Eliquis 2026",
+        "en": "2026 Eliquis"
+      },
+      "value": {
+        "it": "crescita dei ricavi del 20-25%",
+        "en": "20-25% revenue growth"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Margine lordo, costi e aliquota 2026",
+        "en": "2026 gross margin, opex and tax"
+      },
+      "value": {
+        "it": "invariati",
+        "en": "unchanged"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Eliquis 2027",
+        "en": "2027 Eliquis"
+      },
+      "value": {
+        "it": "calo di 1,5-2 miliardi per la perdita dell'esclusiva",
+        "en": "a $1.5-2 billion step-down on loss of exclusivity"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Risparmi di produttività",
+        "en": "Productivity savings"
+      },
+      "value": {
+        "it": "2 miliardi di dollari entro fine 2027",
+        "en": "$2 billion by end-2027"
+      },
+      "direction": "confermata"
+    }
+  ],
+  "qa": [
+    {
+      "question": {
+        "it": "Quanta fiducia avete nella dose più alta di admilparant?",
+        "en": "How confident are you in the higher admilparant dose?"
+      },
+      "answer_summary": {
+        "it": "La dose da 120 mg ha mostrato un miglioramento non significativo; si analizzano i dati, conta lo studio del 2027.",
+        "en": "The 120 mg dose showed a non-significant improvement; data are being analysed, the 2027 study matters."
+      },
+      "directness": 3
+    },
+    {
+      "question": {
+        "it": "Come va il lancio di Symvexis?",
+        "en": "How is the Symvexis launch going?"
+      },
+      "answer_summary": {
+        "it": "Presto per dirlo, ma adozione buona e riscontri positivi, sia negli ospedali sia nella medicina territoriale.",
+        "en": "Early, but good adoption and positive feedback, in both hospital and community settings."
+      },
+      "directness": 3
+    },
+    {
+      "question": {
+        "it": "Il comunicato su milvexian nella fibrillazione atriale avrà i numeri?",
+        "en": "Will the milvexian AFib release include numbers?"
+      },
+      "answer_summary": {
+        "it": "Cercheranno di dare un quadro accurato e forse più dettagli, ma i dati completi andranno a un congresso medico.",
+        "en": "They will aim for an accurate picture and perhaps more detail, but full data will go to a medical meeting."
+      },
+      "directness": 2
+    },
+    {
+      "question": {
+        "it": "Cosa pesa e cosa aiuta nel 2027?",
+        "en": "What are the 2027 pushes and pulls?"
+      },
+      "answer_summary": {
+        "it": "Crescita del portafoglio e nuovi lanci contro un calo di Eliquis di 1,5-2 miliardi; 2 miliardi di risparmi entro fine 2027.",
+        "en": "Growth portfolio and new launches against a $1.5-2 billion Eliquis step-down; $2 billion of savings by end-2027."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Cosa frena Cobenfy?",
+        "en": "What is holding back Cobenfy?"
+      },
+      "answer_summary": {
+        "it": "Troppi pazienti restano a dosi basse e la nausea va gestita; nuovi prescrittori raddoppiati, inventario normalizzato nel quarto trimestre.",
+        "en": "Too many patients stay on low doses and nausea must be managed; new prescribers doubled, inventory normalises in Q4."
+      },
+      "directness": 4
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {
+        "it": "Pipeline",
+        "en": "Pipeline"
+      },
+      "from": {
+        "it": "rischi della pipeline da ridurre",
+        "en": "pipeline risk to reduce"
+      },
+      "to": {
+        "it": "«lo slancio si è accelerato» con quattro studi positivi",
+        "en": "\"momentum has accelerated\" with four positive studies"
+      },
+      "note": {
+        "it": "La pipeline diventa un punto di forza.",
+        "en": "The pipeline becomes a strength."
+      }
+    },
+    {
+      "topic": {
+        "it": "Piattaforme",
+        "en": "Platforms"
+      },
+      "from": {
+        "it": "farmaci singoli",
+        "en": "single drugs"
+      },
+      "to": {
+        "it": "piattaforme come CELMoD, CAR-T e radiofarmaci",
+        "en": "platforms such as CELMoDs, CAR-T and radiopharmaceuticals"
+      },
+      "note": {
+        "it": "Si presenta una crescita più diversificata.",
+        "en": "A more diversified growth story."
+      }
+    },
+    {
+      "topic": {
+        "it": "Intelligenza artificiale",
+        "en": "AI"
+      },
+      "from": {
+        "it": "investimento interno",
+        "en": "an internal investment"
+      },
+      "to": {
+        "it": "obiettivi misurabili, con partner come Anthropic e NVIDIA",
+        "en": "measurable targets, with partners such as Anthropic and NVIDIA"
+      },
+      "note": {
+        "it": "L'IA entra nei piani operativi.",
+        "en": "AI enters operating plans."
+      }
+    },
+    {
+      "topic": {
+        "it": "Acquisizioni",
+        "en": "Business development"
+      },
+      "from": {
+        "it": "priorità generica",
+        "en": "a general priority"
+      },
+      "to": {
+        "it": "«non aspettiamo nulla», nessun limite di dimensione",
+        "en": "\"not waiting for anything\", agnostic on deal size"
+      },
+      "note": {
+        "it": "Si risponde ai dubbi sugli scarsi acquisti.",
+        "en": "Doubts about limited dealmaking are addressed."
+      }
+    }
+  ],
+  "dictionary": {
+    "w": 8887,
+    "p": 192,
+    "n": 122,
+    "u": 64
+  },
+  "file": "BMY_2026Q3.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}

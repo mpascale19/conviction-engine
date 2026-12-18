@@ -1,0 +1,218 @@
+{
+  "ticker": "ABBV",
+  "quarter": "T3 '26",
+  "call_date": "2026-10-30",
+  "tone": 86,
+  "tone_why": {
+    "it": "Trimestre molto forte e guida alzata ancora una volta per il gruppo farmaceutico. Ricavi di 17,4 miliardi di dollari (+10,5% operativo), 200 milioni sopra le attese, e utile per azione rettificato di 3,82 $; Skyrizi +23% e Rinvoq +24% continuano a crescere nonostante la concorrenza, e le neuroscienze salgono del 20%. Approvati Skyrizi in iniezione sottocutanea per il morbo di Crohn e il nuovo farmaco per il Parkinson Juvmo; dati positivi di fase III per etentamig (mieloma) ed Epkinly (linfoma). Dividendo +5,2%. Pesano solo il calo di Humira e Imbruvica, l'estetica debole e il prezzo imposto dalla legge IRA su Vraylar dal 2027.",
+    "en": "A very strong quarter and guidance raised yet again for the drugmaker. Revenue of $17.4 billion (+10.5% operational), $200 million above expectations, and adjusted EPS of $3.82; Skyrizi +23% and Rinvoq +24% keep growing despite competition, and neuroscience rises 20%. Skyrizi subcutaneous induction for Crohn's and the new Parkinson's drug Juvmo were approved; positive phase III data for etentamig (myeloma) and Epkinly (lymphoma). Dividend +5.2%. Only the Humira and Imbruvica declines, weak aesthetics and the IRA price on Vraylar from 2027 weigh."
+  },
+  "guidance": [
+    {
+      "metric": {
+        "it": "Utile per azione rettificato 2026",
+        "en": "2026 adjusted EPS"
+      },
+      "value": {
+        "it": "13,95-13,99 $ (+0,11 $ al punto medio)",
+        "en": "$13.95-13.99 (+$0.11 at the midpoint)"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Ricavi 2026",
+        "en": "2026 revenue"
+      },
+      "value": {
+        "it": "circa 67,8 miliardi (+200 milioni; +800 milioni da inizio anno)",
+        "en": "about $67.8 billion (+$200 million; +$800 million since the start of the year)"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Skyrizi e Rinvoq 2026",
+        "en": "2026 Skyrizi and Rinvoq"
+      },
+      "value": {
+        "it": "Skyrizi 21,8 miliardi, Rinvoq 10,3; immunologia 34,9 miliardi",
+        "en": "Skyrizi $21.8 billion, Rinvoq $10.3 billion; immunology $34.9 billion"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Neuroscienze 2026",
+        "en": "2026 neuroscience"
+      },
+      "value": {
+        "it": "circa 13 miliardi (+300 milioni)",
+        "en": "about $13 billion (+$300 million)"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Quarto trimestre",
+        "en": "Fourth quarter"
+      },
+      "value": {
+        "it": "ricavi circa 18,4 miliardi; utile per azione 3,83-3,87 $",
+        "en": "revenue about $18.4 billion; EPS $3.83-3.87"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Dividendo",
+        "en": "Dividend"
+      },
+      "value": {
+        "it": "+5,2% a 1,82 $ a trimestre da febbraio 2027",
+        "en": "+5.2% to $1.82 a quarter from February 2027"
+      },
+      "direction": "alzata"
+    }
+  ],
+  "qa": [
+    {
+      "question": {
+        "it": "Cosa considerare nei modelli per il 2027?",
+        "en": "What should we model for 2027?"
+      },
+      "answer_summary": {
+        "it": "Guida a fine gennaio; crescita di nuovo ai vertici del settore, con Skyrizi e Rinvoq in espansione e il prezzo IRA di Vraylar da includere.",
+        "en": "Guidance in late January; top-tier growth again, with Skyrizi and Rinvoq expanding and the Vraylar IRA price to include."
+      },
+      "directness": 3
+    },
+    {
+      "question": {
+        "it": "Quanto può crescere Skyrizi con l'iniezione sottocutanea nel Crohn?",
+        "en": "How much can Skyrizi grow with subcutaneous induction in Crohn's?"
+      },
+      "answer_summary": {
+        "it": "Dati superiori alla versione endovena; accesso pieno in circa 60 giorni e rapida crescita delle quote nella prima metà del 2027.",
+        "en": "Data above the IV version; full access in about 60 days and rapid share gains in the first half of 2027."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Perché pensate che emraclidine funzioni a dosi più alte?",
+        "en": "Why should emraclidine work at a higher dose?"
+      },
+      "answer_summary": {
+        "it": "Occupazione dei recettori più bassa e variabile alle vecchie dosi; la nuova è 5 volte più alta e ben tollerata; ora la fase II.",
+        "en": "Lower, variable receptor occupancy at old doses; the new one is 5 times higher and well tolerated; now phase II."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Che sconto IRA aspettarsi per Botox?",
+        "en": "What IRA discount should we expect for Botox?"
+      },
+      "answer_summary": {
+        "it": "Nessuna cifra: Botox non dovrebbe rientrare nella legge e un tribunale ha dato ragione alla società; nessun prezzo pubblicato per ora.",
+        "en": "No figure: Botox should not qualify under the law and a court ruled for the company; no price published for now."
+      },
+      "directness": 3
+    },
+    {
+      "question": {
+        "it": "Avete bisogno di un farmaco GLP-1 per competere nell'obesità?",
+        "en": "Do you need a GLP-1 to compete in obesity?"
+      },
+      "answer_summary": {
+        "it": "Aperti a qualsiasi asset differenziato da combinare con l'amilina; acquisizioni mirate, non grandi operazioni trasformative.",
+        "en": "Open to any differentiated asset to combine with the amylin; bolt-on deals, not large transformational ones."
+      },
+      "directness": 3
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {
+        "it": "Guida",
+        "en": "Guidance"
+      },
+      "from": {
+        "it": "previsioni prudenti",
+        "en": "cautious forecasts"
+      },
+      "to": {
+        "it": "guida alzata per la terza volta, «sopra le nostre attese»",
+        "en": "guidance raised for the third time, \"above our expectations\""
+      },
+      "note": {
+        "it": "Fiducia crescente durante l'anno.",
+        "en": "Confidence grows through the year."
+      }
+    },
+    {
+      "topic": {
+        "it": "Concorrenza",
+        "en": "Competition"
+      },
+      "from": {
+        "it": "timori per i nuovi farmaci orali",
+        "en": "fears over new oral drugs"
+      },
+      "to": {
+        "it": "la concorrenza «non ha un impatto sostanziale»",
+        "en": "competition \"not having a substantive impact\""
+      },
+      "note": {
+        "it": "Si respingono i dubbi sulla durata della crescita.",
+        "en": "Doubts on durable growth are rebutted."
+      }
+    },
+    {
+      "topic": {
+        "it": "Pipeline",
+        "en": "Pipeline"
+      },
+      "from": {
+        "it": "dipendenza da Skyrizi e Rinvoq",
+        "en": "dependence on Skyrizi and Rinvoq"
+      },
+      "to": {
+        "it": "opportunità «sottovalutate» come etentamig e Temab-A",
+        "en": "\"undercalled\" opportunities such as etentamig and Temab-A"
+      },
+      "note": {
+        "it": "Si spinge la crescita negli anni 2030.",
+        "en": "The 2030s growth story is pushed."
+      }
+    },
+    {
+      "topic": {
+        "it": "Neuroscienze",
+        "en": "Neuroscience"
+      },
+      "from": {
+        "it": "psichiatria ed emicrania",
+        "en": "psychiatry and migraine"
+      },
+      "to": {
+        "it": "tre franchise da oltre 5 miliardi, incluso il Parkinson",
+        "en": "three $5 billion-plus franchises, including Parkinson's"
+      },
+      "note": {
+        "it": "Le neuroscienze diventano un secondo pilastro.",
+        "en": "Neuroscience becomes a second pillar."
+      }
+    }
+  ],
+  "dictionary": {
+    "w": 9899,
+    "p": 181,
+    "n": 82,
+    "u": 125
+  },
+  "file": "ABBV_2026Q3.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}

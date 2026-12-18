@@ -1,0 +1,218 @@
+{
+  "ticker": "CWST",
+  "quarter": "T3 '26",
+  "call_date": "2026-11-09",
+  "tone": 56,
+  "tone_why": {
+    "it": "Trimestre in crescita ma con margini in calo per questa società di raccolta e smaltimento rifiuti del Nord-Est americano. Ricavi +15,2% a 559 milioni di dollari con prezzi +5,5% e rifiuti in discarica +5,3%, EBITDA rettificato +11,4%; ma il margine scende di 80 punti base al 23,9% per gasolio, ritardi nella regione Mid-Atlantic, riciclo e acquisizioni meno redditizie, e l'utile per azione rettificato cala a 0,35 $. La direzione cambia i vertici del Mid-Atlantic («ci hanno deluso»), abbandona la nuova discarica in New Hampshire e lancia il piano «303»: +300 punti base di margine in tre anni, al 26% nel 2029. Per il 2027 previste crescita dei ricavi di circa il 7% ed EBITDA +10%.",
+    "en": "A growth quarter but with lower margins for this Northeast US waste collection and disposal company. Revenue +15.2% to $559 million with price +5.5% and landfill tons +5.3%, adjusted EBITDA +11.4%; but the margin falls 80 basis points to 23.9% on diesel, Mid-Atlantic delays, recycling and lower-margin acquisitions, and adjusted EPS drops to $0.35. Management replaces the Mid-Atlantic leadership (\"they let me down\"), abandons the new New Hampshire landfill and launches the \"303\" plan: +300 basis points of margin in three years, to 26% in 2029. 2027 is guided to about 7% revenue growth and EBITDA +10%."
+  },
+  "guidance": [
+    {
+      "metric": {
+        "it": "Ricavi 2026",
+        "en": "2026 revenue"
+      },
+      "value": {
+        "it": "2,10-2,11 miliardi di dollari (+5 milioni al punto medio, per i ricarichi sul gasolio)",
+        "en": "$2.10-2.11 billion (+$5 million at the midpoint, on fuel fees)"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "EBITDA rettificato 2026",
+        "en": "2026 adjusted EBITDA"
+      },
+      "value": {
+        "it": "475-481 milioni, forchetta ristretta",
+        "en": "$475-481 million, range narrowed"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Cassa libera rettificata 2026",
+        "en": "2026 adjusted free cash flow"
+      },
+      "value": {
+        "it": "200-210 milioni; cassa operativa 370-380 milioni",
+        "en": "$200-210 million; operating cash flow $370-380 million"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Utile netto 2026",
+        "en": "2026 GAAP net income"
+      },
+      "value": {
+        "it": "perdita tra 10 e 4 milioni, per le svalutazioni del terzo trimestre",
+        "en": "a loss of $10-4 million, on third-quarter charges"
+      },
+      "direction": "ridotta"
+    },
+    {
+      "metric": {
+        "it": "Crescita 2027",
+        "en": "2027 growth"
+      },
+      "value": {
+        "it": "ricavi circa +7% (5% organico, 2% acquisizioni), margine +50-100 punti base, EBITDA circa +10%",
+        "en": "revenue about +7% (5% organic, 2% acquisitions), margin +50-100 basis points, EBITDA about +10%"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Margine EBITDA 2029 (piano 303)",
+        "en": "2029 EBITDA margin (303 plan)"
+      },
+      "value": {
+        "it": "almeno il 26%, +300 punti base in tre anni",
+        "en": "at least 26%, +300 basis points over three years"
+      },
+      "direction": "confermata"
+    }
+  ],
+  "qa": [
+    {
+      "question": {
+        "it": "Su quali ipotesi si basa il +300 punti base di margine?",
+        "en": "What assumptions underlie the 300 basis point margin target?"
+      },
+      "answer_summary": {
+        "it": "Il 26% «in ogni caso», con o senza calo del gasolio e acquisizioni; internamente puntano più in alto; spese generali verso l'11% dei ricavi.",
+        "en": "26% \"no matter what\", with or without lower fuel and deals; internally they aim higher; G&A toward 11% of revenue."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Cambierà la strategia delle acquisizioni?",
+        "en": "Will the acquisition strategy change?"
+      },
+      "answer_summary": {
+        "it": "Non molto: circa 150 milioni di ricavi acquisiti l'anno, ma più attenzione a integrazione rapida e margini.",
+        "en": "Not much: about $150 million of acquired revenue a year, but more focus on fast integration and margins."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Cosa non ha funzionato nel Mid-Atlantic?",
+        "en": "What went wrong in the Mid-Atlantic?"
+      },
+      "answer_summary": {
+        "it": "La vecchia dirigenza «ci ha deluso»: prezzi e ricarichi sul gasolio in ritardo; nuovo vicepresidente regionale e margini su a ottobre.",
+        "en": "The old leadership \"let me down\": pricing and fuel fees lagged; a new regional VP and margins up in October."
+      },
+      "directness": 5
+    },
+    {
+      "question": {
+        "it": "Quali margini può raggiungere il Mid-Atlantic?",
+        "en": "What margins can the Mid-Atlantic reach?"
+      },
+      "answer_summary": {
+        "it": "Circa 19% nel 2026, oltre il 20% nel 2027 e intorno al 25% nel tempo.",
+        "en": "About 19% in 2026, above 20% in 2027 and around 25% over time."
+      },
+      "directness": 5
+    },
+    {
+      "question": {
+        "it": "Quanto valgono le possibili cessioni?",
+        "en": "How large could divestitures be?"
+      },
+      "answer_summary": {
+        "it": "Decine di milioni di ricavi, non centinaia; revisione del portafoglio non ancora conclusa.",
+        "en": "Tens of millions of revenue, not hundreds; the portfolio review is not finished."
+      },
+      "directness": 3
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {
+        "it": "Obiettivo",
+        "en": "Goal"
+      },
+      "from": {
+        "it": "crescita della cassa libera del 10-15% l'anno",
+        "en": "10-15% annual free cash flow growth"
+      },
+      "to": {
+        "it": "piano «303» sul margine EBITDA",
+        "en": "a \"303\" plan on EBITDA margin"
+      },
+      "note": {
+        "it": "Il margine diventa la metrica principale.",
+        "en": "Margin becomes the key metric."
+      }
+    },
+    {
+      "topic": {
+        "it": "Mid-Atlantic",
+        "en": "Mid-Atlantic"
+      },
+      "from": {
+        "it": "integrazione in corso",
+        "en": "integration underway"
+      },
+      "to": {
+        "it": "dirigenti che «hanno sbagliato» e sostituiti",
+        "en": "leaders who \"fumbled\" and were replaced"
+      },
+      "note": {
+        "it": "Ammissione esplicita di un errore di gestione.",
+        "en": "An explicit admission of a management failure."
+      }
+    },
+    {
+      "topic": {
+        "it": "Discariche",
+        "en": "Landfills"
+      },
+      "from": {
+        "it": "sviluppo di una nuova discarica",
+        "en": "developing a new landfill"
+      },
+      "to": {
+        "it": "progetto abbandonato per la «politicizzazione» dei permessi",
+        "en": "project abandoned over the \"politicization\" of permitting"
+      },
+      "note": {
+        "it": "Più difficile aumentare la capacità.",
+        "en": "Adding capacity gets harder."
+      }
+    },
+    {
+      "topic": {
+        "it": "Tecnologia",
+        "en": "Technology"
+      },
+      "from": {
+        "it": "sistemi informatici nuovi",
+        "en": "new IT systems"
+      },
+      "to": {
+        "it": "intelligenza artificiale per addebiti extra e taglio delle spese generali",
+        "en": "AI for extra fees and G&A cuts"
+      },
+      "note": {
+        "it": "L'IA diventa una leva di margine.",
+        "en": "AI becomes a margin lever."
+      }
+    }
+  ],
+  "dictionary": {
+    "w": 8014,
+    "p": 142,
+    "n": 52,
+    "u": 81
+  },
+  "file": "CWST_2026Q3.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}

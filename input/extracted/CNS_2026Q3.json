@@ -1,0 +1,196 @@
+{
+  "ticker": "CNS",
+  "quarter": "T3 '26",
+  "call_date": "2026-10-15",
+  "tone": 72,
+  "tone_why": {
+    "it": "Trimestre positivo per questo gestore specializzato in immobiliare quotato, infrastrutture e azioni privilegiate. Utile per azione rettificato 0,89 $ (0,85 nel trimestre precedente), ricavi +3% e margine operativo al 37,2%; afflussi netti di 1,6 miliardi di dollari, il quinto trimestre di fila in crescita e il migliore dal 2021, con tutte le strategie in positivo. Le masse scendono però a 95,9 miliardi per il calo dei mercati con il rialzo dei rendimenti dei titoli di Stato. Il 74% delle masse batte gli indici nel trimestre (40% nel precedente), il portafoglio di mandati vinti sale a 1,9 miliardi, ma arriveranno circa 400 milioni di uscite da due clienti istituzionali.",
+    "en": "A positive quarter for this manager specialising in listed real estate, infrastructure and preferred securities. Adjusted EPS $0.89 ($0.85 the previous quarter), revenue +3% and operating margin of 37.2%; net inflows of $1.6 billion, a fifth straight growth quarter and the best since 2021, with every strategy positive. Assets fall to $95.9 billion, however, as markets dropped on rising Treasury yields. 74% of assets beat benchmarks in the quarter (40% the prior one) and the won-but-unfunded pipeline rises to $1.9 billion, but about $400 million of outflows from two institutional clients is coming."
+  },
+  "guidance": [
+    {
+      "metric": {
+        "it": "Costo del personale",
+        "en": "Compensation and benefits"
+      },
+      "value": {
+        "it": "circa il 40% dei ricavi",
+        "en": "about 40% of revenue"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Spese generali 2026",
+        "en": "2026 G&A"
+      },
+      "value": {
+        "it": "crescita a una cifra media rispetto al 2025",
+        "en": "mid-single-digit growth versus 2025"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Aliquota fiscale",
+        "en": "Effective tax rate"
+      },
+      "value": {
+        "it": "25-26% pro forma",
+        "en": "25-26% pro forma"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Uscite istituzionali",
+        "en": "Institutional outflows"
+      },
+      "value": {
+        "it": "circa 400 milioni di riallocazioni parziali da due clienti, non legate ai risultati",
+        "en": "about $400 million of partial rebalancing from two clients, unrelated to performance"
+      },
+      "direction": "prima"
+    }
+  ],
+  "qa": [
+    {
+      "question": {
+        "it": "Con tassi più alti la domanda per l'immobiliare può reggere?",
+        "en": "Can real estate demand hold with higher rates?"
+      },
+      "answer_summary": {
+        "it": "Nessun cambio di tono: valutazioni basse e affitti in crescita; afflussi giornalieri in aumento ogni mese del trimestre.",
+        "en": "No change in tone: low valuations and rising rents; daily flows grew each month of the quarter."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Dove cresce il business dei fondi esteri (SICAV)?",
+        "en": "Where is the SICAV business growing?"
+      },
+      "answer_summary": {
+        "it": "Regno Unito, Sudafrica e Asia, dove la consulenza patrimoniale si sta sviluppando; masse di circa 2,1 miliardi.",
+        "en": "The UK, South Africa and Asia, where wealth advice is developing; assets of about $2.1 billion."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Gli investitori passano dalle infrastrutture private a quelle quotate?",
+        "en": "Are allocators moving from private to listed infrastructure?"
+      },
+      "answer_summary": {
+        "it": "Non a scapito delle private: si combinano le due; un prodotto semi-liquido è allo studio ma non se ne parla ancora.",
+        "en": "Not at the expense of private: they combine both; a semi-liquid product is in the lab but not yet discussed."
+      },
+      "directness": 3
+    },
+    {
+      "question": {
+        "it": "Quanto dipendete da data center e intelligenza artificiale?",
+        "en": "How exposed are you to data centers and AI?"
+      },
+      "answer_summary": {
+        "it": "Circa il 10% del portafoglio immobiliare USA e un'esposizione indiretta tramite le utility; un rallentamento non avrebbe effetti diretti a breve.",
+        "en": "About 10% of the US real estate portfolio and indirect exposure via utilities; a slowdown would have no direct short-term effect."
+      },
+      "directness": 5
+    },
+    {
+      "question": {
+        "it": "Quando accelererà l'immobiliare privato (CNSREIT)?",
+        "en": "When will private real estate (CNSREIT) accelerate?"
+      },
+      "answer_summary": {
+        "it": "Ai primi posti per rendimento; con tre anni di storico a gennaio potrà entrare nei grandi distributori, ma serve tempo.",
+        "en": "Top-performing; with a three-year record in January it can reach large distributors, but it takes time."
+      },
+      "directness": 3
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {
+        "it": "Rendimenti",
+        "en": "Performance"
+      },
+      "from": {
+        "it": "risultato a un anno anomalo nei REIT",
+        "en": "an outlier one-year result in REITs"
+      },
+      "to": {
+        "it": "performance dei REIT «di nuovo in linea»",
+        "en": "REIT performance \"back on trend\""
+      },
+      "note": {
+        "it": "Si rivendica il recupero.",
+        "en": "The recovery is claimed."
+      }
+    },
+    {
+      "topic": {
+        "it": "Tassi",
+        "en": "Rates"
+      },
+      "from": {
+        "it": "tassi come rischio",
+        "en": "rates as a risk"
+      },
+      "to": {
+        "it": "«i tassi contano, ma valutazioni e fondamentali contano di più»",
+        "en": "\"rates matter, but valuations and fundamentals matter more\""
+      },
+      "note": {
+        "it": "Si ridimensiona l'impatto dei tassi.",
+        "en": "The rate impact is played down."
+      }
+    },
+    {
+      "topic": {
+        "it": "Asset reali",
+        "en": "Real assets"
+      },
+      "from": {
+        "it": "allocazione tattica",
+        "en": "a tactical allocation"
+      },
+      "to": {
+        "it": "allocazione strategica in un'«era della scarsità»",
+        "en": "a strategic allocation in an \"era of scarcity\""
+      },
+      "note": {
+        "it": "Gli asset reali diventano centrali nei portafogli.",
+        "en": "Real assets become core in portfolios."
+      }
+    },
+    {
+      "topic": {
+        "it": "ETF",
+        "en": "ETFs"
+      },
+      "from": {
+        "it": "fondi comuni tradizionali",
+        "en": "traditional mutual funds"
+      },
+      "to": {
+        "it": "ETF attivi in forte crescita e nuove opzioni allo studio",
+        "en": "fast-growing active ETFs and new options under review"
+      },
+      "note": {
+        "it": "Nuovi veicoli per la crescita.",
+        "en": "New vehicles for growth."
+      }
+    }
+  ],
+  "dictionary": {
+    "w": 5328,
+    "p": 117,
+    "n": 29,
+    "u": 57
+  },
+  "file": "CNS_2026Q3.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}

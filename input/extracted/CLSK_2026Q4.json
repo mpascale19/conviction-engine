@@ -1,0 +1,207 @@
+{
+  "ticker": "CLSK",
+  "quarter": "T4 '26 (anno fiscale)",
+  "call_date": "2026-11-24",
+  "tone": 55,
+  "tone_why": {
+    "it": "Anno di transizione per questo ex miner di bitcoin che si trasforma in sviluppatore di data center per l'intelligenza artificiale. Il mining soffre: ricavi 2026 -25% a 577 milioni di dollari con il bitcoin più basso, perdita netta di 987 milioni (due terzi per la svalutazione dei bitcoin posseduti) e 177 milioni di svalutazioni. Ma il primo contratto di data center a Sandersville vale 6,6 miliardi in 20 anni ed è interamente finanziato con 2,3 miliardi di obbligazioni di progetto. In Texas l'esclusiva con il potenziale inquilino è scaduta per l'incertezza normativa, e le decisioni attese a dicembre restano decisive; la società esclude nuove emissioni di azioni.",
+    "en": "A transition year for this former bitcoin miner turning into an AI data center developer. Mining suffers: 2026 revenue -25% to $577 million on a lower bitcoin price, a net loss of $987 million (two-thirds from marking down bitcoin holdings) and $177 million of impairments. But the first data center lease at Sandersville is worth $6.6 billion over 20 years and is fully funded with $2.3 billion of project bonds. In Texas the exclusivity with the prospective tenant expired amid regulatory uncertainty, and December decisions remain key; the company rules out new equity issuance."
+  },
+  "guidance": [
+    {
+      "metric": {
+        "it": "Data center di Sandersville",
+        "en": "Sandersville data center"
+      },
+      "value": {
+        "it": "primo padiglione nel quarto trimestre 2027, in tempo e nel budget; ultimo nella primavera 2028",
+        "en": "first data hall in Q4 2027, on time and on budget; last in spring 2028"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Sottostazione di Sealy",
+        "en": "Sealy substation"
+      },
+      "value": {
+        "it": "285 MW con energizzazione a metà 2027, permessi in mano",
+        "en": "285 MW energized by mid-2027, permits in hand"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Sottostazione di Brazoria",
+        "en": "Brazoria substation"
+      },
+      "value": {
+        "it": "primi 300 MW a fine 2027, altri 300 MW a metà 2028",
+        "en": "first 300 MW by end-2027, another 300 MW by mid-2028"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Espansione di Washington, Georgia",
+        "en": "Washington, Georgia expansion"
+      },
+      "value": {
+        "it": "da 86 fino a 500 MW in più fasi nei prossimi anni, ancora da verificare",
+        "en": "from 86 up to 500 MW in phases over coming years, subject to review"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Finanziamento",
+        "en": "Financing"
+      },
+      "value": {
+        "it": "nessuna emissione di azioni o titoli convertibili; vendita o prestiti sui bitcoin per le acquisizioni",
+        "en": "no equity or equity-linked issuance; selling or borrowing against bitcoin for acquisitions"
+      },
+      "direction": "prima"
+    }
+  ],
+  "qa": [
+    {
+      "question": {
+        "it": "I permessi in Texas cambiano la vostra strategia sui nuovi siti?",
+        "en": "Do Texas permits change your new-site strategy?"
+      },
+      "answer_summary": {
+        "it": "I permessi ottenuti sono per l'acqua; si guarda al rapporto rischio-rendimento e anche ad altri stati oltre al Texas.",
+        "en": "The permits obtained are for water; the focus is risk-reward and other states beyond Texas."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Cosa ha cambiato l'interesse per i data center modulari?",
+        "en": "What changed interest in modular data centers?"
+      },
+      "answer_summary": {
+        "it": "La velocità: si costruiscono in pochi mesi e i siti sotto 50 MW sfuggono alle moratorie; gli hyperscaler cercano siti da 10-50 MW.",
+        "en": "Speed: they are built in months and sub-50 MW sites avoid moratoria; hyperscalers seek 10-50 MW sites."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Come usate i bitcoin e perché non riacquistate azioni?",
+        "en": "How do you use bitcoin and why not buy back stock?"
+      },
+      "answer_summary": {
+        "it": "Si vende tutta la produzione e parte dei bitcoin per finanziare acquisizioni molto redditizie; il titolo è sottovalutato ma la liquidità serve alla crescita.",
+        "en": "All production is sold, plus some bitcoin, to fund highly accretive deals; the stock is undervalued but cash goes to growth."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Le decisioni di dicembre sbloccheranno i contratti in Texas?",
+        "en": "Will the December decisions unlock Texas leases?"
+      },
+      "answer_summary": {
+        "it": "Sono il passaggio principale per tutto il settore, ma i contratti richiedono comunque trattative lunghe e ordinate.",
+        "en": "They are the main unblocking step for the sector, but leases still need long, well-sequenced negotiations."
+      },
+      "directness": 3
+    },
+    {
+      "question": {
+        "it": "Come cambiano le condizioni dei contratti per Sealy e Brazoria?",
+        "en": "How are lease terms evolving for Sealy and Brazoria?"
+      },
+      "answer_summary": {
+        "it": "Domanda in crescita da hyperscaler e neocloud, prezzi dei MW in salita e nuove strutture come affitto di terreni alimentati; nessun numero.",
+        "en": "Rising demand from hyperscalers and neoclouds, higher MW prices and new structures like powered-land leases; no numbers."
+      },
+      "directness": 2
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {
+        "it": "Identità",
+        "en": "Identity"
+      },
+      "from": {
+        "it": "miner di bitcoin",
+        "en": "a bitcoin miner"
+      },
+      "to": {
+        "it": "«sviluppatore di data center nativo dell'energia»",
+        "en": "an \"energy-native data center developer\""
+      },
+      "note": {
+        "it": "Il bitcoin passa in secondo piano.",
+        "en": "Bitcoin moves to the background."
+      }
+    },
+    {
+      "topic": {
+        "it": "Texas",
+        "en": "Texas"
+      },
+      "from": {
+        "it": "esclusiva con un inquilino",
+        "en": "exclusivity with a tenant"
+      },
+      "to": {
+        "it": "esclusiva scaduta, «firmare non sarebbe stato prudente»",
+        "en": "exclusivity expired, \"signing would not have been prudent\""
+      },
+      "note": {
+        "it": "Si ammette un rinvio legato alla politica.",
+        "en": "A policy-driven delay is admitted."
+      }
+    },
+    {
+      "topic": {
+        "it": "Comunità",
+        "en": "Communities"
+      },
+      "from": {
+        "it": "attenzione ai costi dell'energia",
+        "en": "a focus on power costs"
+      },
+      "to": {
+        "it": "«porta la tua energia, paga la tua parte» e incontri con i residenti",
+        "en": "\"bring your own power, pay your fair share\" and open houses for residents"
+      },
+      "note": {
+        "it": "Il consenso locale diventa centrale.",
+        "en": "Local acceptance becomes central."
+      }
+    },
+    {
+      "topic": {
+        "it": "Siti piccoli",
+        "en": "Small sites"
+      },
+      "from": {
+        "it": "siti troppo piccoli o remoti",
+        "en": "sites too small or remote"
+      },
+      "to": {
+        "it": "600 MW in 30 siti per data center modulari",
+        "en": "600 MW across 30 sites for modular data centers"
+      },
+      "note": {
+        "it": "Nuovo valore dal portafoglio esistente.",
+        "en": "New value from the existing portfolio."
+      }
+    }
+  ],
+  "dictionary": {
+    "w": 8361,
+    "p": 135,
+    "n": 76,
+    "u": 87
+  },
+  "file": "CLSK_2026Q4.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}

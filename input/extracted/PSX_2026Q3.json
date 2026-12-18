@@ -1,0 +1,218 @@
+{
+  "ticker": "PSX",
+  "quarter": "T3 '26",
+  "call_date": "2026-10-28",
+  "tone": 84,
+  "tone_why": {
+    "it": "Trimestre eccezionale per il gruppo di raffinazione, logistica e chimica, sostenuto da margini di raffinazione molto alti. Utile di 5,6 miliardi di dollari (14,08 $ per azione), cassa operativa di 7,3 miliardi, raffinerie al 98% di utilizzo e record di produzione di gasolio. Il debito scende di 2 miliardi e l'obiettivo di indebitamento del 2027 è già raggiunto; 2,8 miliardi tornati agli azionisti e secondo aumento del dividendo nell'anno (+10,8%). La direzione prevede margini forti per gran parte del 2027 per carenza di capacità mondiale, noli alti e guerre, e una crescita dei profitti della logistica del 5% l'anno che sostiene il dividendo. Pesano solo i riacquisti in ritardo sull'obiettivo e il grande investimento Western Gateway.",
+    "en": "An exceptional quarter for the refining, midstream and chemicals group, driven by very high refining margins. Earnings of $5.6 billion ($14.08 a share), operating cash flow of $7.3 billion, refineries at 98% utilization and record distillate yield. Debt falls by $2 billion and the 2027 leverage target is already met; $2.8 billion returned to shareholders and a second dividend increase this year (+10.8%). Management expects strong margins for much of 2027 on global capacity shortages, high freight and wars, and 5% annual midstream earnings growth supporting the dividend. Only buybacks lagging the target and the large Western Gateway investment weigh."
+  },
+  "guidance": [
+    {
+      "metric": {
+        "it": "Ritorno agli azionisti",
+        "en": "Shareholder returns"
+      },
+      "value": {
+        "it": "oltre il 50% della cassa operativa al netto del capitale circolante; sopra il 50% nel quarto trimestre",
+        "en": "over 50% of operating cash flow ex working capital; above 50% in the fourth quarter"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Quarto trimestre",
+        "en": "Fourth quarter"
+      },
+      "value": {
+        "it": "raffinazione a metà degli anni 90%, chimica a metà degli 80%; manutenzioni 140-170 milioni",
+        "en": "refining utilization mid-nineties, chemicals mid-eighties; turnarounds $140-170 million"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Debito",
+        "en": "Debt"
+      },
+      "value": {
+        "it": "obiettivo di 17 miliardi di debito lordo; rapporto debito netto/capitale del 2027 già raggiunto",
+        "en": "a $17 billion gross debt target; 2027 net debt-to-capital target already met"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "EBITDA logistica (midstream)",
+        "en": "Midstream EBITDA"
+      },
+      "value": {
+        "it": "crescita di circa il 5% l'anno fino al 2030",
+        "en": "about 5% annual growth through the decade"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Dividendo per azione",
+        "en": "Dividend per share"
+      },
+      "value": {
+        "it": "crescita a una cifra media-alta l'anno nel prossimo futuro",
+        "en": "mid- to high-single-digit annual growth for the foreseeable future"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Investimento Western Gateway",
+        "en": "Western Gateway capex"
+      },
+      "value": {
+        "it": "2,5 miliardi di quota, picco di spesa nel 2028; budget a dicembre",
+        "en": "a $2.5 billion share, peak spending in 2028; budget in December"
+      },
+      "direction": "prima"
+    }
+  ],
+  "qa": [
+    {
+      "question": {
+        "it": "Quanto vale l'allargamento dello sconto sul greggio canadese?",
+        "en": "What is the wider Canadian crude discount worth?"
+      },
+      "answer_summary": {
+        "it": "Ogni dollaro in più di sconto WCS-WTI vale 140 milioni di dollari; la società è il maggiore importatore di greggio canadese.",
+        "en": "Every extra dollar of WCS-WTI discount is worth $140 million; the company is the largest importer of Canadian crude."
+      },
+      "directness": 5
+    },
+    {
+      "question": {
+        "it": "Perché il consiglio si fida a alzare così il dividendo?",
+        "en": "Why is the board confident raising the dividend so much?"
+      },
+      "answer_summary": {
+        "it": "Profitti stabili della logistica in crescita del 5% e una raffinazione con utili di base più alti; i riacquisti riducono l'esborso totale.",
+        "en": "Stable midstream earnings growing 5% and refining with a higher earnings base; buybacks reduce the total outlay."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Come finanzierete Western Gateway?",
+        "en": "How will you fund Western Gateway?"
+      },
+      "answer_summary": {
+        "it": "Quota di 2,5 miliardi: progettazione nel 2026-27, costruzione nel 2028-29 con picco nel 2028; dettagli nel budget di dicembre.",
+        "en": "A $2.5 billion share: engineering in 2026-27, construction in 2028-29 with a 2028 peak; details in the December budget."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Tutta la cassa in eccesso andrà ai riacquisti?",
+        "en": "Will all excess cash go to buybacks?"
+      },
+      "answer_summary": {
+        "it": "No: oltre il 50% è realistico, ma parte resterà in cassa per flessibilità nei periodi di cassa molto alta.",
+        "en": "No: above 50% is realistic, but some will be kept for flexibility in periods of very high cash."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Quali fattori potrebbero far scendere i margini di raffinazione?",
+        "en": "What could bring refining margins down?"
+      },
+      "answer_summary": {
+        "it": "Rallentamento economico, fine delle guerre, ritorno di capacità ferma ed export cinesi; per ora i margini dovrebbero restare forti nel 2027.",
+        "en": "An economic slowdown, an end to wars, idled capacity returning and Chinese exports; for now margins should stay strong in 2027."
+      },
+      "directness": 4
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {
+        "it": "Mercato",
+        "en": "Market"
+      },
+      "from": {
+        "it": "margini di raffinazione normali",
+        "en": "normal refining margins"
+      },
+      "to": {
+        "it": "carenza «strutturale» di capacità e noli ai massimi",
+        "en": "a \"structural\" capacity shortage and record freight"
+      },
+      "note": {
+        "it": "Si ipotizza un ciclo positivo più lungo.",
+        "en": "A longer upcycle is assumed."
+      }
+    },
+    {
+      "topic": {
+        "it": "Dividendo",
+        "en": "Dividend"
+      },
+      "from": {
+        "it": "dividendo competitivo",
+        "en": "a competitive dividend"
+      },
+      "to": {
+        "it": "due aumenti in un anno e crescita prevista a una cifra alta",
+        "en": "two increases in a year and expected high-single-digit growth"
+      },
+      "note": {
+        "it": "Più impegno verso gli azionisti.",
+        "en": "More commitment to shareholders."
+      }
+    },
+    {
+      "topic": {
+        "it": "Bilancio",
+        "en": "Balance sheet"
+      },
+      "from": {
+        "it": "riduzione del debito come obiettivo",
+        "en": "debt reduction as a goal"
+      },
+      "to": {
+        "it": "obiettivo del 2027 raggiunto in anticipo, riacquisti di obbligazioni",
+        "en": "the 2027 target met early, bond buybacks"
+      },
+      "note": {
+        "it": "La priorità passa ai riacquisti di azioni.",
+        "en": "The priority shifts to buybacks."
+      }
+    },
+    {
+      "topic": {
+        "it": "Logistica",
+        "en": "Midstream"
+      },
+      "from": {
+        "it": "una parte del portafoglio",
+        "en": "one part of the portfolio"
+      },
+      "to": {
+        "it": "fino a metà dell'EBITDA in dieci anni «non è folle»",
+        "en": "up to half of EBITDA within ten years \"not crazy\""
+      },
+      "note": {
+        "it": "Il gruppo diventa più stabile.",
+        "en": "The group becomes more stable."
+      }
+    }
+  ],
+  "dictionary": {
+    "w": 7519,
+    "p": 187,
+    "n": 44,
+    "u": 53
+  },
+  "file": "PSX_2026Q3.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}

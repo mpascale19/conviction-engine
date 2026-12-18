@@ -1,0 +1,207 @@
+{
+  "ticker": "VSEC",
+  "quarter": "T3 '26",
+  "call_date": "2026-11-04",
+  "tone": 86,
+  "tone_why": {
+    "it": "Trimestre record per questa società di ricambi e riparazioni per aerei. Ricavi +91% a 541 milioni di dollari (crescita organica circa +17%, il resto da acquisizioni come PAG), EBITDA rettificato +126% a 107 milioni con margine record al 19,8% (+310 punti base) e utile per azione rettificato +49% a 2,01 $; cassa libera di 47 milioni e debito in calo a 2,3 volte l'EBITDA. Trainano i motori, sia nell'aviazione commerciale sia in quella d'affari, perché aerei e motori restano in servizio più a lungo. Guida di ricavi e margini alzata; acquisita Atech con oltre 300 riparazioni proprietarie. Il caro carburante per ora non pesa sulla domanda; guida 2027 all'investor day di dicembre.",
+    "en": "A record quarter for this aircraft parts and repair company. Revenue +91% to $541 million (organic growth about +17%, the rest from acquisitions such as PAG), adjusted EBITDA +126% to $107 million with a record 19.8% margin (+310 basis points) and adjusted EPS +49% to $2.01; free cash flow of $47 million and leverage down to 2.3 times EBITDA. Engines lead, in both commercial and business aviation, as aircraft and engines stay in service longer. Revenue and margin guidance raised; Atech acquired with over 300 proprietary repairs. High fuel prices are not hurting demand so far; 2027 guidance at the December investor day."
+  },
+  "guidance": [
+    {
+      "metric": {
+        "it": "Ricavi 2026",
+        "en": "2026 revenue"
+      },
+      "value": {
+        "it": "crescita del 65-66,5% (prima 61-64%), quarto trimestre in calo stagionale",
+        "en": "65-66.5% growth (previously 61-64%), fourth quarter seasonally lower"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Margine EBITDA rettificato 2026",
+        "en": "2026 adjusted EBITDA margin"
+      },
+      "value": {
+        "it": "18,9-19,1% (prima 18,7-19%)",
+        "en": "18.9-19.1% (previously 18.7-19%)"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Voci di modello 2026",
+        "en": "2026 modelling items"
+      },
+      "value": {
+        "it": "interessi 36-38 milioni, ammortamenti 96-100, aliquota circa 25%, investimenti 2-2,25% dei ricavi",
+        "en": "interest $36-38 million, D&A $96-100 million, tax about 25%, capex 2-2.25% of revenue"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Sinergie di integrazione",
+        "en": "Integration synergies"
+      },
+      "value": {
+        "it": "piani sopra le stime iniziali, contributo in crescita nel 2027",
+        "en": "plans above initial estimates, contribution growing through 2027"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Quota di soluzioni proprietarie",
+        "en": "Proprietary solutions share"
+      },
+      "value": {
+        "it": "obiettivo di raddoppiare la quota sui ricavi nel prossimo ciclo",
+        "en": "a goal to double its share of sales in the next chapter"
+      },
+      "direction": "prima"
+    }
+  ],
+  "qa": [
+    {
+      "question": {
+        "it": "Quanta parte dell'aumento di margine viene dall'attività esistente?",
+        "en": "How much margin expansion comes from the core business?"
+      },
+      "answer_summary": {
+        "it": "La maggior parte: crescita nei motori ad alto margine, integrazione delle vecchie acquisizioni e più lavoro interno; PAG contribuisce meno.",
+        "en": "Most of it: growth in high-margin engine work, integration of past deals and insourcing; PAG contributes less."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Perché la crescita rallenta nel quarto trimestre?",
+        "en": "Why does growth slow in the fourth quarter?"
+      },
+      "answer_summary": {
+        "it": "Stagionalità delle riparazioni e di Aero 3, e un dicembre 2025 insolitamente forte; nessun cambio nella domanda.",
+        "en": "Seasonality in repairs and at Aero 3, plus an unusually strong December 2025; no change in demand."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Cosa aggiunge Atech e con quali margini?",
+        "en": "What does Atech add and at what margins?"
+      },
+      "answer_summary": {
+        "it": "Circa 300 riparazioni di cui possiede la proprietà intellettuale; margini «ben sopra» quelli attuali.",
+        "en": "About 300 repairs whose IP it owns; margins \"well north\" of current levels."
+      },
+      "directness": 3
+    },
+    {
+      "question": {
+        "it": "Gli investitori legano troppo il titolo al prezzo del petrolio?",
+        "en": "Do investors tie the stock too closely to oil?"
+      },
+      "answer_summary": {
+        "it": "La domanda a 30-180 giorni non è cambiata; crescita del mercato a una cifra alta per i prossimi due-tre anni salvo recessione.",
+        "en": "30- to 180-day demand has not changed; high-single-digit market growth for two to three years barring recession."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Cosa vi porterebbe a margini intorno al 25%?",
+        "en": "What would take you to mid-20s margins?"
+      },
+      "answer_summary": {
+        "it": "Più contenuti proprietari e un mix migliore; con il solo lavoro standard si arriva intorno al 20%.",
+        "en": "More proprietary content and better mix; standard work alone reaches around 20%."
+      },
+      "directness": 4
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {
+        "it": "Modello",
+        "en": "Model"
+      },
+      "from": {
+        "it": "distributore di ricambi",
+        "en": "a parts distributor"
+      },
+      "to": {
+        "it": "riparazioni e soluzioni proprietarie come motore dei margini",
+        "en": "repairs and proprietary solutions as the margin engine"
+      },
+      "note": {
+        "it": "Cambia la natura del business.",
+        "en": "The business model shifts."
+      }
+    },
+    {
+      "topic": {
+        "it": "Acquisizioni",
+        "en": "Acquisitions"
+      },
+      "from": {
+        "it": "piccole acquisizioni",
+        "en": "small deals"
+      },
+      "to": {
+        "it": "più fiducia nelle grandi integrazioni dopo PAG",
+        "en": "more confidence in large integrations after PAG"
+      },
+      "note": {
+        "it": "Si apre a operazioni più grandi.",
+        "en": "Openness to larger deals."
+      }
+    },
+    {
+      "topic": {
+        "it": "Cassa",
+        "en": "Cash"
+      },
+      "from": {
+        "it": "cassa come metrica secondaria",
+        "en": "cash as a secondary metric"
+      },
+      "to": {
+        "it": "cassa libera con «uguale peso» negli obiettivi e negli incentivi",
+        "en": "free cash flow given \"equal weight\" in goals and incentives"
+      },
+      "note": {
+        "it": "Più attenzione alla generazione di cassa.",
+        "en": "More focus on cash generation."
+      }
+    },
+    {
+      "topic": {
+        "it": "Contesto",
+        "en": "Backdrop"
+      },
+      "from": {
+        "it": "domanda forte",
+        "en": "strong demand"
+      },
+      "to": {
+        "it": "incertezza su carburante e guerre, ma senza effetti finora",
+        "en": "uncertainty on fuel and wars, but no effect so far"
+      },
+      "note": {
+        "it": "Si risponde ai timori del mercato.",
+        "en": "Market fears are addressed."
+      }
+    }
+  ],
+  "dictionary": {
+    "w": 7402,
+    "p": 123,
+    "n": 48,
+    "u": 69
+  },
+  "file": "VSEC_2026Q3.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}
