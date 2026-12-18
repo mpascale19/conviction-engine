@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-18T07:52:54+00:00",
- "changed_at": "2026-12-18T07:52:54+00:00",
+ "generated_at": "2026-12-18T12:52:14+00:00",
+ "changed_at": "2026-12-18T12:52:14+00:00",
  "groups": [
   {
    "nome": {
@@ -372,7 +372,7 @@
    {
     "id": "market",
     "n": 400,
-    "rho": 0.873,
+    "rho": 0.872,
     "shift": 2.6
    },
    {
@@ -38394,45 +38394,6 @@
    }
   },
   {
-   "ticker": "KLAC",
-   "name": "KLA CORP",
-   "group": {
-    "it": "Semiconduttori e apparecchiature",
-    "en": "Semiconductors and equipment"
-   },
-   "score": 49,
-   "verdict": {
-    "it": "Nessuna convinzione chiara",
-    "en": "No clear conviction"
-   },
-   "confidence": "Media",
-   "covered_pct": 80,
-   "driver": {
-    "name": {
-     "it": "Mercato",
-     "en": "Market"
-    },
-    "up": false
-   },
-   "last": {
-    "d": "2026-12-17",
-    "c": 151.3,
-    "v": 12329700
-   },
-   "tx": 1738,
-   "buyers": 0,
-   "sellers": 0,
-   "net_musd": 0.0,
-   "cluster": false,
-   "errors": 0,
-   "next_report": "2027-02-04",
-   "hq": {
-    "city": "Milpitas",
-    "st": "CA",
-    "country": "United States"
-   }
-  },
-  {
    "ticker": "ABT",
    "name": "ABBOTT LABORATORIES",
    "group": {
@@ -39247,6 +39208,45 @@
    "next_report": "2027-01-27",
    "hq": {
     "city": "Fremont",
+    "st": "CA",
+    "country": "United States"
+   }
+  },
+  {
+   "ticker": "KLAC",
+   "name": "KLA CORP",
+   "group": {
+    "it": "Semiconduttori e apparecchiature",
+    "en": "Semiconductors and equipment"
+   },
+   "score": 48,
+   "verdict": {
+    "it": "Nessuna convinzione chiara",
+    "en": "No clear conviction"
+   },
+   "confidence": "Media",
+   "covered_pct": 80,
+   "driver": {
+    "name": {
+     "it": "Mercato",
+     "en": "Market"
+    },
+    "up": false
+   },
+   "last": {
+    "d": "2026-12-17",
+    "c": 151.3,
+    "v": 12329700
+   },
+   "tx": 1738,
+   "buyers": 0,
+   "sellers": 0,
+   "net_musd": 0.0,
+   "cluster": false,
+   "errors": 0,
+   "next_report": "2027-02-04",
+   "hq": {
+    "city": "Milpitas",
     "st": "CA",
     "country": "United States"
    }
