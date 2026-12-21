@@ -2656,7 +2656,7 @@ check("l'indice porta lo stato delle trascrizioni", "calls" in _ixp and _ixp["ca
 _html = open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "site", "index.html"), encoding="utf-8").read()
 import re as _re
 _ids = set(_re.findall(r"hq\('([a-z0-9-]+)'\)", _html))
-_have = set(_re.findall(r"\n  \['([a-z0-9-]+)', '(?:home|scheda|backtest|pf|ins|storia|gioco|stato)'", _html))
+_have = set(_re.findall(r"\n  \['([a-z0-9-]+)', '(?:home|scheda|call|backtest|pf|ins|storia|gioco|stato)'", _html))
 check("ogni punto interrogativo del sito ha la sua spiegazione nella guida", _ids and _ids <= _have, sorted(_ids - _have))
 check("e ogni spiegazione ha almeno un punto interrogativo che ci porta", _have - _ids <= {"bt-curva"} or not (_have - _ids),
       sorted(_have - _ids))
@@ -2773,6 +2773,22 @@ check("il blocco della pagina: le call misurate e i tre orizzonti",
 check("la stessa call contata due volte entra una volta sola",
       CT.run([dict(_res[0], calls=_res[0]["calls"] * 2)])["calls"] == 1)
 check("un'estrazione senza prezzi non rompe niente", CT.run([{"company": {"ticker": "X"}, "calls": [{"tone": 50}]}]) is None)
+
+# 21 dicembre 2026: la pagina Call (calltest.season e chi schiva le domande).
+check("rispondere dritto: la media dei voti, None senza domande",
+      CT.directness([{"directness": 2}, {"directness": 5}]) == 3.5 and CT.directness([]) is None)
+_ss = CT.season([{"company": {"ticker": "AA"}, "calls": [
+        {"call_date": "2026-08-01", "tone": 40, "qa": [], "guidance": []},
+        {"call_date": "2026-11-01", "tone": 70, "quarter": "T3 '26", "tone_why": {"it": "perché", "en": "why"},
+         "qa": [{"directness": 4}], "guidance": [{"direction": "alzata"}, {"direction": "ridotta"}, {"direction": "alzata"}]}]},
+      {"company": {"ticker": "BB"}, "calls": []}])
+check("la stagione: l'ultima call di ogni azienda, con alzate e ridotte contate",
+      _ss and _ss["rows"] == [["AA", "2026-11-01", "T3 '26", 70, 4.0, 2, 1, 0, 0]] and _ss["why"]["AA"]["en"] == "why", _ss)
+_res_q = [dict(r, calls=[dict(c, qa=[{"directness": 1 + k % 5}]) for c in r["calls"]]) for k, r in enumerate(_res)]
+_ctq = CT.run(_res_q)
+check("la prova su chi schiva le domande c'è quando le call bastano",
+      "dir" in _ctq["h"]["20"] and len(_ctq["h"]["20"]["dir"]["terc"]) == 3 and _ctq["season"]["rows"], _ctq["h"]["20"].get("dir"))
+check("senza voti sulle domande la prova non c'è e non rompe niente", "dir" not in _ct["h"]["20"])
 
 # il riepilogo deve contare ogni fallimento: l'elenco non va mai sostituito
 check("l'elenco dei fallimenti è ancora quello di partenza", bad is _BAD0)

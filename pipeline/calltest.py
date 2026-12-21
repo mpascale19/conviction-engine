@@ -255,6 +255,12 @@ def surprise_at(earn, call_day, days=SURPRISE_DAYS):
     return best[1] if best else None
 
 
+def directness(qa):
+    """Quanto i dirigenti rispondono dritto: la media dei voti 1-5 delle domande, o None."""
+    v = [q.get("directness") for q in qa or [] if isinstance(q.get("directness"), (int, float))]
+    return round(sum(v) / len(v), 2) if v else None
+
+
 def guidance_net(guid):
     dirs = [g.get("direction") for g in guid or []]
     return dirs.count("alzata") - dirs.count("ridotta")
@@ -281,6 +287,7 @@ def events(results):
             seen.add((t, day))
             out.append({"t": t, "d": day, "tone": float(tone),
                         "guid": guidance_net(c.get("guidance")),
+                        "dir": directness(c.get("qa")),
                         "dict": comunicati.net(c.get("dictionary")),
                         "sp": surprise_at(d.get("_earn_long"), day),
                         "car": {h: p[h + 1] for h in HORIZONS if len(p) > h + 1}})
@@ -301,6 +308,13 @@ def horizon(evs, h):
     dn = [e["car"][h] for e in ev if e["guid"] < 0]
     nn = [e["car"][h] for e in ev if e["guid"] == 0]
     out["guid"] = {"up": _group(up), "down": _group(dn), "none": _group(nn), "diff": _diff(up, dn)}
+
+    wr = [e for e in ev if e.get("dir") is not None]               # chi schiva le domande
+    if len(wr) >= MIN_CALLS:
+        yr, dr = [e["car"][h] for e in wr], [e["dir"] for e in wr]
+        tr, hr = terciles(dr, yr)
+        out["dir"] = {"n": len(wr), "terc": tr, "hl": hr, "rho": spearman(dr, yr),
+                      "race": ols(yr, {"llm": zrank([e["tone"] for e in wr]), "dir": zrank(dr)})}
 
     wd = [e for e in ev if e["dict"] is not None]
     dd = {"n": len(wd)}
@@ -323,6 +337,29 @@ def horizon(evs, h):
     return out
 
 
+def season(results, recent=12):
+    """La stagione delle call per la pagina Call: l'ultima call di ogni azienda, in una riga
+    [ticker, data, trimestre, tono, rispondere dritto, alzate, ridotte, confermate, prime],
+    più il perché del tono (italiano e inglese) per le `recent` call più nuove."""
+    rows, why = [], {}
+    for d in results:
+        cs = [c for c in d.get("calls") or [] if isinstance(c.get("tone"), (int, float)) and c.get("call_date")]
+        if not cs:
+            continue
+        c = max(cs, key=lambda c: c["call_date"])
+        dirs = [g.get("direction") for g in c.get("guidance") or []]
+        rows.append([d["company"]["ticker"], c["call_date"][:10], c.get("quarter"), round(c["tone"]),
+                     directness(c.get("qa")), dirs.count("alzata"), dirs.count("ridotta"),
+                     dirs.count("confermata"), dirs.count("prima")])
+    rows.sort(key=lambda r: r[1], reverse=True)
+    for r in rows[:recent]:
+        d = next(x for x in results if x["company"]["ticker"] == r[0])
+        c = max((c for c in d["calls"] if c.get("call_date")), key=lambda c: c["call_date"])
+        w = c.get("tone_why") or {}
+        why[r[0]] = {"it": w.get("it"), "en": w.get("en")} if isinstance(w, dict) else {"it": w, "en": w}
+    return {"rows": rows, "why": why} if rows else None
+
+
 def run(results):
     """-> il blocco "calltest" dell'indice, o None se non c'è nessuna call misurabile."""
     evs = events(results)
@@ -335,6 +372,7 @@ def run(results):
             "min": MIN_CALLS, "min_group": MIN_GROUP, "horizons": list(HORIZONS),
             "agree": agree,
             "h": {str(h): horizon(evs, h) for h in HORIZONS},
+            "season": season(results),
             "scatter_h": SCATTER_H,
             "pts": [[e["t"], round(e["tone"]), round(e["car"][SCATTER_H], 2),
                      None if e["dict"] is None else round(e["dict"], 2)]

@@ -221,6 +221,26 @@ Il sotto-punteggio **Guidance e tono** usa la media delle ultime quattro call
 estratte di quella azienda. Prima di questa parte la sua copertura era zero e il
 peso (20%) veniva ridistribuito sugli altri.
 
+## La pagina Call: che cosa dicono i manager
+
+La pagina `#call` mette insieme, per tutto il mercato, quello che l'LLM legge
+nelle trascrizioni: per ogni azienda l'ultima call. I dati vengono da
+`calltest.season()` (una riga per azienda: ticker, data, trimestre, tono,
+voto medio sulle risposte, voci alzate, ridotte, confermate, prime) e finiscono
+in `index.json` sotto `calltest.season`. Le sezioni:
+
+- **Il barometro della guidance**: per settore, quante voci la call ha alzato e
+  quante ridotto, e il rapporto. Confermate e prime non entrano nel conto.
+- **Il tono, settore per settore**: un punto per azienda e la mediana del
+  settore; poi chi è più ottimista o più cupo dei suoi pari.
+- **Chi schiva le domande**: la media dei voti 1-5 sulle risposte, e la prova
+  sui rendimenti (`calltest.horizon`, chiave `dir`): terzili dalle risposte più
+  sfuggenti alle più dirette, rendimento oltre l'ETF di settore, e una
+  regressione con il tono per vedere se rispondere dritto dice qualcosa in più.
+- **Le ultime call**, con il perché del tono per le dodici più nuove.
+
+Il codice conta e confronta; l'LLM ha solo dato i voti dentro ogni call.
+
 ## Dopo un acquisto, seduta per seduta
 
 Dal 23 novembre 2026, con i cinque anni di Form 4 completi, la pagina Backtest ha
