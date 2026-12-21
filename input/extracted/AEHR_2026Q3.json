@@ -1,0 +1,207 @@
+{
+  "ticker": "AEHR",
+  "quarter": "T3 '26 (anno fiscale)",
+  "call_date": "2026-11-02",
+  "tone": 74,
+  "tone_why": {
+    "it": "Trimestre debole nei conti ma molto forte negli ordini per questo piccolo produttore di macchine per il «burn-in» (lo stress test dei chip). Ricavi in calo del 44% a 10,3 milioni di dollari e piccola perdita, ma ordini per 37,2 milioni (3,5 volte i ricavi) e portafoglio effettivo record di 50,9 milioni, trainati da processori per l'IA, fotonica al silicio per i data center e un grande operatore cloud. Ricavi e ordini dell'anno attesi nella parte alta delle forchette e ritorno all'utile nel quarto trimestre. Pesano il ritardo nella prova con un grande produttore di chip per l'IA e gli aumenti di capitale sul mercato.",
+    "en": "A weak quarter on the numbers but very strong on orders for this small maker of burn-in (chip stress test) systems. Revenue fell 44% to $10.3 million with a small loss, but bookings reached $37.2 million (3.5x revenue) and effective backlog a record $50.9 million, driven by AI processors, silicon photonics for data centers and a large hyperscaler. Full-year revenue and bookings are expected at the high side of their ranges, with a return to profit in Q4. A delayed benchmark with a top AI chip maker and at-the-market share sales weigh."
+  },
+  "guidance": [
+    {
+      "metric": {
+        "it": "Ricavi anno fiscale 2026",
+        "en": "FY26 revenue"
+      },
+      "value": {
+        "it": "parte alta della forchetta 45-50 milioni di dollari",
+        "en": "high side of the $45-50 million range"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Ordini secondo semestre",
+        "en": "Second-half bookings"
+      },
+      "value": {
+        "it": "parte alta della forchetta 60-80 milioni",
+        "en": "high side of the $60-80 million range"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Perdita per azione rettificata 2026",
+        "en": "FY26 non-GAAP EPS"
+      },
+      "value": {
+        "it": "da -0,13 a -0,09 $",
+        "en": "-$0.13 to -$0.09"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Redditività",
+        "en": "Profitability"
+      },
+      "value": {
+        "it": "ritorno all'utile rettificato nel quarto trimestre",
+        "en": "return to non-GAAP profit in Q4"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Ricavi anno fiscale 2027",
+        "en": "FY27 revenue"
+      },
+      "value": {
+        "it": "crescita significativa",
+        "en": "significant growth"
+      },
+      "direction": "prima"
+    }
+  ],
+  "qa": [
+    {
+      "question": {
+        "it": "Quanti processori per l'IA vengono già sottoposti a burn-in?",
+        "en": "What share of AI processors is burned in today?"
+      },
+      "answer_summary": {
+        "it": "Pochi chip su misura (forse 5-20%), circa metà degli acceleratori; tutti si stanno spostando verso il burn-in.",
+        "en": "Few custom chips (maybe 5-20%), about half of accelerators; all are moving toward burn-in."
+      },
+      "directness": 3
+    },
+    {
+      "question": {
+        "it": "Il cliente cloud passerà al burn-in su wafer?",
+        "en": "Will the hyperscaler move to wafer-level burn-in?"
+      },
+      "answer_summary": {
+        "it": "Per il terzo chip sta valutando il wafer; i grandi clienti useranno entrambi i metodi.",
+        "en": "For its third chip it is considering wafer level; large customers will use both methods."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Quanto può crescere l'azienda in più anni?",
+        "en": "How big can the company get over several years?"
+      },
+      "answer_summary": {
+        "it": "Mercati da centinaia di milioni a miliardi l'anno, ma si resta cauti con le proiezioni.",
+        "en": "Markets from hundreds of millions to billions a year, but cautious with projections."
+      },
+      "directness": 2
+    },
+    {
+      "question": {
+        "it": "La domanda su wafer supera quella sui chip già incapsulati?",
+        "en": "Is wafer-level demand outpacing package-level?"
+      },
+      "answer_summary": {
+        "it": "Entrambe forti; il wafer richiede più apprendimento iniziale ma poi diventa più veloce.",
+        "en": "Both strong; wafer level needs more initial learning but then speeds up."
+      },
+      "directness": 3
+    },
+    {
+      "question": {
+        "it": "Quando arriveranno ordini per le memorie HBM?",
+        "en": "When will HBM orders come?"
+      },
+      "answer_summary": {
+        "it": "Nessuna data: discussioni interessanti, possibili ordini nell'anno fiscale 2027.",
+        "en": "No date: interesting discussions, possible orders in fiscal 2027."
+      },
+      "directness": 2
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {
+        "it": "Mercati",
+        "en": "Markets"
+      },
+      "from": {
+        "it": "carburo di silicio per auto elettriche",
+        "en": "silicon carbide for EVs"
+      },
+      "to": {
+        "it": "processori per IA e fotonica al silicio per data center",
+        "en": "AI processors and silicon photonics for data centers"
+      },
+      "note": {
+        "it": "Il motore di crescita cambia.",
+        "en": "The growth engine changes."
+      }
+    },
+    {
+      "topic": {
+        "it": "Linguaggio",
+        "en": "Vocabulary"
+      },
+      "from": {
+        "it": "«packaged part burn-in»",
+        "en": "\"packaged part burn-in\""
+      },
+      "to": {
+        "it": "«package-level burn-in» per moduli multi-chip",
+        "en": "\"package-level burn-in\" for multi-chip modules"
+      },
+      "note": {
+        "it": "Riposizionamento sull'imballaggio avanzato.",
+        "en": "Repositioning on advanced packaging."
+      }
+    },
+    {
+      "topic": {
+        "it": "Capacità",
+        "en": "Capacity"
+      },
+      "from": {
+        "it": "produzione in sede",
+        "en": "in-house production"
+      },
+      "to": {
+        "it": "terzisti per oltre 20 sistemi al mese in più",
+        "en": "contract manufacturers for 20+ more systems a month"
+      },
+      "note": {
+        "it": "Ci si prepara a volumi più alti.",
+        "en": "Preparing for higher volumes."
+      }
+    },
+    {
+      "topic": {
+        "it": "Prove con clienti",
+        "en": "Customer benchmarks"
+      },
+      "from": {
+        "it": "valutazione in corso",
+        "en": "an evaluation under way"
+      },
+      "to": {
+        "it": "ritardo per un errore di configurazione del clock",
+        "en": "a delay from a clock configuration mistake"
+      },
+      "note": {
+        "it": "Ammissione di un intoppo tecnico.",
+        "en": "Admission of a technical hiccup."
+      }
+    }
+  ],
+  "dictionary": {
+    "w": 8129,
+    "p": 90,
+    "n": 55,
+    "u": 51
+  },
+  "file": "AEHR_2026Q3.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}

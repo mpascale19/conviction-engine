@@ -1,0 +1,218 @@
+{
+  "ticker": "ADI",
+  "quarter": "T4 '26 (anno fiscale)",
+  "call_date": "2026-11-24",
+  "tone": 86,
+  "tone_why": {
+    "it": "Anno record per il produttore di chip analogici. Ricavi dell'anno fiscale +38% a 15,2 miliardi di dollari, margine operativo al 49,5% (+760 punti base), utile per azione +68% a 13,05 $ e cassa libera record di 5,5 miliardi; nel quarto trimestre ricavi +42% e margine lordo al 74,5%. Crescono tutti i mercati: industriale +51%, data center oltre +90%, auto e consumo a due cifre. La guida per il primo trimestre è ben sopra la stagionalità abituale e gli investimenti nella capacità produttiva quasi raddoppiano, segno di fiducia sulla crescita oltre il 2027. Unici punti deboli: telecomunicazioni senza fili più fiacche e margine in lieve calo per le chiusure festive.",
+    "en": "A record year for the analog chip maker. Fiscal-year revenue +38% to $15.2 billion, operating margin at 49.5% (+760 basis points), EPS +68% to $13.05 and record free cash flow of $5.5 billion; in Q4 revenue +42% and gross margin at 74.5%. All markets grew: industrial +51%, data center above +90%, auto and consumer by double digits. Q1 guidance is well above normal seasonality and capacity capex nearly doubles, signaling confidence in growth beyond 2027. Only weak spots: softer wireless and a slight margin dip from holiday fab shutdowns."
+  },
+  "guidance": [
+    {
+      "metric": {
+        "it": "Ricavi primo trimestre fiscale 2027",
+        "en": "Q1 FY27 revenue"
+      },
+      "value": {
+        "it": "4,4 miliardi di dollari ± 150 milioni, sopra la stagionalità abituale",
+        "en": "$4.4 billion ± $150 million, above normal seasonality"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Margine operativo primo trimestre",
+        "en": "Q1 operating margin"
+      },
+      "value": {
+        "it": "50,5% ± 1 punto; margine lordo circa 74%",
+        "en": "50.5% ± 1 point; gross margin about 74%"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Utile per azione primo trimestre",
+        "en": "Q1 EPS"
+      },
+      "value": {
+        "it": "3,82 $ ± 0,20",
+        "en": "$3.82 ± $0.20"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Investimenti 2027",
+        "en": "FY27 capex"
+      },
+      "value": {
+        "it": "1,6-1,9 miliardi, in parte coperti da crediti d'imposta",
+        "en": "$1.6-1.9 billion, partly offset by tax credits"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Cassa agli azionisti",
+        "en": "Shareholder returns"
+      },
+      "value": {
+        "it": "100% della cassa libera nel lungo periodo; cassa libera 2027 in netto aumento",
+        "en": "100% of free cash flow long term; FY27 free cash flow up meaningfully"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Sinergie di ricavo Maxim",
+        "en": "Maxim revenue synergies"
+      },
+      "value": {
+        "it": "oltre l'obiettivo di 1 miliardo nel 2027",
+        "en": "exceeding the $1 billion target in FY27"
+      },
+      "direction": "alzata"
+    }
+  ],
+  "qa": [
+    {
+      "question": {
+        "it": "Come conciliate i timori macro con la vostra fiducia?",
+        "en": "How do you square macro worries with your confidence?"
+      },
+      "answer_summary": {
+        "it": "Molti motori di crescita diversi, prezzi medi alti e ordini dei distributori ben sopra le vendite.",
+        "en": "Many diverse growth drivers, high ASPs and distributor bookings well above billings."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "La guida del primo trimestre è stagionale?",
+        "en": "Is the Q1 guide seasonal?"
+      },
+      "answer_summary": {
+        "it": "Ben sopra: di solito il primo trimestre cala di una cifra media, ora è in leggera crescita.",
+        "en": "Well above: Q1 usually falls mid-single digits, now it grows modestly."
+      },
+      "directness": 5
+    },
+    {
+      "question": {
+        "it": "Quali ricavi sostiene la nuova capacità e dove sono i colli di bottiglia?",
+        "en": "What revenue does new capacity support, and where are bottlenecks?"
+      },
+      "answer_summary": {
+        "it": "Nuova capacità dal 2028; la scarsità è ovunque, soprattutto nell'assemblaggio e nell'imballaggio dei chip.",
+        "en": "New capacity from 2028; supply is tight everywhere, especially in assembly and packaging."
+      },
+      "directness": 3
+    },
+    {
+      "question": {
+        "it": "Il mercato industriale di massa è ancora sotto i livelli normali?",
+        "en": "Is the broad industrial market still below normal levels?"
+      },
+      "answer_summary": {
+        "it": "Sì per circa il 70% dei ricavi; difesa, collaudo e data center sono già sopra.",
+        "en": "Yes for about 70% of revenue; defense, test and data center are already above."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Il data center ha margini sopra la media?",
+        "en": "Are data center margins above average?"
+      },
+      "answer_summary": {
+        "it": "Sì, sopra la media aziendale ma un po' sotto il segmento industriale.",
+        "en": "Yes, above the corporate average but slightly below industrial."
+      },
+      "directness": 5
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {
+        "it": "Ciclo",
+        "en": "Cycle"
+      },
+      "from": {
+        "it": "ripresa ciclica",
+        "en": "a cyclical recovery"
+      },
+      "to": {
+        "it": "«a metà del ciclo» con più forze secolari",
+        "en": "\"in the middle of the cycle\" with several secular forces"
+      },
+      "note": {
+        "it": "La crescita appare più duratura.",
+        "en": "Growth looks more durable."
+      }
+    },
+    {
+      "topic": {
+        "it": "Capacità",
+        "en": "Capacity"
+      },
+      "from": {
+        "it": "capacità sufficiente",
+        "en": "sufficient capacity"
+      },
+      "to": {
+        "it": "nuovi investimenti per sostenere la crescita oltre il 2027",
+        "en": "new investment to support growth beyond 2027"
+      },
+      "note": {
+        "it": "Si scommette sulla domanda.",
+        "en": "Betting on demand."
+      }
+    },
+    {
+      "topic": {
+        "it": "Data center",
+        "en": "Data center"
+      },
+      "from": {
+        "it": "parte delle telecomunicazioni",
+        "en": "part of communications"
+      },
+      "to": {
+        "it": "mercato riportato separatamente dal 2027",
+        "en": "reported as a standalone market from 2027"
+      },
+      "note": {
+        "it": "Il data center diventa centrale.",
+        "en": "Data center becomes central."
+      }
+    },
+    {
+      "topic": {
+        "it": "Prezzi",
+        "en": "Pricing"
+      },
+      "from": {
+        "it": "prezzi stabili",
+        "en": "stable pricing"
+      },
+      "to": {
+        "it": "prezzi medi quattro volte il settore, nuovi prodotti più cari",
+        "en": "ASPs four times the industry, new products pricier"
+      },
+      "note": {
+        "it": "Più valore catturato.",
+        "en": "More value captured."
+      }
+    }
+  ],
+  "dictionary": {
+    "w": 6398,
+    "p": 120,
+    "n": 45,
+    "u": 38
+  },
+  "file": "ADI_2026Q4.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}

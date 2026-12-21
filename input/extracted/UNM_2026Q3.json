@@ -1,0 +1,218 @@
+{
+  "ticker": "UNM",
+  "quarter": "T3 '26",
+  "call_date": "2026-11-03",
+  "tone": 38,
+  "tone_why": {
+    "it": "Trimestre deludente per l'assicuratore di invalidità e benefit aziendali, che ammette di essere sotto le proprie attese. Utile rettificato 2,20 $ per azione (2,81 un anno prima), schiacciato da un'impennata delle richieste di invalidità di lungo periodo negli Stati Uniti, soprattutto per salute mentale (+10% sopra le attese), e da sinistri elevati nel Regno Unito: il rapporto sinistri dell'invalidità sale al 70,6% contro il 61,3%. Restano positivi la crescita dei premi (circa +5%), Colonial Life, il capitale e la chiusura di una riassicurazione che riduce del 40% l'esposizione all'assistenza a lungo termine. Molte risposte caute e senza previsioni.",
+    "en": "A disappointing quarter for the disability and workplace benefits insurer, which admits falling short of its own expectations. Adjusted EPS $2.20 ($2.81 a year earlier), hit by a surge in US long-term disability claim submissions, mostly behavioral health (+10% above expectations), and elevated claims in the UK: the disability benefit ratio rose to 70.6% from 61.3%. Premium growth (about +5%), Colonial Life, capital and the closing of a reinsurance deal cutting LTC exposure by 40% remain positives. Many cautious answers without forecasts."
+  },
+  "guidance": [
+    {
+      "metric": {
+        "it": "Crescita dei premi 2026",
+        "en": "2026 premium growth"
+      },
+      "value": {
+        "it": "4-7% nelle attività principali; Colonial Life 2-4%",
+        "en": "4-7% in core operations; Colonial Life 2-4%"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Ritorno agli azionisti 2026",
+        "en": "2026 capital return"
+      },
+      "value": {
+        "it": "circa 1,3 miliardi di dollari",
+        "en": "about $1.3 billion"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Capitale a fine 2026",
+        "en": "Year-end 2026 capital"
+      },
+      "value": {
+        "it": "RBC 400-425% e 1,5-2 miliardi di liquidità alla capogruppo",
+        "en": "RBC 400-425% and $1.5-2 billion of holding company cash"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Rapporto sinistri invalidità di lungo periodo",
+        "en": "Long-term group disability benefit ratio"
+      },
+      "value": {
+        "it": "circa 65%",
+        "en": "about 65%"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Prezzi congedi familiari e invalidità breve",
+        "en": "PFML and short-term disability pricing"
+      },
+      "value": {
+        "it": "aumenti a due cifre ai rinnovi",
+        "en": "double-digit rate increases at renewal"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Effetti della riassicurazione",
+        "en": "Reinsurance impacts"
+      },
+      "value": {
+        "it": "circa 90-100 milioni a trimestre all'inizio, poi in calo",
+        "en": "about $90-100 million per quarter initially, then declining"
+      },
+      "direction": "prima"
+    }
+  ],
+  "qa": [
+    {
+      "question": {
+        "it": "Quando è iniziato l'aumento delle richieste e continua a ottobre?",
+        "en": "When did the claim spike start and has it continued in October?"
+      },
+      "answer_summary": {
+        "it": "Iniziato nel terzo trimestre, circa +10% concentrato nella salute mentale; a ottobre non è ancora rientrato.",
+        "en": "It started in Q3, about +10% concentrated in behavioral health; it has not reverted in October so far."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Il 70,6% incorpora un tasso di accettazione più basso?",
+        "en": "Does the 70.6% assume a lower acceptance rate?"
+      },
+      "answer_summary": {
+        "it": "No: è usato il normale tasso di accettazione, senza ipotizzare benefici.",
+        "en": "No: the normal acceptance rate is used, with no favorability assumed."
+      },
+      "directness": 5
+    },
+    {
+      "question": {
+        "it": "Quanto tempo serve per tornare al 65%?",
+        "en": "How long to get back to 65%?"
+      },
+      "answer_summary": {
+        "it": "Dipende da quando rientrerà l'impennata; i prezzi si correggono nel medio periodo.",
+        "en": "It depends on when the spike resolves; pricing is corrected over the medium term."
+      },
+      "directness": 2
+    },
+    {
+      "question": {
+        "it": "Ci sono interessi strategici da parte di acquirenti?",
+        "en": "Is there any strategic inbound interest?"
+      },
+      "answer_summary": {
+        "it": "Nessuna speculazione: l'attenzione è sulla crescita del franchise.",
+        "en": "No speculation: the focus is on growing the franchise."
+      },
+      "directness": 1
+    },
+    {
+      "question": {
+        "it": "Quali sono le attese per il 2027?",
+        "en": "What is the 2027 outlook?"
+      },
+      "answer_summary": {
+        "it": "Nessun commento; il quarto trimestre è previsto simile al terzo.",
+        "en": "No comment; Q4 is expected to look like Q3."
+      },
+      "directness": 2
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {
+        "it": "Invalidità",
+        "en": "Disability"
+      },
+      "from": {
+        "it": "margini eccezionali e prezzi in calo",
+        "en": "exceptional margins and falling prices"
+      },
+      "to": {
+        "it": "richieste in aumento e prezzi da alzare",
+        "en": "rising claims and prices to raise"
+      },
+      "note": {
+        "it": "Il ciclo favorevole si interrompe.",
+        "en": "The favorable cycle breaks."
+      }
+    },
+    {
+      "topic": {
+        "it": "Salute mentale",
+        "en": "Behavioral health"
+      },
+      "from": {
+        "it": "voce marginale",
+        "en": "a marginal item"
+      },
+      "to": {
+        "it": "principale causa dell'aumento delle richieste",
+        "en": "the main driver of rising claims"
+      },
+      "note": {
+        "it": "Nuovo rischio dichiarato.",
+        "en": "A newly stated risk."
+      }
+    },
+    {
+      "topic": {
+        "it": "Assistenza a lungo termine",
+        "en": "Long-term care"
+      },
+      "from": {
+        "it": "blocco chiuso da gestire",
+        "en": "a closed block to manage"
+      },
+      "to": {
+        "it": "esposizione ridotta di oltre il 40% con la riassicurazione",
+        "en": "exposure cut by over 40% via reinsurance"
+      },
+      "note": {
+        "it": "Il vecchio problema si riduce.",
+        "en": "The legacy problem shrinks."
+      }
+    },
+    {
+      "topic": {
+        "it": "Definizione degli utili",
+        "en": "Earnings definition"
+      },
+      "from": {
+        "it": "utili rettificati senza revisione delle riserve",
+        "en": "adjusted earnings excluding the reserve review"
+      },
+      "to": {
+        "it": "nuova definizione dopo i rilievi della SEC",
+        "en": "a new definition after SEC comments"
+      },
+      "note": {
+        "it": "Confronti più difficili.",
+        "en": "Harder comparisons."
+      }
+    }
+  ],
+  "dictionary": {
+    "w": 11304,
+    "p": 153,
+    "n": 190,
+    "u": 140
+  },
+  "file": "UNM_2026Q3.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}

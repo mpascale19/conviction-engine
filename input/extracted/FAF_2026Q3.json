@@ -1,0 +1,218 @@
+{
+  "ticker": "FAF",
+  "quarter": "T3 '26",
+  "call_date": "2026-10-21",
+  "tone": 60,
+  "tone_why": {
+    "it": "Trimestre a due velocità per questo assicuratore dei titoli di proprietà immobiliare. L'immobiliare commerciale va fortissimo (ricavi +21%, record nel terzo trimestre, 22 operazioni sopra il milione di premi), mentre il residenziale soffre con mutui al 7,5%: acquisti -3%, rifinanziamenti quasi fermi e ordini di ottobre in calo. Utile rettificato +5% a 1,78 $ per azione e dividendo alzato dell'11%. La direzione prevede un residenziale «basso più a lungo» anche nel 2027, ricavi circa stabili e nessuna espansione dei margini, e punta sulle piattaforme con IA (Endpoint, Sequoia) e sulla propria banca.",
+    "en": "A two-speed quarter for this title insurer. Commercial real estate is booming (revenue +21%, a third-quarter record, 22 deals above $1 million of premium), while residential suffers with mortgages at 7.5%: purchase -3%, refinance near a standstill and October orders down. Adjusted EPS +5% to $1.78 and the dividend raised 11%. Management expects residential to stay \"lower for longer\" into 2027, roughly flat revenue and no margin expansion, and is betting on AI platforms (Endpoint, Sequoia) and its own bank."
+  },
+  "guidance": [
+    {
+      "metric": {
+        "it": "Ricavi 2027",
+        "en": "2027 revenue"
+      },
+      "value": {
+        "it": "circa stabili rispetto al 2026",
+        "en": "roughly flat versus 2026"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Commerciale 2027",
+        "en": "2027 commercial"
+      },
+      "value": {
+        "it": "crescita modesta, nuovo anno record",
+        "en": "modest growth, another record year"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Residenziale 2027",
+        "en": "2027 residential"
+      },
+      "value": {
+        "it": "ricavi da acquisti e rifinanziamenti in calo",
+        "en": "purchase and refinance revenue down"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Margine titoli 2027",
+        "en": "2027 title margin"
+      },
+      "value": {
+        "it": "stabile, forse in lieve calo; nessuna espansione",
+        "en": "stable, maybe slightly lower; no expansion"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Proventi netti da investimenti",
+        "en": "Net investment income"
+      },
+      "value": {
+        "it": "circa +8% nel quarto trimestre, ancora in crescita nel 2027",
+        "en": "about +8% in Q4, still growing in 2027"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Dividendo",
+        "en": "Dividend"
+      },
+      "value": {
+        "it": "+11% a 2,44 $ annui, verso un payout del 40%",
+        "en": "+11% to $2.44 a year, toward a 40% payout"
+      },
+      "direction": "alzata"
+    }
+  ],
+  "qa": [
+    {
+      "question": {
+        "it": "Quali margini nel 2027 con il residenziale debole?",
+        "en": "What margins in 2027 with weak residential?"
+      },
+      "answer_summary": {
+        "it": "Ricavi circa stabili e nessuna espansione dei margini, salvo un commerciale sopra le attese.",
+        "en": "Roughly flat revenue and no margin expansion, unless commercial beats expectations."
+      },
+      "directness": 5
+    },
+    {
+      "question": {
+        "it": "Il commerciale soffre i tassi alti?",
+        "en": "Is commercial sensitive to high rates?"
+      },
+      "answer_summary": {
+        "it": "Poco: data center ed energia chiudono comunque, e prestiti più brevi creano più rifinanziamenti.",
+        "en": "Little: data centers and energy close anyway, and shorter loans create more refinancing."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Quali leve sui costi se il residenziale peggiora?",
+        "en": "What cost levers if residential worsens?"
+      },
+      "answer_summary": {
+        "it": "Ci sono, ma la priorità è guadagnare quote e lanciare le nuove piattaforme; si ragiona a tre-cinque anni.",
+        "en": "There are some, but the priority is gaining share and launching new platforms; the horizon is three to five years."
+      },
+      "directness": 3
+    },
+    {
+      "question": {
+        "it": "Qual è il rischio maggiore nel lancio nazionale di Endpoint?",
+        "en": "What is the biggest risk in Endpoint's national rollout?"
+      },
+      "answer_summary": {
+        "it": "Non più la tecnologia ma il cambiamento: formare chi usa il vecchio sistema da 25 anni; costi già nei conti.",
+        "en": "No longer technology but change management: training staff on a 25-year-old system; costs already in the run rate."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Dove si stabilizzerà l'accantonamento per perdite?",
+        "en": "Where will the loss provision settle?"
+      },
+      "answer_summary": {
+        "it": "Il 3,75% è il livello giusto per le nuove polizze; i rilasci delle annate passate potrebbero rallentare.",
+        "en": "3.75% is the right level for new policies; releases from prior years may slow."
+      },
+      "directness": 4
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {
+        "it": "Residenziale",
+        "en": "Residential"
+      },
+      "from": {
+        "it": "ripresa attesa",
+        "en": "an expected recovery"
+      },
+      "to": {
+        "it": "«più basso più a lungo» con mutui al 7,5%",
+        "en": "\"lower for longer\" with 7.5% mortgages"
+      },
+      "note": {
+        "it": "Si rinvia la ripresa al dopo-2027.",
+        "en": "Recovery is pushed past 2027."
+      }
+    },
+    {
+      "topic": {
+        "it": "Tecnologia",
+        "en": "Technology"
+      },
+      "from": {
+        "it": "piloti di piattaforma",
+        "en": "platform pilots"
+      },
+      "to": {
+        "it": "maggioranza degli ordini sulle nuove piattaforme entro fine 2027",
+        "en": "most orders on new platforms by end-2027"
+      },
+      "note": {
+        "it": "Il 2027 diventa l'anno del lancio.",
+        "en": "2027 becomes the rollout year."
+      }
+    },
+    {
+      "topic": {
+        "it": "Commerciale",
+        "en": "Commercial"
+      },
+      "from": {
+        "it": "trainato dai data center",
+        "en": "driven by data centers"
+      },
+      "to": {
+        "it": "forza diffusa: energia, industria, residenziale in affitto",
+        "en": "broad strength: energy, industrial, multifamily"
+      },
+      "note": {
+        "it": "Crescita meno concentrata.",
+        "en": "Less concentrated growth."
+      }
+    },
+    {
+      "topic": {
+        "it": "Riserve",
+        "en": "Reserves"
+      },
+      "from": {
+        "it": "rilasci regolari dalle annate COVID",
+        "en": "regular releases from COVID years"
+      },
+      "to": {
+        "it": "rilasci che potrebbero rallentare o fermarsi",
+        "en": "releases that may slow or stop"
+      },
+      "note": {
+        "it": "Possibile vento contrario sugli utili.",
+        "en": "A possible earnings headwind."
+      }
+    }
+  ],
+  "dictionary": {
+    "w": 4751,
+    "p": 66,
+    "n": 41,
+    "u": 43
+  },
+  "file": "FAF_2026Q3.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}

@@ -1,0 +1,218 @@
+{
+  "ticker": "UNP",
+  "quarter": "T3 '26",
+  "call_date": "2026-10-22",
+  "tone": 80,
+  "tone_why": {
+    "it": "Trimestre record per la grande ferrovia dell'Ovest americano, presentato con l'entusiasmo combattivo dell'amministratore delegato Jim Vena. Ricavi +15% a 7,2 miliardi di dollari, volumi +6% (intermodale nazionale al quinto record di fila), utile rettificato 3,53 $ per azione (+15%) e rapporto operativo «di base» migliorato di 110 punti base nonostante il gasolio +64%. Confermata la crescita dell'utile ad alta cifra singola per il 2026, investimenti alzati a 3,5 miliardi. Vena si dice «sicuro al 99,999%» dell'approvazione della fusione con Norfolk Southern e respinge le richieste dei concorrenti. Pesano carburante e prezzi unitari piatti.",
+    "en": "A record quarter for the big Western US railroad, delivered with CEO Jim Vena's combative enthusiasm. Revenue +15% to $7.2 billion, volume +6% (domestic intermodal at a fifth straight record), adjusted EPS $3.53 (+15%) and core operating ratio 110 basis points better despite diesel up 64%. High-single-digit 2026 EPS growth reaffirmed, capex raised to $3.5 billion. Vena is \"99.999% sure\" the Norfolk Southern merger will be approved and rejects rivals' demands. Fuel and flat unit pricing weigh."
+  },
+  "guidance": [
+    {
+      "metric": {
+        "it": "Utile per azione 2026",
+        "en": "2026 EPS"
+      },
+      "value": {
+        "it": "crescita ad alta cifra singola rispetto agli 11,98 $ del 2025",
+        "en": "high-single-digit growth versus $11.98 in 2025"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Rapporto operativo di base 2026",
+        "en": "2026 core operating ratio"
+      },
+      "value": {
+        "it": "ancora in miglioramento, migliore del settore",
+        "en": "still improving, industry-leading"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Investimenti 2026",
+        "en": "2026 capex"
+      },
+      "value": {
+        "it": "3,5 miliardi di dollari, anticipando lavori del 2027",
+        "en": "$3.5 billion, pulling forward 2027 work"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Gasolio quarto trimestre",
+        "en": "Q4 fuel"
+      },
+      "value": {
+        "it": "circa 4,85 $ al gallone, peso un po' maggiore del terzo trimestre",
+        "en": "about $4.85 a gallon, a slightly bigger drag than Q3"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Intermodale internazionale quarto trimestre",
+        "en": "Q4 international intermodal"
+      },
+      "value": {
+        "it": "crescita dei volumi a due cifre",
+        "en": "double-digit volume growth"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Fusione con Norfolk Southern",
+        "en": "Norfolk Southern merger"
+      },
+      "value": {
+        "it": "chiusura attesa nel secondo semestre 2027",
+        "en": "closing expected in the second half of 2027"
+      },
+      "direction": "confermata"
+    }
+  ],
+  "qa": [
+    {
+      "question": {
+        "it": "Farete altre concessioni ai concorrenti per ottenere l'approvazione?",
+        "en": "Will you make more concessions to get approval?"
+      },
+      "answer_summary": {
+        "it": "Poco da cedere: la fusione è da un capo all'altro della rete; le richieste dei rivali sono «letterine a Babbo Natale».",
+        "en": "Little to give: it is an end-to-end merger; rivals' asks are \"letters to Santa Claus\"."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Avete abbastanza risorse se la crescita continua?",
+        "en": "Do you have enough resources if growth continues?"
+      },
+      "answer_summary": {
+        "it": "Sì: restano locomotive di riserva e personale in formazione; parte degli investimenti 2027 anticipati.",
+        "en": "Yes: spare locomotives remain and crews are in training; some 2027 capex pulled forward."
+      },
+      "directness": 5
+    },
+    {
+      "question": {
+        "it": "Le parole di un membro dell'autorità cambiano le prospettive della fusione?",
+        "en": "Do a regulator's comments change merger prospects?"
+      },
+      "answer_summary": {
+        "it": "No: i benefici sono chiari; Vena è «sicuro al 99,999%» dell'approvazione.",
+        "en": "No: the benefits are clear; Vena is \"99.999% sure\" of approval."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "I prezzi del trasporto accelereranno con il mercato dei camion più teso?",
+        "en": "Will rail pricing accelerate with a tighter truck market?"
+      },
+      "answer_summary": {
+        "it": "Si prezza a quanto il mercato sopporta; tra fine anno e inizio 2027 c'è spazio per prezzi più forti.",
+        "en": "Pricing follows what the market supports; late 2026 to early 2027 offers room for stronger pricing."
+      },
+      "directness": 3
+    },
+    {
+      "question": {
+        "it": "Quanto peserà il carburante nel quarto trimestre?",
+        "en": "How much will fuel weigh in Q4?"
+      },
+      "answer_summary": {
+        "it": "Un po' più dei 140 punti base del terzo trimestre, con gasolio previsto a circa 4,85 $.",
+        "en": "A bit more than Q3's 140 basis points, with diesel expected around $4.85."
+      },
+      "directness": 5
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {
+        "it": "Fusione",
+        "en": "Merger"
+      },
+      "from": {
+        "it": "progetto da spiegare",
+        "en": "a project to explain"
+      },
+      "to": {
+        "it": "approvazione data per quasi certa, toni duri verso i contrari",
+        "en": "approval treated as near-certain, harsh tones toward opponents"
+      },
+      "note": {
+        "it": "Più sicurezza e scontro aperto.",
+        "en": "More confidence and open conflict."
+      }
+    },
+    {
+      "topic": {
+        "it": "Carburante",
+        "en": "Fuel"
+      },
+      "from": {
+        "it": "costo normale",
+        "en": "a normal cost"
+      },
+      "to": {
+        "it": "gasolio record come vantaggio competitivo sui camion",
+        "en": "record diesel as a competitive edge over trucks"
+      },
+      "note": {
+        "it": "Il problema diventa opportunità.",
+        "en": "The problem becomes an opportunity."
+      }
+    },
+    {
+      "topic": {
+        "it": "Crescita",
+        "en": "Growth"
+      },
+      "from": {
+        "it": "volumi deboli",
+        "en": "weak volumes"
+      },
+      "to": {
+        "it": "record di carichi industriali e intermodali",
+        "en": "record industrial and intermodal loads"
+      },
+      "note": {
+        "it": "Si passa alla crescita.",
+        "en": "A shift to growth."
+      }
+    },
+    {
+      "topic": {
+        "it": "Squadra",
+        "en": "Team"
+      },
+      "from": {
+        "it": "squadra stabile",
+        "en": "a stable team"
+      },
+      "to": {
+        "it": "uscita della direttrice finanziaria a inizio 2027",
+        "en": "the CFO leaving in early 2027"
+      },
+      "note": {
+        "it": "Cambio nella guida finanziaria.",
+        "en": "A finance leadership change."
+      }
+    }
+  ],
+  "dictionary": {
+    "w": 12301,
+    "p": 288,
+    "n": 110,
+    "u": 82
+  },
+  "file": "UNP_2026Q3.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}

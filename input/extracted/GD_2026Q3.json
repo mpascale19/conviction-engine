@@ -1,0 +1,218 @@
+{
+  "ticker": "GD",
+  "quarter": "T3 '26",
+  "call_date": "2026-10-30",
+  "tone": 90,
+  "tone_why": {
+    "it": "Trimestre «splendido», nelle parole di Phebe Novakovic alla sua ultima call da amministratrice delegata, per il gruppo della difesa e dei jet d'affari Gulfstream. Ricavi +12,9% a 14,6 miliardi di dollari, utile per azione +15,7% a 4,49 $ (37 centesimi sopra le attese) e ordini storici per quasi 99 miliardi, con il portafoglio ordini raddoppiato a un record di 220 miliardi grazie ai sottomarini Columbia e Virginia. Cantieri navali più produttivi, ordini Gulfstream +30% nell'anno e cassa libera eccellente. Guida annua alzata per la terza volta. Unica cautela: i clienti del Medio Oriente rinviano gli ordini e un vuoto tra due modelli di jet nel 2027.",
+    "en": "A \"splendid\" quarter, in Phebe Novakovic's words on her last call as CEO, for the defense and Gulfstream business jet group. Revenue +12.9% to $14.6 billion, EPS +15.7% to $4.49 (37 cents above consensus) and historic orders of nearly $99 billion, doubling backlog to a record $220 billion on Columbia and Virginia submarines. More productive shipyards, Gulfstream orders +30% this year and excellent free cash flow. Full-year guidance raised for the third time. Only caution: Middle East customers delaying orders and a gap between two jet models in 2027."
+  },
+  "guidance": [
+    {
+      "metric": {
+        "it": "Utile per azione 2026",
+        "en": "2026 EPS"
+      },
+      "value": {
+        "it": "17,20-17,30 $ (prima 16,80-16,90)",
+        "en": "$17.20-17.30 (previously $16.80-16.90)"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Ricavi 2026",
+        "en": "2026 revenue"
+      },
+      "value": {
+        "it": "56,5-56,8 miliardi di dollari, margine operativo circa 10,5%",
+        "en": "$56.5-56.8 billion, operating margin about 10.5%"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Conversione della cassa libera 2026",
+        "en": "2026 free cash flow conversion"
+      },
+      "value": {
+        "it": "circa 105% dell'utile, con possibile rialzo",
+        "en": "about 105% of net earnings, with possible upside"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Investimenti 2026",
+        "en": "2026 capex"
+      },
+      "value": {
+        "it": "3,5-4% dei ricavi, forte aumento nel quarto trimestre",
+        "en": "3.5-4% of sales, a big Q4 ramp"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Interessi netti 2026",
+        "en": "2026 net interest expense"
+      },
+      "value": {
+        "it": "circa 215 milioni",
+        "en": "about $215 million"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Consegne Gulfstream",
+        "en": "Gulfstream deliveries"
+      },
+      "value": {
+        "it": "200 aerei nel 2030",
+        "en": "200 aircraft in 2030"
+      },
+      "direction": "prima"
+    }
+  ],
+  "qa": [
+    {
+      "question": {
+        "it": "Il margine navale record è sostenibile?",
+        "en": "Is the record Marine margin sustainable?"
+      },
+      "answer_summary": {
+        "it": "In parte è un recupero una tantum; come base si guardi a circa il 7,5%, con margini in crescita.",
+        "en": "Partly a one-time catch-up; use about 7.5% as the baseline, with room to grow."
+      },
+      "directness": 5
+    },
+    {
+      "question": {
+        "it": "Quali sono le prospettive di consegne Gulfstream?",
+        "en": "What is the Gulfstream delivery outlook?"
+      },
+      "answer_summary": {
+        "it": "200 consegne nel 2030; oltre servirebbero nuovi investimenti, se la domanda lo richiederà.",
+        "en": "200 deliveries in 2030; beyond that would need new investment, if demand calls for it."
+      },
+      "directness": 5
+    },
+    {
+      "question": {
+        "it": "Come cambierà l'allocazione del capitale con un bilancio così solido?",
+        "en": "How will capital allocation change with such a strong balance sheet?"
+      },
+      "answer_summary": {
+        "it": "Investimenti elevati anche nel 2027, dividendo e riacquisti solo per coprire la diluizione.",
+        "en": "Capex stays elevated in 2027, the dividend, and buybacks only to offset dilution."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Farete acquisizioni nella nuova tecnologia per la difesa?",
+        "en": "Will you buy into new defense tech?"
+      },
+      "answer_summary": {
+        "it": "Non si parla di acquisizioni; uscire dalla propria corsia aumenta i rischi.",
+        "en": "M&A is never discussed; getting out of your lane increases risk."
+      },
+      "directness": 2
+    },
+    {
+      "question": {
+        "it": "La crescita navale continuerà allo stesso ritmo?",
+        "en": "Will Marine growth continue at the same pace?"
+      },
+      "answer_summary": {
+        "it": "Crescita robusta, forse non al ritmo di circa 2 miliardi l'anno; dettagli a gennaio.",
+        "en": "Robust growth, maybe not at about $2 billion a year; details in January."
+      },
+      "directness": 3
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {
+        "it": "Portafoglio ordini",
+        "en": "Backlog"
+      },
+      "from": {
+        "it": "portafoglio in crescita",
+        "en": "a growing backlog"
+      },
+      "to": {
+        "it": "record di 220 miliardi, raddoppiato in un anno",
+        "en": "a record $220 billion, doubled in a year"
+      },
+      "note": {
+        "it": "Visibilità per molti anni.",
+        "en": "Visibility for many years."
+      }
+    },
+    {
+      "topic": {
+        "it": "Cantieri",
+        "en": "Shipyards"
+      },
+      "from": {
+        "it": "problemi di produttività",
+        "en": "productivity problems"
+      },
+      "to": {
+        "it": "produzione +30% e migliaia di nuovi operai",
+        "en": "output +30% and thousands of new shipbuilders"
+      },
+      "note": {
+        "it": "I cantieri recuperano.",
+        "en": "The shipyards recover."
+      }
+    },
+    {
+      "topic": {
+        "it": "Guida",
+        "en": "Leadership"
+      },
+      "from": {
+        "it": "Phebe Novakovic amministratrice delegata",
+        "en": "Phebe Novakovic as CEO"
+      },
+      "to": {
+        "it": "Danny Deep alla guida, Novakovic presidente esecutiva",
+        "en": "Danny Deep in charge, Novakovic as executive chair"
+      },
+      "note": {
+        "it": "Passaggio ordinato.",
+        "en": "An orderly handoff."
+      }
+    },
+    {
+      "topic": {
+        "it": "Gulfstream",
+        "en": "Gulfstream"
+      },
+      "from": {
+        "it": "nuovi modelli da avviare",
+        "en": "new models to ramp"
+      },
+      "to": {
+        "it": "famiglia di jet rinnovata che spinge la domanda",
+        "en": "a renewed jet family driving demand"
+      },
+      "note": {
+        "it": "La strategia di prodotto paga.",
+        "en": "The product strategy pays off."
+      }
+    }
+  ],
+  "dictionary": {
+    "w": 6574,
+    "p": 111,
+    "n": 26,
+    "u": 63
+  },
+  "file": "GD_2026Q3.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}

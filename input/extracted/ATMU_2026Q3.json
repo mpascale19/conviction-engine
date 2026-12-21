@@ -1,0 +1,218 @@
+{
+  "ticker": "ATMU",
+  "quarter": "T3 '26",
+  "call_date": "2026-11-06",
+  "tone": 76,
+  "tone_why": {
+    "it": "Buon trimestre per il produttore di filtri per motori (marchio Fleetguard) e ora anche per impianti industriali. Ricavi +14% a 510 milioni di dollari grazie all'acquisizione di Cook Filter e a una crescita organica del 5% al netto dei rimborsi dei dazi, margine EBITDA stabile al 20,4%, utile rettificato 0,77 $ per azione (+12%) e cassa libera in forte aumento. Alzate le guide di ricavi e utile per azione, debito ridotto e nuovo piano di riacquisti da 300 milioni. Pesano un mercato dei ricambi ancora piatto, il resto del mondo frenato dal conflitto in Medio Oriente e costi delle materie prime in salita.",
+    "en": "A good quarter for the engine filter maker (Fleetguard brand), now also in industrial filtration. Revenue +14% to $510 million thanks to the Cook Filter acquisition and 5% organic growth excluding tariff refunds, EBITDA margin steady at 20.4%, adjusted EPS $0.77 (+12%) and sharply higher free cash flow. Revenue and EPS guidance raised, debt reduced and a new $300 million buyback. A still flat aftermarket, the rest of the world hit by the Middle East conflict and rising raw material costs weigh."
+  },
+  "guidance": [
+    {
+      "metric": {
+        "it": "Ricavi 2026",
+        "en": "2026 revenue"
+      },
+      "value": {
+        "it": "2,01-2,035 miliardi di dollari, circa +15%",
+        "en": "$2.01-2.035 billion, about +15%"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Ricavi Power Solutions",
+        "en": "Power Solutions revenue"
+      },
+      "value": {
+        "it": "1,85-1,87 miliardi, circa +5,5%",
+        "en": "$1.85-1.87 billion, about +5.5%"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Ricavi Industrial Solutions",
+        "en": "Industrial Solutions revenue"
+      },
+      "value": {
+        "it": "160-165 milioni",
+        "en": "$160-165 million"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Margine EBITDA rettificato 2026",
+        "en": "2026 adjusted EBITDA margin"
+      },
+      "value": {
+        "it": "19,75-20,25%",
+        "en": "19.75-20.25%"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Utile per azione rettificato 2026",
+        "en": "2026 adjusted EPS"
+      },
+      "value": {
+        "it": "2,90-3,05 $",
+        "en": "$2.90-3.05"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Riacquisti",
+        "en": "Buybacks"
+      },
+      "value": {
+        "it": "nuovo programma da 300 milioni, riacquisti in aumento",
+        "en": "a new $300 million program, more buybacks"
+      },
+      "direction": "prima"
+    }
+  ],
+  "qa": [
+    {
+      "question": {
+        "it": "Il primo impianto rallenterà nel 2027?",
+        "en": "Will first-fit slow in 2027?"
+      },
+      "answer_summary": {
+        "it": "Forte fino al primo semestre 2027, con incertezza sulle nuove regole ambientali; nessun limite di fornitura.",
+        "en": "Strong through the first half of 2027, with uncertainty over new emissions rules; no supply constraints."
+      },
+      "directness": 3
+    },
+    {
+      "question": {
+        "it": "Tutta la cassa andrà ai riacquisti?",
+        "en": "Will all cash go to buybacks?"
+      },
+      "answer_summary": {
+        "it": "La maggior parte, dato il debito già ridotto, salvo acquisizioni che restano la priorità.",
+        "en": "Most of it, with debt already reduced, unless acquisitions, which remain the priority."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Come gestirete prezzi e costi con l'inflazione?",
+        "en": "How will you manage price and cost with inflation?"
+      },
+      "answer_summary": {
+        "it": "Rimborsi dei dazi restituiti ai clienti; prezzi sopra i costi nell'anno e nuovi aumenti se servono.",
+        "en": "Tariff refunds returned to customers; price above cost for the year and new increases if needed."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Quando ripartirà il mercato dei ricambi?",
+        "en": "When will the aftermarket recover?"
+      },
+      "answer_summary": {
+        "it": "Non ancora: Nord America piatto, resto del mondo frenato dal Medio Oriente, America Latina in crescita.",
+        "en": "Not yet: North America flat, rest of world held back by the Middle East, Latin America growing."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Perché il margine del quarto trimestre è previsto più basso?",
+        "en": "Why is the Q4 margin expected lower?"
+      },
+      "answer_summary": {
+        "it": "Costi di input in salita e meno ore lavorate a fine anno, un calo stagionale abituale.",
+        "en": "Rising input costs and fewer hours at year-end, a usual seasonal dip."
+      },
+      "directness": 5
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {
+        "it": "Debito",
+        "en": "Debt"
+      },
+      "from": {
+        "it": "riduzione della leva dopo l'acquisizione",
+        "en": "deleveraging after the acquisition"
+      },
+      "to": {
+        "it": "obiettivo raggiunto, debito «al livello giusto»",
+        "en": "target met, debt \"at about the right level\""
+      },
+      "note": {
+        "it": "Si passa ai riacquisti.",
+        "en": "Shifting to buybacks."
+      }
+    },
+    {
+      "topic": {
+        "it": "Industriale",
+        "en": "Industrial"
+      },
+      "from": {
+        "it": "integrazione di Cook Filter",
+        "en": "integrating Cook Filter"
+      },
+      "to": {
+        "it": "investimenti per crescere: camera bianca HEPA e nuovo stabilimento in Florida",
+        "en": "growth investment: a HEPA clean room and a new Florida plant"
+      },
+      "note": {
+        "it": "Dalla fusione alla crescita.",
+        "en": "From integration to growth."
+      }
+    },
+    {
+      "topic": {
+        "it": "Primo impianto",
+        "en": "First-fit"
+      },
+      "from": {
+        "it": "mercato in calo",
+        "en": "a declining market"
+      },
+      "to": {
+        "it": "forte ripresa ciclica di camion pesanti e medi",
+        "en": "a strong cyclical recovery in heavy and medium trucks"
+      },
+      "note": {
+        "it": "Il ciclo gira a favore.",
+        "en": "The cycle turns favorable."
+      }
+    },
+    {
+      "topic": {
+        "it": "Dazi",
+        "en": "Tariffs"
+      },
+      "from": {
+        "it": "costi dei dazi da trasferire",
+        "en": "tariff costs to pass on"
+      },
+      "to": {
+        "it": "rimborsi da restituire ai clienti",
+        "en": "refunds to return to customers"
+      },
+      "note": {
+        "it": "Neutralità sui dazi mantenuta.",
+        "en": "Tariff neutrality kept."
+      }
+    }
+  ],
+  "dictionary": {
+    "w": 4746,
+    "p": 122,
+    "n": 28,
+    "u": 36
+  },
+  "file": "ATMU_2026Q3.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}

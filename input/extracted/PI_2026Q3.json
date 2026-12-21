@@ -1,0 +1,207 @@
+{
+  "ticker": "PI",
+  "quarter": "T3 '26",
+  "call_date": "2026-10-28",
+  "tone": 78,
+  "tone_why": {
+    "it": "Trimestre record per il produttore di chip RFID (le etichette radio sui prodotti). Ricavi record di 112,1 milioni di dollari (+17%) e chip per etichette a 97,3 milioni (+24%), trainati dal nuovo chip M800, dalla vendita al dettaglio e dalla logistica; utile rettificato 0,69 $ per azione. La domanda supera la capacità di lavorazione finale dei wafer, che verrà potenziata per almeno due trimestri, e gli ordini arrivano già al primo trimestre 2027. Guida per il quarto trimestre +14% sull'anno con margine in aumento; pesano il calo dei lettori per ritardi di progetto e il software ancora in prova.",
+    "en": "A record quarter for the RFID chip maker (radio tags on products). Record revenue of $112.1 million (+17%) and endpoint ICs at $97.3 million (+24%), driven by the new M800 chip, retail and logistics; adjusted EPS $0.69. Demand exceeds back-end wafer processing capacity, which will be ramped for at least two more quarters, and orders already reach into Q1 2027. Q4 guidance +14% year on year with rising margins; readers dip on project timing and software is still in beta."
+  },
+  "guidance": [
+    {
+      "metric": {
+        "it": "Ricavi quarto trimestre",
+        "en": "Q4 revenue"
+      },
+      "value": {
+        "it": "104-107 milioni di dollari, +14% sull'anno al punto medio",
+        "en": "$104-107 million, +14% year on year at the midpoint"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "EBITDA rettificato quarto trimestre",
+        "en": "Q4 adjusted EBITDA"
+      },
+      "value": {
+        "it": "19,2-20,7 milioni; utile per azione 0,55-0,60 $",
+        "en": "$19.2-20.7 million; EPS $0.55-0.60"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Margine lordo quarto trimestre",
+        "en": "Q4 gross margin"
+      },
+      "value": {
+        "it": "circa +100 punti base sul trimestre",
+        "en": "about +100 basis points sequentially"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Sistemi quarto trimestre",
+        "en": "Q4 systems revenue"
+      },
+      "value": {
+        "it": "in calo sul trimestre per ritardi di progetto, recupero a inizio 2027",
+        "en": "down sequentially on project timing, recovering in early 2027"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Investimenti 2027",
+        "en": "2027 capex"
+      },
+      "value": {
+        "it": "in aumento dal primo trimestre, in linea col modello di lungo periodo",
+        "en": "stepping up from Q1, in line with the long-term model"
+      },
+      "direction": "prima"
+    }
+  ],
+  "qa": [
+    {
+      "question": {
+        "it": "Perché la stagionalità del quarto trimestre è più favorevole?",
+        "en": "Why is Q4 seasonality more favorable?"
+      },
+      "answer_summary": {
+        "it": "Ordini forti con rapporto ordini/fatturato sopra uno: dettaglio, logistica, M800 e ritorno dei chip speciali.",
+        "en": "Strong bookings with book-to-bill above one: retail, logistics, M800 and returning specialty chips."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Avreste spedito di più senza i limiti di capacità?",
+        "en": "Would you have shipped more without capacity limits?"
+      },
+      "answer_summary": {
+        "it": "Il collo di bottiglia è nelle fasi di lavorazione finale acquistate da terzi; si investe per possederne alcune.",
+        "en": "The bottleneck is in back-end steps bought from third parties; investing to own some of them."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Quando il software genererà ricavi?",
+        "en": "When will software generate revenue?"
+      },
+      "answer_summary": {
+        "it": "Il rilascio completo è questione di mesi; ricavi modesti nel 2027 all'inizio.",
+        "en": "General availability is months away; modest revenue in 2027 at first."
+      },
+      "directness": 3
+    },
+    {
+      "question": {
+        "it": "Siete sicuri di evitare un altro calo nel primo trimestre?",
+        "en": "Are you confident of avoiding another Q1 drop?"
+      },
+      "answer_summary": {
+        "it": "Il chip personalizzato dà più visibilità sulle scorte; «dobbiamo dimostrarlo» nel primo trimestre 2027.",
+        "en": "The custom chip gives more inventory visibility; \"we have to prove it\" in Q1 2027."
+      },
+      "directness": 3
+    },
+    {
+      "question": {
+        "it": "Come andrà il passaporto digitale di prodotto europeo?",
+        "en": "How is the EU digital product passport progressing?"
+      },
+      "answer_summary": {
+        "it": "Come previsto: RFID approvato come supporto dati, ma l'entrata in vigore è attesa intorno al 2029.",
+        "en": "As expected: RFID approved as a data carrier, but enforcement is expected around 2029."
+      },
+      "directness": 4
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {
+        "it": "Offerta",
+        "en": "Supply"
+      },
+      "from": {
+        "it": "scorte in eccesso nei canali",
+        "en": "excess channel inventory"
+      },
+      "to": {
+        "it": "domanda superiore alla capacità produttiva",
+        "en": "demand above production capacity"
+      },
+      "note": {
+        "it": "Si passa dall'eccesso alla scarsità.",
+        "en": "From glut to shortage."
+      }
+    },
+    {
+      "topic": {
+        "it": "Posizionamento",
+        "en": "Positioning"
+      },
+      "from": {
+        "it": "produttore di chip RFID",
+        "en": "an RFID chip maker"
+      },
+      "to": {
+        "it": "«Physical Intelligence»: dati affidabili sugli oggetti per l'IA aziendale",
+        "en": "\"Physical Intelligence\": trusted item data for enterprise AI"
+      },
+      "note": {
+        "it": "Nuovo racconto legato all'IA.",
+        "en": "A new AI-linked story."
+      }
+    },
+    {
+      "topic": {
+        "it": "Alimentare",
+        "en": "Food"
+      },
+      "from": {
+        "it": "settore emergente",
+        "en": "an emerging sector"
+      },
+      "to": {
+        "it": "due nuovi grandi clienti e risultati di Kroger come prova",
+        "en": "two new large logos and Kroger's results as proof"
+      },
+      "note": {
+        "it": "Il mercato alimentare prende forma.",
+        "en": "The food market takes shape."
+      }
+    },
+    {
+      "topic": {
+        "it": "Prezzi",
+        "en": "Pricing"
+      },
+      "from": {
+        "it": "riduzioni annuali dei prezzi",
+        "en": "annual price cuts"
+      },
+      "to": {
+        "it": "costi in aumento da trasferire ai clienti se necessario",
+        "en": "rising costs to be passed on if needed"
+      },
+      "note": {
+        "it": "Più potere sui prezzi.",
+        "en": "More pricing power."
+      }
+    }
+  ],
+  "dictionary": {
+    "w": 5652,
+    "p": 107,
+    "n": 57,
+    "u": 56
+  },
+  "file": "PI_2026Q3.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}

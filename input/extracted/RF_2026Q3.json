@@ -1,0 +1,218 @@
+{
+  "ticker": "RF",
+  "quarter": "T3 '26",
+  "call_date": "2026-10-16",
+  "tone": 72,
+  "tone_why": {
+    "it": "Trimestre regolare e solido per questa banca regionale del Sud-Est americano. Utile rettificato 0,73 $ per azione, rendimento sul patrimonio tangibile del 22%, margine d'interesse in salita al 3,68% con costo dei depositi quasi fermo, e record nei mercati dei capitali e nei servizi di tesoreria. Il credito migliora: perdite nette scese allo 0,29% e crediti problematici in calo. Le guide annuali sono confermate e il margine dovrebbe salire ancora nel quarto trimestre. Pesano i depositi in lieve calo, prestiti in crescita più lenta, commissioni verso la parte bassa della forchetta e capitale ridotto dal rialzo dei tassi.",
+    "en": "A steady, solid quarter for this Southeastern US regional bank. Adjusted EPS $0.73, a 22% return on tangible equity, net interest margin up to 3.68% with deposit costs nearly flat, and records in capital markets and treasury management. Credit improves: net charge-offs down to 0.29% and criticized loans lower. Full-year guidance is reaffirmed and the margin should rise again in Q4. Slightly lower deposits, slower loan growth, fees toward the low end of the range and capital dented by higher rates weigh."
+  },
+  "guidance": [
+    {
+      "metric": {
+        "it": "Margine d'interesse netto quarto trimestre",
+        "en": "Q4 net interest income"
+      },
+      "value": {
+        "it": "+1-2%, margine circa 3,70%",
+        "en": "+1-2%, margin about 3.70%"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Prestiti e depositi medi 2026",
+        "en": "2026 average loans and deposits"
+      },
+      "value": {
+        "it": "crescita bassa a una cifra",
+        "en": "low-single-digit growth"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Ricavi da commissioni 2026",
+        "en": "2026 adjusted fee income"
+      },
+      "value": {
+        "it": "+3-5%, verso la parte bassa",
+        "en": "+3-5%, toward the low end"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Costi rettificati 2026",
+        "en": "2026 adjusted expenses"
+      },
+      "value": {
+        "it": "+1,5-3,5% con leva operativa positiva",
+        "en": "+1.5-3.5% with positive operating leverage"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Perdite nette su crediti 2026",
+        "en": "2026 net charge-offs"
+      },
+      "value": {
+        "it": "0,40-0,50%, verso la parte bassa",
+        "en": "40-50 basis points, toward the low end"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Mercati dei capitali quarto trimestre",
+        "en": "Q4 capital markets"
+      },
+      "value": {
+        "it": "90-105 milioni di dollari",
+        "en": "$90-105 million"
+      },
+      "direction": "confermata"
+    }
+  ],
+  "qa": [
+    {
+      "question": {
+        "it": "Come manterrete il margine migliore del settore?",
+        "en": "How will you keep a peer-leading margin?"
+      },
+      "answer_summary": {
+        "it": "Crescendo i depositi senza interessi; in caso di bisogno ci sono 16 miliardi fuori bilancio da riportare in banca.",
+        "en": "By growing non-interest-bearing deposits; if needed, $16 billion off balance sheet can be brought back."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Il capitale è sceso sotto l'obiettivo con Basilea III?",
+        "en": "Is capital below target under Basel III?"
+      },
+      "answer_summary": {
+        "it": "No: 10,8% oggi, circa 10% con Basilea III, sopra l'obiettivo; si generano 50 punti base a trimestre.",
+        "en": "No: 10.8% today, about 10% with Basel III, above target; 50 basis points generated each quarter."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "I tassi alti frenano la domanda di prestiti?",
+        "en": "Are high rates curbing loan demand?"
+      },
+      "answer_summary": {
+        "it": "Produzione +60% sull'anno; l'effetto si vede solo nell'immobiliare per investimento.",
+        "en": "Production +60% year on year; the effect is visible only in investor real estate."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Ci sono segnali di peggioramento del credito?",
+        "en": "Any signs of credit erosion?"
+      },
+      "answer_summary": {
+        "it": "Stabilità attesa; un po' di debolezza nel residenziale in affitto in Texas e attenzione agli uffici.",
+        "en": "Stability expected; some weakness in Texas multifamily and attention on office."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Quando sarà completata la nuova piattaforma dei depositi? E le acquisizioni?",
+        "en": "When will the new deposit platform be done? And M&A?"
+      },
+      "answer_summary": {
+        "it": "Migrazione dei clienti nel 2027, fine tra secondo e terzo trimestre; nessun interesse ad acquisire banche per ora.",
+        "en": "Customer conversion in 2027, ending between Q2 and Q3; no interest in bank M&A for now."
+      },
+      "directness": 5
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {
+        "it": "Tassi",
+        "en": "Rates"
+      },
+      "from": {
+        "it": "ciclo di tagli dei tassi",
+        "en": "a rate-cutting cycle"
+      },
+      "to": {
+        "it": "ciclo di rialzi con sensibilità neutrale",
+        "en": "a hiking cycle with neutral sensitivity"
+      },
+      "note": {
+        "it": "Il bilancio è pronto ai rialzi.",
+        "en": "The balance sheet is ready for hikes."
+      }
+    },
+    {
+      "topic": {
+        "it": "Credito",
+        "en": "Credit"
+      },
+      "from": {
+        "it": "portafogli problematici da sistemare",
+        "en": "problem portfolios to fix"
+      },
+      "to": {
+        "it": "credito come punto di forza, perdite verso la parte bassa",
+        "en": "credit as a strength, losses toward the low end"
+      },
+      "note": {
+        "it": "Meno preoccupazioni sul credito.",
+        "en": "Fewer credit worries."
+      }
+    },
+    {
+      "topic": {
+        "it": "Tecnologia",
+        "en": "Technology"
+      },
+      "from": {
+        "it": "modernizzazione dei sistemi",
+        "en": "systems modernization"
+      },
+      "to": {
+        "it": "più spesa per la difesa informatica contro l'IA avanzata",
+        "en": "more spending on cyber defense against frontier AI"
+      },
+      "note": {
+        "it": "Nuova voce di costo.",
+        "en": "A new cost item."
+      }
+    },
+    {
+      "topic": {
+        "it": "Commissioni",
+        "en": "Fees"
+      },
+      "from": {
+        "it": "crescita delle commissioni",
+        "en": "fee growth"
+      },
+      "to": {
+        "it": "record nei mercati dei capitali ma guida verso la parte bassa",
+        "en": "records in capital markets but guidance toward the low end"
+      },
+      "note": {
+        "it": "Ottimismo moderato.",
+        "en": "Moderate optimism."
+      }
+    }
+  ],
+  "dictionary": {
+    "w": 7721,
+    "p": 143,
+    "n": 59,
+    "u": 68
+  },
+  "file": "RF_2026Q3.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}

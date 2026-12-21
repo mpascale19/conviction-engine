@@ -1,0 +1,196 @@
+{
+  "ticker": "CNX",
+  "quarter": "T3 '26",
+  "call_date": "2026-10-29",
+  "tone": 52,
+  "tone_why": {
+    "it": "Call breve, solo domande e risposte, per questo produttore di gas naturale degli Appalachi. Il quadro locale è debole: prezzi del gas nella regione a volte sotto 1 dollaro, differenziali più ampi del previsto e qualche produzione sospesa; la direzione prevede di restare in «modalità di mantenimento» anche nel 2027, aiutata da molte coperture sui prezzi. Toni sobri e risposte brevi, nessun commento sull'uscita del direttore finanziario. Restano positivi l'ottimismo sulla domanda di gas di lungo periodo (IA, data center), un'inflazione quasi nulla e forti riacquisti di azioni anche con il debito.",
+    "en": "A short, Q&A-only call for this Appalachian natural gas producer. The local backdrop is weak: in-basin gas prices at times below $1, wider-than-expected differentials and some curtailments; management expects to stay in \"maintenance mode\" into 2027, helped by heavy hedging. Sober tone and brief answers, no comment on the CFO's departure. Long-term optimism on gas demand (AI, data centers), near-zero inflation and heavy buybacks, partly debt-funded, remain positives."
+  },
+  "guidance": [
+    {
+      "metric": {
+        "it": "Produzione 2027",
+        "en": "2027 production"
+      },
+      "value": {
+        "it": "modalità di mantenimento, salvo segnali di prezzo migliori",
+        "en": "maintenance mode, unless prices improve"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Investimenti in infrastrutture",
+        "en": "Infrastructure capex"
+      },
+      "value": {
+        "it": "circa 25 milioni di dollari l'anno, più o meno",
+        "en": "about $25 million a year, plus or minus"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Efficienza del capitale",
+        "en": "Capital efficiency"
+      },
+      "value": {
+        "it": "0,85-0,90 $ per unità prodotta tra perforazione e infrastrutture",
+        "en": "$0.85-0.90 per unit including drilling and infrastructure"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Programma di sviluppo",
+        "en": "Development plan"
+      },
+      "value": {
+        "it": "Marcellus nel sud-ovest della Pennsylvania fino a fine decennio, poi Utica profondo",
+        "en": "SW Pennsylvania Marcellus to the end of the decade, then deep Utica"
+      },
+      "direction": "prima"
+    }
+  ],
+  "qa": [
+    {
+      "question": {
+        "it": "Cosa significa l'attuale prezzo del gas per il 2027?",
+        "en": "What do current gas prices mean for 2027?"
+      },
+      "answer_summary": {
+        "it": "Mantenimento della produzione; le coperture mettono CNX in una posizione migliore di altri.",
+        "en": "Maintenance production; hedges put CNX in better shape than others."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Cosa pensate della grande fusione nel bacino e delle acquisizioni?",
+        "en": "What about the big in-basin merger and M&A?"
+      },
+      "answer_summary": {
+        "it": "Nessun commento sugli altri; le acquisizioni si confrontano con i riacquisti, oggi molto attraenti.",
+        "en": "No comment on others; deals are tested against buybacks, very attractive today."
+      },
+      "directness": 2
+    },
+    {
+      "question": {
+        "it": "State vedendo inflazione?",
+        "en": "Are you seeing inflation?"
+      },
+      "answer_summary": {
+        "it": "Solo su gasolio e acciaio, con un impatto inferiore all'1% degli investimenti.",
+        "en": "Only on diesel and steel, with an impact below 1% of capex."
+      },
+      "directness": 5
+    },
+    {
+      "question": {
+        "it": "Perché il differenziale del gas è stato più ampio?",
+        "en": "Why was the gas differential wider?"
+      },
+      "answer_summary": {
+        "it": "Due terzi della produzione è venduta in regione, debole per meteo e domanda; brevi sospensioni.",
+        "en": "Two-thirds of output is sold in-basin, weak on weather and demand; brief curtailments."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Ci sono accordi di vendita diretta ai data center?",
+        "en": "Any direct sales deals with data centers?"
+      },
+      "answer_summary": {
+        "it": "Discussioni in corso, ma senza un premio sufficiente non conviene vincolarsi; nessuna data.",
+        "en": "Talks under way, but without enough premium it is not worth locking in; no timeline."
+      },
+      "directness": 3
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {
+        "it": "Prezzi del gas",
+        "en": "Gas prices"
+      },
+      "from": {
+        "it": "mercato equilibrato",
+        "en": "a balanced market"
+      },
+      "to": {
+        "it": "prezzi regionali sotto 1 dollaro e sospensioni",
+        "en": "in-basin prices below $1 and curtailments"
+      },
+      "note": {
+        "it": "Il mercato locale si indebolisce.",
+        "en": "The local market weakens."
+      }
+    },
+    {
+      "topic": {
+        "it": "Crescita",
+        "en": "Growth"
+      },
+      "from": {
+        "it": "crescita legata alla domanda futura",
+        "en": "growth tied to future demand"
+      },
+      "to": {
+        "it": "crescita per azione tramite riacquisti",
+        "en": "per-share growth via buybacks"
+      },
+      "note": {
+        "it": "Disciplina invece di volumi.",
+        "en": "Discipline over volume."
+      }
+    },
+    {
+      "topic": {
+        "it": "Squadra",
+        "en": "Team"
+      },
+      "from": {
+        "it": "direttore finanziario stabile",
+        "en": "a stable CFO"
+      },
+      "to": {
+        "it": "nuovo direttore finanziario interno, nessun commento sull'uscita",
+        "en": "a new in-house CFO, no comment on the exit"
+      },
+      "note": {
+        "it": "Cambio non spiegato.",
+        "en": "An unexplained change."
+      }
+    },
+    {
+      "topic": {
+        "it": "Formato",
+        "en": "Format"
+      },
+      "from": {
+        "it": "presentazione e domande",
+        "en": "presentation and Q&A"
+      },
+      "to": {
+        "it": "solo domande, commenti preparati pubblicati prima",
+        "en": "Q&A only, prepared remarks posted beforehand"
+      },
+      "note": {
+        "it": "Comunicazione più essenziale.",
+        "en": "More minimal communication."
+      }
+    }
+  ],
+  "dictionary": {
+    "w": 2373,
+    "p": 23,
+    "n": 23,
+    "u": 26
+  },
+  "file": "CNX_2026Q3.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}

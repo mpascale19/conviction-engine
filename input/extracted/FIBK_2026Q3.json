@@ -1,0 +1,207 @@
+{
+  "ticker": "FIBK",
+  "quarter": "T3 '26",
+  "call_date": "2026-10-22",
+  "tone": 55,
+  "tone_why": {
+    "it": "Trimestre di transizione per questa banca regionale delle Montagne Rocciose, che da due anni ristruttura il bilancio. Margine d'interesse in crescita per il decimo trimestre di fila (3,55%), più depositi senza interessi e 2 milioni di azioni riacquistate. Ma l'utile scende a 0,65 $ per azione (0,87 nel trimestre prima, gonfiato dalla vendita di filiali), i prestiti calano di 296 milioni e continueranno a calare nel quarto trimestre, la guida sui depositi è un po' più bassa e i crediti problematici non migliorano più. Molte risposte rimandano alla guida 2027 di gennaio.",
+    "en": "A transition quarter for this Rocky Mountain regional bank, which has been restructuring its balance sheet for two years. Net interest margin rose for the tenth straight quarter (3.55%), non-interest-bearing deposits grew and 2 million shares were bought back. But EPS fell to $0.65 (from $0.87, inflated by a branch sale), loans fell $296 million and will keep falling in Q4, the deposit guide was trimmed and criticized loans stopped improving. Many answers defer to January's 2027 guidance."
+  },
+  "guidance": [
+    {
+      "metric": {
+        "it": "Depositi 2026",
+        "en": "2026 deposits"
+      },
+      "value": {
+        "it": "guida leggermente ridotta, circa stabili su base comparabile",
+        "en": "guide trimmed slightly, roughly flat on a like-for-like basis"
+      },
+      "direction": "ridotta"
+    },
+    {
+      "metric": {
+        "it": "Margine d'interesse netto quarto trimestre",
+        "en": "Q4 net interest income"
+      },
+      "value": {
+        "it": "in crescita, ma con un aumento del margine più piccolo che nel terzo trimestre",
+        "en": "growing, but with a smaller margin gain than in Q3"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Prestiti quarto trimestre",
+        "en": "Q4 loans"
+      },
+      "value": {
+        "it": "in calo per rimborsi rinviati e uscita da crediti fuori mercato",
+        "en": "declining on delayed payoffs and exits from out-of-market credits"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Costi",
+        "en": "Expenses"
+      },
+      "value": {
+        "it": "nessun investimento aggiuntivo necessario; normale inflazione; due filiali in Colorado nel 2027",
+        "en": "no step-up in investment needed; normal inflation; two Colorado branches in 2027"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Riacquisti di azioni",
+        "en": "Share buybacks"
+      },
+      "value": {
+        "it": "ancora attivi, senza obiettivo trimestrale",
+        "en": "still active, with no quarterly target"
+      },
+      "direction": "confermata"
+    }
+  ],
+  "qa": [
+    {
+      "question": {
+        "it": "Cosa dà fiducia sulla crescita dei depositi nel quarto trimestre?",
+        "en": "What gives confidence in Q4 deposit growth?"
+      },
+      "answer_summary": {
+        "it": "Al netto delle filiali vendute e del grande deposito uscito sono circa stabili; crescono quelli senza interessi.",
+        "en": "Excluding branch sales and the large exited deposit they are roughly flat; non-interest-bearing ones are growing."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Il margine può crescere senza far crescere il bilancio?",
+        "en": "Can NII grow without balance sheet growth?"
+      },
+      "answer_summary": {
+        "it": "Sì: al netto delle filiali vendute è già in crescita, grazie al riprezzamento degli attivi.",
+        "en": "Yes: adjusted for branch sales it is already growing, thanks to asset repricing."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Quanti riacquisti nel 2027?",
+        "en": "How much buyback in 2027?"
+      },
+      "answer_summary": {
+        "it": "Nessun obiettivo: si resta attivi finché il capitale è in eccesso, ma la crescita del bilancio ha la precedenza.",
+        "en": "No target: they stay active while capital is in excess, but balance sheet growth comes first."
+      },
+      "directness": 2
+    },
+    {
+      "question": {
+        "it": "I tassi più alti mettono sotto stress i prestiti?",
+        "en": "Are higher rates stressing loans?"
+      },
+      "answer_summary": {
+        "it": "Possono pesare, ma i crediti problematici sono -18% sull'anno e le scadenze sono sottoposte a stress test.",
+        "en": "They can weigh, but criticized loans are down 18% year on year and maturities are stress-tested."
+      },
+      "directness": 3
+    },
+    {
+      "question": {
+        "it": "Ci sarà leva operativa nel 2027 senza crescita?",
+        "en": "Operating leverage in 2027 without growth?"
+      },
+      "answer_summary": {
+        "it": "Nessuna guida, ma il riprezzamento degli attivi e la cassa dei titoli sostengono il margine d'interesse.",
+        "en": "No guidance, but asset repricing and securities cash flows support net interest income."
+      },
+      "directness": 2
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {
+        "it": "Strategia",
+        "en": "Strategy"
+      },
+      "from": {
+        "it": "uscita da mercati e clienti non strategici",
+        "en": "exiting non-strategic markets and clients"
+      },
+      "to": {
+        "it": "organizzazione pronta a crescere senza nuovi investimenti",
+        "en": "an organization ready to grow without new investment"
+      },
+      "note": {
+        "it": "Si passa dal taglio alla crescita.",
+        "en": "Shifting from cutting to growth."
+      }
+    },
+    {
+      "topic": {
+        "it": "Credito",
+        "en": "Credit"
+      },
+      "from": {
+        "it": "forte miglioramento dei crediti problematici",
+        "en": "strong improvement in criticized loans"
+      },
+      "to": {
+        "it": "credito stabile, miglioramento non lineare",
+        "en": "stable credit, non-linear improvement"
+      },
+      "note": {
+        "it": "Il miglioramento rallenta.",
+        "en": "Improvement slows."
+      }
+    },
+    {
+      "topic": {
+        "it": "Depositi",
+        "en": "Deposits"
+      },
+      "from": {
+        "it": "riduzione voluta del bilancio",
+        "en": "a deliberate balance sheet reduction"
+      },
+      "to": {
+        "it": "secondo trimestre di crescita dei depositi senza interessi",
+        "en": "a second quarter of non-interest-bearing deposit growth"
+      },
+      "note": {
+        "it": "Primi segnali di ripresa della raccolta.",
+        "en": "Early signs of funding recovery."
+      }
+    },
+    {
+      "topic": {
+        "it": "Prestiti",
+        "en": "Loans"
+      },
+      "from": {
+        "it": "produzione commerciale in aumento",
+        "en": "rising commercial production"
+      },
+      "to": {
+        "it": "portafoglio sottostante «più vicino a stabile» ma ancora in calo",
+        "en": "the underlying book \"closer to flat\" but still declining"
+      },
+      "note": {
+        "it": "La svolta è attesa ma non datata.",
+        "en": "The turn is expected but undated."
+      }
+    }
+  ],
+  "dictionary": {
+    "w": 5259,
+    "p": 100,
+    "n": 49,
+    "u": 56
+  },
+  "file": "FIBK_2026Q3.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}

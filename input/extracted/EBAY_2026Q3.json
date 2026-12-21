@@ -1,0 +1,218 @@
+{
+  "ticker": "EBAY",
+  "quarter": "T3 '26",
+  "call_date": "2026-10-28",
+  "tone": 80,
+  "tone_why": {
+    "it": "Trimestre forte per il mercato online, con tutti i dati sopra la parte alta della guida. Volume delle transazioni +13% organico a 23,2 miliardi di dollari (quasi +16% con l'acquisizione di Depop), ricavi +11% organici a 3,2 miliardi e utile per azione rettificato +12% a 1,51 $. Trainano le carte collezionabili, auto e ricambi, moda di lusso, la vendita tra privati (+20%) e eBay Live, mentre Depop raddoppia negli Stati Uniti. La guida per il quarto trimestre è più prudente per il confronto difficile con il 2025 e i maggiori investimenti, e si accenna a una ristrutturazione del personale. Restano deboli i mercati internazionali e la commissione media in calo.",
+    "en": "A strong quarter for the online marketplace, with every metric above the top of guidance. GMV +13% organically to $23.2 billion (nearly +16% with the Depop acquisition), revenue +11% organically to $3.2 billion and adjusted EPS +12% to $1.51. Trading cards, motors, luxury fashion, consumer-to-consumer (+20%) and eBay Live lead, while Depop doubles in the US. Q4 guidance is more cautious on a tough 2025 comparison and heavier investment, with a hint of staff restructuring. International markets and a lower take rate remain weak."
+  },
+  "guidance": [
+    {
+      "metric": {
+        "it": "Volume delle transazioni quarto trimestre",
+        "en": "Q4 GMV"
+      },
+      "value": {
+        "it": "23,7-24,1 miliardi di dollari, +12-14% (organico +8-10%)",
+        "en": "$23.7-24.1 billion, +12-14% (organic +8-10%)"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Ricavi quarto trimestre",
+        "en": "Q4 revenue"
+      },
+      "value": {
+        "it": "3,19-3,24 miliardi, +7-9% (organico +5-7%)",
+        "en": "$3.19-3.24 billion, +7-9% (organic +5-7%)"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Utile operativo quarto trimestre",
+        "en": "Q4 non-GAAP operating income"
+      },
+      "value": {
+        "it": "+6-10%, margine 25,7-26,2%",
+        "en": "+6-10%, margin 25.7-26.2%"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Utile per azione quarto trimestre",
+        "en": "Q4 non-GAAP EPS"
+      },
+      "value": {
+        "it": "1,48-1,53 $, +5-9%",
+        "en": "$1.48-1.53, +5-9%"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Riacquisti 2026",
+        "en": "2026 buybacks"
+      },
+      "value": {
+        "it": "circa 2 miliardi; dividendo di 0,31 $ a trimestre",
+        "en": "about $2 billion; a $0.31 quarterly dividend"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Anno 2027",
+        "en": "2027"
+      },
+      "value": {
+        "it": "crescita sana di volumi, ricavi e utili; carte collezionabili in rallentamento",
+        "en": "healthy growth in GMV, revenue and earnings; trading cards moderating"
+      },
+      "direction": "prima"
+    }
+  ],
+  "qa": [
+    {
+      "question": {
+        "it": "Come bilancerete investimenti e margini con attività a commissione più bassa?",
+        "en": "How will you balance investment and margins with lower take-rate businesses?"
+      },
+      "answer_summary": {
+        "it": "Conta l'utile in dollari, non la commissione percentuale; più attività danno durata alla crescita.",
+        "en": "Operating income dollars matter, not the take rate; more businesses make growth durable."
+      },
+      "directness": 3
+    },
+    {
+      "question": {
+        "it": "eBay Live può andare oltre le carte collezionabili?",
+        "en": "Can eBay Live go beyond trading cards?"
+      },
+      "answer_summary": {
+        "it": "Sì: moda, borse, orologi, casa; i venditori Live fanno il doppio sul mercato principale.",
+        "en": "Yes: fashion, handbags, watches, home; Live sellers sell twice as much on the core marketplace."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Come cambierà eBay con gli agenti di intelligenza artificiale?",
+        "en": "How will eBay change with AI agents?"
+      },
+      "answer_summary": {
+        "it": "L'IA già aiuta inserzioni e conversioni; aperti a canali esterni preservando la fiducia.",
+        "en": "AI already helps listing and conversion; open to outside channels while preserving trust."
+      },
+      "directness": 3
+    },
+    {
+      "question": {
+        "it": "Come va la concorrenza nella moda di seconda mano negli Stati Uniti?",
+        "en": "How is competition in US secondhand fashion?"
+      },
+      "answer_summary": {
+        "it": "Mercato non «chi vince prende tutto»: eBay e Depop insieme fanno 9 miliardi, in crescita del 25% circa.",
+        "en": "Not winner-take-all: eBay and Depop together do $9 billion, growing about 25%."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Come accelerare la crescita degli acquirenti al netto delle acquisizioni?",
+        "en": "How to accelerate organic buyer growth?"
+      },
+      "answer_summary": {
+        "it": "Stati Uniti +6%, estero più debole; si punta su vendita tra privati, Live e marketing mirato.",
+        "en": "US +6%, international weaker; the focus is consumer-to-consumer, Live and targeted marketing."
+      },
+      "directness": 3
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {
+        "it": "Portafoglio",
+        "en": "Portfolio"
+      },
+      "from": {
+        "it": "un unico mercato online",
+        "en": "a single marketplace"
+      },
+      "to": {
+        "it": "portafoglio di eBay, Depop, Live, TCGplayer e Goldin",
+        "en": "a portfolio of eBay, Depop, Live, TCGplayer and Goldin"
+      },
+      "note": {
+        "it": "Crescita da più motori.",
+        "en": "Growth from several engines."
+      }
+    },
+    {
+      "topic": {
+        "it": "Seconda mano",
+        "en": "Secondhand"
+      },
+      "from": {
+        "it": "vendita di prodotti usati",
+        "en": "selling used goods"
+      },
+      "to": {
+        "it": "«cambiamento secolare» verso la seconda mano",
+        "en": "a \"secular shift\" toward secondhand"
+      },
+      "note": {
+        "it": "Si cavalca una tendenza strutturale.",
+        "en": "Riding a structural trend."
+      }
+    },
+    {
+      "topic": {
+        "it": "IA",
+        "en": "AI"
+      },
+      "from": {
+        "it": "strumenti di inserzione",
+        "en": "listing tools"
+      },
+      "to": {
+        "it": "IA in inserzioni, spedizioni, moderazione e annunci",
+        "en": "AI in listing, shipping, moderation and ads"
+      },
+      "note": {
+        "it": "L'IA diventa trasversale.",
+        "en": "AI becomes pervasive."
+      }
+    },
+    {
+      "topic": {
+        "it": "Margini",
+        "en": "Margins"
+      },
+      "from": {
+        "it": "crescita dell'utile ad alta cifra",
+        "en": "high earnings growth"
+      },
+      "to": {
+        "it": "più investimenti e crescita dell'utile più lenta nel quarto trimestre",
+        "en": "more investment and slower Q4 earnings growth"
+      },
+      "note": {
+        "it": "Priorità alla crescita.",
+        "en": "Growth takes priority."
+      }
+    }
+  ],
+  "dictionary": {
+    "w": 8924,
+    "p": 191,
+    "n": 36,
+    "u": 75
+  },
+  "file": "EBAY_2026Q3.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}

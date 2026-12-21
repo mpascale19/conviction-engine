@@ -1,0 +1,218 @@
+{
+  "ticker": "GS",
+  "quarter": "T3 '26",
+  "call_date": "2026-10-13",
+  "tone": 82,
+  "tone_why": {
+    "it": "Trimestre molto forte per la banca d'affari. Ricavi di 18,7 miliardi di dollari (secondi più alti della storia), utile per azione di 17,01 $ (circa 18 senza una donazione benefica anticipata) e rendimento del capitale del 18,7%. Consulenza record, primo posto nelle fusioni e acquisizioni, azioni +72% grazie ai finanziamenti agli hedge fund, commissioni di gestione record (+22%) e raccolta nei fondi alternativi alzata a circa 150 miliardi. Il clima è un po' più difficile (tassi in salita, guerra, alcune quotazioni ritirate), ma Solomon parla di un ambiente «nel quartile migliore» e smentisce piani di successione.",
+    "en": "A very strong quarter for the investment bank. Revenue of $18.7 billion (second highest ever), EPS of $17.01 (about $18 excluding an accelerated charitable gift) and an 18.7% ROE. Record advisory, #1 in M&A, equities +72% on hedge fund financing, record management fees (+22%) and alternatives fundraising raised to about $150 billion. The backdrop is a bit tougher (rising rates, war, some pulled IPOs), but Solomon calls it a \"top-quartile\" environment and denies any succession plan."
+  },
+  "guidance": [
+    {
+      "metric": {
+        "it": "Raccolta nei fondi alternativi 2026",
+        "en": "2026 alternatives fundraising"
+      },
+      "value": {
+        "it": "circa 150 miliardi di dollari",
+        "en": "about $150 billion"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Commissioni di performance quarto trimestre",
+        "en": "Q4 incentive fees"
+      },
+      "value": {
+        "it": "ancora elevate",
+        "en": "remaining elevated"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Aliquota fiscale 2026",
+        "en": "2026 tax rate"
+      },
+      "value": {
+        "it": "circa 20%",
+        "en": "about 20%"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Rapporto costo del personale/ricavi 2026",
+        "en": "2026 compensation ratio"
+      },
+      "value": {
+        "it": "30%, migliore stima per l'anno",
+        "en": "30%, best estimate for the year"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Donazioni benefiche",
+        "en": "Charitable giving"
+      },
+      "value": {
+        "it": "altra donazione rilevante nel quarto trimestre, poi nulla per circa cinque anni",
+        "en": "another meaningful contribution in Q4, then none for about five years"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Dividendo",
+        "en": "Dividend"
+      },
+      "value": {
+        "it": "5 $ per azione, +25% sull'anno; crescita sostenibile",
+        "en": "$5 a share, +25% year on year; sustainable growth"
+      },
+      "direction": "confermata"
+    }
+  ],
+  "qa": [
+    {
+      "question": {
+        "it": "C'è qualcosa di eccezionale nei risultati di trading?",
+        "en": "Anything unusual in the trading results?"
+      },
+      "answer_summary": {
+        "it": "No, nulla da segnalare; tokenizzazione e nuove tecnologie per ora sono marginali ma allargano il mercato.",
+        "en": "No, nothing to call out; tokenization and new tech are marginal for now but expand the market."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Ci sono piani per accelerare la successione dell'amministratore delegato?",
+        "en": "Is CEO succession being accelerated?"
+      },
+      "answer_summary": {
+        "it": "No: nessuna transizione o calendario di successione in corso.",
+        "en": "No: no succession transition or timeline is underway."
+      },
+      "directness": 5
+    },
+    {
+      "question": {
+        "it": "Il finanziamento sarà il collo di bottiglia degli investimenti in IA?",
+        "en": "Will financing be the choke point for AI capex?"
+      },
+      "answer_summary": {
+        "it": "Nessuno lo sa: la domanda di calcolo supera l'offerta, ma prima o poi ci sarà un riaggiustamento; serve disciplina.",
+        "en": "Nobody knows: compute demand exceeds supply, but a reset will come at some point; discipline is needed."
+      },
+      "directness": 3
+    },
+    {
+      "question": {
+        "it": "Il ciclo della banca d'affari ha raggiunto il picco?",
+        "en": "Has the investment banking cycle peaked?"
+      },
+      "answer_summary": {
+        "it": "Difficile dirlo: ambiente ancora «nel quartile migliore», portafoglio di mandati molto robusto.",
+        "en": "Hard to call: still a \"top-quartile\" environment, with a very robust backlog."
+      },
+      "directness": 3
+    },
+    {
+      "question": {
+        "it": "Perché riacquistare tante azioni a tre volte il patrimonio tangibile?",
+        "en": "Why buy back so much stock at 3x tangible book?"
+      },
+      "answer_summary": {
+        "it": "Prima il capitale ai clienti, poi il dividendo, l'eccesso agli azionisti; stesso approccio nel 2027.",
+        "en": "Capital first to clients, then the dividend, excess to shareholders; same approach in 2027."
+      },
+      "directness": 4
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {
+        "it": "Mercato",
+        "en": "Market"
+      },
+      "from": {
+        "it": "ambiente nel «decile migliore»",
+        "en": "a \"top-decile\" environment"
+      },
+      "to": {
+        "it": "ambiente nel «quartile migliore»",
+        "en": "a \"top-quartile\" environment"
+      },
+      "note": {
+        "it": "Ammissione di un lieve rallentamento.",
+        "en": "Admission of a slight slowdown."
+      }
+    },
+    {
+      "topic": {
+        "it": "IA",
+        "en": "AI"
+      },
+      "from": {
+        "it": "grande ciclo di investimenti",
+        "en": "a big investment cycle"
+      },
+      "to": {
+        "it": "ciclo reale ma con rischi da gestire e guardrail necessari",
+        "en": "a real cycle but with risks and guardrails needed"
+      },
+      "note": {
+        "it": "Ottimismo con più cautela.",
+        "en": "Optimism with more caution."
+      }
+    },
+    {
+      "topic": {
+        "it": "Tassi",
+        "en": "Rates"
+      },
+      "from": {
+        "it": "tassi bassi",
+        "en": "low rates"
+      },
+      "to": {
+        "it": "un 10 anni al 5% «non spaventa»",
+        "en": "a 5% 10-year \"doesn't scare\""
+      },
+      "note": {
+        "it": "Si sdrammatizza il rialzo.",
+        "en": "Downplaying the rise."
+      }
+    },
+    {
+      "topic": {
+        "it": "Ricavi stabili",
+        "en": "Durable revenue"
+      },
+      "from": {
+        "it": "obiettivo strategico",
+        "en": "a strategic goal"
+      },
+      "to": {
+        "it": "circa 45% dei ricavi, più che raddoppiati dal 2020",
+        "en": "about 45% of revenue, more than doubled since 2020"
+      },
+      "note": {
+        "it": "Si rivendica un'azienda strutturalmente diversa.",
+        "en": "Claiming a structurally different firm."
+      }
+    }
+  ],
+  "dictionary": {
+    "w": 10641,
+    "p": 215,
+    "n": 93,
+    "u": 99
+  },
+  "file": "GS_2026Q3.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}

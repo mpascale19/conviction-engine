@@ -1,0 +1,218 @@
+{
+  "ticker": "DAVE",
+  "quarter": "T3 '26",
+  "call_date": "2026-11-04",
+  "tone": 84,
+  "tone_why": {
+    "it": "Trimestre molto forte per questa banca digitale americana per clienti con redditi modesti, nota per i piccoli anticipi di contante (Extra Cash). Ricavi +31% a 198 milioni di dollari, numero record di nuovi clienti (1,1 milioni), EBITDA rettificato +39% con margine al 41% e guida annua alzata per la seconda volta su ricavi, EBITDA e utile. Il credito migliora dopo il nuovo modello di valutazione basato sull'IA (ritardi a 28 giorni sotto il 2% a settembre) e la nuova carta Flex parte bene. Unici nei: accantonamenti per perdite sopra le attese, che hanno costretto a ricalibrare il modello, e la causa del Dipartimento di Giustizia ancora aperta.",
+    "en": "A very strong quarter for this US digital bank for lower-income customers, known for small cash advances (Extra Cash). Revenue +31% to $198 million, a record 1.1 million new members, adjusted EBITDA +39% with a 41% margin and full-year guidance raised again on revenue, EBITDA and EPS. Credit improves after the new AI underwriting model (28-day delinquencies below 2% in September) and the new Flex card starts well. Only blemishes: loss provisions above forecast, forcing a model recalibration, and the still-open DOJ lawsuit."
+  },
+  "guidance": [
+    {
+      "metric": {
+        "it": "Ricavi 2026",
+        "en": "2026 revenue"
+      },
+      "value": {
+        "it": "746-750 milioni di dollari (prima 725-735)",
+        "en": "$746-750 million (previously $725-735 million)"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "EBITDA rettificato 2026",
+        "en": "2026 adjusted EBITDA"
+      },
+      "value": {
+        "it": "327-330 milioni (prima 315-325)",
+        "en": "$327-330 million (previously $315-325 million)"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Utile per azione rettificato 2026",
+        "en": "2026 adjusted EPS"
+      },
+      "value": {
+        "it": "17,45-17,65 $ (prima 17-17,50)",
+        "en": "$17.45-17.65 (previously $17-17.50)"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Quarto trimestre",
+        "en": "Fourth quarter"
+      },
+      "value": {
+        "it": "ricavi circa 221 milioni (+35%), margine EBITDA circa 46%",
+        "en": "revenue about $221 million (+35%), EBITDA margin about 46%"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Margine lordo quarto trimestre",
+        "en": "Q4 gross margin"
+      },
+      "value": {
+        "it": "sopra i livelli del secondo trimestre",
+        "en": "above Q2 levels"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Carta Dave Flex",
+        "en": "Dave Flex card"
+      },
+      "value": {
+        "it": "nessun ricavo rilevante nel 2026, contributo nel secondo semestre 2027",
+        "en": "no meaningful 2026 revenue, a contribution in the second half of 2027"
+      },
+      "direction": "prima"
+    }
+  ],
+  "qa": [
+    {
+      "question": {
+        "it": "Come avete ottenuto il record di nuovi clienti?",
+        "en": "How did you get record new members?"
+      },
+      "answer_summary": {
+        "it": "Canali esistenti potenziati e pubblicità create con l'IA attorno alla mascotte; il 30% arriva dal passaparola.",
+        "en": "Scaled existing channels and AI-made ads around the mascot; 30% comes from word of mouth."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "La carta Flex sostituisce Extra Cash?",
+        "en": "Does the Flex card cannibalize Extra Cash?"
+      },
+      "answer_summary": {
+        "it": "No: i prodotti si completano, i clienti Flex usano anche Extra Cash.",
+        "en": "No: the products are complementary, Flex customers also use Extra Cash."
+      },
+      "directness": 5
+    },
+    {
+      "question": {
+        "it": "Qual è il ritorno della spesa di acquisizione marginale?",
+        "en": "What is the return on marginal acquisition spend?"
+      },
+      "answer_summary": {
+        "it": "Costo per cliente a 22 $, recupero sotto i quattro mesi; ritorni multipli del costo del capitale.",
+        "en": "CAC at $22, payback under four months; returns multiples of the cost of capital."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Perché gli accantonamenti sono stati più alti del previsto?",
+        "en": "Why were provisions higher than forecast?"
+      },
+      "answer_summary": {
+        "it": "I recuperi erano solo anticipati, non più alti; il modello è stato ricalibrato e la guida lo include.",
+        "en": "Collections were only pulled forward, not higher; the model was recalibrated and guidance includes it."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Siete sulla strada per gli obiettivi di lungo periodo?",
+        "en": "Are you on track for long-term targets?"
+      },
+      "answer_summary": {
+        "it": "Sì: crescita dei clienti a metà dell'adolescenza (%) e ricavo per cliente a due cifre basse restano raggiungibili.",
+        "en": "Yes: mid-teens member growth and low-double-digit ARPU growth remain achievable."
+      },
+      "directness": 3
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {
+        "it": "Prezzi",
+        "en": "Pricing"
+      },
+      "from": {
+        "it": "tetto alle commissioni",
+        "en": "a fee cap"
+      },
+      "to": {
+        "it": "tetto eliminato, tutti i clienti su una struttura simile",
+        "en": "the cap removed, all customers on a similar structure"
+      },
+      "note": {
+        "it": "Più ricavi per anticipo.",
+        "en": "More revenue per advance."
+      }
+    },
+    {
+      "topic": {
+        "it": "Credito",
+        "en": "Credit"
+      },
+      "from": {
+        "it": "attenzione al rischio",
+        "en": "a focus on risk"
+      },
+      "to": {
+        "it": "modello IA V6 e limiti fino a 1.000 $",
+        "en": "the V6 AI model and limits up to $1,000"
+      },
+      "note": {
+        "it": "Più fiducia nel prestare di più.",
+        "en": "More confidence in lending more."
+      }
+    },
+    {
+      "topic": {
+        "it": "Prodotti",
+        "en": "Products"
+      },
+      "from": {
+        "it": "carta di debito Dave",
+        "en": "the Dave debit card"
+      },
+      "to": {
+        "it": "nuova carta Flex come prodotto di punta",
+        "en": "the new Flex card as the flagship"
+      },
+      "note": {
+        "it": "Spostamento verso il credito.",
+        "en": "A shift toward credit."
+      }
+    },
+    {
+      "topic": {
+        "it": "Finanziamento",
+        "en": "Funding"
+      },
+      "from": {
+        "it": "anticipi finanziati in proprio",
+        "en": "self-funded advances"
+      },
+      "to": {
+        "it": "capacità con Coastal alzata a 325 milioni, debito rimborsato",
+        "en": "Coastal capacity raised to $325 million, debt repaid"
+      },
+      "note": {
+        "it": "Più liquidità per crescere.",
+        "en": "More liquidity to grow."
+      }
+    }
+  ],
+  "dictionary": {
+    "w": 6067,
+    "p": 113,
+    "n": 53,
+    "u": 62
+  },
+  "file": "DAVE_2026Q3.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}

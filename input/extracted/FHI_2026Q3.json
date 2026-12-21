@@ -1,0 +1,196 @@
+{
+  "ticker": "FHI",
+  "quarter": "T3 '26",
+  "call_date": "2026-10-29",
+  "tone": 64,
+  "tone_why": {
+    "it": "Trimestre misto per questo gestore di fondi, il cui grosso sono i fondi monetari. Patrimonio azionario record a 110,5 miliardi di dollari grazie alle strategie quantitative MDT (vendite lorde record di 6 miliardi) e un portafoglio di mandati istituzionali da finanziare di 6,5 miliardi, tra i più alti di sempre. Ma i fondi monetari calano di 27 miliardi (-4%) per il rialzo dei tassi e le tasse di settembre, mentre i concorrenti raccolgono, e un cliente ritira 1,7 miliardi dal reddito fisso. Ricavi +1%, costi in calo, margine sopra il 30%. Toni pacati e difensivi, senza guida per il 2027.",
+    "en": "A mixed quarter for this fund manager, most of whose assets are money market funds. Equity assets hit a record $110.5 billion thanks to MDT quant strategies (record $6 billion of gross sales) and an institutional pipeline of $6.5 billion still to fund, among the highest ever. But money funds fell $27 billion (-4%) on the rate hike and September tax payments, while competitors gathered assets, and one client pulled $1.7 billion from fixed income. Revenue +1%, lower costs, margin above 30%. Calm, defensive tone, no 2027 guidance."
+  },
+  "guidance": [
+    {
+      "metric": {
+        "it": "Mandati istituzionali da finanziare",
+        "en": "Institutional wins to fund"
+      },
+      "value": {
+        "it": "circa 6,5 miliardi netti: 7 in azioni MDT, 1,2 in mercati privati, -1,7 nel reddito fisso",
+        "en": "about $6.5 billion net: $7 billion MDT equity, $1.2 billion private markets, -$1.7 billion fixed income"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Aliquota fiscale 2026",
+        "en": "2026 tax rate"
+      },
+      "value": {
+        "it": "25-28%",
+        "en": "25-28%"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Costo del personale quarto trimestre",
+        "en": "Q4 compensation"
+      },
+      "value": {
+        "it": "in aumento con la crescita",
+        "en": "rising with growth"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Margine operativo",
+        "en": "Operating margin"
+      },
+      "value": {
+        "it": "mantenerlo sopra il 30%",
+        "en": "keep it above 30%"
+      },
+      "direction": "confermata"
+    }
+  ],
+  "qa": [
+    {
+      "question": {
+        "it": "Perché i fondi monetari perdono mentre i concorrenti raccolgono?",
+        "en": "Why are money funds losing while rivals gather assets?"
+      },
+      "answer_summary": {
+        "it": "Non allungano le scadenze per inseguire rendimento a scapito della liquidità; a ottobre già +3,7 miliardi.",
+        "en": "They won't extend maturities to chase yield at the expense of liquidity; already +$3.7 billion in October."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Il controllo dei costi è sostenibile?",
+        "en": "Is the cost control sustainable?"
+      },
+      "answer_summary": {
+        "it": "Nessun commento sul 2027; margine sopra il 30%, costo del personale in salita nel quarto trimestre.",
+        "en": "No comment on 2027; margin above 30%, compensation rising in Q4."
+      },
+      "directness": 3
+    },
+    {
+      "question": {
+        "it": "L'accordo con Prometheum accelera la tokenizzazione?",
+        "en": "Does the Prometheum deal accelerate tokenization?"
+      },
+      "answer_summary": {
+        "it": "No: i clienti non la chiedono ancora; si prepara l'infrastruttura, partendo dalla liquidità.",
+        "en": "No: clients are not asking yet; it is infrastructure for tomorrow, starting with liquidity."
+      },
+      "directness": 5
+    },
+    {
+      "question": {
+        "it": "Quota di ricavi dei fondi monetari rispetto alla quota di patrimonio?",
+        "en": "Money fund revenue share versus asset share?"
+      },
+      "answer_summary": {
+        "it": "Il dato non esiste; si stima che la quota più alta nei prodotti per la clientela al dettaglio aiuti il ricavo medio.",
+        "en": "No such data exists; a higher share in retail-oriented products likely helps the blended fee."
+      },
+      "directness": 2
+    },
+    {
+      "question": {
+        "it": "Quando arriveranno i mandati istituzionali e con che commissioni?",
+        "en": "When will institutional mandates fund and at what fees?"
+      },
+      "answer_summary": {
+        "it": "La parte azionaria nei prossimi due trimestri, con commissioni più basse dei fondi comuni.",
+        "en": "The equity part over the next two quarters, at lower fees than mutual funds."
+      },
+      "directness": 4
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {
+        "it": "Fondi monetari",
+        "en": "Money funds"
+      },
+      "from": {
+        "it": "crescita costante",
+        "en": "steady growth"
+      },
+      "to": {
+        "it": "calo nel trimestre giustificato dalla prudenza sulla liquidità",
+        "en": "a quarterly decline explained by liquidity prudence"
+      },
+      "note": {
+        "it": "Si difende la scelta di non inseguire rendimento.",
+        "en": "Defending the choice not to chase yield."
+      }
+    },
+    {
+      "topic": {
+        "it": "Azioni",
+        "en": "Equities"
+      },
+      "from": {
+        "it": "fondi azionari tradizionali",
+        "en": "traditional equity funds"
+      },
+      "to": {
+        "it": "strategie quantitative MDT e mandati istituzionali come motore",
+        "en": "MDT quant strategies and institutional mandates as the engine"
+      },
+      "note": {
+        "it": "La crescita viene da un solo team.",
+        "en": "Growth comes from one team."
+      }
+    },
+    {
+      "topic": {
+        "it": "Asset digitali",
+        "en": "Digital assets"
+      },
+      "from": {
+        "it": "fondo monetario tokenizzato",
+        "en": "a tokenized money fund"
+      },
+      "to": {
+        "it": "più accordi di distribuzione, ma «nessuno bussa alla porta»",
+        "en": "more distribution deals, but \"nobody is beating down the door\""
+      },
+      "note": {
+        "it": "Entusiasmo misurato.",
+        "en": "Measured enthusiasm."
+      }
+    },
+    {
+      "topic": {
+        "it": "Reddito fisso",
+        "en": "Fixed income"
+      },
+      "from": {
+        "it": "flussi positivi",
+        "en": "positive flows"
+      },
+      "to": {
+        "it": "un grande riscatto da un cliente che cerca più rischio",
+        "en": "a large redemption by a client seeking more risk"
+      },
+      "note": {
+        "it": "Concentrazione dei clienti come rischio.",
+        "en": "Client concentration as a risk."
+      }
+    }
+  ],
+  "dictionary": {
+    "w": 3380,
+    "p": 36,
+    "n": 9,
+    "u": 31
+  },
+  "file": "FHI_2026Q3.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}

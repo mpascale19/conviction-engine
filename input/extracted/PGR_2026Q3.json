@@ -1,0 +1,196 @@
+{
+  "ticker": "PGR",
+  "quarter": "T3 '26",
+  "call_date": "2026-10-14",
+  "tone": 66,
+  "tone_why": {
+    "it": "Trimestre buono ma con crescita in rallentamento per il grande assicuratore auto. Premi +4% a 22,3 miliardi di dollari, 40,5 milioni di polizze (+6%) e margini di sottoscrizione sani, con rilasci di riserve favorevoli. Ma la concorrenza si fa dura: i rivali tagliano i prezzi e spendono di più in pubblicità, la fidelizzazione cala e a settembre le nuove polizze dirette sono scese. La direzione resta disciplinata («accettiamo di perdere clienti contro prezzi troppo bassi»), punta sulla casa abbinata all'auto e sull'IA, e osserva lo shopping tramite agenti IA, per ora irrilevante.",
+    "en": "A good quarter but with slowing growth for the big auto insurer. Premiums +4% to $22.3 billion, 40.5 million policies (+6%) and healthy underwriting margins, with favorable reserve releases. But competition is heating up: rivals are cutting rates and spending more on advertising, retention is falling and new direct policies dipped in September. Management stays disciplined (\"we are fine losing against underpriced rates\"), bets on home-auto bundles and AI, and is watching agentic shopping, so far negligible."
+  },
+  "guidance": [
+    {
+      "metric": {
+        "it": "Rapporto combinato complessivo",
+        "en": "Aggregate combined ratio"
+      },
+      "value": {
+        "it": "pari o sotto il 96%",
+        "en": "at or below 96%"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Pubblicità",
+        "en": "Advertising"
+      },
+      "value": {
+        "it": "spesa per crescere finché resta efficiente",
+        "en": "spending for growth while efficient"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Capitale",
+        "en": "Capital"
+      },
+      "value": {
+        "it": "premi/patrimonio fino a 3,5 volte nell'auto in due stati; decisione sul dividendo variabile a fine anno",
+        "en": "premium-to-surplus up to 3.5x in auto in two states; variable dividend decision at year-end"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Casa abbinata all'auto",
+        "en": "Home-auto bundles"
+      },
+      "value": {
+        "it": "crescita più rapida, con margini casa che possono salire dagli anni 70",
+        "en": "faster growth, with homeowners combined ratios that may rise from the 70s"
+      },
+      "direction": "prima"
+    }
+  ],
+  "qa": [
+    {
+      "question": {
+        "it": "Il calo della fidelizzazione è ciclico o permanente?",
+        "en": "Is the drop in retention cyclical or permanent?"
+      },
+      "answer_summary": {
+        "it": "Lo shopping è ai massimi per i problemi di costo della vita; la fidelizzazione torna a livelli normali dopo anni volatili.",
+        "en": "Shopping is at a high because of affordability; retention is reverting to normal after volatile years."
+      },
+      "directness": 3
+    },
+    {
+      "question": {
+        "it": "Come andranno le nuove polizze dirette nel quarto trimestre?",
+        "en": "How will direct new business trend in Q4?"
+      },
+      "answer_summary": {
+        "it": "Nessun dato oltre a quelli pubblicati: c'è stagionalità e i concorrenti spendono di più; si spende solo se efficiente.",
+        "en": "No data beyond what is published: there is seasonality and rivals are spending more; spend only if efficient."
+      },
+      "directness": 2
+    },
+    {
+      "question": {
+        "it": "Come cambia il costo dei sinistri?",
+        "en": "How is claims severity trending?"
+      },
+      "answer_summary": {
+        "it": "Ambiente benigno, circa +4%; si sorvegliano le lesioni fisiche (circa +6%) e la copertura PIP a New York.",
+        "en": "A benign environment, about +4%; watching bodily injury (about +6%) and PIP in New York."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Cosa state facendo per lo shopping tramite agenti IA?",
+        "en": "What are you doing on agentic shopping?"
+      },
+      "answer_summary": {
+        "it": "Molti test e progetti pilota, ma nessun dettaglio per ragioni competitive; se ne parlerà in futuro.",
+        "en": "Many tests and pilots, but no details for competitive reasons; more in the future."
+      },
+      "directness": 2
+    },
+    {
+      "question": {
+        "it": "Quali sono le priorità del capitale a fine anno?",
+        "en": "What are year-end capital priorities?"
+      },
+      "answer_summary": {
+        "it": "Prima la crescita, poi riacquisti (già 1,6 miliardi), opzioni strategiche e un possibile dividendo variabile.",
+        "en": "Growth first, then buybacks (already $1.6 billion), strategic options and a possible variable dividend."
+      },
+      "directness": 4
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {
+        "it": "Crescita",
+        "en": "Growth"
+      },
+      "from": {
+        "it": "crescita record delle polizze",
+        "en": "record policy growth"
+      },
+      "to": {
+        "it": "crescita moderata e più variabile mese per mese",
+        "en": "moderate growth, more volatile month to month"
+      },
+      "note": {
+        "it": "Si ridimensionano le attese.",
+        "en": "Expectations are reset."
+      }
+    },
+    {
+      "topic": {
+        "it": "Concorrenza",
+        "en": "Competition"
+      },
+      "from": {
+        "it": "concorrenti in ritirata",
+        "en": "competitors on the sidelines"
+      },
+      "to": {
+        "it": "rivali che tagliano prezzi e alzano pubblicità e commissioni",
+        "en": "rivals cutting rates and raising ads and commissions"
+      },
+      "note": {
+        "it": "Il mercato torna competitivo.",
+        "en": "The market turns competitive."
+      }
+    },
+    {
+      "topic": {
+        "it": "IA",
+        "en": "AI"
+      },
+      "from": {
+        "it": "IA predittiva per prezzi e sinistri",
+        "en": "predictive AI for pricing and claims"
+      },
+      "to": {
+        "it": "IA generativa e agenti, con un consiglio strategico dedicato",
+        "en": "generative and agentic AI, with a dedicated strategy council"
+      },
+      "note": {
+        "it": "L'IA entra nella strategia.",
+        "en": "AI enters the strategy."
+      }
+    },
+    {
+      "topic": {
+        "it": "Casa",
+        "en": "Home"
+      },
+      "from": {
+        "it": "appetito ridotto nella casa",
+        "en": "a narrow home appetite"
+      },
+      "to": {
+        "it": "«più aperti agli affari» nel mercato casa più auto",
+        "en": "\"more open for business\" in the home-plus-auto market"
+      },
+      "note": {
+        "it": "Nuova leva di crescita.",
+        "en": "A new growth lever."
+      }
+    }
+  ],
+  "dictionary": {
+    "w": 9054,
+    "p": 142,
+    "n": 108,
+    "u": 121
+  },
+  "file": "PGR_2026Q3.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}

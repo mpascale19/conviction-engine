@@ -1,0 +1,218 @@
+{
+  "ticker": "WM",
+  "quarter": "T3 '26",
+  "call_date": "2026-10-27",
+  "tone": 74,
+  "tone_why": {
+    "it": "Trimestre solido per il primo gruppo di gestione dei rifiuti americano, nell'ultima call di Jim Fish come amministratore delegato (a gennaio gli succede John Morris). Ricavi +6,3%, EBITDA operativo +5,8% con margine al 31% nonostante il gasolio record, cassa libera +20% nel trimestre e oltre 3 miliardi in nove mesi; prezzi base +5,8%. I rifiuti sanitari (ex Stericycle) tornano a crescere con EBITDA +33% e raggiungono in anticipo gli obiettivi su prezzi e costi. Pesano volumi ancora in lieve calo, costi assicurativi più alti nel trimestre e un EBITDA annuo atteso solo dentro la forchetta.",
+    "en": "A solid quarter for the largest US waste company, on Jim Fish's last call as CEO (John Morris takes over in January). Revenue +6.3%, operating EBITDA +5.8% with a 31% margin despite record diesel, free cash flow +20% in the quarter and over $3 billion in nine months; core price +5.8%. Healthcare waste (ex-Stericycle) returns to growth with EBITDA +33% and hits its price and cost targets early. Volumes still slightly down, higher risk costs in the quarter and full-year EBITDA only within the range weigh."
+  },
+  "guidance": [
+    {
+      "metric": {
+        "it": "Ricavi e cassa libera 2026",
+        "en": "2026 revenue and free cash flow"
+      },
+      "value": {
+        "it": "nella parte alta della forchetta",
+        "en": "at the high end of the range"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "EBITDA operativo 2026",
+        "en": "2026 operating EBITDA"
+      },
+      "value": {
+        "it": "dentro la forchetta di inizio anno",
+        "en": "within the range set at the start of the year"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Volumi 2026",
+        "en": "2026 volume"
+      },
+      "value": {
+        "it": "circa -1% (-0,5% senza gli incendi dell'anno prima)",
+        "en": "about -1% (-0.5% excluding prior-year wildfires)"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Spese generali 2026",
+        "en": "2026 SG&A"
+      },
+      "value": {
+        "it": "circa 10% dei ricavi",
+        "en": "about 10% of revenue"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Investimenti 2026",
+        "en": "2026 capex"
+      },
+      "value": {
+        "it": "verso la parte alta, circa 2,75 miliardi",
+        "en": "toward the high end, about $2.75 billion"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Acquisizioni",
+        "en": "Tuck-in acquisitions"
+      },
+      "value": {
+        "it": "altri 140 milioni nel quarto trimestre e un'operazione da 250 milioni a inizio 2027",
+        "en": "another $140 million in Q4 and a $250 million deal in early 2027"
+      },
+      "direction": "prima"
+    }
+  ],
+  "qa": [
+    {
+      "question": {
+        "it": "Come sarà l'EBITDA del quarto trimestre?",
+        "en": "How will Q4 EBITDA shape up?"
+      },
+      "answer_summary": {
+        "it": "Margine migliore dell'anno, ma un po' sotto il 2025 per il gasolio; gas rinnovabile, prezzi e riciclo possono alzarlo.",
+        "en": "Best margin of the year, but a bit below 2025 on fuel; RNG, pricing and recycling could lift it."
+      },
+      "directness": 3
+    },
+    {
+      "question": {
+        "it": "Cosa ha causato i costi di rischio più alti?",
+        "en": "What drove the higher risk costs?"
+      },
+      "answer_summary": {
+        "it": "Circa 63 milioni da revisione attuariale, alcuni grandi sinistri e un confronto difficile; non è una tendenza.",
+        "en": "About $63 million from an actuarial adjustment, a few large claims and a tough comp; not a trend."
+      },
+      "directness": 5
+    },
+    {
+      "question": {
+        "it": "La perdita voluta di clienti residenziali è finita?",
+        "en": "Is the intentional residential shedding over?"
+      },
+      "answer_summary": {
+        "it": "Migliora ogni trimestre (-2,6% nel trimestre), ma nessuna data per il ritorno alla crescita.",
+        "en": "It improves each quarter (-2.6% in the quarter), but no date for a return to growth."
+      },
+      "directness": 3
+    },
+    {
+      "question": {
+        "it": "Cosa cambierà con il nuovo amministratore delegato?",
+        "en": "What changes under the new CEO?"
+      },
+      "answer_summary": {
+        "it": "Nessuna svolta: più acquisizioni nei rifiuti, integrazione della sanità, ritorno di cassa agli azionisti.",
+        "en": "No big shift: more solid waste deals, healthcare integration, cash returns to shareholders."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "I tassi alti frenano le acquisizioni?",
+        "en": "Do higher rates slow M&A?"
+      },
+      "answer_summary": {
+        "it": "Al contrario: bilancio solido, 90% del debito a tasso fisso, e i piccoli operatori sono più propensi a vendere.",
+        "en": "On the contrary: a strong balance sheet, 90% fixed-rate debt, and small operators more willing to sell."
+      },
+      "directness": 4
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {
+        "it": "Rifiuti sanitari",
+        "en": "Healthcare waste"
+      },
+      "from": {
+        "it": "integrazione difficile",
+        "en": "a difficult integration"
+      },
+      "to": {
+        "it": "«una delle migliori acquisizioni della storia» dell'azienda",
+        "en": "\"one of the best acquisitions in the company's history\""
+      },
+      "note": {
+        "it": "L'acquisizione diventa un punto di forza.",
+        "en": "The deal becomes a strength."
+      }
+    },
+    {
+      "topic": {
+        "it": "Fase dell'azienda",
+        "en": "Company phase"
+      },
+      "from": {
+        "it": "anni di grandi investimenti",
+        "en": "years of heavy investment"
+      },
+      "to": {
+        "it": "«anno del raccolto» con oltre il 90% della cassa agli azionisti",
+        "en": "a \"harvest year\" with over 90% of cash to shareholders"
+      },
+      "note": {
+        "it": "Dagli investimenti al ritorno di cassa.",
+        "en": "From investing to returning cash."
+      }
+    },
+    {
+      "topic": {
+        "it": "Volumi",
+        "en": "Volume"
+      },
+      "from": {
+        "it": "volumi in crescita attesi",
+        "en": "expected volume growth"
+      },
+      "to": {
+        "it": "lieve calo per scelte volute e macro debole",
+        "en": "a slight decline from deliberate choices and a weak macro"
+      },
+      "note": {
+        "it": "Obiettivo di volume mancato.",
+        "en": "Volume target missed."
+      }
+    },
+    {
+      "topic": {
+        "it": "Costi",
+        "en": "Costs"
+      },
+      "from": {
+        "it": "inflazione sotto controllo",
+        "en": "inflation under control"
+      },
+      "to": {
+        "it": "gasolio record e nuove regole sulle discariche da trasferire sui prezzi",
+        "en": "record diesel and new landfill rules to pass on in prices"
+      },
+      "note": {
+        "it": "Più pressione sui costi.",
+        "en": "More cost pressure."
+      }
+    }
+  ],
+  "dictionary": {
+    "w": 12208,
+    "p": 235,
+    "n": 95,
+    "u": 125
+  },
+  "file": "WM_2026Q3.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}

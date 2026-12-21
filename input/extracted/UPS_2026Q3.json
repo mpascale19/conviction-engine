@@ -1,0 +1,218 @@
+{
+  "ticker": "UPS",
+  "quarter": "T3 '26",
+  "call_date": "2026-10-27",
+  "tone": 76,
+  "tone_why": {
+    "it": "Trimestre sopra le attese per il gruppo di consegne pacchi, che dichiara superata la svolta della sua strategia «meglio che più grande». Ricavi +6,7% a 22,9 miliardi di dollari, utile operativo negli Stati Uniti +14% con margine in crescita, ritorno alla crescita dell'utile internazionale e piccole imprese a una quota record dei volumi. Guida annua alzata: ricavi circa 92,6 miliardi, utile operativo 8,75 miliardi, cassa libera 6,1 miliardi; il dividendo è «sicuro». Pesano i volumi complessivi ancora in calo per l'uscita voluta di Amazon e una svalutazione nella logistica.",
+    "en": "A quarter above expectations for the parcel delivery group, which says its \"better, not bigger\" strategy has passed the inflection point. Revenue +6.7% to $22.9 billion, US operating profit +14% with a rising margin, International profit back to growth and small businesses at a record share of volume. Full-year guidance raised: revenue about $92.6 billion, operating profit $8.75 billion, free cash flow $6.1 billion; the dividend is \"safe\". Overall volume still falls on the deliberate Amazon exit, and there is a logistics impairment."
+  },
+  "guidance": [
+    {
+      "metric": {
+        "it": "Ricavi 2026",
+        "en": "2026 revenue"
+      },
+      "value": {
+        "it": "circa 92,6 miliardi di dollari",
+        "en": "about $92.6 billion"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Utile operativo 2026",
+        "en": "2026 operating profit"
+      },
+      "value": {
+        "it": "circa 8,75 miliardi; utile per azione circa 7,28 $",
+        "en": "about $8.75 billion; EPS about $7.28"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Cassa libera 2026",
+        "en": "2026 free cash flow"
+      },
+      "value": {
+        "it": "circa 6,1 miliardi",
+        "en": "about $6.1 billion"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Quarto trimestre",
+        "en": "Fourth quarter"
+      },
+      "value": {
+        "it": "ricavi circa 25,7 miliardi (+5%), utile operativo circa 3,3 miliardi",
+        "en": "revenue about $25.7 billion (+5%), operating profit about $3.3 billion"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Margini dei segmenti quarto trimestre",
+        "en": "Q4 segment margins"
+      },
+      "value": {
+        "it": "Stati Uniti circa 10,5%, internazionale circa 20%, logistica circa 12,2%",
+        "en": "US about 10.5%, International about 20%, SCS about 12.2%"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Investimenti e dividendi 2026",
+        "en": "2026 capex and dividends"
+      },
+      "value": {
+        "it": "investimenti circa 3 miliardi, dividendi circa 5,4 miliardi",
+        "en": "capex about $3 billion, dividends about $5.4 billion"
+      },
+      "direction": "confermata"
+    }
+  ],
+  "qa": [
+    {
+      "question": {
+        "it": "Quanto migliorerà la cassa libera nel 2027 e il dividendo è sicuro?",
+        "en": "How much will free cash flow improve in 2027, and is the dividend safe?"
+      },
+      "answer_summary": {
+        "it": "Senza il costo di 1,4 miliardi delle uscite volontarie la cassa sale; il dividendo è «sicuro e garantito».",
+        "en": "Without the $1.4 billion buyout cost cash rises; the dividend is \"safe and secure\"."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Qual è la formula di crescita di lungo periodo?",
+        "en": "What is the long-term growth algorithm?"
+      },
+      "answer_summary": {
+        "it": "Volumi in crescita, ricavo per pacco più veloce del costo per pacco, in un mercato servibile di 922 miliardi.",
+        "en": "Volume growth, revenue per piece growing faster than cost per piece, in a $922 billion addressable market."
+      },
+      "directness": 3
+    },
+    {
+      "question": {
+        "it": "Il margine americano può tornare a due cifre?",
+        "en": "Can the US margin return to double digits?"
+      },
+      "answer_summary": {
+        "it": "Miglioramento costante ogni anno, ma non dal 7,5% al 10% in un solo anno.",
+        "en": "Steady improvement every year, but not from 7.5% to 10% in one year."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "La concorrenza di Amazon pesa sui clienti premium?",
+        "en": "Is Amazon's competition hurting premium customers?"
+      },
+      "answer_summary": {
+        "it": "Nessun impatto misurabile: le reti sono diverse e i prezzi del settore sono razionali.",
+        "en": "No measurable impact: the networks are different and industry pricing is rational."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "I 3 miliardi di risparmi arriveranno tutti?",
+        "en": "Will the full $3 billion of savings come through?"
+      },
+      "answer_summary": {
+        "it": "Sì: le ore calano con i volumi di Amazon, le uscite volontarie sono completate e gli edifici chiusi.",
+        "en": "Yes: hours fall with Amazon volume, the buyouts are completed and buildings exited."
+      },
+      "directness": 5
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {
+        "it": "Strategia",
+        "en": "Strategy"
+      },
+      "from": {
+        "it": "anni di scelte dolorose",
+        "en": "years of painful choices"
+      },
+      "to": {
+        "it": "«superato il punto di svolta», la strategia funziona",
+        "en": "\"past the inflection point\", the strategy works"
+      },
+      "note": {
+        "it": "Dalla ristrutturazione ai risultati.",
+        "en": "From restructuring to results."
+      }
+    },
+    {
+      "topic": {
+        "it": "Rete",
+        "en": "Network"
+      },
+      "from": {
+        "it": "rete basata sulle scansioni",
+        "en": "a scanning network"
+      },
+      "to": {
+        "it": "rete «sensibile» con RFID e 70% di pacchi automatizzati",
+        "en": "a \"sensing\" network with RFID and 70% automated parcels"
+      },
+      "note": {
+        "it": "Più produttività tecnologica.",
+        "en": "More technology-driven productivity."
+      }
+    },
+    {
+      "topic": {
+        "it": "Internazionale",
+        "en": "International"
+      },
+      "from": {
+        "it": "utili in calo per i dazi",
+        "en": "profits falling on tariffs"
+      },
+      "to": {
+        "it": "ritorno alla crescita dell'utile dopo sei trimestri",
+        "en": "profit growth back after six quarters"
+      },
+      "note": {
+        "it": "Il commercio si stabilizza.",
+        "en": "Trade stabilizes."
+      }
+    },
+    {
+      "topic": {
+        "it": "Organizzazione",
+        "en": "Organization"
+      },
+      "from": {
+        "it": "struttura per aree geografiche",
+        "en": "a geographic structure"
+      },
+      "to": {
+        "it": "nuovo modello operativo globale con una rete unica",
+        "en": "a new global operating model with one network"
+      },
+      "note": {
+        "it": "Si cercano nuove sinergie.",
+        "en": "Seeking new synergies."
+      }
+    }
+  ],
+  "dictionary": {
+    "w": 8267,
+    "p": 186,
+    "n": 49,
+    "u": 72
+  },
+  "file": "UPS_2026Q3.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}

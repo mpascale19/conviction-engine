@@ -1,0 +1,207 @@
+{
+  "ticker": "CHRD",
+  "quarter": "T3 '26",
+  "call_date": "2026-11-04",
+  "tone": 74,
+  "tone_why": {
+    "it": "Buon trimestre per il primo produttore di petrolio del bacino di Bakken (North Dakota), nella prima call del nuovo amministratore delegato Michael Lou. Cassa libera rettificata di 442 milioni di dollari sopra le attese, in gran parte tornata agli azionisti con riacquisti; produzione di petrolio alzata per la seconda volta nell'anno (da 159.000 a 163.000 barili al giorno) e guida del quarto trimestre sopra le attese. Nuovi risparmi sui contratti di trasporto e vendita (35-55 milioni l'anno), pozzi lunghi quattro miglia in linea con le attese. Investimenti un po' più alti per più pozzi e attività di terzi, inflazione dei servizi compensata dall'efficienza.",
+    "en": "A good quarter for the largest Bakken oil producer (North Dakota), on new CEO Michael Lou's first call. Adjusted free cash flow of $442 million beat expectations, mostly returned to shareholders through buybacks; oil production raised for the second time this year (from 159,000 to 163,000 barrels a day) and Q4 guidance above expectations. New marketing contract savings ($35-55 million a year), four-mile wells in line with expectations. Slightly higher capex for more wells and non-operated activity, service inflation offset by efficiency."
+  },
+  "guidance": [
+    {
+      "metric": {
+        "it": "Produzione di petrolio 2026",
+        "en": "2026 oil production"
+      },
+      "value": {
+        "it": "circa 163.000 barili al giorno (da 159.000)",
+        "en": "about 163,000 barrels a day (from 159,000)"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Investimenti 2026",
+        "en": "2026 capex"
+      },
+      "value": {
+        "it": "circa 1,4-1,46 miliardi di dollari, inclusi 20 milioni in più per infrastrutture",
+        "en": "about $1.4-1.46 billion, including $20 million more for midstream"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Risparmi sui contratti di vendita",
+        "en": "Marketing savings"
+      },
+      "value": {
+        "it": "35-55 milioni l'anno in più, circa 85 milioni in totale",
+        "en": "an extra $35-55 million a year, about $85 million total"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Ritorno agli azionisti",
+        "en": "Shareholder returns"
+      },
+      "value": {
+        "it": "75% o più della cassa libera",
+        "en": "75% or more of free cash flow"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Produzione 2027",
+        "en": "2027 production"
+      },
+      "value": {
+        "it": "possibile mantenere circa 163.000 barili stabili; piano a febbraio",
+        "en": "able to hold about 163,000 barrels flat; plan in February"
+      },
+      "direction": "prima"
+    }
+  ],
+  "qa": [
+    {
+      "question": {
+        "it": "Gli investimenti di mantenimento stanno scendendo strutturalmente?",
+        "en": "Is maintenance capex structurally falling?"
+      },
+      "answer_summary": {
+        "it": "L'efficienza compensa l'inflazione; gli investimenti salgono un po' ma anche la produzione.",
+        "en": "Efficiency offsets inflation; capex rises a little but so does production."
+      },
+      "directness": 3
+    },
+    {
+      "question": {
+        "it": "Quanta cassa andrà agli azionisti con il petrolio alto?",
+        "en": "How much cash goes to shareholders with high oil?"
+      },
+      "answer_summary": {
+        "it": "Con la leva sotto mezzo punto, si torna al 75% o più della cassa libera agli azionisti.",
+        "en": "With leverage below half a turn, it is back to 75%-plus of free cash flow to shareholders."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Cambierà la strategia con il nuovo amministratore delegato?",
+        "en": "Will strategy change under the new CEO?"
+      },
+      "answer_summary": {
+        "it": "No: Chord resta il consolidatore naturale del bacino di Bakken.",
+        "en": "No: Chord remains the natural consolidator of the Bakken."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Come vanno i pozzi da quattro miglia?",
+        "en": "How are the four-mile wells doing?"
+      },
+      "answer_summary": {
+        "it": "Come previsto: costi di perforazione -9% da inizio anno, recupero fino in fondo al pozzo.",
+        "en": "As expected: drilling costs -9% since the start of the year, recovery all the way to the toe."
+      },
+      "directness": 5
+    },
+    {
+      "question": {
+        "it": "Quanta inflazione vedete nei servizi?",
+        "en": "How much service inflation are you seeing?"
+      },
+      "answer_summary": {
+        "it": "Bassa-media a una cifra, compensata dall'efficienza; il 2027 dipenderà da prezzi e attività.",
+        "en": "Low to mid single digits, offset by efficiency; 2027 depends on prices and activity."
+      },
+      "directness": 4
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {
+        "it": "Guida",
+        "en": "Leadership"
+      },
+      "from": {
+        "it": "Danny Brown amministratore delegato",
+        "en": "Danny Brown as CEO"
+      },
+      "to": {
+        "it": "Michael Lou alla guida, nessun cambio di strategia",
+        "en": "Michael Lou in charge, no strategy change"
+      },
+      "note": {
+        "it": "Continuità assicurata.",
+        "en": "Continuity assured."
+      }
+    },
+    {
+      "topic": {
+        "it": "Produzione",
+        "en": "Production"
+      },
+      "from": {
+        "it": "livello di base di 159.000 barili",
+        "en": "a 159,000-barrel base"
+      },
+      "to": {
+        "it": "nuovo livello di 163.000 mantenibile",
+        "en": "a new sustainable 163,000 level"
+      },
+      "note": {
+        "it": "Più produzione dagli stessi pozzi.",
+        "en": "More output from the same wells."
+      }
+    },
+    {
+      "topic": {
+        "it": "Costi",
+        "en": "Costs"
+      },
+      "from": {
+        "it": "inflazione dei costi",
+        "en": "cost inflation"
+      },
+      "to": {
+        "it": "risparmi su contratti e frac oltre un miglio al giorno",
+        "en": "contract savings and fracking over a mile a day"
+      },
+      "note": {
+        "it": "Efficienza come leva principale.",
+        "en": "Efficiency as the main lever."
+      }
+    },
+    {
+      "topic": {
+        "it": "Attività del bacino",
+        "en": "Basin activity"
+      },
+      "from": {
+        "it": "attività stabile",
+        "en": "stable activity"
+      },
+      "to": {
+        "it": "+30% di impianti di perforazione nel bacino",
+        "en": "+30% rigs in the basin"
+      },
+      "note": {
+        "it": "Più attività con il petrolio alto.",
+        "en": "More activity with high oil."
+      }
+    }
+  ],
+  "dictionary": {
+    "w": 5458,
+    "p": 130,
+    "n": 45,
+    "u": 51
+  },
+  "file": "CHRD_2026Q3.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}

@@ -1,0 +1,218 @@
+{
+  "ticker": "ADSK",
+  "quarter": "T3 '27 (anno fiscale)",
+  "call_date": "2026-11-24",
+  "tone": 78,
+  "tone_why": {
+    "it": "Altro trimestre forte per il produttore di software di progettazione (AutoCAD, Revit, Fusion). Ricavi +17% (+14% a cambi costanti) e utile per azione sopra la parte alta della guida, margine operativo rettificato al 39%, il più grande contratto aziendale della sua storia e un ottimo primo trimestre di MaintainX (quasi 33 milioni di ricavi). Alzati il punto medio di fatturazione e ricavi annui, il margine e i riacquisti (1,5 miliardi). La direzione insiste sull'IA come opportunità e non come minaccia. Restano prudenza sul quarto trimestre, l'Europa occidentale ancora lenta dopo la riorganizzazione delle vendite e un dollaro forte.",
+    "en": "Another strong quarter for the design software maker (AutoCAD, Revit, Fusion). Revenue +17% (+14% in constant currency) and EPS above the top of guidance, non-GAAP operating margin at 39%, the largest enterprise agreement in its history and a great first quarter from MaintainX (almost $33 million of revenue). The midpoints of full-year billings and revenue, the margin and buybacks ($1.5 billion) were raised. Management frames AI as an opportunity, not a threat. Caution remains on Q4, Western Europe is still slow after the sales reorganization, and the dollar is strong."
+  },
+  "guidance": [
+    {
+      "metric": {
+        "it": "Fatturazione anno fiscale 2027",
+        "en": "FY27 billings"
+      },
+      "value": {
+        "it": "punto medio alzato a 8,625 miliardi di dollari nonostante i cambi",
+        "en": "midpoint raised to $8.625 billion despite FX"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Ricavi anno fiscale 2027",
+        "en": "FY27 revenue"
+      },
+      "value": {
+        "it": "punto medio alzato a circa 8,368 miliardi",
+        "en": "midpoint raised to about $8.368 billion"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Margine operativo rettificato 2027",
+        "en": "FY27 non-GAAP operating margin"
+      },
+      "value": {
+        "it": "39,2-39,3%; GAAP circa 27%",
+        "en": "39.2-39.3%; GAAP about 27%"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Cassa libera 2027",
+        "en": "FY27 free cash flow"
+      },
+      "value": {
+        "it": "2,725-2,75 miliardi",
+        "en": "$2.725-2.75 billion"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Riacquisti di azioni 2027",
+        "en": "FY27 share buybacks"
+      },
+      "value": {
+        "it": "1,5 miliardi, un po' sopra le attese precedenti",
+        "en": "$1.5 billion, slightly above prior expectations"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Margine anni fiscali 2028-2029",
+        "en": "FY28-29 margin"
+      },
+      "value": {
+        "it": "lieve miglioramento nel 2028, 41% nel 2029",
+        "en": "a modest improvement in FY28, 41% in FY29"
+      },
+      "direction": "confermata"
+    }
+  ],
+  "qa": [
+    {
+      "question": {
+        "it": "Dove si colloca Autodesk tra assistente proprio e uso tramite agenti esterni?",
+        "en": "Where does Autodesk stand on harness versus headless?"
+      },
+      "answer_summary": {
+        "it": "Entrambi: aperta agli agenti esterni, ma con un proprio assistente per la precisione che serve ai clienti.",
+        "en": "Both: open to outside agents, but with its own assistant for the precision customers need."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Primi segnali sulla crescita del 2028?",
+        "en": "Early thoughts on FY28 growth?"
+      },
+      "answer_summary": {
+        "it": "Troppo presto: la guida a febbraio seguirà lo slancio del business, con alcuni effetti meccanici noti.",
+        "en": "Too early: the February guide will follow business momentum, with some known mechanical effects."
+      },
+      "directness": 2
+    },
+    {
+      "question": {
+        "it": "I modelli dei grandi laboratori di IA diventeranno concorrenti?",
+        "en": "Will frontier AI models become competitors?"
+      },
+      "answer_summary": {
+        "it": "Il valore si sposta dal creare disegni all'usarli lungo tutto il ciclo di vita, dove Autodesk è forte.",
+        "en": "Value shifts from creating drawings to using them across the lifecycle, where Autodesk is strong."
+      },
+      "directness": 3
+    },
+    {
+      "question": {
+        "it": "La riorganizzazione delle vendite sta portando nuovi clienti?",
+        "en": "Is the sales reorganization driving new business?"
+      },
+      "answer_summary": {
+        "it": "Sì nelle Americhe e in Asia, rinnovi sopra le attese; l'Europa occidentale è in ritardo per motivi di tempi.",
+        "en": "Yes in the Americas and APAC, renewals above expectations; Western Europe lags on timing."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Perché la cassa libera non è stata alzata?",
+        "en": "Why wasn't free cash flow raised?"
+      },
+      "answer_summary": {
+        "it": "Si guarda all'anno intero; MaintainX pesa con costi di integrazione e finanziamento nel secondo semestre.",
+        "en": "It is managed annually; MaintainX weighs with integration and financing costs in the second half."
+      },
+      "directness": 4
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {
+        "it": "IA",
+        "en": "AI"
+      },
+      "from": {
+        "it": "assistente nei prodotti",
+        "en": "an assistant in products"
+      },
+      "to": {
+        "it": "«intelligenza di progetto» e capacità vendute anche agli agenti",
+        "en": "\"project intelligence\" and capabilities sold to agents too"
+      },
+      "note": {
+        "it": "L'IA diventa il racconto centrale.",
+        "en": "AI becomes the central story."
+      }
+    },
+    {
+      "topic": {
+        "it": "Ciclo di vita",
+        "en": "Lifecycle"
+      },
+      "from": {
+        "it": "progettare e produrre",
+        "en": "design and make"
+      },
+      "to": {
+        "it": "progettare, produrre e gestire con MaintainX",
+        "en": "design, make and operate with MaintainX"
+      },
+      "note": {
+        "it": "Si allarga il mercato servito.",
+        "en": "The addressable market widens."
+      }
+    },
+    {
+      "topic": {
+        "it": "Riorganizzazione delle vendite",
+        "en": "Sales reorganization"
+      },
+      "from": {
+        "it": "ostacolo alla produttività",
+        "en": "a productivity headwind"
+      },
+      "to": {
+        "it": "effetto in diminuzione, resta solo l'Europa occidentale",
+        "en": "a fading effect, only Western Europe left"
+      },
+      "note": {
+        "it": "Il problema si restringe.",
+        "en": "The problem narrows."
+      }
+    },
+    {
+      "topic": {
+        "it": "Prezzi",
+        "en": "Pricing"
+      },
+      "from": {
+        "it": "estensioni su misura in Fusion",
+        "en": "bespoke Fusion extensions"
+      },
+      "to": {
+        "it": "quattro livelli con consumo di IA incluso",
+        "en": "four tiers with AI consumption included"
+      },
+      "note": {
+        "it": "Si prepara la monetizzazione dell'automazione.",
+        "en": "Groundwork for monetizing automation."
+      }
+    }
+  ],
+  "dictionary": {
+    "w": 9891,
+    "p": 172,
+    "n": 63,
+    "u": 76
+  },
+  "file": "ADSK_2027Q3.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}
