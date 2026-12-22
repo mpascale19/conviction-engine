@@ -615,6 +615,13 @@ _done, _pend = history.evaluate(_c)
 check("il rendimento è relativo al riferimento", _done[0]["ret"] == 5.0, _done[0]["ret"])
 check("e porta con sé la fascia di partenza", _done[0]["band"] == "convinzione rialzista")
 
+_off = history.official(_c, [{"company": {"ticker": "AAA"}, "_px_long": [["2026-01-01", 50.0], ["2026-04-01", 60.0]]}],
+                        {("SPY", "2026-01-01"): 100.0, ("SPY", "2026-04-01"): 110.0})
+check("la misura usa le chiusure ufficiali, non il prezzo annotato a borsa aperta",
+      history.evaluate(_off)[0][0]["ret"] == 10.0 and _off[0]["score"] == 70, _off)
+check("e le righe del registro non cambiano", _c[0]["close"] == 100.0 and _c[1]["bench_close"] == 105.0)
+check("senza una delle due chiusure la riga resta com'è",
+      history.official(_c, [{"company": {"ticker": "AAA"}, "_px_long": [["2026-01-01", 50.0]]}], {}) == _c)
 _st = history.stats(_c)
 check("il riassunto conta la fascia giusta",
       [b["n"] for b in _st["bands"]] == [1, 0, 0, 0, 0])

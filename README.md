@@ -1554,7 +1554,12 @@ date,ticker,score,close,bench,bench_close
 2026-11-20,INTC,59,54.10,SMH,312.45
 ```
 
-La riga è datata al **giorno della chiusura**, non al giro: così i giri
+`close` è il prezzo del primo giro che vede quella seduta, quasi sempre a borsa aperta: non è la
+chiusura. Per questo il risultato si calcola sulle **chiusure ufficiali** dei due giorni
+(`history.official()`), prese dalla serie dei prezzi e già rettificate per i frazionamenti. Il file
+non cambia: il punteggio resta quello scritto prima della chiusura.
+
+La riga è datata al **giorno di borsa**, non al giro: così i giri
 successivi della stessa giornata non lasciano doppioni, e il punteggio resta
 legato a un giorno di borsa vero. Dopo **90 giorni di calendario** la riga
 diventa un risultato: si cerca la prima riga successiva dello stesso ticker

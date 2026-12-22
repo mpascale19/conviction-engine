@@ -1256,6 +1256,10 @@ try { var ceT = localStorage.getItem('ce-theme'); if (ceT === 'dark' || ceT === 
     :root:not([data-dark]) .skhome{color:#0f2b4c;background:radial-gradient(700px 300px at 70% 40%,#fff,transparent 72%),#cfe1f6}
     :root:not([data-dark]) .skhome p{color:#3d5775}
   }
+
+  /* sul telefono niente deve allargare la pagina: indirizzi lunghi negli avvisi, riquadri con parole lunghe */
+  .plain li{overflow-wrap:anywhere}
+  .tiles>.tile{min-width:0;overflow-wrap:break-word}
 </style>
 <header class="mast"><div class="mast-in">
   <a class="brand" href="#home">
@@ -4738,7 +4742,7 @@ function renderDetail(d){
       '<div class="co-grid"><div class="co-main">' +
         '<h1>' + esc(co.name || co.ticker) + ' <span class="nm">' + esc(co.ticker) + '</span></h1>' +
         '<div class="facts">' + [
-          [T('Ultima chiusura', 'Last close'), last
+          [T('Ultimo prezzo', 'Last price'), last
             ? '$' + n2(last.c) + ' · ' + esc(day(last.d))
             : T('non disponibile', 'not available')],
           [T('Prezzi da', 'Prices from'), d.price_source ? esc(d.price_source) : '—'],
@@ -5546,7 +5550,7 @@ function renderPerson(k){
                  p.nc + (p.nc === 1 ? ' measured campaign' : ' measured campaigns'))) +
         statTile(pfPct(p.avg), T('in media, contro il settore', 'on average, against the sector'), T('a 60 sedute, per campagna', 'over 60 sessions, per campaign')) +
         statTile(p.hit == null ? '—' : p.hit + '%', T('campagne sopra il settore', 'campaigns above the sector')) +
-        statTile(p.total ? money(p.total) : '—', T('comprato in tutto', 'bought in all'), p.last ? T('l’ultima volta il ', 'last on ') + day(p.last) : '') +
+        statTile(p.total ? mny(p.total) : '—', T('comprato in tutto', 'bought in all'), p.last ? T('l’ultima volta il ', 'last on ') + day(p.last) : '') +
       '</div>' +
       (p.nc ? '<p class="pfsay">' + T('Con ' + p.nc + (p.nc === 1 ? ' campagna' : ' campagne') + ' il caso da solo porta la media fra ' +
         pfPct(PPL.mean - e, 0) + ' e ' + pfPct(PPL.mean + e, 0) + '. ' + (far ? 'Questa ne esce: ' + (p.avg > PPL.mean ? 'ha comprato meglio' :
@@ -5849,10 +5853,10 @@ var HELP = [
     ['Routine or opportunistic', 'Cohen, Malloy and Pomorski (2012): those who always buy or sell in the same month follow the calendar, not ' +
      'what they know. Here the trades are split into routine and opportunistic, and what the stock does after each is compared.']],
   ['bt-prova', 'backtest', ['Il punteggio alla prova', 'Il registro delle previsioni: ogni seduta lascia una riga per azienda con il punteggio ' +
-     'di quel giorno, e dopo 90 giorni la riga diventa un risultato. È la prova vera, fatta in avanti, senza sapere come va a finire; il primo ' +
+     'di quel giorno, e dopo 90 giorni la riga diventa un risultato, misurato fra le chiusure ufficiali dei due giorni. È la prova vera, fatta in avanti, senza sapere come va a finire; il primo ' +
      'risultato arriva a febbraio 2027.'],
     ['The score put to the test', 'The prediction register: every session leaves one row per company with that day’s score, and after 90 ' +
-     'days the row becomes a result. It is the real test, run forward without knowing the outcome; the first result arrives in February 2027.']],
+     'days the row becomes a result, measured between the official closes of the two days. It is the real test, run forward without knowing the outcome; the first result arrives in February 2027.']],
   ['bt-pesi', 'backtest', ['E se i pesi fossero altri?', 'I pesi delle sei voci sono scelti a mano. Questa prova ne estrae 600 combinazioni a ' +
      'caso, fra la metà e il doppio, e guarda quanto cambia la classifica. Se cambia poco, i pesi non sono la parte decisiva.'],
     ['What if the weights were different?', 'The weights of the six inputs are picked by hand. This test draws 600 random combinations, from ' +

@@ -1179,7 +1179,8 @@ def main():
         # della fotografia (una riga già presente non si duplica).
         seen = {(r["date"], r["ticker"]) for r in before}
         rows = before + [r for r in snap if (r["date"], r["ticker"]) not in seen]
-        fwd = history.stats(rows)
+        # si misura sulle chiusure ufficiali: nel registro c'è il prezzo del primo giro del giorno
+        fwd = history.stats(history.official(rows, results, bench_closes))
         print(f"\nRegistro delle previsioni: +{added} righe, {fwd['observations']} in tutto, "
               f"{fwd['done']} chiuse, {fwd['pending']} in attesa")
     except Exception as e:

@@ -114,6 +114,25 @@ def _median(xs):
     return xs[n // 2] if n % 2 else (xs[n // 2 - 1] + xs[n // 2]) / 2
 
 
+def official(rows, results, bench_closes):
+    """Le righe con le chiusure ufficiali al posto dei prezzi annotati, solo per il conto.
+
+    La riga di una seduta si scrive al primo giro che la vede, quasi sempre a
+    borsa aperta: `close` è quindi il prezzo di quel momento, non la chiusura
+    (a dicembre 2026 lo scarto arrivava a 14 punti). Il file resta com'è, in sola
+    aggiunta; qui si cercano le chiusure di quel giorno nella serie di oggi, che è
+    anche rettificata per i frazionamenti avvenuti nel frattempo. Il punteggio è
+    stato fissato prima di quella chiusura, quindi non sa niente di più.
+    Le due chiusure si cambiano insieme o per niente.
+    """
+    px = {d["company"]["ticker"]: {x[0]: x[1] for x in d.get("_px_long") or []} for d in results}
+    out = []
+    for r in rows:
+        c, b = px.get(r["ticker"], {}).get(r["date"]), bench_closes.get((r["bench"], r["date"]))
+        out.append(dict(r, close=float(c), bench_close=float(b)) if c and b else r)
+    return out
+
+
 def evaluate(rows, horizon=HORIZON_DAYS):
     """Chiude le previsioni che hanno compiuto l'orizzonte.
 
