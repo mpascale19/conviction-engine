@@ -2,6 +2,19 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Conviction Engine</title>
+<meta name="description" content="When executives buy their own company’s stock, do they know something? A 0–100 score for 400 US companies from SEC Form 4 filings, with earnings calls read by an LLM.">
+<meta name="theme-color" content="#0f2b4c">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 34 34'%3E%3Crect width='34' height='34' rx='7' fill='%230f2b4c'/%3E%3Crect x='6' y='15' width='22' height='4' rx='2' fill='%232c4d73'/%3E%3Crect x='17' y='15' width='9' height='4' rx='2' fill='%23e3a83c'/%3E%3Crect x='16.4' y='10' width='1.2' height='14' rx='.6' fill='%23f2f6fb'/%3E%3C/svg%3E">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Conviction Engine">
+<meta property="og:title" content="Conviction Engine: when executives buy, do they know something?">
+<meta property="og:description" content="Insider buying from SEC Form 4 filings, a hand-written score for 400 US companies, earnings calls read by an LLM. A teaching project for the AI for Finance course.">
+<meta property="og:url" content="https://mpascale19.github.io/conviction-engine/">
+<meta property="og:image" content="https://mpascale19.github.io/conviction-engine/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://mpascale19.github.io/conviction-engine/og.jpg">
 <script>/* il tema scelto a mano si applica prima di disegnare, senza lampi */
 try { var ceT = localStorage.getItem('ce-theme'); if (ceT === 'dark' || ceT === 'light') document.documentElement.dataset.theme = ceT; } catch (e) {}</script>
 <link rel="alternate" type="application/rss+xml" title="Conviction Engine: acquisti degli insider" href="feed.xml">
@@ -275,10 +288,26 @@ try { var ceT = localStorage.getItem('ce-theme'); if (ceT === 'dark' || ceT === 
   .dots i{width:6px;height:6px;border-radius:50%;background:var(--line);display:block}
   .dots i.on{background:var(--blue)}
   .nav{display:flex;gap:4px;flex-wrap:wrap;margin:0 0 2px}
-  @media (min-width:900px) and (max-width:1440px){.nav a{padding-left:10px;padding-right:10px}.nav a.on::after{left:10px;right:10px}.mast .nav{gap:2px}}
   .nav a{padding:7px 13px 8px;border-radius:6px;font-family:inherit;font-size:13.5px;font-weight:600;
          color:var(--navyink2);text-decoration:none;white-space:nowrap;position:relative}
   .nav a:hover{background:var(--navy2);color:var(--navyink)}
+  /* «Altro»: sul computer le voci secondarie stanno in un menu; sul telefono scorrono con le altre */
+  .navmore{position:relative;flex:none}
+  .navmore summary{list-style:none;display:flex;align-items:center;gap:6px;padding:7px 12px 8px;border-radius:6px;font-size:13.5px;
+                   font-weight:600;color:var(--navyink2);cursor:pointer;white-space:nowrap;position:relative}
+  .navmore summary::-webkit-details-marker{display:none}
+  .navmore summary:hover,.navmore[open] summary{background:var(--navy2);color:var(--navyink)}
+  .navmore summary.on{color:var(--navyink);background:var(--navy2)}
+  .navmore summary.on::after{content:"";position:absolute;left:12px;right:12px;bottom:2px;height:2px;border-radius:2px;background:var(--gold)}
+  .navmore[open] svg{transform:rotate(180deg)}
+  .navpop{position:absolute;right:0;top:calc(100% + 6px);z-index:40;min-width:200px;display:grid;padding:6px;border-radius:10px;
+          background:var(--navy);border:1px solid var(--navyline);box-shadow:0 14px 34px -12px rgba(0,0,0,.55)}
+  .navpop a{border-radius:6px}
+  .navpop a.on::after{display:none}
+  .nav a.nx{display:none}
+  @media (min-width:900px){.mast .nav{overflow:visible}}
+  @media (max-width:899px){.navmore{display:none}.nav a.nx{display:inline-block}}
+
   .nav a.on{color:var(--navyink);background:var(--navy2)}
   .nav a.on::after{content:"";position:absolute;left:13px;right:13px;bottom:2px;height:2px;border-radius:2px;background:var(--gold)}
   .hero h1{font-size:28px;letter-spacing:-.02em;margin:0 0 10px;line-height:1.2}
@@ -1054,6 +1083,83 @@ try { var ceT = localStorage.getItem('ce-theme'); if (ceT === 'dark' || ceT === 
   .lcs{display:inline-block;text-align:center;color:#fff;border-radius:6px;font-size:12.5px;padding:2px 0}
   .lc p{margin:2px 2px 10px;font-size:13.5px;line-height:1.55;max-width:72ch}
   @media (max-width:640px){.lc summary{grid-template-columns:1fr auto 34px}.lcd{grid-column:1/-1;margin-bottom:-6px}}
+
+  /* sugli schermi grandi il sito usa più spazio: grafici e tabelle respirano, i paragrafi restano leggibili */
+  @media (min-width:1300px){
+    .wrap{max-width:1180px}
+    .mast-in,.sitefoot .fin{max-width:1148px}
+    .tape-lbl{padding-left:max(16px,calc((100vw - 1148px)/2))}
+    .card>p.sub,.card>p,.card .pfsay{max-width:84ch}
+  }
+
+  /* sul telefono la mappa mostra i primi tre gruppi; il resto a richiesta */
+  .hmmore{display:none;margin-top:14px;width:100%}
+  @media (max-width:640px){.hm.fold>.hmg:nth-child(n+4){display:none}.hm.fold+.hmmore{display:block}}
+
+  /* lo scheletro del caricamento */
+  .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+  .sk{display:grid;gap:14px}
+  .sk-hero,.sk-card{border-radius:14px;padding:26px 22px;display:grid;gap:12px}
+  .sk-hero{background:var(--navy)}.sk-card{background:var(--card);border:1px solid var(--line)}
+  .sk i,.sk b{display:block;height:12px;border-radius:6px;background:var(--sunken);position:relative;overflow:hidden}
+  .sk-hero i,.sk-hero b{background:var(--navy2)}
+  .sk-tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:12px;margin-top:8px}
+  .sk-tiles b{height:86px;border-radius:10px}
+  .sk-box{height:180px!important;margin-top:8px}
+  .sk i::after,.sk b::after{content:"";position:absolute;inset:0;transform:translateX(-100%);
+    background:linear-gradient(90deg,transparent,rgba(255,255,255,.08),transparent);animation:skm 1.3s ease-in-out infinite}
+  .sk-card i::after{background:linear-gradient(90deg,transparent,rgba(120,140,170,.14),transparent)}
+  @keyframes skm{to{transform:translateX(100%)}}
+  @media (prefers-reduced-motion:reduce){.sk i::after,.sk b::after{animation:none}}
+
+  @media screen{
+    .sk-hero{position:relative;isolation:isolate;background:transparent;border-radius:0;padding:30px 0 30px}
+    .sk-hero::before{content:"";position:absolute;z-index:-1;top:-460px;bottom:0;left:50%;width:100vw;margin-left:-50vw;
+      background:var(--navy);box-shadow:inset 0 -1px var(--navyline)}
+  }
+
+  /* «Mostra altre»: sotto le tabelle lunghe */
+  .more{display:flex;align-items:center;justify-content:center;gap:14px;flex-wrap:wrap;margin-top:16px;padding-top:14px;border-top:1px dashed var(--line);font-size:13px;color:var(--ink3)}
+  .linkbtn{background:none;border:0;padding:4px 2px;color:var(--blue);font:inherit;font-weight:600;cursor:pointer;text-decoration:underline;text-underline-offset:3px}
+
+  /* l'indice delle pagine lunghe */
+  .jump{position:sticky;top:0;z-index:25;margin:0 0 16px;padding:8px 0;
+        background:color-mix(in srgb,var(--bg) 86%,transparent);backdrop-filter:saturate(1.4) blur(10px);-webkit-backdrop-filter:saturate(1.4) blur(10px)}
+  .jump .jin{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;padding:2px 1px}
+  .jump .jin::-webkit-scrollbar{display:none}
+  .jump button{flex:none;font:inherit;font-size:12.5px;font-weight:600;color:var(--ink2);background:var(--card);border:1px solid var(--line);
+               border-radius:999px;padding:6px 12px;cursor:pointer;white-space:nowrap;transition:background .15s,color .15s,border-color .15s}
+  .jump button:hover{border-color:var(--axis);color:var(--ink)}
+  .jump button.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+  .jump::before{content:"";position:absolute;left:50%;width:100vw;margin-left:-50vw;top:0;bottom:0;z-index:-1;
+                border-bottom:1px solid transparent}
+  /* torna su */
+  #totop{position:fixed;right:max(18px,env(safe-area-inset-right,0px));bottom:max(18px,env(safe-area-inset-bottom,0px));z-index:30;
+         width:42px;height:42px;border-radius:50%;display:grid;place-items:center;cursor:pointer;
+         background:var(--navy);color:var(--navyink);border:1px solid var(--navyline);box-shadow:0 10px 24px -10px rgba(10,25,45,.6);
+         opacity:0;transform:translateY(10px);pointer-events:none;transition:opacity .2s,transform .2s}
+  #totop.show{opacity:1;transform:none;pointer-events:auto}
+  #totop:hover{background:var(--navy2)}
+  @media (prefers-reduced-motion:reduce){#totop{transition:none}}
+  /* selezione del testo e barre di scorrimento nei riquadri */
+  ::selection{background:color-mix(in srgb,var(--blue) 26%,transparent)}
+  .scroll{scrollbar-width:thin;scrollbar-color:var(--axis) transparent}
+  .scroll::-webkit-scrollbar{height:8px}.scroll::-webkit-scrollbar-thumb{background:var(--axis);border-radius:8px}
+
+  /* la barra sottile della scheda azienda */
+  #minih{position:fixed;left:0;right:0;top:0;z-index:35;background:color-mix(in srgb,var(--navy) 94%,transparent);
+         backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--navyline);color:var(--navyink);
+         transform:translateY(-100%);transition:transform .22s ease;padding-top:env(safe-area-inset-top,0px)}
+  #minih.show{transform:none}
+  .mhin{max-width:1148px;margin:0 auto;display:flex;align-items:center;gap:12px;padding:10px max(16px,env(safe-area-inset-left,0px));font-size:13.5px}
+  .mhin .tk{font-weight:700;letter-spacing:.02em;color:var(--navyink)}
+  .mhn{color:var(--navyink2);min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+  .mhs{margin-left:auto;min-width:34px;text-align:center;padding:3px 8px;border-radius:7px;background:var(--tone);color:#fff;font-size:14px}
+  .mhv{color:var(--navyink2);white-space:nowrap}
+  .mhtop{background:transparent;border:1px solid var(--navyline);color:var(--navyink);font:inherit;font-size:12.5px;font-weight:600;border-radius:999px;padding:5px 12px;cursor:pointer}
+  .mhtop:hover{background:var(--navy2)}
+  @media (max-width:640px){.mhv,.mhtop{display:none}}
+  @media (prefers-reduced-motion:reduce){#minih{transition:none}}
 </style>
 <header class="mast"><div class="mast-in">
   <a class="brand" href="#home">
@@ -1419,7 +1525,9 @@ function heatMap(){
     '<div class="hmleg"><span class="hmscale">' + sw.map(function(x){
       return '<i style="background:var(--' + (x[0] ? (x[0][0] === 'b' ? 'h' + x[0][1] : x[0]) : 'h0') + ')" title="' + x[1] + '"></i>';
     }).join('') + '</span><span>' + T('da ribassista a rialzista: ', 'bearish to bullish: ') + '&lt;20 … &gt;80</span></div>' +
-    '<div class="hm">' + blocks + '</div></div>';
+    '<div class="hm fold">' + blocks + '</div>' +
+    '<button type="button" class="btn ghost hmmore" onclick="this.previousElementSibling.classList.remove(\'fold\');this.remove()">' +
+      T('Mostra tutti i ' + gs.length + ' gruppi', 'Show all ' + gs.length + ' groups') + '</button></div>';
 }
 
 /* Stampa: sempre in chiaro, poi si torna al tema di prima. */
@@ -1485,14 +1593,42 @@ function navBar(cur){
                ['confronto', T('Confronta', 'Compare')],
                ['backtest', T('Backtest', 'Backtest')],
                ['portafoglio', T('Portafoglio', 'Portfolio')],
-               ['insider', T('Insider', 'Insiders')],
-               ['storia', T('Vent’anni', '20 years')],
-               ['gioco', T('Gioca', 'Play')],
-               ['guida', T('Come funziona', 'How it works')]];
+               ['insider', T('Insider', 'Insiders')]];
+  // le voci meno usate: sul computer stanno sotto «Altro», sul telefono restano nella fila che scorre
+  var more = [['storia', T('Vent’anni', '20 years')],
+              ['gioco', T('Gioca', 'Play')],
+              ['hall', T('Hall of fame', 'Hall of fame')],
+              ['calendario', T('Calendario', 'Calendar')],
+              ['guida', T('Come funziona', 'How it works')],
+              ['stato', T('Stato dei dati', 'Data status')]];
+  function link(p, cls){
+    return '<a href="#' + p[0] + '"' + ' class="' + (cls || '') + (p[0] === cur ? ' on' : '') + '"' + (p[0] === cur ? ' aria-current="page"' : '') + '>' +
+      esc(p[1]) + '</a>';
+  }
+  var inMore = more.some(function(p){ return p[0] === cur; });
+  // il titolo della scheda del browser: la pagina, o il ticker sulla scheda di un'azienda
+  var lab = (items.concat(more).filter(function(p){ return p[0] === cur; })[0] || [])[1];
+  document.title = (NAVT || (cur !== 'home' && lab) ? (NAVT || lab) + ' · ' : '') + 'Conviction Engine';
+  var html = items.map(function(p){ return link(p); }).join('') +
+    more.map(function(p){ return link(p, 'nx'); }).join('') +
+    '<details class="navmore"><summary class="' + (inMore ? 'on' : '') + '">' + T('Altro', 'More') +
+      '<svg width="10" height="10" viewBox="0 0 10 10" aria-hidden="true"><path d="M2 3.5l3 3 3-3" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></summary>' +
+      '<div class="navpop">' + more.map(function(p){ return link(p); }).join('') + '</div></details>';
   var nav = document.getElementById('mnav'), tg = document.getElementById('tagline');
-  if (nav) nav.innerHTML = items.map(function(p){
-    return '<a href="#' + p[0] + '"' + (p[0] === cur ? ' class="on" aria-current="page"' : '') + '>' +
-      esc(p[1]) + '</a>'; }).join('');
+  if (nav) {
+    nav.innerHTML = html;
+    if (!navBar.bound) {                       // un solo ascoltatore: chiude «Altro» toccando fuori o con Esc
+      navBar.bound = true;
+      document.addEventListener('click', function(ev){
+        var dm = document.querySelector('.navmore[open]');
+        if (dm && !dm.contains(ev.target)) dm.open = false;
+      });
+      document.addEventListener('keydown', function(ev){
+        var dm = document.querySelector('.navmore[open]');
+        if (dm && ev.key === 'Escape') { dm.open = false; dm.querySelector('summary').focus(); }
+      });
+    }
+  }
   if (tg) tg.textContent = T('Gli acquisti degli insider, letti dai Form 4 della SEC',
                              'Insider buying, read from SEC Form 4 filings');
   var lv = document.getElementById('live'), at = IDX && (IDX.changed_at || IDX.generated_at);
@@ -3420,7 +3556,7 @@ function radarTable(r){
 
 function renderRadar(){
   if (!RADAR) {
-    app.innerHTML = navBar('radar') + '<div class="card">' + T('Carico il radar…', 'Loading the radar…') + '</div>';
+    app.innerHTML = navBar('radar') + skeleton(T('Carico il radar…', 'Loading the radar…'));
     fetch('radar.json?' + Date.now())
       .then(function(r){ if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
       .then(function(j){ RADAR = j; renderRadar(); })
@@ -3811,11 +3947,15 @@ function sortTh(k, label, cls){
          (on ? (SORT.d < 0 ? 'descending' : 'ascending') : 'none') + '">' +
          esc(label) + '<i>' + (on ? (SORT.d < 0 ? '↓' : '↑') : '') + '</i></th>';
 }
+var LISTN = 60, LISTK = '';
 function renderList(){
   var all = IDX.companies || [];
   var groups = (IDX.groups || []).map(function(g){ return g.nome; });
   var inGroup = GRP ? all.filter(function(c){ return key(c.group) === GRP; }) : all;
   var cs = inGroup.filter(function(c){ return matches(c, Q); });
+  // 60 righe alla volta: cambiando ricerca, gruppo o ordine si riparte dalle prime
+  var lk = Q + '|' + GRP + '|' + SORT.k + SORT.d;
+  if (lk !== LISTK) { LISTK = lk; LISTN = 60; }
   var withBuy = cs.filter(function(c){ return c.buyers > 0; });
   var clusters = cs.filter(function(c){ return c.cluster; });
   var find = '<input id="q" class="find" type="search" value="' + esc(Q) +
@@ -3859,7 +3999,7 @@ function renderList(){
         sortTh('net_musd', T('Flusso netto 90g', 'Net flow 90d'), 'num') +
         sortTh('price', T('Prezzo', 'Price'), 'num hide-s') +
         '</tr></thead><tbody>' +
-      sortRows(cs).map(function(c){
+      sortRows(cs).slice(0, LISTN).map(function(c){
         return '<tr data-t="' + esc(c.ticker) + '">' +
           '<td><span class="tk">' + esc(c.ticker) + '</span>' +
             (c.cluster ? ' <span class="chip good">cluster</span>' : '') +
@@ -3878,6 +4018,9 @@ function renderList(){
           '<td class="num hide-s">' + (c.last ? '$' + n2(c.last.c) : '—') + '</td></tr>';
       }).join('') +
       '</tbody></table></div>' +
+      (cs.length > LISTN ? '<div class="more"><span>' + T('Ne vedi ' + LISTN + ' su ' + cs.length, 'Showing ' + LISTN + ' of ' + cs.length) +
+        '</span><button type="button" class="btn ghost" id="lmore">' + T('Mostra altre ' + Math.min(60, cs.length - LISTN), 'Show ' + Math.min(60, cs.length - LISTN) + ' more') +
+        '</button><button type="button" class="linkbtn" id="lall">' + T('Mostra tutte', 'Show all') + '</button></div>' : '') +
       (cs.length ? '' : '<p class="sub">' +
         T('Nessuna azienda corrisponde a «' + Q + '». Prova con il ticker, per esempio NVDA.',
           'No company matches \u201c' + Q + '\u201d. Try the ticker, for example NVDA.') + '</p>') +
@@ -3891,6 +4034,9 @@ function renderList(){
         'column also says which input moved the score furthest from the middle. Click a header to ' +
         'reorder. A teaching tool, not investment advice.') + '</div>';
   document.getElementById('rl').addEventListener('click', function(){ CACHE = {}; load(true); });
+  var lm = document.getElementById('lmore'), la = document.getElementById('lall');
+  if (lm) lm.addEventListener('click', function(){ LISTN += 60; renderList(); });
+  if (la) la.addEventListener('click', function(){ LISTN = 1e9; renderList(); });
   var q = document.getElementById('q');
   q.addEventListener('input', function(){
     Q = q.value.trim();
@@ -5963,9 +6109,15 @@ function swDraw(first){
          '" height="' + (H - TOP - BOT + 14) + '"/>';
   });
   var lab = [[lay.lo, 45, T('ribassista', 'bearish')], [45, 55, T('nessuna convinzione', 'no conviction')], [55, lay.hi, T('rialzista', 'bullish')]];
-  lab.forEach(function(z){
+  lab.forEach(function(z, k){
     var a = Math.max(lay.lo, z[0]), b = Math.min(lay.hi, z[1]);
     if (b - a < (lay.nar ? 9 : 5)) return;
+    if (lay.nar) {                     // sul telefono i nomi delle fasce vanno ai bordi, senza accavallarsi
+      if (k === 1) return;
+      g += '<text class="swzl" x="' + (k ? lay.X(lay.hi) - 4 : lay.X(lay.lo) + 4).toFixed(1) + '" y="' + (TOP - 16) + '" text-anchor="' +
+        (k ? 'end' : 'start') + '">' + (k ? esc(z[2]) + ' ▶' : '◀ ' + esc(z[2])) + '</text>';
+      return;
+    }
     g += '<text class="swzl" x="' + ((lay.X(a) + lay.X(b)) / 2).toFixed(1) + '" y="' + (TOP - 16) + '" text-anchor="middle">' + esc(z[2]) + '</text>';
   });
   for (var v = lay.lo; v <= lay.hi; v += lay.nar ? 10 : 5) {
@@ -5988,7 +6140,7 @@ function swDraw(first){
     .concat(lay.pts.filter(function(p){ return p.c.cluster; })), used = [], lbl = '';
   picks.forEach(function(p){
     if (used.indexOf(p) >= 0 || (SWG && txt(p.c.group) !== SWG)) return;
-    var x = p.x, y = mid + p.y - p.r - 6;
+    var x = Math.max(lay.L + 16, Math.min(W - lay.R - 16, p.x)), y = mid + p.y - p.r - 6;   // dentro il riquadro
     if (used.some(function(q){ return Math.abs(q._lx - x) < 34 && Math.abs(q._ly - y) < 14; })) return;
     p._lx = x; p._ly = y; used.push(p);
     lbl += '<text class="swlb" x="' + x.toFixed(1) + '" y="' + y.toFixed(1) + '" text-anchor="middle">' + esc(p.c.ticker) + '</text>';
@@ -7752,9 +7904,156 @@ function callHome(){
     '<div class="cta" style="margin-top:12px"><a class="btn ghost" href="#call">' + T('Apri le call', 'Open the calls') + '</a></div></div>';
 }
 
+
+/* mentre i dati arrivano: la forma della pagina, non una riga di testo */
+function skeleton(label){
+  return '<div class="sk" role="status" aria-live="polite"><span class="sr">' + esc(label) + '</span>' +
+    '<div class="sk-hero"><i style="width:46%;height:34px"></i><i style="width:62%"></i><i style="width:54%"></i>' +
+    '<div class="sk-tiles"><b></b><b></b><b></b><b></b></div></div>' +
+    '<div class="sk-card"><i style="width:30%;height:18px"></i><i style="width:80%"></i><i style="width:72%"></i><i class="sk-box"></i></div></div>';
+}
+
+/* ------------------------------------------------------------------ rifiniture comuni a tutte le pagine */
+/* L'indice delle pagine lunghe: una fila di sezioni che resta in alto mentre si scorre, con quella corrente
+   in evidenza. Si costruisce da solo dai titoli delle schede (h2), dopo ogni disegno della pagina. */
+var JUMP_PAGES = { backtest: 1, insider: 1, call: 1, portafoglio: 1, hall: 1, radar: 1 }, JUMP_IO = null;
+function h2label(h){
+  var c = h.cloneNode(true);
+  [].forEach.call(c.querySelectorAll('.hq,button'), function(x){ x.remove(); });
+  var t = c.textContent.replace(/\s+/g, ' ').trim();
+  return t.length > 34 ? t.slice(0, 32).replace(/\s+\S*$/, '') + '…' : t;
+}
+function buildJump(){
+  var p = (location.hash || '').replace('#', '').toLowerCase();
+  var old = app.querySelector('nav.jump');
+  if (!JUMP_PAGES[p]) { if (old) old.remove(); return; }
+  var hs = [].filter.call(app.querySelectorAll('.card > h2, .card > .top h2'), function(h){ return !h.closest('.hero'); });
+  if (hs.length < 4) { if (old) old.remove(); return; }
+  var sig = hs.map(h2label).join('|');
+  if (old && old.dataset.sig === sig) return;
+  if (old) old.remove();
+  var nav = document.createElement('nav');
+  nav.className = 'jump'; nav.dataset.sig = sig;
+  nav.setAttribute('aria-label', T('Sezioni della pagina', 'Page sections'));
+  nav.innerHTML = '<div class="jin">' + hs.map(function(h, i){
+    var card = h.closest('.card');
+    if (!card.id) card.id = 'sez-' + (i + 1);
+    return '<button type="button" data-to="' + card.id + '">' + esc(h2label(h)) + '</button>';
+  }).join('') + '</div>';
+  var first = hs[0].closest('.card');
+  first.parentNode.insertBefore(nav, first);
+  nav.addEventListener('click', function(ev){
+    var b = ev.target.closest('button[data-to]');
+    if (!b) return;
+    var el = document.getElementById(b.dataset.to);
+    if (el) {
+      var y = el.getBoundingClientRect().top + window.pageYOffset - nav.offsetHeight - 12;
+      window.scrollTo({ top: y, behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
+    }
+  });
+  if (JUMP_IO) JUMP_IO.disconnect();
+  if ('IntersectionObserver' in window) {
+    JUMP_IO = new IntersectionObserver(function(es){
+      es.forEach(function(e){
+        if (!e.isIntersecting) return;
+        [].forEach.call(nav.querySelectorAll('button'), function(b){
+          var on = b.dataset.to === e.target.id;
+          b.classList.toggle('on', on);
+          if (on && b.scrollIntoView && nav.scrollWidth > nav.clientWidth) {
+            var j = nav.querySelector('.jin'); j.scrollLeft = b.offsetLeft - 24;
+          }
+        });
+      });
+    }, { rootMargin: '-30% 0px -60% 0px' });
+    hs.forEach(function(h){ JUMP_IO.observe(h.closest('.card')); });
+  }
+}
+
+/* I numeri grandi delle testate salgono da zero la prima volta che si apre una pagina: un solo movimento,
+   breve, e niente se il sistema chiede meno animazioni. */
+var COUNTED = {};
+function countUp(){
+  var p = (location.hash || '#home').replace('#', '').toLowerCase() || 'home';
+  if (COUNTED[p] || (window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches)) return;
+  var bs = [].slice.call(app.querySelectorAll('.card.hero .tile b, .swh .swnum b'));
+  if (!bs.length) return;
+  COUNTED[p] = 1;
+  bs.forEach(function(b){
+    if (b.children.length) return;
+    var s = b.textContent, m = s.match(/^([^\d]*)(\d+(?:[.,]\d+)?)(.*)$/);
+    if (!m) return;
+    var dec = (m[2].split(/[.,]/)[1] || '').length, sep = m[2].indexOf(',') >= 0 ? ',' : '.';
+    var to = parseFloat(m[2].replace(',', '.')), t0 = performance.now(), D = 700;
+    if (!isFinite(to) || to === 0) return;
+    (function step(t){
+      var k = Math.min(1, (t - t0) / D), e = 1 - Math.pow(1 - k, 3);
+      b.textContent = m[1] + (to * e).toFixed(dec).replace('.', sep) + m[3];
+      if (k < 1 && b.isConnected) requestAnimationFrame(step); else b.textContent = s;
+    })(t0);
+  });
+}
+
+/* Torna su: compare dopo un bel tratto di pagina. */
+function topButton(){
+  var b = document.getElementById('totop');
+  if (!b) {
+    b = document.createElement('button');
+    b.id = 'totop'; b.type = 'button';
+    b.innerHTML = '<svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 9.5l4-4 4 4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+    b.addEventListener('click', function(){
+      window.scrollTo({ top: 0, behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
+    });
+    document.body.appendChild(b);
+    var tick = false;
+    window.addEventListener('scroll', function(){
+      if (tick) return; tick = true;
+      requestAnimationFrame(function(){ b.classList.toggle('show', window.pageYOffset > 1400); tick = false; });
+    }, { passive: true });
+  }
+  b.setAttribute('aria-label', T('Torna in cima', 'Back to top'));
+  b.title = T('Torna in cima', 'Back to top');
+}
+
+
+/* Sulla scheda di un'azienda, scorrendo oltre la testata compare una barra sottile con nome e punteggio. */
+function miniHead(){
+  var mh = document.getElementById('minih'), head = app.querySelector('.co-head');
+  var d = NAVT && CACHE[NAVT];
+  if (!head || !d || !d.score) { if (mh) mh.classList.remove('show'); if (mh) mh.dataset.on = ''; return; }
+  if (!mh) {
+    mh = document.createElement('div'); mh.id = 'minih'; document.body.appendChild(mh);
+    var tick = false;
+    window.addEventListener('scroll', function(){
+      if (tick) return; tick = true;
+      requestAnimationFrame(function(){
+        tick = false;
+        var h = app.querySelector('.co-head');
+        mh.classList.toggle('show', !!(mh.dataset.on && h && h.getBoundingClientRect().bottom < 0));
+      });
+    }, { passive: true });
+  }
+  var sc = d.score.value, c = d.company || {};
+  mh.dataset.on = '1';
+  mh.innerHTML = '<div class="mhin"><span class="tk">' + esc(NAVT) + '</span><span class="mhn">' + esc(c.name || '') + '</span>' +
+    '<b class="mhs" style="--tone:' + tone(sc) + '">' + sc + '</b><span class="mhv">' + esc(txt(d.score.verdict)) + '</span>' +
+    '<button type="button" class="mhtop">' + T('Torna su', 'Back to top') + '</button></div>';
+  mh.querySelector('.mhtop').onclick = function(){ window.scrollTo({ top: 0, behavior: 'smooth' }); };
+  mh.classList.remove('show');
+}
+
+/* Dopo ogni disegno della pagina, in un colpo solo. */
+(function(){
+  var pend = false;
+  new MutationObserver(function(){
+    if (pend) return; pend = true;
+    setTimeout(function(){ pend = false; buildJump(); countUp(); topButton(); miniHead(); }, 60);
+  }).observe(app, { childList: true });
+})();
 /* ------------------------------------------------------------------ rotta */
+var NAVT = null;
 function show(){
   var raw = (location.hash || '').replace('#', '');
+  NAVT = null;
   if (!IDX) return;
   var p = raw.toLowerCase();
   if (!raw || p === 'home') return renderHome();
@@ -7785,9 +8084,10 @@ function show(){
   if (p.indexOf('guida-') === 0) { renderGuide(); return helpJump(p.slice(6)); }
   if (p === 'stato') return renderStatus();
   var t = raw.toUpperCase();
+  NAVT = t;
   if (t !== CUR) { CUR = t; TAB = 'panoramica'; }
   if (CACHE[t]) return renderDetail(CACHE[t]);
-  app.innerHTML = '<div class="card">' + T('Carico ', 'Loading ') + esc(t) + '…</div>';
+  app.innerHTML = skeleton(T('Carico ', 'Loading ') + t + '…');
   fetch('data/' + encodeURIComponent(t) + '.json?' + Date.now())
     .then(function(r){ if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
     .then(function(d){ CACHE[t] = d; renderDetail(d); })
@@ -7802,7 +8102,7 @@ function show(){
 
 function load(force){
   if (!force && IDX) return show();
-  app.innerHTML = '<div class="card">' + T('Carico i dati…', 'Loading the data…') + '</div>';
+  app.innerHTML = skeleton(T('Carico i dati…', 'Loading the data…'));
   fetch('index.json?' + Date.now())
     .then(function(r){ if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
     .then(function(j){ IDX = j; show(); })
