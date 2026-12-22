@@ -1,0 +1,207 @@
+{
+  "ticker": "WTFC",
+  "quarter": "T3 '26",
+  "call_date": "2026-10-19",
+  "tone": 74,
+  "tone_why": {
+    "it": "Settimo trimestre di fila con utile record per la banca regionale di Chicago: 239 milioni (234 nel trimestre prima). Prestiti e depositi crescono entrambi dell'8% annualizzato, margine d'interesse stabile al 3,51%, crediti deteriorati in calo allo 0,31% e perdite basse. Il tono è calmo e coerente, quasi ripetitivo: obiettivi del quarto trimestre invariati, nessun allarme dai tassi in salita, solo un po' di prudenza sul settore immobiliare commerciale.",
+    "en": "A seventh straight quarter of record earnings for the Chicago regional bank: $239 million ($234 million the prior quarter). Loans and deposits both grow 8% annualized, net interest margin stable at 3.51%, nonperforming loans down to 0.31% and low charge-offs. The tone is calm and consistent, almost repetitive: Q4 targets unchanged, no alarm over rising rates, only some care on commercial real estate."
+  },
+  "guidance": [
+    {
+      "metric": {
+        "it": "Crescita di prestiti e depositi quarto trimestre",
+        "en": "Q4 loan and deposit growth"
+      },
+      "value": {
+        "it": "a una cifra medio-alta",
+        "en": "mid-to-high single digits"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Margine d'interesse",
+        "en": "Net interest margin"
+      },
+      "value": {
+        "it": "stabile, intorno al 3,5%, con possibile spinta verso l'alto se i tassi salgono",
+        "en": "stable, around 3.5%, possibly a bit higher if rates rise"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Costi quarto trimestre",
+        "en": "Q4 expenses"
+      },
+      "value": {
+        "it": "più o meno in linea con il terzo trimestre",
+        "en": "roughly flat with Q3"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Rimborso di titoli ibridi",
+        "en": "Trust preferred redemptions"
+      },
+      "value": {
+        "it": "circa 108 milioni nel quarto trimestre, debito costoso",
+        "en": "about $108 million in Q4, high-cost debt"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Accantonamenti per perdite",
+        "en": "Credit loss provision"
+      },
+      "value": {
+        "it": "nella fascia 20–30 milioni a trimestre",
+        "en": "in the $20–30 million quarterly range"
+      },
+      "direction": "confermata"
+    }
+  ],
+  "qa": [
+    {
+      "question": {
+        "it": "Come vanno le richieste di prestiti e cosa ha spinto l'immobiliare commerciale?",
+        "en": "How are loan pipelines and what drove CRE growth?"
+      },
+      "answer_summary": {
+        "it": "Richieste buone, economia del Midwest solida e quote di mercato in crescita; immobiliare anche da prestiti già impegnati.",
+        "en": "Good pipelines, a solid Midwest economy and share gains; CRE partly from previously committed loans."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "I tassi più alti stanno frenando i clienti?",
+        "en": "Are higher rates hurting borrowers?"
+      },
+      "answer_summary": {
+        "it": "Probabilmente un po' di effetto ci sarà, ma per ora non si vede: l'economia locale è stata molto resistente.",
+        "en": "Probably some impact eventually, but not seen yet: the local economy has been very resilient."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Perché non dite che il margine salirà?",
+        "en": "Why not guide to a higher margin?"
+      },
+      "answer_summary": {
+        "it": "Le coperture limitano l'effetto; se i costi dei depositi ritardano, il margine potrebbe stare un po' sopra il 3,5%.",
+        "en": "Hedges limit the effect; if deposit costs lag, the margin could sit a bit above 3.5%."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Servono dimensioni più grandi per competere con le megabanche?",
+        "en": "Do you need more scale to compete with the megabanks?"
+      },
+      "answer_summary": {
+        "it": "No: il modello di relazione e il servizio funzionano a qualsiasi dimensione; anzi le grandi banche perdono quote.",
+        "en": "No: the relationship model and service work at any size; big banks are actually losing share."
+      },
+      "directness": 5
+    },
+    {
+      "question": {
+        "it": "I depositi si adegueranno ai tassi come nel ciclo scorso?",
+        "en": "Will deposit betas match the last cycle?"
+      },
+      "answer_summary": {
+        "it": "Sì, circa 60–65% sia in salita sia in discesa.",
+        "en": "Yes, about 60–65% on the way up and down."
+      },
+      "directness": 5
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {
+        "it": "Tassi",
+        "en": "Rates"
+      },
+      "from": {
+        "it": "tagli attesi",
+        "en": "expected cuts"
+      },
+      "to": {
+        "it": "rialzi in corso, effetto sul margine neutro o leggermente positivo",
+        "en": "hikes under way, a neutral to slightly positive effect on margin"
+      },
+      "note": {
+        "it": "Si rassicura sul nuovo ciclo.",
+        "en": "Reassurance on the new cycle."
+      }
+    },
+    {
+      "topic": {
+        "it": "Immobiliare commerciale",
+        "en": "Commercial real estate"
+      },
+      "from": {
+        "it": "esposizione da sorvegliare",
+        "en": "an exposure to watch"
+      },
+      "to": {
+        "it": "crescita forte e deteriorati in calo, ma attenzione ai tassi più alti",
+        "en": "strong growth and falling NPLs, but watching higher rates"
+      },
+      "note": {
+        "it": "Più crescita, stessa prudenza.",
+        "en": "More growth, same caution."
+      }
+    },
+    {
+      "topic": {
+        "it": "Depositi",
+        "en": "Deposits"
+      },
+      "from": {
+        "it": "crescita solida",
+        "en": "solid growth"
+      },
+      "to": {
+        "it": "quote di mercato in Illinois più che doppie rispetto al mercato",
+        "en": "Illinois deposit growth more than double the market"
+      },
+      "note": {
+        "it": "Si rivendica il vantaggio sulle grandi banche.",
+        "en": "Claiming an edge over big banks."
+      }
+    },
+    {
+      "topic": {
+        "it": "Clienti",
+        "en": "Clients"
+      },
+      "from": {
+        "it": "resistenti",
+        "en": "resilient"
+      },
+      "to": {
+        "it": "«ottimismo prudente» nelle conversazioni",
+        "en": "\"cautious optimism\" in conversations"
+      },
+      "note": {
+        "it": "Un filo di cautela in più.",
+        "en": "A touch more caution."
+      }
+    }
+  ],
+  "dictionary": {
+    "w": 7243,
+    "p": 143,
+    "n": 53,
+    "u": 83
+  },
+  "file": "WTFC_2026Q3.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}

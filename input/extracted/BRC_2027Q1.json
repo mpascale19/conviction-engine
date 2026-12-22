@@ -1,0 +1,218 @@
+{
+  "ticker": "BRC",
+  "quarter": "T1 '27 (anno fiscale)",
+  "call_date": "2026-12-08",
+  "tone": 77,
+  "tone_why": {
+    "it": "Primo trimestre forte per il produttore di etichette e stampanti industriali, il primo con dentro IPS appena acquistata. Il business storico (IDS) cresce del 9% organico, spinto dai cantieri dei data center, con margine lordo al 53,2%. Utile per azione rettificato di 1,60 $ (+32%), guida annuale confermata e nuovo riacquisto di azioni da 100 milioni. Su IPS il tono è fiducioso ma prudente: margini su grazie ai prezzi, il costo della memoria 4–5 volte più alto e «c'è ancora lavoro da fare».",
+    "en": "A strong first quarter for the maker of industrial labels and printers, the first one including the newly acquired IPS. The legacy business (IDS) grows 9% organically on data center construction, with a 53.2% gross margin. Adjusted EPS of $1.60 (+32%), full-year guidance reaffirmed and a new $100 million buyback. On IPS the tone is confident but careful: margins up on pricing, memory costs 4–5x higher, and \"there is still work to do\"."
+  },
+  "guidance": [
+    {
+      "metric": {
+        "it": "Utile per azione rettificato 2027",
+        "en": "FY27 adjusted EPS"
+      },
+      "value": {
+        "it": "6,25–6,75 $, di cui circa 0,80 da IPS",
+        "en": "$6.25–6.75, including about $0.80 from IPS"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Crescita organica IDS 2027",
+        "en": "FY27 IDS organic growth"
+      },
+      "value": {
+        "it": "circa 5%, più forte nel primo semestre",
+        "en": "about 5%, stronger in the first half"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Ricavi IPS 2027",
+        "en": "FY27 IPS revenue"
+      },
+      "value": {
+        "it": "circa 1,15 miliardi di dollari",
+        "en": "about $1.15 billion"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Margine di segmento IPS",
+        "en": "IPS segment margin"
+      },
+      "value": {
+        "it": "basse due cifre in percentuale",
+        "en": "low double digits"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Margine di segmento IDS",
+        "en": "IDS segment margin"
+      },
+      "value": {
+        "it": "circa 20% dei ricavi",
+        "en": "about 20% of sales"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Interessi passivi",
+        "en": "Interest expense"
+      },
+      "value": {
+        "it": "circa 5 milioni in meno a trimestre nei prossimi trimestri",
+        "en": "about $5 million less per quarter in later quarters"
+      },
+      "direction": "prima"
+    }
+  ],
+  "qa": [
+    {
+      "question": {
+        "it": "Quanto pesa il costo della memoria e il margine IPS ha toccato il fondo?",
+        "en": "How much do memory costs weigh, and is this the IPS margin low point?"
+      },
+      "answer_summary": {
+        "it": "Memoria a 4–5 volte i livelli di un anno fa, aumenti di prezzo realizzati a metà; sul fondo non si sbilancia, punta a migliorare ogni trimestre.",
+        "en": "Memory at 4–5x year-ago levels, about half of the related price increases realized; no call on the low point, aims to improve every quarter."
+      },
+      "directness": 3
+    },
+    {
+      "question": {
+        "it": "La guida del 5% per IDS è prudente dopo un +9%?",
+        "en": "Is the 5% IDS guide conservative after +9%?"
+      },
+      "answer_summary": {
+        "it": "Il confronto è più facile nel primo semestre e la visibilità non va oltre un trimestre; il profitto è stato un po' sopra le attese.",
+        "en": "Comparisons are easier in the first half and visibility is no more than a quarter; profit came in slightly above plan."
+      },
+      "directness": 3
+    },
+    {
+      "question": {
+        "it": "La crescita IPS del 5,6% quanto viene da prezzi e quanto da volumi?",
+        "en": "How did the 5.6% IPS growth split between price and volume?"
+      },
+      "answer_summary": {
+        "it": "Più o meno metà e metà; le vendite dei distributori ai clienti finali sono cresciute di oltre l'8%.",
+        "en": "Roughly half and half; distributor sell-out grew over 8%."
+      },
+      "directness": 5
+    },
+    {
+      "question": {
+        "it": "Quanto ha pesato la riduzione delle scorte nel canale?",
+        "en": "What did channel destocking cost in sales?"
+      },
+      "answer_summary": {
+        "it": "Si danno due numeri, 5,6% riportato e oltre 8% di domanda finale: «fate voi il conto»; ora le scorte sono a posto.",
+        "en": "Two numbers are given, 5.6% reported and over 8% end demand: \"you can do the math\"; inventory is now in a good place."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "La guida include riduzione del debito e minori interessi?",
+        "en": "Does the guide assume debt paydown and lower interest?"
+      },
+      "answer_summary": {
+        "it": "Sì, ma poca: circa 5 milioni di interessi in meno a trimestre; tasso medio attuale di circa 5,7%.",
+        "en": "Yes, but modest: about $5 million less interest per quarter; current average rate about 5.7%."
+      },
+      "directness": 5
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {
+        "it": "Identità",
+        "en": "Identity"
+      },
+      "from": {
+        "it": "azienda industriale",
+        "en": "an industrial company"
+      },
+      "to": {
+        "it": "azienda di tecnologia industriale, mercato quasi triplicato",
+        "en": "an industrial technology company, addressable market nearly tripled"
+      },
+      "note": {
+        "it": "Nuova narrazione dopo l'acquisto di IPS.",
+        "en": "A new story after buying IPS."
+      }
+    },
+    {
+      "topic": {
+        "it": "IPS",
+        "en": "IPS"
+      },
+      "from": {
+        "it": "acquisizione da integrare",
+        "en": "an acquisition to integrate"
+      },
+      "to": {
+        "it": "diligenza confermata, «c'è lavoro da fare» su prezzi e processi",
+        "en": "diligence confirmed, \"work to do\" on pricing and processes"
+      },
+      "note": {
+        "it": "Entusiasmo con ammissione dei problemi.",
+        "en": "Enthusiasm with problems admitted."
+      }
+    },
+    {
+      "topic": {
+        "it": "Prezzi IPS",
+        "en": "IPS pricing"
+      },
+      "from": {
+        "it": "decisi dalle vendite",
+        "en": "set by sales"
+      },
+      "to": {
+        "it": "passati a gestione prodotto e finanza, con McKinsey",
+        "en": "moved to product management and finance, with McKinsey"
+      },
+      "note": {
+        "it": "Più disciplina sui prezzi.",
+        "en": "More pricing discipline."
+      }
+    },
+    {
+      "topic": {
+        "it": "Contesto",
+        "en": "Macro"
+      },
+      "from": {
+        "it": "domanda ampia",
+        "en": "broad demand"
+      },
+      "to": {
+        "it": "tassi «molto preoccupanti», nuovi dazi e Medio Oriente in sofferenza",
+        "en": "rates \"really concerning\", new tariffs and a hurting Middle East"
+      },
+      "note": {
+        "it": "Più cautela sul quadro generale.",
+        "en": "More caution on the backdrop."
+      }
+    }
+  ],
+  "dictionary": {
+    "w": 5215,
+    "p": 112,
+    "n": 22,
+    "u": 44
+  },
+  "file": "BRC_2027Q1.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}

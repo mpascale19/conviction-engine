@@ -1,0 +1,207 @@
+{
+  "ticker": "TYL",
+  "quarter": "T3 '26",
+  "call_date": "2026-10-29",
+  "tone": 66,
+  "tone_why": {
+    "it": "Trimestre solido per il fornitore di software agli enti pubblici: ricavi ricorrenti +11%, abbonamenti cloud +21,2%, margine operativo +150 punti base e flusso di cassa libero record di 277 milioni. Ma la crescita organica del cloud rallenta al 16%, l'estremo alto della guida sul cloud scende e quella sull'utile resta ferma, perché i grandi contratti arrivano più tardi. Il management rassicura sul lungo periodo (20% fino al 2030) e insiste sull'IA (circa 300 contratti), con tono positivo ma difensivo.",
+    "en": "A solid quarter for the public-sector software vendor: recurring revenue +11%, SaaS +21.2%, operating margin up 150 basis points and record free cash flow of $277 million. But organic SaaS growth slows to 16%, the top of the SaaS guide comes down and the EPS guide is unchanged, as large deals sign later. Management reassures on the long term (20% through 2030) and leans on AI (about 300 deals), with a positive but defensive tone."
+  },
+  "guidance": [
+    {
+      "metric": {
+        "it": "Ricavi da abbonamenti cloud 2026",
+        "en": "2026 SaaS revenue"
+      },
+      "value": {
+        "it": "estremo alto della forbice un po' abbassato, per contratti firmati più tardi",
+        "en": "high end of the range trimmed, as deals sign later"
+      },
+      "direction": "ridotta"
+    },
+    {
+      "metric": {
+        "it": "Utile per azione 2026",
+        "en": "2026 EPS"
+      },
+      "value": {
+        "it": "forbice invariata, senza restringerla",
+        "en": "range unchanged and not narrowed"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Crescita del cloud fino al 2030",
+        "en": "SaaS growth through 2030"
+      },
+      "value": {
+        "it": "obiettivo di lungo periodo del 20%",
+        "en": "long-term target of 20%"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Agenti di IA",
+        "en": "AI agents"
+      },
+      "value": {
+        "it": "25 disponibili entro fine anno (oggi 11)",
+        "en": "25 generally available by year end (11 today)"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Contributo dell'IA ai ricavi",
+        "en": "AI revenue contribution"
+      },
+      "value": {
+        "it": "significativo solo dal secondo semestre 2027",
+        "en": "meaningful only from the second half of 2027"
+      },
+      "direction": "prima"
+    }
+  ],
+  "qa": [
+    {
+      "question": {
+        "it": "Perché avete abbassato l'estremo alto della guida sul cloud?",
+        "en": "Why trim the top of the SaaS revenue guide?"
+      },
+      "answer_summary": {
+        "it": "Le vendite totali non cambiano, ma alcuni grandi contratti sono stati firmati più tardi e i ricavi partono dopo.",
+        "en": "Total sales are unchanged, but some large deals signed later and revenue starts later."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Perché le prenotazioni crescono meno del valore annuo dei contratti?",
+        "en": "Why do SaaS bookings lag annual contract value?"
+      },
+      "answer_summary": {
+        "it": "Contratti più corti, da circa tre anni a poco più di due, e i contratti pagati a transazione non entrano nel numero.",
+        "en": "Shorter contracts, from about three years to just over two, and transaction-funded deals are excluded."
+      },
+      "directness": 5
+    },
+    {
+      "question": {
+        "it": "Quanto aumenta il valore dei contratti con l'IA?",
+        "en": "How much does AI lift deal value?"
+      },
+      "answer_summary": {
+        "it": "Per ora l'aumento è a una cifra; i clienti vogliono IA integrata, non aggiunte esterne.",
+        "en": "For now the uplift is single digits; clients want embedded AI, not bolt-ons."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Perché non alzate la guida sull'utile come negli anni passati?",
+        "en": "Why not raise EPS guidance as in past Q3s?"
+      },
+      "answer_summary": {
+        "it": "Lo slittamento dei ricavi cloud pesa un po', i riacquisti aiutano: si resta nella stessa forbice.",
+        "en": "The SaaS timing shift weighs a little, buybacks help: still within the same range."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Il passaggio al cloud accelererà nel 2027 dopo la lettera ai clienti?",
+        "en": "Will cloud migrations accelerate in 2027 after the client letter?"
+      },
+      "answer_summary": {
+        "it": "Risposta molto positiva, ma non si può dire ora come si tradurrà nei numeri del 2027.",
+        "en": "Very positive reception, but how it plays out in 2027 numbers can't be pinpointed now."
+      },
+      "directness": 2
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {
+        "it": "Tempi dei contratti",
+        "en": "Deal timing"
+      },
+      "from": {
+        "it": "prenotazioni in linea",
+        "en": "bookings on track"
+      },
+      "to": {
+        "it": "anno un po' più concentrato a fine periodo",
+        "en": "a slightly more back-end-loaded year"
+      },
+      "note": {
+        "it": "Si ammette lo slittamento.",
+        "en": "The slippage is admitted."
+      }
+    },
+    {
+      "topic": {
+        "it": "Cloud",
+        "en": "Cloud"
+      },
+      "from": {
+        "it": "migrazioni graduali",
+        "en": "gradual migrations"
+      },
+      "to": {
+        "it": "lettera ai clienti e funzioni di IA solo nella versione cloud",
+        "en": "a client letter and AI features only in the cloud release"
+      },
+      "note": {
+        "it": "Spinta più decisa al passaggio.",
+        "en": "A firmer push to migrate."
+      }
+    },
+    {
+      "topic": {
+        "it": "IA",
+        "en": "AI"
+      },
+      "from": {
+        "it": "promesse",
+        "en": "promises"
+      },
+      "to": {
+        "it": "circa 300 contratti con IA e un responsabile dell'IA in call",
+        "en": "about 300 deals with AI and a Chief AI Officer on the call"
+      },
+      "note": {
+        "it": "L'IA diventa protagonista della narrazione.",
+        "en": "AI takes center stage in the story."
+      }
+    },
+    {
+      "topic": {
+        "it": "Sicurezza",
+        "en": "Security"
+      },
+      "from": {
+        "it": "tema di contorno",
+        "en": "a side topic"
+      },
+      "to": {
+        "it": "spinta verso il cloud e domande sulle vulnerabilità trovate dall'IA",
+        "en": "a driver to the cloud and questions on AI-found vulnerabilities"
+      },
+      "note": {
+        "it": "La sicurezza entra nella vendita.",
+        "en": "Security enters the pitch."
+      }
+    }
+  ],
+  "dictionary": {
+    "w": 8688,
+    "p": 116,
+    "n": 68,
+    "u": 78
+  },
+  "file": "TYL_2026Q3.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}

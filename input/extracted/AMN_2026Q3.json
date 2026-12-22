@@ -1,0 +1,218 @@
+{
+  "ticker": "AMN",
+  "quarter": "T3 '26",
+  "call_date": "2026-11-05",
+  "tone": 64,
+  "tone_why": {
+    "it": "Trimestre migliore delle attese per il gruppo di personale sanitario. Ricavi 717 milioni (+13%), quasi 10% sopra la guida, con la domanda di infermieri in trasferta in forte ripresa (volumi +21%) e la ricerca di dirigenti +15%. Ma 51 milioni vengono da una rettifica una tantum sugli scioperi passati, il margine sottostante resta piatto e la guida del quarto trimestre è debole (margine operativo tra -0,1% e 0,5%). Pesano i visti per gli infermieri stranieri, i medici a gettone e la gara Kaiser aperta.",
+    "en": "A better-than-expected quarter for the healthcare staffing group. Revenue of $717 million (+13%), almost 10% above guidance, with travel nurse demand rebounding sharply (volume +21%) and executive search +15%. But $51 million comes from a one-off reserve release on past strikes, underlying margins stay flat and the Q4 guide is weak (operating margin of -0.1% to 0.5%). Visa delays for international nurses, locum tenens and the open Kaiser bid weigh."
+  },
+  "guidance": [
+    {
+      "metric": {
+        "it": "Ricavi quarto trimestre",
+        "en": "Q4 revenue"
+      },
+      "value": {
+        "it": "655–670 milioni di dollari, di cui 5 da scioperi",
+        "en": "$655–670 million, including $5 million from labor disruption"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Margine lordo quarto trimestre",
+        "en": "Q4 gross margin"
+      },
+      "value": {
+        "it": "25,7–26,2%",
+        "en": "25.7–26.2%"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Margine operativo lordo rettificato quarto trimestre",
+        "en": "Q4 adjusted EBITDA margin"
+      },
+      "value": {
+        "it": "5,8–6,3%",
+        "en": "5.8–6.3%"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Infermieri e professioni sanitarie quarto trimestre",
+        "en": "Q4 Nurse and Allied revenue"
+      },
+      "value": {
+        "it": "-13/-15% sull'anno; +13/15% senza gli scioperi",
+        "en": "-13% to -15% year on year; +13% to 15% excluding labor disruption"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Medici e dirigenti quarto trimestre",
+        "en": "Q4 Physician and Leadership revenue"
+      },
+      "value": {
+        "it": "-5/-7% sull'anno",
+        "en": "-5% to -7% year on year"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Infermieri internazionali",
+        "en": "International nurses"
+      },
+      "value": {
+        "it": "calo a due cifre basse sul trimestre per i ritardi dei visti, frenata nel 2027",
+        "en": "down low teens sequentially on visa delays, constrained in 2027"
+      },
+      "direction": "ridotta"
+    }
+  ],
+  "qa": [
+    {
+      "question": {
+        "it": "Quanto della crescita degli infermieri in trasferta è quota di mercato?",
+        "en": "How much of travel nurse growth is share gain?"
+      },
+      "answer_summary": {
+        "it": "Una combinazione: domanda più alta per tutto il mercato e tassi di copertura migliorati in ogni canale.",
+        "en": "A combination: higher market-wide demand and better fill rates in every channel."
+      },
+      "directness": 3
+    },
+    {
+      "question": {
+        "it": "A che punto è il rinnovo del contratto Kaiser?",
+        "en": "Where is the Kaiser contract renewal?"
+      },
+      "answer_summary": {
+        "it": "Scade a fine 2026 ed è in gara competitiva; ci si sente ben posizionati, senza dire di più.",
+        "en": "It runs through end-2026 and is in a competitive RFP; well positioned, nothing more said."
+      },
+      "directness": 3
+    },
+    {
+      "question": {
+        "it": "Senza la rettifica, il margine operativo era in fondo alla guida?",
+        "en": "Excluding the reserve release, was EBITDA at the low end?"
+      },
+      "answer_summary": {
+        "it": "Nessuna grossa sorpresa: margine lordo in basso per il mix e circa 3 milioni di extra per infortuni sul lavoro.",
+        "en": "No major surprises: gross margin at the low end on mix and about $3 million of extra workers' comp."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Quando i prezzi delle tariffe torneranno a salire?",
+        "en": "When will bill rates firm up?"
+      },
+      "answer_summary": {
+        "it": "Si vede qualche infermiere che aspetta tariffe più alte; storicamente porta aumenti, ma nessun tempo indicato.",
+        "en": "Some clinicians are holding out for higher rates; historically that leads to increases, but no timing given."
+      },
+      "directness": 3
+    },
+    {
+      "question": {
+        "it": "Quale base usare per il 2027?",
+        "en": "What base should we use for 2027?"
+      },
+      "answer_summary": {
+        "it": "Meglio partire dal quarto trimestre, che riflette già i cambiamenti dell'anno.",
+        "en": "Better to start from Q4, which already reflects this year's changes."
+      },
+      "directness": 4
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {
+        "it": "Domanda di infermieri",
+        "en": "Nurse demand"
+      },
+      "from": {
+        "it": "debole",
+        "en": "soft"
+      },
+      "to": {
+        "it": "+70% dal minimo di febbraio a ottobre",
+        "en": "+70% from the February low through October"
+      },
+      "note": {
+        "it": "Ripresa netta del cuore del business.",
+        "en": "A clear rebound in the core business."
+      }
+    },
+    {
+      "topic": {
+        "it": "Prezzi",
+        "en": "Pricing"
+      },
+      "from": {
+        "it": "tariffe piatte",
+        "en": "flat bill rates"
+      },
+      "to": {
+        "it": "infermieri che chiedono di più, possibile aumento futuro",
+        "en": "clinicians holding out, possible future increases"
+      },
+      "note": {
+        "it": "Primo segnale di potere di prezzo.",
+        "en": "A first sign of pricing power."
+      }
+    },
+    {
+      "topic": {
+        "it": "Infermieri internazionali",
+        "en": "International nurses"
+      },
+      "from": {
+        "it": "in crescita (+32%)",
+        "en": "growing (+32%)"
+      },
+      "to": {
+        "it": "frenati dai ritardi dei visti nelle ambasciate",
+        "en": "held back by embassy visa delays"
+      },
+      "note": {
+        "it": "Nuovo vento contrario dalla politica.",
+        "en": "A new policy headwind."
+      }
+    },
+    {
+      "topic": {
+        "it": "Medici a gettone",
+        "en": "Locum tenens"
+      },
+      "from": {
+        "it": "in calo",
+        "en": "declining"
+      },
+      "to": {
+        "it": "programma di rilancio sul modello degli infermieri, crescita attesa nel 2027",
+        "en": "a turnaround program modeled on nursing, growth targeted in 2027"
+      },
+      "note": {
+        "it": "Si promette la svolta.",
+        "en": "A turnaround is promised."
+      }
+    }
+  ],
+  "dictionary": {
+    "w": 8052,
+    "p": 164,
+    "n": 63,
+    "u": 63
+  },
+  "file": "AMN_2026Q3.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}

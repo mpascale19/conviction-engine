@@ -1,0 +1,162 @@
+{
+  "ticker": "PRDO",
+  "quarter": "T3 '26",
+  "call_date": "2026-11-05",
+  "tone": 74,
+  "tone_why": {
+    "it": "Trimestre solido e senza sorprese per il gruppo di università online e sanitarie. Utile per azione di 0,70 $ (0,60 un anno prima), rettificato 0,77 $ (+18,5%), ricavi +1,9% e iscritti totali +1,6%, con la University of St. Augustine in forte crescita (ricavi +9,8%). CTU resta piatta per il record di laureati, AIU cresce del 7,5%. Annunciato l'acquisto di South University (circa 10.500 studenti), pagato tutto in contanti. La call è solo un intervento preparato: nessuna domanda degli analisti.",
+    "en": "A solid, surprise-free quarter for the online and health-sciences university group. EPS of $0.70 ($0.60 a year earlier), adjusted $0.77 (+18.5%), revenue +1.9% and total enrollments +1.6%, with the University of St. Augustine growing fast (revenue +9.8%). CTU stays flat because of record graduations, AIU grows 7.5%. The all-cash purchase of South University (about 10,500 students) was announced. The call is prepared remarks only: no analyst questions."
+  },
+  "guidance": [
+    {
+      "metric": {
+        "it": "Utile operativo rettificato 2026",
+        "en": "2026 adjusted operating income"
+      },
+      "value": {
+        "it": "260–263 milioni di dollari (237,9 nel 2025)",
+        "en": "$260–263 million ($237.9 million in 2025)"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Utile operativo rettificato quarto trimestre",
+        "en": "Q4 adjusted operating income"
+      },
+      "value": {
+        "it": "56,9–59,9 milioni di dollari",
+        "en": "$56.9–59.9 million"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Utile per azione rettificato quarto trimestre",
+        "en": "Q4 adjusted EPS"
+      },
+      "value": {
+        "it": "0,68–0,72 $ (0,59 un anno prima)",
+        "en": "$0.68–0.72 ($0.59 a year earlier)"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Aliquota fiscale 2026",
+        "en": "2026 effective tax rate"
+      },
+      "value": {
+        "it": "23–23,5%",
+        "en": "23–23.5%"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Investimenti 2026",
+        "en": "2026 capital expenditures"
+      },
+      "value": {
+        "it": "circa 1% dei ricavi",
+        "en": "about 1% of revenue"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "South University",
+        "en": "South University"
+      },
+      "value": {
+        "it": "chiusura già da aprile 2027, 130–150 milioni iniziali, accrescitiva dal 2027",
+        "en": "closing as early as April 2027, $130–150 million upfront, accretive from 2027"
+      },
+      "direction": "prima"
+    }
+  ],
+  "qa": [],
+  "language_changes": [
+    {
+      "topic": {
+        "it": "Iscritti CTU",
+        "en": "CTU enrollments"
+      },
+      "from": {
+        "it": "crescita record",
+        "en": "record growth"
+      },
+      "to": {
+        "it": "piatti fino a fine anno, crescita nel 2027",
+        "en": "flat to year end, growth in 2027"
+      },
+      "note": {
+        "it": "Il record di laureati pesa sui numeri riportati.",
+        "en": "Record graduations weigh on reported numbers."
+      }
+    },
+    {
+      "topic": {
+        "it": "Acquisizioni",
+        "en": "Acquisitions"
+      },
+      "from": {
+        "it": "si valutano opportunità",
+        "en": "evaluating opportunities"
+      },
+      "to": {
+        "it": "accordo firmato per South University",
+        "en": "signed deal for South University"
+      },
+      "note": {
+        "it": "Dall'intenzione al fatto.",
+        "en": "From intention to action."
+      }
+    },
+    {
+      "topic": {
+        "it": "IA",
+        "en": "AI"
+      },
+      "from": {
+        "it": "strumenti interni",
+        "en": "internal tools"
+      },
+      "to": {
+        "it": "siti ottimizzati perché la ricerca passa ai modelli linguistici; nuovi corsi sull'IA",
+        "en": "websites optimized as search shifts to language models; new AI programs"
+      },
+      "note": {
+        "it": "L'IA diventa anche un tema di marketing.",
+        "en": "AI also becomes a marketing topic."
+      }
+    },
+    {
+      "topic": {
+        "it": "Prestiti agli studenti",
+        "en": "Student loans"
+      },
+      "from": {
+        "it": "rischio regolatorio",
+        "en": "regulatory risk"
+      },
+      "to": {
+        "it": "nessun effetto rilevante dalla fine dei Grad PLUS Loan",
+        "en": "no material impact from the end of Grad PLUS loans"
+      },
+      "note": {
+        "it": "Si rassicura sui cambi di legge.",
+        "en": "Reassurance on law changes."
+      }
+    }
+  ],
+  "dictionary": {
+    "w": 3407,
+    "p": 52,
+    "n": 10,
+    "u": 27
+  },
+  "file": "PRDO_2026Q3.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}

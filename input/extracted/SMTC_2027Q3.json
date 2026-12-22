@@ -1,0 +1,218 @@
+{
+  "ticker": "SMTC",
+  "quarter": "T3 '27 (anno fiscale)",
+  "call_date": "2026-11-23",
+  "tone": 88,
+  "tone_why": {
+    "it": "Trimestre da record per il produttore di chip analogici, trainato dai data center per l'IA. Ricavi 423 milioni (+58% sull'anno, +24% sul trimestre), data center +158%, margine operativo rettificato al 33% e utile per azione rettificato di 1,17 $ (+144%), tutto sopra la guida data all'Analyst Day di ottobre. Per il quarto trimestre attesi 480 milioni e 1,33 $ per azione, con i data center più che raddoppiati nell'anno (2,3 volte). Tono euforico ma documentato: nuovi contratti con un secondo grande cliente cloud.",
+    "en": "A record quarter for the analog chipmaker, driven by AI data centers. Revenue of $423 million (+58% year on year, +24% sequentially), data center +158%, a 33% adjusted operating margin and adjusted EPS of $1.17 (+144%), all above the guide given at the October Analyst Day. Q4 is guided to $480 million and $1.33 per share, with data center up 2.3x for the year. A euphoric but well-documented tone: new design wins at a second hyperscaler."
+  },
+  "guidance": [
+    {
+      "metric": {
+        "it": "Ricavi quarto trimestre",
+        "en": "Q4 net sales"
+      },
+      "value": {
+        "it": "480 milioni ± 5 (+75% sull'anno), trimestre di 14 settimane",
+        "en": "$480 million ± $5 million (+75% year on year), a 14-week quarter"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Utile per azione rettificato quarto trimestre",
+        "en": "Q4 adjusted EPS"
+      },
+      "value": {
+        "it": "1,33 $ ± 0,03",
+        "en": "$1.33 ± $0.03"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Margine lordo rettificato quarto trimestre",
+        "en": "Q4 adjusted gross margin"
+      },
+      "value": {
+        "it": "58,9% ± 0,5 (64,3% senza moduli cellulari)",
+        "en": "58.9% ± 0.5 (64.3% excluding cellular modules)"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Ricavi data center anno fiscale 2027",
+        "en": "FY27 data center revenue"
+      },
+      "value": {
+        "it": "oltre 2,3 volte il 2026 (prima: più del doppio)",
+        "en": "more than 2.3x FY26 (previously: more than double)"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Margine operativo lordo rettificato quarto trimestre",
+        "en": "Q4 adjusted EBITDA"
+      },
+      "value": {
+        "it": "166 milioni ± 3",
+        "en": "$166 million ± $3 million"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Margine lordo di lungo periodo",
+        "en": "Long-term gross margin"
+      },
+      "value": {
+        "it": "verso il 70%",
+        "en": "toward 70%"
+      },
+      "direction": "confermata"
+    }
+  ],
+  "qa": [
+    {
+      "question": {
+        "it": "Quanto vale la quattordicesima settimana del trimestre?",
+        "en": "What does the 14th week add?"
+      },
+      "answer_summary": {
+        "it": "Quasi nulla sui ricavi, circa 7% in più di costi del personale, già nella guida.",
+        "en": "Little on revenue, about 7% more personnel cost, already in the guide."
+      },
+      "directness": 5
+    },
+    {
+      "question": {
+        "it": "Raggiungerete il 50% di quota nei chip 1,6T entro fine anno?",
+        "en": "Will you hit 50% share in 1.6T TIAs by year end?"
+      },
+      "answer_summary": {
+        "it": "Stessa ambizione e stessa traiettoria degli 800G; a fine anno la quota sarà più alta, senza confermare la data.",
+        "en": "Same ambition and trajectory as 800G; share will be higher at year end, without confirming the date."
+      },
+      "directness": 3
+    },
+    {
+      "question": {
+        "it": "Perché il margine lordo sale solo di 30 punti base?",
+        "en": "Why is gross margin only up 30 basis points?"
+      },
+      "answer_summary": {
+        "it": "Costi di avvio della fabbrica di fotonica, di breve durata; il 64% non è un punto d'arrivo, la strada verso il 70% è chiara.",
+        "en": "Short-term startup costs at the photonics fab; 64% is not a holding point, the path to 70% is clear."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Quanto vale CopperEdge nel 2028?",
+        "en": "How big is CopperEdge in fiscal 2028?"
+      },
+      "answer_summary": {
+        "it": "Molto interesse e contributo «sostanziale», ma l'adozione richiede tempo; nessuna cifra.",
+        "en": "Strong interest and a \"substantial\" contribution, but adoption takes time; no number."
+      },
+      "directness": 2
+    },
+    {
+      "question": {
+        "it": "Che impatto avrebbero restrizioni sui moduli cinesi?",
+        "en": "What if Chinese transceivers are restricted?"
+      },
+      "answer_summary": {
+        "it": "Nessun impatto rilevante: tutti i grandi produttori di moduli sono clienti, si sposterebbero solo i volumi tra loro.",
+        "en": "No meaningful impact: all major module makers are customers, volumes would just shift among them."
+      },
+      "directness": 5
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {
+        "it": "Data center",
+        "en": "Data center"
+      },
+      "from": {
+        "it": "più del doppio nel 2027",
+        "en": "more than double in FY27"
+      },
+      "to": {
+        "it": "oltre 2,3 volte",
+        "en": "more than 2.3x"
+      },
+      "note": {
+        "it": "Aspettative alzate in poche settimane.",
+        "en": "Expectations raised within weeks."
+      }
+    },
+    {
+      "topic": {
+        "it": "CopperEdge",
+        "en": "CopperEdge"
+      },
+      "from": {
+        "it": "un solo grande cliente cloud",
+        "en": "one hyperscaler"
+      },
+      "to": {
+        "it": "secondo grande cliente cloud e altri due progetti con il primo",
+        "en": "a second hyperscaler and two more platforms with the first"
+      },
+      "note": {
+        "it": "Il rame attivo si allarga.",
+        "en": "Active copper broadens."
+      }
+    },
+    {
+      "topic": {
+        "it": "Ottiche vicino al chip",
+        "en": "Near-packaged optics"
+      },
+      "from": {
+        "it": "tema futuro",
+        "en": "a future topic"
+      },
+      "to": {
+        "it": "primi ricavi nel secondo semestre del 2027",
+        "en": "first revenue in the second half of 2027"
+      },
+      "note": {
+        "it": "Nuova fonte di crescita con date.",
+        "en": "A new growth source with dates."
+      }
+    },
+    {
+      "topic": {
+        "it": "Moduli cellulari",
+        "en": "Cellular modules"
+      },
+      "from": {
+        "it": "parte del gruppo",
+        "en": "part of the group"
+      },
+      "to": {
+        "it": "in vendita, chiusura attesa nel quarto trimestre",
+        "en": "held for sale, closing expected in Q4"
+      },
+      "note": {
+        "it": "Ci si concentra sui prodotti a margine alto.",
+        "en": "Focusing on high-margin products."
+      }
+    }
+  ],
+  "dictionary": {
+    "w": 7739,
+    "p": 129,
+    "n": 48,
+    "u": 63
+  },
+  "file": "SMTC_2027Q3.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}

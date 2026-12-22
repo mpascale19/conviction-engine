@@ -1,0 +1,218 @@
+{
+  "ticker": "H",
+  "quarter": "T3 '26",
+  "call_date": "2026-10-29",
+  "tone": 79,
+  "tone_why": {
+    "it": "Trimestre sopra le attese per la catena alberghiera di fascia alta. Ricavi per camera disponibile +7,2% (Stati Uniti +8,2%, un po' aiutati dai Mondiali), commissioni +15,2% a 327 milioni, margine operativo lordo rettificato +19% e portafoglio di sviluppo record di 158.000 camere. Il tono è molto sicuro: guida su ricavi per camera, margine e restituzioni agli azionisti alzata. Le note dolenti sono temporanee e quantificate: il Messico (Cancún) e il Medio Oriente costano circa 30 milioni di commissioni.",
+    "en": "An above-plan quarter for the upscale hotel chain. RevPAR +7.2% (US +8.2%, helped a bit by the World Cup), fees +15.2% to $327 million, adjusted EBITDA +19% and a record development pipeline of 158,000 rooms. The tone is very confident: RevPAR, EBITDA and capital return guidance raised. The sore points are temporary and quantified: Mexico (Cancun) and the Middle East cost about $30 million in fees."
+  },
+  "guidance": [
+    {
+      "metric": {
+        "it": "Ricavi per camera disponibile 2026",
+        "en": "2026 system-wide RevPAR growth"
+      },
+      "value": {
+        "it": "+5–5,5% (Stati Uniti +5–6%)",
+        "en": "+5–5.5% (US +5–6%)"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Margine operativo lordo rettificato 2026",
+        "en": "2026 adjusted EBITDA"
+      },
+      "value": {
+        "it": "1,17–1,20 miliardi di dollari, +14–17%",
+        "en": "$1.17–1.20 billion, +14–17%"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Commissioni lorde 2026",
+        "en": "2026 gross fees"
+      },
+      "value": {
+        "it": "1,32–1,335 miliardi, +10–11%",
+        "en": "$1.32–1.335 billion, +10–11%"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Crescita netta delle camere 2026",
+        "en": "2026 net rooms growth"
+      },
+      "value": {
+        "it": "circa 6%",
+        "en": "about 6%"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Flusso di cassa libero rettificato 2026",
+        "en": "2026 adjusted free cash flow"
+      },
+      "value": {
+        "it": "580–630 milioni di dollari",
+        "en": "$580–630 million"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Restituzione di capitale 2026",
+        "en": "2026 capital returns"
+      },
+      "value": {
+        "it": "375–425 milioni di dollari",
+        "en": "$375–425 million"
+      },
+      "direction": "alzata"
+    }
+  ],
+  "qa": [
+    {
+      "question": {
+        "it": "Come si imposta il 2027 per i ricavi per camera e la crescita delle camere?",
+        "en": "How is 2027 shaping up for RevPAR and rooms growth?"
+      },
+      "answer_summary": {
+        "it": "Guida a febbraio; per ora il quadro «si imposta molto bene»: tempo libero forte, gruppi in anticipo, ostacoli del 2026 temporanei.",
+        "en": "Guidance in February; for now it is \"setting up really nicely\": strong leisure, group pace up, 2026 headwinds temporary."
+      },
+      "directness": 2
+    },
+    {
+      "question": {
+        "it": "Come cambiano le prenotazioni gli agenti di IA?",
+        "en": "How do AI agents change the booking journey?"
+      },
+      "answer_summary": {
+        "it": "Le prenotazioni dai modelli linguistici sono ancora pochissime ma cresceranno in fretta; Hyatt sarà presente su tutte le piattaforme.",
+        "en": "Bookings from language models are still tiny but will grow fast; Hyatt will be present on every platform."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Quanto sono costati Messico, Medio Oriente e Giamaica nel 2026?",
+        "en": "What did Mexico, the Middle East and Jamaica cost in 2026?"
+      },
+      "answer_summary": {
+        "it": "Circa 30 milioni di commissioni tra Messico e Medio Oriente, già nella guida; il resto si rimanda.",
+        "en": "About $30 million in fees from Mexico and the Middle East, already in the guide; the rest is deferred."
+      },
+      "directness": 3
+    },
+    {
+      "question": {
+        "it": "Perché il Messico è andato peggio del previsto e cosa dà fiducia ora?",
+        "en": "Why was Mexico worse than expected and what gives confidence now?"
+      },
+      "answer_summary": {
+        "it": "Domanda debole a settembre e voli tornati più lentamente; ora i voli migliorano e la quota di mercato è salita di 400 punti base.",
+        "en": "Weak September demand and slower airlift recovery; flights now improving and market share up 400 basis points."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Venderete il business di distribuzione?",
+        "en": "Will you sell the distribution business?"
+      },
+      "answer_summary": {
+        "it": "Nessun aggiornamento: resta un canale importante per leggere la domanda.",
+        "en": "No update: it remains an important channel for reading demand."
+      },
+      "directness": 2
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {
+        "it": "Messico",
+        "en": "Mexico"
+      },
+      "from": {
+        "it": "debolezza in recupero",
+        "en": "softness recovering"
+      },
+      "to": {
+        "it": "recupero più lento del previsto, ma prenotazioni del primo trimestre in crescita",
+        "en": "slower recovery than expected, but Q1 bookings growing"
+      },
+      "note": {
+        "it": "Si ammette il ritardo e si sposta l'attenzione al 2027.",
+        "en": "The delay is admitted and the focus shifts to 2027."
+      }
+    },
+    {
+      "topic": {
+        "it": "Clientela d'affari",
+        "en": "Business transient"
+      },
+      "from": {
+        "it": "debole",
+        "en": "soft"
+      },
+      "to": {
+        "it": "in accelerazione a settembre (+4%)",
+        "en": "accelerating in September (+4%)"
+      },
+      "note": {
+        "it": "Segnale di ripresa dopo l'estate.",
+        "en": "A recovery signal after summer."
+      }
+    },
+    {
+      "topic": {
+        "it": "IA",
+        "en": "AI"
+      },
+      "from": {
+        "it": "strumento di efficienza",
+        "en": "an efficiency tool"
+      },
+      "to": {
+        "it": "piani per le conversioni da settimane a un giorno; canale di prenotazione futuro",
+        "en": "conversion plans from weeks to a day; a future booking channel"
+      },
+      "note": {
+        "it": "L'IA entra nella crescita.",
+        "en": "AI enters the growth story."
+      }
+    },
+    {
+      "topic": {
+        "it": "Fedeltà",
+        "en": "Loyalty"
+      },
+      "from": {
+        "it": "programma in crescita",
+        "en": "a growing program"
+      },
+      "to": {
+        "it": "72 milioni di iscritti (+19%) e accordo con Delta",
+        "en": "72 million members (+19%) and a Delta deal"
+      },
+      "note": {
+        "it": "La fedeltà diventa leva strategica.",
+        "en": "Loyalty becomes a strategic lever."
+      }
+    }
+  ],
+  "dictionary": {
+    "w": 8167,
+    "p": 177,
+    "n": 52,
+    "u": 67
+  },
+  "file": "H_2026Q3.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}

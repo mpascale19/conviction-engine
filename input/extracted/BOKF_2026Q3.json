@@ -1,0 +1,218 @@
+{
+  "ticker": "BOKF",
+  "quarter": "T3 '26",
+  "call_date": "2026-10-19",
+  "tone": 68,
+  "tone_why": {
+    "it": "Trimestre solido per la banca di Tulsa: utile di 159,9 milioni (2,64 $ per azione), prestiti +2,4% nel trimestre (+11,5% sull'anno) trainati da energia e finanziamento ai mutui, margine d'interesse su di 9 punti base al 3% e qualità del credito eccellente, senza accantonamenti. Il punto debole è il trading obbligazionario e i mutui, colpiti dal decennale salito di circa 80 punti base in sei settimane. Il tono è sicuro e difende il modello diversificato; guida su costi più stretta, il resto invariato.",
+    "en": "A solid quarter for the Tulsa bank: earnings of $159.9 million ($2.64 a share), loans +2.4% sequentially (+11.5% year on year) led by energy and mortgage finance, net interest margin up 9 basis points to 3% and excellent credit quality, with no provision. The weak spot is fixed-income trading and mortgage, hit by a 10-year yield up about 80 basis points in six weeks. The tone is confident and defends the diversified model; expense guidance tightened, the rest unchanged."
+  },
+  "guidance": [
+    {
+      "metric": {
+        "it": "Crescita dei prestiti 2026",
+        "en": "2026 loan growth"
+      },
+      "value": {
+        "it": "oltre il 10%",
+        "en": "over 10%"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Crescita dei ricavi totali 2026",
+        "en": "2026 total revenue growth"
+      },
+      "value": {
+        "it": "a una cifra media",
+        "en": "mid-single digits"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Margine d'interesse netto 2026",
+        "en": "2026 net interest income"
+      },
+      "value": {
+        "it": "1,43–1,44 miliardi; commissioni oltre 800 milioni",
+        "en": "$1.43–1.44 billion; fees above $800 million"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Crescita dei costi 2026",
+        "en": "2026 expense growth"
+      },
+      "value": {
+        "it": "circa 1%, forbice ristretta",
+        "en": "about 1%, range tightened"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Rapporto costi/ricavi 2026",
+        "en": "2026 efficiency ratio"
+      },
+      "value": {
+        "it": "circa 62% (63% senza la plusvalenza Visa)",
+        "en": "about 62% (63% excluding the Visa gain)"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Accantonamenti 2026",
+        "en": "2026 provision expense"
+      },
+      "value": {
+        "it": "sotto i 10 milioni",
+        "en": "below $10 million"
+      },
+      "direction": "prima"
+    }
+  ],
+  "qa": [
+    {
+      "question": {
+        "it": "Come evolverà il margine d'interesse?",
+        "en": "How will the net interest margin trend?"
+      },
+      "answer_summary": {
+        "it": "Il riprezzamento degli attivi a tasso fisso resta il motore principale; conta anche la forma della curva.",
+        "en": "Fixed-rate asset repricing remains the main driver; the shape of the curve also matters."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "I tassi più alti frenano la domanda di prestiti?",
+        "en": "Are higher rates hurting loan demand?"
+      },
+      "answer_summary": {
+        "it": "Finora no: l'attività economica nella regione è forte e il rialzo riguarda soprattutto i tassi lunghi.",
+        "en": "Not so far: regional activity is strong and the rise is mostly at the long end."
+      },
+      "directness": 5
+    },
+    {
+      "question": {
+        "it": "Quanta crescita viene dai nuovi banchieri assunti?",
+        "en": "How much growth came from newly hired bankers?"
+      },
+      "answer_summary": {
+        "it": "Quasi nulla per ora: l'utilizzo delle linee è piatto, la crescita viene da nuovi clienti; i nuovi assunti si vedranno dal quarto trimestre.",
+        "en": "Almost none yet: utilization is flat, growth comes from new clients; new hires should show from Q4."
+      },
+      "directness": 5
+    },
+    {
+      "question": {
+        "it": "Cosa serve perché il trading torni normale?",
+        "en": "What does trading need to normalize?"
+      },
+      "answer_summary": {
+        "it": "Stabilità dei tassi e tempo per abituarsi, non necessariamente tassi più bassi; il decennale si sta assestando.",
+        "en": "Rate stability and time to adjust, not necessarily lower rates; the 10-year is settling."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "C'è spazio per migliorare il rapporto costi/ricavi?",
+        "en": "Is there room to improve the efficiency ratio?"
+      },
+      "answer_summary": {
+        "it": "Sì, nel lungo periodo, ma il livello naturale è nei bassi 60% per il peso delle attività a commissione.",
+        "en": "Yes, over time, but the natural level is the low 60s given the fee businesses."
+      },
+      "directness": 4
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {
+        "it": "Tassi",
+        "en": "Rates"
+      },
+      "from": {
+        "it": "ambiente in normalizzazione",
+        "en": "a normalizing environment"
+      },
+      "to": {
+        "it": "decennale ai massimi dal 2007, salito molto in fretta",
+        "en": "10-year at its highest since 2007, after a very fast rise"
+      },
+      "note": {
+        "it": "Si sottolinea la protezione del bilancio.",
+        "en": "Stressing balance-sheet protection."
+      }
+    },
+    {
+      "topic": {
+        "it": "Trading",
+        "en": "Trading"
+      },
+      "from": {
+        "it": "contributo stabile",
+        "en": "a steady contributor"
+      },
+      "to": {
+        "it": "commissioni di trading negative nel trimestre",
+        "en": "negative trading fees in the quarter"
+      },
+      "note": {
+        "it": "Si ammette il colpo e si invoca il ciclo.",
+        "en": "The hit is admitted, the cycle invoked."
+      }
+    },
+    {
+      "topic": {
+        "it": "Credito",
+        "en": "Credit"
+      },
+      "from": {
+        "it": "normalizzazione attesa",
+        "en": "normalization expected"
+      },
+      "to": {
+        "it": "nessun segnale di stress; «normalizzazione non è deterioramento»",
+        "en": "no signs of stress; \"normalization is not deterioration\""
+      },
+      "note": {
+        "it": "Si prevengono i timori.",
+        "en": "Pre-empting fears."
+      }
+    },
+    {
+      "topic": {
+        "it": "Energia",
+        "en": "Energy"
+      },
+      "from": {
+        "it": "rimborsi elevati",
+        "en": "elevated payoffs"
+      },
+      "to": {
+        "it": "volumi tornati e forte trimestre (+8,6%)",
+        "en": "volumes back and a strong quarter (+8.6%)"
+      },
+      "note": {
+        "it": "Il settore torna motore della crescita.",
+        "en": "The sector is a growth engine again."
+      }
+    }
+  ],
+  "dictionary": {
+    "w": 7310,
+    "p": 136,
+    "n": 73,
+    "u": 60
+  },
+  "file": "BOKF_2026Q3.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}

@@ -1,0 +1,218 @@
+{
+  "ticker": "OMCL",
+  "quarter": "T3 '26",
+  "call_date": "2026-10-29",
+  "tone": 67,
+  "tone_why": {
+    "it": "Trimestre sopra la guida per il produttore di armadi automatici per farmaci negli ospedali: ricavi 308 milioni e margine operativo lordo 45 milioni, entrambi oltre il massimo atteso. Guida annuale su margine e utile alzata, ma i ricavi da prodotti scendono un po' e il quarto trimestre è più debole. Le prime spedizioni di Titan XT partono «tra pochi giorni», la piattaforma cloud OmniSphere arriva nel 2027 e gli ordini restano concentrati a fine anno: il management parla molto di fiducia ma dà pochi numeri.",
+    "en": "An above-guide quarter for the maker of hospital medication-dispensing cabinets: revenue of $308 million and EBITDA of $45 million, both above the top of the range. Full-year EBITDA and EPS guidance raised, but product revenue slips a little and Q4 is weaker. First Titan XT shipments start \"in days\", the OmniSphere cloud platform comes in 2027 and bookings stay back-end loaded: management talks a lot about confidence but gives few numbers."
+  },
+  "guidance": [
+    {
+      "metric": {
+        "it": "Margine operativo lordo non GAAP 2026",
+        "en": "2026 non-GAAP EBITDA"
+      },
+      "value": {
+        "it": "187–193 milioni di dollari",
+        "en": "$187–193 million"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Utile per azione non GAAP 2026",
+        "en": "2026 non-GAAP EPS"
+      },
+      "value": {
+        "it": "2,48–2,56 $",
+        "en": "$2.48–2.56"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Ricavi totali 2026",
+        "en": "2026 total revenue"
+      },
+      "value": {
+        "it": "1,225–1,231 miliardi, nella parte bassa della forbice iniziale",
+        "en": "$1.225–1.231 billion, at the low end of the original range"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Ordini di prodotti 2026",
+        "en": "2026 product bookings"
+      },
+      "value": {
+        "it": "425–560 milioni, concentrati a fine anno",
+        "en": "$425–560 million, back-end loaded"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Ricavi ricorrenti annui a fine 2026",
+        "en": "Year-end 2026 ARR"
+      },
+      "value": {
+        "it": "660–670 milioni, estremo alto un po' ridotto",
+        "en": "$660–670 million, high end trimmed slightly"
+      },
+      "direction": "ridotta"
+    },
+    {
+      "metric": {
+        "it": "Quarto trimestre",
+        "en": "Q4"
+      },
+      "value": {
+        "it": "ricavi 295–301 milioni, utile per azione 0,41–0,49 $",
+        "en": "revenue $295–301 million, EPS $0.41–0.49"
+      },
+      "direction": "prima"
+    }
+  ],
+  "qa": [
+    {
+      "question": {
+        "it": "Cosa porta gli ordini verso l'alto o il basso della forbice?",
+        "en": "What drives bookings to the high or low end of the range?"
+      },
+      "answer_summary": {
+        "it": "Pochi contratti medio-grandi con tempi variabili e ordini concentrati a fine anno: difficile restringere la forbice.",
+        "en": "A few medium and large deals with variable timing, back-end loaded: hard to narrow the range."
+      },
+      "directness": 2
+    },
+    {
+      "question": {
+        "it": "Quanto pesa il leasing negli ordini e come cambia l'economia?",
+        "en": "How much leasing is in bookings and how do the economics differ?"
+      },
+      "answer_summary": {
+        "it": "Il leasing serve a restare nelle gare competitive; nessuna quota né differenza di margine indicata.",
+        "en": "Leasing keeps the company in competitive deals; no share or margin difference given."
+      },
+      "directness": 2
+    },
+    {
+      "question": {
+        "it": "Quanto vale OmniSphere in più rispetto ai 2,5 miliardi di Titan XT?",
+        "en": "How much does OmniSphere add to the $2.5 billion Titan XT opportunity?"
+      },
+      "answer_summary": {
+        "it": "I 2,5 miliardi erano solo hardware sulla base installata; la dimensione di OmniSphere non viene data oggi.",
+        "en": "The $2.5 billion was hardware only on the installed base; OmniSphere sizing is not given today."
+      },
+      "directness": 3
+    },
+    {
+      "question": {
+        "it": "Perché scendono i ricavi da prodotti nel quarto trimestre?",
+        "en": "Why do Q4 product revenues decline?"
+      },
+      "answer_summary": {
+        "it": "Calendari di installazione e scelta di attendere Titan XT; l'anno resta nella forbice originale, nella parte bassa.",
+        "en": "Implementation schedules and customers waiting for Titan XT; the year stays within the original range, at the low end."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Che durata di abbonamento preferiscono i clienti per OmniSphere?",
+        "en": "What subscription length do customers prefer for OmniSphere?"
+      },
+      "answer_summary": {
+        "it": "Ancora in prova; l'abbonamento piace per i costi prevedibili, la durata varierà da cliente a cliente.",
+        "en": "Still testing; subscriptions appeal for predictable costs, duration will vary by customer."
+      },
+      "directness": 2
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {
+        "it": "Titan XT",
+        "en": "Titan XT"
+      },
+      "from": {
+        "it": "lancio nel secondo semestre",
+        "en": "a second-half launch"
+      },
+      "to": {
+        "it": "prime spedizioni tra pochi giorni",
+        "en": "first shipments days away"
+      },
+      "note": {
+        "it": "Il ciclo di rinnovo entra nei fatti.",
+        "en": "The refresh cycle becomes real."
+      }
+    },
+    {
+      "topic": {
+        "it": "Margini",
+        "en": "Margins"
+      },
+      "from": {
+        "it": "investire per la crescita",
+        "en": "investing for growth"
+      },
+      "to": {
+        "it": "margine che cresce molto più dei ricavi",
+        "en": "EBITDA growing much faster than revenue"
+      },
+      "note": {
+        "it": "Più enfasi sul risultato finale.",
+        "en": "More emphasis on the bottom line."
+      }
+    },
+    {
+      "topic": {
+        "it": "Leasing",
+        "en": "Leasing"
+      },
+      "from": {
+        "it": "strumento marginale",
+        "en": "a marginal tool"
+      },
+      "to": {
+        "it": "parte rilevante della strategia commerciale",
+        "en": "a meaningful part of go-to-market"
+      },
+      "note": {
+        "it": "Si usa il bilancio per vincere le gare.",
+        "en": "Using the balance sheet to win deals."
+      }
+    },
+    {
+      "topic": {
+        "it": "340B",
+        "en": "340B"
+      },
+      "from": {
+        "it": "non menzionato",
+        "en": "not mentioned"
+      },
+      "to": {
+        "it": "impatto modesto sui ricavi ricorrenti",
+        "en": "a modest impact on ARR"
+      },
+      "note": {
+        "it": "Nuovo rischio regolatorio ammesso.",
+        "en": "A new regulatory risk admitted."
+      }
+    }
+  ],
+  "dictionary": {
+    "w": 7752,
+    "p": 122,
+    "n": 39,
+    "u": 81
+  },
+  "file": "OMCL_2026Q3.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}

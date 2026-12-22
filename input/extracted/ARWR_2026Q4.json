@@ -1,0 +1,218 @@
+{
+  "ticker": "ARWR",
+  "quarter": "T4 '26 (anno fiscale)",
+  "call_date": "2026-11-12",
+  "tone": 78,
+  "tone_why": {
+    "it": "Chiusura dell'anno fiscale per la biotech dell'RNA interferente, con il racconto tutto rivolto al 2027. Perdita annua di 724 milioni (509 senza il voucher di revisione prioritaria da 215 milioni), ricavi 451 milioni quasi tutti da accordi con altre case, e solo 6,6 milioni di vendite di REDEMPLO. Ma le prescrizioni crescono veloci (+63% nel trimestre) e la domanda per la grande indicazione sHTG è già depositata, con lancio mirato al secondo trimestre 2027. Tono molto sicuro; nessuna guida sui ricavi.",
+    "en": "Fiscal year-end for the RNAi biotech, with the story fully turned to 2027. An annual net loss of $724 million ($509 million excluding the $215 million priority review voucher), revenue of $451 million almost all from partnerships, and only $6.6 million of REDEMPLO sales. But prescriptions grow fast (+63% in the quarter) and the filing for the large sHTG indication is in, targeting a Q2 2027 launch. A very confident tone; no revenue guidance."
+  },
+  "guidance": [
+    {
+      "metric": {
+        "it": "Lancio di REDEMPLO nella sHTG",
+        "en": "REDEMPLO sHTG launch"
+      },
+      "value": {
+        "it": "secondo trimestre 2027 negli Stati Uniti, se approvato",
+        "en": "Q2 2027 in the US, if approved"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Prezzo di REDEMPLO",
+        "en": "REDEMPLO price"
+      },
+      "value": {
+        "it": "45.000 $ all'anno, uguale per FCS e sHTG",
+        "en": "$45,000 a year, the same for FCS and sHTG"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Dati di zodasiran",
+        "en": "Zodasiran data"
+      },
+      "value": {
+        "it": "secondo semestre 2027, domanda di approvazione entro fine 2027",
+        "en": "second half of 2027, filing by end-2027"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Nuovi programmi sul cervello",
+        "en": "New CNS programs"
+      },
+      "value": {
+        "it": "due richieste di studio a fine 2026 o inizio 2027",
+        "en": "two trial applications around end-2026 or early 2027"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Dati sull'obesità",
+        "en": "Obesity data"
+      },
+      "value": {
+        "it": "entro fine anno",
+        "en": "before year end"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Spese commerciali",
+        "en": "Commercial spending"
+      },
+      "value": {
+        "it": "solo aggiunte marginali prima del lancio sHTG",
+        "en": "only incremental additions before the sHTG launch"
+      },
+      "direction": "prima"
+    }
+  ],
+  "qa": [
+    {
+      "question": {
+        "it": "Il lancio debole di Ionis nella sHTG è un problema di mercato?",
+        "en": "Is Ionis's soft sHTG launch a market problem?"
+      },
+      "answer_summary": {
+        "it": "No: per Arrowhead sono errori di comunicazione e di esecuzione di Ionis; si va «a tutta velocità».",
+        "en": "No: for Arrowhead these are Ionis's communication and execution missteps; \"full steam ahead\"."
+      },
+      "directness": 3
+    },
+    {
+      "question": {
+        "it": "Cosa intendete per lancio rapido?",
+        "en": "What do you mean by a rapid launch?"
+      },
+      "answer_summary": {
+        "it": "Si guarderanno tre indicatori: nuove prescrizioni, numero di medici prescrittori e vite coperte; nessun numero di ricavi.",
+        "en": "Three indicators will be tracked: new prescriptions, number of prescribers and covered lives; no revenue numbers."
+      },
+      "directness": 2
+    },
+    {
+      "question": {
+        "it": "Darete una guida sui ricavi di REDEMPLO?",
+        "en": "Will you give REDEMPLO revenue guidance?"
+      },
+      "answer_summary": {
+        "it": "È troppo presto: manca ancora la data dell'FDA e l'etichetta.",
+        "en": "Too early: there is no FDA date or label yet."
+      },
+      "directness": 3
+    },
+    {
+      "question": {
+        "it": "Cosa serve per considerare un successo i dati sull'obesità?",
+        "en": "What defines success for the obesity data?"
+      },
+      "answer_summary": {
+        "it": "Non si fissano soglie; si mostreranno composizione corporea, sicurezza e peso. Nessun interesse a cedere REDEMPLO negli USA.",
+        "en": "No hurdles set; body composition, safety and weight will be shown. No appetite to partner REDEMPLO in the US."
+      },
+      "directness": 2
+    },
+    {
+      "question": {
+        "it": "Quanto si può parlare con gli assicuratori prima dell'approvazione?",
+        "en": "How much can you engage payers before approval?"
+      },
+      "answer_summary": {
+        "it": "Con un documento di scambio pre-approvazione si discutono valore clinico ed economico con i grandi assicuratori.",
+        "en": "A pre-approval information exchange deck lets them discuss clinical and economic value with large payers."
+      },
+      "directness": 4
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {
+        "it": "Identità",
+        "en": "Identity"
+      },
+      "from": {
+        "it": "promessa scientifica",
+        "en": "scientific promise"
+      },
+      "to": {
+        "it": "azienda commerciale con un farmaco nuovo quasi ogni anno",
+        "en": "a commercial company launching a new drug almost every year"
+      },
+      "note": {
+        "it": "Si cambia pelle.",
+        "en": "A change of skin."
+      }
+    },
+    {
+      "topic": {
+        "it": "Prescrizioni",
+        "en": "Prescriptions"
+      },
+      "from": {
+        "it": "20–30 a settimana",
+        "en": "20–30 a week"
+      },
+      "to": {
+        "it": "50–60 a settimana",
+        "en": "50–60 a week"
+      },
+      "note": {
+        "it": "La domanda accelera.",
+        "en": "Demand accelerates."
+      }
+    },
+    {
+      "topic": {
+        "it": "Rimborsi",
+        "en": "Reimbursement"
+      },
+      "from": {
+        "it": "accesso in costruzione",
+        "en": "access being built"
+      },
+      "to": {
+        "it": "«collo di bottiglia» tra prescrizioni e spedizioni pagate",
+        "en": "a \"choke point\" between prescriptions and paid shipments"
+      },
+      "note": {
+        "it": "Si ammette il freno principale.",
+        "en": "The main brake is admitted."
+      }
+    },
+    {
+      "topic": {
+        "it": "Voucher FDA",
+        "en": "FDA voucher"
+      },
+      "from": {
+        "it": "acquistato per la sHTG",
+        "en": "bought for sHTG"
+      },
+      "to": {
+        "it": "non più necessario, vendibile per 180–220 milioni",
+        "en": "no longer needed, sellable for $180–220 million"
+      },
+      "note": {
+        "it": "Possibile entrata di cassa.",
+        "en": "A possible cash inflow."
+      }
+    }
+  ],
+  "dictionary": {
+    "w": 9322,
+    "p": 150,
+    "n": 74,
+    "u": 118
+  },
+  "file": "ARWR_2026Q4.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}

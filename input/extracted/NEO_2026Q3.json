@@ -1,0 +1,218 @@
+{
+  "ticker": "NEO",
+  "quarter": "T3 '26",
+  "call_date": "2026-10-28",
+  "tone": 80,
+  "tone_why": {
+    "it": "Trimestre forte per il laboratorio di diagnostica oncologica, e ultima call di Tony Zook da amministratore delegato (da gennaio guida Warren Stone, lui diventa presidente esecutivo). Ricavi +11% a 209 milioni, test genomici di nuova generazione +29%, margine lordo rettificato +300 punti base al 49% e margine operativo lordo +53%. Guida su ricavi e margine alzata. Tono molto positivo e coeso; l'unica zavorra è il vecchio business farmaceutico (-10%).",
+    "en": "A strong quarter for the cancer diagnostics lab, and Tony Zook's last call as CEO (Warren Stone takes over in January, Zook becomes executive chair). Revenue +11% to $209 million, NGS +29%, adjusted gross margin up 300 basis points to 49% and adjusted EBITDA +53%. Revenue and EBITDA guidance raised. A very positive, united tone; the only drag is legacy pharma services (-10%)."
+  },
+  "guidance": [
+    {
+      "metric": {
+        "it": "Ricavi 2026",
+        "en": "2026 revenue"
+      },
+      "value": {
+        "it": "807–809 milioni di dollari (prima 802–806)",
+        "en": "$807–809 million (from $802–806 million)"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Margine operativo lordo rettificato 2026",
+        "en": "2026 adjusted EBITDA"
+      },
+      "value": {
+        "it": "circa 60 milioni (prima 56–58), +40%",
+        "en": "about $60 million (from $56–58 million), +40%"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Ricavi da test genomici 2026",
+        "en": "2026 NGS revenue"
+      },
+      "value": {
+        "it": "oltre +25%, verso 250 milioni",
+        "en": "over +25%, approaching $250 million"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Margine lordo rettificato 2026",
+        "en": "2026 adjusted gross margin"
+      },
+      "value": {
+        "it": "ben oltre +150 punti base; circa 48% nel quarto trimestre",
+        "en": "well over +150 basis points; about 48% in Q4"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Ricavi non clinici 2026",
+        "en": "2026 nonclinical revenue"
+      },
+      "value": {
+        "it": "in calo a doppia cifra bassa",
+        "en": "down low double digits"
+      },
+      "direction": "ridotta"
+    },
+    {
+      "metric": {
+        "it": "Rimborsi RaDaR ST",
+        "en": "RaDaR ST reimbursement"
+      },
+      "value": {
+        "it": "altre due indicazioni attese, una forse entro fine anno, l'altra a metà 2027",
+        "en": "two more indications expected, one possibly by year end, the other by mid-2027"
+      },
+      "direction": "confermata"
+    }
+  ],
+  "qa": [
+    {
+      "question": {
+        "it": "Perché il cambio di amministratore delegato proprio ora?",
+        "en": "Why the CEO change now?"
+      },
+      "answer_summary": {
+        "it": "Frutto di una pianificazione della successione: meglio farla quando il business va sopra le attese; la strategia non cambia.",
+        "en": "The result of succession planning: best done when the business beats expectations; the strategy does not change."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Quanto contribuiranno RaDaR e il test liquido nel quarto trimestre?",
+        "en": "What will RaDaR and Liquid contribute in Q4?"
+      },
+      "answer_summary": {
+        "it": "Non si scende al dettaglio trimestrale; la guida annuale di inizio anno è in linea.",
+        "en": "No quarterly breakdown; the full-year guide from January is on track."
+      },
+      "directness": 2
+    },
+    {
+      "question": {
+        "it": "La crescita del prezzo medio per test è sostenibile nel 2027?",
+        "en": "Is average-price growth sustainable into 2027?"
+      },
+      "answer_summary": {
+        "it": "È gonfiata dall'uscita di un cliente ad alto volume e basso valore; finito l'effetto, più equilibrio tra prezzo e volumi.",
+        "en": "It is inflated by exiting a high-volume, low-value customer; once that fades, a better price-volume balance."
+      },
+      "directness": 3
+    },
+    {
+      "question": {
+        "it": "La crescita viene da nuovi clienti o da quelli esistenti?",
+        "en": "Is growth from new or existing customers?"
+      },
+      "answer_summary": {
+        "it": "Il dettaglio non c'è, ma c'è sia acquisizione di nuovi clienti sia più volumi da quelli esistenti.",
+        "en": "No breakdown, but both new-customer wins and more volume from existing ones."
+      },
+      "directness": 3
+    },
+    {
+      "question": {
+        "it": "Quando finisce l'effetto del cliente uscito?",
+        "en": "When does the exited-customer drag annualize?"
+      },
+      "answer_summary": {
+        "it": "Il confronto più duro è questo trimestre; si attenua nel quarto e quasi sparisce nel primo semestre 2027; i volumi sottostanti crescono a una cifra media.",
+        "en": "The toughest compare is this quarter; it tapers in Q4 and fades in H1 2027; underlying volumes grow mid-single digits."
+      },
+      "directness": 5
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {
+        "it": "Vertice",
+        "en": "Leadership"
+      },
+      "from": {
+        "it": "Zook amministratore delegato",
+        "en": "Zook as CEO"
+      },
+      "to": {
+        "it": "Stone amministratore delegato da gennaio, Zook presidente esecutivo",
+        "en": "Stone CEO from January, Zook executive chair"
+      },
+      "note": {
+        "it": "Cambio presentato come continuità.",
+        "en": "The change is framed as continuity."
+      }
+    },
+    {
+      "topic": {
+        "it": "RaDaR ST",
+        "en": "RaDaR ST"
+      },
+      "from": {
+        "it": "lancio iniziale",
+        "en": "early launch"
+      },
+      "to": {
+        "it": "tre indicazioni rimborsate da Medicare e un primo assicuratore privato",
+        "en": "three Medicare-covered indications and a first commercial payer"
+      },
+      "note": {
+        "it": "Il test della malattia residua prende piede.",
+        "en": "The residual-disease test gains traction."
+      }
+    },
+    {
+      "topic": {
+        "it": "Mentalità",
+        "en": "Mindset"
+      },
+      "from": {
+        "it": "prodotti singoli",
+        "en": "single products"
+      },
+      "to": {
+        "it": "un portafoglio di test collegati dalla diagnosi al monitoraggio",
+        "en": "a connected test portfolio from diagnosis to monitoring"
+      },
+      "note": {
+        "it": "Si vende il pacchetto, non il singolo test.",
+        "en": "Selling the package, not the single test."
+      }
+    },
+    {
+      "topic": {
+        "it": "Farmaceutico",
+        "en": "Pharma services"
+      },
+      "from": {
+        "it": "business da mantenere",
+        "en": "a business to keep"
+      },
+      "to": {
+        "it": "contratti a basso margine in revisione",
+        "en": "low-margin contracts under review"
+      },
+      "note": {
+        "it": "Si accetta di rinunciare a ricavi poveri.",
+        "en": "Willing to give up low-value revenue."
+      }
+    }
+  ],
+  "dictionary": {
+    "w": 10669,
+    "p": 184,
+    "n": 62,
+    "u": 101
+  },
+  "file": "NEO_2026Q3.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}
