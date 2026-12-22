@@ -89,6 +89,25 @@ def shrunk(cars):
     return round(sum(cars) / (len(cars) + PRIOR), 2) if cars else 0.0
 
 
+def progress(px, bench, day, horizon=60):
+    """Una scommessa ancora aperta: come sta andando, sulla stessa misura del giudizio finale.
+
+    -> [titolo meno settore finora in punti percentuali, sedute passate], o None se i
+    prezzi non ci sono. È un parziale e resta tale: non entra in nessuna statistica
+    (vedi rules._ret). Serve alla pagina «Il cielo».
+    """
+    pm = {p["d"]: p["c"] for p in px if p["c"]}
+    bm = {p["d"]: p["c"] for p in bench if p["c"]}
+    days = sorted(d for d in pm if d in bm and d >= day[:10])
+    if not days or (date.fromisoformat(days[0]) - date.fromisoformat(day[:10])).days > rules.START_GAP_DAYS:
+        return None
+    n = len(days) - 1
+    if n > horizon:
+        return None
+    a, z = days[0], days[-1]
+    return [round((pm[z] / pm[a] - bm[z] / bm[a]) * 100, 2), n]
+
+
 def people(results, cfg, today=None):
     """Le aziende -> {chiave: persona}. Gli acquisti misurati vengono da tracks;
     ruolo e importo dalle operazioni (tx), che hanno anche gli acquisti troppo
@@ -117,12 +136,19 @@ def people(results, cfg, today=None):
                                   "value": round(val.get((key(who), b["date"]), 0))})
                 measured.add((key(who), b["date"]))
             p["co"].setdefault(tk, {"role": "", "senior": False})
+        px = bench = None
+        done = {}
         for (k, dd), v in val.items():
             if (k, dd) in measured:
                 continue
+            if px is None:
+                px = [{"d": x[0], "c": x[1]} for x in (d.get("_px_long") or [])]
+                bench = d.get("_bench_long") or []
+            if dd not in done:
+                done[dd] = progress(px, bench, dd)
             r = role.get(k)
             p = out.setdefault(k, {"name": pretty(r[2] if r else k), "co": {}, "buys": [], "pending": []})
-            p["pending"].append({"date": dd, "t": tk, "value": round(v)})
+            p["pending"].append({"date": dd, "t": tk, "value": round(v), "so_far": done[dd]})
             p["co"].setdefault(tk, {"role": "", "senior": False})
         for k, r in role.items():
             if k in out and tk in out[k]["co"]:
@@ -207,7 +233,8 @@ def site_file(ppl, today=None):
 
     Ogni persona: k (indirizzo), name, co [[ticker, ruolo, apicale]], n, nc, avg,
     score, hit, last, now, total, b [[data, ticker, car, importo]] (gli acquisti
-    misurati), p [[data, ticker, importo]] (quelli ancora da misurare).
+    misurati), p [[data, ticker, importo]] (quelli ancora da misurare, con in coda il
+    parziale e le sedute passate quando i prezzi ci sono: vedi progress).
     """
     rows = []
     for k, p in ppl.items():
@@ -216,7 +243,7 @@ def site_file(ppl, today=None):
                      "n": p["n"], "nc": p["nc"], "avg": p["avg"], "score": p["score"], "hit": p["hit"],
                      "last": p["last"], "now": p["now"], "total": p["total"],
                      "b": [[b["date"], b["t"], b["car"], b["value"]] for b in sorted(p["buys"], key=lambda b: b["date"])],
-                     "p": [[b["date"], b["t"], b["value"]] for b in sorted(p["pending"], key=lambda b: b["date"])]})
+                     "p": [[b["date"], b["t"], b["value"]] + (b.get("so_far") or []) for b in sorted(p["pending"], key=lambda b: b["date"])]})
     rows.sort(key=lambda r: (-r["score"], r["name"]))
     return {"generated": today or date.today().isoformat(), "people": rows,
             "test": persistence(ppl)}

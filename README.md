@@ -221,6 +221,15 @@ Il sotto-punteggio **Guidance e tono** usa la media delle ultime quattro call
 estratte di quella azienda. Prima di questa parte la sua copertura era zero e il
 peso (20%) veniva ridistribuito sugli altri.
 
+## La pagina «Il cielo»
+
+`#cielo` mostra dieci anni di acquisti degli insider nel tempo. Ogni azienda è una stella ferma; si accende
+d'oro quando un insider compra e, circa 60 sedute dopo l'ultimo acquisto, diventa blu (il titolo ha battuto il
+settore) o rossa. Il disegno dipende solo dalla data, quindi si può scorrere avanti e indietro; l'indirizzo segue
+il mese (`#cielo-2020-03`). I dati sono quelli di `site/insiders.json`. Sotto ci sono le scommesse ancora
+aperte: il risultato provvisorio lo scrive `persone.progress()` (titolo meno settore, dal giorno dell'acquisto
+all'ultima chiusura) in coda alle voci `p`, e non entra in nessuna statistica.
+
 ## La pagina Call: che cosa dicono i manager
 
 La pagina `#call` mette insieme, per tutto il mercato, quello che l'LLM legge

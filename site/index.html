@@ -1160,6 +1160,64 @@ try { var ceT = localStorage.getItem('ce-theme'); if (ceT === 'dark' || ceT === 
   .mhtop:hover{background:var(--navy2)}
   @media (max-width:640px){.mhv,.mhtop{display:none}}
   @media (prefers-reduced-motion:reduce){#minih{transition:none}}
+
+  /* il cielo */
+  .card.hero.skyh{padding-top:22px;padding-bottom:0}.card.hero.skyh h1{max-width:none}.card.hero.skyh .lead{max-width:92ch}
+  .skyh .lead b{font-weight:700}.skyh .cg{color:#ffd27a}.skyh .cu{color:#86c0ff}.skyh .cr{color:#ff8b7c}
+  .skw{position:relative;left:50%;width:100vw;margin-left:-50vw;margin-top:8px;
+       background:radial-gradient(1000px 420px at 50% 46%,rgba(60,104,176,.24),transparent 70%),linear-gradient(180deg,transparent,#081427 16%,#060f1f 74%,#0a1930)}
+  .sks{position:relative;height:clamp(440px,calc(100vh - 515px),760px);overflow:hidden}
+  #skcv{position:absolute;inset:0;width:100%;height:100%;touch-action:pan-y}
+  .skd{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);text-align:center;pointer-events:none;color:#a9bdd3;font-size:13.5px;line-height:1.75;font-variant-numeric:tabular-nums;white-space:nowrap}
+  .skd b{display:block;font:600 40px/1.1 Spectral,Georgia,serif;letter-spacing:-.02em;color:#f2f6fb;margin-bottom:8px}
+  .skw i.sg,.skw i.su,.skw i.sdn{display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:6px;background:#ffc857;box-shadow:0 0 8px #ffc857}
+  .skw i.su{background:#68b0ff;box-shadow:0 0 8px #68b0ff}.skw i.sdn{background:#ff6252;box-shadow:0 0 8px #ff6252;margin-left:8px}
+  .skt{position:absolute;z-index:3;width:max-content;max-width:min(270px,calc(100vw - 20px));padding:11px 13px;border-radius:10px;pointer-events:none;
+       background:rgba(14,30,54,.95);border:1px solid #2f5079;color:#a9bdd3;font-size:12.5px;line-height:1.45;box-shadow:0 14px 34px -12px #000}
+  .skt.pin{pointer-events:auto}.skt>b{color:#fff;font-size:14.5px}.skt p{margin:5px 0 0;font-size:12.5px;color:#dbe6f3}
+  .skt a{display:inline-block;margin-top:8px;color:#ffd27a;font-weight:600}
+  .skdock{max-width:1180px;box-sizing:border-box;margin:0 auto;padding:6px max(16px,env(safe-area-inset-right,0px)) 20px max(16px,env(safe-area-inset-left,0px))}
+  .skrow{display:flex;align-items:center;gap:8px;margin-bottom:14px}
+  .skrow button{flex:none}
+  #skplay{display:inline-flex;align-items:center;justify-content:center;gap:9px;min-width:178px;white-space:nowrap}
+  #skspeed{min-width:44px}
+  .skc{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;min-width:0;flex:1;padding:3px}
+  .skc::-webkit-scrollbar{display:none}.skc button{white-space:nowrap}.skc i{font-style:normal;opacity:.62;font-variant-numeric:tabular-nums}
+  .sktl{position:relative;height:96px;cursor:ew-resize;touch-action:pan-y;user-select:none}
+  .sktl canvas{position:absolute;inset:0;width:100%;height:100%}
+  .sktl input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;pointer-events:none}
+  .sktl:focus-within{outline:2px solid #ffc857;outline-offset:6px;border-radius:4px}
+  .skk{display:flex;flex-wrap:wrap;gap:4px 18px;margin:8px 0 0!important;font-size:12px!important;color:#a9bdd3}
+  .skk i{display:inline-block;width:14px;height:2px;background:#e2ecfa;vertical-align:middle;margin-right:6px}
+  .skk i.kb{width:8px;height:10px;background:#ffc857;opacity:.75}
+  .skw:fullscreen{left:0;margin:0;width:100vw;height:100vh;display:flex;flex-direction:column;background:radial-gradient(1200px 600px at 50% 42%,rgba(60,104,176,.26),transparent 70%),#060f1f}
+  .skw:fullscreen .sks{flex:1;height:auto}.skw:fullscreen .skdock{width:100%}
+  .skos{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:12px;margin-top:14px}
+  .skoi{display:block;padding:14px 15px 12px;border:1px solid var(--line);border-radius:10px;color:var(--ink);text-decoration:none;min-width:0;transition:border-color .15s}
+  .skoi:hover{border-color:var(--gold)}
+  .sk1,.sk2,.sk3{display:flex;align-items:baseline;gap:8px;min-width:0}
+  .sk1 b{font-size:16px}.sk1 span,.sk2 span{color:var(--ink2);font-size:12.5px;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;flex:1}
+  .skscore{font-style:normal;font-weight:700;font-size:13px;color:var(--tone)}
+  .sk2{margin-top:7px}.sk2 b{font-size:14.5px;font-variant-numeric:tabular-nums}.sk2 em{font-style:normal;font-weight:700;font-variant-numeric:tabular-nums}
+  .skp{position:relative;height:4px;border-radius:4px;background:var(--line);margin:13px 0 8px}
+  .skp i{position:absolute;left:0;top:0;bottom:0;width:var(--p);min-width:4px;border-radius:4px;background:var(--gold)}
+  .skp i::after{content:"";position:absolute;right:-5px;top:-3px;width:10px;height:10px;border-radius:50%;background:var(--gold);border:2px solid var(--card);box-sizing:border-box}
+  .sk3{justify-content:space-between;font-size:12px;color:var(--ink2)}
+  .skb{display:block;width:100%;min-width:620px;margin-top:16px}.skb text{font-size:12px;fill:var(--ink2)}
+  .skh{font-size:14.5px;margin:20px 0 6px}
+  #skm .evp button:disabled{opacity:.35;cursor:default}
+  .skhome{position:relative;display:block;overflow:hidden;border-radius:14px;margin-bottom:16px;color:#f2f6fb;text-decoration:none;background:radial-gradient(700px 300px at 70% 40%,rgba(60,104,176,.32),transparent 70%),#071223;isolation:isolate}
+  .skhome canvas{position:absolute;inset:0 0 0 34%;width:66%;height:100%;z-index:-1}
+  .skhome div{padding:30px 28px;max-width:420px;min-height:270px;box-sizing:border-box;display:flex;flex-direction:column;align-items:flex-start;justify-content:center}
+  .skhome h2{color:inherit;font:600 27px/1.15 Spectral,Georgia,serif;margin:0 0 10px}.skhome h2::before{display:none}
+  .skhome p{margin:0 0 18px;color:#bccce0;font-size:14.5px;line-height:1.55}
+  .skhome .btn{background:var(--gold);color:#0f2b4c;border-color:var(--gold)}
+  @media (max-width:699px){
+    .sks{height:660px}#skcv{top:84px;height:calc(100% - 84px)}.skd{top:8px;transform:translateX(-50%);font-size:12px;line-height:1.5}.skd b{font-size:26px;margin-bottom:3px}
+    .skrow{flex-wrap:wrap}.skc{order:4;flex:1 0 100%;margin:0 -3px}#skplay{flex:1;min-width:0}.sktl{height:84px}
+    .skhome canvas{inset:0;width:100%;height:230px}.skhome div{padding:236px 20px 24px;min-height:0}
+  }
+  @media print{.skw,.skhome{display:none}}
 </style>
 <header class="mast"><div class="mast-in">
   <a class="brand" href="#home">
@@ -1584,18 +1642,18 @@ function gauge(v, band, anim){
 
 /* ------------------------------------------------------------------ pagine */
 var REPO = 'https://github.com/mpascale19/conviction-engine';
-var PAGES = ['home', 'aziende', 'radar', 'stati', 'call', 'hall', 'confronto', 'backtest', 'portafoglio', 'insider', 'guida', 'stato', 'storia', 'gioco', 'calendario'];
+var PAGES = ['home', 'cielo', 'aziende', 'radar', 'stati', 'call', 'hall', 'confronto', 'backtest', 'portafoglio', 'insider', 'guida', 'stato', 'storia', 'gioco', 'calendario'];
 
 function navBar(cur){
-  var items = [['home', T('Home', 'Home')], ['aziende', T('Aziende', 'Companies')], ['radar', T('Radar', 'Radar')],
+  var items = [['home', T('Home', 'Home')], ['cielo', T('Il cielo', 'The sky')], ['aziende', T('Aziende', 'Companies')], ['radar', T('Radar', 'Radar')],
                ['stati', T('Mappa', 'Map')],
                ['call', T('Call', 'Calls')],
-               ['confronto', T('Confronta', 'Compare')],
                ['backtest', T('Backtest', 'Backtest')],
                ['portafoglio', T('Portafoglio', 'Portfolio')],
                ['insider', T('Insider', 'Insiders')]];
   // le voci meno usate: sul computer stanno sotto «Altro», sul telefono restano nella fila che scorre
-  var more = [['storia', T('Vent’anni', '20 years')],
+  var more = [['confronto', T('Confronta', 'Compare')],
+              ['storia', T('Vent’anni', '20 years')],
               ['gioco', T('Gioca', 'Play')],
               ['hall', T('Hall of fame', 'Hall of fame')],
               ['calendario', T('Calendario', 'Calendar')],
@@ -1684,7 +1742,7 @@ function renderHome(){
   var cl = cs.filter(function(c){ return c.cluster; });
   var full = cs.filter(function(c){ return (c.covered_pct || 0) >= 80; });
   var top = cs.slice(0, 3);
-  app.innerHTML = navBar('home') + swarmHero() + staleNote() +
+  app.innerHTML = navBar('home') + swarmHero() + staleNote() + skyHome() +
     heatMap() +
     '<div class="card"><h2>' + T('I punteggi più alti di oggi', 'Today’s highest scores') +
     '' + hq('top') + '</h2><p class="sub">' +
@@ -1705,6 +1763,7 @@ function renderHome(){
   });
   alertsMount();
   swDraw(SWN++ === 0);
+  skyHomeDraw();
   swBind();
 }
 
@@ -5478,6 +5537,7 @@ function renderPerson(k){
 // Come funziona sulla spiegazione di quella sezione. Una voce: [id, gruppo, it, en],
 // ognuna [titolo, testo].
 var HELPG = { home: ['La home e le pagine generali', 'The home page and general pages'],
+              cielo: ['Il cielo', 'The sky'],
               scheda: ['La scheda di un’azienda', 'A company page'],
               backtest: ['Backtest', 'Backtest'], pf: ['Portafoglio', 'Portfolio'],
               call: ['Le call', 'Calls'],
@@ -5869,6 +5929,20 @@ var HELP = [
      'the next three months. The t comes from the slope of a regression of the future return on the share, with a Newey-West standard error ' +
      'because three-month periods overlap. That insiders buy in crashes is visible; whether it announces a rebound is another question, and the ' +
      'table answers it.']],
+  ['cielo', 'cielo', ['Il cielo', 'Dieci anni di acquisti degli insider, visti nel tempo. Ogni stella è un’azienda e non si muove mai; ogni costellazione è un settore, le due galassie sono le medie e le piccole aziende. ' +
+    'Quando un insider compra sul mercato la stella si accende d’oro, più grande se l’importo è più grande, con un anello per ogni giorno di acquisto. Acquisti entro 90 giorni dal primo sono una scommessa sola. Circa 60 sedute dopo l’ultimo acquisto ' +
+    'arriva il verdetto: blu se in media il titolo ha battuto il suo settore, rossa se no, poi si spegne. Si va avanti con il tasto o con la barra spaziatrice, si scorre trascinando la striscia in basso, un mese alla volta con le frecce. L’indirizzo della pagina segue il mese scelto, così si può condividere.'],
+   ['The sky', 'Ten years of insider purchases, seen over time. Each star is a company and never moves; each constellation is a sector, the two galaxies are the mid and small companies. ' +
+    'When an insider buys on the market the star turns gold, bigger if the amount is bigger, with a ring for every day of purchases. Purchases within 90 days of the first are one bet. About 60 sessions after the last purchase ' +
+    'comes the verdict: blue if on average the stock beat its sector, red if not, then it fades. Play with the button or the space bar, scrub by dragging the strip at the bottom, move one month at a time with the arrows. The page address follows the chosen month, so it can be shared.']],
+  ['cielo-aperte', 'cielo', ['Le scommesse aperte', 'Le aziende in cui un insider ha comprato da meno di 60 sedute. La barra è il tempo passato dall’ultimo acquisto: quando è piena arriva il verdetto. Il numero in alto a destra è il punteggio di oggi. ' +
+    'La percentuale, quando c’è, è il risultato provvisorio: il titolo meno il suo settore, dal giorno dell’acquisto a oggi, in media fra gli acquisti. Può ancora cambiare segno e non entra in nessuna statistica del sito.'],
+   ['The open bets', 'The companies where an insider bought less than 60 sessions ago. The bar is the time since the last purchase: when it is full the verdict comes. The number at the top right is today’s score. ' +
+    'The percentage, when present, is the provisional result: the stock minus its sector, from the purchase day to today, averaged over the purchases. It can still change sign and enters no statistic on the site.']],
+  ['cielo-mese', 'cielo', ['Gli acquisti di un mese', 'Tutti gli acquisti fatti in quel mese dagli insider delle aziende seguite. Ogni punto è l’acquisto di una persona in un giorno: a destra della linea il titolo ha battuto il settore nelle 60 sedute dopo, a sinistra no. ' +
+    'La mediana è l’acquisto di mezzo, che non si fa trascinare da pochi casi enormi. L’S&P 500 è misurato da fine mese.'],
+   ['The purchases of a month', 'Every purchase made that month by insiders of the followed companies. Each dot is one person’s purchase on one day: right of the line the stock beat its sector over the next 60 sessions, left it did not. ' +
+    'The median is the middle purchase, which a few huge cases cannot drag. The S&P 500 is measured from the end of the month.']],
   ['gioco', 'gioco', ['Batti gli insider', 'Dieci acquisti veri, presi a caso fra quelli degli ultimi due anni già misurati, uno per azienda. Si vede ' +
      'il settore, il ruolo di chi compra, quanto spende, il mese, quante altre persone avevano comprato nei 30 giorni prima, e il prezzo dei sei mesi ' +
      'prima (100 il giorno dell’acquisto, così il prezzo non tradisce l’azienda). Comprare vale il rendimento del titolo contro il settore nelle 60 ' +
@@ -7905,6 +7979,527 @@ function callHome(){
 }
 
 
+/* ------------------------------------------------------------------ il cielo */
+/* Dieci anni di acquisti degli insider come un cielo: ogni azienda è una stella ferma, ogni settore una
+   costellazione. Quando un insider compra la stella si accende d'oro (scommessa aperta); 60 sedute dopo
+   l'ultimo acquisto diventa blu se il titolo ha battuto il suo settore, rossa se no, e si spegne.
+   Il disegno dipende solo dalla data: si può scorrere avanti e indietro e fermarsi ovunque.
+   I dati sono quelli della pagina Insider (insiders.json): nessun numero nuovo, solo il tempo. */
+var SKY = { t: null, play: false, speed: 1, stop: null, month: null, sort: 'v', all: false, hov: null, pin: null };
+var SKY_OPEN = 87, SKY_FADE = 80, SKY_CAMP = 90;          // 60 sedute sono circa 87 giorni di calendario
+var SKY_C = { gold: '255,200,87', up: '104,176,255', dn: '255,98,82', dim: '178,200,232' };
+/* I momenti da rivedere: il nome è storia, i numeri vengono dai dati. */
+var SKY_MOM = [['2018-12', 'Il crollo di dicembre', 'The December sell-off'], ['2020-03', 'Il Covid', 'Covid'],
+  ['2022-05', 'L’inflazione', 'The inflation bear market'], ['2023-03', 'Le banche regionali', 'The regional banks'],
+  ['2025-04', 'I dazi', 'The tariffs']];
+
+function skyD(s){ return Math.round(Date.parse(s.slice(0, 10) + 'T00:00:00Z') / 864e5); }
+function skyS(n){ return new Date(n * 864e5).toISOString().slice(0, 10); }
+function skyMonth(m, long){
+  var d = new Date(m + '-15T00:00:00Z');
+  return d.toLocaleDateString(LOC, { month: long ? 'long' : 'short', year: 'numeric', timeZone: 'UTC' });
+}
+function skyShift(m, k){ var y = +m.slice(0, 4), q = +m.slice(5, 7) - 1 + k; return new Date(Date.UTC(y, q, 1)).toISOString().slice(0, 7); }
+function skyRnd(seed){                                     // stesso seme, stesso cielo: le stelle non si muovono mai
+  var h = 2166136261;
+  for (var i = 0; i < seed.length; i++) { h ^= seed.charCodeAt(i); h = Math.imul(h, 16777619); }
+  return function(){ h += 0x6D2B79F5; var t = Math.imul(h ^ h >>> 15, 1 | h); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; };
+}
+
+/* Le campagne per azienda: acquisti entro 90 giorni dal primo sono una scommessa sola. */
+function skyData(){
+  if (PPL.sky) return PPL.sky;
+  var by = {}, months = {}, end = skyD(PPL.generated), D = { end: end, start: skyD('2016-12-15'), camps: [], months: months, buys: 0, won: 0 };
+  function add(d, t, v, car, p, sf, ss){
+    var x = { d: skyD(d), t: t, v: v || 0, car: car, k: p.k, name: p.name, sf: sf, ss: ss, open: false };
+    if (x.d < D.start) return;
+    x.open = car == null && end - x.d <= SKY_OPEN + 10;
+    if (car == null && !x.open) return;                    // vecchio e mai misurato: non è una scommessa leggibile
+    (by[t] = by[t] || []).push(x);
+    var m = d.slice(0, 7); (months[m] = months[m] || []).push(x);
+    if (car != null) { D.buys++; if (car > 0) D.won++; }
+  }
+  PPL.people.forEach(function(p){
+    p.b.forEach(function(b){ add(b[0], b[1], b[3], b[2], p); });
+    p.p.forEach(function(b){ add(b[0], b[1], b[2], null, p, b[3], b[4]); });
+  });
+  Object.keys(by).forEach(function(t){
+    var c = null;
+    by[t].sort(function(a, b){ return a.d - b.d; }).forEach(function(x){
+      if (!c || x.d - c.s > SKY_CAMP) D.camps.push(c = { t: t, s: x.d, e: x.d, v: 0, it: [], who: {}, open: false });
+      c.e = x.d; c.v += x.v; c.it.push(x); c.who[x.k] = 1; if (x.open) c.open = true;
+    });
+  });
+  D.byT = {};
+  D.camps.forEach(function(c){
+    var m = c.it.filter(function(x){ return x.car != null; });
+    c.n = Object.keys(c.who).length; c.j = c.open ? Infinity : c.e + SKY_OPEN;
+    c.car = c.open || !m.length ? null : m.reduce(function(a, x){ return a + x.car; }, 0) / m.length;
+    c.days = c.it.map(function(x){ return x.d; }).filter(function(d, i, a){ return !i || a[i - 1] !== d; });
+    (D.byT[c.t] = D.byT[c.t] || []).push(c);
+  });
+  D.camps.sort(function(a, b){ return a.s - b.s; });
+  D.closed = D.camps.filter(function(c){ return c.car != null; });
+  D.closedWon = D.closed.filter(function(c){ return c.car > 0; }).length;
+  D.ms = []; for (var m = '2016-12', z = PPL.generated.slice(0, 7); m <= z; m = skyShift(m, 1)) D.ms.push(m);
+  return PPL.sky = D;
+}
+
+/* Dove sta ogni stella. Dieci settori da venti aziende sono costellazioni; le due famiglie da cento sono galassie. */
+function skyLay(W, H, mini){
+  var gs = IDX.groups || [], narrow = W < 700, cw = Math.min(W, 1320), ox = (W - cw) / 2, L = { W: W, H: H, st: {}, list: [], gr: [], narrow: narrow };
+  var small = gs.filter(function(g){ return g.n < 60; }), big = gs.filter(function(g){ return g.n >= 60; });
+  var spot = narrow ? [[.2, .1], [.52, .075], [.83, .11], [.29, .265], [.72, .275], [.27, .735], [.7, .725], [.18, .88], [.5, .9], [.82, .875]]
+                    : [[.085, .16], [.29, .115], [.5, .14], [.71, .115], [.915, .16], [.085, .82], [.29, .845], [.5, .82], [.71, .845], [.915, .82]];
+  var bspot = narrow ? [[.27, .5], [.74, .5]] : [[.2, .49], [.8, .49]];
+  function mk(g, cx, cy, big){
+    var cs = (IDX.companies || []).filter(function(c){ return c.group && c.group.it === g.nome.it; })
+      .sort(function(a, b){ return a.ticker < b.ticker ? -1 : 1; });
+    var R = skyRnd(g.nome.it), G = { g: g, cx: ox + cx * cw, cy: cy * H, pts: [], ed: [], big: big };
+    var rx = narrow ? W * .135 : cw * .078, ry = narrow ? H * .055 : H * .088;
+    if (big) { rx = narrow ? W * .215 : Math.min(cw * .135, H * .33); ry = narrow ? H * .115 : H * .165; }
+    G.rx = rx; G.ry = ry;
+    cs.forEach(function(c, i){
+      var x, y, k;
+      if (big) {
+        var u = Math.sqrt((i + 1.5) / (cs.length + 1)), a = (i % 2) * Math.PI + u * 4.6 + (R() - .5) * .55, rr = u * (1 + (R() - .5) * .16);
+        x = Math.cos(a) * rr; y = Math.sin(a) * rr;
+        var tl = cx < .5 ? -.32 : .32; k = x * Math.cos(tl) - y * .8 * Math.sin(tl); y = x * Math.sin(tl) * .5 + y; x = k;
+      } else {
+        var best = null, bd = -1;                          // la più lontana di dodici prove: stelle sparse, mai in griglia
+        for (var q = 0; q < 12; q++) {
+          var aa = R() * 6.283, r2 = Math.sqrt(R()), px = Math.cos(aa) * r2, py = Math.sin(aa) * r2;
+          var dm = G.pts.reduce(function(m, p){ return Math.min(m, Math.hypot(p.u - px, p.w - py)); }, 9);
+          if (dm > bd) { bd = dm; best = [px, py]; }
+        }
+        x = best[0]; y = best[1];
+      }
+      var p = { t: c.ticker, c: c, u: x, w: y, x: G.cx + x * rx, y: G.cy + y * ry, m: .5 + R() * .9, ph: R() * 6.283, G: G };
+      G.pts.push(p); L.st[c.ticker] = p; L.list.push(p);
+    });
+    if (!big && G.pts.length) {                            // le linee: l'albero più corto che unisce le stelle del settore
+      var inn = [0], out = G.pts.map(function(_, i){ return i; }).slice(1);
+      while (out.length) {
+        var b = [1e9];
+        inn.forEach(function(i){ out.forEach(function(j){ var d = Math.hypot(G.pts[i].x - G.pts[j].x, G.pts[i].y - G.pts[j].y); if (d < b[0]) b = [d, i, j]; }); });
+        G.ed.push([b[1], b[2]]); inn.push(b[2]); out.splice(out.indexOf(b[2]), 1);
+      }
+    }
+    L.gr.push(G);
+  }
+  small.forEach(function(g, i){ var s = spot[i % spot.length]; mk(g, s[0], s[1], false); });
+  big.forEach(function(g, i){ var s = bspot[i % 2]; mk(g, s[0], s[1], true); });
+  L.mini = mini;
+  return L;
+}
+
+var SKY_SP = {};
+function skySprite(c){
+  if (SKY_SP[c]) return SKY_SP[c];
+  var k = document.createElement('canvas'); k.width = k.height = 128;
+  var x = k.getContext('2d'), g = x.createRadialGradient(64, 64, 0, 64, 64, 64), rgb = SKY_C[c];
+  g.addColorStop(0, 'rgba(255,255,255,1)'); g.addColorStop(.07, 'rgba(255,255,255,.95)'); g.addColorStop(.13, 'rgba(' + rgb + ',.85)');
+  g.addColorStop(.3, 'rgba(' + rgb + ',.28)'); g.addColorStop(.6, 'rgba(' + rgb + ',.07)'); g.addColorStop(1, 'rgba(' + rgb + ',0)');
+  x.fillStyle = g; x.fillRect(0, 0, 128, 128);
+  return SKY_SP[c] = k;
+}
+function skyCanvas(cv, W, H){
+  var dpr = Math.min(2, window.devicePixelRatio || 1);
+  cv.width = Math.round(W * dpr); cv.height = Math.round(H * dpr);
+  var x = cv.getContext('2d'); x.setTransform(dpr, 0, 0, dpr, 0, 0);
+  return x;
+}
+/* lo sfondo fermo: polvere, linee, nomi dei settori. Si disegna una volta sola per misura. */
+function skyBack(L){
+  var k = document.createElement('canvas'), x = skyCanvas(k, L.W, L.H), R = skyRnd('polvere'), i;
+  L.gr.forEach(function(G){
+    if (!G.big) return;
+    x.save(); x.translate(G.cx, G.cy); x.rotate(G.cx < L.W / 2 ? -.18 : .18); x.scale(1, .55);
+    var g = x.createRadialGradient(0, 0, 0, 0, 0, G.rx * 1.45);
+    g.addColorStop(0, 'rgba(150,185,240,.2)'); g.addColorStop(.35, 'rgba(110,150,220,.09)'); g.addColorStop(1, 'rgba(110,150,220,0)');
+    x.fillStyle = g; x.fillRect(-G.rx * 1.5, -G.rx * 1.5, G.rx * 3, G.rx * 3); x.restore();
+  });
+  for (i = 0; i < L.W * L.H / 2100; i++) {
+    x.fillStyle = 'rgba(200,216,240,' + (.06 + R() * .24).toFixed(2) + ')';
+    var s = R() < .94 ? .7 : 1.3; x.fillRect(R() * L.W, R() * L.H, s, s);
+  }
+  L.gr.forEach(function(G){
+    x.strokeStyle = 'rgba(150,180,225,.17)'; x.lineWidth = 1; x.beginPath();
+    G.ed.forEach(function(e){ x.moveTo(G.pts[e[0]].x, G.pts[e[0]].y); x.lineTo(G.pts[e[1]].x, G.pts[e[1]].y); });
+    x.stroke();
+    if (L.mini) return;
+    x.fillStyle = 'rgba(196,212,235,.78)'; x.textAlign = 'center'; x.font = '500 ' + (L.narrow ? 10 : 12) + 'px "Public Sans",system-ui,sans-serif';
+    var n = T(G.g.nome.it, G.g.nome.en).replace(/ (e apparecchiature|and equipment)$/, '');
+    if (L.narrow) n = n.replace('capitalizzazioni USA', 'imprese').replace(/^Consumi discr.*$/, 'Consumi').replace(/^Beni di prima.*$/, 'Beni primari')
+      .replace(/^Consumer (.)/, function(_, a){ return a.toUpperCase(); });
+    x.fillText(n, G.cx, G.cy + G.ry * (G.big ? 1.22 : 1) + (L.narrow ? 17 : 23));
+  });
+  return k;
+}
+function skySize(v){ return Math.max(9, Math.min(34, 9 + 6.2 * (Math.log(Math.max(v, 2e4)) / Math.LN10 - 4.3))); }
+
+/* una data -> lo stato di ogni stella accesa */
+function skyAt(D, t){
+  var o = [], open = 0, won = 0, lost = 0;
+  for (var i = 0; i < D.camps.length; i++) {
+    var c = D.camps[i];
+    if (c.s > t) break;
+    if (t < c.j) {
+      open++;
+      var v = 0; for (var q = 0; q < c.it.length && c.it[q].d <= t; q++) v += c.it[q].v;
+      o.push({ c: c, k: 'gold', a: Math.min(1, .35 + (t - c.s) / 7), r: skySize(v), v: v });
+    } else if (t < c.j + SKY_FADE && c.car != null) {
+      var f = (t - c.j) / SKY_FADE; if (c.car > 0) won++; else lost++;
+      o.push({ c: c, k: c.car > 0 ? 'up' : 'dn', a: Math.pow(1 - f, 1.3), r: skySize(c.v) * (1 + .5 * Math.max(0, 1 - f * 5)), v: c.v, j: t - c.j });
+    }
+  }
+  return { o: o, open: open, won: won, lost: lost };
+}
+function skyPaint(x, L, S, t, clock){
+  var W = L.W, H = L.H, z = L.narrow || L.mini ? .74 : 1, i, p;
+  x.clearRect(0, 0, W, H);
+  x.drawImage(L.back, 0, 0, W, H);
+  for (i = 0; i < L.list.length; i++) {
+    p = L.list[i];
+    var tw = clock == null ? .8 : .66 + .34 * Math.sin(clock / 900 * p.m + p.ph);
+    x.fillStyle = 'rgba(205,220,244,' + (.55 * tw).toFixed(3) + ')';
+    x.beginPath(); x.arc(p.x, p.y, (.75 + p.m * .55) * (L.mini ? .8 : 1), 0, 6.283); x.fill();
+  }
+  x.globalCompositeOperation = 'lighter';
+  S.o.forEach(function(s){
+    p = L.st[s.c.t]; if (!p) return;
+    var pul = clock == null || s.k !== 'gold' ? 1 : 1 + .06 * Math.sin(clock / 620 + p.ph), r = s.r * z * pul;
+    x.globalAlpha = s.a; x.drawImage(skySprite(s.k), p.x - r, p.y - r, r * 2, r * 2);
+    x.globalAlpha = 1;
+    if (t == null) return;
+    x.lineWidth = 1.2;
+    if (s.k === 'gold') s.c.days.forEach(function(d){           // un anello per ogni giorno di acquisto
+      var q = (t - d) / 24; if (q < 0 || q >= 1) return;
+      x.strokeStyle = 'rgba(' + SKY_C.gold + ',' + (.6 * (1 - q)).toFixed(3) + ')';
+      x.beginPath(); x.arc(p.x, p.y, 4 + q * r * 1.5, 0, 6.283); x.stroke();
+    });
+    else if (s.j < 20) {                                       // il verdetto
+      x.strokeStyle = 'rgba(' + SKY_C[s.k] + ',' + (.75 * (1 - s.j / 20)).toFixed(3) + ')';
+      x.beginPath(); x.arc(p.x, p.y, 4 + s.j / 20 * r * 1.25, 0, 6.283); x.stroke();
+    }
+  });
+  x.globalCompositeOperation = 'source-over'; x.globalAlpha = 1;
+  if (L.mini) return;
+  // i nomi: le scommesse più grandi di quel momento, senza sovrapporsi
+  var used = [], max = L.narrow ? 6 : 14;
+  x.font = '600 ' + (L.narrow ? 10 : 11.5) + 'px "Public Sans",system-ui,sans-serif'; x.textAlign = 'left';
+  S.o.filter(function(s){ return s.a > .45 && L.st[s.c.t]; }).sort(function(a, b){ return b.v - a.v; }).some(function(s){
+    p = L.st[s.c.t];
+    var w = x.measureText(s.c.t).width, bx = p.x + 8, by = p.y - 6;
+    if (bx + w > W - 6) bx = p.x - 8 - w;
+    if (used.some(function(u){ return bx < u[0] + u[2] + 8 && bx + w + 8 > u[0] && Math.abs(by - u[1]) < 14; })) return false;
+    used.push([bx, by, w]);
+    x.fillStyle = 'rgba(8,18,34,.55)'; x.fillText(s.c.t, bx + .8, by + .8);
+    x.fillStyle = 'rgba(' + (s.k === 'gold' ? '255,226,164' : s.k === 'up' ? '190,221,255' : '255,190,181') + ',' + Math.min(1, s.a + .1).toFixed(2) + ')';
+    x.fillText(s.c.t, bx, by);
+    return used.length >= max;
+  });
+  var h = SKY.pin || SKY.hov; p = h && L.st[h];
+  if (p) { x.strokeStyle = 'rgba(255,255,255,.95)'; x.lineWidth = 1.5; x.beginPath(); x.arc(p.x, p.y, 11, 0, 6.283); x.stroke(); }
+}
+
+/* la striscia del tempo: sopra l'S&P 500, sotto quanti acquisti ogni mese */
+function skyTime(cv, D, t){
+  var W = cv.clientWidth, H = cv.clientHeight; if (!W) return;
+  var key = W + LANG, x;
+  if (!cv._b || cv._k !== key) {
+    cv._k = key; cv._b = document.createElement('canvas'); x = skyCanvas(cv._b, W, H); skyCanvas(cv, W, H);
+    var n = D.ms.length, bw = W / n, mx = Math.max.apply(null, D.ms.map(function(m){ return (D.months[m] || []).length; })), base = H - 17;
+    D.ms.forEach(function(m, i){
+      var k = (D.months[m] || []).length, h = Math.sqrt(k / mx) * (base - 34);
+      x.fillStyle = 'rgba(255,200,87,.5)'; x.fillRect(i * bw + .5, base - h, Math.max(1, bw - 1.5), h);
+      if (m.slice(5) === '01') {
+        x.fillStyle = 'rgba(169,189,211,.95)'; x.font = '500 11px "Public Sans",system-ui,sans-serif'; x.textAlign = 'left';
+        x.fillText(W < 560 ? '’' + m.slice(2, 4) : m.slice(0, 4), i * bw, H - 3);
+        x.fillStyle = 'rgba(150,180,225,.2)'; x.fillRect(i * bw, 0, 1, base);
+      }
+    });
+    var sp = {}, lo = 1e9, hi = 0; (IDX.spy_m || []).forEach(function(r){ if (r[0] >= '2016-12') { sp[r[0]] = r[1]; lo = Math.min(lo, r[1]); hi = Math.max(hi, r[1]); } });
+    x.strokeStyle = 'rgba(226,236,250,.85)'; x.lineWidth = 1.5; x.lineJoin = 'round'; x.beginPath(); var on = false;
+    D.ms.forEach(function(m, i){ if (!sp[m]) return; var y = 26 - Math.log(sp[m] / lo) / Math.log(hi / lo) * 23; x[on ? 'lineTo' : 'moveTo']((i + .5) * bw, y); on = true; });
+    x.stroke();
+  }
+  x = cv.getContext('2d'); x.clearRect(0, 0, W, H);
+  var px = skyX(D, t, W);
+  x.globalAlpha = .42; x.drawImage(cv._b, 0, 0, W, H); x.globalAlpha = 1;
+  x.save(); x.beginPath(); x.rect(0, 0, px, H); x.clip(); x.drawImage(cv._b, 0, 0, W, H); x.restore();
+  x.fillStyle = '#fff'; x.fillRect(px - 1, 0, 2, H - 17); x.beginPath(); x.arc(px, H - 17, 5, 0, 6.283); x.fill();
+}
+function skyX(D, t, W){
+  var s = skyS(Math.floor(t)), i = D.ms.indexOf(s.slice(0, 7)); if (i < 0) i = D.ms.length - 1;
+  return Math.max(1, Math.min(W - 1, (i + (+s.slice(8) - 1) / 31) / D.ms.length * W));
+}
+
+function skyHud(D, S){
+  var s = skyS(Math.floor(SKY.t)), el = document.getElementById('skd'); if (!el) return;
+  var now = SKY.t >= D.end - .5, dn = S.won + S.lost;
+  el.querySelector('b').textContent = now ? T('Stasera', 'Tonight') : skyMonth(s.slice(0, 7), true);
+  el.querySelector('span').innerHTML = '<i class="sg"></i>' + S.open + ' ' + (S.open === 1 ? T('scommessa aperta', 'open bet') : T('scommesse aperte', 'open bets')) +
+    (dn ? '<br>' + T('appena chiuse: ', 'just closed: ') + '<i class="su"></i>' + S.won + T(' vinte', ' won') + '<i class="sdn"></i>' + S.lost + T(' perse', ' lost') : '');
+  var r = document.getElementById('skr');
+  if (r && document.activeElement !== r || SKY.play) r.value = Math.round(SKY.t);
+  if (r) r.setAttribute('aria-valuetext', day(s) + ', ' + S.open + T(' scommesse aperte', ' open bets'));
+}
+
+/* la scheda di una stella */
+function skyTip(D, L){
+  var el = document.getElementById('skt'), t = SKY.pin || SKY.hov, p = t && L.st[t];
+  if (!el) return;
+  if (!p) { el.hidden = true; return; }
+  var cs = D.byT[t] || [], T0 = Math.floor(SKY.t), past = cs.filter(function(c){ return c.s <= T0; }), last = past[past.length - 1];
+  var cl = past.filter(function(c){ return c.car != null && c.j <= T0; }), w = cl.filter(function(c){ return c.car > 0; }).length, st = '';
+  if (last) st = T0 < last.j
+    ? '<p><i class="sg"></i>' + T('Scommessa aperta: ', 'Open bet: ') + last.n + (last.n === 1 ? T(' persona, ', ' person, ') : T(' persone, ', ' people, ')) + mny(last.v) + T(' dal ', ' since ') + day(skyS(last.s)) + '</p>'
+    : last.car != null ? '<p><i class="' + (last.car > 0 ? 'su' : 'sdn') + '"></i>' + T('L’ultima, del ', 'The latest, of ') + day(skyS(last.s)) + ': ' + sg(last.car, 1) + T('% contro il settore', '% against its sector') + '</p>' : '';
+  el.innerHTML = '<b>' + esc(t) + '</b> <span>' + esc(p.c.name) + '</span>' + st +
+    '<p>' + (cl.length ? w + T(' vinte su ', ' won out of ') + cl.length + T(' chiuse fino a quel giorno', ' closed by that day') : T('Nessuna scommessa chiusa fino a quel giorno', 'No closed bets by that day')) + '</p>' +
+    (SKY.pin ? '<a href="#' + esc(t) + '">' + T('Apri la scheda di ', 'Open the page of ') + esc(t) + '</a>' : '');
+  el.hidden = false; el.classList.toggle('pin', !!SKY.pin);
+  var w0 = el.offsetWidth, h0 = el.offsetHeight, x = p.x + 18, y = p.y - h0 / 2;
+  if (x + w0 > L.W - 10) x = p.x - 18 - w0;
+  if (x < 10) { x = Math.max(10, Math.min(L.W - w0 - 10, p.x - w0 / 2)); y = p.y + 18 + h0 > L.H ? p.y - 18 - h0 : p.y + 18; }
+  el.style.left = x + 'px'; el.style.top = document.getElementById('skcv').offsetTop + Math.max(8, Math.min(L.H - h0 - 8, y)) + 'px';
+}
+
+/* ---- sotto il cielo: il mese scelto e le scommesse aperte ---- */
+function skyBees(rows){
+  var W = 1000, R = rows.length > 200 ? 4 : 5.5, st = R * 2 + 1, C = 60, side = 84, H, mid, cols = {}, out = '', top = 0, wide = Math.floor(side / st);
+  function X(v){ return side + 16 + (v + C) / (2 * C) * (W - 2 * side - 32); }
+  var ext = { '1': 0, '-1': 0 }, pts = rows.slice().sort(function(a, b){ return Math.abs(a.car) - Math.abs(b.car); }).map(function(r){
+    var g = r.car > 0 ? 1 : -1, x, k;
+    if (Math.abs(r.car) >= C) { var n = ext[g]++; x = X(g * C) + g * (14 + (n % wide + .5) * st); k = Math.floor(n / wide) + 1; }
+    else { var q = g * Math.max(1, Math.ceil(Math.abs(X(r.car) - X(0)) / st)); k = cols[q] = (cols[q] || 0) + 1; x = X(0) + (q - g * .5) * st; }
+    top = Math.max(top, k);
+    return [x, k, r];
+  });
+  H = Math.max(96, top * st + 44); mid = H - 28;
+  pts.forEach(function(p){
+    var r = p[2];
+    out += '<circle cx="' + p[0].toFixed(1) + '" cy="' + (mid - 5 - (p[1] - .5) * st).toFixed(1) + '" r="' + R + '" fill="var(' + (r.car > 0 ? '--bull2' : '--bear2') + ')"><title>' +
+      esc(r.t + ', ' + r.name + ', ' + mny(r.v) + ', ' + day(skyS(r.d)) + ': ' + sg(r.car, 1) + '%') + '</title></circle>';
+  });
+  [-40, -20, 0, 20, 40].forEach(function(v){
+    out += '<text x="' + X(v) + '" y="' + (H - 8) + '" text-anchor="middle">' + (v ? sg(v, 0) + '%' : T('come il settore', 'same as sector')) + '</text>';
+  });
+  [-1, 1].forEach(function(g){ out += '<text x="' + (X(g * C) + g * (14 + side / 2)) + '" y="' + (H - 8) + '" text-anchor="middle">' + T('oltre ', 'beyond ') + sg(g * C, 0) + '%</text>'; });
+  return '<div class="scroll"><svg class="skb" viewBox="0 0 ' + W + ' ' + H + '" role="img" aria-label="' + esc(T('Ogni punto è un acquisto, a destra quelli che hanno battuto il settore', 'Each dot is a purchase, on the right those that beat their sector')) + '">' +
+    '<path d="M2 ' + mid + 'H' + (X(-C) + 4) + 'M' + (X(-C) + 10) + ' ' + mid + 'H' + (X(C) - 10) + 'M' + (X(C) - 4) + ' ' + mid + 'H' + (W - 2) + '" stroke="var(--axis)"/>' +
+    '<line x1="' + X(0) + '" x2="' + X(0) + '" y1="6" y2="' + mid + '" stroke="var(--axis)" stroke-dasharray="3 4"/>' + out + '</svg></div>';
+}
+function skyMonthCard(){
+  var el = document.getElementById('skm'); if (!el) return;
+  var D = skyData(), m = SKY.month, rs = (D.months[m] || []), ms = rs.filter(function(r){ return r.car != null; });
+  var ppl = {}, cos = {}, v = 0; rs.forEach(function(r){ ppl[r.k] = 1; cos[r.t] = 1; v += r.v; });
+  var np = Object.keys(ppl).length, nc = Object.keys(cos).length, name = skyMonth(m, true), won = ms.filter(function(r){ return r.car > 0; }).length;
+  var sp = {}; (IDX.spy_m || []).forEach(function(r){ sp[r[0]] = r[1]; });
+  var m12 = skyShift(m, 12), full = sp[m12] && m12 < PPL.generated.slice(0, 7), sl = full ? m12 : PPL.generated.slice(0, 7), sr = sp[m] && sp[sl] && sl > m ? (sp[sl] / sp[m] - 1) * 100 : null;
+  var base = Math.round(D.won / D.buys * 100), pc = ms.length ? Math.round(won / ms.length * 100) : null, say = '';
+  if (pc != null && ms.length >= 10) say = pc >= base + 5
+    ? T('Meglio del solito: in tutti i mesi insieme la quota è ' + base + '%.', 'Better than usual: across all months the share is ' + base + '%.')
+    : pc <= base - 5 ? T('Peggio del solito: in tutti i mesi insieme la quota è ' + base + '%. Anche chi conosce l’azienda dall’interno può sbagliare momento.',
+                         'Worse than usual: across all months the share is ' + base + '%. Even those who know the company from the inside can get the timing wrong.')
+    : T('Nella norma: in tutti i mesi insieme la quota è ' + base + '%.', 'In line with the norm: across all months the share is ' + base + '%.');
+  var big = rs.slice().sort(function(a, b){ return b.v - a.v; }).slice(0, 6);
+  el.innerHTML = '<div class="top"><div><h2>' + T('Gli acquisti di ', 'The purchases of ') + esc(name) + hq('cielo-mese') + '</h2></div>' +
+    '<div class="evp"><button type="button" class="gf" data-m="-1" aria-label="' + T('Mese prima', 'Previous month') + '">←</button><button type="button" class="gf" data-m="1" aria-label="' + T('Mese dopo', 'Next month') + '">→</button></div></div>' +
+    (rs.length ? '<p class="sub">' + (np === 1 ? T('Una persona ha comprato', 'One person bought') : np + T(' persone hanno comprato', ' people bought')) + T(' azioni della propria azienda, in ', ' shares of their own company, in ') +
+      nc + (nc === 1 ? T(' azienda, per ', ' company, for ') : T(' aziende, per ', ' companies, for ')) + mny(v) + '.' +
+      (ms.length ? T(' Dopo 60 sedute ', ' After 60 sessions ') + won + T(' acquisti su ', ' purchases out of ') + ms.length + T(' battevano il settore. ', ' were beating their sector. ') + say : '') +
+      (ms.length < rs.length ? ' ' + (rs.length - ms.length) + T(' non hanno ancora 60 sedute di prezzi.', ' do not have 60 sessions of prices yet.') : '') + '</p>' +
+      (ms.length ? '<div class="tiles">' + statTile(pc + '%', T('degli acquisti ha battuto il settore', 'of purchases beat their sector')) +
+        statTile(sg(median(ms.map(function(r){ return r.car; })), 1) + '%', T('l’acquisto mediano contro il settore', 'the median purchase against its sector')) +
+        (sr != null ? statTile(sg(sr, 0) + '%', full ? T('l’S&P 500 nei dodici mesi dopo', 'the S&P 500 over the next twelve months') : T('l’S&P 500 da allora a oggi', 'the S&P 500 from then to today')) : '') + '</div>' + skyBees(ms) : '') +
+      '<h3 class="skh">' + T('I più grandi del mese', 'The largest of the month') + '</h3><div class="scroll"><table class="skbig"><thead><tr><th>' + T('Azienda', 'Company') + '</th><th>' + T('Chi', 'Who') + '</th><th class="num">' + T('Importo', 'Amount') + '</th><th class="num">' + T('Contro il settore', 'Against sector') + '</th></tr></thead><tbody>' +
+      big.map(function(r){ return '<tr><td><a class="tk" href="#' + esc(r.t) + '">' + esc(r.t) + '</a></td><td><a href="#chi-' + esc(r.k) + '">' + esc(r.name) + '</a></td><td class="num">' + mny(r.v) + '</td><td class="num">' +
+        (r.car == null ? T('aperta', 'open') : '<b style="color:var(' + (r.car > 0 ? '--bull' : '--bear') + ')">' + sg(r.car, 1) + '%</b>') + '</td></tr>'; }).join('') + '</tbody></table></div>'
+      : '<p class="sub">' + T('Nessun acquisto leggibile in questo mese.', 'No readable purchases in this month.') + '</p>');
+  [].forEach.call(el.querySelectorAll('[data-m]'), function(b){
+    var to = skyShift(m, +b.dataset.m); b.disabled = to < D.ms[0] || to > D.ms[D.ms.length - 1];
+    b.onclick = function(){ skyGo(to); var q = el.querySelector('[data-m="' + b.dataset.m + '"]'); if (q) q.focus(); };
+  });
+}
+function skyOpenRows(){
+  var D = skyData(), cm = coMap();
+  function wk(a, b){ var n = 0; for (var d = a + 1; d <= b; d++) { var w = (d + 4) % 7; if (w && w !== 6) n++; } return n; }
+  return D.camps.filter(function(c){ return c.open; }).map(function(c){
+    var it = c.it.filter(function(x){ return x.open; }), z = it[it.length - 1], sf = it.filter(function(x){ return typeof x.sf === 'number'; });
+    var who = {}, v = 0; it.forEach(function(x){ who[x.k] = x.name; v += x.v; });
+    var ss = typeof z.ss === 'number' ? z.ss : Math.min(59, wk(z.d, D.end));
+    return { t: c.t, c: cm[c.t] || {}, who: who, n: Object.keys(who).length, v: v, d: it[0].d, z: z.d, ss: ss, left: Math.max(1, 60 - ss), end: z.d + SKY_OPEN,
+             sf: sf.length ? sf.reduce(function(a, x){ return a + x.sf; }, 0) / sf.length : null };
+  });
+}
+function skyOpenCard(){
+  var el = document.getElementById('sko'); if (!el) return;
+  var D = skyData(), rs = skyOpenRows(), has = rs.some(function(r){ return r.sf != null; }), many = rs.filter(function(r){ return r.n > 1; }).length;
+  var tot = rs.reduce(function(a, r){ return a + r.v; }, 0), soon = rs.filter(function(r){ return r.left <= 10; }).length;
+  rs.sort(SKY.sort === 'end' ? function(a, b){ return a.left - b.left || b.v - a.v; } : SKY.sort === 'n' ? function(a, b){ return b.n - a.n || b.v - a.v; } : SKY.sort === 'sf' ? function(a, b){ return (b.sf == null ? -1e9 : b.sf) - (a.sf == null ? -1e9 : a.sf); } : function(a, b){ return b.v - a.v; });
+  var show = SKY.all ? rs : rs.slice(0, 12), ahead = rs.filter(function(r){ return r.sf > 0; }).length, meas = rs.filter(function(r){ return r.sf != null; }).length;
+  function sb(k, l){ return '<button type="button" class="gf" data-s="' + k + '" aria-pressed="' + (SKY.sort === k) + '">' + l + '</button>'; }
+  el.innerHTML = '<div class="top"><div><h2>' + T('Le scommesse aperte stasera', 'The bets open tonight') + hq('cielo-aperte') + '</h2><p class="sub">' +
+      T('In ' + rs.length + ' aziende gli insider hanno comprato da meno di 60 sedute, per ' + mny(tot) + ' in tutto. In ' + many + ' ha comprato più di una persona' + (soon ? '; ' + soon + ' si chiudono entro dieci sedute' : '') + '. ' +
+          (has ? 'Per ora ' + ahead + ' su ' + meas + ' sono avanti sul loro settore. ' : '') + 'Per dare la misura: delle ' + D.closed.length.toLocaleString(LOC) + ' già chiuse dal 2016 ne ha vinte il ' + Math.round(D.closedWon / D.closed.length * 100) + '%.',
+        'In ' + rs.length + ' companies insiders bought less than 60 sessions ago, for ' + mny(tot) + ' overall. In ' + many + ' more than one person bought' + (soon ? '; ' + soon + ' close within ten sessions' : '') + '. ' +
+          (has ? 'So far ' + ahead + ' out of ' + meas + ' are ahead of their sector. ' : '') + 'For scale: of the ' + D.closed.length.toLocaleString(LOC) + ' closed since 2016, ' + Math.round(D.closedWon / D.closed.length * 100) + '% won.') +
+    '</p></div><div class="evp" role="group" aria-label="' + T('Ordina per', 'Sort by') + '">' + sb('v', T('Importo', 'Amount')) + sb('n', T('Persone', 'People')) + sb('end', T('Prossime al verdetto', 'Closing soon')) + (has ? sb('sf', T('In testa', 'Leading')) : '') + '</div></div>' +
+    '<div class="skos">' + show.map(function(r){
+      var nm = Object.keys(r.who).map(function(k){ return r.who[k]; });
+      return '<a class="skoi" href="#' + esc(r.t) + '"><div class="sk1"><b>' + esc(r.t) + '</b><span>' + esc(r.c.name || '') + '</span>' + (r.c.score != null ? '<i class="skscore" style="--tone:' + tone(r.c.score) + '" title="' + T('Punteggio di oggi', 'Today’s score') + '">' + r.c.score + '</i>' : '') + '</div>' +
+        '<div class="sk2"><b>' + mny(r.v) + '</b><span title="' + esc(nm.join(', ')) + '">' + (r.n === 1 ? esc(nm[0]) : r.n + T(' persone', ' people')) + '</span>' +
+          (r.sf != null ? '<em style="color:var(' + (r.sf > 0 ? '--bull' : '--bear') + ')">' + sg(r.sf, 1) + '%</em>' : '') + '</div>' +
+        '<div class="skp" style="--p:' + (r.ss / 60 * 100).toFixed(0) + '%"><i></i></div>' +
+        '<div class="sk3"><span>' + day(skyS(r.z)) + '</span><span>' + (r.left === 1 ? T('manca 1 seduta', '1 session left') : T('mancano ' + r.left + ' sedute', r.left + ' sessions left')) + '</span></div></a>';
+    }).join('') + '</div>' + (rs.length > show.length ? '<div class="more"><button type="button" id="skall">' + T('Mostra tutte le ' + rs.length, 'Show all ' + rs.length) + '</button></div>' : '');
+  [].forEach.call(el.querySelectorAll('[data-s]'), function(b){ b.onclick = function(){ SKY.sort = b.dataset.s; skyOpenCard(); var q = el.querySelector('[data-s="' + SKY.sort + '"]'); if (q) q.focus(); }; });
+  var a = document.getElementById('skall'); if (a) a.onclick = function(){ SKY.all = true; skyOpenCard(); };
+}
+
+/* ---- comandi ---- */
+function skyUrl(){                                         // l'indirizzo segue il mese: si può condividere
+  var D = skyData(), h = SKY.month === D.ms[D.ms.length - 1] ? '#cielo' : '#cielo-' + SKY.month;
+  if (location.hash !== h) history.replaceState(null, '', h);
+}
+function skySettle(){ skyMonthCard(); skyUrl(); skyMoms(); }
+function skyMoms(){
+  [].forEach.call(document.querySelectorAll('#skc [data-mo]'), function(b){ b.setAttribute('aria-pressed', String(b.dataset.mo === SKY.month && !b.dataset.now || !!b.dataset.now && SKY.t >= skyData().end - .5)); });
+}
+function skyPlay(on, stop){
+  SKY.play = on; SKY.stop = stop || null; SKY.pin = null;
+  var b = document.getElementById('skplay'); if (!b) return;
+  b.innerHTML = '<svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true">' + (on ? '<path d="M3 2h3v10H3zM8 2h3v10H8z" fill="currentColor"/>' : '<path d="M3 1.5v11l9-5.5z" fill="currentColor"/>') + '</svg>' +
+    '<span>' + (on ? T('Pausa', 'Pause') : SKY.t >= skyData().end - .5 || SKY.t <= skyData().start + 1 ? T('Rivivi dieci anni', 'Relive ten years') : T('Continua', 'Continue')) + '</span>';
+}
+function skyGo(m){                                         // un mese, fermo: tutti i suoi acquisti accesi
+  var D = skyData(); SKY.month = m; SKY.t = Math.min(D.end, skyD(skyShift(m, 1) + '-01') - 1);
+  skyPlay(false); skySettle();
+}
+function skyMoment(m){                                     // un momento: da poco prima degli acquisti fino al verdetto
+  var D = skyData(); SKY.month = m; SKY.t = skyD(m + '-01') - 12; skySettle();
+  skyPlay(true, skyD(skyShift(m, 1) + '-01') + SKY_OPEN + 22);
+}
+function renderSky(m){
+  app.innerHTML = navBar('cielo') + '<div class="card hero skyh"><h1>' + T('Dieci anni di scommesse, viste dal basso', 'Ten years of bets, seen from below') + hq('cielo') + '</h1><p class="lead">' + T('Accendo le stelle…', 'Lighting the stars…') + '</p></div>';
+  withPeopleQuiet(function(){
+    if (!/^#cielo(-|$)/.test(location.hash.toLowerCase())) return;
+    var D = skyData(), cur = D.ms[D.ms.length - 1];
+    m = m && D.ms.indexOf(m) >= 0 ? m : null;
+    SKY.month = m || cur; SKY.t = m ? Math.min(D.end, skyD(skyShift(m, 1) + '-01') - 1) : D.end; SKY.hov = SKY.pin = null; SKY.all = false;
+    var rate = Math.round(D.closedWon / D.closed.length * 100), rec = cur, seas = 0, tot = 0;
+    D.ms.forEach(function(k){ var n = (D.months[k] || []).length; tot += n; if (/-(02|05|08|11)$/.test(k)) seas += n; if (n > (D.months[rec] || []).length) rec = k; });
+    var sea = Math.round(seas / tot * 100);
+    app.innerHTML = navBar('cielo') + '<div class="card hero skyh"><h1>' + T('Dieci anni di scommesse, viste dal basso', 'Ten years of bets, seen from below') + hq('cielo') + '</h1>' +
+      '<p class="lead">' + T('Ogni stella è una delle ' + IDX.companies.length + ' aziende. Si accende <b class="cg">d’oro</b> quando un suo insider (un dirigente, un amministratore o un grande azionista) compra azioni sul mercato. Dopo 60 sedute arriva il verdetto: <b class="cu">blu</b> se il titolo ha battuto il settore, <b class="cr">rossa</b> se no.',
+        'Each star is one of the ' + IDX.companies.length + ' companies. It turns <b class="cg">gold</b> when one of its insiders (an officer, a director or a large shareholder) buys shares on the market. After 60 sessions comes the verdict: <b class="cu">blue</b> if the stock beat its sector, <b class="cr">red</b> if not.') + '</p>' +
+      '<div class="skw" id="skw"><div class="sks" id="sks"><canvas id="skcv" role="img" aria-label="' + esc(T('Il cielo delle aziende: gli acquisti degli insider alla data scelta. I dettagli sono nelle schede sotto.', 'The sky of companies: insider purchases at the chosen date. Details are in the cards below.')) + '"></canvas>' +
+        '<div class="skd" id="skd"><b></b><span></span></div><div class="skt" id="skt" hidden></div></div>' +
+      '<div class="skdock"><div class="skrow"><button type="button" class="btn" id="skplay"></button>' +
+        '<button type="button" class="gf" id="skspeed" aria-label="' + T('Velocità', 'Speed') + '">' + SKY.speed + '×</button>' +
+        '<div class="skc" id="skc"><button type="button" class="gf" data-mo="' + cur + '" data-now="1">' + T('Stasera', 'Tonight') + '</button>' + SKY_MOM.filter(function(x){ return D.months[x[0]]; }).map(function(x){ return '<button type="button" class="gf" data-mo="' + x[0] + '">' + T(x[1], x[2]) + ' <i>' + x[0].slice(0, 4) + '</i></button>'; }).join('') +
+        '</div>' +
+        (document.fullscreenEnabled ? '<button type="button" class="gf skfull" id="skfull" title="' + T('Schermo intero', 'Full screen') + '" aria-label="' + T('Schermo intero', 'Full screen') + '"><svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M1.5 5V1.5H5M9 1.5h3.5V5M12.5 9v3.5H9M5 12.5H1.5V9" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></button>' : '') + '</div>' +
+        '<div class="sktl"><canvas id="sktl" aria-hidden="true"></canvas><input type="range" id="skr" min="' + D.start + '" max="' + D.end + '" step="7" aria-label="' + T('Data', 'Date') + '"></div>' +
+        '<p class="skk"><span><i class="kl"></i>S&amp;P 500</span><span><i class="kb"></i>' + T('acquisti degli insider, mese per mese', 'insider purchases, month by month') + '</span></p></div></div></div>' +
+      '<div class="card" id="sko"></div><div class="card" id="skm"></div>' +
+      '<div class="card"><h2>' + T('Che cosa si vede, e che cosa no', 'What you see, and what you don’t') + '</h2><p>' + T(
+        'Gli acquisti arrivano a ondate. Alcune sono di calendario: il ' + sea + '% cade a febbraio, maggio, agosto e novembre (sarebbe un terzo, se i mesi fossero uguali), quando dopo le trimestrali di solito si riapre la finestra in cui gli insider possono comprare. Altre sono di paura: il mese record è ' + skyMonth(rec, true) + ', con ' + D.months[rec].length + ' acquisti. Ma comprare insieme non vuol dire avere ragione. Delle ' + D.closed.length.toLocaleString(LOC) + ' scommesse chiuse ne ha vinte il ' + rate + '%: poco più di una moneta. La media è più alta della mediana perché poche vittorie enormi tirano su tutto, e nessuno sapeva prima quali.',
+        'Purchases come in waves. Some follow the calendar: ' + sea + '% fall in February, May, August and November (it would be a third if months were equal), when the window in which insiders may buy usually reopens after earnings. Others follow fear: the record month is ' + skyMonth(rec, true) + ', with ' + D.months[rec].length + ' purchases. But buying together does not mean being right. Of the ' + D.closed.length.toLocaleString(LOC) + ' closed bets ' + rate + '% won: little better than a coin. The average is higher than the median because a few huge wins pull everything up, and nobody knew beforehand which ones.') + '</p><p>' + T(
+        'Il cielo contiene solo le aziende seguite oggi: quelle fallite o comprate nel frattempo mancano, e questo fa sembrare il passato un po’ migliore di com’era. Non è una raccomandazione di investimento.',
+        'The sky only holds the companies followed today: those that failed or were acquired along the way are missing, which makes the past look a little better than it was. This is not investment advice.') + '</p></div>';
+    skyOpenCard(); skySettle(); skyMount(D); skyPlay(false);
+  });
+}
+function skyMount(D){
+  var w = document.getElementById('skw'), box = document.getElementById('sks'), cv = document.getElementById('skcv'), tl = document.getElementById('sktl'), r = document.getElementById('skr');
+  var L, x, seen = true, still = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches, last = 0, lt = null, ld = 0;
+  function size(){
+    var W = cv.clientWidth, H = cv.clientHeight; if (!W || !H) return;
+    x = skyCanvas(cv, W, H); L = skyLay(W, H); L.back = skyBack(L); lt = null; tl._k = null;
+  }
+  size();
+  if ('ResizeObserver' in window) new ResizeObserver(function(){ if (L && (cv.clientWidth !== L.W || cv.clientHeight !== L.H)) size(); }).observe(cv);
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(function(){ if (L) L.back = skyBack(L), lt = null, tl._k = null; });
+  if ('IntersectionObserver' in window) new IntersectionObserver(function(e){ seen = e[0].isIntersecting; }).observe(w);
+  requestAnimationFrame(function fr(now){
+    if (!cv.isConnected) return;
+    requestAnimationFrame(fr);
+    var dt = Math.min(80, now - (last || now)); last = now;
+    if (SKY.play) {
+      SKY.t += dt / 1000 * 38 * SKY.speed * (SKY.stop ? .7 : 1);
+      var lim = SKY.stop ? Math.min(SKY.stop, D.end) : D.end;
+      if (SKY.t >= lim) { SKY.t = lim; if (!SKY.stop) SKY.month = D.ms[D.ms.length - 1]; skyPlay(false); skySettle(); }
+    }
+    var moved = SKY.t !== lt || SKY.hov !== L.h || SKY.pin !== L.p;
+    if (!seen || !moved && (still || now - ld < 50)) return;      // da fermo basta lo scintillio, a 20 quadri al secondo
+    ld = now; if (moved || !L.S) L.S = skyAt(D, SKY.t);
+    skyPaint(x, L, L.S, SKY.t, still ? null : now);
+    if (moved) { skyTime(tl, D, SKY.t); skyHud(D, L.S); skyTip(D, L); }
+    lt = SKY.t; L.h = SKY.hov; L.p = SKY.pin;
+  });
+  document.getElementById('skplay').onclick = function(){
+    if (SKY.play) { skyPlay(false); SKY.month = skyS(Math.floor(SKY.t)).slice(0, 7); skySettle(); return; }
+    if (SKY.t >= D.end - .5) SKY.t = D.start;
+    skyPlay(true);
+  };
+  document.getElementById('skspeed').onclick = function(){ SKY.speed = SKY.speed === 1 ? 2 : SKY.speed === 2 ? 4 : 1; this.textContent = SKY.speed + '×'; };
+  document.getElementById('skc').onclick = function(ev){ var b = ev.target.closest('[data-mo]'); if (b) b.dataset.now ? skyGo(b.dataset.mo) : skyMoment(b.dataset.mo); };
+  var fb = document.getElementById('skfull');
+  if (fb) { fb.onclick = function(){ document.fullscreenElement ? document.exitFullscreen() : w.requestFullscreen().catch(function(){}); }; }
+  var deb, tb = r.parentNode;
+  function scrub(t){
+    if (SKY.play || SKY.pin) skyPlay(false);
+    SKY.t = Math.max(D.start, Math.min(D.end, t)); SKY.month = skyS(Math.floor(SKY.t)).slice(0, 7);
+    clearTimeout(deb); deb = setTimeout(function(){ if (!cv.isConnected) return; skyPlay(false); skySettle(); }, 220);
+  }
+  function at(ev){                                         // dal punto toccato alla data, mese per mese come le barre
+    var q = tb.getBoundingClientRect(), f = Math.max(0, Math.min(.99999, (ev.clientX - q.left) / q.width)) * D.ms.length, i = Math.floor(f);
+    scrub(skyD(D.ms[i] + '-01') + (f - i) * 30);
+  }
+  r.value = Math.round(SKY.t);
+  r.oninput = function(){ scrub(+r.value); };
+  tb.onpointerdown = function(ev){ if (ev.button) return; ev.preventDefault(); try { tb.setPointerCapture(ev.pointerId); } catch (e) {} tb._on = true; at(ev); };
+  tb.onpointermove = function(ev){ if (tb._on) at(ev); };
+  tb.onpointerup = tb.onpointercancel = function(){ tb._on = false; };
+  function near(ev){
+    var q = cv.getBoundingClientRect(), mx = ev.clientX - q.left, my = ev.clientY - q.top, b = ev.pointerType === 'touch' ? 26 : 16, n = null;
+    L.list.forEach(function(p){ var d = Math.hypot(p.x - mx, p.y - my); if (d < b) { b = d; n = p.t; } });
+    return n;
+  }
+  cv.onpointermove = function(ev){ if (ev.pointerType === 'touch' || SKY.pin) return; SKY.hov = near(ev); cv.style.cursor = SKY.hov ? 'pointer' : ''; };
+  cv.onpointerleave = function(){ SKY.hov = null; };
+  cv.onclick = function(ev){ var n = near(ev); SKY.pin = n && n !== SKY.pin ? n : null; if (SKY.pin && SKY.play) { var p = SKY.pin; skyPlay(false); SKY.pin = p; SKY.month = skyS(Math.floor(SKY.t)).slice(0, 7); skySettle(); } };
+}
+document.addEventListener('keydown', function(e){
+  if (!document.getElementById('skcv') || FIND.open || e.metaKey || e.ctrlKey || e.altKey) return;
+  if (/^(input|textarea|select|button|a|summary)$/i.test(e.target.tagName || '')) return;
+  if (e.key === ' ') { e.preventDefault(); document.getElementById('skplay').click(); }
+  else if (e.key === 'ArrowLeft' || e.key === 'ArrowRight') {
+    var D = skyData(), to = skyShift(SKY.month, e.key === 'ArrowLeft' ? -1 : 1);
+    if (D.ms.indexOf(to) >= 0) { e.preventDefault(); skyGo(to); }
+  } else if (e.key === 'Escape' && SKY.pin) SKY.pin = null;
+});
+
+/* la finestra sul cielo nella home: le stesse stelle, ferme, con accese le aziende comprate negli ultimi 90 giorni */
+function skyHome(){
+  var n = (IDX.companies || []).filter(function(c){ return c.buyers > 0; }).length;
+  if (!n) return '';
+  return '<a class="skhome" href="#cielo"><canvas id="skhc" aria-hidden="true"></canvas><div><h2>' + T('Il cielo di stasera', 'Tonight’s sky') + '</h2><p>' +
+    T('In ' + n + ' aziende su ' + IDX.companies.length + ' la stella è accesa: un insider ha comprato negli ultimi 90 giorni. Riavvolgi dieci anni e guarda come sono finite le altre.',
+      'In ' + n + ' of ' + IDX.companies.length + ' companies the star is lit: an insider bought in the last 90 days. Rewind ten years and see how the others ended.') +
+    '</p><span class="btn">' + T('Apri il cielo', 'Open the sky') + '</span></div></a>';
+}
+function skyHomeDraw(){
+  var cv = document.getElementById('skhc'); if (!cv || !cv.clientWidth) return;
+  var W = cv.clientWidth, H = cv.clientHeight, x = skyCanvas(cv, W, H), L = skyLay(W, H, true); L.back = skyBack(L);
+  skyPaint(x, L, { o: (IDX.companies || []).filter(function(c){ return c.buyers > 0; }).map(function(c){
+    return { c: { t: c.ticker, days: [] }, k: 'gold', a: 1, r: 15 + 4 * Math.min(5, c.buyers) }; }) }, null, null);
+}
+window.addEventListener('resize', function(){ clearTimeout(skyHomeDraw.t); skyHomeDraw.t = setTimeout(skyHomeDraw, 150); });
+
 /* mentre i dati arrivano: la forma della pagina, non una riga di testo */
 function skeleton(label){
   return '<div class="sk" role="status" aria-live="polite"><span class="sr">' + esc(label) + '</span>' +
@@ -8069,6 +8664,7 @@ function show(){
   if (p === 'stati') return renderMap();
   if (p === 'call') return renderCalls();
   if (p === 'hall') return renderHall();
+  if (p === 'cielo' || p.indexOf('cielo-') === 0) return renderSky(p.slice(6));
   if (p === 'termometro') {                  // il termometro sta nella pagina Backtest
     renderBacktest();
     var el = document.getElementById('th');

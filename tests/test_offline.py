@@ -2632,6 +2632,19 @@ _sf = PE.site_file(_ppl, "2026-12-04")
 check("il file del sito: una riga per persona, acquisti compatti",
       _sf["people"][0]["k"] == "rossi-mario" and _sf["people"][0]["b"][0] == ["2019-01-10", "AAA", 12.0, 500000]
       and _sf["people"][0]["p"] == [["2026-11-20", "BBB", 100000]], _sf["people"][0])
+_pgp = [{"d": f"2026-11-{x:02d}", "c": 100.0 + x} for x in range(2, 12)]
+_pgb = [{"d": f"2026-11-{x:02d}", "c": 50.0} for x in range(2, 12)]
+check("la scommessa aperta: titolo meno settore finora, e le sedute passate",
+      PE.progress(_pgp, _pgb, "2026-11-01") == [round((111 / 102 - 1) * 100, 2), 9], PE.progress(_pgp, _pgb, "2026-11-01"))
+check("un acquisto di oggi parte da zero; senza prezzi vicini niente parziale",
+      PE.progress(_pgp, _pgb, "2026-11-11") == [0.0, 0] and PE.progress(_pgp, _pgb, "2026-09-01") is None
+      and PE.progress([], [], "2026-11-01") is None)
+check("oltre l'orizzonte non è più un parziale", PE.progress(_pgp, _pgb, "2026-11-02", horizon=5) is None)
+_pcp = _pco("BBB", {}, [{"date": "2026-11-02", "who": "Rossi Mario", "kind": "BUY", "value": 1e5, "role": "CEO"}])
+_pcp.update(_px_long=[[x["d"], x["c"]] for x in _pgp], _bench_long=_pgb)
+check("il parziale arriva nel file del sito, in coda all'acquisto da misurare",
+      PE.site_file(PE.people([_pcp], _scfg, "2026-12-04"), "2026-12-04")["people"][0]["p"]
+      == [["2026-11-02", "BBB", 100000, 8.82, 9]])
 _dir = tempfile.mkdtemp()
 _bs4 = build_one(cfg, dict(raws[0], ticker="BA"))
 _ixp = write_all([finish(cfg, _bs4, [_bs4["insider_90d"]])], cfg, _dir)
@@ -2656,7 +2669,7 @@ check("l'indice porta lo stato delle trascrizioni", "calls" in _ixp and _ixp["ca
 _html = open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "site", "index.html"), encoding="utf-8").read()
 import re as _re
 _ids = set(_re.findall(r"hq\('([a-z0-9-]+)'\)", _html))
-_have = set(_re.findall(r"\n  \['([a-z0-9-]+)', '(?:home|scheda|call|backtest|pf|ins|storia|gioco|stato)'", _html))
+_have = set(_re.findall(r"\n  \['([a-z0-9-]+)', '(?:home|cielo|scheda|call|backtest|pf|ins|storia|gioco|stato)'", _html))
 check("ogni punto interrogativo del sito ha la sua spiegazione nella guida", _ids and _ids <= _have, sorted(_ids - _have))
 check("e ogni spiegazione ha almeno un punto interrogativo che ci porta", _have - _ids <= {"bt-curva"} or not (_have - _ids),
       sorted(_have - _ids))
