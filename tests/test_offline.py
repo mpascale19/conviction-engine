@@ -2680,6 +2680,17 @@ _have = set(_re.findall(r"\n  \['([a-z0-9-]+)', '(?:home|cielo|scheda|call|backt
 check("ogni punto interrogativo del sito ha la sua spiegazione nella guida", _ids and _ids <= _have, sorted(_ids - _have))
 check("e ogni spiegazione ha almeno un punto interrogativo che ci porta", _have - _ids <= {"bt-curva"} or not (_have - _ids),
       sorted(_have - _ids))
+# la bilancia ripete nella pagina le soglie dei verdetti: devono restare quelle di score.py
+_vf = _html[_html.index("function verdictOf(v){"):]
+_vf = _vf[:_vf.index("\n}")]
+_th = _re.findall(r"v (>=?) (\d+) \? T\('([^']+)'", _vf)
+_vl = _re.findall(r": T\('([^']+)'", _vf)[-1]
+_vjs = lambda v: next((t for op, n, t in _th if (v > int(n) if op == ">" else v >= int(n))), _vl)
+check("la bilancia usa le stesse soglie di score.py", len(_th) == 6 and all(_vjs(v) == score.verdict(v)["it"] for v in range(101)), _th)
+_dm = _html[_html.index("function demoSteps(){"):_html.index("/* ---- il motore ---- */")]
+_pg = set(_re.search(r"var PAGES = \[(.*?)\]", _html).group(1).replace("'", "").replace(" ", "").split(","))
+_hs = set(h.split("-")[0] for h in _re.findall(r"\{ h: '([^']*)'", _dm)) - {""}
+check("la demo apre solo pagine che esistono", len(_hs) >= 3 and _hs <= _pg, sorted(_hs - _pg))
 
 print("\nDoppioni, sedi e situazioni simili")
 # tre righe dello stesso giorno nei tracks sono un acquisto solo, con l'importo del giorno una volta

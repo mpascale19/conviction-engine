@@ -230,6 +230,36 @@ il mese (`#cielo-2020-03`). I dati sono quelli di `site/insiders.json`. Sotto ci
 aperte: il risultato provvisorio lo scrive `persone.progress()` (titolo meno settore, dal giorno dell'acquisto
 all'ultima chiusura) in coda alle voci `p`, e non entra in nessuna statistica.
 
+## La demo: il sito che si presenta da solo
+
+`#demo` (pulsante «Demo» in alto, riquadro in testata, Guida) apre una visita guidata di dodici passi, circa due
+minuti. **Non è un filmato**: apre le pagine vere con i dati del giorno e ci fa sopra quello che farebbe una persona
+(cerca, clicca, trascina), mentre un faro illumina ciò di cui parla la didascalia. Per questo non invecchia.
+L'indirizzo che finisce in `#demo` si può mandare a chi non conosce il sito.
+
+- **Per presentarla a voce**: «Un passo alla volta». Non avanza da sola; frecce per muoversi, barra spaziatrice per
+  farla andare o fermarla, Esc per uscire restando sulla pagina aperta.
+- La protagonista non è scritta a mano: è l'azienda con il punteggio più alto fra quelle con tutti i dati e almeno un
+  insider che ha comprato (`demoStar()`). I numeri nelle didascalie sono letti al momento.
+- I passi sono in `demoSteps()`: `h` la pagina, `el` l'elemento da illuminare, `t` e `x` titolo e testo nelle due
+  lingue, `run` il copione, `clean` che cosa rimettere a posto. Un passo senza dati salta da solo.
+- La voce, se il dispositivo ne ha una nella lingua scelta, è quella del sistema: è spenta finché non la si accende.
+
+## La bilancia del punteggio
+
+In ogni scheda «Perché 66» mostra il punteggio per quello che è, una media pesata, cioè un punto di equilibrio: ogni
+voce è appesa al suo valore, la sfera è grande quanto il peso, l'asta resta in piano solo se la si regge dal
+punteggio. Le sfere si trascinano (o si muovono con le frecce) per vedere che cosa cambierebbe; il punteggio vero non
+cambia. Le voci senza dati stanno in basso e si possono appendere. Le soglie dei verdetti sono ripetute nella pagina
+(`verdictOf`): un test controlla che siano quelle di `score.py`.
+
+## Le tabelle sul telefono
+
+Sotto i 640 punti le tabelle con l'attributo `data-rt` diventano righe impilate, così niente esce dallo schermo. Il
+codice dice dove va ogni colonna: `k3` la terza in alto a destra senza etichetta (`K3` con l'etichetta), `w4` la
+quarta su tutta la riga, `n4` senza etichetta, `x6` nascosta, `g2` due per riga. Le etichette vengono
+dall'intestazione della tabella.
+
 ## La pagina Call: che cosa dicono i manager
 
 La pagina `#call` mette insieme, per tutto il mercato, quello che l'LLM legge
@@ -382,6 +412,11 @@ Il primo giro scarica un'ottantina di data set e comincia a leggere i giorni del
 trimestre in corso (circa mille Form 4 al giorno): servono alcuni giri per
 arrivare in pari, e la pagina dice fino a che giorno i depositi sono stati letti.
 Per farlo partire subito: scheda Actions, "Tutto il mercato", "Run workflow".
+
+Nella pagina il radar è disegnato come uno schermo radar: il centro è oggi, il bordo novanta giorni fa, l'angolo è
+l'ordine alfabetico; oro per i cluster, grandezza per i soldi. **Gli importi impossibili** (più di 2 miliardi di
+dollari, o un prezzo sopra i 10.000 dollari per azione) sono errori di chi ha compilato il modulo, o un'altra valuta:
+restano nei dati ma la pagina scrive «da verificare» al posto del numero.
 
 Dagli stessi data set viene il **termometro di tutto il mercato**: per ogni
 mese dal 2006, quanti amministratori e dirigenti hanno comprato e quanti hanno
@@ -781,7 +816,8 @@ circolazione. I dati degli 8-K erano dentro quel file e non li leggevamo.
 ## Confrontare due aziende
 
 La pagina **Confronta** mette due aziende affiancate: i due totali in alto e,
-sotto, gli stessi sei sotto-punteggi riga per riga, con lo scarto.
+sotto, gli stessi sei sotto-punteggi come due punti sulla stessa scala, con lo scarto. La voce dove
+le due si separano di più sta in cima.
 
 Serve perché i totali da soli dicono poco. Quasi tutte le aziende stanno fra 45 e
 60, quindi sapere che una fa 59 e l'altra 53 non aiuta: la riga utile è quella
@@ -916,13 +952,13 @@ dire inventare un segnale, e questo progetto esiste per non farlo.
 
 I 5 punti sono andati a `insider`, che passa da 30 a 35. È l'unica voce della
 formula che abbia un riscontro empirico, per quanto piccolo: nel backtest gli
-acquisti dei dirigenti apicali hanno una mediana di +7% a 60 giorni contro +1,4%
+acquisti dei dirigenti apicali hanno una mediana di +7% a 60 sedute contro +1,4%
 degli altri insider.
 
 ## Il backtest: che cosa misura e che cosa no
 
 La pagina **Backtest** del sito prende ogni acquisto di un insider degli ultimi
-cinque anni (vedi "Cinque anni di storia") e guarda come è andato il titolo nei 60 giorni successivi, al netto del
+cinque anni (vedi "Cinque anni di storia") e guarda come è andato il titolo nelle 60 sedute successive (circa tre mesi), al netto del
 suo settore. Serve a una cosa sola: controllare se le due regole che la formula
 usa per dare più peso ad alcuni acquisti trovano riscontro nei dati.
 
@@ -945,8 +981,8 @@ Quello che il backtest **non** è:
   di due anni fa vorrebbe dire inventarlo, e un backtest costruito su un
   punteggio inventato è peggio di nessun backtest.
 - **Non è una strategia.** Niente costi, niente slittamento di prezzo, nessuna
-  dimensione delle posizioni, nessuna regola di uscita diversa dai 60 giorni
-  fissi.
+  dimensione delle posizioni, nessuna regola di uscita diversa dalle 60 sedute
+  fisse.
 - **Non è un campione grande.** Poche decine di episodi su 40 aziende e due
   anni: abbastanza per farsi un'idea, non per sostenere una tesi.
 

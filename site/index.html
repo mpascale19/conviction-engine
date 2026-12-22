@@ -24,7 +24,7 @@ try { var ceT = localStorage.getItem('ce-theme'); if (ceT === 'dark' || ceT === 
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Public+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Spectral:wght@500;600&display=swap">
 <style>
   :root{color-scheme:light;
-    --bg:#e8ecf1;--card:#fff;--sunken:#f1f4f8;--ink:#10131a;--ink2:#4d5664;--ink3:#7d8694;
+    --bg:#e9eff6;--card:#fff;--sunken:#f1f4f8;--ink:#10131a;--ink2:#4d5664;--ink3:#7d8694;
     --line:#dfe3e8;--axis:#c6ccd4;--blue:#1f6bb8;--bull:#1f6bb8;--bear:#b23b2e;--mid:#7d8694;
     --bull1:#6da7ec;--bull2:#2a78d6;--bull3:#1c5cab;
     --c1:#2a78d6;--c2:#eb6834;--c3:#1baf7a;--c4:#eda100;--c5:#e87ba4;--c6:#008300;
@@ -463,7 +463,7 @@ try { var ceT = localStorage.getItem('ce-theme'); if (ceT === 'dark' || ceT === 
        padding:22px 24px 16px;position:relative;overflow:hidden;min-width:0}
   .swtop{display:flex;flex-wrap:wrap;gap:16px 28px;align-items:flex-end;justify-content:space-between}
   .swhead{flex:1 1 420px;min-width:0}
-  .swh h1{color:var(--navyink);font-size:31px;line-height:1.15;letter-spacing:-.015em;margin:0 0 10px;max-width:22ch;text-wrap:balance}
+  .swh h1{color:var(--navyink);font-size:31px;line-height:1.15;letter-spacing:-.015em;margin:0 0 10px;max-width:27ch;text-wrap:balance}
   .swh h1 .hq{background:transparent;border-color:var(--navyline);color:var(--navyink2)}
   .swh p{margin:0;color:var(--navyink2);font-size:14.5px;line-height:1.6;max-width:62ch}
   .swfind{display:inline-flex;align-items:center;gap:10px;background:var(--navy2);border:1px solid var(--navyline);color:var(--navyink);
@@ -715,7 +715,7 @@ try { var ceT = localStorage.getItem('ce-theme'); if (ceT === 'dark' || ceT === 
   .fdn{padding:18px 12px;margin:0;color:var(--ink2);font-size:14px}
   .fdh{border-top:1px solid var(--line);padding:8px 14px;font-size:11.5px;color:var(--ink3)}
   @media (hover:none){.fdh{display:none}}
-  @media print{.swh,.fd{display:none}.card:has(.casc){display:none}.cohist{display:none!important}}
+  @media print{.swh,.fd{display:none}.whyc{display:none}.cohist{display:none!important}}
   /* il palco: la prima scheda di ogni pagina è blu scuro in tutti e due i temi e continua la
      fascia in alto. I colori sono gettoni, quindi tutto quello che c'è dentro (grafici, indicatore,
      pastiglie, riquadri) si adatta da solo. Solo a schermo: in stampa la scheda resta chiara. */
@@ -768,6 +768,7 @@ try { var ceT = localStorage.getItem('ce-theme'); if (ceT === 'dark' || ceT === 
       box-shadow:inset 0 -1px var(--navyline)}
     .co-head{border:0;--glow:color-mix(in srgb,var(--tone,#6fa9f2) 40%,transparent)}
     .card.hero h1,.swh h1{font-size:42px;line-height:1.08;letter-spacing:-.022em;max-width:20ch}
+    .swh h1{max-width:30ch}
     .co-head h1{font-size:38px;line-height:1.08;letter-spacing:-.02em}
     .card.hero .lead,.card.hero>p,.card.hero .top p{font-size:15.5px;max-width:64ch}
     .card.hero .tile b,.co-head .tile b{font-size:34px}
@@ -1260,6 +1261,285 @@ try { var ceT = localStorage.getItem('ce-theme'); if (ceT === 'dark' || ceT === 
   /* sul telefono niente deve allargare la pagina: indirizzi lunghi negli avvisi, riquadri con parole lunghe */
   .plain li{overflow-wrap:anywhere}
   .tiles>.tile{min-width:0;overflow-wrap:break-word}
+
+  /* il radar */
+  .rdg{display:grid;grid-template:"t s" auto "b s" auto / minmax(0,400px) minmax(0,1fr);column-gap:44px;align-content:center}
+  .rdtop{grid-area:t;align-self:end;min-width:0}.rdbot{grid-area:b;align-self:start;min-width:0}
+  .rdscope{grid-area:s;align-self:center;position:relative;display:flex;justify-content:center;min-width:0}
+  .rdscope canvas{display:block;touch-action:pan-y;border-radius:50%;box-shadow:0 0 90px -10px rgba(80,150,240,.28)}
+  .card.hero .rdf{display:flex;flex-wrap:wrap;gap:7px;margin-top:18px}
+  .rdf i{font-style:normal;font-weight:500;opacity:.66;margin-left:3px;font-variant-numeric:tabular-nums}
+  .card.hero .rdq{width:100%;margin-top:11px;padding:10px 13px;border:1px solid var(--navyline);border-radius:9px;font:inherit;font-size:14px}
+  .card.hero h2.rdlh{font-size:17px;margin:22px 0 4px;color:var(--ink)}
+  .rdlist{display:flex;flex-direction:column}
+  .card.hero .rdl{display:grid;grid-template-columns:48px minmax(0,1fr) auto;gap:10px;align-items:baseline;text-align:left;font-weight:500;font-size:13.5px;
+    border:0;border-top:1px solid var(--navyline);border-radius:0;padding:9px 6px;color:var(--ink2);transition:background .15s}
+  .card.hero .rdl:first-child{border-top:0}
+  .card.hero .rdl:hover,.card.hero .rdl.on{background:var(--navy2)}
+  .rdl time{font-size:12px;font-variant-numeric:tabular-nums}
+  .rdl span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .rdl b{color:var(--ink);font-weight:700;margin-right:3px}
+  .rdl em{font-style:normal;color:var(--ink);font-weight:600;font-variant-numeric:tabular-nums}
+  .rdc{display:inline-block;width:8px;height:8px;border-radius:50%;background:#ffc857;margin-right:7px;box-shadow:0 0 7px #ffc857}
+  .rdk{display:flex;flex-wrap:wrap;justify-content:flex-end;align-items:center;gap:6px 20px;margin-top:16px;font-size:12.5px;color:var(--ink2)}
+  .rdk span{display:inline-flex;align-items:center;gap:7px}
+  .rdk i{width:9px;height:9px;border-radius:50%;background:#ffc857;box-shadow:0 0 7px #ffc857}
+  .rdk i.kw{background:#c4d8f5;box-shadow:0 0 7px #8fb5ea}
+  .card.hero #rdrun{display:inline-flex;align-items:center;gap:7px;font-size:12.5px;color:var(--ink);padding:4px 2px;border:0;background:none}
+  .card.hero p.sub.rdn{font-size:12.5px;max-width:none;text-align:right;margin-top:4px}
+  .rdscope .skt i.sg,.rdscope .skt i.sw{display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:7px;background:#ffc857}
+  .rdscope .skt i.sw{background:#9fc0ee}
+  .skt p.odd{color:#ffc2b8}
+  @media (max-width:980px){.rdg{grid-template:"t" auto "s" auto "b" auto / minmax(0,1fr);row-gap:22px}.card.hero h2.rdlh{margin-top:4px}.rdk{justify-content:flex-start}.card.hero p.sub.rdn{text-align:left}}
+  @media (max-width:700px){.rdscope{margin-inline:-8px}}
+  @media screen{
+    :root:not([data-dark]) .rdscope canvas{box-shadow:0 24px 70px -26px rgba(15,43,76,.45)}
+    :root:not([data-dark]) :is(.rdc,.rdk i){background:#d98a00;box-shadow:none}
+    :root:not([data-dark]) .rdk i.kw{background:#4f78ad}
+    :root:not([data-dark]) .rdscope .skt i.sg{background:#d98a00}
+    :root:not([data-dark]) .rdscope .skt i.sw{background:#4f78ad}
+    :root:not([data-dark]) .skt p.odd{color:#a8372a}
+  }
+
+  /* la bilancia */
+  .whyc .top{align-items:flex-start}.whyc .top .evp{margin:0}
+  .bil{margin-top:18px}
+  .bil svg{display:block;width:100%;height:auto;touch-action:pan-y;user-select:none;-webkit-user-select:none;overflow:visible}
+  .bz{fill:var(--h0)}.bz.b1{fill:var(--h1)}.bz.b2{fill:var(--h2)}.bz.b3{fill:var(--h3)}.bz.r1{fill:var(--r1)}.bz.r2{fill:var(--r2)}.bz.r3{fill:var(--r3)}
+  .bt{font:500 11.5px "Public Sans",system-ui,sans-serif;fill:var(--ink3)}.bt.b{fill:var(--ink2)}
+  .bfil{stroke:var(--ink);stroke-width:1.6}
+  .bast{fill:var(--ink)}.bn{fill:var(--card)}
+  .bpiv{fill:var(--gold);stroke:var(--card);stroke-width:2}
+  .bs{stroke:var(--ink3);stroke-width:1.1}
+  #btag{--a:var(--h0);--b:var(--h0i)}#btag.zb1{--a:var(--h1);--b:var(--h1i)}#btag.zb2{--a:var(--h2);--b:var(--h2i)}#btag.zb3{--a:var(--h3);--b:var(--h3i)}
+  #btag.zr1{--a:var(--r1);--b:var(--r1i)}#btag.zr2{--a:var(--r2);--b:var(--r2i)}#btag.zr3{--a:var(--r3);--b:var(--r3i)}
+  .btagr,.btagp{fill:var(--a);transition:fill .2s}
+  .btagt{font:700 23px "Public Sans",system-ui,sans-serif;fill:var(--b);letter-spacing:-.01em}
+  .bb{cursor:grab;outline:none}.dr .bb{cursor:grabbing}
+  .bh{fill:transparent}
+  .bc{transition:filter .15s}.bb:hover .bc,.bb.on .bc{filter:brightness(1.08)}
+  .bg{pointer-events:none}
+  .bv{font-family:"Public Sans",system-ui,sans-serif;font-weight:700;fill:#10131a;pointer-events:none}
+  #bb0 .bv,#bb5 .bv{fill:#fff}
+  .bb:focus-visible .bc{stroke:var(--ink);stroke-width:2.5}
+  .bl.fl{animation:fdin .28s both}
+  .bl text{paint-order:stroke;stroke:var(--card);stroke-width:5px;stroke-linejoin:round}
+  .bnm{font:600 14px "Public Sans",system-ui,sans-serif;fill:var(--ink)}
+  .bsb{font:500 12.5px "Public Sans",system-ui,sans-serif;fill:var(--ink2)}
+  .bnm{transform:translateY(-2px)}.bsb{transform:translateY(14px)}
+  .bsb .up{fill:var(--bull);font-weight:700}.bsb .dn{fill:var(--bear);font-weight:700}
+  .bb.mv .bc{stroke:var(--gold);stroke-width:3}
+  .bb.off .bc{fill:transparent!important;stroke:var(--ink3);stroke-width:1.5;stroke-dasharray:4 4}.bb.off .bg{display:none}.bb.off .bv{fill:var(--ink3)!important}
+  .bilout{display:flex;flex-wrap:wrap;align-items:center;gap:10px 16px;margin-top:8px;min-height:44px}
+  .bilout .vd{font-size:14px;padding:1px 8px}
+  .bilout p{margin:0;font-size:15px;line-height:1.5;max-width:76ch;flex:1 1 320px}
+  @media (max-width:640px){.bnm{font-size:12.5px}.bsb{font-size:11.5px}.bilout p{font-size:14px}}
+
+  /* la demo */
+  .dm{position:fixed;inset:0;z-index:1000;view-transition-name:demo}
+  .dm.bye{opacity:0;transition:opacity .25s;pointer-events:none}
+  html.dmon{overflow-anchor:none}html.dmon body{padding-bottom:340px}
+  html.dmon #totop,html.dmon #minih{display:none!important}html.dmon .jump{position:static}
+  .dmdim{position:absolute;inset:0;width:100%;height:100%;cursor:pointer}
+  .dmdim .v{fill:rgba(9,24,48,.62)}
+  .dmdim .r{fill:none;stroke:rgba(255,255,255,.9);stroke-width:1.6}
+  .dmcur{position:absolute;left:-4px;top:-3px;width:30px;height:30px;pointer-events:none;opacity:0;transition:opacity .3s;z-index:3;will-change:transform}
+  .dmcur.v{opacity:1}.dmcur svg{display:block;filter:drop-shadow(0 4px 7px rgba(0,0,0,.45));transform-origin:4px 3px;transition:transform .13s}
+  .dmcur.p svg{transform:scale(.82)}
+  .dmrip{position:absolute;z-index:2;width:44px;height:44px;margin:-22px 0 0 -22px;border-radius:50%;border:2.5px solid #ffc857;pointer-events:none;animation:dmrip .62s ease-out both}
+  @keyframes dmrip{from{transform:scale(.15);opacity:1}to{transform:scale(1);opacity:0}}
+  .dmcard{position:absolute;z-index:4;left:50%;bottom:max(20px,env(safe-area-inset-bottom,0px));transform:translateX(-50%);width:min(900px,calc(100vw - 24px));
+    display:grid;grid-template:"b b" auto "t c" auto "f f" auto / minmax(0,1fr) auto;column-gap:30px;padding:16px 24px 12px;
+    background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:16px;box-shadow:0 30px 80px -18px rgba(4,12,26,.62);animation:fdup .35s cubic-bezier(.2,.7,.2,1) both;translate:0}
+  .dmcard[hidden]{display:none}
+  .dmbar{grid-area:b;display:flex;gap:4px;margin:0 -4px}
+  .dmseg{flex:1;height:18px;padding:0;border:0;background:none;position:relative;border-radius:4px}
+  .dmseg::before,.dmseg i{content:"";position:absolute;left:0;right:0;top:7px;height:4px;border-radius:4px;background:var(--line)}
+  .dmseg:hover::before{background:var(--axis)}
+  .dmseg i{background:var(--gold);transform:scaleX(0);transform-origin:left}
+  .dmseg.ok i{transform:none}
+  .dmtx{grid-area:t;padding:10px 0 12px;min-height:104px}
+  .dmtx.in{animation:dmtx .4s cubic-bezier(.2,.7,.2,1) both}
+  @keyframes dmtx{from{opacity:0;transform:translateY(7px)}}
+  .dmcard h2{font-size:23px;line-height:1.2;margin:0 0 6px;letter-spacing:-.012em}.dmcard h2::before{display:none}
+  .dmtx p{margin:0;font-size:15.5px;line-height:1.52;color:var(--ink2);max-width:72ch}
+  .dmctl{grid-area:c;display:flex;align-items:center;gap:9px}
+  .dmr{width:42px;height:42px;padding:0;border-radius:50%;display:grid;place-items:center;flex:none}
+  .dmr.big{width:54px;height:54px;background:var(--gold);border-color:var(--gold);color:var(--ongold)}
+  .dmr:disabled{opacity:.35}
+  .man .dmr.big{background:transparent;color:var(--ink);border-color:var(--axis)}
+  .man .dmr[data-d=next]{background:var(--gold);border-color:var(--gold);color:var(--ongold);width:54px;height:54px}
+  .man.nx .dmr[data-d=next]{animation:dmnx 1.6s ease-in-out infinite}
+  @keyframes dmnx{50%{box-shadow:0 0 0 8px color-mix(in srgb,var(--gold) 28%,transparent)}}
+  .dmft{grid-area:f;display:flex;align-items:center;gap:6px 18px;border-top:1px solid var(--line);padding-top:9px;font-size:12.5px;color:var(--ink3)}
+  .dmft .dmn{font-weight:650;color:var(--ink2);font-variant-numeric:tabular-nums}
+  .dmft .dmkb{margin-right:auto}
+  .dmft button,.dmsm button{display:inline-flex;align-items:center;gap:7px;border:0;background:none;padding:5px 2px;font-size:12.5px;font-weight:600;color:var(--ink2)}
+  .dmft button[hidden],.dmsm button[hidden]{display:none}.dmft [data-d=out]{display:inline-block}
+  .dmft button:hover,.dmsm button:hover{color:var(--ink);text-decoration:underline;text-underline-offset:3px}
+  @media (hover:none){
+    .dmkb{visibility:hidden}.dm :focus-visible{outline:none}
+    /* col dito non c'è una freccia: il puntatore è un tocco */
+    .dmcur{width:38px;height:38px;left:-19px;top:-19px;border-radius:50%;background:rgba(255,255,255,.3);box-shadow:0 0 0 2px #0a1a30,0 0 0 4px rgba(255,255,255,.75),0 8px 18px rgba(0,0,0,.35)}
+    .dmcur svg{display:none}.dmcur.p{background:rgba(255,200,87,.32)}
+  }
+  /* il titolo e la fine */
+  .dmsc{position:absolute;inset:0;z-index:6;overflow:hidden auto;color:#f2f6fb;background:radial-gradient(1200px 620px at 50% 46%,rgba(60,104,176,.34),transparent 72%),linear-gradient(180deg,#0a1a33,#061022 78%,#0a1a33);animation:fdin .5s both}
+  .dmsc canvas{position:fixed;inset:0;width:100%;height:100%;animation:dmcam 14s cubic-bezier(.1,.6,.2,1) both}
+  @keyframes dmcam{from{transform:scale(1.16)}}
+  .dmin{position:relative;min-height:100%;box-sizing:border-box;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:40px 22px;
+    background:radial-gradient(560px 300px at 50% 50%,rgba(6,16,34,.86),transparent 100%)}
+  .dmin h1{font-size:clamp(34px,5vw,60px);line-height:1.06;letter-spacing:-.025em;max-width:15ch;text-wrap:balance;animation:dmtx .8s .15s cubic-bezier(.2,.7,.2,1) both}
+  .dmin>p{font-size:17px;line-height:1.55;color:#bccce0;max-width:46ch;margin:18px 0 28px;text-wrap:balance;animation:dmtx .8s .3s cubic-bezier(.2,.7,.2,1) both}
+  .dmcta{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;animation:dmtx .8s .45s cubic-bezier(.2,.7,.2,1) both}
+  .dmcta button{display:inline-flex;align-items:center;gap:10px;font-size:16px;padding:13px 24px;border-radius:10px;background:rgba(255,255,255,.04);border-color:#3d5f86;color:#f2f6fb}
+  .dmcta button:hover{border-color:#8fb0d8}
+  .dmcta .dmgo{background:var(--gold);border-color:var(--gold);color:#0f2b4c}
+  .dmsm{display:flex;gap:26px;margin-top:22px;animation:dmtx .8s .6s cubic-bezier(.2,.7,.2,1) both}
+  .dmsm button{color:#a9bdd3;font-size:14px}.dmsm button:hover{color:#fff}
+  .dmsc :focus-visible{outline-color:#ffc857}
+  .dmsc.dive{pointer-events:none;animation:dmoff .5s .56s ease-in both}
+  .dmsc.dive canvas{transform-origin:var(--ox) var(--oy);animation:dmdive 1.06s cubic-bezier(.6,0,.9,.4) both}
+  .dmsc.dive .dmin{opacity:0;transition:opacity .25s}
+  @keyframes dmdive{to{transform:scale(15)}}@keyframes dmoff{to{opacity:0}}
+  .dmsc.end .dmin{background:radial-gradient(900px 480px at 50% 50%,rgba(6,16,34,.9),transparent 100%)}
+  .dmsc.end>.dmin>p{margin:12px 0 22px}
+  .dmsc .doors{width:min(880px,100%);text-align:left;--line:#2c4a70;--ink:#f2f6fb;--ink2:#a9bdd3;animation:dmtx .8s .4s cubic-bezier(.2,.7,.2,1) both}
+  /* le sei domande */
+  .doorsec{padding:6px 0 10px}
+  .doorsec h2{font-size:24px;letter-spacing:-.012em;margin:0 0 12px}.doorsec h2::before{display:none}
+  .doors{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:44px;border-bottom:1px solid var(--line)}
+  .door{display:flex;align-items:baseline;justify-content:space-between;gap:16px;padding:15px 4px;border:0;border-top:1px solid var(--line);border-radius:0;background:none;color:var(--ink);text-align:left;text-decoration:none;font-weight:400;min-width:0;transition:padding .18s}
+  .door b{font:500 20px/1.25 Spectral,Georgia,serif;letter-spacing:-.006em;text-decoration:underline;text-decoration-color:transparent;text-underline-offset:4px;text-decoration-thickness:1px;transition:text-decoration-color .15s}
+  .door span{font-size:13px;color:var(--ink2);white-space:nowrap;font-variant-numeric:tabular-nums}
+  .door:hover b,.door:focus-visible b{text-decoration-color:var(--gold)}
+  .door:hover{padding-left:10px}
+  .doorsec .doors{--line:var(--axis)}
+  /* il riquadro in testata e il pulsante in ogni pagina */
+  .swside{display:flex;flex-direction:column;gap:12px;flex:none;width:344px;max-width:100%}
+  .swside .swfind{width:100%}
+  .dmtile{position:relative;display:flex;align-items:flex-end;gap:14px;height:158px;padding:16px;border-radius:12px;overflow:hidden;isolation:isolate;color:#f2f6fb;text-decoration:none;background:radial-gradient(340px 200px at 70% 20%,rgba(70,118,196,.55),transparent 75%),#081427;box-shadow:0 18px 40px -22px rgba(8,20,39,.8)}
+  .dmtile::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,transparent 30%,rgba(6,15,31,.78))}
+  .dmtile canvas{position:absolute;inset:0;width:100%;height:100%;z-index:-2;transition:transform .9s cubic-bezier(.2,.7,.2,1)}
+  .dmtile:hover canvas{transform:scale(1.07)}
+  .dmplay{flex:none;width:44px;height:44px;border-radius:50%;display:grid;place-items:center;background:var(--gold);color:#0f2b4c;padding-left:2px;transition:transform .2s}
+  .dmtile:hover .dmplay{transform:scale(1.08)}
+  .dmtl b{display:block;font:600 19px/1.2 Spectral,Georgia,serif}.dmtl small{display:block;font-size:12.5px;color:#bccce0;margin-top:2px}
+  a.demob{text-decoration:none;display:inline-flex;align-items:center;gap:7px;color:var(--navyink)}
+  a.demob svg{color:var(--goldink)}
+  @media (max-width:980px){.swside{width:100%}.swtop{flex-wrap:wrap}}
+  @media (max-width:760px){
+    .doors{grid-template-columns:minmax(0,1fr)}.door{padding:13px 2px}.door b{font-size:18.5px}
+    .dmcard{grid-template:"b b b" auto "t t t" auto "n c x" auto / 1fr auto 1fr;column-gap:8px;padding:10px 16px 12px;bottom:max(10px,env(safe-area-inset-bottom,0px))}
+    .dmft{display:contents}.dmft .dmkb{display:none}.dmft .dmn{grid-area:n;align-self:center;font-size:13px}
+    .dmft [data-d=out]{grid-area:x;align-self:center;justify-self:end;font-size:13.5px;padding:10px 0}.dmft [data-d=out] span{display:none}
+    .dmft .dmv{position:absolute;right:12px;top:32px;padding:6px}.dmft .dmv span{display:none}.dmcard:has(.dmft .dmv:not([hidden])) h2{padding-right:34px}
+    .dmtx{min-height:0;padding:6px 0 10px}.dmcard h2{font-size:19.5px}.dmtx p{font-size:14.5px;line-height:1.48}
+    .dmctl{justify-content:center;gap:14px}.dmr.big,.man .dmr[data-d=next]{width:48px;height:48px}
+    .dmseg::before,.dmseg i{height:3px}
+    html.dmon body{padding-bottom:420px}
+    .dmin{justify-content:center;padding-block:28px}.dmin>p{font-size:15.5px}.dmsc.end .dmin h1{font-size:30px}
+  }
+  /* sui portatili lo schermo è basso: la didascalia sta su una riga sola di comandi */
+  @media (max-height:820px) and (min-width:761px){
+    .dmcard{grid-template:"b b b b" auto "t c v x" auto / minmax(0,1fr) auto auto auto;column-gap:18px;width:min(1040px,calc(100vw - 24px));padding:9px 22px 12px;bottom:14px}
+    .dmtx{min-height:0;padding:5px 0 0}.dmcard h2{font-size:20px;margin-bottom:3px}.dmtx p{font-size:14.5px;line-height:1.45;max-width:96ch}
+    .dmr{width:38px;height:38px}.dmr.big,.man .dmr[data-d=next]{width:46px;height:46px}
+    .dmft{display:contents}.dmft .dmkb,.dmft .dmn{display:none}.dmft [data-d=out]{grid-area:x;align-self:center;font-size:13.5px}.dmft [data-d=out] span{display:none}
+    .dmft .dmv{grid-area:v;align-self:center}.dmft .dmv span{display:none}
+  }
+  @media (max-height:480px) and (min-width:641px){.dmtx p{font-size:13.5px;line-height:1.4}.dmcard h2{font-size:17px}.dmcard{padding:4px 16px 8px;bottom:6px}.dmin h1{font-size:32px}.dmin>p{margin:10px 0 16px}.dmsm{margin-top:12px}}
+  @media screen{
+    :root[data-dark] .dmdim .v{fill:rgba(3,8,18,.7)}
+    :root[data-dark] .dmdim .r{stroke:rgba(200,220,248,.7)}
+    :root:not([data-dark]) .dmsc{color:#0f2b4c;background:radial-gradient(1200px 620px at 50% 46%,#fff,transparent 74%),linear-gradient(180deg,#cfe0f5,#e6effa 78%,#d3e3f6)}
+    :root:not([data-dark]) .dmin{background:radial-gradient(560px 300px at 50% 50%,rgba(246,250,255,.95),transparent 100%)}
+    :root:not([data-dark]) .dmsc.end .dmin{background:radial-gradient(900px 480px at 50% 50%,rgba(246,250,255,.96),transparent 100%)}
+    :root:not([data-dark]) .dmin>p{color:#3d5775}
+    :root:not([data-dark]) .dmcta button:not(.dmgo){background:rgba(255,255,255,.6);border-color:#a9c3e0;color:#0f2b4c}
+    :root:not([data-dark]) .dmsm button{color:#3d5775}
+    :root:not([data-dark]) .dmsm button:hover{color:#0f2b4c}
+    :root:not([data-dark]) .dmsc .doors{--line:#a9c3e0;--ink:#0f2b4c;--ink2:#3d5775}
+  }
+  @media (prefers-reduced-motion:reduce){.dm,.dm *{animation:none!important;transition:none!important}}
+  @media print{.dm,.doorsec,.dmtile{display:none}}
+
+  /* il tono di una call fra tutte le altre */
+  .tns{margin-top:6px}.tns svg{display:block;width:100%;height:auto}
+  .tns text{font-size:12px;fill:var(--ink3);font-variant-numeric:tabular-nums}
+  .tnd circle{opacity:.5}.tnd circle:hover{opacity:1}
+  .tns text.tnl{font-size:13px;font-weight:600;fill:var(--card)}.tns text.tnl tspan{font-weight:750}
+  .tnk{display:flex;justify-content:space-between;align-items:baseline;gap:18px;font-size:12.5px;color:var(--ink3);margin-top:2px}
+  .tnk p{margin:0;font-size:14px;color:var(--ink2);text-align:center;max-width:none}.tnk p b{color:var(--ink)}.tnk p svg{display:inline;width:10px}
+  .tnk span{white-space:nowrap}
+  .bars{grid-auto-columns:minmax(0,72px);justify-content:center}
+  @media (max-width:640px){.tnk{flex-wrap:wrap}.tnk p{order:3;flex:1 1 100%;text-align:left}}
+
+  /* il titolo della home, quando c'è spazio per due righe piene */
+  @media (min-width:1240px){.swh:not(.gmh) h1#swt{font-size:50px;line-height:1.05;margin-bottom:12px}}
+
+  /* confronto: due punti sulla stessa scala */
+  .dbs{font-size:17px;margin:22px 0 0}.dbl{margin-top:14px}
+  .dbr{display:grid;grid-template-columns:200px minmax(0,1fr) 64px;gap:2px 20px;align-items:center;padding:14px 0;border-top:1px solid var(--line)}
+  .dbr.h{border:0;padding:6px 0;font-size:12.5px;color:var(--ink2)}
+  .dbr small{display:block;color:var(--ink2);font-size:12.5px;font-weight:400}
+  .dbk{display:flex;gap:18px;font-weight:650;font-size:13.5px;color:var(--ink)}.dbk span{display:inline-flex;align-items:center;gap:7px}
+  .dbl .d{width:16px;height:16px;border-radius:50%;box-shadow:0 0 0 2px var(--card)}.dbl .d.a{background:var(--c1)}.dbl .d.b{background:var(--c2)}.dbl .d.a.b{background:linear-gradient(90deg,var(--c1) 50%,var(--c2) 50%)}
+  .dbt{position:relative;height:28px;margin:0 36px}
+  .dbt::before{content:"";position:absolute;left:0;right:0;top:50%;height:1px;background:var(--line)}
+  .dbt::after{content:"";position:absolute;left:50%;top:5px;bottom:5px;width:1px;background:var(--axis)}
+  .dbt .d{position:absolute;z-index:1;top:50%;margin:-8px 0 0 -8px;transition:left .7s cubic-bezier(.2,.75,.2,1)}
+  .dbt .ln{position:absolute;top:50%;height:6px;margin-top:-3px;background:color-mix(in srgb,var(--ink) 16%,transparent)}
+  .dbt em{position:absolute;top:50%;transform:translateY(-50%);font-style:normal;font-weight:650;font-size:13.5px;font-variant-numeric:tabular-nums;padding:0 5px;margin:0 9px;background:var(--card)}
+  .dba{display:flex;justify-content:space-between;margin:0 36px;color:var(--ink3);font-variant-numeric:tabular-nums}.dba span{width:30px;margin:0 -15px;text-align:center}
+  .dbg{text-align:right;font-weight:650;font-variant-numeric:tabular-nums}.dbr.h .dbg{font-weight:400}
+  @media (max-width:640px){.dbr{grid-template-columns:minmax(0,1fr) auto}.dbr .dbt,.dbr .dba{grid-column:1/-1;grid-row:2;margin-inline:30px}}
+  .cmp-head>.nm:last-child{text-align:center;margin-top:8px}
+
+  /* sul telefono una tabella larga diventa una pila di righe: niente scorrimento di lato, niente numeri tagliati */
+  @media (max-width:640px){
+    .scroll:has(>table.rt){overflow:visible}
+    table.rt{display:block;min-width:0}table.rt>tbody{display:block}table.rt>thead{display:none}
+    table.rt>tbody>tr{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:8px 12px;padding:13px 0;border-top:1px solid var(--line);align-items:start}
+    table.rt>tbody>tr[hidden]{display:none}table.rt>tbody>tr:first-child{border-top:0}
+    table.rt>tbody>tr:hover>td{background:transparent}
+    table.rt>tbody>tr>td{display:block;padding:0;border:0;grid-column:span 2;min-width:0;text-align:left;white-space:normal;overflow-wrap:break-word}
+    table.rt>tbody>tr>td::before{display:block;font-size:11.5px;font-weight:400;line-height:1.35;color:var(--ink3);margin-bottom:1px}
+    table.rt>tbody>tr>td:first-child,table.rt>tbody>tr>td[colspan]{grid-column:1/-1}
+    table.rt.g2>tbody>tr>td:not(:first-child){grid-column:span 3}
+    table.rt.srt2>thead{display:block}
+    .srt2>thead>tr{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;margin:0 -20px 4px;padding:2px 20px}
+    .srt2>thead th{flex:none;background:transparent;border:1px solid var(--line);border-radius:99px!important;padding:0;font-size:12.5px;position:static}
+    .srt2>thead th:not(:has(button)):not(.so){display:none}
+    .srt2>thead th.so{padding:7px 12px}.srt2>thead th button{padding:7px 12px;color:inherit}
+    .srt2>thead th.on,.srt2>thead th:has(.on){background:var(--ink);border-color:var(--ink);color:var(--card)}
+    .srt2>thead th.on i,.srt2>thead th button.on{color:inherit!important}
+    table.rt>tbody>tr>td.num{white-space:nowrap}table.rt>tbody>tr>td.num:not(:has(.meter)){font-size:13px}
+    table.rt>tbody>tr>td:has(>.vd){display:flex;flex-wrap:wrap;align-items:center;gap:4px 9px}table.rt>tbody>tr>td>.vd+.nm{margin:0!important}
+    table.ptx:not(.rt) :is(th,td){padding-left:3px;padding-right:3px}
+    table.rt>tbody>tr>td:nth-child(2)::before{content:var(--l2)}
+    table.rt>tbody>tr>td:nth-child(3)::before{content:var(--l3)}
+    table.rt>tbody>tr>td:nth-child(4)::before{content:var(--l4)}
+    table.rt>tbody>tr>td:nth-child(5)::before{content:var(--l5)}
+    table.rt>tbody>tr>td:nth-child(6)::before{content:var(--l6)}
+    table.rt>tbody>tr>td:nth-child(7)::before{content:var(--l7)}
+    table.rt.k2>tbody>tr>td:first-child:not([colspan]),table.rt.K2>tbody>tr>td:first-child:not([colspan]){grid-column:1/5}table.rt.k2>tbody>tr>td:nth-child(2),table.rt.K2>tbody>tr>td:nth-child(2){grid-column:5/-1!important;grid-row:1;text-align:right;justify-self:end}table.rt.k2>tbody>tr>td:nth-child(2)::before{content:none}
+    table.rt.w2>tbody>tr>td:nth-child(2){grid-column:1/-1!important}table.rt.n2>tbody>tr>td:nth-child(2)::before{content:none}table.rt.x2>tbody>tr>td:nth-child(2){display:none}table.rt.l2>tbody>tr>td:nth-child(2){grid-column:span 4;align-self:center}
+    table.rt.k3>tbody>tr>td:first-child:not([colspan]),table.rt.K3>tbody>tr>td:first-child:not([colspan]){grid-column:1/5}table.rt.k3>tbody>tr>td:nth-child(3),table.rt.K3>tbody>tr>td:nth-child(3){grid-column:5/-1!important;grid-row:1;text-align:right;justify-self:end}table.rt.k3>tbody>tr>td:nth-child(3)::before{content:none}
+    table.rt.w3>tbody>tr>td:nth-child(3){grid-column:1/-1!important}table.rt.n3>tbody>tr>td:nth-child(3)::before{content:none}table.rt.x3>tbody>tr>td:nth-child(3){display:none}table.rt.l3>tbody>tr>td:nth-child(3){grid-column:span 4;align-self:center}
+    table.rt.k4>tbody>tr>td:first-child:not([colspan]),table.rt.K4>tbody>tr>td:first-child:not([colspan]){grid-column:1/5}table.rt.k4>tbody>tr>td:nth-child(4),table.rt.K4>tbody>tr>td:nth-child(4){grid-column:5/-1!important;grid-row:1;text-align:right;justify-self:end}table.rt.k4>tbody>tr>td:nth-child(4)::before{content:none}
+    table.rt.w4>tbody>tr>td:nth-child(4){grid-column:1/-1!important}table.rt.n4>tbody>tr>td:nth-child(4)::before{content:none}table.rt.x4>tbody>tr>td:nth-child(4){display:none}table.rt.l4>tbody>tr>td:nth-child(4){grid-column:span 4;align-self:center}
+    table.rt.k5>tbody>tr>td:first-child:not([colspan]),table.rt.K5>tbody>tr>td:first-child:not([colspan]){grid-column:1/5}table.rt.k5>tbody>tr>td:nth-child(5),table.rt.K5>tbody>tr>td:nth-child(5){grid-column:5/-1!important;grid-row:1;text-align:right;justify-self:end}table.rt.k5>tbody>tr>td:nth-child(5)::before{content:none}
+    table.rt.w5>tbody>tr>td:nth-child(5){grid-column:1/-1!important}table.rt.n5>tbody>tr>td:nth-child(5)::before{content:none}table.rt.x5>tbody>tr>td:nth-child(5){display:none}table.rt.l5>tbody>tr>td:nth-child(5){grid-column:span 4;align-self:center}
+    table.rt.k6>tbody>tr>td:first-child:not([colspan]),table.rt.K6>tbody>tr>td:first-child:not([colspan]){grid-column:1/5}table.rt.k6>tbody>tr>td:nth-child(6),table.rt.K6>tbody>tr>td:nth-child(6){grid-column:5/-1!important;grid-row:1;text-align:right;justify-self:end}table.rt.k6>tbody>tr>td:nth-child(6)::before{content:none}
+    table.rt.w6>tbody>tr>td:nth-child(6){grid-column:1/-1!important}table.rt.n6>tbody>tr>td:nth-child(6)::before{content:none}table.rt.x6>tbody>tr>td:nth-child(6){display:none}table.rt.l6>tbody>tr>td:nth-child(6){grid-column:span 4;align-self:center}
+    table.rt.k7>tbody>tr>td:first-child:not([colspan]),table.rt.K7>tbody>tr>td:first-child:not([colspan]){grid-column:1/5}table.rt.k7>tbody>tr>td:nth-child(7),table.rt.K7>tbody>tr>td:nth-child(7){grid-column:5/-1!important;grid-row:1;text-align:right;justify-self:end}table.rt.k7>tbody>tr>td:nth-child(7)::before{content:none}
+    table.rt.w7>tbody>tr>td:nth-child(7){grid-column:1/-1!important}table.rt.n7>tbody>tr>td:nth-child(7)::before{content:none}table.rt.x7>tbody>tr>td:nth-child(7){display:none}table.rt.l7>tbody>tr>td:nth-child(7){grid-column:span 4;align-self:center}
+    table.rt.h>tbody>tr>td:first-child:not([colspan]){grid-column:1/4}table.rt.h:is(.k2,.K2)>tbody>tr>td:nth-child(2),table.rt.h:is(.k3,.K3)>tbody>tr>td:nth-child(3){grid-column:4/-1!important}
+    table.rt.q>tbody>tr>td:first-child:not([colspan]){grid-column:1/6}table.rt.q.k2>tbody>tr>td:nth-child(2){grid-column:6/-1!important}
+  }
+
+  @media (max-width:640px){table.rt>tbody>tr>td.hide-s{display:block}.swfoot a.swwarn{margin-left:0}.chip{white-space:normal}}
 </style>
 <header class="mast"><div class="mast-in">
   <a class="brand" href="#home">
@@ -1273,6 +1553,7 @@ try { var ceT = localStorage.getItem('ce-theme'); if (ceT === 'dark' || ceT === 
   </a>
   <a class="live" id="live" href="#stato" hidden></a>
   <div class="tools">
+    <a class="themebtn demob" id="demob" href="#demo"><svg width="12" height="12" viewBox="0 0 14 14" aria-hidden="true"><path d="M3 1.4v11.2l9.4-5.6z" fill="currentColor"/></svg>Demo</a>
     <button type="button" class="themebtn findbtn" data-find aria-label="Cerca / Search" title="Cerca ( / )">
       <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><circle cx="7" cy="7" r="4.6" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M10.5 10.5 14 14" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
     </button>
@@ -1731,6 +2012,7 @@ function navBar(cur){
       });
     }
   }
+  var db = document.getElementById('demob'); if (db) db.title = T('Il sito si presenta da solo, in due minuti', 'The site introduces itself, in two minutes');
   if (tg) tg.textContent = T('Gli acquisti degli insider, letti dai Form 4 della SEC',
                              'Insider buying, read from SEC Form 4 filings');
   var lv = document.getElementById('live'), at = IDX && (IDX.changed_at || IDX.generated_at);
@@ -1759,6 +2041,7 @@ function siteFoot(){
       '<li>Alpha Vantage: ' + T('utili e trascrizioni delle call', 'earnings and call transcripts') + '</li>' +
       '<li>' + T('Prezzi di chiusura giornalieri', 'Daily closing prices') + '</li></ul></div>' +
     '<div><h3>' + T('Il progetto', 'The project') + '</h3><ul>' +
+      '<li><a href="#demo">' + T('La demo, in due minuti', 'The demo, in two minutes') + '</a></li>' +
       '<li><a href="#guida">' + T('Come funziona', 'How it works') + '</a></li>' +
       '<li><a href="#stato">' + T('Stato dei dati', 'Data status') + '</a></li>' +
       '<li><a href="#backtest">' + T('Le regole messe alla prova', 'The rules put to the test') + '</a></li>' +
@@ -1786,13 +2069,13 @@ function renderHome(){
   var cl = cs.filter(function(c){ return c.cluster; });
   var full = cs.filter(function(c){ return (c.covered_pct || 0) >= 80; });
   var top = cs.slice(0, 3);
-  app.innerHTML = navBar('home') + swarmHero() + staleNote() + skyHome() +
+  app.innerHTML = navBar('home') + swarmHero() + staleNote() + doorsHome() + skyHome() +
     heatMap() +
     '<div class="card"><h2>' + T('I punteggi più alti di oggi', 'Today’s highest scores') +
     '' + hq('top') + '</h2><p class="sub">' +
     T('Un punteggio alto non è un consiglio: è un invito a guardare la scheda.',
       'A high score is not advice: it is an invitation to open the page.') + '</p>' +
-    '<div class="scroll"><table><thead><tr><th>' + T('Azienda', 'Company') + '</th>' +
+    '<div class="scroll"><table data-rt="k2 l3 n3"><thead><tr><th>' + T('Azienda', 'Company') + '</th>' +
     '<th class="num">' + T('Punteggio', 'Score') + '</th><th class="hide-s">' +
     T('Lettura', 'Reading') + '</th><th class="num">' + T('Copertura', 'Coverage') +
     '</th></tr></thead><tbody>' + top.map(function(c){
@@ -1807,7 +2090,7 @@ function renderHome(){
   });
   alertsMount();
   swDraw(SWN++ === 0);
-  skyHomeDraw();
+  skyHomeDraw(); demoTileDraw();
   swBind();
 }
 
@@ -1915,7 +2198,7 @@ function renderGuide(){
      'campagne con un cluster sono pochissime, il bonus stimato resta vicino a zero (pagina Backtest).'],
     ['Perché il moltiplicatore storico?',
      'Perché non tutti gli insider sono ugualmente informati. Ogni compratore porta con sé il rendimento ' +
-     'a 60 giorni dei suoi acquisti passati, rispetto al settore: chi ci ha preso pesa di più. Gli ' +
+     'a 60 sedute dei suoi acquisti passati, rispetto al settore: chi ci ha preso pesa di più. Gli ' +
      'acquisti si contano per campagna: dieci compere in tre settimane sono una prova sola.'],
     ['Da dove vengono i dati?',
      'Form 4, 8-K, 13D, azioni in circolazione, comunicati dei dirigenti (gli allegati EX-99 degli 8-K): ' +
@@ -2006,7 +2289,7 @@ function renderGuide(){
      'wrong together by chance. But how much it is worth is for the data to say, not the idea: while ' +
      'campaigns with a cluster are very few, the estimated bonus stays close to zero (Backtest page).'],
     ['Why the track-record multiplier?',
-     'Because not all insiders are equally informed. Each buyer carries the 60-day return of their past ' +
+     'Because not all insiders are equally informed. Each buyer carries the 60-session return of their past ' +
      'purchases against the sector: those who were right weigh more. Purchases are counted per ' +
      'campaign: ten buys in three weeks are a single piece of evidence.'],
     ['Where does the data come from?',
@@ -2091,12 +2374,13 @@ function renderGuide(){
       'fuori fatti; il punteggio lo calcola una formula che puoi leggere, contestare e ricalcolare.',
       'There is one principle: the LLM extracts, it does not decide. The model reads the documents and ' +
       'pulls out facts; the score is computed by a formula you can read, dispute and recompute.') +
-    '</p></div>' +
+    '</p><p style="margin-top:18px"><a class="btn" href="#demo">' + T('Guarda la demo, due minuti', 'Watch the demo, two minutes') + '</a></p></div>' +
 
     '<div class="card"><h2>' + T('I cinque passaggi', 'The five steps') + '</h2>' +
     '<ol class="steps">' + steps.map(function(s){
       return '<li><b>' + esc(s[0]) + '</b><p>' + esc(s[1]) + '</p></li>'; }).join('') + '</ol></div>' +
 
+    '<div id="gbil"></div>' +
     '<div class="card"><h2>' + T('Come sono divisi i cento punti',
                                  'How the hundred points are divided') + '</h2>' +
     '<p class="sub">' + T('I pesi sommano a 100. Quelli non alimentati si ridistribuiscono.',
@@ -2107,7 +2391,7 @@ function renderGuide(){
         return '<span style="flex:' + r[1] + ';background:var(--c' + (i + 1) + ')">' +
                (r[1] >= 10 ? r[1] + '%' : '') + '</span>';
       }).join('') + '</div>' +
-    '<div class="scroll"><table><thead><tr><th>' + T('Voce', 'Item') + '</th>' +
+    '<div class="scroll"><table data-rt="k2 w3 n3"><thead><tr><th>' + T('Voce', 'Item') + '</th>' +
     '<th class="num">' + T('Peso', 'Weight') + '</th><th>' + T('Che cosa guarda', 'What it looks at') +
     '</th></tr></thead><tbody>' + subs.map(function(r, i){
       return '<tr style="cursor:default"><td><span class="swatch" style="background:var(--c' +
@@ -2124,6 +2408,7 @@ function renderGuide(){
     '<div class="card"><h2>' + T('Le sezioni del sito, una per una', 'The site’s sections, one by one') + '</h2><p class="sub">' + T(
       'Accanto a ogni sezione del sito c’è un punto interrogativo: porta qui, alla sua spiegazione.',
       'Next to every section of the site there is a question mark: it leads here, to its explanation.') + '</p></div>' + helpCards();
+  guideBalance();
 }
 
 /* Un numero piccolo dentro una frase si scrive a parole, non in cifre. */
@@ -2259,8 +2544,8 @@ function distChart(bt){
   var isC = bt.unit === 'campaign';
   var unitIt = isC ? 'campagne' : 'acquisti', unitEn = isC ? 'campaigns' : 'purchases';
   return '<div class="hist"><div class="hist-plot" role="img" aria-label="' +
-    esc(T('Distribuzione delle ' + tot + ' ' + unitIt + ' per rendimento a ' + bt.horizon + ' giorni',
-          'Distribution of the ' + tot + ' ' + unitEn + ' by return at ' + bt.horizon + ' days')) +
+    esc(T('Distribuzione delle ' + tot + ' ' + unitIt + ' per rendimento a ' + bt.horizon + ' sedute',
+          'Distribution of the ' + tot + ' ' + unitEn + ' by return at ' + bt.horizon + ' sessions')) +
     '">' + bars + '</div><div class="hist-axis"><span>−30%</span><span>0</span><span>+30%</span></div>' +
     '<p class="sub" style="margin-top:10px">' + esc(T(
       'Ogni barra conta le ' + unitIt + ' finite in quella fascia di rendimento. In blu le ' +
@@ -2422,7 +2707,7 @@ function bonusCard(bt){
     '' + hq('bt-bonus') + '</h2><p class="sub">' + T(
       'Fino al 22 novembre 2026 la voce insider dava +18 a un cluster, +10 a un dirigente apicale e +8 ' +
       'a due compratori: numeri scelti a mano. Ora li stimano le campagne qui sopra. L’effetto ' +
-      'misurato è il rendimento in più a ' + bt.horizon + ' giorni, in punti percentuali, con la sua ' +
+      'misurato è il rendimento in più a ' + bt.horizon + ' sedute, in punti percentuali, con la sua ' +
       'incertezza; il bonus usato è quell’effetto ristretto verso zero quanto più è incerto, a un ' +
       'punto di punteggio per punto percentuale. L’ultima riga è nuova, dal 23 novembre 2026: a mano ' +
       'non valeva niente, e si stima solo sulle campagne per cui si sa com’era andata l’ultima ' +
@@ -2430,13 +2715,13 @@ function bonusCard(bt){
       'mostra ma non dà punti: con pochi casi dipenderebbe da quali aziende hanno il dato.',
       'Until 22 November 2026 the insider input gave +18 to a cluster, +10 to a top executive and +8 to ' +
       'two buyers: numbers picked by hand. Now the campaigns above estimate them. The measured effect is ' +
-      'the extra return at ' + bt.horizon + ' days, in percentage points, with its uncertainty; the bonus ' +
+      'the extra return at ' + bt.horizon + ' sessions, in percentage points, with its uncertainty; the bonus ' +
       'used is that effect shrunk towards zero the more uncertain it is, at one score point per ' +
       'percentage point. The last row is new, since 23 November 2026: by hand it was worth nothing, and ' +
       'it is estimated only on the campaigns for which the latest results are known (Alpha Vantage ' +
       'data). Until those campaigns are at least half, the estimate is shown but gives no points: with few ' +
       'cases it would depend on which companies have the data.') + '</p>' +
-    '<div class="scroll"><table><thead><tr><th>' + T('Regola', 'Rule') + '</th>' +
+    '<div class="scroll"><table data-rt="w5"><thead><tr><th>' + T('Regola', 'Rule') + '</th>' +
     '<th class="num">' + T('Effetto misurato', 'Measured effect') + '</th>' +
     '<th class="num">' + T('A mano', 'By hand') + '</th>' +
     '<th class="num">' + T('Stimato', 'Estimated') + '</th>' +
@@ -2558,16 +2843,16 @@ function icCard(){
       'niente, e con loro alcune che nel punteggio non ci sono: la sorpresa sugli utili, l’ampiezza dei grandi ' +
       'fondi e il tono dei comunicati dei dirigenti. Se qui una di queste mostrasse un segnale, sarebbe la ' +
       'ragione per farla entrare. Per ogni data, dentro ogni universo, si guarda se le aziende con il valore più alto hanno ' +
-      'poi reso di più delle altre nei ' + ic.horizon + ' giorni successivi: 1 vorrebbe dire sempre, 0 per ' +
+      'poi reso di più delle altre nelle ' + ic.horizon + ' sedute successive: 1 vorrebbe dire sempre, 0 per ' +
       'niente, −1 sempre al contrario. Il confronto è fra aziende nella stessa data, quindi ' +
       'l’andamento del mercato si annulla. Date fra ' + fmtD(ic.from) + ' e ' + fmtD(ic.to) + '.',
       'Four inputs of the score can be rebuilt day by day in the past without inventing anything, and so ' +
       'can some that are not in the score: the earnings surprise, the breadth of fund ownership and the tone of ' +
       'the executives’ press releases. If one of them showed a signal here, that would be the reason to bring it in. For each date, within each universe, we check whether the companies with the highest value went on to ' +
-      'beat the others over the next ' + ic.horizon + ' days: 1 would mean always, 0 not at all, −1 ' +
+      'beat the others over the next ' + ic.horizon + ' sessions: 1 would mean always, 0 not at all, −1 ' +
       'always the opposite. The comparison is between companies on the same date, so the market’s ' +
       'direction cancels out. Dates between ' + fmtD(ic.from) + ' and ' + fmtD(ic.to) + '.') + '</p>' +
-    '<div class="scroll"><table><thead><tr><th>' + T('Voce', 'Input') + '</th>' +
+    '<div class="scroll"><table data-rt="g2 w4 n4"><thead><tr><th>' + T('Voce', 'Input') + '</th>' +
     '<th class="num">' + T('Correlazione', 'Correlation') + '</th>' +
     '<th class="num">' + T('Incertezza', 'Uncertainty') + '</th>' +
     '<th>' + T('Lettura', 'Reading') + '</th></tr></thead><tbody>' + rows + '</tbody></table></div>' +
@@ -3591,28 +3876,13 @@ function alertsMount(){
    radar.json, perché sono centinaia di aziende. */
 var RADAR = null, RF = 'tutte', RQ = '', RMORE = 60, ROPEN = {};
 
-function radarTiles(r){
-  var cs = r.companies || [];
-  return '<div class="tiles">' +
-    statTile(thN(cs.length), T('aziende con acquisti', 'companies with buying'),
-             T('ultimi ' + r.window + ' giorni', 'last ' + r.window + ' days')) +
-    statTile(thN(cs.filter(function(c){ return c.cluster; }).length), T('cluster', 'clusters'),
-             T('3+ compratori in 30 giorni', '3+ buyers in 30 days')) +
-    statTile(thN(cs.filter(function(c){ return c.senior; }).length), T('con un dirigente apicale', 'with a top executive'),
-             T('CEO, CFO o presidente', 'CEO, CFO or president')) +
-    (r.pending && r.last_q
-      ? statTile((r.read || 0) + '/' + ((r.read || 0) + r.pending), T('giorni letti dal ' + day(r.last_q), 'days read since ' + day(r.last_q)),
-                 T('dal più recente: gli altri ai prossimi giri', 'newest first: the rest in the next runs'))
-      : statTile(r.through ? esc(day(r.through)) : '—', T('depositi letti fino al', 'filings read up to'), T('nessun buco', 'no gaps'))) +
-  '</div>';
-}
-
 function radarRows(r){
   var q = RQ.trim().toLowerCase();
   return (r.companies || []).filter(function(c){
     if (RF === 'cluster' && !c.cluster) return false;
     if (RF === 'senior' && !c.senior) return false;
     if (RF === 'nostre' && !c.ours) return false;
+    if (RF === 'sette' && skyD(c.last) < skyD(r.today) - 7) return false;
     if (q && (c.t || '').toLowerCase().indexOf(q) < 0 && (c.name || '').toLowerCase().indexOf(q) < 0) return false;
     return true;
   });
@@ -3625,7 +3895,7 @@ function radarTable(r){
   var edgar = function(c){
     return 'https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=' + encodeURIComponent(c.cik) + '&type=4';
   };
-  return '<div class="scroll" style="margin-top:12px"><table class="t-narrow rdt"><thead><tr><th>' + T('Azienda', 'Company') +
+  return '<div class="scroll" style="margin-top:12px"><table data-rt="k3 g2 w5" class="t-narrow rdt"><thead><tr><th>' + T('Azienda', 'Company') +
     '</th><th class="num">' + T('Compratori', 'Buyers') + '</th><th class="num">' + T('Comprato', 'Bought') +
     '</th><th class="num hide-s">' + T('Ultimo acquisto', 'Last purchase') + '</th><th class="hide-s">' +
     T('Chi ha comprato di più', 'Biggest buyer') + '</th></tr></thead><tbody>' +
@@ -3635,7 +3905,7 @@ function radarTable(r){
         (c.ours ? '<span class="chip">' + T('seguita', 'followed') + '</span> ' : '');
       var row = '<tr data-rk="' + esc(key) + '" aria-expanded="' + !!open + '"><td><span class="tk">' + esc(c.t || '—') +
         '</span> ' + chips + '<div class="nm">' + esc(c.name) + '</div></td>' +
-        '<td class="num">' + c.buyers + '</td><td class="num">' + money(c.value) +
+        '<td class="num">' + c.buyers + '</td><td class="num">' + (rdOdd(c) ? '<span class="chip warn">' + T('da verificare', 'to check') + '</span>' : money(c.value)) +
         (c.big_value ? '<div class="nm">' + T('+ ', '+ ') + money(c.big_value) + ' ' + T('da grandi azionisti', 'by large holders') + '</div>' : '') +
         '</td><td class="num hide-s">' + esc(day(c.last)) + '</td><td class="hide-s">' + esc(w.who || '') +
         '<div class="nm">' + esc(w.role || '') + '</div></td></tr>';
@@ -3645,6 +3915,7 @@ function radarTable(r){
           return '<tr style="cursor:default"><td>' + esc(p.who) + '<div class="nm">' + esc(p.role) + '</div></td>' +
             '<td class="num">' + money(p.v) + '<div class="nm">' + T('ultimo il ', 'last on ') + esc(day(p.last)) + '</div></td></tr>';
         }).join('') + '</tbody></table>' +
+        (rdOdd(c) ? '<p class="sub" style="margin:8px 0 0">' + esc(rdOddSay(c)) + '</p>' : '') +
         '<p class="sub" style="margin:8px 0 0">' + T(
           c.n + ' acquisti dal ' + day(c.first) + ' al ' + day(c.last) + ', a $' + n2(c.avg_price) + ' in media per azione.',
           c.n + ' purchases from ' + day(c.first) + ' to ' + day(c.last) + ', at $' + n2(c.avg_price) + ' a share on average.') +
@@ -3655,6 +3926,272 @@ function radarTable(r){
     (rows.length > shown.length ? '<div style="margin-top:12px"><button type="button" id="rdmore">' +
       T('Mostra altre ' + Math.min(60, rows.length - shown.length), 'Show ' + Math.min(60, rows.length - shown.length) + ' more') +
       '</button> <span class="nm">' + T(shown.length + ' di ' + rows.length, shown.length + ' of ' + rows.length) + '</span></div>' : '');
+}
+
+/* ---- il radar, disegnato ----
+   Il centro è oggi, il bordo novanta giorni fa: la distanza cresce con la radice dei giorni, così ogni giorno
+   ha la stessa area e gli acquisti recenti non si accalcano. L'angolo è l'ordine alfabetico del ticker, come le
+   lettere su un quadrante: un'azienda si trova anche senza cercarla. L'oro è un cluster, la grandezza sono i
+   soldi. Il fascio non aggiunge niente al dato: riaccende i punti e ne dice il nome, uno spicchio alla volta. */
+var RD = { ang: -Math.PI / 2, hov: null, pin: null, run: true, vis: null, L: null };
+function rdKey(c){ return c.t || c.cik; }
+/* Un importo impossibile è un modulo compilato male (di solito il totale scritto al posto del prezzo): si
+   segnala, non si mostra come vero. Nessun insider compra due miliardi di azioni sul mercato in tre mesi. */
+function rdOdd(c){ return c.value > 2e9 || (c.avg_price > 1e4 && !/^BRK/.test(c.t || '')); }
+function rdOddSay(c){
+  return T('Importo da verificare: il modulo dichiara ' + mny(c.value) + ', a ' + money(c.avg_price) + ' per azione. Quasi certamente è un errore di compilazione, o un’altra valuta.',
+           'Amount to be checked: the form states ' + mny(c.value) + ', at ' + money(c.avg_price) + ' a share. Almost certainly a filing error, or another currency.');
+}
+function rdAgo(c){
+  var n = skyD(RADAR.today) - skyD(c.last);
+  return n <= 0 ? T('oggi', 'today') : n === 1 ? T('ieri', 'yesterday') : T(n + ' giorni fa', n + ' days ago');
+}
+function rdShort(iso){
+  return new Date(iso + 'T12:00:00Z').toLocaleDateString(LOC, { day: 'numeric', month: 'short', timeZone: 'UTC' }).replace('.', '');
+}
+
+function rdLay(S){
+  var nar = S < 460, bez = nar ? 17 : 27, R = S / 2 - bez - 3, win = RADAR.window || 90, t0 = skyD(RADAR.today);
+  var cs = RADAR.companies.slice().sort(function(a, b){ return rdKey(a) < rdKey(b) ? -1 : 1; }), n = cs.length;
+  var L = { S: S, c: S / 2, R: R, bez: bez, nar: nar, win: win, pts: [], by: {}, let: [] };
+  cs.forEach(function(c, i){
+    var a = -Math.PI / 2 + (i + .5) / n * 2 * Math.PI, d = Math.max(.4, Math.min(win, t0 - skyD(c.last))), r = R * Math.sqrt(d / win) * .985;
+    var v = rdOdd(c) ? 5e4 : Math.max(5e4, c.value);
+    var p = { c: c, k: rdKey(c), a: a, x: S / 2 + Math.cos(a) * r, y: S / 2 + Math.sin(a) * r, v: v,
+              r: Math.min(8.4, 2.1 + 1.55 * (Math.log(v) / Math.LN10 - 4.7)) * (nar ? .74 : 1) };
+    L.pts.push(p); L.by[p.k] = p;
+    var ch = p.k.charAt(0).toUpperCase(), z = L.let[L.let.length - 1];
+    if (!z || z.ch !== ch) L.let.push({ ch: ch, a: i / n, b: (i + 1) / n }); else z.b = (i + 1) / n;
+  });
+  return L;
+}
+
+function rdBack(L){
+  var k = document.createElement('canvas'), S = L.S, c = L.c, R = L.R, x = skyCanvas(k, S, S), dy = L.day = skyIsDay(), g;
+  // il disco
+  g = x.createRadialGradient(c, c * .8, 0, c, c, R);
+  if (dy) { g.addColorStop(0, 'rgba(255,255,255,.95)'); g.addColorStop(.7, 'rgba(243,248,254,.85)'); g.addColorStop(1, 'rgba(222,235,249,.85)'); }
+  else { g.addColorStop(0, 'rgba(32,66,116,.62)'); g.addColorStop(.62, 'rgba(12,29,56,.86)'); g.addColorStop(1, 'rgba(6,16,33,.95)'); }
+  x.fillStyle = g; x.beginPath(); x.arc(c, c, R, 0, 6.2832); x.fill();
+  // la ghiera con le lettere
+  x.lineWidth = L.bez - 3; x.strokeStyle = dy ? 'rgba(255,255,255,.5)' : 'rgba(120,160,215,.09)';
+  x.beginPath(); x.arc(c, c, R + L.bez / 2, 0, 6.2832); x.stroke();
+  x.lineWidth = 1; x.strokeStyle = skyInk(dy, '150,185,235') + (dy ? '.34)' : '.42)');
+  [R, R + L.bez - 1.5].forEach(function(r){ x.beginPath(); x.arc(c, c, r, 0, 6.2832); x.stroke(); });
+  // gli spicchi delle lettere e gli anelli dei giorni
+  var last = -1;
+  L.let.forEach(function(z){
+    var a = -Math.PI / 2 + z.a * 6.2832;
+    x.strokeStyle = skyInk(dy, '150,185,235') + (dy ? '.08)' : '.1)');
+    x.beginPath(); x.moveTo(c + Math.cos(a) * R * .16, c + Math.sin(a) * R * .16); x.lineTo(c + Math.cos(a) * R, c + Math.sin(a) * R); x.stroke();
+    x.strokeStyle = skyInk(dy, '150,185,235') + (dy ? '.4)' : '.5)');
+    x.beginPath(); x.moveTo(c + Math.cos(a) * R, c + Math.sin(a) * R); x.lineTo(c + Math.cos(a) * (R + L.bez - 2), c + Math.sin(a) * (R + L.bez - 2)); x.stroke();
+    var m = (z.a + z.b) / 2, w = m * 6.2832 * (R + L.bez / 2);
+    if (w - last < (L.nar ? 11 : 15)) return;
+    last = w;
+    var b = -Math.PI / 2 + m * 6.2832, rr = R + L.bez / 2;
+    x.save(); x.translate(c + Math.cos(b) * rr, c + Math.sin(b) * rr); x.rotate(b + Math.PI / 2 + (Math.sin(b) > .02 ? Math.PI : 0));
+    x.fillStyle = dy ? 'rgba(15,43,76,.8)' : 'rgba(214,228,246,.9)'; x.textAlign = 'center'; x.textBaseline = 'middle';
+    x.font = '600 ' + (L.nar ? 9.5 : 13) + 'px "Public Sans",system-ui,sans-serif'; x.fillText(z.ch, 0, .5); x.restore();
+  });
+  [7, 30, 60].forEach(function(d){
+    var r = R * Math.sqrt(d / L.win) * .985;
+    x.strokeStyle = skyInk(dy, '150,185,235') + (dy ? '.2)' : '.24)'); x.setLineDash([2, 4]);
+    x.beginPath(); x.arc(c, c, r, 0, 6.2832); x.stroke(); x.setLineDash([]);
+  });
+  x.strokeStyle = skyInk(dy, '150,185,235') + (dy ? '.3)' : '.34)');
+  x.beginPath(); x.moveTo(c - 6, c); x.lineTo(c + 6, c); x.moveTo(c, c - 6); x.lineTo(c, c + 6); x.stroke();
+  return k;
+}
+/* i nomi degli anelli stanno sopra i punti, su un fondino che li tiene leggibili */
+function rdRings(x, L){
+  var dy = L.day;
+  x.font = '600 ' + (L.nar ? 9 : 11) + 'px "Public Sans",system-ui,sans-serif'; x.textAlign = 'center'; x.textBaseline = 'middle';
+  [7, 30, 60].forEach(function(d){
+    var y = L.c + L.R * Math.sqrt(d / L.win) * .985, s = L.nar && d !== 30 ? d + T(' g', ' d') : d + T(' giorni', ' days'), w = x.measureText(s).width + 12, h = L.nar ? 14 : 18;
+    x.fillStyle = dy ? 'rgba(236,244,253,.94)' : 'rgba(12,28,52,.92)';
+    x.beginPath(); if (x.roundRect) x.roundRect(L.c - w / 2, y - h / 2, w, h, h / 2); else x.rect(L.c - w / 2, y - h / 2, w, h); x.fill();
+    x.fillStyle = dy ? 'rgba(61,87,117,1)' : 'rgba(169,189,211,1)'; x.fillText(s, L.c, y + .5);
+  });
+  x.textBaseline = 'alphabetic';
+}
+/* il fascio, dipinto una volta e poi solo girato: si spegne lungo ottanta gradi */
+function rdBeam(L){
+  var n = Math.round(L.R * 2), k = document.createElement('canvas'); k.width = k.height = n;
+  var x = k.getContext('2d'), im = x.createImageData(n, n), d = im.data, c = n / 2, rgb = L.day ? [31, 107, 184] : [120, 186, 255], mx = L.day ? 62 : 92, W = 1.4;
+  for (var j = 0; j < n; j++) for (var i = 0; i < n; i++) {
+    var dx = i + .5 - c, dy = j + .5 - c, r = Math.sqrt(dx * dx + dy * dy);
+    if (r > c - 1) continue;
+    var a = -Math.atan2(dy, dx); if (a < 0) a += 6.2832;          // quanto è rimasto indietro rispetto al fascio
+    if (a > W) continue;
+    var q = 1 - a / W, o = (j * n + i) * 4;
+    d[o] = rgb[0]; d[o + 1] = rgb[1]; d[o + 2] = rgb[2]; d[o + 3] = mx * q * q * (.45 + .55 * r / c) * Math.min(1, (c - 1 - r) / 1.5);
+  }
+  x.putImageData(im, 0, 0);
+  return k;
+}
+/* i nomi da mostrare: i cluster e gli acquisti più grandi, quanti ce ne stanno senza toccarsi */
+function rdNames(L){
+  var x = document.createElement('canvas').getContext('2d'), used = [], fs = L.nar ? 9.5 : 11.5;
+  x.font = '600 ' + fs + 'px "Public Sans",system-ui,sans-serif';
+  L.pts.forEach(function(p){ p.lab = null; });
+  L.pts.filter(function(p){ return (!RD.vis || RD.vis[p.k]) && (p.c.cluster || p.v >= 3e6 || RD.vis && RD.n < 60); })
+    .sort(function(a, b){ return rdRank(b) - rdRank(a); })
+    .some(function(p){
+      var w = x.measureText(p.k).width, bx = p.x + p.r + 4, by = p.y + fs * .35;
+      if (Math.hypot(bx + w - L.c, by - L.c) > L.R - 2) bx = p.x - p.r - 4 - w;
+      var b = [bx - 2, by - fs, w + 4, fs + 4];
+      if (used.some(function(u){ return b[0] < u[0] + u[2] && b[0] + b[2] > u[0] && b[1] < u[1] + u[3] && b[1] + b[3] > u[1]; })) return false;
+      used.push(b); p.lab = [bx, by];
+      return used.length >= (L.nar ? 26 : 70);
+    });
+}
+function rdRank(p){ return (p.c.cluster ? 1.2 : 0) + Math.log(p.v) / Math.LN10 + p.c.buyers * .12; }
+
+function rdPaint(x, L, still, now){
+  var dy = L.day, C = dy ? SKY_CD : SKY_C, S = L.S, lock = RD.pin || RD.hov;
+  x.clearRect(0, 0, S, S); x.drawImage(L.back, 0, 0, S, S);
+  if (!still) {
+    x.save(); x.translate(L.c, L.c); x.rotate(RD.ang); x.drawImage(L.beam, -L.R, -L.R, L.R * 2, L.R * 2);
+    x.strokeStyle = 'rgba(' + (dy ? '31,107,184,.7' : '170,214,255,.85') + ')'; x.lineWidth = 1.4;
+    x.beginPath(); x.moveTo(0, 0); x.lineTo(L.R, 0); x.stroke(); x.restore();
+  }
+  x.globalCompositeOperation = dy ? 'source-over' : 'lighter';
+  L.pts.forEach(function(p){
+    var on = !RD.vis || RD.vis[p.k], q = still ? .12 : ((RD.ang - p.a) % 6.2832 + 6.2832) % 6.2832 / 6.2832;
+    p.g = on ? (dy ? .46 : .36) + (dy ? .54 : .64) * Math.exp(-q * 4.4) : .06; p.q = q;
+    var r = p.r * 4.1 * (on && !still ? 1 + .5 * Math.exp(-q * 34) : 1);
+    x.globalAlpha = p.g; x.drawImage(skySprite(p.c.cluster ? 'gold' : 'dim', dy), p.x - r, p.y - r, r * 2, r * 2);
+  });
+  x.globalCompositeOperation = 'source-over'; x.globalAlpha = 1;
+  rdRings(x, L);
+  x.font = '600 ' + (L.nar ? 9.5 : 11.5) + 'px "Public Sans",system-ui,sans-serif'; x.textAlign = 'left';
+  var left = still ? (L.nar ? 9 : 22) : 0;
+  (still ? L.pts.filter(function(p){ return p.lab; }).sort(function(a, b){ return rdRank(b) - rdRank(a); }).slice(0, left) : L.pts).forEach(function(p){
+    if (!p.lab || p.k === lock) return;
+    var a = still ? .92 : RD.vis && RD.n < 60 ? .55 + .45 * Math.exp(-p.q * 5) : Math.max(0, 1 - p.q / .34);
+    if (a < .03) return;
+    x.globalAlpha = Math.min(1, a * 1.25);
+    x.fillStyle = dy ? 'rgba(255,255,255,.85)' : 'rgba(6,16,33,.7)'; x.fillText(p.k, p.lab[0] + .9, p.lab[1] + .9);
+    x.fillStyle = 'rgba(' + (p.c.cluster ? (dy ? '110,66,0' : '255,226,164') : (dy ? '26,58,98' : '214,230,252')) + ',1)'; x.fillText(p.k, p.lab[0], p.lab[1]);
+  });
+  x.globalAlpha = 1;
+  var p = lock && L.by[lock];
+  if (p) {                                                    // il mirino
+    var h = p.r + 8 + (still ? 0 : Math.sin(now / 260) * 1.2), e = 5.5;
+    x.strokeStyle = dy ? '#0f2b4c' : '#fff'; x.lineWidth = 1.8; x.beginPath();
+    [[-1, -1], [1, -1], [1, 1], [-1, 1]].forEach(function(s){
+      x.moveTo(p.x + s[0] * h, p.y + s[1] * (h - e)); x.lineTo(p.x + s[0] * h, p.y + s[1] * h); x.lineTo(p.x + s[0] * (h - e), p.y + s[1] * h);
+    });
+    x.stroke();
+  }
+}
+
+function rdTip(L){
+  var el = document.getElementById('rdtip'), k = RD.pin || RD.hov, p = k && L.by[k];
+  if (!el) return;
+  [].forEach.call(document.querySelectorAll('.rdl'), function(b){ b.classList.toggle('on', b.dataset.k === k); });
+  if (!p) { el.hidden = true; return; }
+  var c = p.c, w = c.who[0] || {};
+  el.innerHTML = '<b>' + esc(p.k) + '</b> <span>' + esc(c.name) + '</span>' +
+    '<p><i class="' + (c.cluster ? 'sg' : 'sw') + '"></i>' + (c.cluster ? T('Cluster: ', 'Cluster: ') : '') + c.buyers + (c.buyers === 1 ? T(' persona', ' person') : T(' persone', ' people')) +
+      (rdOdd(c) ? '' : ', ' + mny(c.value)) + '</p>' +
+    '<p>' + T('Ultimo acquisto ', 'Last purchase ') + esc(rdAgo(c)) + T(', il ', ', on ') + esc(day(c.last)) + '</p>' +
+    (w.who ? '<p>' + (c.buyers > 1 ? T('Il più grande: ', 'The largest: ') : '') + esc(w.who) + (w.role ? ', ' + esc(w.role) : '') + '</p>' : '') +
+    (rdOdd(c) ? '<p class="odd">' + esc(rdOddSay(c)) + '</p>' : '') +
+    (RD.pin ? (c.ours ? '<a href="#' + esc(c.t) + '">' + T('Apri la scheda di ', 'Open the page of ') + esc(c.t) + '</a>'
+      : '<a href="' + rdEdgar(c) + '" target="_blank" rel="noopener">' + T('I Form 4 alla SEC', 'The Form 4s at the SEC') + '</a>') : '');
+  el.hidden = false; el.classList.toggle('pin', !!RD.pin);
+  var W = el.parentNode.clientWidth, off = (W - L.S) / 2, w0 = el.offsetWidth, h0 = el.offsetHeight, x = off + p.x + 20, y = p.y - h0 / 2;
+  if (x + w0 > W) x = off + p.x - 20 - w0;
+  if (x < 0) { x = Math.max(0, Math.min(W - w0, off + p.x - w0 / 2)); y = p.y + 20 + h0 > L.S ? p.y - 20 - h0 : p.y + 20; }
+  el.style.left = x + 'px'; el.style.top = Math.max(0, Math.min(L.S - h0, y)) + 'px';
+}
+function rdEdgar(c){ return 'https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=' + encodeURIComponent(c.cik) + '&type=4'; }
+
+/* i filtri della tabella valgono anche per lo schermo */
+function rdFilter(){
+  var rows = radarRows(RADAR), all = rows.length === RADAR.companies.length;
+  RD.vis = null; RD.n = rows.length;
+  if (!all) { RD.vis = {}; rows.forEach(function(c){ RD.vis[rdKey(c)] = 1; }); }
+  if (RD.pin && RD.vis && !RD.vis[RD.pin]) RD.pin = null;
+  if (RQ.trim() && rows.length) RD.pin = rdKey(rows.filter(function(c){ return (c.t || '').toLowerCase() === RQ.trim().toLowerCase(); })[0] || (rows.length === 1 ? rows[0] : {})) || null;
+  if (RD.L) { rdNames(RD.L); RD.dirty = true; }
+}
+function rdMount(){
+  var cv = document.getElementById('rdcv'), box = cv && cv.parentNode;
+  if (!cv) return;
+  var x, L, seen = true, still = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches, last = 0, lk = '';
+  RD.hov = RD.pin = null;
+  function size(){
+    var S = Math.floor(Math.min(box.clientWidth, 720)); if (S < 120) return;
+    cv.style.width = cv.style.height = S + 'px';
+    x = skyCanvas(cv, S, S); L = RD.L = rdLay(S); L.back = rdBack(L); L.beam = rdBeam(L); rdFilter(); RD.dirty = true;
+  }
+  size();
+  if ('ResizeObserver' in window) new ResizeObserver(function(){ if (cv.isConnected && L && Math.abs(Math.floor(Math.min(box.clientWidth, 720)) - L.S) > 1) size(); }).observe(box);
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(function(){ if (L && cv.isConnected) { L.back = rdBack(L); rdNames(L); RD.dirty = true; } });
+  if ('IntersectionObserver' in window) new IntersectionObserver(function(e){ seen = e[0].isIntersecting; }).observe(cv);
+  requestAnimationFrame(function fr(now){
+    if (!cv.isConnected) return;
+    requestAnimationFrame(fr);
+    var dt = Math.min(60, now - (last || now)); last = now;
+    if (!L || !seen) return;
+    if (L.day !== skyIsDay()) { L.back = rdBack(L); L.beam = rdBeam(L); RD.dirty = true; }
+    var go = RD.run && !still, k = (RD.pin || '') + '|' + (RD.hov || '');
+    if (go) RD.ang = (RD.ang + dt / 9500 * 6.2832) % 6.2832;
+    if (k !== lk) { lk = k; rdTip(L); RD.dirty = true; }
+    if (!go && !RD.dirty) return;
+    RD.dirty = false; rdPaint(x, L, still, now);
+  });
+  function near(ev){
+    var q = cv.getBoundingClientRect(), mx = ev.clientX - q.left, my = ev.clientY - q.top, b = ev.pointerType === 'touch' ? 24 : 14, n = null;
+    L.pts.forEach(function(p){ if (RD.vis && !RD.vis[p.k]) return; var d = Math.hypot(p.x - mx, p.y - my) - p.r * .6; if (d < b) { b = d; n = p.k; } });
+    return n;
+  }
+  cv.onpointermove = function(ev){ if (ev.pointerType === 'touch' || RD.pin) return; RD.hov = near(ev); cv.style.cursor = RD.hov ? 'pointer' : ''; };
+  cv.onpointerleave = function(){ RD.hov = null; };
+  cv.onclick = function(ev){ var n = near(ev); RD.pin = n && n !== RD.pin ? n : null; };
+  [].forEach.call(document.querySelectorAll('.rdl'), function(b){
+    b.onpointerenter = b.onfocus = function(){ if (!RD.pin) RD.hov = b.dataset.k; };
+    b.onpointerleave = b.onblur = function(){ RD.hov = null; };
+    b.onclick = function(){
+      RD.pin = RD.pin === b.dataset.k ? null : b.dataset.k;
+      var q = cv.getBoundingClientRect();
+      if (RD.pin && (q.top < 0 || q.top > innerHeight * .6)) cv.scrollIntoView({ block: 'center', behavior: still ? 'auto' : 'smooth' });
+    };
+  });
+  var pb = document.getElementById('rdrun');
+  if (pb) { pb.hidden = still; pb.onclick = function(){ RD.run = !RD.run; rdRunLabel(pb); }; rdRunLabel(pb); }
+}
+function rdRunLabel(b){
+  b.innerHTML = '<svg width="12" height="12" viewBox="0 0 14 14" aria-hidden="true">' + (RD.run ? '<path d="M3 2h3v10H3zM8 2h3v10H8z" fill="currentColor"/>' : '<path d="M3 1.5v11l9-5.5z" fill="currentColor"/>') + '</svg>' +
+    (RD.run ? T('Ferma il fascio', 'Stop the beam') : T('Fai girare il fascio', 'Run the beam'));
+}
+document.addEventListener('keydown', function(e){ if (e.key === 'Escape' && RD.pin && document.getElementById('rdcv')) RD.pin = null; });
+
+function radarScope(r){
+  var cs = r.companies || [], n = function(f){ return cs.filter(f).length; }, wk = skyD(r.today) - 7;
+  var pills = [['tutte', T('Tutte', 'All'), cs.length], ['cluster', T('Cluster', 'Clusters'), n(function(c){ return c.cluster; })],
+    ['senior', T('Con un dirigente apicale', 'With a top executive'), n(function(c){ return c.senior; })],
+    ['sette', T('Ultimi 7 giorni', 'Last 7 days'), n(function(c){ return skyD(c.last) >= wk; })], ['nostre', T('Fra le ' + NCO() + ' seguite', 'Among the ' + NCO() + ' followed'), n(function(c){ return c.ours; })]];
+  var late = cs.filter(function(c){ return !rdOdd(c); }).sort(function(a, b){ return a.last < b.last ? 1 : a.last > b.last ? -1 : (b.cluster - a.cluster) || b.value - a.value; }).slice(0, 6);
+  return '<div class="card hero rdh"><div class="rdg"><div class="rdtop"><h1>' + T('Radar: tutto il mercato', 'Radar: the whole market') + hq('radar') + '</h1><p class="lead">' + T(
+      'Non solo le ' + NCO() + ' del sito: tutte le società americane in cui, negli ultimi ' + r.window + ' giorni, dirigenti e amministratori hanno comprato sul mercato per almeno ' + money(r.min_value) + '. Al centro c’è oggi.',
+      'Not just this site’s ' + NCO() + ': every US company where, in the last ' + r.window + ' days, officers and directors bought on the open market for at least ' + money(r.min_value) + '. The centre is today.') + '</p>' +
+    '<div class="evp rdf" role="group" aria-label="' + esc(T('Filtri', 'Filters')) + '">' + pills.map(function(p){
+      return '<button type="button" class="gf" data-rf="' + p[0] + '" aria-pressed="' + (p[0] === RF) + '">' + esc(p[1]) + ' <i>' + thN(p[2]) + '</i></button>'; }).join('') + '</div>' +
+    '<input id="rq" class="rdq" type="search" aria-label="' + esc(T('Cerca un ticker o un nome', 'Search a ticker or a name')) + '" placeholder="' + esc(T('Cerca un ticker o un nome', 'Search a ticker or a name')) + '" value="' + esc(RQ) + '"></div>' +
+    '<div class="rdbot"><h2 class="rdlh">' + T('Gli ultimi contatti', 'The latest contacts') + '</h2><div class="rdlist">' + late.map(function(c){
+      return '<button type="button" class="rdl" data-k="' + esc(rdKey(c)) + '"><time>' + esc(rdShort(c.last)) + '</time><span><b>' + esc(rdKey(c)) + '</b> ' + esc(c.name) + '</span>' +
+        '<em>' + (c.cluster ? '<i class="rdc" title="cluster"></i>' : '') + mny(c.value) + '</em></button>'; }).join('') + '</div></div>' +
+    '<div class="rdscope"><canvas id="rdcv" role="img" aria-label="' + esc(T('Schermo radar con ' + cs.length + ' aziende: più vicino al centro, più recente l’acquisto. Gli stessi dati sono nella tabella sotto.',
+      'Radar screen with ' + cs.length + ' companies: the closer to the centre, the more recent the purchase. The same data is in the table below.')) + '"></canvas><div class="skt" id="rdtip" hidden></div></div></div>' +
+    '<div class="rdk"><span><i class="kg"></i>' + T('cluster: tre o più persone in 30 giorni', 'cluster: three or more people within 30 days') + '</span><span><i class="kw"></i>' + T('uno o due compratori', 'one or two buyers') + '</span>' +
+      '<span>' + T('più grande, più soldi', 'bigger, more money') + '</span><span>' + T('in ordine alfabetico lungo il bordo', 'in alphabetical order around the rim') + '</span><button type="button" class="linkbtn" id="rdrun"></button></div>' +
+    '<p class="sub rdn">' + T('Dai file della SEC, letti ogni sera', 'From the SEC files, read every evening') + (r.through ? T(': depositi fino al ', ': filings up to ') + esc(day(r.through)) : '') +
+      (r.pending && r.last_q ? T(', ma mancano ancora ' + r.pending + ' giorni, che arrivano ai prossimi giri', ', but ' + r.pending + ' days are still missing and will come with the next runs') : '') + '. ' + T(
+      'Senza punteggio: fuori dalle ' + NCO() + ' non ci sono prezzi, short interest e call.', 'No score: outside the ' + NCO() + ' there are no prices, short interest or calls.') + '</p></div>';
 }
 
 function renderRadar(){
@@ -3673,43 +4210,27 @@ function renderRadar(){
     return;
   }
   var r = RADAR;
-  var pills = [['tutte', T('Tutte', 'All')], ['cluster', T('Solo cluster', 'Clusters only')],
-               ['senior', T('Con un dirigente apicale', 'With a top executive')], ['nostre', T('Solo quelle seguite', 'Followed only')]];
-  app.innerHTML = navBar('radar') +
-    '<div class="card hero"><h1>' + T('Radar: tutto il mercato', 'Radar: the whole market') + '' + hq('radar') + '</h1><p class="lead">' + T(
-      'Le ' + NCO() + ' aziende del sito sono una scelta. Qui ci sono tutte le società americane in cui, negli ultimi ' +
-      r.window + ' giorni, amministratori e dirigenti hanno comprato azioni sul mercato per almeno ' + money(r.min_value) +
-      ' in tutto. Prima i cluster, poi le aziende con più compratori.',
-      'The ' + NCO() + ' companies on this site are a selection. Here are all the US companies where, in the last ' +
-      r.window + ' days, directors and officers bought shares on the open market for at least ' + money(r.min_value) +
-      ' in all. Clusters first, then the companies with the most buyers.') + '</p>' + radarTiles(r) +
-    '<p class="sub">' + T(
-      'Dai file della SEC: i data set trimestrali dei Form 4 e, per i giorni dopo, l’indice giornaliero di EDGAR, ' +
-      'letto la sera. Il radar è quindi di ieri sera, non dell’ultima ora. Senza punteggio: le aziende fuori dalle ' +
-      NCO() + ' non hanno prezzi, short interest e call nel sistema.',
-      'From the SEC files: the quarterly Form 4 data sets and, for the days after, the EDGAR daily index, read in the ' +
-      'evening. So the radar is as of last night, not the last hour. No score: companies outside the ' + NCO() + ' have ' +
-      'no prices, short interest or calls in the system.') + '</p></div>' +
-    '<div class="card"><div class="evp" role="group" aria-label="' + esc(T('Filtri', 'Filters')) + '">' + pills.map(function(p){
-      return '<button type="button" class="gf" data-rf="' + p[0] + '" aria-pressed="' + (p[0] === RF) + '">' + esc(p[1]) + '</button>';
-    }).join('') + '</div>' +
-    '<div class="field" style="margin-top:12px;max-width:340px"><input id="rq" type="search" placeholder="' +
-      esc(T('Cerca un ticker o un nome', 'Search a ticker or a name')) + '" value="' + esc(RQ) + '"></div>' +
+  RD.pin = RD.hov = null;
+  app.innerHTML = navBar('radar') + radarScope(r) +
+    '<div class="card"><h2>' + T('L’elenco completo', 'The full list') + '</h2><p class="sub">' + T(
+      'Prima i cluster, poi le aziende con più compratori. I filtri dello schermo valgono anche qui; tocca una riga per i dettagli.',
+      'Clusters first, then the companies with the most buyers. The screen’s filters apply here too; tap a row for details.') + '</p>' +
     '<div id="rdt">' + radarTable(r) + '</div>' +
     '<p class="sub" style="margin-top:12px">' + T(
       'Un cluster è di almeno tre persone diverse entro 30 giorni. Contano gli acquisti sul mercato (codice P) a un ' +
       'prezzo di almeno ' + money(r.min_price) + ' per azione. Chi possiede più del 10% senza essere amministratore o ' +
-      'dirigente (spesso un fondo) si mostra a parte e non porta un’azienda nel radar. Tocca una riga per i dettagli.',
+      'dirigente (spesso un fondo) si mostra a parte e non porta un’azienda nel radar.',
       'A cluster is at least three different people within 30 days. Open-market purchases (code P) count, at a price ' +
       'of at least ' + money(r.min_price) + ' a share. Owners of more than 10% who are not directors or officers (often ' +
-      'a fund) are shown apart and do not bring a company onto the radar. Tap a row for details.') + '</p></div>';
-  radarMount();
+      'a fund) are shown apart and do not bring a company onto the radar.') + '</p></div>';
+  radarMount(); rdMount();
 }
 
 function radarMount(){
   var redraw = function(){
     var box = document.getElementById('rdt');
     if (box) { box.innerHTML = radarTable(RADAR); radarRowsMount(); }
+    rdFilter();
   };
   [].forEach.call(app.querySelectorAll('[data-rf]'), function(b){
     b.addEventListener('click', function(){
@@ -3869,8 +4390,8 @@ function renderBacktest(){
   var bt = IDX.backtest;
   if (!bt) {
     app.innerHTML = navBar('backtest') + '<div class="card"><h1>' + T('Backtest', 'Backtest') +
-      '</h1><p class="lead">' + T('Non ci sono ancora abbastanza acquisti con 60 giorni ' +
-      'trascorsi per dire qualcosa.', 'There are not yet enough purchases with 60 days elapsed ' +
+      '</h1><p class="lead">' + T('Non ci sono ancora abbastanza acquisti con 60 sedute ' +
+      'trascorse per dire qualcosa.', 'There are not yet enough purchases with 60 sessions elapsed ' +
       'to say anything.') + '</p></div>' + thCard() + fwdCard();
     thMount();
     return;
@@ -3892,12 +4413,12 @@ function renderBacktest(){
     '<div class="card hero"><h1>' + T('Quello che i dati dicono', 'What the data says') +
     '' + hq('bt') + '</h1><p class="lead">' + T(
       'Ogni acquisto di un insider ' + (bt.since ? 'da ' + monthYear(bt.since) : 'disponibile') +
-      ', misurato dopo ' + h + ' giorni contro il suo settore, e contato una volta per campagna. Un ' +
+      ', misurato dopo ' + h + ' sedute (circa tre mesi) contro il suo settore, e contato una volta per campagna. Un ' +
       'insider che compra dieci volte in tre settimane non dà dieci prove: le sue misure coprono quasi ' +
       'lo stesso periodo di borsa. Gli acquisti dello stesso titolo entro ' + bt.days + ' giorni dal ' +
       'primo sono una campagna sola.',
       'Every insider purchase ' + (bt.since ? 'since ' + monthYear(bt.since) : 'available') +
-      ', measured after ' + h + ' days against its own sector, and counted once per campaign. An ' +
+      ', measured after ' + h + ' sessions (about three months) against its own sector, and counted once per campaign. An ' +
       'insider who buys ten times in three weeks does not give ten pieces of evidence: the measurements ' +
       'cover almost the same stretch of market. Purchases of the same stock within ' + bt.days +
       ' days of the first are one campaign.') + '</p>' + historyNote() +
@@ -3906,7 +4427,7 @@ function renderBacktest(){
                isC ? T('da ' + a.ep + ' episodi e ' + a.n + ' acquisti', 'from ' + a.ep + ' episodes and ' + a.n + ' purchases')
                    : T(a.n + ' firme in tutto', a.n + ' signatures in all')) +
       statTile(Math.round(a.pos / k * 100) + '%', T('in guadagno', 'in the money'),
-               T('dopo ' + h + ' giorni', 'after ' + h + ' days')) +
+               T('dopo ' + h + ' sedute', 'after ' + h + ' sessions')) +
       statTile(sg(a.med, 1) + '%', T('rendimento mediano', 'median return'),
                T('contro il settore', 'against the sector')) +
       statTile(sg(a.avg, 1) + '%', T('rendimento medio', 'average return'),
@@ -3931,7 +4452,7 @@ function renderBacktest(){
       'November it also looks at how the latest results went. These are the numbers the rules produce ' +
       'on this universe, counted per campaign; the card below derives from them the bonuses the ' +
       'formula uses now.') + '</p>' +
-    '<div class="scroll"><table><thead><tr><th>' + T('Gruppo', 'Group') + '</th>' +
+    '<div class="scroll"><table data-rt=""><thead><tr><th>' + T('Gruppo', 'Group') + '</th>' +
     '<th class="num">' + T('Campagne', 'Campaigns') + '</th>' +
     '<th class="num">' + T('Episodi', 'Episodes') + '</th>' +
     '<th class="num">' + T('Acquisti', 'Purchases') + '</th>' +
@@ -3993,7 +4514,7 @@ function renderBacktest(){
       'Non è il backtest del punteggio. La guidance all’indietro manca per quasi tutte le aziende: ' +
       'ricostruire il punteggio storico vorrebbe dire inventarla.',
       'Non è una strategia. Non ci sono costi, slittamenti di prezzo, dimensione delle posizioni ' +
-      'né regole di uscita diverse dai ' + h + ' giorni fissi.',
+      'né regole di uscita diverse dalle ' + h + ' sedute fisse.',
       'Non è un campione grande. ' + k + ' campagne indipendenti' +
       (bt.since ? ' da ' + monthYear(bt.since) : '') + ' in ' + ((IDX.companies || []).length) +
       ' aziende: abbastanza per farsi ' +
@@ -4004,7 +4525,7 @@ function renderBacktest(){
       'It is not a backtest of the score. Past guidance is missing for almost every company: ' +
       'rebuilding the historical score would mean inventing it.',
       'It is not a strategy. There are no costs, no slippage, no position sizing and no exit rule ' +
-      'other than the fixed ' + h + ' days.',
+      'other than the fixed ' + h + ' sessions.',
       'It is not a large sample. ' + k + ' independent campaigns' +
       (bt.since ? ' since ' + monthYear(bt.since) : '') + ' across ' + ((IDX.companies || []).length) +
       ' companies: enough to form a ' +
@@ -4094,7 +4615,7 @@ function renderList(){
                (withBuy.length === 1 ? ' has' : ' have') + ' insider purchases in the last 90 days, ' +
                clusters.length + (clusters.length === 1 ? ' has' : ' have') + ' a cluster.')) +
       '</p></div></div>' +
-      '<div class="scroll"><table><thead><tr>' +
+      '<div class="scroll"><table data-rt="k2 w3 n3"><thead><tr>' +
         sortTh('ticker', T('Azienda', 'Company')) +
         sortTh('score', T('Punteggio', 'Score'), 'num') +
         '<th class="hide-s">' + T('Lettura', 'Reading') + '</th>' +
@@ -4200,18 +4721,18 @@ function memoInsider(d){
     if (big.is_senior) p.push(T(' È un dirigente apicale, e la formula lo conta come tale.',
                                 ' They are a top executive, and the formula counts that.'));
     if (tr && tr.n && !trackOn()) {
-      p.push(' ' + T('I suoi acquisti passati rendono in media ' + sg(tr.avg, 1) + '% a 60 giorni contro il settore, su ' + tr.n +
+      p.push(' ' + T('I suoi acquisti passati rendono in media ' + sg(tr.avg, 1) + '% a 60 sedute contro il settore, su ' + tr.n +
         (tr.n === 1 ? ' caso' : ' casi') + '. Non cambia il peso di questo acquisto: chi ha comprato bene in passato non fa meglio dopo ' +
-        '(pagina <a href="#insider">Insider</a>).', 'Their past purchases return ' + sg(tr.avg, 1) + '% on average over 60 days against the ' +
+        '(pagina <a href="#insider">Insider</a>).', 'Their past purchases return ' + sg(tr.avg, 1) + '% on average over 60 sessions against the ' +
         'sector, across ' + tr.n + (tr.n === 1 ? ' case' : ' cases') + '. It does not change the weight of this purchase: those who bought ' +
         'well before do no better afterwards (<a href="#insider">Insiders</a> page).') + src(1));
     } else if (tr && tr.n) {
       var worse = tr.mult < 1;
       p.push(' ' + T('I suoi acquisti passati rendono in media ' + sg(tr.avg, 1) +
-        '% a 60 giorni contro il settore, su ' + tr.n + (tr.n === 1 ? ' caso' : ' casi') +
+        '% a 60 sedute contro il settore, su ' + tr.n + (tr.n === 1 ? ' caso' : ' casi') +
         ': il peso di questo acquisto viene ' + (worse ? 'ridotto' : 'aumentato') +
         ' (×' + nu(tr.mult) + ').',
-        'Their past purchases return ' + sg(tr.avg, 1) + '% on average over 60 days against the ' +
+        'Their past purchases return ' + sg(tr.avg, 1) + '% on average over 60 sessions against the ' +
         'sector, across ' + tr.n + (tr.n === 1 ? ' case' : ' cases') + ': the weight of this ' +
         'purchase is ' + (worse ? 'cut' : 'raised') + ' (×' + nu(tr.mult) + ').') + src(1));
     }
@@ -4445,6 +4966,31 @@ function lineChart(pts, fmt, label){
     '</svg>';
 }
 
+/* il tono di questa call in mezzo a quello di tutte le altre: un punto per azienda, uno sopra l'altro */
+function toneScale(d){
+  var c = (d.calls || [])[d.calls.length - 1], tk = d.company.ticker, rs = seasonRows(); if (!c || c.tone == null) return '';
+  var nar = (window.innerWidth || 1000) < 640, W = nar ? 380 : 980, L = nar ? 8 : 14, bin = 2, two = nar ? 1 : 2, st = (W - 2 * L) / 80, r = Math.min(4.8, st * bin * .43);
+  var X = function(v){ return L + (Math.max(20, Math.min(100, v)) - 20) * st; }, by = {}, mx = 0;
+  rs.forEach(function(x){ if (x[0] !== tk) { var k = Math.round(x[3] / bin) * bin; mx = Math.max(mx, Math.ceil((by[k] = by[k] || []).push(x) / two)); } });
+  var top = 44, base = top + Math.max(5, mx) * r * 2.3 + 6, H = base + 38, mine = X(c.tone);
+  var dots = Object.keys(by).map(function(k){
+    return by[k].map(function(x, i){ return '<circle cx="' + (X(+k) + (two < 2 ? 0 : (i % 2 ? 1 : -1) * r * 1.13)).toFixed(1) + '" cy="' + (base - 6 - r - Math.floor(i / two) * r * 2.3).toFixed(1) + '" r="' + r.toFixed(2) + '" fill="' + tone(x[3]) + '"><title>' + esc(x[0] + ', ' + T('tono ', 'tone ') + x[3]) + '</title></circle>'; }).join(''); }).join('');
+  var ax = [20, 40, 60, 80, 100].map(function(v){ return '<line x1="' + X(v) + '" x2="' + X(v) + '" y1="' + base + '" y2="' + (base + 5) + '" stroke="var(--axis)"/>' +
+    '<text x="' + X(v) + '" y="' + (base + 19) + '" text-anchor="' + (v === 20 ? 'start' : v === 100 ? 'end' : 'middle') + '">' + v + '</text>'; }).join('');
+  var txw = String(tk).length * 9 + 44, lx = Math.max(txw / 2 + 2, Math.min(W - txw / 2 - 2, mine));
+  var below = rs.filter(function(x){ return x[0] !== tk && x[3] < c.tone; }).length, n = rs.filter(function(x){ return x[0] !== tk; }).length;
+  var g = callGroups().filter(function(g){ return g.rows.some(function(x){ return x[0] === tk; }); })[0], md = g && g.rows.length > 4 ? Math.round(median(g.rows.map(function(x){ return x[3]; }))) : null;
+  var tri = '<svg width="10" height="9" viewBox="0 0 10 8" aria-hidden="true"><path d="M5 0L0 8h10z" fill="var(--ink2)"/></svg>';
+  var say = n ? T('Più ottimista di <b>' + below + '</b> aziende su ' + n + '.', 'More upbeat than <b>' + below + '</b> companies out of ' + n + '.') +
+    (md != null ? ' ' + T('Nel suo settore, ' + esc(txt(g.name)) + ', la mediana è <b>' + md + '</b> ' + tri + '.', 'In its sector, ' + esc(txt(g.name)) + ', the median is <b>' + md + '</b> ' + tri + '.') : '') : '';
+  return '<div class="tns"><svg viewBox="0 0 ' + W + ' ' + H.toFixed(0) + '" role="img" aria-label="' + esc(T('Tono ' + c.tone + ' su 100, più alto di ' + below + ' aziende su ' + n, 'Tone ' + c.tone + ' out of 100, higher than ' + below + ' companies out of ' + n)) + '">' +
+      '<g class="tnd">' + dots + '</g><line x1="' + L + '" x2="' + (W - L) + '" y1="' + base + '" y2="' + base + '" stroke="var(--axis)"/>' + ax +
+      (md != null ? '<path d="M' + X(md) + ' ' + (base + 1) + 'l-5 8h10z" fill="var(--ink2)"/>' : '') +
+      '<line x1="' + mine + '" x2="' + mine + '" y1="30" y2="' + (base + 1) + '" stroke="var(--ink)" stroke-width="2"/><circle cx="' + mine + '" cy="' + base + '" r="5.5" fill="' + tone(c.tone) + '" stroke="var(--ink)" stroke-width="2"/>' +
+      '<rect x="' + (lx - txw / 2) + '" y="4" width="' + txw + '" height="26" rx="7" fill="var(--ink)"/><text class="tnl" x="' + lx + '" y="22" text-anchor="middle">' + esc(tk) + ' <tspan>' + c.tone + '</tspan></text></svg>' +
+    '<div class="tnk"><span>' + T('più cupo', 'gloomier') + '</span><p>' + say  + '</p><span>' + T('più ottimista', 'more upbeat') + '</span></div></div>';
+}
+
 /* tono delle call, una barra per trimestre */
 function toneBars(calls){
   return '<div class="bars">' + calls.map(function(c){
@@ -4473,7 +5019,7 @@ function gaugeCount(v){
 
 function paneOverview(d){
   var s = d.score || {};
-  return cascade(s) + analogCard(d) + '<div class="card"><h2>' + T('Come si compone', 'How it adds up') + '' + hq('composizione') + '</h2><p class="sub">' +
+  return whyCard(s) + analogCard(d) + '<div class="card"><h2>' + T('Come si compone', 'How it adds up') + '' + hq('composizione') + '</h2><p class="sub">' +
     T('I pesi si ridistribuiscono sulle voci disponibili.',
       'The weights are redistributed over the inputs that are available.') + '</p>' +
     '<ul class="subs">' + (s.subs || []).map(function(x, i){
@@ -4510,12 +5056,12 @@ function paneInsider(d){
     : '';
   return (Object.keys(tracks).length
     ? '<div class="card"><h2>' + T('Storico dei compratori', 'Buyers’ track record') + '' + hq('compratori') + '</h2>' +
-      '<p class="sub">' + T('Rendimento a 60 giorni dopo i loro acquisti passati, rispetto al settore. ' +
+      '<p class="sub">' + T('Rendimento nelle 60 sedute dopo i loro acquisti passati, rispetto al settore. ' +
         'Il moltiplicatore conta le campagne, non i singoli acquisti: dieci compere in tre settimane ' +
         'sono una prova sola.',
-        'Return over the 60 days after their past purchases, against the sector. The multiplier counts ' +
+        'Return over the 60 sessions after their past purchases, against the sector. The multiplier counts ' +
         'campaigns, not individual purchases: ten buys in three weeks are one piece of evidence.') + '</p>' +
-      '<div class="scroll"><table><thead><tr><th>' + T('Insider', 'Insider') + '</th>' +
+      '<div class="scroll"><table data-rt="K5"><thead><tr><th>' + T('Insider', 'Insider') + '</th>' +
       '<th class="num">' + T('Acquisti', 'Purchases') + '</th>' +
       '<th class="num">' + T('Positivi', 'Positive') + '</th>' +
       '<th class="num">' + T('Medio', 'Average') + '</th>' +
@@ -4537,7 +5083,7 @@ function paneInsider(d){
       'The last ' + tx.length + ' of the ' + nTx + ' transactions of the last two years ' +
         '(the calculations use all the history available, up to ten years). ' +
         'The right-hand column says why a transaction counts or not.') + '</p>' + filling +
-    (tx.length ? '<div class="scroll"><table><thead><tr><th>' + T('Data', 'Date') + '</th>' +
+    (tx.length ? '<div class="scroll"><table data-rt="k3 w2 n2 w4 n4"><thead><tr><th>' + T('Data', 'Date') + '</th>' +
       '<th>' + T('Insider', 'Insider') + '</th><th class="num">' + T('Valore', 'Value') + '</th>' +
       '<th>' + T('Lettura', 'Reading') + '</th></tr></thead><tbody>' +
       tx.map(function(t){
@@ -4583,14 +5129,14 @@ function paneCalls(d){
   return '<div class="card"><h2>' + T('Tono delle call', 'Tone of the calls') + '' + hq('tono') + '</h2><p class="sub">' +
     T('Da 0 a 100, estratto dal linguaggio del management. Non è il prezzo: è come parlano.',
       'From 0 to 100, extracted from how management speaks. Not the price: the words.') + '</p>' +
-    toneBars(calls) +
+    toneScale(d) + (calls.length > 1 ? toneBars(calls) : '') +
     (last.tone_why ? '<p class="sub" style="margin-top:14px"><b>' + esc(qLabel(last.quarter)) +
       '</b> — ' + esc(txt(last.tone_why)) + '</p>' : '') + '</div>' +
 
     '<div class="card"><h2>' + T('Guidance dell’ultima call', 'Guidance in the latest call') +
     '' + hq('guidance') + '</h2><p class="sub">' + esc(qLabel(last.quarter)) +
     (last.call_date ? ' · ' + esc(day(last.call_date)) : '') + '</p>' +
-    '<div class="scroll"><table><thead><tr><th>' + T('Voce', 'Item') + '</th>' +
+    '<div class="scroll"><table data-rt="k3 h w2 n2"><thead><tr><th>' + T('Voce', 'Item') + '</th>' +
     '<th>' + T('Valore', 'Value') + '</th><th>' + T('Direzione', 'Direction') + '</th></tr></thead><tbody>' +
     (last.guidance || []).map(function(g){
       return '<tr style="cursor:default"><td>' + esc(txt(g.metric)) + '</td>' +
@@ -4773,6 +5319,7 @@ function renderDetail(d){
 
   document.getElementById('bk').addEventListener('click', function(){ location.hash = 'aziende'; });
   pxBind();
+  if (TAB === 'panoramica') whyMount(s);
   if (GANIM !== co.ticker) { GANIM = co.ticker; gaugeCount(s.value); }
   histMount(co.ticker);
   document.getElementById('prt').addEventListener('click', function(){
@@ -4828,28 +5375,26 @@ function cmpHead(d){
     '<div class="nm">' + T('copertura ', 'coverage ') + (s.covered_pct || 0) + '%' + '</div></div>';
 }
 
-/* Due punteggi vicini non sono un ordinamento: quasi tutte le aziende stanno
-   fra 45 e 60, quindi la riga che conta non e' il totale ma dove si separano. */
-function cmpRows(a, b){
-  var byId = {}, order = [];
-  (a.score.subs || []).forEach(function(x){ byId[x.id] = [x, null]; order.push(x.id); });
-  (b.score.subs || []).forEach(function(x){
-    if (byId[x.id]) byId[x.id][1] = x;
-    else { byId[x.id] = [null, x]; order.push(x.id); }
-  });
-  return order.map(function(id){
-    var x = byId[id][0], y = byId[id][1];
-    var nm = txt((x || y).name), w = (x || y).w;
-    var gap = (x && y && x.v != null && y.v != null) ? x.v - y.v : null;
-    var cell = function(z){
-      return '<td class="num">' + (z && z.v != null ? z.v : '—') + '</td>' +
-             '<td>' + (z ? meterBar(z.v, 0, 'm-cmp') : '') + '</td>';
-    };
-    return '<tr style="cursor:default"><td><b>' + esc(nm) + '</b>' +
-      '<div class="nm">' + w + '%</div></td>' + cell(x) + cell(y) +
-      '<td class="num" style="color:' + (gap > 0 ? 'var(--bull2)' : gap < 0 ? 'var(--bear2)' : 'inherit') +
-      '">' + (gap === null ? '—' : sg(gap, 0)) + '</td></tr>';
-  }).join('');
+/* due aziende sulla stessa scala, voce per voce: la riga che conta è la più lunga, e sta in cima */
+function cmpDumb(a, b){
+  var by = {}, ord = [], A = a.company.ticker, B = b.company.ticker;
+  [a, b].forEach(function(d, k){ (d.score.subs || []).forEach(function(x){ if (!by[x.id]) { by[x.id] = [null, null]; ord.push(x.id); } by[x.id][k] = x; }); });
+  var rs = ord.map(function(id){ var p = by[id], x = p[0], y = p[1], u = x && x.v != null ? x.v : null, v = y && y.v != null ? y.v : null;
+    return { n: txt((x || y).name), w: (x || y).w, u: u, v: v, g: u != null && v != null ? u - v : null }; });
+  rs.sort(function(p, q){ return (q.g == null ? -1 : Math.abs(q.g)) - (p.g == null ? -1 : Math.abs(p.g)) || q.w - p.w; });
+  var t = rs[0], dot = function(v, c){ return v == null ? '' : '<i class="d ' + c + '" style="left:' + v + '%"></i>'; };
+  var num = function(v, left){ return v == null ? '' : '<em style="' + (left ? 'right:' + (100 - v) : 'left:' + v) + '%" class="' + (left ? 'l' : '') + '">' + v + '</em>'; };
+  return (t && t.g ? '<p class="dbs">' + T('Si separano di più su <b>' + esc(t.n) + '</b>: ' + esc(A) + ' ' + t.u + ', ' + esc(B) + ' ' + t.v + '.',
+      'They differ most on <b>' + esc(t.n) + '</b>: ' + esc(A) + ' ' + t.u + ', ' + esc(B) + ' ' + t.v + '.') + '</p>' : '') +
+    '<div class="dbl"><div class="dbr h"><div class="dbk"><span><i class="d a"></i>' + esc(A) + '</span><span><i class="d b"></i>' + esc(B) + '</span></div>' +
+      '<div class="dba" aria-hidden="true"><span>0</span><span>50</span><span>100</span></div><span class="dbg">' + T('Scarto', 'Gap') + '</span></div>' +
+    rs.map(function(r){
+      var lo = Math.min(r.u, r.v), hi = Math.max(r.u, r.v), both = r.g != null;
+      return '<div class="dbr"><div><b>' + esc(r.n) + '</b><small>' + T('pesa ', 'weighs ') + r.w + '%</small></div>' +
+        '<div class="dbt" role="img" aria-label="' + esc(A + ' ' + (r.u == null ? '—' : r.u) + ', ' + B + ' ' + (r.v == null ? '—' : r.v)) + '">' +
+          (both && !r.g ? dot(r.u, 'a b') + num(r.u) : (both ? '<i class="ln" style="left:' + lo + '%;width:' + (hi - lo) + '%"></i>' : '') + dot(r.v, 'b') + dot(r.u, 'a') +
+          num(r.u, both && r.u < r.v) + num(r.v, both && r.v < r.u)) + '</div>' +
+        '<span class="dbg">' + (both ? (r.g ? sg(r.g, 0) : '<small>' + T('uguali', 'same') + '</small>') : '<small>' + T('manca un dato', 'missing data') + '</small>') + '</span></div>'; }).join('') + '</div>';
 }
 
 function renderCompare(){
@@ -4886,12 +5431,7 @@ function renderCompare(){
     var a = r[0], b = r[1], box = document.getElementById('cmp');
     if (!box) return;
     box.innerHTML = '<div class="cmp">' + cmpHead(a) + cmpHead(b) + '</div>' +
-      '<div class="scroll" style="margin-top:18px"><table><thead><tr>' +
-        '<th>' + T('Voce', 'Input') + '</th>' +
-        '<th class="num" colspan="2">' + esc(a.company.ticker) + '</th>' +
-        '<th class="num" colspan="2">' + esc(b.company.ticker) + '</th>' +
-        '<th class="num">' + T('Scarto', 'Gap') + '</th>' +
-      '</tr></thead><tbody>' + cmpRows(a, b) + '</tbody></table></div>' +
+      cmpDumb(a, b) +
       '<p class="sub" style="margin-top:12px">' + T(
         'Lo scarto è il punteggio di ' + esc(a.company.ticker) + ' meno quello di ' +
           esc(b.company.ticker) + ', voce per voce. Una voce che manca a una delle due non ' +
@@ -5035,7 +5575,7 @@ function pfYears(v){
     var wd = Math.min(50, Math.abs(x) / mx * 50);
     return '<span class="pfbar"><i style="' + (x >= 0 ? 'left:50%;background:var(--bull)' : 'right:50%;background:var(--bear)') +
       ';width:' + wd.toFixed(1) + '%"></i></span>'; };
-  return '<div class="scroll"><table class="pfy"><thead><tr><th>' + T('Anno', 'Year') + '</th><th class="num">' +
+  return '<div class="scroll"><table data-rt="K5 x6" class="pfy"><thead><tr><th>' + T('Anno', 'Year') + '</th><th class="num">' +
     T('Portafoglio', 'Portfolio') + '</th><th class="num hide-s">' + T('Coperto', 'Hedged') + '</th><th class="num">S&amp;P 500</th>' +
     '<th class="num">' + T('Differenza', 'Difference') + '</th><th class="hide-s" style="width:28%"></th></tr></thead><tbody>' +
     ys.map(function(y){
@@ -5050,7 +5590,7 @@ function pfOpen(v){
   var o = (v.now || {}).open || [];
   if (!o.length) return '<p class="sub">' + T('Oggi la regola non ha titoli in portafoglio: i soldi sono fermi.',
     'Today the rule holds no stocks: the money sits idle.') + '</p>';
-  return '<div class="scroll"><table class="pfo"><thead><tr><th>' + T('Titolo', 'Stock') + '</th><th>' + T('Comprato', 'Bought') +
+  return '<div class="scroll"><table data-rt="k4 w6 n6" class="pfo"><thead><tr><th>' + T('Titolo', 'Stock') + '</th><th>' + T('Comprato', 'Bought') +
     '</th><th class="num">' + T('Mancano', 'Left') + '</th><th class="num">' + T('Finora', 'So far') + '</th><th class="num hide-s">' +
     T('Contro il settore', 'Vs sector') + '</th><th class="hide-s">' + T('Il segnale', 'The signal') + '</th></tr></thead><tbody>' +
     o.map(function(p, i){
@@ -5362,7 +5902,7 @@ function pplTable(){
   var th = function(k, lab, cls){ return '<th class="' + (cls || '') + '"><button class="srt' + (PPLQ.sort === k ? ' on' : '') +
     '" data-s="' + k + '">' + lab + (PPLQ.sort === k ? ' ↓' : '') + '</button></th>'; };
   return '<p class="sub">' + T(ps.length + ' persone', ps.length + ' people') + '</p>' +
-    '<div class="scroll"><table class="ppl"><thead><tr><th>' + T('Insider', 'Insider') + '</th><th class="hide-s">' + T('Aziende', 'Companies') + '</th>' +
+    '<div class="scroll"><table data-rt="K5" class="ppl"><thead><tr><th>' + T('Insider', 'Insider') + '</th><th class="hide-s">' + T('Aziende', 'Companies') + '</th>' +
     th('nc', T('Campagne', 'Campaigns'), 'num') + th('avg', T('Media', 'Average'), 'num') +
     th('score', T('Prudente', 'Shrunk'), 'num') + th('total', T('Comprato', 'Bought'), 'num hide-s') +
     th('last', T('Ultimo', 'Latest'), 'hide-s') + '</tr></thead><tbody>' +
@@ -5562,7 +6102,7 @@ function renderPerson(k){
       personChart(p) + '</div>' +
       '<div class="card"><h2>' + T('Gli acquisti', 'The purchases') + '</h2><p class="sub">' + T('«Dopo 60 sedute» è il titolo meno il suo ' +
         'settore nelle 60 sedute dopo l’acquisto.', '“After 60 sessions” is the stock minus its sector over the 60 sessions after the purchase.') +
-        '</p><div class="scroll"><table class="ptx"><thead><tr><th>' + T('Data', 'Date') +
+        '</p><div class="scroll"><table class="ptx"' + (p.co.length > 1 ? ' data-rt="k3 g2"' : '') + '><thead><tr><th>' + T('Data', 'Date') +
         '</th><th' + (p.co.length === 1 ? ' class="hide-s"' : '') + '>' + T('Azienda', 'Company') + '</th><th class="num">' + T('Importo', 'Amount') + '</th><th class="num">' +
         T('Dopo 60 sedute', 'After 60 sessions') + '</th></tr></thead><tbody>' +
         rows.map(function(r){
@@ -5618,11 +6158,27 @@ var HELP = [
      'the address into a feed reader or a service that emails you each new item. The alert arrives at the first update after the Form 4 is ' +
      'filed, within an hour on weekdays.']],
   ['radar', 'home', ['Radar: tutto il mercato', 'Tutte le società americane, anche fuori dalle 400 seguite, in cui negli ultimi 90 giorni ' +
-     'amministratori e dirigenti hanno comprato azioni sul mercato. Viene dai file della SEC letti ogni sera, quindi è aggiornato a ieri sera. ' +
-     'Le aziende fuori dalle 400 non hanno punteggio: mancano prezzi, short interest e call.'],
+     'amministratori e dirigenti hanno comprato azioni sul mercato. Il centro dello schermo è oggi, il bordo novanta giorni fa: più un punto è vicino ' +
+     'al centro, più l’acquisto è recente. Lungo il bordo le aziende sono in ordine alfabetico, quindi si trovano come in un dizionario. L’oro è un ' +
+     'cluster, cioè tre o più persone in 30 giorni; la grandezza sono i soldi. Il fascio che gira accende i nomi uno spicchio alla volta e si può ' +
+     'fermare. Tocca un punto per i dettagli. «Da verificare» vuol dire che nel modulo c’è un importo impossibile, quasi sempre un errore di chi l’ha ' +
+     'compilato. Viene dai file della SEC letti ogni sera. Le aziende fuori dalle 400 non hanno punteggio: mancano prezzi, short interest e call.'],
     ['Radar: the whole market', 'All US companies, including those outside the 400 followed, where directors and officers bought shares on ' +
-     'the open market in the last 90 days. It comes from the SEC files read every evening, so it is as of last night. Companies outside the ' +
-     '400 have no score: prices, short interest and calls are missing.']],
+     'the open market in the last 90 days. The centre of the screen is today, the rim ninety days ago: the closer a dot is to the centre, the more ' +
+     'recent the purchase. Around the rim the companies are in alphabetical order, so you find them as in a dictionary. Gold is a cluster, three or ' +
+     'more people within 30 days; size is money. The rotating beam lights up the names one slice at a time and can be stopped. Tap a dot for details. ' +
+     '“To check” means the form states an impossible amount, almost always a filing error. It comes from the SEC files read every evening. Companies ' +
+     'outside the 400 have no score: prices, short interest and calls are missing.']],
+  ['demo', 'home', ['La demo e le sei domande', 'Le sei domande della home sono scorciatoie: ognuna porta alla pagina che risponde, con accanto il numero di oggi. ' +
+     'La demo è il sito che si presenta da solo, in due minuti. Non è un filmato: apre le pagine vere, con i dati di oggi, e fa quello che ' +
+     'faresti tu. Si apre dal pulsante «Demo» in alto, o con l’indirizzo che finisce in #demo, che si può mandare a chi non conosce il sito. Si ferma con ' +
+     'la barra spaziatrice o toccando la pagina, si va avanti e indietro con le frecce, si esce con Esc restando dove si è arrivati. Con «Un passo alla ' +
+     'volta» aspetta te: è il modo giusto per presentarla a voce.'],
+    ['The demo and the six questions', 'The six questions on the home page are shortcuts: each leads to the page that answers it, with today’s number beside it. ' +
+     'The demo is the site introducing itself, in two minutes. It is not a video: it opens the real pages, with today’s data, and does what you would do. ' +
+     'It opens from the “Demo” button at the top, or with the address ending in #demo, which you can send to anyone who does not know the site. Pause it with ' +
+     'the space bar or by tapping the page, move with the arrows, leave with Esc and stay where you are. With “One step at a time” it waits for you: the ' +
+     'right way to present it out loud.']],
   ['aziende', 'home', ['Le aziende', 'Le 400 aziende seguite, divise in universi, ognuno con un ETF di settore come riferimento. Si cerca per nome o ' +
      'ticker e si ordina per colonna. Il settore conta: ogni rendimento del sito si misura contro l’ETF del proprio universo, non contro il ' +
      'mercato intero, per togliere quello che fa tutto il settore.'],
@@ -5684,14 +6240,17 @@ var HELP = [
      'sector counts as further away. At most two situations from the same company. Five cases are a story: that is why the 50 most similar sit beside ' +
      'them, and the test of the rule remains the backtest.']],
 
-  ['cascata', 'scheda', ['Da 50 al punteggio', 'Il punteggio è la media pesata dei sotto-punteggi che hanno dati. Quindi ogni voce sposta il ' +
-     'totale di (suo peso ÷ pesi disponibili) × (suo valore − 50): una voce a 62 che pesa il 35% aggiunge 4,2 punti, una a 35 che pesa il 20% ne ' +
-     'toglie 3. Partendo da 50 e sommando i contributi, dal più grande al più piccolo, si arriva al punteggio. Il riquadro in alto a destra ' +
-     'mostra anche come è cambiato il punteggio negli ultimi giorni, dal registro delle previsioni.'],
-    ['From 50 to the score', 'The score is the weighted average of the sub-scores that have data. So each input moves the total by (its weight ÷ ' +
-     'available weights) × (its value − 50): an input at 62 weighing 35% adds 4.2 points, one at 35 weighing 20% removes 3. Starting from 50 and ' +
-     'adding the contributions, largest first, you reach the score. The top-right panel also shows how the score changed over recent days, from ' +
-     'the prediction register.']],
+  ['cascata', 'scheda', ['Perché quel punteggio', 'Il punteggio è la media pesata dei sotto-punteggi che hanno dati, e una media pesata è un punto di equilibrio. ' +
+     'La bilancia lo fa vedere: ogni voce è appesa al suo valore, la grandezza della sfera è il suo peso, e l’asta resta in piano solo se la si regge ' +
+     'dal punteggio. Le sfere si trascinano, o si spostano con le frecce della tastiera, per vedere che cosa cambierebbe: è una prova, il punteggio vero ' +
+     'resta quello. «Punto per punto» fa lo stesso conto in colonna: ogni voce sposta il totale di (suo peso ÷ pesi disponibili) × (suo valore − 50). ' +
+     'Una voce a 62 che pesa il 35% aggiunge 4,2 punti, una a 35 che pesa il 20% ne toglie 3. Il riquadro in alto a destra della scheda mostra anche ' +
+     'come è cambiato il punteggio negli ultimi giorni.'],
+    ['Why that score', 'The score is the weighted average of the sub-scores that have data, and a weighted average is a point of balance. The balance ' +
+     'shows it: each input hangs at its value, the size of the sphere is its weight, and the bar stays level only if held from the score. The spheres ' +
+     'can be dragged, or moved with the arrow keys, to see what would change: it is a trial, the real score stays the same. “Point by point” does the ' +
+     'same sum in a column: each input moves the total by (its weight ÷ available weights) × (its value − 50). An input at 62 weighing 35% adds 4.2 ' +
+     'points, one at 35 weighing 20% removes 3. The panel at the top right of the page also shows how the score changed over recent days.']],
   ['punteggio', 'scheda', ['Il punteggio e il verdetto', 'L’indicatore va da 0 a 100, e la fascia chiara sull’arco è dove cadrebbe il punteggio ' +
      'con altri pesi (la prova dei pesi, nel Backtest). Il verdetto traduce il numero in parole. La confidenza dice quanto i segnali sono ' +
      'concordi; la copertura quanta parte dei pesi ha dati veri dietro. «Verdetto invariato» è la quota dei pesi alternativi che lascia il ' +
@@ -5740,9 +6299,11 @@ var HELP = [
     ['Days to cover', 'Short interest divided by an average day’s volume: how many sessions the shorts would need to buy everything back. ' +
      'The more there are, the more a sudden rise can force them to buy in a hurry and push the price up (a short squeeze).']],
   ['tono', 'scheda', ['Tono delle call', 'Da 0 a 100, come parla il management nelle call con gli analisti, sempre con la frase che motiva il numero. ' +
-     'È l’unico numero che il modello assegna da sé, ed è dichiarato. Viene dalle trascrizioni, quindi c’è solo per le aziende che ne hanno una.'],
+     'È l’unico numero che il modello assegna da sé, ed è dichiarato. Nel grafico ogni punto è l’ultima call di un’altra azienda: un tono da solo ' +
+     'dice poco, in mezzo agli altri si vede se è alto. Il triangolo è la mediana del settore. Viene dalle trascrizioni, quindi c’è solo per le aziende che ne hanno una.'],
     ['Tone of the calls', 'From 0 to 100, how management speaks on the calls with analysts, always with the sentence behind the number. It is ' +
-     'the only number the model assigns itself, and the site says so. It comes from transcripts, so it exists only for companies that have one.']],
+     'the only number the model assigns itself, and the site says so. In the chart each dot is another company’s latest call: a tone on its own says ' +
+     'little, among the others you can see whether it is high. The triangle is the sector’s median. It comes from transcripts, so it exists only for companies that have one.']],
   ['guidance', 'scheda', ['Guidance dell’ultima call', 'Le previsioni dell’azienda su ricavi, margini e utili, con la direzione rispetto alla ' +
      'volta prima: alzata, confermata o abbassata. Il punteggio conta quante voci sono salite e quante scese.'],
     ['Guidance in the latest call', 'The company’s outlook for revenue, margins and earnings, with the direction against last time: raised, ' +
@@ -5787,9 +6348,9 @@ var HELP = [
      'past guidance. Every result has its standard error and its t: below 2 in absolute value it cannot be told apart from chance. Purchases ' +
      'repeated within 90 days count as one campaign.']],
   ['bt-regole', 'backtest', ['Le regole della formula, messe alla prova', 'Per ogni campagna di acquisti dal 2016, il rendimento del titolo ' +
-     'contro il settore nei 60 giorni dopo, diviso secondo le caratteristiche che la formula premia: cluster, dirigente apicale, due ' +
+     'contro il settore nelle 60 sedute dopo, diviso secondo le caratteristiche che la formula premia: cluster, dirigente apicale, due ' +
      'compratori, trimestrale sopra le attese. Se un gruppo non fa meglio degli altri, la regola non ha ragione di dare punti.'],
-    ['The formula’s rules, put to the test', 'For each buying campaign since 2016, the stock’s return against its sector over the next 60 days, ' +
+    ['The formula’s rules, put to the test', 'For each buying campaign since 2016, the stock’s return against its sector over the next 60 sessions, ' +
      'split by the features the formula rewards: cluster, top executive, two buyers, results above expectations. If a group does no better ' +
      'than the others, the rule has no reason to give points.']],
   ['bt-bonus', 'backtest', ['I bonus, stimati dai dati', 'Quanti punti dare a ogni caratteristica non lo decide una persona: lo stimano le ' +
@@ -5805,10 +6366,10 @@ var HELP = [
      'sector, from 20 sessions before to 60 after, with the confidence interval. What happens before the filing only the insider knew; what ' +
      'happens after is the part an investor can use.']],
   ['bt-voci', 'backtest', ['Le altre voci, alla prova', 'Le voci che si possono ricostruire nel passato senza inventare niente, misurate con ' +
-     'l’information coefficient: la correlazione di rango fra il valore della voce in un giorno e il rendimento dei 60 giorni dopo. Un IC ' +
+     'l’information coefficient: la correlazione di rango fra il valore della voce in un giorno e il rendimento delle 60 sedute dopo. Un IC ' +
      'di 0,05 è già interessante; il t dice se è più del caso.'],
     ['The other inputs, put to the test', 'The inputs that can be rebuilt in the past without inventing anything, measured with the ' +
-     'information coefficient: the rank correlation between the input’s value on a day and the return over the next 60 days. An IC of 0.05 ' +
+     'information coefficient: the rank correlation between the input’s value on a day and the return over the next 60 sessions. An IC of 0.05 ' +
      'is already interesting; the t says whether it beats chance.']],
   ['call', 'call', ['Le call', 'La pagina che mette insieme quello che l’LLM legge nelle trascrizioni delle call trimestrali: per ogni azienda ' +
      'l’ultima call, con il tono da 0 a 100, le voci di guidance alzate, ridotte, confermate o nuove, e quanto i dirigenti rispondono dritto. ' +
@@ -6023,6 +6584,15 @@ function hq(id){
     esc(T('Spiegazione: ', 'Explanation: ') + t) + '">?</a>';
 }
 
+/* nella guida la bilancia è quella dell'azienda con il punteggio più alto di oggi, da provare con mano */
+function guideBalance(){
+  var S = demoStar(); if (!S || !document.getElementById('gbil')) return;
+  loadCard(S.ticker).then(function(d){
+    var el = document.getElementById('gbil'); if (!el) return;
+    el.outerHTML = whyCard(d.score || {}, T('La formula, da provare: ' + niceName(S.name) + ' oggi', 'The formula, hands on: ' + niceName(S.name) + ' today')); whyMount(d.score || {});
+  }).catch(function(){});
+}
+
 function helpCards(){
   return Object.keys(HELPG).map(function(g){
     var hs = HELP.filter(function(h){ return h[1] === g; });
@@ -6127,7 +6697,7 @@ function renderStatus(){
     (nx && gen && (now - gen) > 3 * 36e5 && nx.getUTCDay() === 1 && (now.getUTCDay() === 0 || now.getUTCDay() === 6) ?
       '<p class="sub">' + T('Nel fine settimana il sito non si aggiorna: la SEC non riceve moduli e le borse sono chiuse.',
         'The site does not update at weekends: the SEC receives no filings and markets are closed.') + '</p>' : '') + '</div>' +
-    '<div class="card"><h2>' + T('Le fonti', 'The sources') + '</h2><div class="scroll"><table class="stt"><thead><tr><th>' + T('Dato', 'Data') +
+    '<div class="card"><h2>' + T('Le fonti', 'The sources') + '</h2><div class="scroll"><table data-rt="k2 h w3 n3 g2" class="stt"><thead><tr><th>' + T('Dato', 'Data') +
       '</th><th class="num">' + T('Copertura', 'Coverage') + '</th><th class="hide-s">' + T('Dettaglio', 'Detail') + '</th><th>' +
       T('Aggiornato', 'Updated') + '</th><th class="hide-s">' + T('Ritmo', 'Pace') + '</th></tr></thead><tbody>' +
       rows.map(function(r){
@@ -6191,10 +6761,10 @@ function swarmHero(){
       'insider hanno comprato negli ultimi 90 giorni. L’anello dorato è un cluster: tre o più persone in 30 giorni.',
       'Each dot is one of the ' + cs.length + ' companies followed. The further right, the more the signals lean bullish; the bigger, the ' +
       'more insiders bought in the last 90 days. The gold ring is a cluster: three or more people within 30 days.') + '</p></div>' +
-      '<button type="button" class="swfind" data-find>' +
+      '<div class="swside">' + demoTile() + '<button type="button" class="swfind" data-find>' +
         '<svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><circle cx="7" cy="7" r="4.6" fill="none" stroke="currentColor" stroke-width="1.7"/>' +
         '<path d="M10.5 10.5 14 14" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>' +
-        '<span>' + T('Cerca un’azienda, un insider, una pagina', 'Search a company, an insider, a page') + '</span><kbd>/</kbd></button></div>' +
+        '<span>' + T('Cerca un’azienda, un insider, una pagina', 'Search a company, an insider, a page') + '</span><kbd>/</kbd></button></div></div>' +
     '<div class="swchips" role="group" aria-label="' + esc(T('Universo', 'Universe')) + '">' +
       ['<button type="button" data-g="" aria-pressed="' + (!SWG) + '">' + T('Tutte', 'All') + '</button>'].concat(gs.map(function(g){
         return '<button type="button" data-g="' + esc(g) + '" aria-pressed="' + (SWG === g) + '">' + esc(g) + '</button>'; })).join('') + '</div>' +
@@ -6202,11 +6772,9 @@ function swarmHero(){
       cs.length + ' companies along the score axis')) + '"></svg><div class="swtip" id="swtip" hidden></div></div>' +
     '<div class="swfoot"><span><b>' + buy.length + '</b> ' + T('con acquisti negli ultimi 90 giorni', 'with purchases in the last 90 days') +
       '</span><span><b>' + cl.length + '</b> ' + T(cl.length === 1 ? 'cluster' : 'cluster', cl.length === 1 ? 'cluster' : 'clusters') + '</span>' +
-      '<span>' + T('Aggiornato ', 'Updated ') + esc(when(IDX.changed_at || IDX.generated_at)) + '</span>' +
       ((IDX.errors || []).length ? '<a class="swwarn" href="#stato">' + T((IDX.errors.length === 1 ? 'Una cosa' : IDX.errors.length + ' cose') +
         ' da controllare', (IDX.errors.length === 1 ? 'One thing' : IDX.errors.length + ' things') + ' to check') + '</a>' : '') +
       '<a href="#storia" class="swplay">' + T('▶ Vent’anni di insider in un minuto', '▶ Twenty years of insiders in a minute') + '</a>' +
-      '<a href="#gioco" class="swplay">' + T('Batti gli insider: gioca', 'Beat the insiders: play') + '</a>' +
       '<a href="#aziende">' + T('Tutte le aziende in tabella', 'All companies in a table') + '</a></div>' +
   '</section>';
 }
@@ -6338,7 +6906,7 @@ function swBind(){
 var FIND = { open: false, i: 0, rows: [] };
 
 function findPages(){
-  return [['home', T('Home', 'Home')], ['aziende', T('Le aziende', 'Companies')], ['radar', 'Radar'], ['stati', T('La mappa degli Stati Uniti', 'Map of the United States')], ['confronto', T('Confronta', 'Compare')],
+  return [['home', T('Home', 'Home')], ['demo', T('La demo del sito', 'The site demo')], ['cielo', T('Il cielo degli insider', 'The insider sky')], ['aziende', T('Le aziende', 'Companies')], ['radar', 'Radar'], ['call', T('Le call', 'The calls')], ['stati', T('La mappa degli Stati Uniti', 'Map of the United States')], ['confronto', T('Confronta', 'Compare')],
           ['backtest', 'Backtest'], ['portafoglio', T('Portafoglio', 'Portfolio')], ['insider', T('Gli insider', 'Insiders')], ['hall', T('La hall of fame degli insider', 'The insider hall of fame')],
           ['storia', T('Vent’anni di insider', 'Twenty years of insiders')], ['gioco', T('Batti gli insider', 'Beat the insiders')],
           ['calendario', T('Calendario delle trimestrali', 'Earnings calendar')], ['guida', T('Come funziona', 'How it works')], ['stato', T('Stato dei dati', 'Data status')]];
@@ -6352,7 +6920,7 @@ function findRun(q){
   if (!n) {
     out = cs.filter(function(c){ return c.cluster; }).concat(cs.slice(0, 5)).slice(0, 6).map(function(c){
       return { k: 'co', h: '#' + c.ticker, t: c.ticker, s: c.name, sc: c.score }; });
-    return out.concat(findPages().slice(1, 7).map(function(p){ return { k: 'pg', h: '#' + p[0], t: p[1] }; }));
+    return out.concat(findPages().slice(1, 8).map(function(p){ return { k: 'pg', h: '#' + p[0], t: p[1] }; }));
   }
   cs.forEach(function(c){
     var t = c.ticker.toLowerCase(), nm = findNorm(c.name), r = t === n ? 0 : t.indexOf(n) === 0 ? 1 : nm.indexOf(n) === 0 ? 2 :
@@ -6416,7 +6984,7 @@ function findOpen(){
     var a = e.target.closest('a.fdr'); if (a) findClose();
   });
   findPaint();
-  q.focus();
+  if (!DEMO.on) q.focus();                     // nella demo scrive da sola: niente tastiera sul telefono
   if (!PPL) fetch('insiders.json?' + Date.now()).then(function(r){ return r.ok ? r.json() : null; }).then(function(j){
     if (!j || PPL) return;
     PPL = j; PPL.by = {}; j.people.forEach(function(p){ PPL.by[p.k] = p; });
@@ -6662,7 +7230,7 @@ function renderStory(){
       'secondo la quota di insider che comprano, e per ciascuno c’è quanto ha fatto l’S&P 500 nei tre mesi dopo.',
       'You can see it: when markets crash insiders buy more. Whether that announces a rebound is less clear. Here months are split into three groups by ' +
       'the share of insiders buying, with what the S&P 500 did over the following three months.') + '</p>' +
-      '<div class="scroll"><table><thead><tr><th></th><th class="num">' + T('Pochi comprano', 'Few buy') + '</th><th class="num">' + T('Nella media', 'Average') +
+      '<div class="scroll"><table data-rt="K5"><thead><tr><th></th><th class="num">' + T('Pochi comprano', 'Few buy') + '</th><th class="num">' + T('Nella media', 'Average') +
         '</th><th class="num">' + T('Molti comprano', 'Many buy') + '</th><th class="num">t</th></tr></thead><tbody>' +
         [[T('Tutto il mercato, ', 'Whole market, ') + t.from.slice(0, 4) + '–' + t.to.slice(0, 4), a], b ? [T('Le 400 aziende, ', 'The 400 companies, ') + t4.from.slice(0, 4) + '–' + t4.to.slice(0, 4), b] : null]
         .filter(Boolean).map(function(x){ return '<tr style="cursor:default"><td>' + esc(x[0]) + '</td>' + x[1].terc.map(function(c){ return '<td class="num">' + pfPct(c.mean) + '</td>'; }).join('') +
@@ -6753,15 +7321,237 @@ function cascade(s){
          '" rx="3" style="fill:' + tone(s.value) + ';transform-origin:' + X(50).toFixed(1) + 'px 0;animation-delay:' + (160 + rows.length * 110) + 'ms"/>' +
        '<text class="csv strong" x="' + (Math.max(fb, X(50)) + 6).toFixed(1) + '" y="' + (yf + 4.5) + '">' + s.value + '</text>';
   var top = rows[0], up = top.c >= 0;
-  return '<div class="card"><h2>' + T('Da 50 a ' + s.value + ': che cosa sposta il punteggio', 'From 50 to ' + s.value + ': what moves the score') + hq('cascata') + '</h2>' +
-    '<p class="sub">' + T('Si parte da 50, nessuna convinzione. Ogni voce aggiunge o toglie punti secondo quanto è lontana da 50 e quanto pesa. ',
+  return '<p class="sub">' + T('Si parte da 50, nessuna convinzione. Ogni voce aggiunge o toglie punti secondo quanto è lontana da 50 e quanto pesa. ',
       'It starts at 50, no conviction. Each input adds or removes points by how far it is from 50 and how much it weighs. ') +
       T('Qui la voce che sposta di più è «' + txt(top.x.name) + '», che ' + (up ? 'aggiunge ' : 'toglie ') + nu(Math.abs(top.c).toFixed(1)) + ' punti.',
         'The biggest mover here is “' + txt(top.x.name) + '”, ' + (up ? 'adding ' : 'removing ') + Math.abs(top.c).toFixed(1) + ' points.') +
       (miss.length ? T(' Senza dati: ' + miss.map(function(x){ return txt(x.name); }).join(', ') + '; il loro peso è passato alle altre.',
         ' No data: ' + miss.map(function(x){ return txt(x.name); }).join(', ') + '; their weight went to the others.') : '') + '</p>' +
     '<div class="pxw"><svg class="casc" viewBox="0 0 ' + W + ' ' + H + '" role="img" aria-label="' + esc(rows.map(function(r){
-      return txt(r.x.name) + ' ' + (r.c >= 0 ? '+' : '') + r.c.toFixed(1); }).join('; ')) + '">' + g + '</svg></div></div>';
+      return txt(r.x.name) + ' ' + (r.c >= 0 ? '+' : '') + r.c.toFixed(1); }).join('; ')) + '">' + g + '</svg></div>';
+}
+
+/* ------------------------------------------------------------ la bilancia */
+/* Il punteggio è una media pesata, e una media pesata è un punto di equilibrio: se si appende ogni voce a un'asta
+   da 0 a 100, nel punto del suo valore e con il suo peso, l'asta sta in piano solo se il filo che la regge è
+   esattamente sul punteggio. Non è una metafora: è lo stesso conto di cascade(), in forma di oggetto. Le sfere si
+   trascinano (o si spostano con le frecce) per vedere che cosa cambierebbe; i dati veri restano quelli. */
+var BIL = null, BILV = 'b';
+function verdictOf(v){                                       // le stesse soglie di pipeline/score.py
+  return v > 80 ? T('Convinzione rialzista forte', 'Strong bullish conviction') : v >= 65 ? T('Convinzione rialzista moderata', 'Moderate bullish conviction')
+    : v >= 55 ? T('Leggermente rialzista', 'Mildly bullish') : v > 45 ? T('Nessuna convinzione chiara', 'No clear conviction')
+    : v >= 35 ? T('Leggermente ribassista', 'Mildly bearish') : v >= 20 ? T('Convinzione ribassista moderata', 'Moderate bearish conviction')
+    : T('Convinzione ribassista forte', 'Strong bearish conviction');
+}
+function whyCard(s, title){
+  if (s.value == null || !(s.subs || []).some(function(x){ return x.v != null; })) return '';
+  return '<div class="card whyc"><div class="top"><h2>' + (title || T('Perché ' + s.value, 'Why ' + s.value)) + hq('cascata') + '</h2>' +
+    '<div class="evp" role="group" aria-label="' + esc(T('Come mostrarlo', 'How to show it')) + '">' +
+      [['b', T('Bilancia', 'Balance')], ['c', T('Punto per punto', 'Point by point')]].map(function(o){
+        return '<button type="button" class="gf" data-bv="' + o[0] + '" aria-pressed="' + (BILV === o[0]) + '">' + o[1] + '</button>'; }).join('') + '</div></div>' +
+    '<div class="whyb">' + (BILV === 'b' ? bilHtml(s) : cascade(s)) + '</div></div>';
+}
+function whyMount(s){
+  var c = app.querySelector('.whyc'); if (!c) return;
+  [].forEach.call(c.querySelectorAll('[data-bv]'), function(b){
+    b.onclick = function(){
+      BILV = b.dataset.bv;
+      [].forEach.call(c.querySelectorAll('[data-bv]'), function(x){ x.setAttribute('aria-pressed', String(x === b)); });
+      c.querySelector('.whyb').innerHTML = BILV === 'b' ? bilHtml(s) : cascade(s);
+      if (BILV === 'b') bilMount(s);
+    };
+  });
+  if (BILV === 'b') bilMount(s);
+}
+function bilHtml(s){
+  var miss = (s.subs || []).filter(function(x){ return x.v == null; });
+  return '<p class="sub">' + T('Ogni voce è appesa al suo valore, da 0 a 100; più la sfera è grossa, più pesa. Il punteggio è il punto da cui l’asta resta in piano. Trascina una sfera per vedere che cosa cambierebbe.',
+      'Each input hangs at its value, from 0 to 100; the bigger the sphere, the more it weighs. The score is the point from which the bar stays level. Drag a sphere to see what would change.') +
+    (miss.length ? T(' Le voci senza dati stanno in basso: il loro peso è passato alle altre, ma puoi appendere anche quelle.', ' Inputs with no data sit at the bottom: their weight went to the others, but you can hang them too.') : '') + '</p>' +
+    '<div class="bil" id="bil"><svg id="bilsvg" role="group" aria-label="' + esc(T('Bilancia del punteggio', 'Score balance')) + '"></svg></div>' +
+    '<div class="bilout"><p id="bilsay" aria-live="polite"></p><button type="button" id="bilre" hidden>' + T('Rimetti i valori veri', 'Restore the real values') + '</button></div>';
+}
+
+function bilMount(s){
+  var box = document.getElementById('bil'), svg = document.getElementById('bilsvg');
+  if (!box || !svg) return;
+  var still = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var it = (s.subs || []).map(function(x, i){ return { i: i, name: txt(x.name), v: x.v == null ? 50 : x.v, v0: x.v, w: x.w, on: x.v != null, col: 'var(--c' + (i + 1) + ')', x: 0, y: 0, vx: 0, vy: 0, lx: null }; });
+  var W, H, L, X, nar, Y0, f = still ? null : 50, fv = 0, th = 0, tv = 0, hold = .45, raf = 0, last = 0, drag = null, seen = false, moved = false, rows = [], el = {};
+  function mean(){ var a = 0, b = 0; it.forEach(function(o){ if (o.on) { a += o.w * o.v; b += o.w; } }); return b ? a / b : 50; }
+  function share(o){ var b = 0; it.forEach(function(q){ if (q.on) b += q.w; }); return o.on ? o.w / b : o.w / 100; }
+  function rad(o){ return Math.sqrt(share(o)) * (nar ? 31 : 52); }
+  var mc = document.createElement('canvas').getContext('2d');
+  function tw(t, font){ mc.font = font; return mc.measureText(t).width; }
+
+  /* le file: in alto la voce più lontana dal punteggio, in basso quelle vicine. Così ogni nome sta verso
+     l'esterno, dove sotto non passa nessun filo, e la figura è quella di un mobile di Calder. */
+  function layout(){
+    var m = mean(), y = Y0 + (nar ? 36 : 44), pr = null;
+    it.forEach(function(o){ o.r = rad(o); });
+    rows = it.filter(function(o){ return o.on; }).sort(function(a, b){ return Math.abs(b.v - m) - Math.abs(a.v - m) || b.w - a.w; });
+    rows.forEach(function(o){
+      if (!pr) y += o.r; else {
+        var far = Math.abs(X(o.v) - X(pr.v)) > o.r + pr.r + 14;
+        y += Math.max(nar ? 40 : 42, (o.r + pr.r) * (far ? .72 : 1) + (far ? 0 : 9));
+      }
+      o.row = y; pr = o;
+    });
+    var off = it.filter(function(o){ return !o.on; }), tx = nar ? 8 : 4;
+    off.forEach(function(o){ o.row = H - 20 - (nar ? o.r * .2 : 0); o.tx = tx + o.r; tx += o.r * 2 + 16 + tw(o.name + ' ' + o.w + '%', '600 ' + (nar ? 12 : 13.5) + 'px "Public Sans",sans-serif') + 18; });
+    return y + (pr ? pr.r : 0);
+  }
+  function build(){
+    W = Math.max(280, box.clientWidth); nar = W < 640; L = nar ? 16 : 40; Y0 = nar ? 124 : 132; H = 9999;
+    X = function(v){ return L + v / 100 * (W - 2 * L); };
+    var off0 = it.filter(function(o){ return o.v0 == null; }).length;
+    // l'altezza conta tutte le voci, anche quelle senza dati: appendendole la pagina non si muove
+    var keep = it.map(function(o){ return o.on; }); it.forEach(function(o){ o.on = true; }); var full = layout(); it.forEach(function(o, i){ o.on = keep[i]; });
+    H = Math.ceil(full + 26 + (off0 ? 56 : 0)); layout();
+    svg.setAttribute('viewBox', '0 0 ' + W + ' ' + H); svg.setAttribute('width', W); svg.setAttribute('height', H);
+    var g = '<defs><radialGradient id="bilg" cx=".34" cy=".28" r=".75"><stop offset="0" stop-color="#fff" stop-opacity=".62"/><stop offset=".45" stop-color="#fff" stop-opacity=".08"/><stop offset="1" stop-color="#000" stop-opacity=".2"/></radialGradient></defs>';
+    [[0, 20, 'r3'], [20, 35, 'r2'], [35, 45, 'r1'], [45, 55, 'n'], [55, 65, 'b1'], [65, 80, 'b2'], [80, 100, 'b3']].forEach(function(z){
+      g += '<rect class="bz ' + z[2] + '" x="' + (X(z[0]) + (z[0] ? 1 : 0)).toFixed(1) + '" y="58" width="' + (X(z[1]) - X(z[0]) - (z[1] < 100 ? 1 : 0)).toFixed(1) + '" height="8" rx="' + (z[0] === 0 || z[1] === 100 ? 4 : 1) + '"/>'; });
+    (nar ? [0, 50, 100] : [0, 25, 50, 75, 100]).forEach(function(v){ g += '<text class="bt" x="' + X(v).toFixed(1) + '" y="83" text-anchor="middle">' + v + '</text>'; });
+    g += '<text class="bt b" x="' + (X(0) + (nar ? 14 : 18)) + '" y="83">' + T('ribassista', 'bearish') + '</text><text class="bt b" x="' + (X(100) - (nar ? 18 : 24)) + '" y="83" text-anchor="end">' + T('rialzista', 'bullish') + '</text>';
+    g += '<line id="bfil" class="bfil"/><g id="bstr">' + it.map(function(o){ return '<line class="bs" id="bs' + o.i + '"/>'; }).join('') + '</g>' +
+      '<g id="bast"><rect class="bast" x="' + X(0) + '" y="-2" width="' + (X(100) - X(0)) + '" height="4" rx="2"/>' + [0, 10, 20, 30, 40, 50, 60, 70, 80, 90, 100].map(function(v){ return '<circle class="bn" cx="' + X(v) + '" cy="0" r="1.1"/>'; }).join('') + '</g>' +
+      '<g id="btag"><path class="btagp" d="M0 57l-7-9h14z"/><rect class="btagr" x="-26" y="12" width="52" height="37" rx="9"/><text class="btagt" x="0" y="39" text-anchor="middle"></text></g>' +
+      '<circle id="bpiv" class="bpiv" r="4.5"/>' +
+      rows.concat(it.filter(function(o){ return !o.on; })).slice().reverse().map(function(o){
+        return '<g class="bb" id="bb' + o.i + '" tabindex="0" role="slider" aria-valuemin="0" aria-valuemax="100" aria-label="' + esc(o.name) + '">' +
+          '<circle class="bh"/><circle class="bc" style="fill:' + o.col + '"/><circle class="bg" fill="url(#bilg)"/><text class="bv" text-anchor="middle"></text>' +
+          '<g class="bl"><text class="bnm"></text><text class="bsb"></text></g></g>'; }).join('');
+    svg.innerHTML = g;
+    ['bfil', 'bast', 'btag', 'bpiv'].forEach(function(k){ el[k] = svg.querySelector('#' + k); });
+    it.forEach(function(o){
+      o.g = svg.querySelector('#bb' + o.i); o.s = svg.querySelector('#bs' + o.i);
+      o.q = { h: o.g.querySelector('.bh'), c: o.g.querySelector('.bc'), g: o.g.querySelector('.bg'), v: o.g.querySelector('.bv'), l: o.g.querySelector('.bl'), n: o.g.querySelector('.bnm'), b: o.g.querySelector('.bsb') };
+      o.k = null; o.lx = null;
+    });
+    if (f == null) f = mean();
+    place(); paint(); say(); wake();
+  }
+  function attach(o){ var d = X(o.v) - X(f), a = th * Math.PI / 180; return [X(f) + d * Math.cos(a), Y0 + d * Math.sin(a)]; }
+  function place(){ it.forEach(function(o){ if (o.on) { var a = attach(o); o.x = a[0]; o.y = o.row + a[1] - Y0; } else { o.x = o.tx; o.y = o.row; } o.vx = o.vy = 0; }); }
+
+  function step(dt){
+    var m = mean(), e = 0;
+    if (still) { f = m; th = 0; }
+    else {
+      if (hold > 0) hold -= dt; else { fv += (34 * (m - f) - 9.2 * fv) * dt; f += fv * dt; }
+      var tt = Math.max(-6, Math.min(6, (m - f) * .3)); tv += (70 * (tt - th) - 6.5 * tv) * dt; th += tv * dt;
+      e = Math.abs(fv) + Math.abs(tv) + Math.abs(m - f) + (hold > 0 ? 1 : 0);
+    }
+    it.forEach(function(o){
+      var a = o.on ? attach(o) : [o.tx, 0], tx = a[0], ty = o.on ? o.row + a[1] - Y0 : o.row;
+      if (drag && drag.o === o && drag.free) { o.x = drag.px; o.y = drag.py; o.vx = o.vy = 0; return; }
+      if (still) { o.x = tx; o.y = ty; return; }
+      var k = drag && drag.o === o ? 420 : 105, c = drag && drag.o === o ? 34 : 7.5;      // chi si trascina segue la mano, gli altri dondolano
+      o.vx += (k * (tx - o.x) - c * o.vx) * dt; o.x += o.vx * dt;
+      o.vy += (150 * (ty - o.y) - 21 * o.vy) * dt; o.y += o.vy * dt;
+      e += (Math.abs(o.vx) + Math.abs(o.vy)) * .05 + Math.abs(tx - o.x) + Math.abs(ty - o.y);
+    });
+    return e;
+  }
+  function paint(){
+    var px = X(f), m = mean(), n = Math.round(f);
+    el.bast.setAttribute('transform', 'translate(0 ' + Y0 + ') rotate(' + th.toFixed(3) + ' ' + px.toFixed(2) + ' 0)');
+    el.bfil.setAttribute('x1', px); el.bfil.setAttribute('x2', px); el.bfil.setAttribute('y1', 62); el.bfil.setAttribute('y2', Y0);
+    el.bpiv.setAttribute('cx', px); el.bpiv.setAttribute('cy', Y0);
+    el.btag.setAttribute('transform', 'translate(' + Math.max(26, Math.min(W - 26, px)).toFixed(2) + ' 0)');
+    if (el.n !== n) { el.n = n; el.btag.querySelector('.btagt').textContent = n; el.btag.setAttribute('class', 'z' + (vband(n) || 'n')); }
+    it.forEach(function(o){
+      var a = o.on ? attach(o) : null, q = o.q, r = o.r = o.r + (rad(o) - o.r) * (still ? 1 : .2);
+      o.g.setAttribute('transform', 'translate(' + o.x.toFixed(2) + ' ' + o.y.toFixed(2) + ')');
+      if (a) { o.s.setAttribute('x1', a[0].toFixed(2)); o.s.setAttribute('y1', a[1].toFixed(2)); o.s.setAttribute('x2', o.x.toFixed(2)); o.s.setAttribute('y2', (o.y - r).toFixed(2)); }
+      o.s.style.visibility = a ? '' : 'hidden';
+      var kk = r.toFixed(1); if (o.k !== kk) { o.k = kk; q.c.setAttribute('r', kk); q.g.setAttribute('r', kk); q.h.setAttribute('r', (r + (nar ? 13 : 9)).toFixed(1)); }
+      var c = o.on ? share(o) * (o.v - 50) : 0, sb = o.on ? (nar ? '' : T('pesa ', 'weighs ')) + Math.round(share(o) * 100) + '%' : T('senza dati, ', 'no data, ') + o.w + '%', key = Math.round(o.v) + sb + c.toFixed(1) + o.on;
+      if (o.key !== key) {
+        o.key = key;
+        q.v.textContent = o.on ? Math.round(o.v) : '?'; q.v.setAttribute('font-size', Math.max(10.5, Math.min(17, r * .72)).toFixed(1)); q.v.setAttribute('dy', '.35em');
+        q.n.textContent = o.name; q.b.innerHTML = esc(sb) + (o.on ? '<tspan class="' + (c >= 0 ? 'up' : 'dn') + '" dx="7">' + (c >= 0 ? '+' : '−') + nu(Math.abs(c).toFixed(1)) + '</tspan>' : '');
+        o.lw = Math.max(tw(o.name, '600 ' + (nar ? 12.5 : 14) + 'px "Public Sans",sans-serif'), tw(sb + (o.on ? '  +00.0' : ''), '500 ' + (nar ? 11.5 : 12.5) + 'px "Public Sans",sans-serif'));
+        o.g.setAttribute('aria-valuenow', Math.round(o.v)); o.g.setAttribute('aria-valuetext', o.on ? Math.round(o.v) + T(' su 100, ', ' out of 100, ') + sb : T('senza dati', 'no data'));
+        o.g.classList.toggle('off', !o.on); o.g.classList.toggle('mv', o.v0 == null ? o.on : Math.round(o.v) !== o.v0);
+      }
+      var side = o.on && o.v < m - .01 ? -1 : 1, off = r + (nar ? 8 : 12);
+      if (side > 0 && o.x + off + o.lw > W - 1) side = -1; else if (side < 0 && o.x - off - o.lw < 1) side = 1;
+      if (o.lx !== side) {                                   // il nome cambia lato: riappare di là, non attraversa la sfera
+        q.l.setAttribute('text-anchor', side > 0 ? 'start' : 'end');
+        if (o.lx != null && !still) { q.l.classList.remove('fl'); void q.l.getBoundingClientRect(); q.l.classList.add('fl'); }
+        o.lx = side;
+      }
+      q.l.setAttribute('transform', 'translate(' + (side * off).toFixed(1) + ' 0)');
+    });
+  }
+  function say(){
+    var p = document.getElementById('bilsay'), b = document.getElementById('bilre'), m = Math.round(mean()); if (!p) return;
+    moved = it.some(function(o){ return o.v0 == null ? o.on : Math.round(o.v) !== o.v0; });
+    b.hidden = !moved;
+    if (!moved) {
+      var top = it.filter(function(o){ return o.on; }).sort(function(a, z){ return Math.abs(share(z) * (z.v - 50)) - Math.abs(share(a) * (a.v - 50)); })[0], c = share(top) * (top.v - 50);
+      p.innerHTML = T('Qui la voce che sposta di più è <b>' + esc(top.name) + '</b>: da sola ' + (c >= 0 ? 'aggiunge ' : 'toglie ') + nu(Math.abs(c).toFixed(1)) + ' punti ai 50 di partenza.',
+        'The biggest mover here is <b>' + esc(top.name) + '</b>: on its own it ' + (c >= 0 ? 'adds ' : 'removes ') + nu(Math.abs(c).toFixed(1)) + ' points to the starting 50.');
+      return;
+    }
+    var ch = it.filter(function(o){ return o.v0 == null ? o.on : Math.round(o.v) !== o.v0; });
+    p.innerHTML = T('Con ', 'With ') + ch.map(function(o){ return '<b>' + esc(o.name) + '</b> ' + T('a ', 'at ') + Math.round(o.v) + (o.v0 == null ? T(' (oggi senza dati)', ' (no data today)') : T(' invece di ', ' instead of ') + o.v0); }).join(', ') +
+      T(' il punteggio sarebbe ', ' the score would be ') + verdictPill(m, String(m)) + T(' invece di ', ' instead of ') + s.value + ': ' + esc(verdictOf(m).toLowerCase()) + '. ' + T('È una prova: il punteggio vero non cambia.', 'It is a trial: the real score does not change.');
+  }
+  function wake(){
+    if (raf || !seen && !still) return;
+    last = 0;
+    raf = requestAnimationFrame(function fr(now){
+      if (!svg.isConnected) { raf = 0; return; }
+      var dt = Math.min(.034, (now - (last || now)) / 1000), e = 0; last = now;
+      for (var i = 0; i < 3; i++) e = step(dt / 3);
+      paint();
+      raf = e < .06 && !drag && dt ? 0 : requestAnimationFrame(fr);
+    });
+  }
+  function set(o, v){ o.v = Math.max(0, Math.min(100, v)); if (!o.on) { o.on = true; layout(); } say(); wake(); }
+  function unset(){ it.forEach(function(o){ o.on = o.v0 != null; o.v = o.v0 == null ? 50 : o.v0; }); layout(); say(); wake(); }
+
+  function at(ev){ var q = svg.getBoundingClientRect(), z = W / q.width; return [(ev.clientX - q.left) * z, (ev.clientY - q.top) * z]; }
+  svg.onpointerdown = function(ev){
+    var g = ev.target.closest('.bb'); if (!g || ev.button) return;
+    var o = it[+g.id.slice(2)], p = at(ev); drag = { o: o, dx: p[0] - o.x, dy: p[1] - o.y, free: !o.on, px: o.x, py: o.y, id: ev.pointerId };
+    try { svg.setPointerCapture(ev.pointerId); } catch (e) {}
+    svg.classList.add('dr'); g.classList.add('on'); g.focus({ preventScroll: true }); ev.preventDefault(); wake();
+  };
+  svg.onpointermove = function(ev){
+    if (!drag) return;
+    var p = at(ev), x = p[0] - drag.dx;
+    if (drag.free) {                                         // dal vassoio: si solleva, poi si aggancia all'asta
+      drag.px = x; drag.py = p[1] - drag.dy;
+      if (Math.hypot(drag.px - drag.o.tx, drag.py - drag.o.row) > 34) { drag.free = false; set(drag.o, (x - L) / (W - 2 * L) * 100); }
+      return wake();
+    }
+    set(drag.o, (x - L) / (W - 2 * L) * 100);
+  };
+  svg.onpointerup = svg.onpointercancel = function(){
+    if (!drag) return;
+    drag.o.g.classList.remove('on'); svg.classList.remove('dr'); drag = null; layout(); wake();
+  };
+  svg.onkeydown = function(ev){
+    var g = ev.target.closest('.bb'), k = { ArrowRight: 1, ArrowUp: 1, ArrowLeft: -1, ArrowDown: -1, PageUp: 10, PageDown: -10 }[ev.key];
+    if (!g) return;
+    var o = it[+g.id.slice(2)];
+    if (ev.key === 'Home') k = -100; else if (ev.key === 'End') k = 100;
+    if (!k) return;
+    ev.preventDefault(); set(o, Math.round(o.v) + (ev.shiftKey ? k * 5 : k)); clearTimeout(o.t); o.t = setTimeout(function(){ layout(); wake(); }, 500);
+  };
+  document.getElementById('bilre').onclick = function(){ unset(); var a = svg.querySelector('.bb'); if (a) a.focus({ preventScroll: true }); };
+  build();
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(function(){ it.forEach(function(o){ o.key = null; }); if (svg.isConnected && !raf) paint(); });
+  if ('IntersectionObserver' in window) new IntersectionObserver(function(e){ if (e[0].isIntersecting && !seen) { seen = true; wake(); } }, { threshold: .35 }).observe(box); else { seen = true; wake(); }
+  if ('ResizeObserver' in window) new ResizeObserver(function(){ if (svg.isConnected && Math.abs(box.clientWidth - W) > 2 && !drag) build(); }).observe(box);
+  // per la demo: la voce che spinge di più, la sua sfera, e una mano che la sposta
+  BIL = { top: function(){ return it.filter(function(o){ return o.on; }).sort(function(a, z){ return share(z) * (z.v - 50) - share(a) * (a.v - 50); })[0]; },
+          ball: function(o){ return o.q.c; }, set: function(o, v){ if (!drag) drag = { o: o }; o.g.classList.add('on'); set(o, v); },
+          drop: function(o){ drag = null; o.g.classList.remove('on'); layout(); wake(); }, reset: unset, ready: function(){ hold = 0; seen = true; wake(); }, mean: mean };
 }
 
 /* È già successo: le situazioni più simili all'ultimo acquisto degli insider (pipeline/analoghi.py) */
@@ -8032,7 +8822,7 @@ function callHome(){
 var SKY = { t: null, play: false, speed: 1, stop: null, month: null, sort: 'v', all: false, hov: null, pin: null };
 var SKY_OPEN = 87, SKY_FADE = 80, SKY_CAMP = 90;          // 60 sedute sono circa 87 giorni di calendario
 var SKY_C = { gold: '255,200,87', up: '104,176,255', dn: '255,98,82', dim: '178,200,232' };
-var SKY_CD = { gold: '214,134,0', up: '31,107,184', dn: '194,58,43' };             // di giorno: inchiostro su carta celeste
+var SKY_CD = { gold: '214,134,0', up: '31,107,184', dn: '194,58,43', dim: '58,98,152' };             // di giorno: inchiostro su carta celeste
 function skyIsDay(){ return !document.documentElement.hasAttribute('data-dark'); }
 function skyInk(day, n, d){ return 'rgba(' + (day ? d || '15,43,76' : n) + ','; }
 /* I momenti da rivedere: il nome è storia, i numeri vengono dai dati. */
@@ -8158,8 +8948,8 @@ function skyCanvas(cv, W, H){
   return x;
 }
 /* lo sfondo fermo: polvere, linee, nomi dei settori. Si disegna una volta sola per misura. */
-function skyBack(L){
-  var k = document.createElement('canvas'), x = skyCanvas(k, L.W, L.H), R = skyRnd('polvere'), i, dy = L.day = skyIsDay();
+function skyBack(L, day){
+  var k = document.createElement('canvas'), x = skyCanvas(k, L.W, L.H), R = skyRnd('polvere'), i, dy = L.day = day == null ? skyIsDay() : day;
   L.gr.forEach(function(G){
     if (!G.big) return;
     x.save(); x.translate(G.cx, G.cy); x.rotate(G.cx < L.W / 2 ? -.18 : .18); x.scale(1, .55);
@@ -8362,7 +9152,7 @@ function skyMonthCard(){
       (ms.length ? '<div class="tiles">' + statTile(pc + '%', T('degli acquisti ha battuto il settore', 'of purchases beat their sector')) +
         statTile(sg(median(ms.map(function(r){ return r.car; })), 1) + '%', T('l’acquisto mediano contro il settore', 'the median purchase against its sector')) +
         (sr != null ? statTile(sg(sr, 0) + '%', full ? T('l’S&P 500 nei dodici mesi dopo', 'the S&P 500 over the next twelve months') : T('l’S&P 500 da allora a oggi', 'the S&P 500 from then to today')) : '') + '</div>' + skyBees(ms) : '') +
-      '<h3 class="skh">' + T('I più grandi del mese', 'The largest of the month') + '</h3><div class="scroll"><table class="skbig"><thead><tr><th>' + T('Azienda', 'Company') + '</th><th>' + T('Chi', 'Who') + '</th><th class="num">' + T('Importo', 'Amount') + '</th><th class="num">' + T('Contro il settore', 'Against sector') + '</th></tr></thead><tbody>' +
+      '<h3 class="skh">' + T('I più grandi del mese', 'The largest of the month') + '</h3><div class="scroll"><table data-rt="k3 g2" class="skbig"><thead><tr><th>' + T('Azienda', 'Company') + '</th><th>' + T('Chi', 'Who') + '</th><th class="num">' + T('Importo', 'Amount') + '</th><th class="num">' + T('Contro il settore', 'Against sector') + '</th></tr></thead><tbody>' +
       big.map(function(r){ return '<tr><td><a class="tk" href="#' + esc(r.t) + '">' + esc(r.t) + '</a></td><td><a href="#chi-' + esc(r.k) + '">' + esc(r.name) + '</a></td><td class="num">' + mny(r.v) + '</td><td class="num">' +
         (r.car == null ? T('aperta', 'open') : '<b style="color:var(' + (r.car > 0 ? '--bull' : '--bear') + ')">' + sg(r.car, 1) + '%</b>') + '</td></tr>'; }).join('') + '</tbody></table></div>'
       : '<p class="sub">' + T('Nessun acquisto leggibile in questo mese.', 'No readable purchases in this month.') + '</p>');
@@ -8547,7 +9337,7 @@ function skyHomeDraw(){
   skyPaint(x, L, { o: (IDX.companies || []).filter(function(c){ return c.buyers > 0; }).map(function(c){
     return { c: { t: c.ticker, days: [] }, k: 'gold', a: 1, r: 15 + 4 * Math.min(5, c.buyers) }; }) }, null, null);
 }
-window.addEventListener('resize', function(){ clearTimeout(skyHomeDraw.t); skyHomeDraw.t = setTimeout(skyHomeDraw, 150); });
+window.addEventListener('resize', function(){ clearTimeout(skyHomeDraw.t); skyHomeDraw.t = setTimeout(function(){ skyHomeDraw(); demoTileDraw(); }, 150); });
 
 /* mentre i dati arrivano: la forma della pagina, non una riga di testo */
 function skeleton(label){
@@ -8556,6 +9346,456 @@ function skeleton(label){
     '<div class="sk-tiles"><b></b><b></b><b></b><b></b></div></div>' +
     '<div class="sk-card"><i style="width:30%;height:18px"></i><i style="width:80%"></i><i style="width:72%"></i><i class="sk-box"></i></div></div>';
 }
+
+/* ------------------------------------------------------------ la demo */
+/* Il sito che si presenta da solo. Non è un filmato: apre le pagine vere, con i dati di oggi, e ci fa sopra quello
+   che farebbe una persona (cerca, clicca, trascina), mentre un faro illumina ciò di cui parla la didascalia. Così
+   non invecchia mai. Ogni passo è un elemento di demoSteps(): la pagina, l'elemento, le parole e un piccolo copione.
+   Il tempo del copione è quello di DEMO.clock, che si ferma con la pausa; cambiare passo annulla il copione in corso. */
+var DEMO = { on: false, i: -1, auto: true, paused: false, voice: false, tok: 0, clock: 0, t: 0, need: 0, waits: [], box: null };
+var DM_STOP = { stop: true }, LASTH = '';
+
+function demoStar(){                                         // la protagonista: il punteggio più alto fra chi ha tutto da mostrare
+  var cs = (IDX.companies || []).filter(function(c){ return c.score != null; }).sort(function(a, b){ return b.score - a.score; });
+  return cs.filter(function(c){ return c.buyers > 0 && (c.covered_pct || 0) >= 100; })[0] || cs.filter(function(c){ return c.buyers > 0; })[0] || cs[0];
+}
+function niceName(n){                                        // «KINDER MORGAN, INC.» -> «Kinder Morgan»
+  n = String(n || '').replace(/\s*\/[A-Za-z ]+\/?\s*$/, '');
+  for (var i = 0; i < 2; i++) n = n.replace(/[,.]*\s+(inc|corp|corporation|co|company|ltd|plc|llc|lp|nv|sa)\.?$/i, '');
+  return n.split(/\s+/).map(function(w){
+    return w.length > 3 && w === w.toUpperCase() ? w.charAt(0) + w.slice(1).toLowerCase() : /^(OF|AND|THE)$/.test(w) ? w.toLowerCase() : w; }).join(' ');
+}
+
+/* le sei domande da cui si può entrare: servono alla home e alla fine della demo */
+function doors(){
+  var cs = IDX.companies || [], n = cs.length, buy = cs.filter(function(c){ return c.buyers > 0; }).length, b = (IDX.backtest || {}).all, rd = IDX.radar;
+  var k = b && btCount(b), nc = (IDX.calls || {}).extractions;
+  return [
+    ['#cielo', T('Chi sta comprando adesso?', 'Who is buying right now?'), T(buy + ' aziende su ' + n, buy + ' companies out of ' + n)],
+    ['find', T('Com’è messa un’azienda?', 'How is a company doing?'), T('cerca fra ' + n, 'search ' + n)],
+    ['#radar', T('E nel resto del mercato?', 'And in the rest of the market?'), rd && rd.n ? thN(rd.n) + T(' con acquisti', ' with buying') : ''],
+    ['#call', T('Che cosa dicono i manager?', 'What are managers saying?'), nc ? nc + T(' call lette', ' calls read') : ''],
+    ['#backtest', T('Gli insider ci prendono?', 'Do insiders get it right?'), k ? T('il ' + Math.round(b.pos / k * 100) + '% delle volte', Math.round(b.pos / k * 100) + '% of the time') : ''],
+    ['#gioco', T('Saprei fare meglio io?', 'Could I do better?'), T('mettiti alla prova', 'put yourself to the test')]
+  ];
+}
+function doorsHtml(){
+  return '<div class="doors">' + doors().map(function(d){
+    var h = '<b>' + esc(d[1]) + '</b><span>' + esc(d[2]) + '</span>';
+    return d[0] === 'find' ? '<button type="button" class="door" data-find>' + h + '</button>' : '<a class="door" href="' + d[0] + '">' + h + '</a>'; }).join('') + '</div>';
+}
+function doorsHome(){ return '<section class="doorsec" aria-labelledby="drh"><h2 id="drh">' + T('Che cosa vuoi sapere?', 'What would you like to know?') + hq('demo') + '</h2>' + doorsHtml() + '</section>'; }
+function demoTile(){
+  return '<a class="dmtile" href="#demo"><canvas id="dmtc" aria-hidden="true"></canvas><span class="dmplay"><svg width="18" height="18" viewBox="0 0 14 14" aria-hidden="true"><path d="M3.4 1.6v10.8l8.8-5.4z" fill="currentColor"/></svg></span>' +
+    '<span class="dmtl"><b>' + T('Guarda la demo', 'Watch the demo') + '</b><small>' + T('Il sito si presenta da solo, in due minuti', 'The site introduces itself, in two minutes') + '</small></span></a>';
+}
+function demoTileDraw(){                                     // un ritaglio del cielo, sempre di notte: è una finestra
+  var cv = document.getElementById('dmtc'); if (!cv || !cv.clientWidth || !IDX) return;
+  var W = cv.clientWidth, H = cv.clientHeight, x = skyCanvas(cv, W, H), L = skyLay(W * 2.5, W * 1.36, true);
+  L.back = skyBack(L, false);
+  x.save(); x.translate(-W * .05, -W * .68 + H / 2);
+  skyPaint(x, L, { o: (IDX.companies || []).filter(function(c){ return c.buyers > 0; }).map(function(c){ return { c: { t: c.ticker, days: [] }, k: 'gold', a: 1, r: 15 + 4 * Math.min(5, c.buyers) }; }) }, null, null);
+  x.restore();
+}
+
+function demoSteps(){
+  var S = demoStar(), nm = niceName(S.name), d = CACHE[S.ticker], n = (IDX.companies || []).length, b = (IDX.backtest || {}).all, k = b && btCount(b), rd = IDX.radar;
+  var q = function(s){ return document.querySelector(s); }, on = function(s){ return function(){ return q(s); }; };
+  var subs = d && d.score ? (d.score.subs || []).filter(function(x){ return x.v != null; }) : [], tw = subs.reduce(function(a, x){ return a + x.w; }, 0);
+  var top = subs.slice().sort(function(a, z){ return z.w * (z.v - 50) - a.w * (a.v - 50); })[0];
+  var uni = function(a, z){ return function(){ var A = q(a), Z = q(z); return A && Z && { getBoundingClientRect: function(){   // dal primo elemento all'ultimo
+    var r = A.getBoundingClientRect(), s = Z.getBoundingClientRect(); return { left: Math.min(r.left, s.left), right: Math.max(r.right, s.right), top: r.top, bottom: s.bottom, width: Math.max(r.right, s.right) - Math.min(r.left, s.left), height: s.bottom - r.top }; } }; }; };
+  var hov = function(el, x, y){ if (el) el.dispatchEvent(new PointerEvent('pointermove', { clientX: x, clientY: y, pointerType: 'mouse', bubbles: true })); };
+  var leave = function(s){ var e = q(s); if (e) e.dispatchEvent(new PointerEvent('pointerleave', { pointerType: 'mouse' })); };
+  var dot = function(t){ return function(){ var p = SWD && SWD.lay.pts.filter(function(p){ return p.c.ticker === t; })[0], r = q('#swsvg').getBoundingClientRect(); return p ? { x: r.left + p.x, y: r.top + SWD.mid + p.y } : null; }; };
+  var low = (IDX.companies || []).filter(function(c){ return c.score != null; }).sort(function(a, z){ return a.score - z.score; })[0];
+  return [
+    { h: '', el: on('.swhead'), pad: 16, t: T('Una domanda semplice', 'One simple question'), x: T(
+        'Quando chi guida un’azienda ne compra o ne vende le azioni, deve dichiararlo alla SEC entro due giorni lavorativi. Il sito legge quelle dichiarazioni e si chiede se chi compra sa qualcosa.',
+        'When the people who run a company buy or sell its shares, they must report it to the SEC within two business days. The site reads those filings and asks whether the buyers know something.') },
+
+    { h: '', el: on('#swstage'), pad: 12, t: T('Ogni punto è un’azienda', 'Every dot is a company'), x: T(
+        'Sono ' + n + '. Più un punto è a destra, più i segnali pendono al rialzo; intorno a 50 non dicono niente di chiaro. Più è grande, più insider hanno comprato negli ultimi 90 giorni.',
+        'There are ' + n + '. The further right a dot is, the more its signals lean bullish; around 50 they say nothing clear. The bigger it is, the more insiders bought in the last 90 days.'),
+      run: async function(k){
+        await k.wait(900);
+        for (var i = 0, l = [low.ticker, S.ticker]; i < 2; i++) {
+          var f = dot(l[i]); if (!f()) continue;
+          await k.point(f, 1000); var p = f(); hov(q('#swsvg'), p.x, p.y); await k.wait(i ? 2600 : 1700);
+        }
+      }, clean: function(){ leave('#swsvg'); } },
+
+    { h: '', el: on('.swfind'), pad: 10, t: T('Cerchi un’azienda? Scrivi il nome', 'Looking for a company? Type its name'), x: T(
+        'La ricerca si apre da qualsiasi pagina, con la lente o con il tasto /. Trova aziende, dirigenti e anche le spiegazioni. Proviamo con ' + nm + '.',
+        'Search opens from any page, with the magnifier or the / key. It finds companies, executives and explanations too. Let’s try ' + nm + '.'),
+      run: async function(k){
+        await k.wait(1500); await k.point(on('.swfind'), 900); await k.click(); findOpen();
+        k.at(on('.fdbox'), 0); await k.wait(700);
+        var w = nm.split(' ')[0].toLowerCase(), i = q('#fdq'); if (((findRun(w)[0] || {}).t) !== S.ticker) w = S.ticker.toLowerCase();
+        for (var c = 1; c <= w.length; c++) { if (!i.isConnected) return; i.value = w.slice(0, c); i.dispatchEvent(new Event('input')); await k.wait(125); }
+        await k.wait(900); await k.point(on('.fdr.on'), 700); await k.wait(Math.max(300, DEMO.need - DEMO.t - 500)); await k.click();
+      }, clean: function(){ if (FIND.open) findClose(); } },
+
+    { h: S.ticker, tab: 'panoramica', ready: on('.co-score .gauge'), el: on('.co-score'), pad: 8, t: T('Un numero da 0 a 100', 'A number from 0 to 100'), x: T(
+        nm + ' oggi è a ' + S.score + ': ' + txt(S.verdict).toLowerCase() + '. Sotto c’è quanto fidarsi del numero: quanti dati c’erano, e fra quali valori si muoverebbe il punteggio con altri pesi.',
+        nm + ' is at ' + S.score + ' today: ' + txt(S.verdict).toLowerCase() + '. Below it is how far to trust the number: how much data there was, and the range the score would move in under other weights.') },
+
+    { h: S.ticker, tab: 'panoramica', ready: on('#pxsvg'), el: uni('.pxhead', '.pxleg'), pad: 12, t: T('Chi ha comprato, e quando', 'Who bought, and when'), x: T(
+        'I triangoli verdi sono acquisti, quelli rossi vendite decise sul momento. Le tacche grigie sono vendite programmate mesi prima: si vedono, ma nel punteggio non contano.',
+        'Green triangles are purchases, red ones are sales decided on the spot. The grey ticks are sales scheduled months ahead: they are shown, but they do not count in the score.'),
+      run: async function(k){
+        await k.wait(1600);
+        var i = PXC && Object.keys(PXC.byIdx).map(Number).filter(function(j){ return PXC.byIdx[j].some(function(m){ return m.k === 'B'; }); }).pop(); if (i == null) return;
+        var f = function(){ var s = q('#pxsvg'); if (!s) return null; var r = s.getBoundingClientRect(), z = r.width / PXC.W; return { x: r.left + PXC.X(i) * z, y: r.top + PXC.Y(PXC.series[i][1]) * z + 14 }; };
+        await k.point(f, 1100); var p = f(); hov(q('#pxsvg'), p.x, p.y); await k.wait(3200);
+      }, clean: function(){ leave('#pxsvg'); } },
+
+    top && { h: S.ticker, tab: 'panoramica', ready: on('.whyc'), el: function(){ var c = q('.whyc'); return c && c.offsetHeight > innerHeight - q('#dmcard').offsetHeight - 58 ? q('#bil') : c; }, pad: 0, t: T('Sei pesi, un punto di equilibrio', 'Six weights, one point of balance'), x: T(
+        'Il punteggio è il punto in cui sei pesi stanno in equilibrio: gli insider, le call, il mercato, il settore, i fatti rilevanti, il prezzo. Se «' + txt(top.name) + '» fosse più debole, scenderebbe così. In ogni scheda puoi spostarli anche tu.',
+        'The score is the point where six weights balance: insiders, calls, market, sector, material events, price. If “' + txt(top.name) + '” were weaker, it would drop like this. On every company page you can move them yourself.'),
+      run: async function(k){
+        if (BILV !== 'b') { var bt = q('[data-bv=b]'); if (bt) bt.click(); }
+        if (!BIL) return;
+        BIL.ready(); await k.wait(3300);
+        var o = BIL.top(), v = o.v, to = Math.max(8, v - 62), f = function(){ var r = BIL.ball(o).getBoundingClientRect(); return { x: r.left + r.width / 2, y: r.top + r.height / 2 + 4 }; };
+        await k.point(f, 900); await k.wait(250); k.press(true);
+        await k.tween(1900, function(u){ BIL.set(o, v + (to - v) * u); }); await k.wait(2300);
+        await k.tween(1100, function(u){ BIL.set(o, to + (v - to) * u); }); k.press(false); BIL.drop(o); BIL.reset(); await k.wait(600);
+      }, clean: function(){ if (BIL && q('#bil')) { BIL.top() && it_drop(); BIL.reset(); } } },
+
+    d && (d.calls || []).length && { h: S.ticker, ready: on('.tabs'), el: on('.tabs'), pad: 8, t: T('L’LLM estrae, non decide', 'The LLM extracts, it does not decide'), x: T(
+        'Un modello linguistico legge la trascrizione della call e ne ricava i fatti: il tono, le previsioni alzate o ridotte, quanto le risposte sono dirette. Il voto lo dà una formula, che puoi leggere e contestare.',
+        'A language model reads the call transcript and pulls out the facts: the tone, the guidance raised or cut, how direct the answers are. The score comes from a formula, which you can read and dispute.'),
+      run: async function(k){
+        var tb = on('.tabs [data-tab=call]'); if (TAB !== 'call') { await k.wait(900); await k.point(tb, 900); await k.click(); tb().click(); }
+        var card = function(i){ return function(){ return app.querySelectorAll('.card:not(.co-head)')[i]; }; };
+        k.at(card(0), 0); await k.scroll(card(0)); await k.wait(3000); k.at(card(1), 0); await k.scroll(card(1)); await k.wait(3000);
+      } },
+
+    { h: 'cielo-2020-03', ready: function(){ return q('#skcv') && SKY.t != null && q('#skr'); }, el: on('#skw'), pad: 0, t: T('Dieci anni in un cielo', 'Ten years in one sky'), x: T(
+        'Qui ogni azienda è una stella. Si accende d’oro quando un insider compra; dopo 60 sedute diventa blu se il titolo ha battuto il suo settore, rossa se no. Qui il tempo riparte da marzo 2020, il crollo del Covid.',
+        'Here every company is a star. It turns gold when an insider buys; after 60 sessions it goes blue if the stock beat its sector, red if not. Here time starts again from March 2020, the Covid crash.'),
+      run: async function(k){
+        var a = skyD('2020-03-01') - 14, z = skyD('2020-04-01') + SKY_OPEN + 26; skyPlay(false); SKY.t = a; await k.wait(700);
+        await k.tween(8200, function(u, lin){ SKY.t = a + (z - a) * lin; }); skySettle(); await k.wait(900);
+      } },
+
+    { h: 'cielo-2020-03', any: /^cielo/, ready: on('#sko .skoi'), el: on('#sko'), pad: 0, t: T('Le scommesse ancora aperte', 'The bets still open'), x: T(
+        'Sotto il cielo ci sono gli acquisti che aspettano il verdetto: chi ha comprato, quanto ha speso, come sta andando per ora e quante sedute mancano. Ogni riquadro apre la scheda dell’azienda.',
+        'Below the sky are the purchases waiting for their verdict: who bought, how much they spent, how it is going so far and how many sessions are left. Each tile opens the company page.'),
+      run: async function(k){ await k.wait(1500); await k.point(on('#sko .skoi'), 900); await k.wait(1800); await k.point(on('#sko .evp'), 900); } },
+
+    rd && rd.n && { h: 'radar', ready: function(){ return q('#rdcv') && RADAR && RD.L; }, el: on('.rdscope'), pad: 10, t: T('Tutto il mercato, non solo ' + n, 'The whole market, not just ' + n), x: T(
+        'Il radar mostra le ' + thN(rd.n) + ' società americane con acquisti negli ultimi 90 giorni. Più un punto è vicino al centro, più l’acquisto è recente; in oro, dove hanno comprato almeno tre persone.',
+        'The radar shows the ' + thN(rd.n) + ' US companies with purchases in the last 90 days. The closer a dot is to the centre, the more recent the purchase; in gold, where at least three people bought.'),
+      run: async function(k){
+        RD.pin = null; RD.run = true; await k.wait(3400);
+        var cl = RD.L.pts.filter(function(p){ return p.c.cluster && !rdOdd(p.c); }), nw = cl.filter(function(p){ return skyD(RADAR.today) - skyD(p.c.last) <= 30 && !/\b(fund|trust)\b/i.test(p.c.name); });
+        var p = (nw[0] ? nw : cl).sort(function(a, z){ return z.c.value - a.c.value; })[0]; if (!p) return;
+        await k.point(function(){ var r = q('#rdcv').getBoundingClientRect(), v = RD.L.by[p.k]; return { x: r.left + v.x, y: r.top + v.y + 5 }; }, 1000); await k.click(); RD.pin = p.k; await k.wait(3000);
+      }, clean: function(){ RD.pin = null; } },
+
+    b && { h: 'backtest', ready: on('.card.hero .tiles'), el: on('.card.hero .tiles'), pad: 12, t: T('Funziona davvero?', 'Does it really work?'), x: T(
+        'Il sito risponde anche quando la risposta non fa colpo. Dopo 60 sedute, circa tre mesi, il ' + Math.round(b.pos / k * 100) + '% delle campagne di acquisto ha battuto il settore, di solito di poco: ' + sg(b.med, 1) + '% la mediana. È un vantaggio piccolo, non una certezza.',
+        'The site answers even when the answer is not impressive. After 60 sessions, about three months, ' + Math.round(b.pos / k * 100) + '% of buying campaigns had beaten their sector, usually by little: ' + sg(b.med, 1) + '% at the median. A small edge, not a certainty.'),
+      run: async function(k){
+        await k.wait(1500); await k.point(function(){ return app.querySelectorAll('.card.hero .tile')[1]; }, 900); await k.wait(3200);
+        if (q('.card.hero .hist')) { k.at(on('.card.hero .hist'), 12); await k.scroll(on('.card.hero .hist')); await k.wait(3000); }
+      } },
+
+    { h: 'backtest', any: /^(backtest|guida-bt)$/, first: 'backtest', ready: on('.card.hero h1 .hq'), el: on('.card.hero h1'), pad: 12, t: T('Se qualcosa non è chiaro', 'If something is not clear'), x: T(
+        'Accanto a ogni titolo c’è un punto interrogativo: porta alla spiegazione di quella parte, in parole semplici. E questa demo la ritrovi sempre in alto, in ogni pagina.',
+        'Next to every title there is a question mark: it leads to the explanation of that part, in plain words. And you will always find this demo at the top of every page.'),
+      run: async function(k){
+        await k.wait(1700); await k.point(on('.card.hero h1 .hq'), 900); await k.wait(250); await k.click(); await k.wait(300);
+        k.at(null); await k.wait(240); k.nav('guida-bt'); await k.until(on('#g-bt')); await k.wait(120); k.at(on('#g-bt'), 4); await k.scroll(on('#g-bt')); await k.wait(3200);
+      } }
+  ].filter(Boolean);
+  function it_drop(){ try { BIL.drop(BIL.top()); } catch (e) {} }
+}
+
+/* ---- il motore ---- */
+function dmStill(){ return !!(window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches); }
+function dmHash(){ return decodeURIComponent((location.hash || '').slice(1)); }
+function dmEase(u){ return u < .5 ? 4 * u * u * u : 1 - Math.pow(-2 * u + 2, 3) / 2; }
+function dmUntil(tok, f, max, real){                          // aspetta che f sia vera, contando il tempo della demo (o quello vero)
+  return new Promise(function(res, rej){ var t0 = real ? performance.now() : DEMO.clock; DEMO.waits.push({ tok: tok, res: res, rej: rej, f: function(){ var e = (real ? performance.now() : DEMO.clock) - t0; return f(e) || max && e > max; } }); });
+}
+function dmKit(tok, st){
+  var K = {
+    wait: function(ms){ return dmUntil(tok, function(e){ return e >= ms; }); },
+    until: function(f){ return dmUntil(tok, function(){ return f(); }, 8000, true); },
+    tween: function(ms, fn){ if (dmStill()) ms = 1; return dmUntil(tok, function(e){ var u = Math.min(1, e / ms); fn(dmEase(u), u); return u >= 1; }); },
+    at: function(f, pad){ DEMO.at = f; DEMO.pad = pad == null ? 10 : pad; },
+    nav: function(h){ dmNav(h); },
+    scroll: function(f){
+      var el = f && f(); if (!el) return Promise.resolve();
+      var c = document.getElementById('dmcard').offsetHeight + 34, up = 22, room = innerHeight - c - up - 14, r = el.getBoundingClientRect();
+      var y0 = window.pageYOffset, y = Math.max(0, Math.min(document.documentElement.scrollHeight - innerHeight, y0 + r.top - (r.height <= room ? up + (room - r.height) / 2 : up)));
+      if (Math.abs(y - y0) < 3) return Promise.resolve();
+      return K.tween(Math.max(450, Math.min(1100, Math.abs(y - y0) * .55)), function(u){ window.scrollTo(0, y0 + (y - y0) * u); });
+    },
+    point: function(f, ms){                                   // il puntatore va dove dice f, anche se la pagina si muove
+      var a = { x: DEMO.cx, y: DEMO.cy }, g = function(){ var e = f(); if (e && e.getBoundingClientRect) { var r = e.getBoundingClientRect(); e = { x: r.left + Math.min(r.width / 2, r.width - 14), y: r.top + r.height / 2 }; } return e; };
+      if (!g()) return Promise.resolve();
+      DEMO.stick = null; document.getElementById('dmcur').classList.add('v');
+      return K.tween(ms || 800, function(u){ var b = g() || a, w = Math.sin(u * Math.PI) * -Math.min(46, Math.abs(b.x - a.x) * .1); DEMO.cx = a.x + (b.x - a.x) * u; DEMO.cy = a.y + (b.y - a.y) * u + w; if (u >= 1) DEMO.stick = g; });
+    },
+    press: function(v){ document.getElementById('dmcur').classList.toggle('p', v); },
+    click: function(){
+      var r = document.createElement('i'); r.className = 'dmrip'; r.style.left = DEMO.cx + 'px'; r.style.top = DEMO.cy + 'px'; DEMO.el.appendChild(r); setTimeout(function(){ r.remove(); }, 700);
+      K.press(true); return K.wait(150).then(function(){ K.press(false); });
+    }
+  };
+  return K;
+}
+function dmNav(h){                                            // si cambia pagina senza riempire la cronologia: «indietro» esce dalla demo
+  history.replaceState(null, '', '#' + h); document.getElementById('dmcur').classList.remove('v'); window.scrollTo(0, 0);
+  show();
+}
+
+function dmGo(i){
+  var ss = DEMO.steps, st = ss[i], tok = ++DEMO.tok;
+  if (DEMO.clean) { try { DEMO.clean(); } catch (e) {} DEMO.clean = null; }
+  if (i < 0) i = 0, st = ss[0];
+  if (!st) return dmEnd();
+  var K = dmKit(tok, st); DEMO.i = i; DEMO.t = 0; DEMO.done = false; DEMO.paused = false; K.press(false); document.getElementById('dmcur').classList.remove('v');
+  dmCaption(st, i);
+  (async function(){
+    try {
+      var h = dmHash(), away = st.any ? !st.any.test(h) || st.first && h !== st.first : h !== st.h;
+      if (away) { DEMO.at = null; DEMO.stick = null; await K.wait(DEMO.box ? 260 : 0); dmNav(st.h); }
+      if (st.ready) await K.until(st.ready);
+      if (st.tab && TAB !== st.tab && CACHE[st.h]) { TAB = st.tab; renderDetail(CACHE[st.h]); }
+      DEMO.clean = st.clean || null;
+      await K.wait(60); K.at(st.el, st.pad);
+      await K.scroll(st.el);
+      if (st.run) await st.run(K);
+    } catch (e) { if (e !== DM_STOP && window.console) console.warn('demo', st.t, e); }
+    if (tok === DEMO.tok) DEMO.done = true;
+  })();
+}
+function dmCaption(st, i){
+  var c = document.getElementById('dmcard'); c.hidden = false;
+  c.querySelector('h2').textContent = st.t; c.querySelector('p').textContent = st.x;
+  var tx = c.querySelector('.dmtx'); tx.classList.remove('in'); void tx.offsetWidth; tx.classList.add('in');
+  c.querySelector('.dmn').textContent = T((i + 1) + ' di ' + DEMO.steps.length, (i + 1) + ' of ' + DEMO.steps.length);
+  c.querySelector('[data-d=prev]').disabled = i === 0;
+  [].forEach.call(c.querySelectorAll('.dmseg'), function(s, j){ s.classList.toggle('ok', j < i); s.setAttribute('aria-current', j === i ? 'step' : 'false'); s.firstChild.style.transform = j < i ? '' : 'scaleX(0)'; });
+  DEMO.need = 1800 + (st.t.length + st.x.length) * 47;
+  dmPlayBtn(); dmSay(st.t + '. ' + st.x);
+}
+function dmPlayBtn(){
+  var b = DEMO.el && DEMO.el.querySelector('[data-d=play]'); if (!b) return;
+  var go = DEMO.auto && !DEMO.paused, l = go ? T('Pausa', 'Pause') : DEMO.auto ? T('Riprendi', 'Resume') : T('Vai avanti da sola', 'Play by itself');
+  b.innerHTML = '<svg width="16" height="16" viewBox="0 0 14 14" aria-hidden="true">' + (go ? '<path d="M3 2h3v10H3zM8 2h3v10H8z" fill="currentColor"/>' : '<path d="M3.4 1.6v10.8l8.8-5.4z" fill="currentColor"/>') + '</svg>';
+  b.setAttribute('aria-label', l); b.title = l;
+  DEMO.el.classList.toggle('man', !DEMO.auto);
+}
+function dmToggle(){
+  if (!DEMO.auto) { DEMO.auto = true; DEMO.paused = false; if (DEMO.done) return dmGo(DEMO.i + 1); }
+  else DEMO.paused = !DEMO.paused;
+  try { if (DEMO.voice && window.speechSynthesis) DEMO.paused ? speechSynthesis.pause() : speechSynthesis.resume(); } catch (e) {}
+  dmPlayBtn();
+}
+
+/* la voce è quella del sistema: c'è solo se il dispositivo ne ha una nella lingua scelta */
+function dmVoice(){
+  var s = window.speechSynthesis; if (!s || !window.SpeechSynthesisUtterance) return null;
+  var v = s.getVoices().filter(function(x){ return x.lang.toLowerCase().replace('_', '-').indexOf(LANG) === 0; });
+  return v.filter(function(x){ return /natural|neural|premium|enhanced|google|siri/i.test(x.name); })[0] || v[0] || null;
+}
+function dmSay(t){
+  var s = window.speechSynthesis; DEMO.talk = false; if (!s) return;
+  try {
+    s.cancel(); if (!DEMO.voice) return;
+    var u = new SpeechSynthesisUtterance(t), v = dmVoice(); if (!v) return;
+    u.voice = v; u.lang = v.lang; u.rate = 1.03; DEMO.u = u; DEMO.talk = true;
+    u.onend = u.onerror = function(){ if (DEMO.u === u) DEMO.talk = false; };
+    s.speak(u);
+  } catch (e) { DEMO.talk = false; }
+}
+function dmVoiceBtns(){
+  if (!DEMO.el) return;
+  var ok = !!dmVoice();
+  [].forEach.call(DEMO.el.querySelectorAll('[data-d=voice]'), function(b){
+    b.hidden = !ok; b.setAttribute('aria-pressed', String(DEMO.voice));
+    b.innerHTML = '<svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M2.5 6v4h2.6L8.6 13V3L5.1 6z" fill="currentColor"/>' + (DEMO.voice ? '<path d="M10.8 5.4a3.6 3.6 0 0 1 0 5.2M12.7 3.6a6.2 6.2 0 0 1 0 8.8" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/>' : '<path d="M11 6l3.4 4M14.4 6L11 10" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/>') + '</svg>' +
+      '<span>' + (DEMO.voice ? T('Voce accesa', 'Voice on') : T('Con la voce', 'With voice')) + '</span>';
+  });
+}
+
+function dmFrame(now){
+  if (!DEMO.on) return;
+  requestAnimationFrame(dmFrame);
+  var dt = Math.min(100, now - (DEMO.last || now)); DEMO.last = now;
+  if (DEMO.scene) DEMO.scene(now, dt);
+  if (!DEMO.paused) { DEMO.clock += dt; DEMO.t += dt; }
+  var ws = DEMO.waits; DEMO.waits = [];
+  ws.forEach(function(w){
+    if (w.tok !== DEMO.tok) return w.rej(DM_STOP);
+    var ok; try { ok = w.f(); } catch (e) { return w.rej(e); }
+    ok ? w.res() : DEMO.waits.push(w);
+  });
+  dmSpot(dt);
+  if (DEMO.stick) { var p = DEMO.stick(); if (p) { DEMO.cx = p.x; DEMO.cy = p.y; } }
+  document.getElementById('dmcur').style.transform = 'translate(' + DEMO.cx.toFixed(1) + 'px,' + DEMO.cy.toFixed(1) + 'px)';
+  if (DEMO.i < 0 || DEMO.ended) return;
+  var u = Math.min(1, DEMO.t / DEMO.need), ready = DEMO.done && u >= 1 && (!DEMO.talk || DEMO.t > 3 * DEMO.need), s = DEMO.el.querySelectorAll('.dmseg i')[DEMO.i];
+  if (s) s.style.transform = 'scaleX(' + (DEMO.done ? u : Math.min(.96, u)).toFixed(4) + ')';
+  DEMO.el.classList.toggle('nx', DEMO.done && !DEMO.auto);
+  if (ready && DEMO.auto && !DEMO.paused) dmGo(DEMO.i + 1);
+}
+/* il faro: un velo con un foro che insegue l'elemento, anche mentre la pagina scorre */
+function dmSpot(dt){
+  var W = innerWidth, H = innerHeight, r = null, B = DEMO.box, pad = DEMO.pad || 0, el = DEMO.at && DEMO.at(), cd = document.getElementById('dmcard');
+  if (el && el.getBoundingClientRect) { r = el.getBoundingClientRect(); if (!r.width) r = null; }
+  var t = r ? { x: Math.max(5, r.left - pad), y: Math.max(5, r.top - pad), X: Math.min(W - 5, r.right + pad), Y: Math.min(cd.hidden ? H - 5 : cd.offsetTop - 12, r.bottom + pad) } : { x: DEMO.cx, y: DEMO.cy, X: DEMO.cx, Y: DEMO.cy };
+  if (r && (t.X < t.x || t.Y < t.y)) t.X = t.x, t.Y = t.y;
+  if (!B) B = DEMO.box = { x: t.x, y: t.y, X: t.X, Y: t.Y, s: '' };
+  var k = dmStill() ? 1 : 1 - Math.exp(-dt / 105);
+  ['x', 'y', 'X', 'Y'].forEach(function(z){ B[z] += (t[z] - B[z]) * k; if (Math.abs(t[z] - B[z]) < .2) B[z] = t[z]; });
+  var w = B.X - B.x, h = B.Y - B.y, c = Math.max(0, Math.min(14, w / 2, h / 2)), s = [B.x, B.y, w, h, W, H].map(function(n){ return n.toFixed(1); }).join();
+  if (s === B.s) return;
+  B.s = s;
+  var hole = w < 2 || h < 2 ? '' : 'M' + (B.x + c) + ' ' + B.y + 'H' + (B.X - c) + 'A' + c + ' ' + c + ' 0 0 1 ' + B.X + ' ' + (B.y + c) + 'V' + (B.Y - c) + 'A' + c + ' ' + c + ' 0 0 1 ' + (B.X - c) + ' ' + B.Y + 'H' + (B.x + c) +
+    'A' + c + ' ' + c + ' 0 0 1 ' + B.x + ' ' + (B.Y - c) + 'V' + (B.y + c) + 'A' + c + ' ' + c + ' 0 0 1 ' + (B.x + c) + ' ' + B.y + 'z', v = DEMO.el.querySelector('.dmdim');
+  v.setAttribute('viewBox', '0 0 ' + W + ' ' + H); v.firstChild.setAttribute('d', 'M0 0H' + W + 'V' + H + 'H0z' + hole); v.lastChild.setAttribute('d', hole);
+}
+
+/* il titolo e la fine stanno sotto lo stesso cielo */
+function dmScene(html, cls){
+  var s = document.createElement('div'); s.className = 'dmsc ' + cls;
+  s.innerHTML = '<canvas aria-hidden="true"></canvas><div class="dmin">' + html + '</div>';
+  DEMO.el.appendChild(s);
+  var cv = s.firstChild, x, L, t0 = performance.now(), buy = (IDX.companies || []).filter(function(c){ return c.buyers > 0; }), ld = 0;
+  function size(){ var W = s.clientWidth, H = s.clientHeight; x = skyCanvas(cv, W, H); L = skyLay(W, H, W < 700 ? true : 'big'); L.back = skyBack(L); }
+  size(); DEMO.sky = function(){ return L; };
+  DEMO.scene = function(now){
+    if (!s.isConnected) { DEMO.scene = null; return; }
+    if (s.clientWidth !== L.W || s.clientHeight !== L.H || L.day !== skyIsDay()) size();
+    if (now - ld < 32) return; ld = now;
+    var e = dmStill() ? 1e5 : now - t0;
+    skyPaint(x, L, { o: buy.map(function(c, i){ return { c: { t: c.ticker, days: [] }, k: 'gold', a: Math.max(0, Math.min(1, (e - 250 - (i * 37 % buy.length) / buy.length * 2100) / 500)), r: 15 + 4 * Math.min(5, c.buyers) }; }).filter(function(o){ return o.a > 0; }) }, null, dmStill() ? null : now);
+  };
+  return s;
+}
+function dmTitle(){
+  var v = '<button type="button" class="dmv" data-d="voice" hidden></button>';
+  var s = dmScene('<h1 id="dmh">' + T('Due minuti, e sai usare tutto il sito', 'Two minutes, and you know your way around') + '</h1><p>' + T(
+      'Il sito si presenta da solo: pagine vere, numeri di oggi. Puoi fermarlo, tornare indietro o andare avanti tu.',
+      'The site introduces itself: real pages, today’s numbers. You can pause it, go back or move ahead on your own.') + '</p>' +
+    '<div class="dmcta"><button type="button" class="dmgo" data-d="auto"><svg width="15" height="15" viewBox="0 0 14 14" aria-hidden="true"><path d="M3.4 1.6v10.8l8.8-5.4z" fill="currentColor"/></svg>' + T('Guarda la demo', 'Watch the demo') + '</button>' +
+    '<button type="button" data-d="man">' + T('Un passo alla volta', 'One step at a time') + '</button></div><div class="dmsm">' + v + '<button type="button" data-d="out">' + T('Esci', 'Exit') + '</button></div>', 'tit');
+  DEMO.sc = s; DEMO.ended = false;
+  s.querySelector('[data-d=auto]').focus({ preventScroll: true }); dmVoiceBtns();
+}
+function dmStart(auto){                                       // si parte tuffandosi nella stella della protagonista
+  var s = DEMO.sc, S = demoStar(), L = DEMO.sky && DEMO.sky(), p = L && L.st[S.ticker];
+  DEMO.auto = auto; DEMO.ended = false; DEMO.sc = null;
+  function go(){ DEMO.steps = demoSteps(); dmBar(); dmGo(0); }
+  Promise.race([loadCard(S.ticker).catch(function(){}), new Promise(function(r){ setTimeout(r, 2500); })]).then(function(){
+    if (!DEMO.on) return;
+    if (dmHash()) dmNav(''); else window.scrollTo(0, 0);
+    if (s) {
+      s.style.setProperty('--ox', (p ? p.x : innerWidth / 2) + 'px'); s.style.setProperty('--oy', (p ? p.y : innerHeight / 2) + 'px'); s.classList.add('dive');
+      setTimeout(function(){ s.remove(); }, dmStill() ? 0 : 1100);
+    }
+    setTimeout(function(){ if (DEMO.on) go(); document.getElementById('dmcard').querySelector('[data-d=play]').focus({ preventScroll: true }); }, s && !dmStill() ? 760 : 0);
+  });
+  // intanto si preparano le pagine che verranno: così nessun passo aspetta la rete
+  if (!RADAR) fetch('radar.json?' + Date.now()).then(function(r){ return r.ok ? r.json() : null; }).then(function(j){ if (j && !RADAR) RADAR = j; }).catch(function(){});
+  try { withPeopleQuiet(function(){}); } catch (e) {}
+}
+function dmEnd(){
+  DEMO.tok++; DEMO.ended = true; DEMO.at = null; DEMO.stick = null; DEMO.done = true; dmSay(''); DEMO.voice && dmSay(T('Adesso tocca a te.', 'Now it’s your turn.'));
+  document.getElementById('dmcard').hidden = true; document.getElementById('dmcur').classList.remove('v');
+  var s = DEMO.sc = dmScene('<h1 id="dmh">' + T('Adesso tocca a te', 'Now it’s your turn') + '</h1><p>' + T('Da dove vuoi cominciare?', 'Where would you like to start?') + '</p>' + doorsHtml() +
+    '<div class="dmsm"><button type="button" data-d="again">' + T('Rivedi la demo', 'Watch it again') + '</button><button type="button" data-d="home">' + T('Vai alla home', 'Go to the home page') + '</button></div>', 'end');
+  s.querySelector('.door').focus({ preventScroll: true });
+  try { localStorage.setItem('ce-demo', '1'); } catch (e) {}
+}
+function dmBar(){
+  var c = document.getElementById('dmcard');
+  c.innerHTML = '<div class="dmbar">' + DEMO.steps.map(function(s, i){ return '<button type="button" class="dmseg" data-s="' + i + '" title="' + esc(s.t) + '" aria-label="' + (i + 1) + '. ' + esc(s.t) + '"><i></i></button>'; }).join('') + '</div>' +
+    '<div class="dmtx" aria-live="polite"><h2 id="dmh2"></h2><p></p></div>' +
+    '<div class="dmctl"><button type="button" class="dmr" data-d="prev" aria-label="' + T('Indietro', 'Back') + '"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M10 3L5 8l5 5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button>' +
+      '<button type="button" class="dmr big" data-d="play"></button>' +
+      '<button type="button" class="dmr" data-d="next" aria-label="' + T('Avanti', 'Next') + '"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M6 3l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button></div>' +
+    '<div class="dmft"><span class="dmn"></span><span class="dmkb">' + T('frecce per muoverti, spazio per fermare', 'arrows to move, space to pause') + '</span><button type="button" class="dmv" data-d="voice" hidden></button><button type="button" data-d="out">' + T('Esci<span> dalla demo</span>', 'Exit<span> the demo</span>') + '</button></div>';
+  dmVoiceBtns();
+}
+
+function dmOpen(){
+  if (DEMO.on || !IDX) return;
+  var d = document.createElement('div'); d.id = 'dm'; d.className = 'dm';
+  d.innerHTML = '<svg class="dmdim" aria-hidden="true"><path class="v" fill-rule="evenodd"/><path class="r"/></svg><div class="dmcur" id="dmcur" aria-hidden="true"><svg width="30" height="30" viewBox="0 0 30 30"><path d="M4 3l19 9.2-8.2 2.3L11 22.4z" fill="#fff" stroke="#0a1a30" stroke-width="1.8" stroke-linejoin="round"/></svg></div>' +
+    '<div class="dmcard" id="dmcard" hidden></div>';
+  d.setAttribute('role', 'dialog'); d.setAttribute('aria-modal', 'true'); d.setAttribute('aria-label', T('Demo del sito', 'Site demo'));
+  if (FIND.open) findClose();
+  DEMO.on = true; DEMO.el = d; DEMO.i = -1; DEMO.tok++; DEMO.waits = []; DEMO.box = null; DEMO.at = DEMO.stick = DEMO.clean = null; DEMO.paused = false; DEMO.last = 0; DEMO.ended = false;
+  DEMO.cx = innerWidth / 2; DEMO.cy = innerHeight * .45;
+  document.body.appendChild(d); document.documentElement.classList.add('dmon');
+  dmInert(true);
+  d.addEventListener('click', function(e){
+    var s = e.target.closest('[data-s]'), b = e.target.closest('[data-d]'), door = e.target.closest('.door');
+    if (s) return dmGo(+s.dataset.s);
+    if (door) { var h = door.getAttribute('href'), f = !h; e.preventDefault(); e.stopPropagation(); dmClose(h || '#home'); if (f) findOpen(); return; }
+    if (!b) { if (e.target.closest('.dmdim') && DEMO.i >= 0 && !DEMO.ended) dmToggle(); return; }
+    var a = b.dataset.d;
+    if (a === 'auto' || a === 'man') dmStart(a === 'auto');
+    else if (a === 'prev') dmGo(DEMO.i - 1); else if (a === 'next') dmGo(DEMO.i + 1); else if (a === 'play') dmToggle();
+    else if (a === 'voice') { DEMO.voice = !DEMO.voice; dmVoiceBtns(); if (DEMO.i >= 0 && !DEMO.ended) { var st = DEMO.steps[DEMO.i]; dmSay(st.t + '. ' + st.x); } }
+    else if (a === 'again') { var o = DEMO.sc; DEMO.auto = true; DEMO.box = null; if (dmHash()) dmNav(''); dmStart(true); }
+    else if (a === 'home') dmClose('#home'); else if (a === 'out') dmClose();
+  });
+  dmTitle();
+  requestAnimationFrame(dmFrame);
+}
+function dmInert(v){ [].forEach.call(document.body.children, function(e){ if (e.id !== 'dm' && e.tagName !== 'SCRIPT') { if (v) e.setAttribute('inert', ''); else e.removeAttribute('inert'); } }); }
+/* si esce restando sulla pagina che si stava guardando; dal titolo si torna dov'eri */
+function dmClose(to, silent){
+  if (!DEMO.on) return;
+  var title = DEMO.i < 0;
+  DEMO.on = false; DEMO.tok++; DEMO.waits = []; DEMO.scene = null; DEMO.sc = null;
+  if (DEMO.clean) { try { DEMO.clean(); } catch (e) {} DEMO.clean = null; }
+  if (FIND.open) findClose();
+  try { if (window.speechSynthesis) speechSynthesis.cancel(); } catch (e) {}
+  dmInert(false); document.documentElement.classList.remove('dmon');
+  var d = DEMO.el; DEMO.el = null; d.classList.add('bye'); setTimeout(function(){ d.remove(); }, dmStill() ? 0 : 260);
+  if (silent) return;
+  if (to) { if (location.hash === to || to === '#home' && !dmHash()) show(); else location.hash = to; }
+  else if (title) { history.replaceState(null, '', LASTH && LASTH !== '#demo' ? LASTH : '#home'); show(); }
+  var b = document.getElementById('demob'); if (b) b.focus({ preventScroll: true });
+}
+document.addEventListener('keydown', function(e){            // in cattura: mentre la demo va, le scorciatoie delle pagine tacciono
+  if (!DEMO.on || !e.isTrusted) return;
+  var run = DEMO.i >= 0 && !DEMO.ended, btn = /^(button|a)$/i.test(e.target.tagName || '');
+  if (e.key === 'Escape') { e.preventDefault(); e.stopPropagation(); return dmClose(); }
+  if (e.key === 'Tab') {                                      // il fuoco resta nella demo
+    var f = [].filter.call(DEMO.el.querySelectorAll('button,a'), function(x){ return !x.disabled && x.offsetParent && (!DEMO.sc || DEMO.sc.contains(x)); }); if (!f.length) return;
+    var i = f.indexOf(document.activeElement); e.preventDefault(); f[(i + (e.shiftKey ? -1 : 1) + f.length) % f.length].focus(); return;
+  }
+  if (!run) { if (e.key === '/' || e.key === 'k') e.stopPropagation(); return; }
+  if (e.key === 'ArrowRight' || e.key === 'PageDown') { e.preventDefault(); dmGo(DEMO.i + 1); }
+  else if (e.key === 'ArrowLeft' || e.key === 'PageUp') { e.preventDefault(); dmGo(DEMO.i - 1); }
+  else if (e.key === ' ' && !btn) { e.preventDefault(); dmToggle(); }
+  e.stopPropagation();
+}, true);
+if (window.speechSynthesis && speechSynthesis.addEventListener) speechSynthesis.addEventListener('voiceschanged', dmVoiceBtns);
+document.addEventListener('visibilitychange', function(){ if (document.hidden && DEMO.on && DEMO.auto && !DEMO.paused && DEMO.i >= 0 && !DEMO.ended) dmToggle(); });
+
+/* Sul telefono le tabelle con data-rt si impilano. Il codice dice dove va ogni colonna: k3 = la terza sta in alto a destra senza
+   etichetta (K3 con l'etichetta), w4 = la quarta occupa tutta la riga, n4 = senza etichetta, x6 = via, g2 = due per riga. */
+function stackTables(){
+  [].forEach.call(app.querySelectorAll('table[data-rt]:not(.rt)'), function(t){
+    var h = t.tHead && t.tHead.rows[0]; if (!h) return;
+    t.className = (t.className + ' rt ' + t.dataset.rt).trim();
+    if (h.querySelector('.so,.srt')) t.className += ' srt2';
+    [].forEach.call(h.cells, function(c, i){ t.style.setProperty('--l' + (i + 1), JSON.stringify(c.textContent.replace(/[↑↓]/g, '').trim())); });
+  });
+}
+if (window.MutationObserver) new MutationObserver(stackTables).observe(app, { childList: true, subtree: true });
 
 /* ------------------------------------------------------------------ rifiniture comuni a tutte le pagine */
 /* L'indice delle pagine lunghe: una fila di sezioni che resta in alto mentre si scorre, con quella corrente
@@ -8613,30 +9853,6 @@ function buildJump(){
   }
 }
 
-/* I numeri grandi delle testate salgono da zero la prima volta che si apre una pagina: un solo movimento,
-   breve, e niente se il sistema chiede meno animazioni. */
-var COUNTED = {};
-function countUp(){
-  var p = (location.hash || '#home').replace('#', '').toLowerCase() || 'home';
-  if (COUNTED[p] || (window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches)) return;
-  var bs = [].slice.call(app.querySelectorAll('.card.hero .tile b, .swh .swnum b'));
-  if (!bs.length) return;
-  COUNTED[p] = 1;
-  bs.forEach(function(b){
-    if (b.children.length) return;
-    var s = b.textContent, m = s.match(/^([^\d]*)(\d+(?:[.,]\d+)?)(.*)$/);
-    if (!m) return;
-    var dec = (m[2].split(/[.,]/)[1] || '').length, sep = m[2].indexOf(',') >= 0 ? ',' : '.';
-    var to = parseFloat(m[2].replace(',', '.')), t0 = performance.now(), D = 700;
-    if (!isFinite(to) || to === 0) return;
-    (function step(t){
-      var k = Math.min(1, (t - t0) / D), e = 1 - Math.pow(1 - k, 3);
-      b.textContent = m[1] + (to * e).toFixed(dec).replace('.', sep) + m[3];
-      if (k < 1 && b.isConnected) requestAnimationFrame(step); else b.textContent = s;
-    })(t0);
-  });
-}
-
 /* Torna su: compare dopo un bel tratto di pagina. */
 function topButton(){
   var b = document.getElementById('totop');
@@ -8690,7 +9906,7 @@ function miniHead(){
   var pend = false;
   new MutationObserver(function(){
     if (pend) return; pend = true;
-    setTimeout(function(){ pend = false; buildJump(); countUp(); topButton(); miniHead(); }, 60);
+    setTimeout(function(){ pend = false; buildJump(); topButton(); miniHead(); }, 60);
   }).observe(app, { childList: true });
 })();
 /* ------------------------------------------------------------------ rotta */
@@ -8700,6 +9916,8 @@ function show(){
   NAVT = null;
   if (!IDX) return;
   var p = raw.toLowerCase();
+  if (p === 'demo') { renderHome(); return dmOpen(); }
+  LASTH = location.hash;
   if (!raw || p === 'home') return renderHome();
   if (p === 'aziende') return renderList();
   if (p === 'backtest') return renderBacktest();
@@ -8856,6 +10074,7 @@ if (window.MutationObserver) new MutationObserver(function(){ countUps(app); }).
 
 // una pagina nuova si apre dall'alto; le spiegazioni della guida scorrono da sole al loro punto
 window.addEventListener('hashchange', function(){
+  if (DEMO.on && location.hash !== '#demo') dmClose(null, true);      // «indietro» del browser: la demo si chiude
   function go(){
     if (location.hash.indexOf('#guida-') !== 0) window.scrollTo(0, 0);
     show();
