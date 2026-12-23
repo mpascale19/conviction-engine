@@ -18,7 +18,7 @@ import time
 from datetime import date, datetime, timedelta, timezone
 
 from . import (alphavantage, analoghi, attivisti, bonus, calltest, comunicati, eventstudy, feed, finra, fondi, habits, history, market,
-               mercato, persone, predict, rules, score, strategia, stress, thermometer)
+               mercato, novita, parole, persone, predict, rules, score, strategia, stress, thermometer)
 from .rules import L
 from .extract import extract_all
 
@@ -48,7 +48,17 @@ def load_config(path="config.json"):
         cfg["universi"] = [{"nome": cfg.get("universo", "Universo"),
                             "benchmark": cfg.get("benchmark", "SPY"),
                             "tickers": cfg.get("tickers", [])}]
+    # le aziende uscite dalla borsa (config.json, "uscite") non si scaricano e non si contano più
+    gone = {t for t in cfg.get("uscite") or {} if not t.startswith("_")}
+    for g in cfg["universi"]:
+        g["tickers"] = [t for t in g["tickers"] if t not in gone]
     return cfg
+
+
+def gone_list(cfg):
+    """Le aziende uscite dalla borsa, dalla più recente: per la pagina che spiega che fine hanno fatto."""
+    out = [dict(v, t=t) for t, v in (cfg.get("uscite") or {}).items() if not t.startswith("_")]
+    return sorted(out, key=lambda v: v.get("on") or "", reverse=True)
 
 
 def group_name(g):
@@ -294,7 +304,8 @@ def build_one(cfg, raw, extracted=None):
         if tones:
             last = tones[-4:]
             avg = round(sum(last) / len(last))
-            why = [L(f"Tono medio delle ultime {len(last)} call estratte: {avg}.",
+            why = [L(f"Tono dell'ultima call: {avg}.", f"Tone of the latest call: {avg}.") if len(last) == 1 else
+                   L(f"Tono medio delle ultime {len(last)} call estratte: {avg}.",
                      f"Average tone of the last {len(last)} extracted calls: {avg}.")]
             v = avg
 
@@ -760,6 +771,13 @@ def write_all(results, cfg, outdir=OUTDIR, forward=None, si_status=None, av=None
         print(f"! tono delle call alla prova: {e}")
         ct = None
 
+    # Le parole delle call e i soldi degli insider nei giorni dopo: pipeline/parole.py.
+    try:
+        wm = parole.run(results)
+    except Exception as e:
+        print(f"! parole e soldi: {e}")
+        wm = None
+
     # Che cosa succede dopo un acquisto, seduta per seduta: pipeline/eventstudy.py.
     try:
         ev = eventstudy.run(results, cfg)
@@ -940,6 +958,8 @@ def write_all(results, cfg, outdir=OUTDIR, forward=None, si_status=None, av=None
         # insider abituali o opportunisti (Cohen, Malloy e Pomorski 2012), alla prova
         "habits": hb,
         "calltest": ct,
+        # che cosa dicono i manager e che cosa fanno dopo con i loro soldi (pagina Il mare)
+        "words": wm,
         # quanti insider comprano e quanti vendono, tutte le aziende insieme, e che cosa
         # ha fatto la borsa dopo
         "thermometer": th,
@@ -994,6 +1014,7 @@ def write_all(results, cfg, outdir=OUTDIR, forward=None, si_status=None, av=None
                                  if alphavantage.listing_problem(av or {}, d["company"]["ticker"])),
         },
         "companies": rows,
+        "gone": gone_list(cfg),
         "errors": sorted({e for d in results for e in d["errors"]}),
     }
     # se nessuna scheda è cambiata e l'indice dice le stesse cose, teniamo la
@@ -1161,6 +1182,12 @@ def main():
                                           beat=d["_ins"].get("beat"), sell_rule=rule, rel=d.get("_rel"),
                                           track_rule=trule)
         d["_subs"]["insider"] = {"v": v, "why": why, "coverage": cov}
+    # «Guidance e tono» contro la mediana delle altre aziende, se config.json lo chiede.
+    if cfg["rules"].get("tono_relativo"):
+        tones = [d["_subs"]["guid"]["v"] for d in every if (d["_subs"].get("guid") or {}).get("v") is not None]
+        for d in every:
+            if (d["_subs"].get("guid") or {}).get("v") is not None:
+                d["_subs"]["guid"] = score.guid_peers(d["_subs"]["guid"], tones)
     for built in groups_built:
         universe = [d["insider_90d"] for d in built]
         results += [finish(cfg, d, universe) for d in built]
@@ -1185,6 +1212,14 @@ def main():
               f"{fwd['done']} chiuse, {fwd['pending']} in attesa")
     except Exception as e:
         print(f"! registro delle previsioni: {e}")
+
+    # Che cosa è cambiato e quale voce l'ha mosso: il registro delle voci e il riassunto della home.
+    try:
+        on = [n for n, x in (("vendite", rule), ("storico", trule)) if (x or {}).get("apply")]
+        nr, nm = novita.write(results, a.out, cfg, on)
+        print(f"Registro delle voci: +{nr} righe; {nm} aziende si sono mosse nell'ultimo mese")
+    except Exception as e:
+        print(f"! novità: {e}")
 
     index = write_all(results, cfg, a.out, forward=fwd, si_status=si_status, av=av, mk=mk, periods=periods,
                       insiders=ins_file,

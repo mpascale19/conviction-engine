@@ -2676,7 +2676,7 @@ check("l'indice porta lo stato delle trascrizioni", "calls" in _ixp and _ixp["ca
 _html = open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "site", "index.html"), encoding="utf-8").read()
 import re as _re
 _ids = set(_re.findall(r"hq\('([a-z0-9-]+)'\)", _html))
-_have = set(_re.findall(r"\n  \['([a-z0-9-]+)', '(?:home|cielo|scheda|call|backtest|pf|ins|storia|gioco|stato)'", _html))
+_have = set(_re.findall(r"\n  \['([a-z0-9-]+)', '(?:home|cielo|mare|scheda|call|backtest|pf|ins|storia|gioco|stato)'", _html))
 check("ogni punto interrogativo del sito ha la sua spiegazione nella guida", _ids and _ids <= _have, sorted(_ids - _have))
 check("e ogni spiegazione ha almeno un punto interrogativo che ci porta", _have - _ids <= {"bt-curva"} or not (_have - _ids),
       sorted(_have - _ids))
@@ -2820,6 +2820,104 @@ _ctq = CT.run(_res_q)
 check("la prova su chi schiva le domande c'è quando le call bastano",
       "dir" in _ctq["h"]["20"] and len(_ctq["h"]["20"]["dir"]["terc"]) == 3 and _ctq["season"]["rows"], _ctq["h"]["20"].get("dir"))
 check("senza voti sulle domande la prova non c'è e non rompe niente", "dir" not in _ct["h"]["20"])
+
+# 23 dicembre 2026: parole e soldi (pipeline/parole.py) e le aziende uscite dalla borsa.
+print("\nParole e soldi")
+from pipeline import parole as PW
+_d0 = date(2026, 9, 1)
+_wday = [(_d0 + timedelta(days=k)).isoformat() for k in range(120) if (_d0 + timedelta(days=k)).weekday() < 5]
+_wpx = [[d, 100.0] for d in _wday]
+_ix = _wday.index("2026-10-01")
+_wpx = [[d, 100.0 if k < _ix else 90.0 if k == _ix else 80.0] for k, (d, _) in enumerate(_wpx)]
+check("il movimento sulla call va dalla chiusura prima a quella della seduta dopo",
+      abs(PW.move([x[0] for x in _wpx], [x[1] for x in _wpx], "2026-10-01") + 20) < 1e-9)
+check("senza una seduta dopo la call non c'è movimento", PW.move(_wday[:_ix + 1], [1.0] * (_ix + 1), "2026-10-01") is None)
+_wtx = [{"date": "2026-10-01", "kind": "BUY", "value": 5, "who": "A"},      # lo stesso giorno: prima di parlare, non conta
+        {"date": "2026-10-02", "kind": "BUY", "value": 100, "who": "A"}, {"date": "2026-10-05", "kind": "BUY", "value": 50, "who": "A"},
+        {"date": "2026-10-06", "kind": "SELL_P", "value": 999, "who": "B"},  # programmata: non conta
+        {"date": "2026-11-15", "kind": "SELL_D", "value": 30, "who": "C"},   # 45 giorni dopo: dentro
+        {"date": "2026-11-16", "kind": "SELL_D", "value": 70, "who": "D"}]   # 46: fuori dalla prova, dentro il disegno
+check("i soldi: dal giorno dopo la call, senza i piani, entro la finestra", PW.money(_wtx, "2026-10-01", 45) == (150, 1, 30, 1),
+      PW.money(_wtx, "2026-10-01", 45))
+check("nel disegno la finestra è più lunga", PW.money(_wtx, "2026-10-01", 90) == (150, 1, 100, 2))
+check("chi parla nella call: CEO e CFO del gruppo, non quelli di una divisione",
+      all(PW.speaks(r, "GAP INC") for r in ("PRESIDENT AND CEO", "EVP, Chief Financial Officer", "Chairman of the Board & CEO", "Co-CEO",
+                                            "President & CEO, Gap Inc.", "EVP, CFO & COO", "Group CEO PMI", "CFO / Treasurer", "Chief Exec. Officer"))
+      and not any(PW.speaks(r, "GAP INC") for r in ("CEO, UK", "KFC Division CEO", "CEO Amazon Web Services", "Deputy CFO & CAO", "CEO - Beauty",
+                                                    "Chief Executive Officer, Optum", "CEO, U.S.", "Director", "General Counsel", "", None)))
+check("le operazioni di chi parla si contano a parte",
+      PW.money([dict(x, role=r) for x, r in zip(_wtx, ("CEO", "CEO", "CFO", "CEO", "Director", "CFO"))], "2026-10-01", 90,
+               lambda t: PW.speaks(t["role"])) == (150, 1, 70, 1))
+_wres = []
+for _k in range(90):                 # tono basso: il titolo scende e qualcuno compra; tono alto: sale e qualcuno vende
+    _lo, _hi = _k < 30, _k >= 60
+    _p = [[d, 100.0 if k < _ix else 100.0 - (10 if _lo else 0) + (10 if _hi else 0) + _k / 100] for k, d in enumerate(_wday)]
+    _wres.append({"company": {"ticker": f"W{_k}"}, "_px_long": _p,
+                  "calls": [{"call_date": "2026-10-01", "tone": 20 + _k * .7, "guidance": [{"direction": "ridotta" if _lo else "alzata"}]}],
+                  "tx": [{"date": "2026-10-10", "kind": "BUY", "value": 10, "who": "x"}] if _lo and _k % 2 else
+                        [{"date": "2026-10-10", "kind": "SELL_D", "value": 10, "who": "y"}] if _hi else []})
+_w = PW.run(_wres, today=date(2026, 12, 23))
+check("la prova conta dopo quante call qualcuno compra, per terzo di tono e di prezzo",
+      [g["buy"] for g in _w["test"]["tone"]] == [15, 0, 0] and [g["sell"] for g in _w["test"]["move"]] == [0, 0, 30],
+      _w["test"]["tone"])
+check("chi compra viene da call più cupe di chi vende", _w["test"]["diff"]["mean"] < 0 and _w["test"]["diff"]["t"] < -5, _w["test"]["diff"])
+check("il disegno ha una riga per azienda", len(_w["rows"]) == 90 and _w["rows"]["W1"][2:] == [10, 1, 0, 0, 0, 0, 0, 0], _w["rows"]["W1"])
+check("con la finestra ancora aperta la prova aspetta", PW.run(_wres, today=date(2026, 11, 1))["test"] is None)
+check("senza call non c'è niente", PW.run([{"company": {"ticker": "Q"}}]) is None)
+print("\nChe cosa è cambiato")
+from pipeline import novita as NV
+_nd = lambda t, d, s, v, tx=(): {"company": {"ticker": t}, "price": {"last": {"d": d, "c": 10.0}}, "tx": list(tx),
+                                 "score": {"value": s, "subs": [{"id": k, "w": 1, "v": x} for k, x in zip(NV.SUBS, v)]}}
+with tempfile.TemporaryDirectory() as _td:
+    _vp = os.path.join(_td, "voci.csv")
+    _nc = {"weights": {"insider": 1}, "rules": {"x": 1}}
+    _nm = NV.method(_nc)
+    _r1 = NV.snapshot([_nd("AAA", "2026-12-01", 50, [50, None, 50, 50, 50, 50]), _nd("BBB", "2026-12-01", 60, [70, 60, 50, 50, 50, 50])], _nm)
+    check("il registro delle voci: una riga per azienda e per seduta, le voci mancanti restano vuote",
+          NV.add(_vp, _r1) == 2 and NV.load(_vp) == _r1 and _r1[0][3][1] is None and ",,"  in open(_vp).read(), _r1)
+    check("e non si riscrive: la seconda riga dello stesso giorno non entra",
+          NV.add(_vp, NV.snapshot([_nd("AAA", "2026-12-01", 99, [99] * 6)], _nm)) == 0 and NV.load(_vp)[0][2] == 50)
+    NV.add(_vp, [("2026-12-08", "AAA", 50, _r1[0][3], _nm), ("2026-12-15", "AAA", 58, [50, 90, 50, 50, 50, 50], _nm), ("2026-12-15", "BBB", 61, _r1[1][3], _nm),
+                 ("2026-11-30", "AAA", 20, [1, 1, 1, 1, 1, 1], "2-vecchia")])
+    _now = [_nd("AAA", "2026-12-15", 59, [50, 95, 50, 50, 50, 50],
+                [{"kind": "BUY", "date": "2026-12-10", "who": "X", "role": "CEO", "value": 100}, {"kind": "BUY", "date": "2026-12-12", "who": "X", "role": "CEO", "value": 50},
+                 {"kind": "SELL_D", "date": "2026-12-12", "who": "Y", "value": 900}, {"kind": "BUY", "date": "2026-10-01", "who": "X", "value": 7}]),
+            _nd("BBB", "2026-12-15", 61, [70, 60, 50, 50, 50, 50])]
+    _n = NV.write(_now, _td, _nc, today=date(2026, 12, 16))
+    _js = json.load(open(os.path.join(_td, "news.json"), encoding="utf-8"))
+    check("le novità: com'era all'inizio, poi solo quando il punteggio cambia, fino a questo giro",
+          [x[:2] for x in _js["moves"]["AAA"]] == [["2026-12-01", 50], ["2026-12-15", 58], ["2026-12-15", 59]], _js["moves"])
+    check("chi si è mosso di un punto solo non è una novità", "BBB" not in _js["moves"] and _n == (0, 1), _n)
+    check("gli acquisti: una riga per persona, con la somma e l'ultimo giorno; niente vendite né roba vecchia",
+          _js["buys"] == [["2026-12-12", "AAA", "X", "CEO", 150]], _js["buys"])
+    check("chi non è più nell'elenco non compare", "AAA" not in NV.moves(NV.load(_vp), "2026-11-16", NV.snapshot(_now[1:], _nm)))
+    check("due formule diverse non si confrontano, e il riassunto dice da quando si può",
+          _js["start"] == "2026-12-01" and not NV.moves(NV.load(_vp), "2026-11-16", NV.snapshot(_now, "3-altra")))
+    check("il nome della formula cambia con i pesi e con le regole accese, non con una regola spenta",
+          NV.method({**_nc, "rules": {"x": 1, "y": False}}) == _nm and NV.method({**_nc, "rules": {"x": 1, "y": True}}) != _nm
+          and NV.method({"weights": {"insider": 2}, "rules": {"x": 1}}) != _nm and NV.method(_nc, ["vendite"]) != _nm and NV.method(_nc, []) == _nm and _nm.startswith(f"{score.METODO}-"))
+with tempfile.TemporaryDirectory() as _td:
+    _sd = os.path.join(_td, "inizio.csv")
+    NV.add(_sd, [("2026-12-08", "AAA", 50, [50, 50, 50, 50, 50, 50], _nm)])
+    _n = NV.write(_now, os.path.join(_td, "site"), _nc, today=date(2026, 12, 16), seed=_sd)
+    check("senza registro si riparte dalle righe ricostruite, e quel file non si tocca",
+          _n == (2, 1) and len(NV.load(os.path.join(_td, "site", "voci.csv"))) == 3 and len(NV.load(_sd)) == 1, _n)
+_seed = NV.load(NV.SEED)                             # se un giorno si toglie, il controllo passa lo stesso
+check("nelle righe ricostruite ogni azienda ha una riga sola per seduta",
+      len({r[:2] for r in _seed}) == len(_seed) and all(0 <= r[2] <= 100 for r in _seed))
+_vs = [60 + k for k in range(29)]                    # mediana 74
+_gp = score.guid_peers({"v": 74, "why": [], "coverage": "Media"}, _vs)
+check("con il tono relativo la mediana vale 50 e chi sta sopra o sotto si scosta di quanto si scosta",
+      _gp["v"] == 50 and score.guid_peers({"v": 84, "why": []}, _vs)["v"] == 60 and score.guid_peers({"v": 40, "why": []}, _vs)["v"] == 16
+      and "74" in _gp["why"][0]["it"], _gp)
+check("con poche call, o senza voce, il tono resta quello di prima",
+      score.guid_peers({"v": 80, "why": []}, [70] * 5)["v"] == 80 and score.guid_peers({"v": None, "why": []}, _vs)["v"] is None)
+from pipeline.build import gone_list, load_config
+_cg = load_config("config.json")
+_gn = gone_list(_cg)
+check("le aziende uscite dalla borsa non stanno più negli universi e hanno una spiegazione nelle due lingue",
+      not ({g["t"] for g in _gn} & {t for u in _cg["universi"] for t in u["tickers"]})
+      and all(g.get("on") and g.get("it") and g.get("en") and g.get("name") for g in _gn), _gn)
 
 # il riepilogo deve contare ogni fallimento: l'elenco non va mai sostituito
 check("l'elenco dei fallimenti è ancora quello di partenza", bad is _BAD0)

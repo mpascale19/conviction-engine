@@ -275,14 +275,14 @@
    "nome_en": "US mid caps",
    "benchmark": "IJH",
    "dimensione": "mid",
-   "tickers": ["BILL", "BSY", "IPGP", "LFUS", "MANH", "MKSI", "OLED", "PATH", "QLYS", "RMBS", "SANM", "SMTC", "TWLO", "VIAV", "VNT", "AFG", "AMG", "CG", "EQH", "FAF", "FFIN", "FHI", "HLNE", "JEF", "OZK", "PNFP", "PRI", "RYAN", "SEIC", "STWD", "UBSI", "UNM", "ARWR", "AVTR", "BRKR", "CORT", "HAE", "HIMS", "JAZZ", "LNTH", "RGEN", "THC", "XRAY", "AAL", "AAON", "ACM", "ALSN", "ATI", "BAH", "CACI", "CLH", "CNH", "CRS", "CW", "DCI", "ESAB", "FCN", "ITT", "KEX", "LPX", "OC", "OSK", "PSN", "R", "RBA", "RBC", "SARO", "SPXC", "TREX", "WSO", "XPO", "AR", "CHRD", "CNX", "MTDR", "VAL", "ALV", "AN", "ARMK", "BBWI", "CHDN", "CHH", "GAP", "GHC", "GME", "GNTX", "H", "LAD", "LEA", "MAT", "RH", "SCI", "SGI", "TXRH", "VVV", "ACI", "CART", "CELH", "DAR", "USFD"]
+   "tickers": ["BILL", "BSY", "IPGP", "LFUS", "MANH", "MKSI", "OLED", "PATH", "QLYS", "RMBS", "SANM", "SMTC", "TWLO", "VIAV", "VNT", "AFG", "AMG", "CG", "EQH", "FAF", "FFIN", "FHI", "HLNE", "JEF", "OZK", "PNFP", "PRI", "RYAN", "SEIC", "STWD", "UBSI", "UNM", "ARWR", "AVTR", "BRKR", "CORT", "HAE", "HIMS", "JAZZ", "LNTH", "RGEN", "THC", "XRAY", "AAL", "AAON", "ACM", "ALSN", "ATI", "BAH", "CACI", "CLH", "CNH", "CRS", "CW", "DCI", "ESAB", "FCN", "ITT", "KEX", "LPX", "OC", "OSK", "PSN", "R", "RBA", "RBC", "SARO", "SPXC", "TREX", "WSO", "XPO", "AR", "CHRD", "CNX", "MTDR", "RIG", "ALV", "AN", "ARMK", "BBWI", "CHDN", "CHH", "GAP", "GHC", "GME", "GNTX", "H", "LAD", "LEA", "MAT", "RH", "SCI", "SGI", "TXRH", "VVV", "ACI", "CART", "CELH", "DAR", "USFD"]
   },
   {
    "nome": "Piccole capitalizzazioni USA",
    "nome_en": "US small caps",
    "benchmark": "IJR",
    "dimensione": "small",
-   "tickers": ["ACIW", "ARLO", "CLSK", "CNXN", "GDYN", "KN", "MIR", "PDFS", "PENG", "PI", "BMI", "RAL", "VSAT", "AAMI", "ABR", "BBT", "CASH", "CFFN", "CNS", "DAVE", "FBNC", "FBP", "FCF", "FIBK", "MC", "MKTX", "NWBI", "OFG", "PFS", "RDN", "SAFT", "SFBS", "SPNT", "TRMK", "TRST", "UFCS", "WSFS", "ACAD", "AMN", "ICUI", "INVA", "LFST", "NEO", "NEOG", "OGN", "OMCL", "PRVA", "PTCT", "SDGR", "SUPN", "TGTX", "UFPT", "ALG", "ATMU", "AWI", "BRC", "CWST", "DNOW", "EPAC", "FA", "FWRD", "GFF", "HCSG", "MATX", "MRCY", "MWA", "MYRG", "NSP", "RXO", "VSEC", "ZWS", "AESI", "CLB", "CRC", "KNTK", "NE", "NOG", "AAP", "ADNT", "AEO", "BFAM", "BKE", "CBRL", "CVCO", "DAN", "EYE", "GIII", "LGIH", "MNRO", "PRDO", "SHAK", "SHOO", "SKY", "UAA", "UTI", "CHEF", "ENR", "EPC", "FRPT", "UVV"]
+   "tickers": ["ACIW", "ARLO", "CLSK", "CNXN", "GDYN", "KN", "MIR", "PDFS", "PENG", "PI", "BMI", "RAL", "VSAT", "AAMI", "ABR", "BBT", "CASH", "CFFN", "CNS", "DAVE", "FBNC", "FBP", "FCF", "FIBK", "MC", "MKTX", "NWBI", "OFG", "PFS", "RDN", "SAFT", "SFBS", "SPNT", "TRMK", "TRST", "UFCS", "WSFS", "ACAD", "AMN", "ICUI", "INVA", "LFST", "NEO", "NEOG", "PBH", "OMCL", "PRVA", "PTCT", "SDGR", "SUPN", "TGTX", "UFPT", "ALG", "ATMU", "AWI", "BRC", "CWST", "DNOW", "EPAC", "FA", "FWRD", "GFF", "HCSG", "MATX", "MRCY", "MWA", "MYRG", "NSP", "RXO", "VSEC", "ZWS", "AESI", "CLB", "CRC", "KNTK", "NE", "NOG", "AAP", "ADNT", "AEO", "BFAM", "BKE", "CBRL", "CVCO", "DAN", "EYE", "GIII", "LGIH", "MNRO", "PRDO", "SHAK", "SHOO", "SKY", "UAA", "UTI", "CHEF", "ENR", "EPC", "FRPT", "UVV"]
   }
  ],
  "cik": {
@@ -306,6 +306,23 @@
   },
   "max_filings_per_ticker": 2000,
  "site_url": "https://mpascale19.github.io/conviction-engine/",
+ "uscite": {
+  "_nota": "Aziende tolte dalla borsa. Non stanno più negli elenchi qui sopra e il giro non le scarica: la loro pagina dice che fine hanno fatto. on = primo giorno senza scambi.",
+  "OGN": {
+   "on": "2026-12-11",
+   "name": "Organon",
+   "it": "Comprata da Sun Pharma per 14 dollari in contanti ad azione.",
+   "en": "Bought by Sun Pharma for $14 in cash per share.",
+   "next": "PBH"
+  },
+  "VAL": {
+   "on": "2026-12-01",
+   "name": "Valaris",
+   "it": "Comprata da Transocean: 15,235 azioni Transocean per ogni azione Valaris.",
+   "en": "Bought by Transocean: 15.235 Transocean shares for each Valaris share.",
+   "next": "RIG"
+  }
+ },
  "cusip": {
   "_nota": "13F (pipeline/fondi.py): il CUSIP giusto di un'azienda, se il riconoscimento per nome sbaglia. Esempio: \"BA\": \"097023105\". L'indice del sito, alla voce funds.map, dice quale CUSIP è stato scelto.",
   "FBNC": "318910106"
@@ -321,6 +338,7 @@
   "track_record_prior": 3,
   "track_record_horizon_days": 60,
   "net_flow_cap_musd": 5.0,
+  "tono_relativo": false,
   "senior_titles": [
    "chief executive",
    "ceo",

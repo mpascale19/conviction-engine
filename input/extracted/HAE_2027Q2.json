@@ -1,0 +1,218 @@
+{
+  "ticker": "HAE",
+  "quarter": "T2 '27 (anno fiscale)",
+  "call_date": "2026-11-05",
+  "tone": 74,
+  "tone_why": {
+    "it": "Trimestre di crescita ampia per i dispositivi per il sangue e il plasma: ricavi organici +10%, plasma +18% e utile rettificato di 1,35 $ (+6%). L'accordo allargato con CSL, che convertirà tutti i suoi centri americani, porta ad alzare la guida sui ricavi. Nello stesso tempo quella sul margine viene tagliata, perché si spende prima che i volumi arrivino. Tono sicuro sul lungo periodo, ma sui numeri di CSL l'azienda non si sbilancia «per riservatezza».",
+    "en": "A quarter of broad growth for the blood and plasma device maker: organic revenue +10%, plasma +18% and adjusted EPS of $1.35 (+6%). The expanded deal with CSL, which will convert all its US centers, lifts revenue guidance. At the same time margin guidance is cut, because spending comes before the volumes. The tone is confident on the long run, but on CSL's numbers the company will not commit, for \"confidentiality\" reasons."
+  },
+  "guidance": [
+    {
+      "metric": {
+        "it": "Crescita organica dei ricavi 2027",
+        "en": "FY27 organic revenue growth"
+      },
+      "value": {
+        "it": "6–9% (prima 4–7%)",
+        "en": "6–9% (previously 4–7%)"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Crescita organica dell'aferesi 2027",
+        "en": "FY27 apheresis organic growth"
+      },
+      "value": {
+        "it": "alta a una cifra (prima da bassa a media)",
+        "en": "high single digits (previously low to mid)"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Utile per azione rettificato 2027",
+        "en": "FY27 adjusted EPS"
+      },
+      "value": {
+        "it": "+8–11%, in linea con i ricavi riportati",
+        "en": "+8–11%, in line with reported revenue"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Aumento del margine operativo 2027",
+        "en": "FY27 operating margin expansion"
+      },
+      "value": {
+        "it": "0–50 punti base (prima 50–100)",
+        "en": "0–50 basis points (previously 50–100)"
+      },
+      "direction": "ridotta"
+    },
+    {
+      "metric": {
+        "it": "Crescita organica di MedSurg 2027",
+        "en": "FY27 MedSurg organic growth"
+      },
+      "value": {
+        "it": "a una cifra media",
+        "en": "mid-single digits"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Conversione dei centri CSL",
+        "en": "CSL center conversion"
+      },
+      "value": {
+        "it": "tutti i centri americani entro fine 2027",
+        "en": "all US centers before the end of 2027"
+      },
+      "direction": "prima"
+    }
+  ],
+  "qa": [
+    {
+      "question": {
+        "it": "Quanto vale il contratto con CSL in ricavi e margini?",
+        "en": "What is the CSL contract worth in revenue and margin?"
+      },
+      "answer_summary": {
+        "it": "Non lo dice per riservatezza: nella guida entrano solo le conversioni già fatte o confermate fino a dicembre.",
+        "en": "Won't say for confidentiality: guidance includes only conversions done or confirmed through December."
+      },
+      "directness": 2
+    },
+    {
+      "question": {
+        "it": "La crescita del 18% del plasma include già CSL?",
+        "en": "Does the 18% plasma growth already include CSL?"
+      },
+      "answer_summary": {
+        "it": "No, contributo minimo: è quota di mercato già conquistata e mercato.",
+        "en": "No, a minimal contribution: it is prior share gains and the market."
+      },
+      "directness": 5
+    },
+    {
+      "question": {
+        "it": "Perché tagliate la guida sul margine?",
+        "en": "Why cut margin guidance?"
+      },
+      "answer_summary": {
+        "it": "Circa 60% bonus legati ai risultati, 40% costi di produzione e petrolio; li considera temporanei.",
+        "en": "About 60% performance bonuses, 40% production costs and oil; it calls them transitory."
+      },
+      "directness": 5
+    },
+    {
+      "question": {
+        "it": "Servono nuovi investimenti per rimettere CSL in casa?",
+        "en": "Is new capital needed to bring CSL back?"
+      },
+      "answer_summary": {
+        "it": "Sì: linee di produzione, magazzini e macchine, con spesa più alta nei prossimi due anni.",
+        "en": "Yes: production lines, warehousing and devices, with higher spending over the next two years."
+      },
+      "directness": 5
+    },
+    {
+      "question": {
+        "it": "La conversione di CSL sarà graduale o concentrata?",
+        "en": "Will the CSL conversion be linear or concentrated?"
+      },
+      "answer_summary": {
+        "it": "Dipende dal cliente; finita entro un anno da oggi, senza altri dettagli.",
+        "en": "It depends on the customer; done by this time next year, with no further detail."
+      },
+      "directness": 3
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {
+        "it": "CSL",
+        "en": "CSL"
+      },
+      "from": {
+        "it": "cliente perso",
+        "en": "a lost customer"
+      },
+      "to": {
+        "it": "tornato con tutti i centri americani e la tecnologia più nuova",
+        "en": "back with all its US centers and the newest technology"
+      },
+      "note": {
+        "it": "Il ribaltamento più importante della storia recente.",
+        "en": "The biggest reversal in its recent history."
+      }
+    },
+    {
+      "topic": {
+        "it": "Margine",
+        "en": "Margin"
+      },
+      "from": {
+        "it": "in aumento di 50–100 punti base",
+        "en": "up 50–100 basis points"
+      },
+      "to": {
+        "it": "0–50, ma con i volumi punta alla parte alta del 20%",
+        "en": "0–50, but high-20s targeted at scale"
+      },
+      "note": {
+        "it": "Il guadagno è rimandato al 2028.",
+        "en": "The payoff is pushed to fiscal 2028."
+      }
+    },
+    {
+      "topic": {
+        "it": "Chiusura vascolare",
+        "en": "Vascular closure"
+      },
+      "from": {
+        "it": "in difficoltà contro i concorrenti",
+        "en": "struggling against rivals"
+      },
+      "to": {
+        "it": "mercato stabilizzato e crescita a due cifre basse",
+        "en": "a stabilized market and low double-digit growth"
+      },
+      "note": {
+        "it": "Parla di «basi gettate», non ancora di successo.",
+        "en": "It speaks of \"groundwork\", not yet of success."
+      }
+    },
+    {
+      "topic": {
+        "it": "Volumi di plasma",
+        "en": "Plasma volumes"
+      },
+      "from": {
+        "it": "un motore della guida",
+        "en": "a driver of guidance"
+      },
+      "to": {
+        "it": "crescono, ma restano fuori dalla guida",
+        "en": "growing, but left out of guidance"
+      },
+      "note": {
+        "it": "Prudenza su ciò che non controlla.",
+        "en": "Caution on what it does not control."
+      }
+    }
+  ],
+  "dictionary": {
+    "w": 6713,
+    "p": 166,
+    "n": 51,
+    "u": 61
+  },
+  "file": "HAE_2027Q2.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}

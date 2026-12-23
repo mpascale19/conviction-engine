@@ -66,6 +66,19 @@ che non sia in corso una fusione, che non abbia fatto uno scorporo negli ultimi
 cinque anni, e che non abbia cambiato sede o capogruppo (in quel caso il CIK
 vecchio va in `cik_predecessors`).
 
+### Quando un'azienda esce dalla borsa
+
+Se un'altra società la compra, il ticker sparisce dagli elenchi e a ogni giro
+la home segnala che mancano i prezzi e il CIK. Si toglie dalla lista del suo
+gruppo, si mette al suo posto un'altra azienda e la si scrive in `uscite`, in
+`config.json`: `on` il primo giorno senza scambi, `name` il nome, `it` ed `en`
+una frase su chi l'ha comprata, `next` il ticker che prende il suo posto. Il
+giro cancella la sua scheda, `#VAL` spiega che fine ha fatto e la pagina «Stato
+dei dati» la elenca. È successo a Valaris (1° dicembre 2026, comprata da
+Transocean, al suo posto RIG) e a Organon (11 dicembre 2026, comprata da Sun
+Pharma, al suo posto PBH). Con l'azienda escono anche i suoi vecchi acquisti
+dalle prove all'indietro: due su quattrocento pesano poco, ma va detto.
+
 ### Farlo partire da solo
 
 Parte già da solo, con tre workflow nella scheda Actions:
@@ -230,6 +243,40 @@ il mese (`#cielo-2020-03`). I dati sono quelli di `site/insiders.json`. Sotto ci
 aperte: il risultato provvisorio lo scrive `persone.progress()` (titolo meno settore, dal giorno dell'acquisto
 all'ultima chiusura) in coda alle voci `p`, e non entra in nessuna statistica.
 
+## La pagina «Il mare»: le parole e i soldi
+
+`#mare` mette insieme le due cose che il sito legge: che cosa dicono i manager nella call e che cosa fanno gli insider
+con i loro soldi nei giorni dopo. Ogni azienda galleggia al posto del suo tono; chi dopo la call ha comprato sale in
+aria, chi ha venduto affonda, su una scala logaritmica uguale sopra e sotto. `#mare-KMI` la apre con KMI già scelta.
+I conti sono in `pipeline/parole.py` e finiscono in `index.json`, chiave `words`:
+
+- `rows`, il disegno: per l'ultima call di ogni azienda, quanto si è mosso il titolo e quanto hanno comprato e venduto
+  gli insider dal giorno dopo, al massimo 90 giorni; poi le stesse cifre **contando solo CEO e CFO del gruppo**, cioè
+  chi nella call parla davvero (`parole.speaks()`; il CEO di una divisione non conta).
+- `test`, la prova: tutte le call con almeno 45 giorni alle spalle, gli stessi 45 giorni per ognuna. Quante volte
+  qualcuno compra o vende, per terzo di tono e per terzo di movimento del titolo, il tono medio di chi compra e di chi
+  vende, e una regressione con tono e prezzo insieme.
+
+Contano gli acquisti sul mercato e le vendite discrezionali: quelle dei piani 10b5-1 sono decise mesi prima, quindi non
+sono una risposta alla call. Al 23 dicembre 2026, su circa 200 call: quando a comprare sono stati CEO o CFO il tono
+medio era circa 59, quando hanno venduto circa 75. I casi sono pochi, una decina contro una ventina, ma una differenza
+così difficilmente è un caso. Le call però sono quasi tutte di una sola stagione: è un indizio, non una legge. Niente
+di tutto questo entra nel punteggio. La scheda di ogni azienda, linguetta Call, fa lo stesso confronto per lei.
+
+## Che cosa è cambiato, e il registro delle voci
+
+La home dice quali punteggi si sono mossi di almeno 3 punti, da una settimana, da un mese o dall'ultima visita (la data
+resta nel browser), e **quale voce li ha mossi**. Per saperlo serve la storia delle sei voci, non solo del totale:
+`pipeline/novita.py` aggiunge a `site/voci.csv` una riga per azienda e per seduta, con il punteggio e i sei
+sotto-punteggi di quel giorno. È in sola aggiunta come `history.csv`, e serve anche a chiedersi quale voce ci azzecca.
+Le righe dal 20 novembre 2026 sono state ricavate dalle schede già pubblicate, commit per commit: tutte le 8573
+coincidono con il punteggio del registro delle previsioni. Stanno in `input/voci-iniziali.csv`: servono solo se
+`site/voci.csv` non c'è. Il riassunto dell'ultimo mese sta in `site/news.json`.
+
+L'ultima colonna, `method`, è il nome della formula: `score.METODO` più un'impronta dei pesi e delle regole accese. Due
+righe con un nome diverso non si confrontano mai, perché si misurerebbe la formula e non l'azienda. Chi cambia il codice
+di `score.py` in modo che sposti i punteggi alza `METODO` di uno; pesi e regole di `config.json` fanno da soli.
+
 ## La demo: il sito che si presenta da solo
 
 `#demo` (pulsante «Demo» in alto, riquadro in testata, Guida) apre una visita guidata di dodici passi, circa due
@@ -277,6 +324,10 @@ in `index.json` sotto `calltest.season`. Le sezioni:
   sfuggenti alle più dirette, rendimento oltre l'ETF di settore, e una
   regressione con il tono per vedere se rispondere dritto dice qualcosa in più.
 - **Le ultime call**, con il perché del tono per le dodici più nuove.
+
+Sul grafico del prezzo di ogni scheda il tono di ogni call sta in alto, nel giorno in cui è stata fatta; quando la
+trascrizione non c'è, un punto dice se gli utili sono usciti sopra o sotto le attese. Il periodo si sceglie: tre mesi,
+sei mesi, un anno o due.
 
 Il codice conta e confronta; l'LLM ha solo dato i voti dentro ogni call.
 
@@ -1814,6 +1865,8 @@ pipeline/trascrizioni.py  il giro giornaliero di Alpha Vantage: trascrizioni in 
 pipeline/alphavantage.py  utili contro attese, calendario e titoli quotati
 pipeline/eventstudy.py    la curva "dopo un acquisto" della pagina Backtest
 pipeline/persone.py       gli insider come persone, e la prova: chi ha comprato bene continua?
+pipeline/parole.py        le parole delle call e i soldi degli insider nei giorni dopo (pagina «Il mare»)
+pipeline/novita.py        che cosa è cambiato e quale voce l'ha mosso; il registro delle voci (site/voci.csv)
 pipeline/strategia.py     il portafoglio degli insider: la regola giorno per giorno contro lo SPY
 pipeline/habits.py        insider abituali o opportunisti (Cohen, Malloy e Pomorski)
 pipeline/thermometer.py   il termometro degli insider sul mercato, e la sua prova
@@ -1853,6 +1906,15 @@ stessa call non si paga due volte.
   nell'indice per un controllo a mano. Un'azienda aggiunta dopo va controllata.
 - La guidance copre solo le aziende per cui c'è un export delle trascrizioni
   fatto a mano: con duecento aziende la maggior parte ha copertura all'80%.
+- **Leggere una call alza il punteggio, quasi qualunque cosa dica.** I manager
+  parlano quasi sempre bene: la voce «Guidance e tono» ha mediana 74, non 50.
+  Dal 4 dicembre 2026, quando è entrata la prima call di un'azienda il suo
+  punteggio è salito 111 volte su 121, in media di 5 punti; al 23 dicembre 43
+  delle prime 50 aziende avevano una call letta, contro le 26 che ci si
+  aspetterebbe. La correzione è pronta e spenta: con `rules.tono_relativo` a
+  `true` in `config.json` la voce si misura contro la mediana delle altre
+  aziende (`score.guid_peers`). Quel giorno cambierebbero circa 120 verdetti su
+  400, quindi è una scelta di metodo, da fare sapendolo.
 - Gli utili contro attese sono quelli di Alpha Vantage: l'utile «rettificato» e
   la media delle stime che Alpha Vantage raccoglie, non quella di un fornitore a
   pagamento. Una sorpresa calcolata su attese vicine a zero può venire enorme;

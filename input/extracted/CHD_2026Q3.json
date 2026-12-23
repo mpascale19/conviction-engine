@@ -1,0 +1,218 @@
+{
+  "ticker": "CHD",
+  "quarter": "T3 '26",
+  "call_date": "2026-10-30",
+  "tone": 78,
+  "tone_why": {
+    "it": "Trimestre sopra le attese per i prodotti di casa e igiene (Arm & Hammer, TheraBreath): vendite organiche +5,1% contro il 3% previsto, quasi tutto volumi, e utile rettificato di 0,92 $ (+14%). Il margine lordo sale di 170 punti base nonostante l'inflazione. La guida sulle vendite va al massimo della forchetta, ma i costi attesi crescono a 150 milioni con il petrolio a 100 dollari e Touchland resta ferma. Sul 2027 si dice «molto ottimista» e rimanda i numeri a gennaio.",
+    "en": "A quarter above expectations for the household and personal care group (Arm & Hammer, TheraBreath): organic sales +5.1% against a 3% outlook, almost all volume, and adjusted EPS of $0.92 (+14%). Gross margin rises 170 basis points despite inflation. Sales guidance moves to the top of the range, but expected cost inflation grows to $150 million with oil at $100 and Touchland is flat. On 2027 management is \"very optimistic\" and leaves the numbers for January."
+  },
+  "guidance": [
+    {
+      "metric": {
+        "it": "Vendite organiche 2026",
+        "en": "2026 organic sales"
+      },
+      "value": {
+        "it": "circa +5%, il massimo della forchetta 4–5%",
+        "en": "about +5%, the top of the 4–5% range"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Utile per azione rettificato 2026",
+        "en": "2026 adjusted EPS"
+      },
+      "value": {
+        "it": "circa +7% (prima +6–8%)",
+        "en": "about +7% (previously +6–8%)"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Vendite organiche T4 2026",
+        "en": "Q4 2026 organic sales"
+      },
+      "value": {
+        "it": "circa +4%",
+        "en": "about +4%"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Utile per azione rettificato T4 2026",
+        "en": "Q4 2026 adjusted EPS"
+      },
+      "value": {
+        "it": "+17–19%",
+        "en": "+17–19%"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Touchland 2026",
+        "en": "Touchland 2026"
+      },
+      "value": {
+        "it": "vendite circa ferme, crescita attesa nel 2027",
+        "en": "roughly flat sales, growth expected in 2027"
+      },
+      "direction": "ridotta"
+    },
+    {
+      "metric": {
+        "it": "Cassa operativa 2026",
+        "en": "2026 operating cash flow"
+      },
+      "value": {
+        "it": "circa 1,175 miliardi di dollari",
+        "en": "about $1.175 billion"
+      },
+      "direction": "confermata"
+    }
+  ],
+  "qa": [
+    {
+      "question": {
+        "it": "La guida del 4% per il quarto trimestre è prudenza?",
+        "en": "Is the 4% fourth-quarter guide just conservatism?"
+      },
+      "answer_summary": {
+        "it": "«Forse siamo un po' prudenti»: ottobre va forte, le categorie crescono circa del 2,5% e lo faranno anche nel 2027.",
+        "en": "\"Maybe we're being a little conservative\": October trends are strong, categories grow about 2.5% and should do so in 2027 too."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Alzerete i prezzi nel 2027?",
+        "en": "Will you raise prices in 2027?"
+      },
+      "answer_summary": {
+        "it": "Prima produttività, poi meno promozioni; se l'inflazione diventa strutturale il settore di solito alza i prezzi. Non va oltre.",
+        "en": "Productivity first, then fewer promotions; if inflation becomes structural the industry usually prices. He goes no further."
+      },
+      "directness": 3
+    },
+    {
+      "question": {
+        "it": "Quale obiettivo di margine lordo per il 2027?",
+        "en": "What gross margin target for 2027?"
+      },
+      "answer_summary": {
+        "it": "Troppo presto: inflazione «piuttosto grande», ma produttività record, mix e costi fissi a favore. Numeri a gennaio.",
+        "en": "Too early: \"quite large\" inflation, but record productivity, mix and fixed-cost leverage help. Numbers in January."
+      },
+      "directness": 2
+    },
+    {
+      "question": {
+        "it": "Quanto hanno pesato i rimborsi dei dazi?",
+        "en": "How much did tariff refunds help?"
+      },
+      "answer_summary": {
+        "it": "Circa 15 milioni netti nel terzo trimestre e circa 5 attesi nel quarto, già dentro la stima dell'inflazione.",
+        "en": "About $15 million net in the third quarter and about $5 million expected in the fourth, already in the inflation figure."
+      },
+      "directness": 5
+    },
+    {
+      "question": {
+        "it": "Come sta andando Touchland?",
+        "en": "How is Touchland doing?"
+      },
+      "answer_summary": {
+        "it": "Quasi ferma sull'anno, leggermente negativa nel trimestre; crescita attesa nel 2027 con nuovi negozi e l'estero.",
+        "en": "Close to flat for the year, slightly negative in the quarter; growth expected in 2027 from new stores and abroad."
+      },
+      "directness": 5
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {
+        "it": "Crescita delle categorie",
+        "en": "Category growth"
+      },
+      "from": {
+        "it": "circa 2% a inizio anno",
+        "en": "about 2% at the start of the year"
+      },
+      "to": {
+        "it": "vicino al 2,5%, anche per il 2027",
+        "en": "closer to 2.5%, for 2027 too"
+      },
+      "note": {
+        "it": "Più fiducia nei consumi di base.",
+        "en": "More confidence in everyday demand."
+      }
+    },
+    {
+      "topic": {
+        "it": "Inflazione dei costi",
+        "en": "Cost inflation"
+      },
+      "from": {
+        "it": "130 milioni a luglio",
+        "en": "$130 million in July"
+      },
+      "to": {
+        "it": "150 milioni, con petrolio a 100 dollari e trasporti più cari",
+        "en": "$150 million, with oil at $100 and dearer transport"
+      },
+      "note": {
+        "it": "Ancora un rialzo nell'anno, assorbito dalla produttività.",
+        "en": "Another step up this year, absorbed by productivity."
+      }
+    },
+    {
+      "topic": {
+        "it": "Touchland",
+        "en": "Touchland"
+      },
+      "from": {
+        "it": "motore di crescita",
+        "en": "a growth engine"
+      },
+      "to": {
+        "it": "ferma quest'anno, rilancio nel 2027",
+        "en": "flat this year, relaunch in 2027"
+      },
+      "note": {
+        "it": "Promessa rinviata di un anno.",
+        "en": "The promise is pushed back a year."
+      }
+    },
+    {
+      "topic": {
+        "it": "Promozioni",
+        "en": "Promotions"
+      },
+      "from": {
+        "it": "destinate a calare con l'inflazione",
+        "en": "expected to ease with inflation"
+      },
+      "to": {
+        "it": "ancora alte, sostenute dai rimborsi dei dazi",
+        "en": "still high, funded by tariff refunds"
+      },
+      "note": {
+        "it": "Una concorrenza più dura del previsto.",
+        "en": "Tougher competition than expected."
+      }
+    }
+  ],
+  "dictionary": {
+    "w": 7415,
+    "p": 172,
+    "n": 56,
+    "u": 70
+  },
+  "file": "CHD_2026Q3.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}

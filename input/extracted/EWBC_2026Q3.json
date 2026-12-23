@@ -1,0 +1,207 @@
+{
+  "ticker": "EWBC",
+  "quarter": "T3 '26",
+  "call_date": "2026-10-20",
+  "tone": 80,
+  "tone_why": {
+    "it": "Trimestre da record per la banca che lavora fra Stati Uniti e Asia: ricavi, margine di interesse e utile per azione mai così alti, con 1,4 miliardi di nuovi depositi pagati meno di prima. Alza la guida sul margine di interesse e riduce le perdite attese sui prestiti. Tono calmo e sicuro, con risposte brevi e numeriche. Le uniche note più caute: qualche prestito alle imprese in osservazione in più e tassi che, se restano alti a lungo, metteranno pressione ai clienti.",
+    "en": "A record quarter for the bank working between the US and Asia: revenue, net interest income and EPS at all-time highs, with $1.4 billion of new deposits at a lower cost. It raises guidance on net interest income and trims expected loan losses. The tone is calm and assured, with short, numerical answers. The only cautious notes: slightly more business loans under watch and rates that, if high for long, will put pressure on customers."
+  },
+  "guidance": [
+    {
+      "metric": {
+        "it": "Crescita del margine di interesse 2026",
+        "en": "2026 net interest income growth"
+      },
+      "value": {
+        "it": "9–10%, con tassi fermi a fine anno",
+        "en": "9–10%, assuming flat rates to year-end"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Perdite sui prestiti 2026",
+        "en": "2026 net charge-offs"
+      },
+      "value": {
+        "it": "15–20 punti base (forchetta abbassata)",
+        "en": "15–20 basis points (range lowered)"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Crescita dei prestiti 2026",
+        "en": "2026 loan growth"
+      },
+      "value": {
+        "it": "6–8%",
+        "en": "6–8%"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Commissioni 2026",
+        "en": "2026 fee income"
+      },
+      "value": {
+        "it": "oltre il 10%",
+        "en": "over 10%"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Margine sugli interessi T4",
+        "en": "Q4 net interest margin"
+      },
+      "value": {
+        "it": "circa stabile sul T3",
+        "en": "broadly stable versus Q3"
+      },
+      "direction": "prima"
+    }
+  ],
+  "qa": [
+    {
+      "question": {
+        "it": "Un altro rialzo dei tassi vi porterebbe nella parte alta della guida?",
+        "en": "Would another rate hike push you to the high end of the guide?"
+      },
+      "answer_summary": {
+        "it": "Sì: un rialzo di 25 punti base vale circa 2,5 milioni al mese, con circa 45 giorni di ritardo.",
+        "en": "Yes: a 25-basis-point hike is worth about $2.5 million a month, with a lag of about 45 days."
+      },
+      "directness": 5
+    },
+    {
+      "question": {
+        "it": "Che cosa ha fatto salire i prestiti problematici alle imprese?",
+        "en": "What drove problem business loans higher?"
+      },
+      "answer_summary": {
+        "it": "Aumenti piccoli e sparsi, senza un settore in particolare; ci sono stati anche miglioramenti.",
+        "en": "Small, scattered increases with no single sector; there were upgrades too."
+      },
+      "directness": 3
+    },
+    {
+      "question": {
+        "it": "Perché il margine ha battuto le attese?",
+        "en": "Why did the margin beat expectations?"
+      },
+      "answer_summary": {
+        "it": "Costo dei depositi contenuto meglio del previsto: gli afflussi hanno evitato la raccolta all'ingrosso, più cara.",
+        "en": "Deposit costs were contained better than expected: inflows avoided dearer wholesale funding."
+      },
+      "directness": 5
+    },
+    {
+      "question": {
+        "it": "A quali tassi si rinnoveranno i 15 miliardi di depositi in scadenza?",
+        "en": "At what rates will the $15 billion of maturing CDs roll?"
+      },
+      "answer_summary": {
+        "it": "Offerte dal 3,65% a 6 mesi al 3,88% a 12, più o meno come sei mesi fa: effetto quasi nullo se il mix resta simile.",
+        "en": "Offers range from 3.65% at 6 months to 3.88% at 12, much like six months ago: nearly neutral if the mix holds."
+      },
+      "directness": 5
+    },
+    {
+      "question": {
+        "it": "State cercando un'acquisizione?",
+        "en": "Are you looking for an acquisition?"
+      },
+      "answer_summary": {
+        "it": "Prima la crescita interna; nella gestione patrimoni ha cercato e non ha trovato l'occasione giusta. Resta aperto a operazioni «disciplinate».",
+        "en": "Organic growth first; it looked in wealth management and did not find the right deal. Still open to \"disciplined\" ones."
+      },
+      "directness": 4
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {
+        "it": "Tassi",
+        "en": "Rates"
+      },
+      "from": {
+        "it": "attesa di tassi fermi o in calo",
+        "en": "flat or falling rates expected"
+      },
+      "to": {
+        "it": "rialzo di settembre incassato, il prossimo sarebbe un guadagno",
+        "en": "September's hike banked, another would be a gain"
+      },
+      "note": {
+        "it": "La banca guadagna quando i tassi salgono.",
+        "en": "The bank earns more when rates rise."
+      }
+    },
+    {
+      "topic": {
+        "it": "Depositi",
+        "en": "Deposits"
+      },
+      "from": {
+        "it": "raccolta cara da difendere",
+        "en": "costly funding to defend"
+      },
+      "to": {
+        "it": "crescita record a costo più basso, porta a porta",
+        "en": "record growth at a lower cost, door to door"
+      },
+      "note": {
+        "it": "Il porta a porta («shoe-leather») è il motivo d'orgoglio.",
+        "en": "The \"shoe-leather strategy\" is the point of pride."
+      }
+    },
+    {
+      "topic": {
+        "it": "Dazi",
+        "en": "Tariffs"
+      },
+      "from": {
+        "it": "ansia fra i clienti che commerciano con l'Asia",
+        "en": "anxiety among customers trading with Asia"
+      },
+      "to": {
+        "it": "«una cosa di tutti i giorni»",
+        "en": "\"a very day-to-day, common thing\""
+      },
+      "note": {
+        "it": "Da emergenza a normalità.",
+        "en": "From emergency to normality."
+      }
+    },
+    {
+      "topic": {
+        "it": "Intelligenza artificiale",
+        "en": "Artificial intelligence"
+      },
+      "from": {
+        "it": "progetti pilota",
+        "en": "pilot projects"
+      },
+      "to": {
+        "it": "si definisce «inseguitrice precoce»: solo risparmi, nessun ricavo",
+        "en": "\"early followers\": cost savings only, no revenue"
+      },
+      "note": {
+        "it": "Una prudenza rara fra le banche.",
+        "en": "A caution rarely heard from banks."
+      }
+    }
+  ],
+  "dictionary": {
+    "w": 6540,
+    "p": 122,
+    "n": 54,
+    "u": 63
+  },
+  "file": "EWBC_2026Q3.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}

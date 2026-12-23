@@ -1,0 +1,218 @@
+{
+  "ticker": "CG",
+  "quarter": "T3 '26",
+  "call_date": "2026-11-05",
+  "tone": 72,
+  "tone_why": {
+    "it": "Trimestre forte per il gestore di fondi: utile distribuibile di 1,12 $ per azione (+17%), con le commissioni di performance realizzate cinque volte quelle di un anno fa. Il messaggio è che un «superciclo» di raccolta è appena iniziato e che il quarto trimestre sarà fra i migliori di sempre per gli afflussi. Il tono si fa più cauto sul 2026: l'utile da commissioni cresce a una cifra media e «potrebbe restare un po' sotto». Su tempi e numeri del 2027 l'amministratore delegato avverte gli analisti che resteranno insoddisfatti.",
+    "en": "A strong quarter for the fund manager: distributable earnings of $1.12 a share (+17%), with realized performance revenue five times last year's. The message is that a fundraising \"super cycle\" has just begun and that the fourth quarter will be among the best ever for inflows. The tone turns more careful on 2026: fee-related earnings grow mid-single digits and \"might fall a little bit short\". On the timing and size of 2027 the CEO warns analysts they will be left dissatisfied."
+  },
+  "guidance": [
+    {
+      "metric": {
+        "it": "Afflussi T4 2026",
+        "en": "Q4 2026 inflows"
+      },
+      "value": {
+        "it": "almeno 20 miliardi di dollari, di cui 5 dall'accordo con Unum",
+        "en": "at least $20 billion, including $5 billion from the Unum deal"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Afflussi 2026",
+        "en": "2026 inflows"
+      },
+      "value": {
+        "it": "circa 60 miliardi di dollari, oltre il 10% più del 2025",
+        "en": "about $60 billion, over 10% more than 2025"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Crescita dell'utile da commissioni 2026",
+        "en": "2026 fee-related earnings growth"
+      },
+      "value": {
+        "it": "a una cifra media, con 1–2 punti di incertezza",
+        "en": "mid-single digits, give or take 1–2 points"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Commissioni di gestione 2027",
+        "en": "2027 management fees"
+      },
+      "value": {
+        "it": "aumento significativo con i nuovi fondi principali",
+        "en": "a meaningful step-up with the new flagship funds"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Incassi da vendite già firmate",
+        "en": "Proceeds from signed exits"
+      },
+      "value": {
+        "it": "quasi 6 miliardi di dollari fra T4 e 2027",
+        "en": "almost $6 billion between Q4 and 2027"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Piano triennale",
+        "en": "Three-year plan"
+      },
+      "value": {
+        "it": "in linea",
+        "en": "on track"
+      },
+      "direction": "confermata"
+    }
+  ],
+  "qa": [
+    {
+      "question": {
+        "it": "La crescita dell'utile da commissioni 2026 resta a una cifra media?",
+        "en": "Is 2026 fee-related earnings growth still mid-single digits?"
+      },
+      "answer_summary": {
+        "it": "Sì, più o meno come da piano, ma «potrebbe restare un po' sotto»: 1–2 punti in più o in meno secondo i flussi di fine anno.",
+        "en": "Yes, more or less on plan, but it \"might fall a little bit short\": 1–2 points either way depending on year-end flows."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Quanto della crescita 2027–2028 dipende dal capitale già raccolto?",
+        "en": "How much of 2027–2028 growth relies on capital already raised?"
+      },
+      "answer_summary": {
+        "it": "«Non ve lo spiegheremo del tutto»: l'utile da commissioni crescerà nel 2027, un aggiornamento dettagliato arriverà l'anno prossimo.",
+        "en": "\"We are not going to unpack that completely\": fee-related earnings will build through 2027, a detailed update will come next year."
+      },
+      "directness": 1
+    },
+    {
+      "question": {
+        "it": "Perché il credito perde 5,7 miliardi di masse che pagano commissioni?",
+        "en": "Why did credit lose $5.7 billion of fee-paying assets?"
+      },
+      "answer_summary": {
+        "it": "È l'effetto dei tassi più alti sul valore delle attività di Fortitude: né riscatti né cattiva performance.",
+        "en": "It is the effect of higher rates on the value of Fortitude's assets: neither outflows nor poor performance."
+      },
+      "directness": 5
+    },
+    {
+      "question": {
+        "it": "Come vanno i riscatti del fondo di credito per privati?",
+        "en": "How are redemptions trending at the credit fund for individuals?"
+      },
+      "answer_summary": {
+        "it": "Parla di afflussi in crescita del 24% e di riscatti che nel settore si stabilizzano; nessun numero per fondo.",
+        "en": "Talks about inflows up 24% and industry redemptions stabilizing; no number by fund."
+      },
+      "directness": 2
+    },
+    {
+      "question": {
+        "it": "Come mai le commissioni da transazioni sono più basse?",
+        "en": "Why were transaction fees lower?"
+      },
+      "answer_summary": {
+        "it": "Sono irregolari per natura e non usano il bilancio; niente cause precise per il trimestre, ma attesa crescita con i nuovi fondi.",
+        "en": "They are lumpy by nature and use no balance sheet; no specific cause for the quarter, but growth expected with the new funds."
+      },
+      "directness": 2
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {
+        "it": "Il 2026",
+        "en": "2026"
+      },
+      "from": {
+        "it": "anno di crescita modesta, come annunciato a inizio anno",
+        "en": "a muted growth year, as flagged in January"
+      },
+      "to": {
+        "it": "«più o meno» nel piano, forse un po' sotto",
+        "en": "\"more or less\" on plan, maybe a little short"
+      },
+      "note": {
+        "it": "Una piccola rete di sicurezza sul numero dell'anno.",
+        "en": "A small safety net under the full-year number."
+      }
+    },
+    {
+      "topic": {
+        "it": "Raccolta",
+        "en": "Fundraising"
+      },
+      "from": {
+        "it": "preparazione del superciclo",
+        "en": "preparing for the super cycle"
+      },
+      "to": {
+        "it": "il superciclo è cominciato, il grosso nel 2027 e 2028",
+        "en": "the super cycle has begun, most of it in 2027 and 2028"
+      },
+      "note": {
+        "it": "La promessa si sposta sui prossimi due anni.",
+        "en": "The promise shifts to the next two years."
+      }
+    },
+    {
+      "topic": {
+        "it": "Centri dati",
+        "en": "Data centers"
+      },
+      "from": {
+        "it": "prudenza su strutture e garanzie",
+        "en": "caution on structures and collateral"
+      },
+      "to": {
+        "it": "«si costruiranno», prezzi del rischio più interessanti",
+        "en": "\"going to get built\", better-priced risk"
+      },
+      "note": {
+        "it": "Meno cauti di qualche mese fa.",
+        "en": "Less cautious than a few months ago."
+      }
+    },
+    {
+      "topic": {
+        "it": "Credito per privati",
+        "en": "Credit for individuals"
+      },
+      "from": {
+        "it": "rumore e riscatti in primavera",
+        "en": "noise and redemptions in spring"
+      },
+      "to": {
+        "it": "riscatti che si stabilizzano, crescita dai prodotti azionari",
+        "en": "redemptions stabilizing, growth from private equity products"
+      },
+      "note": {
+        "it": "L'attenzione passa dal credito al private equity.",
+        "en": "The focus moves from credit to private equity."
+      }
+    }
+  ],
+  "dictionary": {
+    "w": 7797,
+    "p": 120,
+    "n": 53,
+    "u": 88
+  },
+  "file": "CG_2026Q3.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}

@@ -24,6 +24,11 @@ def _clamp(v, lo=0, hi=100):
     return max(lo, min(hi, v))
 
 
+# Il numero della formula: va alzato di uno quando cambia il codice qui sotto in modo che sposti i punteggi. Il registro
+# delle voci (pipeline/novita.py) lo scrive accanto a ogni riga e non confronta mai due formule diverse.
+# 1: fino al 30/11/2026. 2: dal 1/12, le vendite dei dirigenti non tolgono più 10 punti. 3: dal 4/12, lo storico di chi compra non pesa.
+METODO = 3
+
 HAND_BONUS = {"cluster": 18, "two": 8, "senior": 10, "beat": 0}   # i valori scritti a mano fino al 22/11/2026
 SELL_PENALTY = 10   # i punti che toglie la vendita di un dirigente, quando la regola delle vendite li toglie
 
@@ -477,6 +482,24 @@ def market_peers(sub, me_pct, peer_pcts):
         f"{me_pct:.2f}% is {ratio:.1f} times that "
         f"({len(peers)} companies compared).")]
     return sub
+
+
+def guid_peers(sub, values):
+    """La voce «Guidance e tono» misurata contro le altre aziende: chi sta sulla mediana vale 50.
+
+    I manager parlano quasi sempre bene, quindi un tono di 74 non è una buona notizia: è
+    quello normale. Presa così com'è, la voce alza il punteggio di chiunque abbia una
+    trascrizione letta, e chi non ce l'ha resta indietro senza che sia successo niente.
+    Si accende con `rules.tono_relativo` in config.json; spenta, la voce resta quella di sempre.
+    """
+    vs = [v for v in values if isinstance(v, (int, float))]
+    if sub.get("v") is None or len(vs) < 20:
+        return sub
+    med = _median(vs)
+    v = round(_clamp(50 + sub["v"] - med))
+    return dict(sub, v=v, why=list(sub["why"]) + [L(
+        f"La mediana delle {len(vs)} aziende con una call letta è {med:.0f}: contro di loro la voce vale {v}.",
+        f"The median of the {len(vs)} companies with a call on file is {med:.0f}: against them the input is worth {v}.")])
 
 
 def combine(subs, weights):

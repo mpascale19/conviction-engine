@@ -1,0 +1,207 @@
+{
+  "ticker": "CDNS",
+  "quarter": "T3 '26",
+  "call_date": "2026-10-26",
+  "tone": 87,
+  "tone_why": {
+    "it": "Una delle call più entusiaste dell'anno per il produttore di software per progettare chip. Ricavi di 1,633 miliardi (+22%), portafoglio ordini record di 8,2 miliardi, guida 2026 alzata su ricavi e utile e altri 2,5 miliardi di riacquisti autorizzati. L'amministratore delegato presenta Maestro, i primi modelli di IA fatti in casa, e parla dell'attività di progettazione «più forte che abbia mai visto». Poche ombre: i ricavi ricorrenti crescono del 18% e sul 2027 rimanda a febbraio.",
+    "en": "One of the most upbeat calls of the year for the maker of chip-design software. Revenue of $1.633 billion (+22%), a record $8.2 billion backlog, 2026 guidance raised on revenue and earnings, and another $2.5 billion of buybacks authorized. The CEO unveils Maestro, its first in-house AI models, and calls design activity \"the strongest that I have seen\". Few shadows: recurring revenue grows 18%, and on 2027 he points to February."
+  },
+  "guidance": [
+    {
+      "metric": {
+        "it": "Ricavi 2026",
+        "en": "2026 revenue"
+      },
+      "value": {
+        "it": "6,387–6,417 miliardi di dollari, circa +21%",
+        "en": "$6.387–6.417 billion, about +21%"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Utile per azione rettificato 2026",
+        "en": "2026 adjusted EPS"
+      },
+      "value": {
+        "it": "8,37–8,43 $, con il centro più alto di 0,30 $",
+        "en": "$8.37–8.43, midpoint up $0.30"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Ricavi T4 2026",
+        "en": "Q4 2026 revenue"
+      },
+      "value": {
+        "it": "1,695–1,725 miliardi di dollari",
+        "en": "$1.695–1.725 billion"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Utile per azione rettificato T4 2026",
+        "en": "Q4 2026 adjusted EPS"
+      },
+      "value": {
+        "it": "2,19–2,25 $",
+        "en": "$2.19–2.25"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Hardware per la verifica 2026",
+        "en": "2026 verification hardware"
+      },
+      "value": {
+        "it": "un altro anno record",
+        "en": "another record year"
+      },
+      "direction": "confermata"
+    }
+  ],
+  "qa": [
+    {
+      "question": {
+        "it": "Che cos'è Maestro e come si guadagna?",
+        "en": "What is Maestro and how will it make money?"
+      },
+      "answer_summary": {
+        "it": "Modelli specializzati per i chip, un instradatore che sceglie il modello giusto e l'integrazione con i programmi Cadence: fino a +30% di qualità. Sulla monetizzazione non risponde.",
+        "en": "Models specialized for chips, a router that picks the right model and integration with Cadence tools: up to 30% better quality. He does not address monetization."
+      },
+      "directness": 3
+    },
+    {
+      "question": {
+        "it": "I ricavi ricorrenti sono passati da +20% a +18%: l'IA sta accelerando?",
+        "en": "Recurring revenue went from +20% to +18%: is AI accelerating?"
+      },
+      "answer_summary": {
+        "it": "Il confronto risente dei movimenti in Cina di un anno fa; l'anno scorso era l'11%. Nessun numero separato per l'IA.",
+        "en": "The comparison is affected by last year's swings in China; last year it was 11%. No separate number for AI."
+      },
+      "directness": 3
+    },
+    {
+      "question": {
+        "it": "Un concorrente promette crescita fino al 30%, margini al 50% e royalty: e voi?",
+        "en": "A competitor promises growth up to 30%, 50% margins and royalties: what about you?"
+      },
+      "answer_summary": {
+        "it": "Crescita più margine sopra 65 nel 2026; il 2027 si aggiorna a febbraio. Le royalty ci sono già in due linee, ma sono «solo un vettore».",
+        "en": "Growth plus margin above 65 in 2026; 2027 to be updated in February. Royalties already exist in two lines but are \"just one vector\"."
+      },
+      "directness": 3
+    },
+    {
+      "question": {
+        "it": "Perché l'utile operativo cresce meno di quanto i ricavi farebbero pensare?",
+        "en": "Why is operating profit growing less than revenue would suggest?"
+      },
+      "answer_summary": {
+        "it": "Hexagon D&E porta circa 160 milioni di ricavi quasi senza utile; senza, il margine incrementale sarebbe il solito 54–55%.",
+        "en": "Hexagon D&E brings about $160 million of revenue with almost no profit; without it, the incremental margin would be the usual 54–55%."
+      },
+      "directness": 5
+    },
+    {
+      "question": {
+        "it": "La crescita del software per chip viene soprattutto dall'hardware?",
+        "en": "Is EDA growth mostly hardware?"
+      },
+      "answer_summary": {
+        "it": "No: i ricavi ricorrenti, che non contano l'hardware, sono passati da +11% dell'anno scorso a +18%.",
+        "en": "No: recurring revenue, which excludes hardware, went from +11% last year to +18%."
+      },
+      "directness": 5
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {
+        "it": "Modelli di IA",
+        "en": "AI models"
+      },
+      "from": {
+        "it": "agenti che usano i modelli di altri",
+        "en": "agents running on other companies' models"
+      },
+      "to": {
+        "it": "Maestro, modelli propri specializzati, più l'instradamento verso i migliori",
+        "en": "Maestro, its own specialized models, plus routing to the best ones"
+      },
+      "note": {
+        "it": "Vuole controllare tutti e tre gli strati.",
+        "en": "It wants to control all three layers."
+      }
+    },
+    {
+      "topic": {
+        "it": "Barriere al progetto di chip",
+        "en": "Barriers to chip design"
+      },
+      "from": {
+        "it": "clienti tradizionali dei semiconduttori",
+        "en": "traditional semiconductor customers"
+      },
+      "to": {
+        "it": "il 45% degli affari viene da aziende di sistemi, spazio e finanza compresi",
+        "en": "45% of business comes from systems companies, space and finance included"
+      },
+      "note": {
+        "it": "Il mercato si allarga oltre i produttori di chip.",
+        "en": "The market widens beyond chipmakers."
+      }
+    },
+    {
+      "topic": {
+        "it": "Portafoglio ordini",
+        "en": "Backlog"
+      },
+      "from": {
+        "it": "anno leggero di rinnovi",
+        "en": "a light renewal year"
+      },
+      "to": {
+        "it": "record di 8,2 miliardi nonostante i pochi rinnovi",
+        "en": "a record $8.2 billion despite few renewals"
+      },
+      "note": {
+        "it": "Presentato come prova della domanda.",
+        "en": "Presented as proof of demand."
+      }
+    },
+    {
+      "topic": {
+        "it": "Riacquisti",
+        "en": "Buybacks"
+      },
+      "from": {
+        "it": "400 milioni comprati nel trimestre",
+        "en": "$400 million bought in the quarter"
+      },
+      "to": {
+        "it": "oltre il 50% della cassa libera 2026 e altri 2,5 miliardi autorizzati",
+        "en": "over 50% of 2026 free cash flow and another $2.5 billion authorized"
+      },
+      "note": {
+        "it": "Segnale di fiducia esplicito.",
+        "en": "An explicit signal of confidence."
+      }
+    }
+  ],
+  "dictionary": {
+    "w": 7814,
+    "p": 210,
+    "n": 41,
+    "u": 53
+  },
+  "file": "CDNS_2026Q3.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}

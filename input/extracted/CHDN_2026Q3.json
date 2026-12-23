@@ -1,0 +1,207 @@
+{
+  "ticker": "CHDN",
+  "quarter": "T3 '26",
+  "call_date": "2026-10-28",
+  "tone": 78,
+  "tone_why": {
+    "it": "Trimestre record per l'azienda del Kentucky Derby: ricavi di 696 milioni e margine operativo lordo rettificato di 264 milioni. Il gruppo cambia pelle, vende 9 casinò regionali e si concentra su Derby, sale da gioco sulle corse storiche e scommesse online; per dirlo con i fatti autorizza 750 milioni di riacquisti. Tono molto sicuro sul Derby 2027, con biglietti «ben avanti» rispetto a un anno fa. Punto debole la Virginia centrale, dove un nuovo casinò concorrente toglie utili.",
+    "en": "A record quarter for the Kentucky Derby company: revenue of $696 million and adjusted EBITDA of $264 million. The group is changing shape, selling 9 regional casinos to focus on the Derby, historical racing machines and online betting, and backs it with a $750 million buyback. The tone is very confident on Derby 2027, with ticket sales \"well ahead\" of last year. The weak spot is Central Virginia, where a new rival casino is taking profit away."
+  },
+  "guidance": [
+    {
+      "metric": {
+        "it": "Vendita di 9 casinò regionali",
+        "en": "Sale of 9 regional casinos"
+      },
+      "value": {
+        "it": "accordi firmati entro fine 2026",
+        "en": "transactions signed by year-end 2026"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Leva bancaria",
+        "en": "Bank leverage"
+      },
+      "value": {
+        "it": "3,8–3,9 volte a fine anno, sotto 3,0 dopo le vendite",
+        "en": "3.8x–3.9x at year-end, below 3.0x after the sales"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Investimenti in progetti 2027",
+        "en": "2027 project capital"
+      },
+      "value": {
+        "it": "200–250 milioni di dollari",
+        "en": "$200–250 million"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Rockingham Grand Casino",
+        "en": "Rockingham Grand Casino"
+      },
+      "value": {
+        "it": "apertura a metà 2027, nei tempi e nei costi previsti",
+        "en": "opening mid-2027, on time and on budget"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Tribuna Victory Run",
+        "en": "Victory Run seating"
+      },
+      "value": {
+        "it": "pronta per il Derby 2028, nei tempi e nei costi previsti",
+        "en": "ready for Derby 2028, on schedule and on budget"
+      },
+      "direction": "confermata"
+    }
+  ],
+  "qa": [
+    {
+      "question": {
+        "it": "A che punto è la vendita dei casinò, un accordo o tanti?",
+        "en": "Where does the casino sale stand, one deal or many?"
+      },
+      "answer_summary": {
+        "it": "Una serie di operazioni più piccole, anche se un compratore può prenderne più d'una; firme attese entro fine anno. Niente su prezzi e nomi.",
+        "en": "A series of smaller transactions, though one buyer may take several; signatures expected by year-end. Nothing on prices or names."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Quanto può crescere la nuova serie di corse e in quanto tempo?",
+        "en": "How big can the new racing series get, and how fast?"
+      },
+      "answer_summary": {
+        "it": "Scommesse «subito» e in misura importante, poi sponsor e diritti televisivi; nessuna cifra.",
+        "en": "Wagering \"right away\" and significant, then sponsors and media rights; no figures."
+      },
+      "directness": 2
+    },
+    {
+      "question": {
+        "it": "Come si crescerà in Virginia con la nuova concorrenza?",
+        "en": "How will you grow in Virginia with new competition?"
+      },
+      "answer_summary": {
+        "it": "Ridimensiona le sale della Virginia centrale e sposta macchine e licenze dove c'è domanda: ne può usare 5.000 su 10 siti.",
+        "en": "Right-sizes the Central Virginia venues and moves machines and licenses to where demand is: it can deploy 5,000 across 10 sites."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Quali obiettivi per il casinò in New Hampshire e quanto EBITDA in più dal Derby?",
+        "en": "What targets for the New Hampshire casino and how much more EBITDA from the Derby?"
+      },
+      "answer_summary": {
+        "it": "Attese «salite» guardando i concorrenti e numeri del Derby più forti di un anno fa, ma nessun parametro.",
+        "en": "Expectations have been \"heightened\" by rivals' results and Derby numbers are stronger than last year, but no parameters."
+      },
+      "directness": 2
+    },
+    {
+      "question": {
+        "it": "Quanti biglietti di pregio sono già venduti per il Derby 2027?",
+        "en": "How much premium Derby 2027 inventory is already sold?"
+      },
+      "answer_summary": {
+        "it": "Circa il 40% o qualcosa di più; frena apposta le vendite libere per tenere posti da vendere più avanti.",
+        "en": "About 40% or a bit more; it deliberately slows open sales to keep seats for later in the season."
+      },
+      "directness": 5
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {
+        "it": "Portafoglio",
+        "en": "Portfolio"
+      },
+      "from": {
+        "it": "un gruppo con molti casinò regionali",
+        "en": "a group with many regional casinos"
+      },
+      "to": {
+        "it": "tre pilastri: Derby, macchine sulle corse storiche, TwinSpires",
+        "en": "three pillars: the Derby, historical racing machines, TwinSpires"
+      },
+      "note": {
+        "it": "I casinò regionali escono dalla storia.",
+        "en": "Regional casinos leave the story."
+      }
+    },
+    {
+      "topic": {
+        "it": "Corse",
+        "en": "Racing"
+      },
+      "from": {
+        "it": "singoli eventi come il Derby",
+        "en": "stand-alone events like the Derby"
+      },
+      "to": {
+        "it": "un campionato di 6 gare con 5 milioni di premi in più",
+        "en": "a 6-race championship with $5 million of extra prize money"
+      },
+      "note": {
+        "it": "Dal grande giorno a una stagione.",
+        "en": "From one big day to a season."
+      }
+    },
+    {
+      "topic": {
+        "it": "Virginia",
+        "en": "Virginia"
+      },
+      "from": {
+        "it": "un mercato in crescita",
+        "en": "a growing market"
+      },
+      "to": {
+        "it": "concorrenza a Petersburg e nuova tassa, utili in calo di 6 milioni",
+        "en": "competition in Petersburg and a new tax, EBITDA down $6 million"
+      },
+      "note": {
+        "it": "Dice che il casinò rivale allarga anche il mercato.",
+        "en": "Says the rival casino also widens the market."
+      }
+    },
+    {
+      "topic": {
+        "it": "Cassa",
+        "en": "Cash"
+      },
+      "from": {
+        "it": "ridurre il debito",
+        "en": "paying down debt"
+      },
+      "to": {
+        "it": "debito, riacquisti per 750 milioni e dividendo +7%",
+        "en": "debt, a $750 million buyback and a 7% higher dividend"
+      },
+      "note": {
+        "it": "Più spazio agli azionisti dopo le vendite.",
+        "en": "More room for shareholders after the sales."
+      }
+    }
+  ],
+  "dictionary": {
+    "w": 9126,
+    "p": 202,
+    "n": 44,
+    "u": 46
+  },
+  "file": "CHDN_2026Q3.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}

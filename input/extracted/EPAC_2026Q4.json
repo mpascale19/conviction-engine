@@ -1,0 +1,218 @@
+{
+  "ticker": "EPAC",
+  "quarter": "T4 '26 (anno fiscale)",
+  "call_date": "2026-10-28",
+  "tone": 74,
+  "tone_why": {
+    "it": "Chiusura d'anno molto forte sulle vendite per il produttore di utensili idraulici: +10% organico nel segmento principale, con le Americhe a +24% grazie a centri dati, energia e difesa, e 120 milioni di cassa libera (+30%). Il margine però scende al 22,6% dal 26,5% per mix, bonus e investimenti. Appena chiuso l'acquisto di SFE per 472 milioni, la prima guida 2027 indica 4–6% di crescita organica. Tono fiducioso, con l'Europa come «incognita» e molti dettagli rimandati alla giornata per gli investitori.",
+    "en": "A very strong year-end on sales for the hydraulic tools maker: +10% organic in the main segment, with the Americas up 24% on data centers, power and defense, and $120 million of free cash flow (+30%). Margin, however, falls to 22.6% from 26.5% on mix, bonuses and investment. With the $472 million purchase of SFE just closed, the first 2027 guide points to 4–6% organic growth. The tone is confident, with Europe as the \"wild card\" and many details left to the investor day."
+  },
+  "guidance": [
+    {
+      "metric": {
+        "it": "Ricavi 2027",
+        "en": "FY27 revenue"
+      },
+      "value": {
+        "it": "825–845 milioni di dollari, con circa 10 mesi di SFE",
+        "en": "$825–845 million, with about 10 months of SFE"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Crescita organica 2027",
+        "en": "FY27 organic growth"
+      },
+      "value": {
+        "it": "4–6%",
+        "en": "4–6%"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "EBITDA rettificato 2027",
+        "en": "FY27 adjusted EBITDA"
+      },
+      "value": {
+        "it": "195–205 milioni di dollari",
+        "en": "$195–205 million"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Utile per azione rettificato 2027",
+        "en": "FY27 adjusted EPS"
+      },
+      "value": {
+        "it": "2,00–2,15 $",
+        "en": "$2.00–2.15"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Sinergie con SFE",
+        "en": "SFE synergies"
+      },
+      "value": {
+        "it": "4–6 milioni di dollari entro il terzo anno",
+        "en": "$4–6 million by year three"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Debito netto su EBITDA",
+        "en": "Net leverage"
+      },
+      "value": {
+        "it": "circa 2 volte dopo un anno, da 2,3 alla chiusura",
+        "en": "about 2x after a year, from 2.3x at closing"
+      },
+      "direction": "prima"
+    }
+  ],
+  "qa": [
+    {
+      "question": {
+        "it": "Perché il margine è sceso nonostante la crescita?",
+        "en": "Why did margin fall despite the growth?"
+      },
+      "answer_summary": {
+        "it": "Tre cause: più grandi macchine di sollevamento, meno redditizie, bonus più alti e spese per la nuova strategia; e un confronto difficile.",
+        "en": "Three reasons: more heavy-lifting equipment, which earns less, higher bonuses and spending on the new strategy; plus a tough comparison."
+      },
+      "directness": 5
+    },
+    {
+      "question": {
+        "it": "Con un trimestre così forte la guida 2027 non è troppo prudente?",
+        "en": "After such a strong quarter, isn't the 2027 guide too cautious?"
+      },
+      "answer_summary": {
+        "it": "Nessun effetto una tantum nel trimestre; il 4–6% «ha senso» dopo il 4% dell'anno e si rivedrà strada facendo.",
+        "en": "No one-offs in the quarter; 4–6% \"makes sense\" after 4% for the year and will be reviewed along the way."
+      },
+      "directness": 3
+    },
+    {
+      "question": {
+        "it": "Quanto costerà integrare SFE?",
+        "en": "How much will integrating SFE cost?"
+      },
+      "answer_summary": {
+        "it": "10–14 milioni una tantum, più spese ricorrenti per portarla agli standard di una società quotata, non quantificate.",
+        "en": "$10–14 million one-off, plus recurring spending to bring it up to public-company standards, not quantified."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Quali margini incrementali senza SFE?",
+        "en": "What incremental margins excluding SFE?"
+      },
+      "answer_summary": {
+        "it": "Rimanda alla giornata per gli investitori della settimana dopo.",
+        "en": "Defers to the investor day the following week."
+      },
+      "directness": 1
+    },
+    {
+      "question": {
+        "it": "Gli ordini dai centri dati si ripetono o sono occasionali?",
+        "en": "Are data center orders recurring or one-time?"
+      },
+      "answer_summary": {
+        "it": "Vende soprattutto a chi costruisce gli apparati per i centri dati e vede «diversi ordini ripetuti».",
+        "en": "It mostly sells to those who build equipment for data centers and sees \"a number of repeat\" orders."
+      },
+      "directness": 4
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {
+        "it": "Servizi",
+        "en": "Services"
+      },
+      "from": {
+        "it": "in calo per nove mesi",
+        "en": "declining for nine months"
+      },
+      "to": {
+        "it": "crescita «nettamente positiva» nel quarto trimestre",
+        "en": "growth \"sharply positive\" in the fourth quarter"
+      },
+      "note": {
+        "it": "Svolta attribuita a lavori con margini più alti.",
+        "en": "The turn is credited to higher-margin work."
+      }
+    },
+    {
+      "topic": {
+        "it": "Strategia",
+        "en": "Strategy"
+      },
+      "from": {
+        "it": "crescita e disciplina dei costi",
+        "en": "growth and cost discipline"
+      },
+      "to": {
+        "it": "PROPEL: più spese commerciali e di ricerca",
+        "en": "PROPEL: more spending on sales and research"
+      },
+      "note": {
+        "it": "Si accetta meno margine oggi per crescere.",
+        "en": "Less margin today is accepted in exchange for growth."
+      }
+    },
+    {
+      "topic": {
+        "it": "Debito",
+        "en": "Debt"
+      },
+      "from": {
+        "it": "quasi zero, 0,1 volte l'EBITDA",
+        "en": "almost none, 0.1x EBITDA"
+      },
+      "to": {
+        "it": "2,3 volte dopo l'acquisto, meglio delle 2,8 stimate",
+        "en": "2.3x after the purchase, better than the 2.8x estimated"
+      },
+      "note": {
+        "it": "Ridurre il debito diventa la priorità.",
+        "en": "Paying down debt becomes the priority."
+      }
+    },
+    {
+      "topic": {
+        "it": "Geografia",
+        "en": "Geography"
+      },
+      "from": {
+        "it": "metà delle vendite nelle Americhe",
+        "en": "half of sales in the Americas"
+      },
+      "to": {
+        "it": "circa il 55% con SFE",
+        "en": "about 55% with SFE"
+      },
+      "note": {
+        "it": "Più esposta alla ripresa industriale americana.",
+        "en": "More exposed to the US industrial recovery."
+      }
+    }
+  ],
+  "dictionary": {
+    "w": 6350,
+    "p": 175,
+    "n": 42,
+    "u": 48
+  },
+  "file": "EPAC_2026Q4.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}
