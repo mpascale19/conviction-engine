@@ -731,7 +731,7 @@ def prune_cards(ddir, cfg, results):
 
 
 def write_all(results, cfg, outdir=OUTDIR, forward=None, si_status=None, av=None, mk=None, periods=None,
-              cm=None, ev_sell=False, insiders=None):
+              cm=None, ev_sell=False, insiders=None, tone_ref=None):
     ddir = os.path.join(outdir, "data")
     os.makedirs(ddir, exist_ok=True)
 
@@ -960,6 +960,7 @@ def write_all(results, cfg, outdir=OUTDIR, forward=None, si_status=None, av=None
         "calltest": ct,
         # che cosa dicono i manager e che cosa fanno dopo con i loro soldi (pagina Il mare)
         "words": wm,
+        "tone_ref": tone_ref,          # la mediana di «Guidance e tono», se la voce si misura contro le altre aziende
         # quanti insider comprano e quanti vendono, tutte le aziende insieme, e che cosa
         # ha fatto la borsa dopo
         "thermometer": th,
@@ -1183,8 +1184,10 @@ def main():
                                           track_rule=trule)
         d["_subs"]["insider"] = {"v": v, "why": why, "coverage": cov}
     # «Guidance e tono» contro la mediana delle altre aziende, se config.json lo chiede.
+    tone_ref = None
     if cfg["rules"].get("tono_relativo"):
         tones = [d["_subs"]["guid"]["v"] for d in every if (d["_subs"].get("guid") or {}).get("v") is not None]
+        tone_ref = {"median": score._median(tones), "n": len(tones)} if len(tones) >= score.PEERS_MIN else None
         for d in every:
             if (d["_subs"].get("guid") or {}).get("v") is not None:
                 d["_subs"]["guid"] = score.guid_peers(d["_subs"]["guid"], tones)
@@ -1223,7 +1226,7 @@ def main():
 
     index = write_all(results, cfg, a.out, forward=fwd, si_status=si_status, av=av, mk=mk, periods=periods,
                       insiders=ins_file,
-                      cm=CM_DIR, ev_sell=ev_sell)
+                      cm=CM_DIR, ev_sell=ev_sell, tone_ref=tone_ref)
     total = sum(len(g["tickers"]) for g in groups)
     print(f"\n{len(results)} aziende su {total}")
     for r in index["companies"][:12]:

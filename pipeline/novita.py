@@ -10,11 +10,16 @@ mosso. Servono due cose:
   dalle schede già pubblicate, commit per commit, e stanno in `input/voci-iniziali.csv`:
   se il registro non c'è, si riparte da lì. L'ultima colonna è il nome della
   formula: se cambiano i pesi o una regola cambia anche lui, e due righe con un nome
-  diverso non si confrontano, perché si misurerebbe la formula e non l'azienda.
+  diverso non si confrontano, perché si misurerebbe la formula e non l'azienda. Un caso
+  solo si può rimediare: se è stato acceso `rules.tono_relativo`, il conto di un giorno
+  passato si rifà dalle voci scritte quel giorno (`restate`). Il file non si tocca.
 - **il riassunto** (`site/news.json`): per gli ultimi DAYS giorni, i momenti in cui il
   punteggio di un'azienda è cambiato, con le voci di quel momento, e chi ha comprato
   sul mercato. La pagina sceglie da quando guardare (dall'ultima visita, da una
   settimana, da un mese) e dice quale voce ha spostato di più il punteggio.
+
+Ogni scheda si porta dietro anche il suo percorso (`path`), dal primo giorno che si
+confronta con la formula di oggi: è la linea sotto il punteggio.
 """
 import csv
 import hashlib
@@ -55,6 +60,43 @@ def load(path):
             except (KeyError, ValueError, TypeError):
                 continue          # una riga rotta non deve far cadere il giro
     return out
+
+
+def restate(rows, cfg, on=()):
+    """Le righe che si confrontano con la formula di oggi, le vecchie rifatte quando si può.
+
+    Una riga della formula di oggi resta com'è. Se oggi il tono si misura contro le altre
+    aziende e la riga è di quando non lo si faceva, si rifà il conto di quel giorno: la
+    mediana di «Guidance e tono» fra le aziende di quel giorno, la voce contro la mediana
+    (score.guid_peers) e la media pesata. Tutte le altre si saltano: lì la differenza sta
+    dentro una voce, e dal registro non si può togliere."""
+    name, g = method(cfg, on), SUBS.index("guid")
+    rules = cfg.get("rules") or {}
+    plain = method({**cfg, "rules": {**rules, "tono_relativo": False}}, on) if rules.get("tono_relativo") else None
+    tones = {}
+    for d, _, _, v, m in rows:
+        if m == plain and v[g] is not None:
+            tones.setdefault(d, []).append(v[g])
+    out = []
+    for d, t, s, v, m in rows:
+        if m == plain:
+            v = list(v)
+            v[g] = score.guid_peers({"v": v[g], "why": []}, tones.get(d, []))["v"]
+            s = score.combine({k: {"v": x, "coverage": None} for k, x in zip(SUBS, v)}, cfg["weights"])[0]
+            m = name
+        if m == name and s is not None:
+            out.append((d, t, s, v, m))
+    return out
+
+
+def trail(rows, now):
+    """[[data, punteggio], ...]: il percorso di un'azienda, un punto ogni volta che cambia più il primo e l'ultimo giorno."""
+    ps = sorted(rows, key=lambda r: r[0]) + [now]
+    steps = [p for i, p in enumerate(ps) if i == 0 or p[2] != ps[i - 1][2]]
+    out = [[p[0], p[2]] for p in steps]
+    if ps[-1][0] > out[-1][0]:
+        out.append([ps[-1][0], ps[-1][2]])
+    return out if out[0][0] < out[-1][0] else None
 
 
 def snapshot(results, name):
@@ -135,8 +177,15 @@ def write(results, outdir, cfg, on=(), today=None, seed=SEED):
     before = load(path)
     n = add(path, now, known=before)
     since = ((today or date.today()) - timedelta(days=DAYS)).isoformat()
-    mv = moves(before + now, since, now)
-    start = min((r[0] for r in before + now if r[4] == name), default=None)     # da quando i punteggi si confrontano
+    same = restate(before, cfg, on)
+    mv = moves(same + now, since, now)
+    start = min((r[0] for r in same + now), default=None)                       # da quando i punteggi si confrontano
+    by, cur = {}, {r[1]: r for r in now}
+    for r in same:
+        by.setdefault(r[1], []).append(r)
+    for d in results:
+        t = d["company"]["ticker"]
+        d["path"] = trail(by[t], cur[t]) if t in by and t in cur else None
     with open(os.path.join(outdir, "news.json"), "w", encoding="utf-8") as f:
         json.dump({"days": DAYS, "from": since, "start": start, "subs": SUBS, "moves": mv, "buys": buys(results, since)}, f,
                   ensure_ascii=False, separators=(",", ":"))

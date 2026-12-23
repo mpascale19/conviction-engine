@@ -2902,6 +2902,23 @@ with tempfile.TemporaryDirectory() as _td:
     _n = NV.write(_now, os.path.join(_td, "site"), _nc, today=date(2026, 12, 16), seed=_sd)
     check("senza registro si riparte dalle righe ricostruite, e quel file non si tocca",
           _n == (2, 1) and len(NV.load(os.path.join(_td, "site", "voci.csv"))) == 3 and len(NV.load(_sd)) == 1, _n)
+_rc = {"weights": {k: 1 for k in NV.SUBS}, "rules": {"x": 1}}
+_rr = {**_rc, "rules": {"x": 1, "tono_relativo": True}}
+_rows = [("2026-12-08", f"T{k}", 50, [50, 60 + k, 50, 50, 50, 50], NV.method(_rc)) for k in range(29)]      # mediana 74
+_rows += [("2026-12-08", "SENZA", 50, [50, None, 50, 50, 50, 50], NV.method(_rc)), ("2026-11-20", "T0", 10, [1] * 6, "1"),
+          ("2026-12-09", "T28", 77, [77] * 6, NV.method(_rr))]
+_rs = {(r[0], r[1]): r for r in NV.restate(_rows, _rr)}
+check("acceso il tono relativo, i punteggi passati si rifanno con la mediana di quel giorno",
+      _rs[("2026-12-08", "T14")][3][1] == 50 and _rs[("2026-12-08", "T28")][3][1] == 64 and _rs[("2026-12-08", "T28")][2] == 52
+      and _rs[("2026-12-08", "SENZA")][2] == 50 and all(r[4] == NV.method(_rr) for r in _rs.values()), _rs.get(("2026-12-08", "T28")))
+check("le righe già scritte con la formula di oggi restano com'erano, quelle di formule più vecchie si saltano",
+      _rs[("2026-12-09", "T28")][2] == 77 and ("2026-11-20", "T0") not in _rs and len(_rs) == 31)
+check("spento, le righe si tengono come sono e quelle con il tono relativo si saltano",
+      [r for r in NV.restate(_rows, _rc)] == _rows[:30])
+_tr = [("2026-12-08", "A", 50, [], "m"), ("2026-12-09", "A", 50, [], "m"), ("2026-12-10", "A", 55, [], "m")]
+check("il percorso di una scheda: il primo giorno, ogni cambio, l'ultimo giorno",
+      NV.trail(_tr, ("2026-12-14", "A", 55, [], "m")) == [["2026-12-08", 50], ["2026-12-10", 55], ["2026-12-14", 55]]
+      and NV.trail(_tr[:1], ("2026-12-08", "A", 50, [], "m")) is None)
 _seed = NV.load(NV.SEED)                             # se un giorno si toglie, il controllo passa lo stesso
 check("nelle righe ricostruite ogni azienda ha una riga sola per seduta",
       len({r[:2] for r in _seed}) == len(_seed) and all(0 <= r[2] <= 100 for r in _seed))
@@ -2912,6 +2929,14 @@ check("con il tono relativo la mediana vale 50 e chi sta sopra o sotto si scosta
       and "74" in _gp["why"][0]["it"], _gp)
 check("con poche call, o senza voce, il tono resta quello di prima",
       score.guid_peers({"v": 80, "why": []}, [70] * 5)["v"] == 80 and score.guid_peers({"v": None, "why": []}, _vs)["v"] is None)
+if os.path.exists("input/indici/scegli.py"):          # chi entra quando un'azienda esce dalla borsa
+    import importlib.util
+    _sp = importlib.util.spec_from_file_location("scegli", "input/indici/scegli.py")
+    _sc = importlib.util.module_from_spec(_sp); _sp.loader.exec_module(_sc)
+    _dr = _sc.draw(["AA", "BB", "CC", "DD", "EE"])
+    check("al posto di un'azienda uscita entra la prossima del sorteggio, nello stesso settore",
+          _sc.dopo(_dr[0], {"X": ["ZZ"], "Y": ["AA", "BB", "CC", "DD", "EE"]}, {_dr[1], _dr[2]}) == _dr[3]
+          and _sc.dopo("ZZ", {"X": ["ZZ"], "Y": ["AA"]}, set()) is None and _sc.dopo("QQ", {"X": ["ZZ"]}, set()) is None, _dr)
 from pipeline.build import gone_list, load_config
 _cg = load_config("config.json")
 _gn = gone_list(_cg)

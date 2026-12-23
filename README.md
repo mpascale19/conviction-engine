@@ -68,16 +68,31 @@ vecchio va in `cik_predecessors`).
 
 ### Quando un'azienda esce dalla borsa
 
-Se un'altra società la compra, il ticker sparisce dagli elenchi e a ogni giro
-la home segnala che mancano i prezzi e il CIK. Si toglie dalla lista del suo
-gruppo, si mette al suo posto un'altra azienda e la si scrive in `uscite`, in
-`config.json`: `on` il primo giorno senza scambi, `name` il nome, `it` ed `en`
-una frase su chi l'ha comprata, `next` il ticker che prende il suo posto. Il
-giro cancella la sua scheda, `#VAL` spiega che fine ha fatto e la pagina «Stato
-dei dati» la elenca. È successo a Valaris (1° dicembre 2026, comprata da
-Transocean, al suo posto RIG) e a Organon (11 dicembre 2026, comprata da Sun
-Pharma, al suo posto PBH). Con l'azienda escono anche i suoi vecchi acquisti
-dalle prove all'indietro: due su quattrocento pesano poco, ma va detto.
+Se un'altra società la compra, il prezzo si ferma e dopo qualche giorno la home
+segnala che mancano i prezzi e il CIK. Al suo posto entra la prossima del
+sorteggio nello stesso settore, non una scelta a mano (vedi «Quattrocento
+aziende»):
+
+```bash
+python input/indici/scegli.py config.json input/indici/sp400.txt input/indici/sp600.txt --dopo MKTX
+```
+
+In `config.json` si cambia il ticker nella lista del suo gruppo e si scrive
+l'azienda uscita in `uscite`: `on` il primo giorno senza scambi, `name` il nome,
+`it` ed `en` una frase su chi l'ha comprata, `next` il ticker che prende il suo
+posto. Il giro cancella la sua scheda, `#VAL` spiega che fine ha fatto e la
+pagina «Stato dei dati» la elenca.
+
+| Uscita | Quando | Comprata da | Al suo posto |
+|---|---|---|---|
+| Valaris (VAL) | 1° dicembre 2026 | Transocean | DT Midstream (DTM) |
+| Organon (OGN) | 11 dicembre 2026 | Sun Pharma | U.S. Physical Therapy (USPH) |
+| MarketAxess (MKTX) | 18 dicembre 2026 | Intercontinental Exchange | Eagle Bancorp (EGBN) |
+
+Per qualche ora, il 23 dicembre, al posto delle prime due c'erano Transocean e
+Prestige Consumer Healthcare, scelte a mano: non era la regola, ed è stato
+corretto lo stesso giorno. Con un'azienda escono anche i suoi vecchi acquisti
+dalle prove all'indietro: tre su quattrocento pesano poco, ma va detto.
 
 ### Farlo partire da solo
 
@@ -276,6 +291,12 @@ coincidono con il punteggio del registro delle previsioni. Stanno in `input/voci
 L'ultima colonna, `method`, è il nome della formula: `score.METODO` più un'impronta dei pesi e delle regole accese. Due
 righe con un nome diverso non si confrontano mai, perché si misurerebbe la formula e non l'azienda. Chi cambia il codice
 di `score.py` in modo che sposti i punteggi alza `METODO` di uno; pesi e regole di `config.json` fanno da soli.
+
+Un'eccezione: quando si accende `tono_relativo` i giorni passati si possono
+rifare, perché bastano le voci scritte quel giorno (`novita.restate`: la mediana
+di quel giorno, la voce contro la mediana, la media pesata). Così la home e la
+linea sotto il punteggio di ogni scheda confrontano numeri della stessa formula.
+Il file resta com'è.
 
 ## La demo: il sito che si presenta da solo
 
@@ -685,7 +706,10 @@ Ogni voce di guidance estratta porta una `direction`: `alzata`, `ridotta`,
 `confermata`, `prima` (data per la prima volta). Il sotto-punteggio
 **Guidance e tono** parte dal tono medio delle ultime quattro call e lo corregge
 di 2,5 punti per ogni voce alzata o ridotta nell'ultima call, con un massimo di
-dieci punti in più o in meno.
+dieci punti in più o in meno. Con `rules.tono_relativo` acceso (dal 23 dicembre
+2026) il risultato si misura contro le altre aziende: chi sta sulla loro mediana
+vale 50, gli altri si scostano di quanto si scostano da lei. La mediana del giorno
+è in `index.json`, chiave `tone_ref`, e la frase sta sotto la voce in ogni scheda.
 
 Quando l'azienda taglia la guidance *e* un insider ha comprato negli ultimi 90
 giorni, il sito lo scrive: "gli insider hanno comprato mentre l'azienda tagliava
@@ -1493,7 +1517,9 @@ backtest e la curva "dopo un acquisto" hanno ora la divisione per dimensione.
 - i 100 posti di ogni indice si dividono fra i settori in proporzione;
 - dentro un settore decide l'impronta SHA-1 di "conviction-engine|TICKER": un
   sorteggio, non una scelta. Scegliere le aziende guardando gli acquisti degli
-  insider avrebbe gonfiato il backtest.
+  insider avrebbe gonfiato il backtest;
+- se una esce dalla borsa entra la prossima dello stesso sorteggio
+  (`scegli.py ... --dopo TICKER`).
 
 **Il riferimento** di ogni azienda è l'ETF del suo indice: IJH per le medie, IJR
 per le piccole. Il rendimento "oltre il settore" per loro è oltre il loro
@@ -1906,15 +1932,18 @@ stessa call non si paga due volte.
   nell'indice per un controllo a mano. Un'azienda aggiunta dopo va controllata.
 - La guidance copre solo le aziende per cui c'è un export delle trascrizioni
   fatto a mano: con duecento aziende la maggior parte ha copertura all'80%.
-- **Leggere una call alza il punteggio, quasi qualunque cosa dica.** I manager
-  parlano quasi sempre bene: la voce «Guidance e tono» ha mediana 74, non 50.
-  Dal 4 dicembre 2026, quando è entrata la prima call di un'azienda il suo
-  punteggio è salito 111 volte su 121, in media di 5 punti; al 23 dicembre 43
-  delle prime 50 aziende avevano una call letta, contro le 26 che ci si
-  aspetterebbe. La correzione è pronta e spenta: con `rules.tono_relativo` a
-  `true` in `config.json` la voce si misura contro la mediana delle altre
-  aziende (`score.guid_peers`). Quel giorno cambierebbero circa 120 verdetti su
-  400, quindi è una scelta di metodo, da fare sapendolo.
+- **Fino al 23 dicembre 2026 leggere una call alzava il punteggio, quasi
+  qualunque cosa dicesse.** I manager parlano quasi sempre bene: la voce
+  «Guidance e tono» aveva mediana 74, non 50. Dal 4 dicembre, quando entrava la
+  prima call di un'azienda, il punteggio era salito 111 volte su 121, in media di
+  5 punti; 43 delle prime 50 aziende avevano una call letta, contro le 26 attese.
+  Da quel giorno la voce si misura contro la mediana delle altre aziende
+  (`rules.tono_relativo` in `config.json`, `score.guid_peers`): sono cambiati 119
+  verdetti su 400, tutti di un gradino verso il basso (92 da «Leggermente
+  rialzista» a «Nessuna convinzione chiara», 26 da lì a «Leggermente ribassista»,
+  uno da «Convinzione rialzista moderata» a «Leggermente rialzista»). Il registro
+  delle previsioni non si riscrive: le righe di prima sono giudicate con la
+  formula che le ha scritte.
 - Gli utili contro attese sono quelli di Alpha Vantage: l'utile «rettificato» e
   la media delle stime che Alpha Vantage raccoglie, non quella di un fornitore a
   pagamento. Una sorpresa calcolata su attese vicine a zero può venire enorme;

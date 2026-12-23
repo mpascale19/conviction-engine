@@ -2307,13 +2307,16 @@ function renderGuide(){
      'Every sub-score carries the sentences that justify it, numbers included. No line on this site is ' +
      'a verdict without a source behind it.']
   ]);
+  // con rules.tono_relativo acceso la voce si misura contro la mediana delle altre aziende: la guida lo dice, con il numero di oggi
+  var tref = !IDX.tone_ref ? '' : T(' Si misura contro le altre aziende: la mediana, oggi ' + Math.round(IDX.tone_ref.median) + ', vale 50. I manager parlano quasi sempre bene, e senza questo passaggio per salire basterebbe avere una call letta.',
+    ' It is measured against the other companies: the median, today ' + Math.round(IDX.tone_ref.median) + ', is worth 50. Managers almost always sound upbeat, and without this step having a call on file would be enough to rise.');
   var subs = T([
     ['Insider', 35, 'Chi compra, quanto, se è un dirigente apicale, se più persone comprano nello stesso ' +
      'periodo, e come sono andati i loro acquisti passati. I bonus per cluster, due compratori, ' +
      'dirigente apicale e acquisto dopo una trimestrale sopra le attese non sono scritti a mano: li ' +
      'stima il backtest (pagina Backtest).'],
     ['Guidance e tono', 20, 'Il tono delle ultime quattro call e quante voci di guidance l’azienda ha ' +
-     'alzato o ridotto nell’ultima.'],
+     'alzato o ridotto nell’ultima.' + tref],
     ['Mercato', 15, 'Lo short interest, in due modi. Contro la storia del titolo: il livello di oggi ' +
      'rispetto alla mediana dell’ultimo anno, come è cambiato in tre mesi, quanti giorni servono a ' +
      'ricomprarlo. E contro il settore: in percentuale delle azioni in circolazione (dalla SEC), ' +
@@ -2331,7 +2334,7 @@ function renderGuide(){
      'a top executive and a purchase after results above expectations are not hand-written: the ' +
      'backtest estimates them (Backtest page).'],
     ['Guidance and tone', 20, 'The tone of the last four calls and how many guidance items the company ' +
-     'raised or lowered in the latest one.'],
+     'raised or lowered in the latest one.' + tref],
     ['Market', 15, 'Short interest, in two ways. Against the stock’s own history: today’s level against ' +
      'the median of the last year, how it moved over three months, how many days it would take to buy ' +
      'back. And against the sector: as a share of shares outstanding (from the SEC), compared with the ' +
@@ -6756,9 +6759,9 @@ var HELP = [
      'site updates every hour on weekdays; earnings and transcripts come from Alpha Vantage, once a day, with a limit of 25 requests. At the ' +
      'bottom, the things to check by hand.']],
   ['uscite', 'stato', ['Uscite dalla borsa', 'Un’azienda comprata da un’altra non ha più un prezzo né operazioni degli insider, quindi il suo punteggio non si calcola più. La sua pagina dice da chi è stata comprata e quando. ' +
-     'Nell’elenco entra al suo posto un’altra azienda dello stesso gruppo, così restano 400: nei primi giorni la sua storia si riempie un po’ alla volta. Con lei escono anche i suoi vecchi acquisti dalle prove all’indietro.'],
+     'Nell’elenco entra al suo posto la prossima, nello stesso settore, del sorteggio che ha scelto le medie e le piccole: così restano 400 e nessuno la sceglie a mano. Nei primi giorni la sua storia si riempie un po’ alla volta. Con quella uscita se ne vanno anche i suoi vecchi acquisti dalle prove all’indietro.'],
     ['No longer listed', 'A company bought by another no longer has a price or insider trades, so its score is no longer computed. Its page says who bought it and when. ' +
-     'Another company from the same group takes its place on the list, so there are still 400: in the first days its history fills up a little at a time. Its old purchases also leave the back-tests.']]
+     'Its place on the list goes to the next company, in the same sector, in the draw that picked the mid and small caps: there are still 400, and nobody picks it by hand. In the first days its history fills up a little at a time. The old purchases of the one that left also drop out of the back-tests.']]
 ];
 var HELPBY = {};
 HELP.forEach(function(h){ HELPBY[h[0]] = h; });
@@ -7840,27 +7843,28 @@ function anMiniNow(pre, after, R){
       '<text class="anq" x="' + ((xe + W) / 2).toFixed(1) + '" y="' + (H / 2 + 7) + '" text-anchor="middle">?</text>' : '') + '</svg>';
 }
 
-// il punteggio nei giorni, dal registro delle previsioni (site/history.csv)
+// il punteggio nei giorni: il percorso scritto nella scheda (path), rifatto con la formula di oggi; se non c'è, dal registro delle previsioni
 var HIST = null;
 function histMount(tk){
-  var box = document.getElementById('cohist');
+  var box = document.getElementById('cohist'), own = (CACHE[tk] || {}).path;
   if (!box) return;
   function paint(){
-    var rows = (HIST || {})[tk] || [];
+    var rows = own || (HIST || {})[tk] || [];
     if (rows.length < 2) { box.hidden = true; return; }
     var W = 200, H = 46, P = 4, vs = rows.map(function(r){ return r[1]; }), lo = Math.min.apply(null, vs) - 2, hi = Math.max.apply(null, vs) + 2;
-    var X = function(i){ return P + i / (rows.length - 1) * (W - 2 * P); }, Y = function(v){ return P + (hi - v) / (hi - lo) * (H - 2 * P); };
+    var t0 = Date.parse(rows[0][0]), t1 = Date.parse(rows[rows.length - 1][0]);
+    var X = function(i){ return P + (own ? (Date.parse(rows[i][0]) - t0) / (t1 - t0) : i / (rows.length - 1)) * (W - 2 * P); }, Y = function(v){ return P + (hi - v) / (hi - lo) * (H - 2 * P); };
     var d = rows.map(function(r, i){ return (i ? 'L' + X(i).toFixed(1) + ',' + Y(rows[i - 1][1]).toFixed(1) + 'L' : 'M') + X(i).toFixed(1) + ',' + Y(r[1]).toFixed(1); }).join('');
     var y50 = Y(50);
     var a = rows[0], b = rows[rows.length - 1], dv = b[1] - a[1];
-    box.innerHTML = '<em>' + T('Dal ' + day(a[0]), 'Since ' + day(a[0])) + '</em><span class="hsv">' + a[1] + ' → <b>' + b[1] + '</b> ' +
+    box.innerHTML = '<em>' + T('Dal ' + day(a[0]), 'Since ' + day(a[0])) + (own ? T(', con la formula di oggi', ', with today’s formula') : '') + '</em><span class="hsv">' + a[1] + ' → <b>' + b[1] + '</b> ' +
       (dv ? '<i class="' + (dv > 0 ? 'up' : 'dn') + '">' + (dv > 0 ? '+' : '−') + Math.abs(dv) + '</i>' : '<i>' + T('invariato', 'unchanged') + '</i>') + '</span>' +
       '<svg viewBox="0 0 ' + W + ' ' + H + '" class="hspark" role="img" aria-label="' + esc(T('Punteggio dal ', 'Score since ') + day(a[0]) + ': ' + vs.join(', ')) + '">' +
       (y50 > P && y50 < H - P ? '<line x1="0" x2="' + W + '" y1="' + y50.toFixed(1) + '" y2="' + y50.toFixed(1) + '" class="h50"/>' : '') +
       '<path d="' + d + '" class="hline"/><circle cx="' + X(rows.length - 1).toFixed(1) + '" cy="' + Y(b[1]).toFixed(1) + '" r="3" class="hdot"/></svg>';
     box.hidden = false;
   }
-  if (HIST) return paint();
+  if (own || HIST) return paint();
   fetch('history.csv?' + Date.now()).then(function(r){ return r.ok ? r.text() : ''; }).then(function(t){
     HIST = {};
     t.split('\n').slice(1).forEach(function(l){
@@ -9822,7 +9826,7 @@ function renderGone(g){
 }
 function goneCard(){
   var gs = IDX.gone || []; if (!gs.length) return '';
-  return '<div class="card"><h2>' + T('Uscite dalla borsa', 'No longer listed') + hq('uscite') + '</h2><p class="sub">' + T('Le aziende che il sito seguiva e che sono state comprate. Il posto lo prende un’altra dello stesso gruppo.', 'The companies the site followed that were acquired. Another one from the same group takes their place.') + '</p><ul class="dpl">' +
+  return '<div class="card"><h2>' + T('Uscite dalla borsa', 'No longer listed') + hq('uscite') + '</h2><p class="sub">' + T('Le aziende che il sito seguiva e che sono state comprate. Il posto lo prende la prossima del sorteggio, nello stesso settore.', 'The companies the site followed that were acquired. The next one in the draw, in the same sector, takes their place.') + '</p><ul class="dpl">' +
     gs.map(function(g){ var n = goneNext(g); return '<li><i></i><span><b>' + esc(g.t) + '</b> ' + esc(g.name) + '<small>' + esc(T(g.it, g.en)) + '</small></span><em>' + esc(day(g.on)) + '<small>' + (n ? T('ora ', 'now ') + '<a href="#' + esc(g.next) + '">' + esc(g.next) + '</a>' : '') + '</small></em></li>'; }).join('') + '</ul></div>';
 }
 
@@ -9886,7 +9890,7 @@ function newsDraw(){
     .filter(function(o){ return o[2] && o[2] >= (st || full); });
   var cur = opts.filter(function(o){ return o[0] === NW.p; })[0] || opts[0];
   bar.innerHTML = opts.map(function(o){ return '<button type="button" class="gf" data-nw="' + o[0] + '" aria-pressed="' + (o === cur) + '" title="' + esc(T('dal ', 'since ') + day(o[2])) + '">' + o[1] + '</button>'; }).join('');
-  box.innerHTML = nwBody(cur[2]) + (st ? '<p class="nwf">' + T('I confronti partono dal ' + day(st) + ', quando è cambiata una regola del punteggio: prima si misurerebbe la formula, non l’azienda.', 'Comparisons start on ' + day(st) + ', when a rule of the score changed: before that they would measure the formula, not the company.') + '</p>' : ''); box.classList.add('on');
+  box.innerHTML = nwBody(cur[2]) + (st ? '<p class="nwf">' + T('I confronti partono dal ' + day(st) + ', quando è cambiata una regola del punteggio: prima si misurerebbe la formula, non l’azienda.' + (IDX.tone_ref ? ' I punteggi dei giorni passati sono rifatti con la formula di oggi.' : ''), 'Comparisons start on ' + day(st) + ', when a rule of the score changed: before that they would measure the formula, not the company.' + (IDX.tone_ref ? ' The scores of past days are recomputed with today’s formula.' : '')) + '</p>' : ''); box.classList.add('on');
   bar.onclick = function(e){ var b = e.target.closest('[data-nw]'); if (!b) return; NW.p = b.dataset.nw; newsDraw(); bar.querySelector('[data-nw="' + NW.p + '"]').focus({ preventScroll: true }); };
 }
 function newsMount(){

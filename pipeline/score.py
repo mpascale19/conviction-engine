@@ -484,6 +484,9 @@ def market_peers(sub, me_pct, peer_pcts):
     return sub
 
 
+PEERS_MIN = 20          # sotto questo numero di call la mediana non è un riferimento
+
+
 def guid_peers(sub, values):
     """La voce «Guidance e tono» misurata contro le altre aziende: chi sta sulla mediana vale 50.
 
@@ -493,7 +496,7 @@ def guid_peers(sub, values):
     Si accende con `rules.tono_relativo` in config.json; spenta, la voce resta quella di sempre.
     """
     vs = [v for v in values if isinstance(v, (int, float))]
-    if sub.get("v") is None or len(vs) < 20:
+    if sub.get("v") is None or len(vs) < PEERS_MIN:
         return sub
     med = _median(vs)
     v = round(_clamp(50 + sub["v"] - med))
