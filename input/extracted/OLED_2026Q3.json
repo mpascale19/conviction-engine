@@ -1,0 +1,207 @@
+{
+  "ticker": "OLED",
+  "quarter": "T3 '26",
+  "call_date": "2026-10-28",
+  "tone": 66,
+  "tone_why": {
+    "it": "Molto entusiasmo per il futuro degli schermi OLED, più cautela sui conti di oggi. Ricavi +14% a 160 milioni grazie alle licenze, mentre le vendite di materiali scendono; l'anno chiuderà verso il minimo della guida, sia per i ricavi sia per il margine. L'azienda punta sul primo iPhone pieghevole, su computer e tablet e su una nuova tecnologia che fa uscire più luce dagli schermi. Nelle risposte il tono si raffredda: costi in aumento nel 2027 e nessuna data per il blu.",
+    "en": "Plenty of enthusiasm for the future of OLED displays, more caution on today's numbers. Revenue rose 14% to $160 million thanks to licenses, while material sales fell; the year should end near the low end of guidance for both revenue and margin. The company is counting on the first foldable iPhone, on computers and tablets, and on a new technology that gets more light out of displays. The tone cools in the answers: higher costs in 2027 and no date for blue."
+  },
+  "guidance": [
+    {
+      "metric": {
+        "it": "Ricavi 2026",
+        "en": "2026 revenue"
+      },
+      "value": {
+        "it": "verso il minimo di 630–670 milioni di dollari",
+        "en": "toward the low end of $630–670 million"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Margine lordo 2026",
+        "en": "2026 gross margin"
+      },
+      "value": {
+        "it": "verso il minimo del 74–76%",
+        "en": "toward the low end of 74–76%"
+      },
+      "direction": "ridotta"
+    },
+    {
+      "metric": {
+        "it": "Margine lordo 2027",
+        "en": "2027 gross margin"
+      },
+      "value": {
+        "it": "sotto pressione per materie prime più care; i numeri a febbraio",
+        "en": "under pressure from higher input costs; numbers in February"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Mercato OLED 2027",
+        "en": "2027 OLED market"
+      },
+      "value": {
+        "it": "crescita a una cifra media della superficie, secondo gli istituti di ricerca",
+        "en": "mid-single-digit growth in display area, according to research firms"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Ricavi dal blu fosforescente",
+        "en": "Phosphorescent blue revenue"
+      },
+      "value": {
+        "it": "bassi finché non arriva la nuova generazione di materiali",
+        "en": "low until the next generation of materials arrives"
+      },
+      "direction": "prima"
+    }
+  ],
+  "qa": [
+    {
+      "question": {
+        "it": "Il margine sui materiali tornerà al 60%?",
+        "en": "Will the margin on materials return to 60%?"
+      },
+      "answer_summary": {
+        "it": "Sul 60% non risponde: il margine totale sarà al minimo della guida per il tipo di clienti e di prodotti.",
+        "en": "Does not address the 60%: total margin will be at the low end of guidance because of customer and product mix."
+      },
+      "directness": 2
+    },
+    {
+      "question": {
+        "it": "Nel 2027 questo margine sarà la nuova normalità?",
+        "en": "Will this margin be the new normal in 2027?"
+      },
+      "answer_summary": {
+        "it": "Guida a febbraio. Costi più alti da una parte, fabbriche più efficienti dall'altra: «un certo numero di pressioni».",
+        "en": "Guidance in February. Higher costs on one side, more efficient plants on the other: \"a number of pressures\"."
+      },
+      "directness": 3
+    },
+    {
+      "question": {
+        "it": "A che punto è il materiale blu?",
+        "en": "Where does the blue material stand?"
+      },
+      "answer_summary": {
+        "it": "Lavora con tutti i clienti, ma «è una storia ancora da raccontare»: nessuna data.",
+        "en": "Working with all customers, but it is \"still a story to be told\": no date."
+      },
+      "directness": 2
+    },
+    {
+      "question": {
+        "it": "Per centrare la guida serve un gran quarto trimestre: è rischioso?",
+        "en": "Hitting guidance takes a big fourth quarter: is it risky?"
+      },
+      "answer_summary": {
+        "it": "Lo ritiene raggiungibile: aiutano i prodotti usciti da luglio e i materiali per i lanci di inizio 2027.",
+        "en": "Considers it achievable: products launched since July and materials for early-2027 launches help."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "I volumi crescono più dei ricavi: i prezzi scendono?",
+        "en": "Volumes are growing faster than revenue: are prices falling?"
+      },
+      "answer_summary": {
+        "it": "Chi compra di più paga meno, e pesa una correzione contabile di 4,8 milioni.",
+        "en": "Bigger buyers pay less, and a $4.8 million accounting adjustment weighs."
+      },
+      "directness": 5
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {
+        "it": "Telefoni pieghevoli",
+        "en": "Foldable phones"
+      },
+      "from": {
+        "it": "18 milioni di pezzi nel 2025",
+        "en": "18 million units in 2025"
+      },
+      "to": {
+        "it": "45 milioni attesi nel 2030, ora anche con Apple",
+        "en": "45 million expected in 2030, now with Apple too"
+      },
+      "note": {
+        "it": "È la storia di crescita messa davanti a tutto.",
+        "en": "This is the growth story put first."
+      }
+    },
+    {
+      "topic": {
+        "it": "Luce degli schermi",
+        "en": "Light from displays"
+      },
+      "from": {
+        "it": "produrne di più con i materiali",
+        "en": "making more of it with materials"
+      },
+      "to": {
+        "it": "farne uscire di più con OLEDX",
+        "en": "getting more of it out with OLEDX"
+      },
+      "note": {
+        "it": "Una tecnologia nuova accanto ai materiali.",
+        "en": "A new technology alongside materials."
+      }
+    },
+    {
+      "topic": {
+        "it": "Blu fosforescente",
+        "en": "Phosphorescent blue"
+      },
+      "from": {
+        "it": "ricavi dallo sviluppo con i clienti",
+        "en": "development revenue with customers"
+      },
+      "to": {
+        "it": "passaggio a una nuova generazione, con meno ricavi per ora",
+        "en": "a move to a new generation, with less revenue for now"
+      },
+      "note": {
+        "it": "I tempi dipendono dai clienti.",
+        "en": "Timing depends on customers."
+      }
+    },
+    {
+      "topic": {
+        "it": "Stampa a secco",
+        "en": "Dry printing"
+      },
+      "from": {
+        "it": "pensata per gli schermi",
+        "en": "meant for displays"
+      },
+      "to": {
+        "it": "NovaJet, per chip, fotovoltaico, batterie e laboratori",
+        "en": "NovaJet, for chips, solar, batteries and labs"
+      },
+      "note": {
+        "it": "Si comincia da una macchina piccola per i ricercatori.",
+        "en": "It starts with a small tool for researchers."
+      }
+    }
+  ],
+  "dictionary": {
+    "w": 3289,
+    "p": 75,
+    "n": 13,
+    "u": 40
+  },
+  "file": "OLED_2026Q3.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}

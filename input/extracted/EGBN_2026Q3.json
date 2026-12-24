@@ -1,0 +1,207 @@
+{
+  "ticker": "EGBN",
+  "quarter": "T3 '26",
+  "call_date": "2026-10-21",
+  "tone": 72,
+  "tone_why": {
+    "it": "Primi conti del nuovo amministratore delegato di questa banca dell'area di Washington, che esce da un anno di pulizia dei prestiti. Utile a 24,2 milioni da 6,9, perdite sui prestiti scese da 47,9 a 4,2 milioni, prestiti a rischio in calo del 41% in un anno e, per la prima volta, un'indicazione sul 2027. Il tono è fiducioso ma franco: i crediti deteriorati salgono per un grande immobile in Maryland e le spese corrono prima dei ricavi.",
+    "en": "First results under the new CEO of this Washington-area bank, coming out of a year of cleaning up its loans. Profit rose to $24.2 million from $6.9 million, loan losses fell from $47.9 million to $4.2 million, at-risk loans are down 41% in a year and, for the first time, there is a view on 2027. The tone is confident but frank: nonperforming assets rose because of one large Maryland property, and spending is running ahead of revenue."
+  },
+  "guidance": [
+    {
+      "metric": {
+        "it": "Utile prima degli accantonamenti T4 2026",
+        "en": "Q4 2026 pre-provision profit"
+      },
+      "value": {
+        "it": "sopra i 23,8 milioni del T3",
+        "en": "above Q3's $23.8 million"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Margine di interesse 2027",
+        "en": "2027 net interest margin"
+      },
+      "value": {
+        "it": "2,70–3,05% (2,60% nel T3)",
+        "en": "2.70–3.05% (2.60% in Q3)"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Prestiti e depositi medi",
+        "en": "Average loans and deposits"
+      },
+      "value": {
+        "it": "in crescita nel T4 2026 e nel 2027",
+        "en": "growing in Q4 2026 and in 2027"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Accantonamenti e perdite 2027",
+        "en": "2027 provisions and losses"
+      },
+      "value": {
+        "it": "sotto il 2026; la forchetta a gennaio",
+        "en": "below 2026; a range in January"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Prestiti a rischio",
+        "en": "At-risk loans"
+      },
+      "value": {
+        "it": "sotto i 400 milioni di dollari verso metà 2027, da 648",
+        "en": "below $400 million around mid-2027, from $648 million"
+      },
+      "direction": "prima"
+    }
+  ],
+  "qa": [
+    {
+      "question": {
+        "it": "Come finirà il grande prestito sugli appartamenti in Maryland?",
+        "en": "How will the large Maryland apartment loan be resolved?"
+      },
+      "answer_summary": {
+        "it": "Non entra nei dettagli. Dice che la banca ha agito per proteggersi e ha già messo da parte delle riserve.",
+        "en": "Will not go into details. Says the bank acted to protect itself and already holds specific reserves."
+      },
+      "directness": 2
+    },
+    {
+      "question": {
+        "it": "A che livello di prestiti a rischio si parlerà di riacquisti?",
+        "en": "At what level of at-risk loans would buybacks come up?"
+      },
+      "answer_summary": {
+        "it": "Quando saranno più vicini ai concorrenti: un numero che comincia per 3, cioè meno di 400 milioni.",
+        "en": "When they are closer to peers: a number starting with a 3, meaning below $400 million."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Le perdite sugli appartamenti somiglieranno a quelle sugli uffici?",
+        "en": "Will losses on apartments look like those on offices?"
+      },
+      "answer_summary": {
+        "it": "No: 4 milioni persi su 130 risolti nel trimestre, circa il 3%. Sugli uffici si andava verso il 50%.",
+        "en": "No: $4 million lost on $130 million resolved in the quarter, about 3%. On offices it approached 50%."
+      },
+      "directness": 5
+    },
+    {
+      "question": {
+        "it": "Quanto accantonerete da qui in avanti?",
+        "en": "How much will you set aside from here?"
+      },
+      "answer_summary": {
+        "it": "Nessuna forchetta prima di gennaio, ma nel 2027 meno che nel 2026.",
+        "en": "No range before January, but less in 2027 than in 2026."
+      },
+      "directness": 3
+    },
+    {
+      "question": {
+        "it": "Che cosa porta il margine 2027 in alto o in basso nella forchetta?",
+        "en": "What moves the 2027 margin up or down within the range?"
+      },
+      "answer_summary": {
+        "it": "Tre tagli dei tassi già nel conto, 350 milioni di titoli al 2% da reinvestire e il tipo di prestiti nuovi. Dal costo della raccolta non si aspetta altro aiuto.",
+        "en": "Three rate cuts already assumed, $350 million of 2% securities to reinvest and the mix of new loans. No more help expected from funding costs."
+      },
+      "directness": 5
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {
+        "it": "Priorità",
+        "en": "Priority"
+      },
+      "from": {
+        "it": "qualità dei prestiti",
+        "en": "asset quality"
+      },
+      "to": {
+        "it": "crescita di prestiti e depositi",
+        "en": "growth in loans and deposits"
+      },
+      "note": {
+        "it": "Il capo dice di essere passato da una preoccupazione all'altra.",
+        "en": "The CEO says he moved from one worry to the other."
+      }
+    },
+    {
+      "topic": {
+        "it": "Dimensioni della banca",
+        "en": "Size of the bank"
+      },
+      "from": {
+        "it": "11 trimestri di calo, da 11,7 a 9,5 miliardi di attivi",
+        "en": "11 quarters of decline, from $11.7 billion to $9.5 billion of assets"
+      },
+      "to": {
+        "it": "prestiti di nuovo in crescita dal quarto trimestre",
+        "en": "loans growing again from the fourth quarter"
+      },
+      "note": {
+        "it": "La svolta è annunciata, non ancora nei numeri.",
+        "en": "The turn is announced, not yet in the numbers."
+      }
+    },
+    {
+      "topic": {
+        "it": "Capitale",
+        "en": "Capital"
+      },
+      "from": {
+        "it": "da rafforzare",
+        "en": "to be built up"
+      },
+      "to": {
+        "it": "da usare per crescere e, col tempo, da restituire agli azionisti",
+        "en": "to be used for growth and, over time, returned to shareholders"
+      },
+      "note": {
+        "it": "L'obiettivo «non è accumulare capitale all'infinito».",
+        "en": "The objective is \"not to accumulate capital indefinitely\"."
+      }
+    },
+    {
+      "topic": {
+        "it": "Spese",
+        "en": "Expenses"
+      },
+      "from": {
+        "it": "seguono i ricavi",
+        "en": "follow revenue"
+      },
+      "to": {
+        "it": "li precedono: nuovi banchieri assunti per ripartire",
+        "en": "come first: new bankers hired to restart growth"
+      },
+      "note": {
+        "it": "Il capo la chiama un'eccezione.",
+        "en": "The CEO calls it an exception."
+      }
+    }
+  ],
+  "dictionary": {
+    "w": 7652,
+    "p": 165,
+    "n": 107,
+    "u": 77
+  },
+  "file": "EGBN_2026Q3.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}

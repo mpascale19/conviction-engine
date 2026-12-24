@@ -1,0 +1,218 @@
+{
+  "ticker": "LPX",
+  "quarter": "T3 '26",
+  "call_date": "2026-11-03",
+  "tone": 68,
+  "tone_why": {
+    "it": "Due storie opposte per il produttore di materiali per l'edilizia. I rivestimenti tornano a crescere, con vendite record a 473 milioni, e una nuova rete di distributori esclusivi dà fiducia per il 2027. I pannelli OSB perdono 24 milioni e due fabbriche si fermano, una a tempo indeterminato. L'EBITDA resta uguale a un anno fa, 82 milioni, perché resine e trasporti mangiano gli aumenti di prezzo. Il tono è orgoglioso sui rivestimenti e sobrio su tutto il resto.",
+    "en": "Two opposite stories for the building materials maker. Siding is growing again, with record sales of $473 million, and a new network of exclusive distributors builds confidence for 2027. OSB panels lose $24 million and two mills stop, one of them indefinitely. EBITDA is flat on a year ago at $82 million because resins and freight eat up price increases. The tone is proud on siding and sober on everything else."
+  },
+  "guidance": [
+    {
+      "metric": {
+        "it": "EBITDA 2026",
+        "en": "2026 EBITDA"
+      },
+      "value": {
+        "it": "270–280 milioni di dollari",
+        "en": "$270–280 million"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "EBITDA dei rivestimenti 2026",
+        "en": "2026 siding EBITDA"
+      },
+      "value": {
+        "it": "415–425 milioni di dollari (alzato il minimo)",
+        "en": "$415–425 million (low end raised)"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "EBITDA dei pannelli OSB 2026",
+        "en": "2026 OSB EBITDA"
+      },
+      "value": {
+        "it": "circa −95 milioni di dollari, meno peggio di prima",
+        "en": "about −$95 million, less negative than before"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Rivestimenti T4 2026",
+        "en": "Q4 2026 siding"
+      },
+      "value": {
+        "it": "ricavi 390–400 milioni di dollari, circa +3%; EBITDA 80–90 milioni",
+        "en": "revenue of $390–400 million, about +3%; EBITDA of $80–90 million"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "EBITDA dei pannelli OSB T4 2026",
+        "en": "Q4 2026 OSB EBITDA"
+      },
+      "value": {
+        "it": "circa −35 milioni di dollari a prezzi fermi",
+        "en": "about −$35 million at flat prices"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Prezzi dei rivestimenti 2027",
+        "en": "2027 siding prices"
+      },
+      "value": {
+        "it": "+3,5–4% netto, da gennaio",
+        "en": "+3.5–4% net, from January"
+      },
+      "direction": "prima"
+    }
+  ],
+  "qa": [
+    {
+      "question": {
+        "it": "La crescita del quarto trimestre sono solo scorte dei nuovi distributori?",
+        "en": "Is fourth-quarter growth just new distributors stocking up?"
+      },
+      "answer_summary": {
+        "it": "No: il passaggio è graduale, in due o tre trimestri. Le vendite finali di Expert Finish salgono dell'8% sull'anno, quelle di base sono stabili.",
+        "en": "No: the switch is gradual, over two or three quarters. End sales of Expert Finish are up 8% on the year, the base line is stable."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Gli aumenti di prezzo copriranno i costi nel 2027?",
+        "en": "Will price increases cover costs in 2027?"
+      },
+      "answer_summary": {
+        "it": "Sì, salvo forti rincari delle materie prime: +3,5–4% da gennaio. Il momento più difficile è il quarto trimestre.",
+        "en": "Yes, barring sharp raw material increases: +3.5–4% from January. The toughest moment is the fourth quarter."
+      },
+      "directness": 5
+    },
+    {
+      "question": {
+        "it": "Se nel 2027 si iniziano meno case, farete meglio del mercato?",
+        "en": "If housing starts fall in 2027, will you beat the market?"
+      },
+      "answer_summary": {
+        "it": "Nessuna guida; in passato i volumi sono cresciuti circa 4 punti più del mercato.",
+        "en": "No guidance; in the past volumes outgrew the market by about 4 points."
+      },
+      "directness": 3
+    },
+    {
+      "question": {
+        "it": "Quanto vale l'accordo con il costruttore Taylor Morrison?",
+        "en": "How much is the partnership with builder Taylor Morrison worth?"
+      },
+      "answer_summary": {
+        "it": "Parla di un programma costruito in un anno di lavoro, senza cifre.",
+        "en": "Describes a program built over a year of work, with no figures."
+      },
+      "directness": 2
+    },
+    {
+      "question": {
+        "it": "La guida del quarto trimestre è prudente?",
+        "en": "Is the fourth-quarter guide conservative?"
+      },
+      "answer_summary": {
+        "it": "«Forse un po'»: a fine 2025 «abbiamo imparato una dura lezione» e non vogliono ripeterla.",
+        "en": "\"Perhaps a little bit\": in late 2025 \"we learned a hard lesson\" and they do not want to repeat it."
+      },
+      "directness": 5
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {
+        "it": "Rivestimenti",
+        "en": "Siding"
+      },
+      "from": {
+        "it": "un inizio d'anno difficile",
+        "en": "a difficult start to the year"
+      },
+      "to": {
+        "it": "di nuovo in crescita, «e intendiamo restarci»",
+        "en": "back to growth, \"and we intend to stay here\""
+      },
+      "note": {
+        "it": "La frase più decisa della call.",
+        "en": "The firmest line of the call."
+      }
+    },
+    {
+      "topic": {
+        "it": "Distribuzione",
+        "en": "Distribution"
+      },
+      "from": {
+        "it": "molti partner, alcuni con marchi concorrenti",
+        "en": "many partners, some carrying rival brands"
+      },
+      "to": {
+        "it": "rete esclusiva, oltre 100 sedi",
+        "en": "an exclusive network, over 100 locations"
+      },
+      "note": {
+        "it": "Confusione nel breve, vantaggio nel lungo.",
+        "en": "Noise in the near term, a benefit in the long term."
+      }
+    },
+    {
+      "topic": {
+        "it": "Pannelli OSB",
+        "en": "OSB panels"
+      },
+      "from": {
+        "it": "produzione regolata sulla domanda",
+        "en": "output managed to match demand"
+      },
+      "to": {
+        "it": "due fabbriche ferme: Jasper a tempo indeterminato, Maniwaki per ora",
+        "en": "two mills stopped: Jasper indefinitely, Maniwaki for now"
+      },
+      "note": {
+        "it": "Ci si prepara a un calo più lungo.",
+        "en": "It is preparing for a further downturn."
+      }
+    },
+    {
+      "topic": {
+        "it": "Materiali concorrenti",
+        "en": "Competing materials"
+      },
+      "from": {
+        "it": "il vinile",
+        "en": "vinyl"
+      },
+      "to": {
+        "it": "anche il mattone, costoso e lento da posare",
+        "en": "brick too, as it is expensive and labor-intensive"
+      },
+      "note": {
+        "it": "Una tendenza piccola ma incoraggiante.",
+        "en": "A small but encouraging trend."
+      }
+    }
+  ],
+  "dictionary": {
+    "w": 7560,
+    "p": 135,
+    "n": 91,
+    "u": 70
+  },
+  "file": "LPX_2026Q3.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}

@@ -1,0 +1,218 @@
+{
+  "ticker": "KEY",
+  "quarter": "T3 '26",
+  "call_date": "2026-10-20",
+  "tone": 80,
+  "tone_why": {
+    "it": "Trimestre record per la banca regionale dell'Ohio: ricavi oltre 2 miliardi (+8%), utile per azione +24% e rendimento sul capitale tangibile al 15,1%, il livello promesso per la fine del 2027. Migliora la guida su prestiti e perdite attese. Il tono è molto sicuro e le risposte sono piene di numeri. Restano tre cautele: i tassi alti frenano le compravendite immobiliari, la crescita dei prestiti rallenterà e il margine del quarto trimestre sarà appena sotto il piano.",
+    "en": "A record quarter for the Ohio-based regional bank: revenue above $2 billion (+8%), EPS up 24% and a 15.1% return on tangible equity, the level promised for the end of 2027. Guidance improves on loans and expected losses. The tone is very assured and the answers are full of numbers. Three cautions remain: high rates are slowing property deals, loan growth will moderate, and the fourth-quarter margin will be slightly below plan."
+  },
+  "guidance": [
+    {
+      "metric": {
+        "it": "Crescita del margine di interesse 2026",
+        "en": "2026 net interest income growth"
+      },
+      "value": {
+        "it": "circa 10% (da 9–11%)",
+        "en": "about 10% (from 9–11%)"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Crescita dei prestiti 2026",
+        "en": "2026 loan growth"
+      },
+      "value": {
+        "it": "circa 5% in tutto (da 4–5%), circa 10% alle imprese (da 8–10%)",
+        "en": "about 5% overall (from 4–5%), about 10% commercial (from 8–10%)"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Perdite sui prestiti 2026",
+        "en": "2026 net charge-offs"
+      },
+      "value": {
+        "it": "37–39 punti base (forchetta abbassata da 40–45)",
+        "en": "37–39 basis points (range lowered from 40–45)"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Margine percentuale T4 2026",
+        "en": "Q4 2026 net interest margin"
+      },
+      "value": {
+        "it": "circa 3%, appena meno del previsto perché i prestiti crescono di più",
+        "en": "about 3%, slightly less than planned as loans grow faster"
+      },
+      "direction": "ridotta"
+    },
+    {
+      "metric": {
+        "it": "Obiettivi per il T4 2027",
+        "en": "Q4 2027 targets"
+      },
+      "value": {
+        "it": "rendimento sul capitale tangibile di almeno il 15%, margine di almeno il 3,25%",
+        "en": "return on tangible equity of at least 15%, margin of at least 3.25%"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Riacquisti 2026",
+        "en": "2026 buybacks"
+      },
+      "value": {
+        "it": "1,3 miliardi di dollari, ne mancano circa 250 milioni",
+        "en": "$1.3 billion, with about $250 million to go"
+      },
+      "direction": "confermata"
+    }
+  ],
+  "qa": [
+    {
+      "question": {
+        "it": "Perché siete sicuri di arrivare al 3,25% di margine a fine 2027?",
+        "en": "Why are you confident of a 3.25% margin by the end of 2027?"
+      },
+      "answer_summary": {
+        "it": "24 miliardi fra titoli, coperture e mutui si rinnovano a circa 1,65 punti in più: da soli valgono il 70% della strada.",
+        "en": "$24 billion of securities, swaps and mortgages roll over at about 1.65 points more: that alone covers 70% of the way."
+      },
+      "directness": 5
+    },
+    {
+      "question": {
+        "it": "Quanta della crescita dei prestiti viene da clienti nuovi?",
+        "en": "How much of the loan growth comes from new clients?"
+      },
+      "answer_summary": {
+        "it": "2 miliardi su 3,3 sono linee già concesse e usate di più; il resto viene anche dai banchieri assunti l'anno scorso.",
+        "en": "$2 billion of the $3.3 billion is existing lines being used more; the rest comes partly from bankers hired last year."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Se l'IA rallenta, si ferma anche la domanda dei vostri clienti?",
+        "en": "If AI slows, does your clients' demand slow too?"
+      },
+      "answer_summary": {
+        "it": "Le società elettriche investono su decenni; nei centri dati ha circa 1 miliardo, solo verso i grandi del cloud. L'effetto indiretto è «difficile da calcolare».",
+        "en": "Utilities invest over decades; data centers are about $1 billion, only to the big cloud firms. The indirect effect is \"hard for me to calculate\"."
+      },
+      "directness": 3
+    },
+    {
+      "question": {
+        "it": "Il +10% del margine di interesse vale anche per il 2027?",
+        "en": "Is +10% net interest income the right ballpark for 2027 too?"
+      },
+      "answer_summary": {
+        "it": "I numeri arrivano a fine anno. Riconosce però che gli attivi cresceranno meno.",
+        "en": "Numbers come at year-end. He does agree that asset growth will slow."
+      },
+      "directness": 2
+    },
+    {
+      "question": {
+        "it": "Che cosa serve per far ripartire le fusioni di media taglia?",
+        "en": "What will it take to restart mid-size mergers?"
+      },
+      "answer_summary": {
+        "it": "Una visione chiara dei tassi: chi si aspettava cinque tagli ha visto un rialzo. L'arretrato prima o poi dovrà smaltirsi.",
+        "en": "A clear view on rates: those expecting five cuts saw a hike. The backlog \"at some point is going to have to clear\"."
+      },
+      "directness": 4
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {
+        "it": "Margine del 3,25%",
+        "en": "The 3.25% margin"
+      },
+      "from": {
+        "it": "un obiettivo con più strade per arrivarci",
+        "en": "a target with several paths to it"
+      },
+      "to": {
+        "it": "per il 70% automatico, grazie ai tassi più alti",
+        "en": "70% mechanical, thanks to higher rates"
+      },
+      "note": {
+        "it": "«Più meccanico» di un trimestre fa.",
+        "en": "\"More mechanical\" than a quarter ago."
+      }
+    },
+    {
+      "topic": {
+        "it": "Tassi",
+        "en": "Rates"
+      },
+      "from": {
+        "it": "attesa di tagli",
+        "en": "cuts expected"
+      },
+      "to": {
+        "it": "alti più a lungo, dopo il rialzo di settembre",
+        "en": "higher for longer, after September's hike"
+      },
+      "note": {
+        "it": "Frenano immobiliare e fusioni.",
+        "en": "They slow property deals and mergers."
+      }
+    },
+    {
+      "topic": {
+        "it": "Investimenti delle imprese",
+        "en": "Business investment"
+      },
+      "from": {
+        "it": "attesi da tempo",
+        "en": "long awaited"
+      },
+      "to": {
+        "it": "in corso: linee di credito usate al 33%, il massimo da oltre tre anni",
+        "en": "under way: credit lines 33% used, the highest in over three years"
+      },
+      "note": {
+        "it": "È quello che fa salire i prestiti.",
+        "en": "This is what lifts loans."
+      }
+    },
+    {
+      "topic": {
+        "it": "Centri dati",
+        "en": "Data centers"
+      },
+      "from": {
+        "it": "crescita velocissima in tutto il settore",
+        "en": "very fast growth across the industry"
+      },
+      "to": {
+        "it": "«è il momento di essere un po' cauti»",
+        "en": "\"time to be a little cautious\""
+      },
+      "note": {
+        "it": "Niente prestiti diretti a chi li costruisce.",
+        "en": "No direct lending to those building them."
+      }
+    }
+  ],
+  "dictionary": {
+    "w": 9512,
+    "p": 158,
+    "n": 57,
+    "u": 93
+  },
+  "file": "KEY_2026Q3.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}

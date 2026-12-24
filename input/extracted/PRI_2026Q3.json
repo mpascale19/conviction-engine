@@ -1,0 +1,218 @@
+{
+  "ticker": "PRI",
+  "quarter": "T3 '26",
+  "call_date": "2026-11-04",
+  "tone": 68,
+  "tone_why": {
+    "it": "Due attività a velocità diverse per questo gruppo che vende polizze vita e investimenti alle famiglie a reddito medio. Gli investimenti segnano un altro record (vendite +19%) e l'utile per azione sale del 7%. Le polizze vita invece calano del 7%, i nuovi venditori abilitati del 14%, e per entrambi l'anno chiuderà in calo. Il management resta fiducioso e ammette il ritardo: la ripresa arriva «un paio di trimestri» dopo il previsto e punta sul 2027, l'anno dei 50 anni.",
+    "en": "Two businesses at different speeds for this group selling life policies and investments to middle-income families. Investments post another record (sales +19%) and EPS rises 7%. Life policies fall 7%, newly licensed agents 14%, and the year will end lower for both policies and the sales force. Management stays confident and admits the delay: the recovery is \"a couple of quarters later\" than expected, and it looks to 2027, the 50th anniversary year."
+  },
+  "guidance": [
+    {
+      "metric": {
+        "it": "Vendite di investimenti 2026",
+        "en": "2026 investment sales"
+      },
+      "value": {
+        "it": "crescita fra circa il 15% e quasi il 20%; T4 a una cifra media",
+        "en": "mid- to high-teens growth; Q4 at mid-single digits"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Polizze vita emesse 2026",
+        "en": "2026 issued life policies"
+      },
+      "value": {
+        "it": "in calo dell'8–10%",
+        "en": "down 8–10%"
+      },
+      "direction": "ridotta"
+    },
+    {
+      "metric": {
+        "it": "Forza vendita a fine 2026",
+        "en": "Year-end 2026 sales force"
+      },
+      "value": {
+        "it": "circa −3%",
+        "en": "about −3%"
+      },
+      "direction": "ridotta"
+    },
+    {
+      "metric": {
+        "it": "Premi diretti rettificati 2026",
+        "en": "2026 adjusted direct premiums"
+      },
+      "value": {
+        "it": "circa +3,5%",
+        "en": "about +3.5%"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Costi 2026",
+        "en": "2026 expenses"
+      },
+      "value": {
+        "it": "+7–8%",
+        "en": "+7–8%"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Margine operativo delle polizze vita T4 2026",
+        "en": "Q4 2026 life operating margin"
+      },
+      "value": {
+        "it": "circa 21%, con più spese in tecnologia",
+        "en": "about 21%, with more technology spending"
+      },
+      "direction": "prima"
+    }
+  ],
+  "qa": [
+    {
+      "question": {
+        "it": "Perché credete che il reclutamento ripartirà?",
+        "en": "Why do you believe recruiting will pick up?"
+      },
+      "answer_summary": {
+        "it": "Confronti più facili, nuovi incentivi e i 50 anni dell'azienda nel 2027; ammette un ritardo di un paio di trimestri.",
+        "en": "Easier comparisons, new incentives and the 50th anniversary in 2027; he admits a delay of a couple of quarters."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Perché più clienti lasciano cadere la polizza?",
+        "en": "Why are more clients letting policies lapse?"
+      },
+      "answer_summary": {
+        "it": "Pesano i contratti venduti durante la pandemia e le difficoltà delle famiglie giovani; quando finirà è «molto difficile da prevedere».",
+        "en": "Contracts sold during the pandemic and strain on younger families weigh; when it ends is \"very difficult to predict\"."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Quanto cresceranno i costi nel 2027?",
+        "en": "How much will expenses grow in 2027?"
+      },
+      "answer_summary": {
+        "it": "Numeri a febbraio. Dice solo che un anno con la convention non costa molto più degli altri.",
+        "en": "Numbers in February. Says only that a convention year does not cost much more than others."
+      },
+      "directness": 2
+    },
+    {
+      "question": {
+        "it": "La frenata prevista negli investimenti è prudenza o un segnale?",
+        "en": "Is the expected slowdown in investment sales caution or a signal?"
+      },
+      "answer_summary": {
+        "it": "Niente di importante è cambiato: confronti alti dopo 12 trimestri a due cifre e «un po' di prudenza».",
+        "en": "Nothing significant has changed: tough comparisons after 12 double-digit quarters and \"a bit of conservatism\"."
+      },
+      "directness": 5
+    },
+    {
+      "question": {
+        "it": "Il capitale è molto alto: quando scenderà?",
+        "en": "Capital is very high: when will it come down?"
+      },
+      "answer_summary": {
+        "it": "Nessuna data: serve per crescere, per la tecnologia e per gli imprevisti.",
+        "en": "No timeline: it is needed for growth, technology and the unexpected."
+      },
+      "directness": 2
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {
+        "it": "Reclutamento",
+        "en": "Recruiting"
+      },
+      "from": {
+        "it": "ripresa attesa già quest'anno",
+        "en": "recovery expected this year"
+      },
+      "to": {
+        "it": "base più stabile, crescita nel 2027",
+        "en": "a firmer footing, growth in 2027"
+      },
+      "note": {
+        "it": "Il ritardo è dichiarato.",
+        "en": "The delay is acknowledged."
+      }
+    },
+    {
+      "topic": {
+        "it": "Polizze abbandonate",
+        "en": "Policy lapses"
+      },
+      "from": {
+        "it": "coda della pandemia, destinata a rientrare",
+        "en": "a pandemic aftermath, bound to fade"
+      },
+      "to": {
+        "it": "messe nelle ipotesi di lungo periodo",
+        "en": "built into long-term assumptions"
+      },
+      "note": {
+        "it": "Più prudenza nei conti.",
+        "en": "More caution in the accounts."
+      }
+    },
+    {
+      "topic": {
+        "it": "Famiglie a reddito medio",
+        "en": "Middle-income families"
+      },
+      "from": {
+        "it": "schiacciate dal costo della vita",
+        "en": "squeezed by the cost of living"
+      },
+      "to": {
+        "it": "situazione che non peggiora: i redditi tengono il passo delle spese",
+        "en": "no longer getting worse: incomes keep pace with expenses"
+      },
+      "note": {
+        "it": "L'incognita è la benzina.",
+        "en": "The unknown is gas prices."
+      }
+    },
+    {
+      "topic": {
+        "it": "Clienti degli investimenti",
+        "en": "Investment clients"
+      },
+      "from": {
+        "it": "fondi comuni e piccoli conti",
+        "en": "mutual funds and small accounts"
+      },
+      "to": {
+        "it": "conti gestiti (+27%) e rendite con garanzie (+29%)",
+        "en": "managed accounts (+27%) and annuities with guarantees (+29%)"
+      },
+      "note": {
+        "it": "I clienti invecchiano e hanno più risparmi.",
+        "en": "Clients are aging and have larger savings."
+      }
+    }
+  ],
+  "dictionary": {
+    "w": 6588,
+    "p": 136,
+    "n": 81,
+    "u": 94
+  },
+  "file": "PRI_2026Q3.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}

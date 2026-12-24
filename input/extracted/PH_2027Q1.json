@@ -1,0 +1,218 @@
+{
+  "ticker": "PH",
+  "quarter": "T1 '27 (anno fiscale)",
+  "call_date": "2026-11-05",
+  "tone": 88,
+  "tone_why": {
+    "it": "Partenza da record per l'anno fiscale di questo gruppo industriale, un trimestre che il direttore finanziario definisce «stellare». Vendite a 6 miliardi (+18%), crescita organica dell'11,5%, la prima a due cifre da oltre tre anni, margini e portafoglio ordini mai così alti. Dopo tre mesi la guida sull'utile sale già del 6%, anche grazie all'acquisto di Filtration Group. Nessun allarme sulla domanda; più vaga solo sull'IA in Asia e sulle novità promesse per maggio.",
+    "en": "A record start to the fiscal year for this industrial group, a quarter the CFO calls \"stellar\". Sales reached $6 billion (+18%), organic growth was 11.5%, the first double-digit rate in over three years, and margins and backlog are at all-time highs. Three months in, EPS guidance is already up 6%, helped by the purchase of Filtration Group. No alarm on demand; management is vaguer only on AI in Asia and on the news promised for May."
+  },
+  "guidance": [
+    {
+      "metric": {
+        "it": "Crescita organica 2027",
+        "en": "2027 organic growth"
+      },
+      "value": {
+        "it": "7,5–10,5%, centro al 9% dal 7%",
+        "en": "7.5–10.5%, midpoint at 9% from 7%"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Utile per azione rettificato 2027",
+        "en": "2027 adjusted EPS"
+      },
+      "value": {
+        "it": "36,85 $ più o meno 0,40 (da 34,75)",
+        "en": "$36.85 plus or minus $0.40 (from $34.75)"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Margine operativo dei settori 2027",
+        "en": "2027 segment operating margin"
+      },
+      "value": {
+        "it": "27,9%, 20 punti base in più",
+        "en": "27.9%, up 20 basis points"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Cassa libera 2027",
+        "en": "2027 free cash flow"
+      },
+      "value": {
+        "it": "3,5–4 miliardi di dollari",
+        "en": "$3.5–4 billion"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "T2 2027",
+        "en": "Q2 2027"
+      },
+      "value": {
+        "it": "crescita organica circa 10%, utile per azione 8,82 $",
+        "en": "organic growth of about 10%, EPS of $8.82"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Risparmi da Filtration Group",
+        "en": "Filtration Group savings"
+      },
+      "value": {
+        "it": "40 milioni di dollari quest'anno, verso 220 milioni",
+        "en": "$40 million this year, on the way to $220 million"
+      },
+      "direction": "prima"
+    }
+  ],
+  "qa": [
+    {
+      "question": {
+        "it": "Quanto dipendete dai centri dati per l'IA, soprattutto in Asia?",
+        "en": "How much do you depend on AI data centers, especially in Asia?"
+      },
+      "answer_summary": {
+        "it": "Circa l'1,5% delle vendite, in crescita a due cifre. Sull'Asia cita elettronica e semiconduttori, senza una quota.",
+        "en": "About 1.5% of sales, growing at double digits. On Asia she cites electronics and semiconductors, without a share."
+      },
+      "directness": 3
+    },
+    {
+      "question": {
+        "it": "Perché il margine previsto per l'anno è sotto quello del primo trimestre?",
+        "en": "Why is the full-year margin guide below the first quarter?"
+      },
+      "answer_summary": {
+        "it": "Filtration Group ha margini più bassi e peserà per tre trimestri interi; la guida è salita in tutti i rami.",
+        "en": "Filtration Group has lower margins and will weigh for three full quarters; the guide went up in every business."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Se la domanda si raffredda, la crescita del 4–6% resta possibile?",
+        "en": "If demand cools, is 4–6% growth still possible?"
+      },
+      "answer_summary": {
+        "it": "«Molto fiduciosi», perché il gruppo è cambiato. Però cita gli ordini di oggi, non uno scenario debole.",
+        "en": "\"Very confident\", because the portfolio has changed. But she cites today's orders, not a weak scenario."
+      },
+      "directness": 3
+    },
+    {
+      "question": {
+        "it": "Quanta parte dell'aumento della guida viene dai prezzi?",
+        "en": "How much of the raised guide comes from prices?"
+      },
+      "answer_summary": {
+        "it": "Niente: è tutta domanda. I prezzi industriali sono tornati normali.",
+        "en": "None: it is all demand. Industrial pricing is back to normal."
+      },
+      "directness": 5
+    },
+    {
+      "question": {
+        "it": "Che cosa annuncerete all'incontro con gli investitori di maggio?",
+        "en": "What will you announce at the May investor meeting?"
+      },
+      "answer_summary": {
+        "it": "«Qualche novità» e uno sguardo ai prossimi cinque anni; niente di più.",
+        "en": "\"Some news\" and a look at the next five years; nothing more."
+      },
+      "directness": 2
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {
+        "it": "Ripresa industriale",
+        "en": "Industrial recovery"
+      },
+      "from": {
+        "it": "clima positivo e ripresa graduale",
+        "en": "positive sentiment and a gradual recovery"
+      },
+      "to": {
+        "it": "ripresa diffusa, visibile in ordini e consegne",
+        "en": "a broad recovery, visible in orders and shipments"
+      },
+      "note": {
+        "it": "La annunciava da molto tempo.",
+        "en": "She had been announcing it for a long time."
+      }
+    },
+    {
+      "topic": {
+        "it": "Distributori",
+        "en": "Distributors"
+      },
+      "from": {
+        "it": "segnali di interesse",
+        "en": "signs of interest"
+      },
+      "to": {
+        "it": "ordini in crescita a due cifre, senza riempire i magazzini",
+        "en": "orders up by double digits, without restocking"
+      },
+      "note": {
+        "it": "Domanda vera, secondo l'azienda.",
+        "en": "Real demand, the company says."
+      }
+    },
+    {
+      "topic": {
+        "it": "Ricambi per aerei",
+        "en": "Aircraft aftermarket"
+      },
+      "from": {
+        "it": "timori di un rallentamento in estate",
+        "en": "worries about a slowdown in the summer"
+      },
+      "to": {
+        "it": "più forti del previsto: +14% e guida alzata",
+        "en": "stronger than expected: +14% and guidance raised"
+      },
+      "note": {
+        "it": "Pochi aerei vengono ritirati.",
+        "en": "Few aircraft are being retired."
+      }
+    },
+    {
+      "topic": {
+        "it": "Filtration Group",
+        "en": "Filtration Group"
+      },
+      "from": {
+        "it": "acquisizione annunciata un anno fa",
+        "en": "a deal announced a year ago"
+      },
+      "to": {
+        "it": "nei conti: 1,85 miliardi di vendite e 0,50 $ di utile per azione in più",
+        "en": "in the numbers: $1.85 billion of sales and $0.50 of extra EPS"
+      },
+      "note": {
+        "it": "Integrarla è un lavoro pesante, ma «è una competenza di base».",
+        "en": "A heavy lift, but \"a core competency\"."
+      }
+    }
+  ],
+  "dictionary": {
+    "w": 8413,
+    "p": 192,
+    "n": 31,
+    "u": 58
+  },
+  "file": "PH_2027Q1.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}

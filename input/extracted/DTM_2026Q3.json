@@ -1,0 +1,207 @@
+{
+  "ticker": "DTM",
+  "quarter": "T3 '26",
+  "call_date": "2026-10-29",
+  "tone": 80,
+  "tone_why": {
+    "it": "Guida 2026 alzata e tre nuovi progetti approvati per questo gestore di gasdotti fra Midwest, Nord-Est e costa del Golfo: il capitale già impegnato sale a 2,4 miliardi, il 50% in più in nove mesi. L'amministratore delegato si dice «molto ottimista»: centrali elettriche, centri dati ed esportazioni chiedono sempre più gas. Due note caute: il quarto trimestre sarà sotto il terzo e i prezzi bassi di oggi spingono alcuni produttori del Nord-Est a estrarre meno.",
+    "en": "2026 guidance raised and three new projects approved for this gas pipeline operator across the Midwest, Northeast and Gulf Coast: committed capital rises to $2.4 billion, up 50% in nine months. The CEO is \"very bullish on the portfolio\": power plants, data centers and exports need more and more gas. Two notes of caution: the fourth quarter will come in below the third, and today's low prices are leading some Northeast producers to pump less."
+  },
+  "guidance": [
+    {
+      "metric": {
+        "it": "EBITDA rettificato 2026",
+        "en": "2026 adjusted EBITDA"
+      },
+      "value": {
+        "it": "1,185–1,225 miliardi di dollari, +7% al centro",
+        "en": "$1.185–1.225 billion, +7% at the midpoint"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Cassa distribuibile 2026",
+        "en": "2026 distributable cash flow"
+      },
+      "value": {
+        "it": "860–890 milioni di dollari",
+        "en": "$860–890 million"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "EBITDA rettificato 2027, prima indicazione",
+        "en": "2027 adjusted EBITDA, early outlook"
+      },
+      "value": {
+        "it": "invariato; la guida definitiva arriva con i conti di fine anno",
+        "en": "unchanged; formal guidance comes with year-end results"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "EBITDA T4 2026",
+        "en": "Q4 2026 EBITDA"
+      },
+      "value": {
+        "it": "sotto i 301 milioni del T3",
+        "en": "below Q3's $301 million"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Volumi raccolti nel Nord-Est T4 2026",
+        "en": "Q4 2026 Northeast gathering volumes"
+      },
+      "value": {
+        "it": "in calo, per i tagli dei produttori a ottobre",
+        "en": "lower, after producer curtailments in October"
+      },
+      "direction": "prima"
+    }
+  ],
+  "qa": [
+    {
+      "question": {
+        "it": "La seconda fase del progetto MIST può superare la prima?",
+        "en": "Could the second phase of the MIST project be larger than the first?"
+      },
+      "answer_summary": {
+        "it": "«Non penso che sia cambiato qualcosa»; il nuovo collegamento verso sud-est dà più fiducia. Nessuna dimensione.",
+        "en": "\"I don't think anything has changed\"; the new Southeast link adds confidence. No size given."
+      },
+      "directness": 2
+    },
+    {
+      "question": {
+        "it": "Se il gasdotto REX non si amplia, da dove arriverà il gas?",
+        "en": "If the REX pipeline does not expand, where will the gas come from?"
+      },
+      "answer_summary": {
+        "it": "Non entra nei dettagli «per ragioni di concorrenza».",
+        "en": "Will not go into the details \"for competitive reasons\"."
+      },
+      "directness": 1
+    },
+    {
+      "question": {
+        "it": "I prezzi più bassi del gas cambiano i piani dei produttori?",
+        "en": "Are lower gas prices changing producers' plans?"
+      },
+      "answer_summary": {
+        "it": "Nel breve qualche taglio, soprattutto nel Nord-Est; più avanti la domanda è forte. I loro piani 2027–28 si sapranno a fine anno.",
+        "en": "Some near-term cuts, mostly in the Northeast; demand is strong further out. Their 2027–28 plans will be known at year-end."
+      },
+      "directness": 3
+    },
+    {
+      "question": {
+        "it": "I tagli nel Nord-Est arrivano ai volumi minimi garantiti e toccano i conti?",
+        "en": "Do the Northeast cuts reach guaranteed minimum volumes and affect results?"
+      },
+      "answer_summary": {
+        "it": "No: i volumi restano ben sopra i minimi dei contratti e l'effetto è già nella guida.",
+        "en": "No: volumes are well above contract minimums and the effect is already in guidance."
+      },
+      "directness": 5
+    },
+    {
+      "question": {
+        "it": "Una riforma dei permessi farebbe partire prima i progetti?",
+        "en": "Would permitting reform pull projects forward?"
+      },
+      "answer_summary": {
+        "it": "Non quelli vicini. Toglierebbe rischio ai prossimi, soprattutto a New York e nel New England.",
+        "en": "Not the near-term ones. It would take risk out of the next ones, especially in New York and New England."
+      },
+      "directness": 5
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {
+        "it": "Mercato del gas",
+        "en": "Gas market"
+      },
+      "from": {
+        "it": "spinto dall'offerta",
+        "en": "supply-push"
+      },
+      "to": {
+        "it": "tirato dalla domanda di centrali, industria ed esportazioni",
+        "en": "pulled by demand from power plants, industry and exports"
+      },
+      "note": {
+        "it": "Per il capo spiega anche le fusioni fra produttori.",
+        "en": "The CEO says it also explains mergers among producers."
+      }
+    },
+    {
+      "topic": {
+        "it": "Espansione del gasdotto Midwestern",
+        "en": "Midwestern pipeline expansion"
+      },
+      "from": {
+        "it": "richieste non vincolanti raccolte in primavera",
+        "en": "nonbinding interest gathered in the spring"
+      },
+      "to": {
+        "it": "contratti di 20 anni e via libera all'investimento, in servizio a fine 2029",
+        "en": "20-year contracts and a go-ahead, in service in late 2029"
+      },
+      "note": {
+        "it": "Da interesse a impegno firmato.",
+        "en": "From interest to signed commitment."
+      }
+    },
+    {
+      "topic": {
+        "it": "Capitale già impegnato",
+        "en": "Committed capital"
+      },
+      "from": {
+        "it": "circa 1,6 miliardi nove mesi fa",
+        "en": "about $1.6 billion nine months ago"
+      },
+      "to": {
+        "it": "2,4 miliardi, il 70% del piano a cinque anni",
+        "en": "$2.4 billion, 70% of the five-year plan"
+      },
+      "note": {
+        "it": "800 milioni approvati in tre trimestri.",
+        "en": "$800 million approved in three quarters."
+      }
+    },
+    {
+      "topic": {
+        "it": "Centri dati",
+        "en": "Data centers"
+      },
+      "from": {
+        "it": "motore della domanda di energia",
+        "en": "a driver of power demand"
+      },
+      "to": {
+        "it": "anche oggetto di un dibattito pubblico e politico che cresce",
+        "en": "also the subject of a growing public and political debate"
+      },
+      "note": {
+        "it": "Un rischio che ora viene nominato.",
+        "en": "A risk that management now names."
+      }
+    }
+  ],
+  "dictionary": {
+    "w": 6775,
+    "p": 108,
+    "n": 37,
+    "u": 84
+  },
+  "file": "DTM_2026Q3.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}
