@@ -279,6 +279,10 @@ def call(tone, up=0, dn=0, q="T3 '26"):
 
 taglia = build_one(cfg, fake("AAAA", buyers=["Tizio"]), [call(60, up=0, dn=4)])
 alza = build_one(cfg, fake("AAAA", buyers=["Tizio"]), [call(60, up=4, dn=0)])
+_rt = build_one(cfg, fake("AAAA"), [dict(call(68), tone_read=60)])
+check("nella scheda il tono riportato sulla scala di oggi porta accanto quello letto allora",
+      _rt["calls"][0]["tone"] == 68 and _rt["calls"][0]["tone_read"] == 60 and _rt["_subs"]["guid"]["v"] == 68
+      and "tone_read" not in alza["calls"][0], _rt["calls"])
 check("tagliare la guidance abbassa il punteggio del tono",
       taglia["_subs"]["guid"]["v"] < alza["_subs"]["guid"]["v"],
       (taglia["_subs"]["guid"]["v"], alza["_subs"]["guid"]["v"]))
@@ -1255,6 +1259,35 @@ check("il riepilogo dice quali call tornano in coda e quale pacchetto manca",
       len(_ll) == 3 and _ll[0].startswith("PERSE AAA (2026-10-20)") and "trascrizioni-78, 2026-12-29: BBB, CCC (2)" in _ll[1]
       and _ll[2].startswith("ATTESA 2026-12-30: AAA (1)"), _ll)
 check("niente da dire, niente righe", TR.lost_log([], []) == [])
+
+# il tono riportato sulla scala di oggi, e i conteggi delle parole già nel repository
+from pipeline import calltest as _CT, extract as _EX
+with tempfile.TemporaryDirectory() as _td:
+    _mt, _wd = os.path.join(_td, "metro.csv"), os.path.join(_td, "parole.csv")
+    open(_mt, "w").write("file,letta,tono_letto,tono,riletta\nA_2026Q3.json,2026-11-22,60,68,69\nB_2026Q3.json,2026-11-22,70,78,\n"
+                         "C_2026Q3.json,2026-12-24,80,80,\nD_2026Q3.json,2026-11-22,rotta,,\n")
+    _al = [{"file": f"{x}_2026Q3.json", "tone": v} for x, v in (("A", 60), ("B", 75), ("C", 80), ("D", 50), ("E", 40))]
+    check("il tono si riporta sulla scala di oggi solo se nel file è ancora quello letto allora",
+          _EX.align(_al, _mt) == 1 and [d["tone"] for d in _al] == [68, 75, 80, 50, 40]
+          and [d.get("tone_read") for d in _al] == [60, None, None, None, None], _al)
+    check("una seconda passata non lo sposta ancora, e senza tabella non si sposta niente",
+          _EX.align(_al, _mt) == 0 and _al[0]["tone"] == 68 and _EX.align(_al, os.path.join(_td, "manca.csv")) == 0)
+    open(_wd, "w").write("file,call,parole,positive,negative,incertezza\nBRK.B_2026Q3.json,2026-11-02,1000,30,10,5\nKO_2026Q3.json,,900,9,9,9\n")
+    json.dump({"AAA|2026-10-20": {"w": 5}}, open(os.path.join(_td, "d.json"), "w"))
+    check("i conteggi nel repository si uniscono a quelli del giro; chi non ha la data della call resta fuori",
+          _CT.load_dict(os.path.join(_td, "d.json"), _wd) == {"BRK.B|2026-11-02": {"w": 1000, "p": 30, "n": 10, "u": 5}, "AAA|2026-10-20": {"w": 5}})
+    check("senza nessuno dei due file il dizionario è vuoto", _CT.load_dict(os.path.join(_td, "x"), os.path.join(_td, "y")) == {})
+
+if os.path.exists("strumenti/metro_tono.py"):         # chi legge è rimasto severo uguale?
+    import importlib.util as _iu
+    _sp = _iu.spec_from_file_location("metro_tono", "strumenti/metro_tono.py")
+    _MT = _iu.module_from_spec(_sp)
+    _sp.loader.exec_module(_MT)
+    _mr = [{"net": (k % 7) / 3, "guid": k % 5 - 2, "tone": 60 + 3 * ((k % 7) / 3) + 4 * (k % 5 - 2) + (-1) ** k} for k in range(40)]
+    _mf = _MT.line(_mr, "tone")
+    _mg = _MT.gap([dict(r, tone=r["tone"] + 6) for r in _mr], "tone", _mf)
+    check("il metro del tono: un lotto uguale sta a zero, uno letto 6 punti più alto sta a 6",
+          abs(_MT.gap(_mr, "tone", _mf)[0]) < 0.1 and abs(_mg[0] - 6) < 0.1 and 0 < _mg[1] < 1, _mg)
 
 check("una trascrizione di Alpha Vantage diventa una lista di interventi",
       TR.parse_av({"symbol": "AAA", "quarter": "2026Q3", "transcript": [
@@ -2942,6 +2975,19 @@ check("le righe già scritte con la formula di oggi restano com'erano, quelle di
       _rs[("2026-12-09", "T28")][2] == 77 and ("2026-11-20", "T0") not in _rs and len(_rs) == 31)
 check("spento, le righe si tengono come sono e quelle con il tono relativo si saltano",
       [r for r in NV.restate(_rows, _rc)] == _rows[:30])
+# il tono riportato sulla scala di oggi (28 dicembre 2026): anche questo si rifà sui giorni passati
+_ra = {**_rc, "rules": {"x": 1, "tono_relativo": True, "tono_riallineato": True}}
+_ca = {f"T{k}": [{"call_date": "2026-10-20", "tone": 60 + k + (8 if k < 10 else 0), **({"tone_read": 60 + k} if k < 10 else {})}] for k in range(29)}
+_ca["T0"].append({"call_date": "2027-01-20", "tone": 90})                    # una call arrivata dopo: allora non c'era
+_rb = _rows + [("2026-12-23", t, s, [50, None if v[1] is None else v[1] - 24, 50, 50, 50, 50], NV.method(_rr)) for _, t, s, v, _ in _rows[:30]]
+_rs = {(r[0], r[1]): r for r in NV.restate(_rb, _ra, calls=_ca)}
+_md = sorted(60 + k + (8 if k < 10 else 0) for k in range(29))[14]
+check("acceso il riallineamento, i giorni passati si rifanno con i punti di ogni azienda e la mediana nuova, prima e dopo il tono relativo",
+      all(_rs[(d, "T0")][3][1] == 50 + 68 - _md and _rs[(d, "T28")][3][1] == 50 + 88 - _md and _rs[(d, "SENZA")][2] == 50
+          for d in ("2026-12-08", "2026-12-23")) and all(r[4] == NV.method(_ra) for r in _rs.values()), _rs[("2026-12-08", "T0")])
+check("senza tabella i giorni passati danno gli stessi numeri del solo tono relativo",
+      [r[:4] for r in NV.restate(_rows[:30], _ra)] == [r[:4] for r in NV.restate(_rows[:30], _rr)]
+      and [r[3] for r in NV.restate(_rb[32:], _ra)] == [r[3] for r in _rb[32:]])
 _tr = [("2026-12-08", "A", 50, [], "m"), ("2026-12-09", "A", 50, [], "m"), ("2026-12-10", "A", 55, [], "m")]
 check("il percorso di una scheda: il primo giorno, ogni cambio, l'ultimo giorno",
       NV.trail(_tr, ("2026-12-14", "A", 55, [], "m")) == [["2026-12-08", 50], ["2026-12-10", 55], ["2026-12-14", 55]]

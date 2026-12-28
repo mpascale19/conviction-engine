@@ -2271,7 +2271,9 @@ function renderGuide(){
      'Dalle trascrizioni delle call ricava fatti strutturati: ogni voce di guidance con la sua direzione, ' +
      'quanto sono dirette le risposte agli analisti, che cosa è cambiato nel linguaggio. C’è un solo ' +
      'numero che il modello assegna da sé, ed è giusto dirlo: il tono, da 0 a 100, sempre con la frase ' +
-     'che lo motiva. Il passo parte da solo quando nel repository c’è una chiave API; finora le ' +
+     'che lo motiva. Anche il suo metro si controlla: a fine dicembre 2026 ha riletto alla cieca 22 call di ' +
+     'novembre e ha dato in media 7 punti in più, quindi i toni più vecchi sono stati riportati sulla scala di ' +
+     'oggi. Il passo parte da solo quando nel repository c’è una chiave API; finora le ' +
      'trascrizioni sono state estratte con lo stesso schema, a mano.'],
     ['Ogni operazione viene classificata',
      'Un acquisto sul mercato pesa. Una vendita programmata da un piano 10b5-1, le azioni trattenute ' +
@@ -2295,8 +2297,10 @@ function renderGuide(){
      'From the call transcripts it draws structured facts: every guidance item with its direction, how ' +
      'direct the answers to analysts are, what changed in the language. There is one number the model ' +
      'assigns by itself, and it should be said: the tone, from 0 to 100, always with the sentence that ' +
-     'justifies it. The step runs on its own when the repository holds an API key; so far the transcripts ' +
-     'have been extracted with the same schema, by hand.'],
+     'justifies it. Its yardstick is checked too: in late December 2026 it reread 22 November calls blind and ' +
+     'scored them 7 points higher on average, so the older tones were restated on today’s scale. The step ' +
+     'runs on its own when the repository holds an API key; so far the transcripts have been extracted with ' +
+     'the same schema, by hand.'],
     ['Every transaction is classified',
      'An open-market purchase counts. A sale scheduled under a 10b5-1 plan, shares withheld for taxes, ' +
      'an option exercise: they do not. They stay visible, at zero weight.'],
@@ -5297,7 +5301,9 @@ function paneCalls(d){
       'From 0 to 100, extracted from how management speaks. Not the price: the words.') + '</p>' +
     toneScale(d) + (calls.length > 1 ? toneBars(calls) : '') +
     (last.tone_why ? '<p class="sub" style="margin-top:14px"><b>' + esc(qLabel(last.quarter)) +
-      '</b> — ' + esc(txt(last.tone_why)) + '</p>' : '') + '</div>' + afterCall(d) +
+      '</b> — ' + esc(txt(last.tone_why)) + '</p>' : '') +
+    (last.tone_read != null ? '<p class="nm" style="margin-top:10px">' + T('Il tono letto allora era ' + last.tone_read + ': qui è riportato sulla scala di oggi.',
+      'The tone read at the time was ' + last.tone_read + ': here it is restated on today’s scale.') + '</p>' : '') + '</div>' + afterCall(d) +
 
     '<div class="card"><h2>' + T('Guidance dell’ultima call', 'Guidance in the latest call') +
     '' + hq('guidance') + '</h2><p class="sub">' + esc(qLabel(last.quarter)) +
@@ -6470,10 +6476,12 @@ var HELP = [
      'The more there are, the more a sudden rise can force them to buy in a hurry and push the price up (a short squeeze).']],
   ['tono', 'scheda', ['Tono delle call', 'Da 0 a 100, come parla il management nelle call con gli analisti, sempre con la frase che motiva il numero. ' +
      'È l’unico numero che il modello assegna da sé, ed è dichiarato. Nel grafico ogni punto è l’ultima call di un’altra azienda: un tono da solo ' +
-     'dice poco, in mezzo agli altri si vede se è alto. Il triangolo è la mediana del settore. Viene dalle trascrizioni, quindi c’è solo per le aziende che ne hanno una.'],
+     'dice poco, in mezzo agli altri si vede se è alto. Il triangolo è la mediana del settore. Viene dalle trascrizioni, quindi c’è solo per le aziende che ne hanno una. ' +
+     'Fino al 18 dicembre 2026 l’LLM leggeva con un metro più severo: quei toni sono riportati sulla scala di oggi, 8 o 4 punti in più, e la scheda dice quello di allora.'],
     ['Tone of the calls', 'From 0 to 100, how management speaks on the calls with analysts, always with the sentence behind the number. It is ' +
      'the only number the model assigns itself, and the site says so. In the chart each dot is another company’s latest call: a tone on its own says ' +
-     'little, among the others you can see whether it is high. The triangle is the sector’s median. It comes from transcripts, so it exists only for companies that have one.']],
+     'little, among the others you can see whether it is high. The triangle is the sector’s median. It comes from transcripts, so it exists only for companies that have one. ' +
+     'Until 18 December 2026 the LLM read with a stricter yardstick: those tones are restated on today’s scale, 8 or 4 points higher, and the page shows the original one.']],
   ['guidance', 'scheda', ['Guidance dell’ultima call', 'Le previsioni dell’azienda su ricavi, margini e utili, con la direzione rispetto alla ' +
      'volta prima: alzata, confermata o abbassata. Il punteggio conta quante voci sono salite e quante scese.'],
     ['Guidance in the latest call', 'The company’s outlook for revenue, margins and earnings, with the direction against last time: raised, ' +

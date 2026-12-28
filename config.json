@@ -346,6 +346,7 @@
   "track_record_horizon_days": 60,
   "net_flow_cap_musd": 5.0,
   "tono_relativo": true,
+  "tono_riallineato": true,
   "senior_titles": [
    "chief executive",
    "ceo",

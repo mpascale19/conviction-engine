@@ -40,9 +40,12 @@ il t va letto con prudenza. A 60 sedute i dati arrivano solo col tempo.
 
 Il conteggio delle parole si fa dove c'è il testo: in pipeline/trascrizioni.py
 quando una trascrizione arriva (finisce in cache-alphavantage/dizionario.json),
-oppure nel campo "dictionary" dell'estrazione. Il testo non entra mai nel
-repository: solo i quattro numeri.
+oppure nel campo "dictionary" dell'estrazione, oppure in input/parole-call.csv.
+Il testo non entra mai nel repository: solo i quattro numeri. Si contano solo
+testi dello stesso tipo: le prime 24 call venivano da PDF con intestazioni e
+avvertenze legali, piene di parole negative che nessuno ha detto nella call.
 """
+import csv
 import json
 import math
 import os
@@ -56,6 +59,7 @@ MIN_CALLS = 30          # sotto, per un orizzonte non si calcola niente
 MIN_GROUP = 8           # sotto, un gruppo (terzile, guidance) non ha media
 SURPRISE_DAYS = 3       # la trimestrale con la sorpresa è quella entro 3 giorni dalla call
 DICT_FILE = os.path.join("cache-alphavantage", "dizionario.json")
+WORDS_FILE = os.path.join("input", "parole-call.csv")      # i conteggi delle call lette fino al 28 dicembre 2026
 SCATTER_H = 20          # l'orizzonte del grafico a punti
 
 
@@ -90,12 +94,23 @@ def rows_of_text(text):
     return out
 
 
-def load_dict(path=DICT_FILE):
+def load_dict(path=DICT_FILE, words=WORDS_FILE):
+    """{"T|data": conteggi}: quelli del giro delle trascrizioni più quelli già nel repository."""
+    out = {}
+    try:
+        with open(words, newline="", encoding="utf-8") as f:
+            for r in csv.DictReader(f):
+                if r.get("call"):
+                    out[dict_key(r["file"].rsplit("_", 1)[0], r["call"][:10])] = {
+                        k: int(r[c]) for k, c in (("w", "parole"), ("p", "positive"), ("n", "negative"), ("u", "incertezza"))}
+    except (OSError, KeyError, TypeError, ValueError):
+        pass
     try:
         with open(path, encoding="utf-8") as f:
-            return json.load(f)
+            out.update(json.load(f))
     except (OSError, ValueError):
-        return {}
+        pass
+    return out
 
 
 def save_dict(store, path=DICT_FILE):

@@ -197,9 +197,10 @@ Quando una trascrizione arriva, il giro conta anche le parole positive e
 negative del dizionario di Loughran e McDonald (`calltest.counts_of_rows`) e
 salva solo i quattro numeri in `cache-alphavantage/dizionario.json`: servono
 alla prova "Il tono delle call alla prova" (`pipeline/calltest.py`), che
-confronta il tono letto dall'LLM con il conteggio delle parole. Con le
-richieste che avanzano, il giro conta anche le call estratte prima del 15
-dicembre 2026, dalla più recente.
+confronta il tono letto dall'LLM con il conteggio delle parole. I conteggi
+delle call lette fino al 28 dicembre 2026 sono quasi tutti nel repository, in
+`input/parole-call.csv`; quelli che mancano li fa il giro, con le richieste che
+avanzano.
 
 Il passo dopo è a mano, e per questo è gratis: i file Word si danno a Claude in
 una conversazione, Claude ne estrae i fatti con lo schema qui sotto, e il JSON
@@ -231,14 +232,52 @@ sempre una sola, la più recente. Ne hanno di più Intel (8 trimestri), Oracle,
 NVIDIA, Bank of America e Coca-Cola (4 ciascuna). Il punteggio usa al massimo le
 ultime quattro: la media del loro tono e la guidance dell'ultima.
 
-**Il metro del tono.** Chi legge può diventare più generoso senza accorgersene.
-Il 28 dicembre 2026, prima di caricare 40 estrazioni, il loro tono è stato
-confrontato con quello di 77 call precedenti, a parità di parole del dizionario e
-di guidance: le nuove erano in media 5,6 punti più alte. Sono state riviste una
-per una sulla scala di prima e lo scarto è sceso a 1,9 punti, con un errore di
-1,5. Una deriva più piccola c'è anche fra le vecchie: a parità di parole, le call
-lette a fine novembre stanno qualche punto sotto quelle di fine dicembre. Quelle
-non sono state toccate.
+### Il metro del tono
+
+Il tono lo assegna chi legge, e chi legge può diventare più generoso senza
+accorgersene. Il 28 dicembre 2026 lo si è misurato in due modi.
+
+1. **A parità di testo**, sulle 260 call con il testo di Alpha Vantage. Si
+   confronta il tono con cose che non dipendono da chi legge: il testo intero
+   della call, la direzione della guidance, la sorpresa sugli utili, la reazione
+   del titolo, il settore, gli acquisti degli insider. Le call lette a novembre
+   stanno 8,3 punti sotto quelle lette dal 21 dicembre (errore 1,2), quelle lette
+   fra il 1° e il 18 dicembre 3,6 punti sotto (errore 0,9). Con le sole parole del
+   dizionario e la guidance: 8,0 e 3,8.
+2. **Rileggendo.** 22 call di novembre estratte a sorte, 10 delle quali fra le
+   prime 24, rilette (i brani principali) senza guardare il tono di allora: 7,4
+   punti in più in media (errore 1,0), 20 più alte su 22. L'ordine è quasi lo
+   stesso (correlazione 0,90) e la pendenza è 0,98: è cambiato lo zero della
+   scala, non il modo di leggere.
+
+I toni di novembre sono quindi riportati sulla scala di oggi con 8 punti in più,
+quelli del 1°-18 dicembre con 4. **Le letture originali restano nei file di
+`input/extracted/`**: la correzione sta in `input/metro-tono.csv`, una riga per
+call con il giorno di lettura, il tono letto, quello riportato e la rilettura, e
+si spegne con `rules.tono_riallineato` in `config.json` (`extract.align`). I
+giorni passati si rifanno con lo stesso metro (`novita.restate`), così la home non
+la scambia per una novità. Dopo la correzione fra i periodi restano differenze di
+mezzo punto, dentro l'errore.
+
+Quanto pesa, con i dati del 28 dicembre: la mediana della voce passa da 74 a 78, i
+punteggi si muovono al massimo di un punto e una decina di verdetti su 400 cambia
+di un gradino. Lo spostamento è uguale per tutte le call di un periodo: non cambia
+l'ordine dentro il periodo e non guarda come è andato il titolo. L'accordo con il
+conteggio delle parole resta basso (da 0,19 a 0,21 su 260 call). La prova sui
+rendimenti si indebolisce, ed è giusto saperlo: a 20 sedute la differenza fra le
+call più ottimiste e le più cupe scende da 4,6 a 3,6 punti (t da 2,4 a 1,7). Una
+parte di quel risultato era il metro che cambiava.
+
+I conteggi delle parole di quelle 260 call stanno in `input/parole-call.csv` (solo
+numeri, il testo resta fuori). Le prime 24, di Intel, Oracle, NVIDIA, Bank of
+America e Coca-Cola, non ci sono: venivano da PDF e file Word con intestazioni e
+avvertenze legali, che falserebbero il conteggio. Per rifare il conto, e per
+controllare ogni lotto nuovo prima di caricarlo:
+
+```
+python strumenti/metro_tono.py
+python strumenti/metro_tono.py --nuove CARTELLA
+```
 
 **Lo short interest** copre 36 aziende su 40. Mancano PG, UNH, WMT e XOM: per
 loro il punteggio redistribuisce il peso sulle altre componenti invece di
@@ -286,7 +325,7 @@ I conti sono in `pipeline/parole.py` e finiscono in `index.json`, chiave `words`
   vende, e una regressione con tono e prezzo insieme.
 
 Contano gli acquisti sul mercato e le vendite discrezionali: quelle dei piani 10b5-1 sono decise mesi prima, quindi non
-sono una risposta alla call. Al 23 dicembre 2026, su circa 200 call: quando a comprare sono stati CEO o CFO il tono
+sono una risposta alla call. Al 23 dicembre 2026, su circa 200 call e con la scala di allora: quando a comprare sono stati CEO o CFO il tono
 medio era circa 59, quando hanno venduto circa 75. I casi sono pochi, una decina contro una ventina, ma una differenza
 così difficilmente è un caso. Le call però sono quasi tutte di una sola stagione: è un indizio, non una legge. Niente
 di tutto questo entra nel punteggio. La scheda di ogni azienda, linguetta Call, fa lo stesso confronto per lei.
@@ -305,11 +344,11 @@ L'ultima colonna, `method`, è il nome della formula: `score.METODO` più un'imp
 righe con un nome diverso non si confrontano mai, perché si misurerebbe la formula e non l'azienda. Chi cambia il codice
 di `score.py` in modo che sposti i punteggi alza `METODO` di uno; pesi e regole di `config.json` fanno da soli.
 
-Un'eccezione: quando si accende `tono_relativo` i giorni passati si possono
-rifare, perché bastano le voci scritte quel giorno (`novita.restate`: la mediana
-di quel giorno, la voce contro la mediana, la media pesata). Così la home e la
-linea sotto il punteggio di ogni scheda confrontano numeri della stessa formula.
-Il file resta com'è.
+Un'eccezione: quando si accende `tono_relativo` o `tono_riallineato` i giorni
+passati si possono rifare, perché bastano le voci scritte quel giorno
+(`novita.restate`: i punti del riallineamento, la mediana di quel giorno, la voce
+contro la mediana, la media pesata). Così la home e la linea sotto il punteggio
+di ogni scheda confrontano numeri della stessa formula. Il file resta com'è.
 
 ## La demo: il sito che si presenta da solo
 
@@ -1900,6 +1939,7 @@ pipeline/sources.py    rete: stooq e EDGAR, con il parsing separato e testabile
 pipeline/rules.py      classificazione delle operazioni, cluster, storico
 pipeline/score.py      la formula: sotto-punteggi, pesi, confidenza
 pipeline/extract.py    il passo dell'LLM sulle trascrizioni, con cache su disco
+strumenti/metro_tono.py   chi legge le call è rimasto severo uguale? il tono contro le parole e la guidance
 pipeline/trascrizioni.py  il giro giornaliero di Alpha Vantage: trascrizioni in Word
 pipeline/alphavantage.py  utili contro attese, calendario e titoli quotati
 pipeline/eventstudy.py    la curva "dopo un acquisto" della pagina Backtest

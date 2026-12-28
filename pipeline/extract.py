@@ -7,6 +7,7 @@ tono, direttezza delle risposte. Nessun punteggio: quello lo calcola score.py.
 Serve la variabile d'ambiente ANTHROPIC_API_KEY. Se manca, il passo viene
 saltato e la pipeline va avanti con i soli dati pubblici.
 """
+import csv
 import glob
 import hashlib
 import json
@@ -93,6 +94,37 @@ def load_ready(folder="input/extracted"):
     if out:
         print(f"  {len(out)} estrazioni già pronte in {folder}")
     return out
+
+
+METRO = "input/metro-tono.csv"
+
+
+def align(rows, path=METRO):
+    """Riporta il tono delle call lette prima del 21 dicembre 2026 sulla scala di oggi. -> quante.
+
+    Con il tempo chi legge è diventato più generoso: allo stesso testo di novembre oggi
+    darebbe circa 8 punti in più (README, «Il metro del tono»). La tabella ha, per ogni
+    estrazione, il tono letto e quello riportato; il file dell'estrazione non si tocca, e il
+    tono letto resta accanto a quello nuovo, in `tone_read`. Se il tono nel file non è quello
+    della tabella, la call è stata riletta dopo: la sua riga non vale più.
+    """
+    table = {}
+    try:
+        with open(path, newline="", encoding="utf-8") as f:
+            for r in csv.DictReader(f):
+                try:
+                    table[r["file"]] = (int(r["tono_letto"]), int(r["tono"]))
+                except (KeyError, TypeError, ValueError):
+                    continue          # una riga rotta non deve far cadere il giro
+    except OSError:
+        return 0
+    n = 0
+    for d in rows:
+        was, now = table.get(d.get("file"), (None, None))
+        if was is not None and d.get("tone") == was and now != was and 0 <= now <= 100:
+            d["tone_read"], d["tone"] = was, now
+            n += 1
+    return n
 
 
 def extract_all(folder="input/transcripts"):

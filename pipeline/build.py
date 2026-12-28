@@ -20,7 +20,7 @@ from datetime import date, datetime, timedelta, timezone
 from . import (alphavantage, analoghi, attivisti, bonus, calltest, comunicati, eventstudy, feed, finra, fondi, habits, history, market,
                mercato, novita, parole, persone, predict, rules, score, strategia, stress, thermometer)
 from .rules import L
-from .extract import extract_all
+from .extract import align, extract_all
 
 CACHE = "cache"
 OUTDIR = "site"
@@ -356,7 +356,7 @@ def build_one(cfg, raw, extracted=None):
         "counts": {"tx": len(tx), "prices": len(px), "si": len(si),
                    "events": len(raw["events"]) if raw.get("events") is not None else None},
         "insider_90d": summary,
-        "calls": [{k: e[k] for k in ("quarter", "call_date", "tone", "tone_why",
+        "calls": [{k: e[k] for k in ("quarter", "call_date", "tone", "tone_read", "tone_why",
                                      "guidance", "qa", "language_changes", "dictionary") if k in e}
                   for e in (extracted or [])],
         "si_series": [[r["date"], round(r["si"]), r["dtc"]] for r in si[-48:]],
@@ -1053,6 +1053,8 @@ def main():
 
     print("Estrazione dalle trascrizioni")
     extracted = extract_all()
+    if cfg["rules"].get("tono_riallineato"):
+        print(f"  {align(extracted)} toni riportati sulla scala di oggi (input/metro-tono.csv)")
     diz = calltest.load_dict()
 
     results, bench_closes, groups_built = [], {}, []

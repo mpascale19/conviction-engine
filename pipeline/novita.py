@@ -10,9 +10,10 @@ mosso. Servono due cose:
   dalle schede già pubblicate, commit per commit, e stanno in `input/voci-iniziali.csv`:
   se il registro non c'è, si riparte da lì. L'ultima colonna è il nome della
   formula: se cambiano i pesi o una regola cambia anche lui, e due righe con un nome
-  diverso non si confrontano, perché si misurerebbe la formula e non l'azienda. Un caso
-  solo si può rimediare: se è stato acceso `rules.tono_relativo`, il conto di un giorno
-  passato si rifà dalle voci scritte quel giorno (`restate`). Il file non si tocca.
+  diverso non si confrontano, perché si misurerebbe la formula e non l'azienda. Due casi
+  si possono rimediare: se è stata accesa `rules.tono_relativo` o `rules.tono_riallineato`,
+  il conto di un giorno passato si rifà dalle voci scritte quel giorno (`restate`). Il file
+  non si tocca.
 - **il riassunto** (`site/news.json`): per gli ultimi DAYS giorni, i momenti in cui il
   punteggio di un'azienda è cambiato, con le voci di quel momento, e chi ha comprato
   sul mercato. La pagina sceglie da quando guardare (dall'ultima visita, da una
@@ -23,6 +24,7 @@ confronta con la formula di oggi: è la linea sotto il punteggio.
 """
 import csv
 import hashlib
+import itertools
 import json
 import os
 import shutil
@@ -62,26 +64,45 @@ def load(path):
     return out
 
 
-def restate(rows, cfg, on=()):
+TONE_RULES = ("tono_relativo", "tono_riallineato")      # le due regole che si possono rifare sui giorni passati
+
+
+def tone_shift(calls, day):
+    """Di quanti punti il riallineamento (extract.align) sposta la media del tono, con le call che c'erano quel giorno."""
+    last = [c for c in calls or [] if isinstance(c.get("tone"), (int, float)) and (c.get("call_date") or "")[:10] <= day][-4:]
+    if not last:
+        return 0
+    was = [c["tone"] if c.get("tone_read") is None else c["tone_read"] for c in last]
+    return round(sum(c["tone"] for c in last) / len(last)) - round(sum(was) / len(was))
+
+
+def restate(rows, cfg, on=(), calls=None):
     """Le righe che si confrontano con la formula di oggi, le vecchie rifatte quando si può.
 
-    Una riga della formula di oggi resta com'è. Se oggi il tono si misura contro le altre
-    aziende e la riga è di quando non lo si faceva, si rifà il conto di quel giorno: la
-    mediana di «Guidance e tono» fra le aziende di quel giorno, la voce contro la mediana
-    (score.guid_peers) e la media pesata. Tutte le altre si saltano: lì la differenza sta
-    dentro una voce, e dal registro non si può togliere."""
-    name, g = method(cfg, on), SUBS.index("guid")
+    Una riga della formula di oggi resta com'è. Se la formula di allora era quella di oggi
+    senza una delle due regole del tono, o senza tutte e due, si rifà il conto di quel
+    giorno: al tono si aggiungono i punti del riallineamento (`calls`: {ticker: le sue
+    call}, vedi tone_shift), poi la voce si misura contro la mediana di quel giorno
+    (score.guid_peers) e si rifà la media pesata. Tutte le altre si saltano: lì la
+    differenza sta dentro una voce, e dal registro non si può togliere."""
+    name, g, calls = method(cfg, on), SUBS.index("guid"), calls or {}
     rules = cfg.get("rules") or {}
-    plain = method({**cfg, "rules": {**rules, "tono_relativo": False}}, on) if rules.get("tono_relativo") else None
+    lit = [k for k in TONE_RULES if rules.get(k)]
+    # il nome di ogni formula rimediabile -> le regole del tono che allora mancavano
+    old = {method({**cfg, "rules": {**rules, **dict.fromkeys(off, False)}}, on): off
+           for n in range(1, len(lit) + 1) for off in itertools.combinations(lit, n)}
+
+    def told(d, t, v, m):
+        return None if v[g] is None else v[g] + (tone_shift(calls.get(t), d) if "tono_riallineato" in old[m] else 0)
     tones = {}
-    for d, _, _, v, m in rows:
-        if m == plain and v[g] is not None:
-            tones.setdefault(d, []).append(v[g])
+    for d, t, _, v, m in rows:
+        if m in old and v[g] is not None:
+            tones.setdefault((d, m), []).append(told(d, t, v, m))
     out = []
     for d, t, s, v, m in rows:
-        if m == plain:
-            v = list(v)
-            v[g] = score.guid_peers({"v": v[g], "why": []}, tones.get(d, []))["v"]
+        if m in old:
+            x, v = told(d, t, v, m), list(v)
+            v[g] = score.guid_peers({"v": x, "why": []}, tones.get((d, m), []))["v"] if rules.get("tono_relativo") else x
             s = score.combine({k: {"v": x, "coverage": None} for k, x in zip(SUBS, v)}, cfg["weights"])[0]
             m = name
         if m == name and s is not None:
@@ -177,7 +198,7 @@ def write(results, outdir, cfg, on=(), today=None, seed=SEED):
     before = load(path)
     n = add(path, now, known=before)
     since = ((today or date.today()) - timedelta(days=DAYS)).isoformat()
-    same = restate(before, cfg, on)
+    same = restate(before, cfg, on, {d["company"]["ticker"]: d.get("calls") for d in results})
     mv = moves(same + now, since, now)
     start = min((r[0] for r in same + now), default=None)                       # da quando i punteggi si confrontano
     by, cur = {}, {r[1]: r for r in now}
