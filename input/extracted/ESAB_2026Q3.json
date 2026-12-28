@@ -1,0 +1,207 @@
+{
+  "ticker": "ESAB",
+  "quarter": "T3 '26",
+  "call_date": "2026-11-04",
+  "tone": 63,
+  "tone_why": {
+    "it": "Molto entusiasmo e numeri più modesti per il produttore di saldatrici. Vendite +14% grazie alle acquisizioni (+2,3% senza) e margine in salita, ma l'utile per azione scende a 1,30 dollari per gli interessi sul debito e la guida annuale viene abbassata: pesano trasporti, componenti elettronici e il rallentamento in Sud America. Il capo scommette sull'unione fra saldatura e ispezione, con 465 milioni di trattative aperte, ma è «troppo presto» per dire quante diventeranno vendite.",
+    "en": "Plenty of enthusiasm and more modest numbers for the welding equipment maker. Sales rose 14% thanks to acquisitions (2.3% without them) and margins improved, but EPS slipped to $1.30 on debt interest and full-year guidance is cut: freight, electronic components and a slowdown in South America weigh. The CEO is betting on combining welding with inspection, with a $465 million funnel, but it is \"too early to say\" how much will turn into sales."
+  },
+  "guidance": [
+    {
+      "metric": {
+        "it": "EBITDA rettificato 2026",
+        "en": "2026 adjusted EBITDA"
+      },
+      "value": {
+        "it": "603–607 milioni di dollari",
+        "en": "$603–607 million"
+      },
+      "direction": "ridotta"
+    },
+    {
+      "metric": {
+        "it": "Utile per azione rettificato 2026",
+        "en": "2026 adjusted EPS"
+      },
+      "value": {
+        "it": "5,28–5,33 $",
+        "en": "$5.28–5.33"
+      },
+      "direction": "ridotta"
+    },
+    {
+      "metric": {
+        "it": "Crescita organica 2026",
+        "en": "2026 organic growth"
+      },
+      "value": {
+        "it": "al massimo il 2%",
+        "en": "2% at the high end"
+      },
+      "direction": "ridotta"
+    },
+    {
+      "metric": {
+        "it": "Crescita organica T4 2026",
+        "en": "Q4 2026 organic growth"
+      },
+      "value": {
+        "it": "vicina a una cifra media, il trimestre migliore dell'anno",
+        "en": "close to mid-single digits, the best quarter of the year"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Debito netto sull'EBITDA",
+        "en": "Net debt to EBITDA"
+      },
+      "value": {
+        "it": "poco sopra 3 volte a fine 2026, circa 2,5 a fine 2027",
+        "en": "low threes at the end of 2026, mid-twos by the end of 2027"
+      },
+      "direction": "confermata"
+    }
+  ],
+  "qa": [
+    {
+      "question": {
+        "it": "Quanto dei 465 milioni di trattative diventerà vendite?",
+        "en": "How much of the $465 million funnel will turn into sales?"
+      },
+      "answer_summary": {
+        "it": "«Troppo presto» per dirlo; 10–15 trattative sono avanzate, con campioni già consegnati.",
+        "en": "\"Too early to say\"; 10 to 15 deals are at a late stage, with samples delivered."
+      },
+      "directness": 2
+    },
+    {
+      "question": {
+        "it": "Perché i clienti dovrebbero cambiare fornitore?",
+        "en": "Why would customers switch supplier?"
+      },
+      "answer_summary": {
+        "it": "Per avere saldatura e ispezione da un'unica azienda. Porta esempi di clienti, non dati.",
+        "en": "To get welding and inspection from one company. Offers customer anecdotes, not data."
+      },
+      "directness": 3
+    },
+    {
+      "question": {
+        "it": "Come è partito il quarto trimestre?",
+        "en": "How did the fourth quarter start?"
+      },
+      "answer_summary": {
+        "it": "Ordini di ottobre in crescita a una cifra media, vendite quasi uguali.",
+        "en": "October orders grew mid-single digits, with sales close to that."
+      },
+      "directness": 5
+    },
+    {
+      "question": {
+        "it": "Il debito scenderà solo grazie alla crescita dell'utile?",
+        "en": "Will leverage fall only through earnings growth?"
+      },
+      "answer_summary": {
+        "it": "No, anche rimborsandolo con la cassa in eccesso.",
+        "en": "No, also by paying it down with excess cash."
+      },
+      "directness": 5
+    },
+    {
+      "question": {
+        "it": "Dove vedete crescita e rischi nel 2027?",
+        "en": "Where do you see growth and risks in 2027?"
+      },
+      "answer_summary": {
+        "it": "Parla della forza della squadra e di fiducia; non indica né mercati né rischi.",
+        "en": "Talks about the strength of the team and confidence; names neither markets nor risks."
+      },
+      "directness": 2
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {
+        "it": "Costi di trasporto ed elettronica",
+        "en": "Freight and electronics costs"
+      },
+      "from": {
+        "it": "attesi sotto controllo nel terzo trimestre",
+        "en": "assumed under control in the third quarter"
+      },
+      "to": {
+        "it": "di nuovo in aumento nel quarto, con altri rialzi dei prezzi",
+        "en": "up again in the fourth, with more price increases"
+      },
+      "note": {
+        "it": "L'inflazione lo insegue da inizio anno.",
+        "en": "Inflation has followed it all year."
+      }
+    },
+    {
+      "topic": {
+        "it": "Ispezione (Eddyfi)",
+        "en": "Inspection (Eddyfi)"
+      },
+      "from": {
+        "it": "un'acquisizione da integrare",
+        "en": "an acquisition to integrate"
+      },
+      "to": {
+        "it": "465 milioni di vendite incrociate possibili",
+        "en": "$465 million of possible cross-selling"
+      },
+      "note": {
+        "it": "Ora conta trasformarle in ordini.",
+        "en": "Now conversion is what counts."
+      }
+    },
+    {
+      "topic": {
+        "it": "Crescita organica",
+        "en": "Organic growth"
+      },
+      "from": {
+        "it": "un inizio d'anno debole",
+        "en": "a soft start to the year"
+      },
+      "to": {
+        "it": "due trimestri di fila in positivo",
+        "en": "two consecutive positive quarters"
+      },
+      "note": {
+        "it": "Anche l'Europa è tornata a crescere.",
+        "en": "Europe is back to growth too."
+      }
+    },
+    {
+      "topic": {
+        "it": "Marchio EWM",
+        "en": "The EWM brand"
+      },
+      "from": {
+        "it": "forte in Europa, assente altrove",
+        "en": "strong at home, absent elsewhere"
+      },
+      "to": {
+        "it": "in prova presso grandi clienti americani",
+        "en": "being qualified with large U.S. customers"
+      },
+      "note": {
+        "it": "I risultati sono attesi dal 2027.",
+        "en": "Results are expected from 2027."
+      }
+    }
+  ],
+  "dictionary": {
+    "w": 5362,
+    "p": 103,
+    "n": 35,
+    "u": 38
+  },
+  "file": "ESAB_2026Q3.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}

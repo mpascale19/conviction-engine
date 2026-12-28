@@ -1,0 +1,207 @@
+{
+  "ticker": "OFG",
+  "quarter": "T3 '26",
+  "call_date": "2026-10-21",
+  "tone": 72,
+  "tone_why": {
+    "it": "Trimestre definito «eccezionale» per questa banca di Porto Rico: utile per azione +15% a 1,33 dollari, crediti commerciali in forte crescita e meno prestiti in difficoltà. L'economia dell'isola tiene e il capo liquida come «rumore» politico le notizie negative. C'è però un passo indietro: i clienti spostano i soldi verso i depositi vincolati più del previsto, e il margine di interesse resterà intorno al 5,25%, meno di quanto si pensava a luglio.",
+    "en": "A quarter described as \"outstanding\" for this Puerto Rico bank: EPS up 15% to $1.33, strong growth in commercial loans and fewer troubled loans. The island's economy is holding up and the CEO dismisses negative headlines as political noise. There is one step back, though: clients are moving money into time deposits more than expected, and the net interest margin will stay near 5.25%, less than it seemed in July."
+  },
+  "guidance": [
+    {
+      "metric": {
+        "it": "Margine di interesse a fine 2026",
+        "en": "Net interest margin to the end of 2026"
+      },
+      "value": {
+        "it": "vicino al 5,25%",
+        "en": "near 5.25%"
+      },
+      "direction": "ridotta"
+    },
+    {
+      "metric": {
+        "it": "Crescita dei prestiti 2026",
+        "en": "2026 loan growth"
+      },
+      "value": {
+        "it": "a una cifra bassa, trainata dalle imprese",
+        "en": "low single digits, led by commercial lending"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Costi 2026",
+        "en": "2026 expenses"
+      },
+      "value": {
+        "it": "circa 385 milioni di dollari",
+        "en": "about $385 million"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Accantonamenti T4 2026",
+        "en": "Q4 2026 provision"
+      },
+      "value": {
+        "it": "18–20 milioni di dollari",
+        "en": "$18–20 million"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Aliquota fiscale 2026",
+        "en": "2026 tax rate"
+      },
+      "value": {
+        "it": "22,5%",
+        "en": "22.5%"
+      },
+      "direction": "confermata"
+    }
+  ],
+  "qa": [
+    {
+      "question": {
+        "it": "I giornali parlano di rischi per l'economia dell'isola: li vedete?",
+        "en": "The papers talk of risks to the island's economy: do you see them?"
+      },
+      "answer_summary": {
+        "it": "No: disoccupazione intorno al 5%, salari record, investimenti in corso.",
+        "en": "No: unemployment around 5%, record wages, investment under way."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Perché siete più prudenti sul margine rispetto a luglio?",
+        "en": "Why are you more cautious on the margin than in July?"
+      },
+      "answer_summary": {
+        "it": "I clienti hanno spostato più soldi del previsto nei depositi vincolati, e non si aspettavano rialzi dei tassi.",
+        "en": "Clients moved more money than expected into time deposits, and they had not expected rate hikes."
+      },
+      "directness": 5
+    },
+    {
+      "question": {
+        "it": "I prestiti possono crescere più della guida?",
+        "en": "Could loans grow more than guided?"
+      },
+      "answer_summary": {
+        "it": "C'è una possibilità: «di più non dico».",
+        "en": "There is a chance: \"That's as much as I'm going to share.\""
+      },
+      "directness": 3
+    },
+    {
+      "question": {
+        "it": "Come andranno i prestiti auto nel 2027?",
+        "en": "How will auto loans do in 2027?"
+      },
+      "answer_summary": {
+        "it": "Stabili o in lieve calo; una guida formale ancora non c'è.",
+        "en": "Stable or slightly lower; there is no formal guidance yet."
+      },
+      "directness": 3
+    },
+    {
+      "question": {
+        "it": "I ritardi nei pagamenti auto sono normali?",
+        "en": "Are the auto delinquencies normal?"
+      },
+      "answer_summary": {
+        "it": "Sì, è la stagione: salgono fino a fine anno e migliorano nel primo trimestre.",
+        "en": "Yes, it is seasonal: they rise into year-end and improve in the first quarter."
+      },
+      "directness": 4
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {
+        "it": "Tassi",
+        "en": "Rates"
+      },
+      "from": {
+        "it": "nessun rialzo atteso nel secondo semestre",
+        "en": "no hikes expected in the second half"
+      },
+      "to": {
+        "it": "uno a settembre e un altro previsto a dicembre",
+        "en": "one in September and another assumed in December"
+      },
+      "note": {
+        "it": "Aiutano poco: crescono anche i costi dei depositi.",
+        "en": "They help little: deposit costs rise too."
+      }
+    },
+    {
+      "topic": {
+        "it": "Depositi",
+        "en": "Deposits"
+      },
+      "from": {
+        "it": "conti correnti e di risparmio",
+        "en": "checking and savings accounts"
+      },
+      "to": {
+        "it": "più soldi nei depositi vincolati",
+        "en": "more money in time deposits"
+      },
+      "note": {
+        "it": "Il costo sale all'1,34%.",
+        "en": "Their cost rises to 1.34%."
+      }
+    },
+    {
+      "topic": {
+        "it": "Prestiti auto",
+        "en": "Auto loans"
+      },
+      "from": {
+        "it": "un mercato previsto più debole",
+        "en": "a market expected to be softer"
+      },
+      "to": {
+        "it": "in calo, ma meglio del previsto",
+        "en": "lower, but better than expected"
+      },
+      "note": {
+        "it": "Il capo si dice piacevolmente sorpreso.",
+        "en": "The CEO is \"happily surprised\"."
+      }
+    },
+    {
+      "topic": {
+        "it": "Riacquisto di azioni",
+        "en": "Share buybacks"
+      },
+      "from": {
+        "it": "fermo",
+        "en": "on hold"
+      },
+      "to": {
+        "it": "ripreso, con 13,5 milioni di dollari nel trimestre",
+        "en": "resumed, with $13.5 million in the quarter"
+      },
+      "note": {
+        "it": "Restano 180 milioni autorizzati.",
+        "en": "$180 million is still authorized."
+      }
+    }
+  ],
+  "dictionary": {
+    "w": 4778,
+    "p": 96,
+    "n": 51,
+    "u": 38
+  },
+  "file": "OFG_2026Q3.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}

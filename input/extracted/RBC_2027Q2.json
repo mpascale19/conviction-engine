@@ -1,0 +1,207 @@
+{
+  "ticker": "RBC",
+  "quarter": "T2 '27 (anno fiscale)",
+  "call_date": "2026-10-30",
+  "tone": 74,
+  "tone_why": {
+    "it": "Crescita a due cifre in tutte e due le attività per questo produttore di cuscinetti: vendite +15% a 525 milioni, utile per azione +30%, prestito a termine ripagato in anticipo. La domanda dell'aerospazio e della difesa supera la capacità, che sta aumentando. Il punto debole è la produzione per i sottomarini, in ritardo sui piani per problemi di fornitura. Il capo lo racconta senza giri di parole e, quando un numero non lo sa, lo dice.",
+    "en": "Double-digit growth in both businesses for this bearing maker: sales up 15% to $525 million, EPS up 30%, term loan repaid early. Aerospace and defense demand exceeds capacity, which is being expanded. The weak spot is submarine output, \"behind our plan\" because of supply problems. The veteran CEO tells it without beating about the bush and, when he does not know a number, he says so."
+  },
+  "guidance": [
+    {
+      "metric": {
+        "it": "Ricavi T3 2027",
+        "en": "Q3 2027 revenue"
+      },
+      "value": {
+        "it": "525–530 milioni di dollari, +12,7–13,7%",
+        "en": "$525–530 million, +12.7–13.7%"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Margine lordo rettificato T3 2027",
+        "en": "Q3 2027 adjusted gross margin"
+      },
+      "value": {
+        "it": "45,5–45,75%",
+        "en": "45.5–45.75%"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Aumento del margine lordo 2027",
+        "en": "2027 gross margin expansion"
+      },
+      "value": {
+        "it": "50–100 punti base, con 100 «molto raggiungibili»",
+        "en": "50 to 100 basis points, with 100 \"very achievable\""
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Secondo semestre 2027",
+        "en": "Second half of 2027"
+      },
+      "value": {
+        "it": "migliore del primo",
+        "en": "better than the first"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Produzione per i sottomarini",
+        "en": "Submarine output"
+      },
+      "value": {
+        "it": "il triplo della base di partenza entro il 2029",
+        "en": "three times the baseline by fiscal 2029"
+      },
+      "direction": "confermata"
+    }
+  ],
+  "qa": [
+    {
+      "question": {
+        "it": "Perché il secondo semestre sarà migliore?",
+        "en": "Why will the second half be better?"
+      },
+      "answer_summary": {
+        "it": "Una settimana in più, nuove macchine e il recupero sui sottomarini, soprattutto nel quarto trimestre.",
+        "en": "An extra week, new machines and catch-up on submarines, mostly in the fourth quarter."
+      },
+      "directness": 5
+    },
+    {
+      "question": {
+        "it": "Quanti ricavi vi costa il ritardo sui sottomarini?",
+        "en": "How much revenue is the submarine delay costing?"
+      },
+      "answer_summary": {
+        "it": "Non dà una cifra; più avanti ammette 5 o 6 punti di margine in quell'attività.",
+        "en": "Gives no figure; later admits five or six points of margin in that business."
+      },
+      "directness": 3
+    },
+    {
+      "question": {
+        "it": "Rischiate che i clienti cerchino un secondo fornitore?",
+        "en": "Could customers look for a second supplier?"
+      },
+      "answer_summary": {
+        "it": "No: di solito il secondo fornitore lo chiedono a loro.",
+        "en": "No: usually RBC is the one asked to be the second source."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Quanto ci vuole per avere macchine nuove?",
+        "en": "How long does it take to get new machines?"
+      },
+      "answer_summary": {
+        "it": "Da sei mesi a un anno e mezzo, più il tempo per formare gli operai.",
+        "en": "From six months to 18 months, plus time to train workers."
+      },
+      "directness": 5
+    },
+    {
+      "question": {
+        "it": "Quanto crescono i missili?",
+        "en": "How fast are missiles growing?"
+      },
+      "answer_summary": {
+        "it": "Molto dall'anno prossimo; oggi valgono circa 50 milioni l'anno.",
+        "en": "A lot from next year; today they are worth about $50 million a year."
+      },
+      "directness": 4
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {
+        "it": "Missili Tomahawk",
+        "en": "Tomahawk missiles"
+      },
+      "from": {
+        "it": "circa 200 l'anno",
+        "en": "about 200 per year"
+      },
+      "to": {
+        "it": "verso 1.000",
+        "en": "heading for about 1,000"
+      },
+      "note": {
+        "it": "RBC sta preparando gli spazi in fabbrica.",
+        "en": "RBC is laying out factory floor space."
+      }
+    },
+    {
+      "topic": {
+        "it": "Capacità produttiva",
+        "en": "Production capacity"
+      },
+      "from": {
+        "it": "il freno alla crescita",
+        "en": "the brake on growth"
+      },
+      "to": {
+        "it": "in allentamento, con le macchine nuove in arrivo",
+        "en": "easing as new equipment comes online"
+      },
+      "note": {
+        "it": "Il Messico offre operai e spazio.",
+        "en": "Mexico offers workers and space."
+      }
+    },
+    {
+      "topic": {
+        "it": "Spazio",
+        "en": "Space"
+      },
+      "from": {
+        "it": "un'attività agli inizi",
+        "en": "an early-stage business"
+      },
+      "to": {
+        "it": "+78% nel primo semestre",
+        "en": "+78% in the first half"
+      },
+      "note": {
+        "it": "Gran parte viene da un'acquisizione.",
+        "en": "Much of it comes from an acquisition."
+      }
+    },
+    {
+      "topic": {
+        "it": "Prestito a termine",
+        "en": "Term loan"
+      },
+      "from": {
+        "it": "da ripagare entro novembre 2026",
+        "en": "to be repaid by November 2026"
+      },
+      "to": {
+        "it": "già ripagato",
+        "en": "already repaid"
+      },
+      "note": {
+        "it": "Ora può tornare a comprare aziende.",
+        "en": "It can now go back to buying companies."
+      }
+    }
+  ],
+  "dictionary": {
+    "w": 5005,
+    "p": 62,
+    "n": 43,
+    "u": 60
+  },
+  "file": "RBC_2027Q2.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}

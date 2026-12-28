@@ -1,0 +1,207 @@
+{
+  "ticker": "PDFS",
+  "quarter": "T3 '26",
+  "call_date": "2026-11-05",
+  "tone": 76,
+  "tone_why": {
+    "it": "Ricavi record, +20% a 68,3 milioni, e utile per azione +60% per questa società di software e macchine che aiutano le fabbriche di chip a produrre meno scarti. I margini hanno già toccato l'obiettivo di lungo periodo. L'unico numero che scende è il portafoglio ordini, da 271 a 247 milioni: il management dice che è questione di date e promette di chiudere l'anno sopra il livello di giugno. Sul 2027 è ottimista, ma non dà cifre.",
+    "en": "Record revenue, up 20% to $68.3 million, and EPS up 60% at this maker of software and machines that help chip plants waste less. Margins have already touched the long-term target. The only number going down is the backlog, from $271 million to $247 million: management says it is a matter of timing and promises to end the year above the June level. It is upbeat on 2027 but gives no figures."
+  },
+  "guidance": [
+    {
+      "metric": {
+        "it": "Crescita dei ricavi 2026",
+        "en": "2026 revenue growth"
+      },
+      "value": {
+        "it": "20%",
+        "en": "20%"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Portafoglio ordini a fine 2026",
+        "en": "Backlog at the end of 2026"
+      },
+      "value": {
+        "it": "sopra i 271 milioni di dollari di giugno",
+        "en": "above June's $271 million"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Margine lordo di lungo periodo",
+        "en": "Long-term gross margin"
+      },
+      "value": {
+        "it": "77%, già raggiunto nel trimestre",
+        "en": "77%, already reached in the quarter"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Margine operativo di lungo periodo",
+        "en": "Long-term operating margin"
+      },
+      "value": {
+        "it": "27% (28% nel trimestre)",
+        "en": "27% (28% in the quarter)"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Cassa libera 2026",
+        "en": "2026 free cash flow"
+      },
+      "value": {
+        "it": "positiva",
+        "en": "positive"
+      },
+      "direction": "confermata"
+    }
+  ],
+  "qa": [
+    {
+      "question": {
+        "it": "Quanto pesa l'attività con i produttori di macchine?",
+        "en": "How big is the equipment business?"
+      },
+      "answer_summary": {
+        "it": "Circa il 20%, e segue le vendite di macchine per chip.",
+        "en": "About 20% of the total, and it tracks chip equipment sales."
+      },
+      "directness": 5
+    },
+    {
+      "question": {
+        "it": "I grandi contratti possono slittare al 2027?",
+        "en": "Could the large contracts slip into 2027?"
+      },
+      "answer_summary": {
+        "it": "Alcuni sì; ne bastano una parte per chiudere l'anno sopra giugno.",
+        "en": "Some, yes; only part of them is needed to end the year above June."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Nel 2027 crescerete ancora del 20%?",
+        "en": "Will you grow 20% again in 2027?"
+      },
+      "answer_summary": {
+        "it": "Niente guida; non vede motivi per fare meno del solito.",
+        "en": "No guidance; sees nothing that points to less than usual."
+      },
+      "directness": 3
+    },
+    {
+      "question": {
+        "it": "Quanto renderà la nuova piattaforma con l'IA?",
+        "en": "How much will the new AI platform bring in?"
+      },
+      "answer_summary": {
+        "it": "«Troppo presto»: finora solo dimostrazioni. Ricorda che col passaggio al cloud i clienti pagavano 2–3 volte tanto.",
+        "en": "\"Too early to say\": only demos so far. Recalls that customers paid 2x to 3x more after moving to the cloud."
+      },
+      "directness": 3
+    },
+    {
+      "question": {
+        "it": "Il quarto trimestre rallenterà?",
+        "en": "Will the fourth quarter slow down?"
+      },
+      "answer_summary": {
+        "it": "Sì, il calcolo dell'analista è giusto: il confronto con un anno fa è difficile.",
+        "en": "Yes, the analyst's math is right: the comparison with a year ago is tough."
+      },
+      "directness": 4
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {
+        "it": "Macchine eProbe",
+        "en": "eProbe machines"
+      },
+      "from": {
+        "it": "un solo cliente con più di una macchina",
+        "en": "one customer with multiple machines"
+      },
+      "to": {
+        "it": "altri clienti ne comprano una seconda",
+        "en": "other customers are buying a second one"
+      },
+      "note": {
+        "it": "Ora le prova anche sulle memorie.",
+        "en": "It is now testing them on memory chips too."
+      }
+    },
+    {
+      "topic": {
+        "it": "Chip maturi e Cina",
+        "en": "Mature chips and China"
+      },
+      "from": {
+        "it": "un mercato poco importante",
+        "en": "not an important market"
+      },
+      "to": {
+        "it": "«forse abbiamo sbagliato», e cerca di entrarci",
+        "en": "\"we probably made a mistake on that\", and is trying to get in"
+      },
+      "note": {
+        "it": "Vorrebbe la prima macchina in Cina a breve.",
+        "en": "It wants a first machine in China soon."
+      }
+    },
+    {
+      "topic": {
+        "it": "Contratto secureWISE",
+        "en": "secureWISE contract"
+      },
+      "from": {
+        "it": "pagato a volume",
+        "en": "paid by volume"
+      },
+      "to": {
+        "it": "pagato ad abbonamento",
+        "en": "paid as a subscription"
+      },
+      "note": {
+        "it": "I ricavi diventano più prevedibili.",
+        "en": "Revenue becomes more predictable."
+      }
+    },
+    {
+      "topic": {
+        "it": "Portafoglio ordini",
+        "en": "Backlog"
+      },
+      "from": {
+        "it": "292 milioni di dollari nel terzo trimestre 2025",
+        "en": "$292 million in the third quarter of 2025"
+      },
+      "to": {
+        "it": "247 milioni",
+        "en": "$247 million"
+      },
+      "note": {
+        "it": "Pensa di superare quel livello con i contratti in arrivo.",
+        "en": "It expects pending contracts to take it above that level."
+      }
+    }
+  ],
+  "dictionary": {
+    "w": 5926,
+    "p": 100,
+    "n": 25,
+    "u": 59
+  },
+  "file": "PDFS_2026Q3.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}

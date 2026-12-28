@@ -1,0 +1,207 @@
+{
+  "ticker": "GNTX",
+  "quarter": "T3 '26",
+  "call_date": "2026-10-23",
+  "tone": 50,
+  "tone_why": {
+    "it": "Trimestre sotto le attese per il produttore di specchietti e schermi per auto: mancano circa 35 milioni di ricavi per lanci in ritardo e uno sciopero in Hyundai-Kia, e il margine scende al 33,4%. La guida 2026 viene abbassata, l'obiettivo di 2,8–2,9 miliardi per il 2027 resta. Il capo è molto diretto sui costi: un componente da 4–5 dollari ora ne costa 40, e bisogna uscirne riprogettando. Fiducia sui prodotti nuovi, prudenza su tutto il resto.",
+    "en": "A quarter below expectations for the maker of car mirrors and displays: about $35 million of revenue is missing because of delayed launches and a strike at Hyundai-Kia, and gross margin falls to 33.4%. The 2026 guide is cut, the $2.8–2.9 billion target for 2027 stays. The CEO is blunt about costs: a component that cost $4–5 now costs $40, and they have to \"engineer our way out\". Confidence in new products, caution on everything else."
+  },
+  "guidance": [
+    {
+      "metric": {
+        "it": "Ricavi 2026",
+        "en": "2026 revenue"
+      },
+      "value": {
+        "it": "circa 2,5 miliardi di dollari",
+        "en": "about $2.5 billion"
+      },
+      "direction": "ridotta"
+    },
+    {
+      "metric": {
+        "it": "Margine lordo 2026",
+        "en": "2026 gross margin"
+      },
+      "value": {
+        "it": "34–34,5%, con altri 10–15 milioni di costi nel T4",
+        "en": "34–34.5%, with another $10–15 million of costs in Q4"
+      },
+      "direction": "ridotta"
+    },
+    {
+      "metric": {
+        "it": "Ricavi 2027",
+        "en": "2027 revenue"
+      },
+      "value": {
+        "it": "2,8–2,9 miliardi di dollari",
+        "en": "$2.8–2.9 billion"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Margine lordo 2027",
+        "en": "2027 gross margin"
+      },
+      "value": {
+        "it": "33–34%, un pronostico molto prematuro",
+        "en": "33–34%, a \"way-too-early\" prediction"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Ricavi dai sensori di bordo 2027",
+        "en": "2027 in-cabin monitoring revenue"
+      },
+      "value": {
+        "it": "80–100 milioni di dollari",
+        "en": "$80–100 million"
+      },
+      "direction": "confermata"
+    }
+  ],
+  "qa": [
+    {
+      "question": {
+        "it": "Perché credere all'obiettivo 2027 dopo due trimestri deboli?",
+        "en": "Why trust the 2027 target after two weak quarters?"
+      },
+      "answer_summary": {
+        "it": "I ricavi mancati sono casi isolati; conta su schermi, sensori e un nuovo accordo con Alpine. Non dice quanto è già sotto contratto.",
+        "en": "The misses were one-time; it counts on displays, sensors and a new deal with Alpine. Does not say how much is already contracted."
+      },
+      "directness": 3
+    },
+    {
+      "question": {
+        "it": "Dove sarà il margine nel 2027?",
+        "en": "Where will the margin be in 2027?"
+      },
+      "answer_summary": {
+        "it": "Probabilmente fra il 33% e il 34%, ma è presto e le trattative con i fornitori sono aperte.",
+        "en": "Probably in the 33% to 34% range, but it is early and supplier talks are open."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Quanto pesa il rincaro dell'elettronica?",
+        "en": "How big is the electronics inflation?"
+      },
+      "answer_summary": {
+        "it": "Gli acquisti passano da circa 800 a circa 900 milioni l'anno, forse di più; non vuole essere preso alla lettera.",
+        "en": "Purchases go from about $800 million to about $900 million a year, maybe more; he does not want to be quoted on the exact number."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Avete abbastanza componenti per il 2027?",
+        "en": "Do you have enough parts for 2027?"
+      },
+      "answer_summary": {
+        "it": "Per quasi tutto fino a metà anno; il rischio più vicino sono le memorie, poi i circuiti stampati.",
+        "en": "For most things through mid-year; memory is the immediate risk, then circuit boards."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "La Cina può migliorare nel 2027?",
+        "en": "Could China improve in 2027?"
+      },
+      "answer_summary": {
+        "it": "No: stabile, forse ancora in lieve calo.",
+        "en": "No: stable, perhaps still a slight headwind."
+      },
+      "directness": 5
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {
+        "it": "Componenti elettronici",
+        "en": "Electronic components"
+      },
+      "from": {
+        "it": "il problema erano le memorie",
+        "en": "memory was the problem"
+      },
+      "to": {
+        "it": "anche circuiti stampati e componenti passivi",
+        "en": "circuit boards and passive components too"
+      },
+      "note": {
+        "it": "I centri dati assorbono la capacità.",
+        "en": "Data centers are absorbing the capacity."
+      }
+    },
+    {
+      "topic": {
+        "it": "Metalli preziosi",
+        "en": "Precious metals"
+      },
+      "from": {
+        "it": "un rincaro da assorbire",
+        "en": "inflation to absorb"
+      },
+      "to": {
+        "it": "meno materiale in ogni prodotto",
+        "en": "less material in each product"
+      },
+      "note": {
+        "it": "Il rutenio è salito di circa il 500% in un anno e mezzo.",
+        "en": "Ruthenium is up about 500% in a year and a half."
+      }
+    },
+    {
+      "topic": {
+        "it": "Ricavi fuori dall'auto",
+        "en": "Non-automotive revenue"
+      },
+      "from": {
+        "it": "12% del totale un anno fa",
+        "en": "12% of the total a year ago"
+      },
+      "to": {
+        "it": "15%",
+        "en": "15%"
+      },
+      "note": {
+        "it": "Li spinge l'audio, +27%.",
+        "en": "Audio drives them, +27%."
+      }
+    },
+    {
+      "topic": {
+        "it": "Schede elettroniche per altri",
+        "en": "Circuit board assembly for others"
+      },
+      "from": {
+        "it": "un'idea di sviluppo",
+        "en": "a growth idea"
+      },
+      "to": {
+        "it": "primo contratto: circa 180 milioni di dollari l'anno dal 2029",
+        "en": "a first award: about $180 million a year from 2029"
+      },
+      "note": {
+        "it": "Usa la capacità libera delle fabbriche.",
+        "en": "It uses spare factory capacity."
+      }
+    }
+  ],
+  "dictionary": {
+    "w": 6760,
+    "p": 98,
+    "n": 65,
+    "u": 83
+  },
+  "file": "GNTX_2026Q3.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}

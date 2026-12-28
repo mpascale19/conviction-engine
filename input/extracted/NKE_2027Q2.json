@@ -1,0 +1,207 @@
+{
+  "ticker": "NKE",
+  "quarter": "T2 '27 (anno fiscale)",
+  "call_date": "2026-12-17",
+  "tone": 55,
+  "tone_why": {
+    "it": "Nike è in mezzo al guado e lo dice. Ricavi −11% a 11 miliardi, Cina −32%, utile per azione di 0,37 dollari: tutto «in linea» con piani che prevedono un 2027 in calo. La guida è confermata, anche se arrivano oltre un miliardo di dazi in più, porti intasati e clienti più cauti. Il capo racconta con entusiasmo scarpe nuove e campagne riuscite, il direttore finanziario ripete che ci vorrà tempo. Sulle quantità da tagliare per Jordan nessun dettaglio.",
+    "en": "Nike is in midstream and says so. Revenue fell 11% to $11 billion, China 32%, EPS was $0.37: all \"in line\" with plans that assume a declining 2027. Guidance is confirmed, even with over a billion dollars of extra tariffs, congested ports and a \"more cautious consumer\". The CEO talks with enthusiasm about new shoes and successful launches, the CFO repeats that it will take time. No detail on how much Jordan supply will be cut."
+  },
+  "guidance": [
+    {
+      "metric": {
+        "it": "Ricavi 2027",
+        "en": "2027 revenue"
+      },
+      "value": {
+        "it": "in calo fra il 7% e il 9% circa",
+        "en": "down high single digits"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Utile per azione rettificato 2027",
+        "en": "2027 adjusted EPS"
+      },
+      "value": {
+        "it": "1,15–1,35 $",
+        "en": "$1.15–1.35"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Margine operativo rettificato 2027",
+        "en": "2027 adjusted operating margin"
+      },
+      "value": {
+        "it": "circa 6%",
+        "en": "about 6%"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Obiettivi al 2031",
+        "en": "2031 targets"
+      },
+      "value": {
+        "it": "5 miliardi di dollari di ricavi in più, margine al 12–14%, utile per azione di 3–3,50 $",
+        "en": "$5 billion more revenue, a 12% to 14% margin, EPS of $3–3.50"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Risparmi del programma Pace",
+        "en": "Pace program savings"
+      },
+      "value": {
+        "it": "circa 2,5 miliardi di dollari l'anno entro il 2031",
+        "en": "about $2.5 billion a year by 2031"
+      },
+      "direction": "confermata"
+    }
+  ],
+  "qa": [
+    {
+      "question": {
+        "it": "Quanto del calo in Cina è pulizia e quanto domanda debole?",
+        "en": "How much of China's drop is cleanup and how much weak demand?"
+      },
+      "answer_summary": {
+        "it": "Racconta la strategia ma non separa le due cose; il riordino online parte a gennaio.",
+        "en": "Describes the strategy but does not separate the two; the online reset starts in January."
+      },
+      "directness": 3
+    },
+    {
+      "question": {
+        "it": "Di quanto ridurrete le forniture di Jordan?",
+        "en": "How much will you cut Jordan supply?"
+      },
+      "answer_summary": {
+        "it": "«Non entriamo in quel dettaglio».",
+        "en": "\"We're probably not going to go into that level of detail.\""
+      },
+      "directness": 1
+    },
+    {
+      "question": {
+        "it": "Perché il secondo semestre dovrebbe andare meglio?",
+        "en": "Why should the second half be better?"
+      },
+      "answer_summary": {
+        "it": "Dice che la guida tiene già conto dei rischi; sugli ordini nessun dato.",
+        "en": "Says the guide is already risk-adjusted; gives no data on orders."
+      },
+      "directness": 3
+    },
+    {
+      "question": {
+        "it": "Quanto pesano i ritardi nelle consegne?",
+        "en": "How much do shipping delays weigh?"
+      },
+      "answer_summary": {
+        "it": "Alcune centinaia di milioni di dollari di ricavi, soprattutto in Nord America.",
+        "en": "\"Several hundred million dollars\" of revenue, mostly in North America."
+      },
+      "directness": 5
+    },
+    {
+      "question": {
+        "it": "Tagliate la pubblicità: come rilancerete il marchio?",
+        "en": "You are cutting marketing: how will you revive the brand?"
+      },
+      "answer_summary": {
+        "it": "Meno campagne globali e più soldi ai singoli Paesi, attorno a gare e lanci.",
+        "en": "Fewer global campaigns and more money to individual countries, around events and launches."
+      },
+      "directness": 4
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {
+        "it": "Vendite online in Cina",
+        "en": "Online sales in China"
+      },
+      "from": {
+        "it": "oltre 2.000 punti vendita, troppo scontati",
+        "en": "over 2,000 points of sale, too promotional"
+      },
+      "to": {
+        "it": "cinque negozi ufficiali da gennaio",
+        "en": "5 flagship stores from January"
+      },
+      "note": {
+        "it": "Farà scendere ancora i ricavi nel breve.",
+        "en": "It will push revenue down further in the short term."
+      }
+    },
+    {
+      "topic": {
+        "it": "Dazi",
+        "en": "Tariffs"
+      },
+      "from": {
+        "it": "già considerati nei piani",
+        "en": "already in the plans"
+      },
+      "to": {
+        "it": "una pressione in più a fine anno fiscale",
+        "en": "extra pressure late in the fiscal year"
+      },
+      "note": {
+        "it": "Dice che la guida li assorbe.",
+        "en": "It says the guide absorbs them."
+      }
+    },
+    {
+      "topic": {
+        "it": "Modo di presentare i conti",
+        "en": "How results are reported"
+      },
+      "from": {
+        "it": "per area geografica",
+        "en": "by geography"
+      },
+      "to": {
+        "it": "anche per sport, abbigliamento e Jordan",
+        "en": "also by performance, sportswear and Jordan"
+      },
+      "note": {
+        "it": "Sport fermo, abbigliamento −16%, Jordan −13%.",
+        "en": "Performance flat, Sportswear down 16%, Jordan down 13%."
+      }
+    },
+    {
+      "topic": {
+        "it": "Scarpe da gara",
+        "en": "Racing shoes"
+      },
+      "from": {
+        "it": "un solo modello di punta",
+        "en": "one flagship model"
+      },
+      "to": {
+        "it": "quattro, per distanze diverse",
+        "en": "4, for different distances"
+      },
+      "note": {
+        "it": "Una ha vinto la maratona di New York.",
+        "en": "One of them won the New York City Marathon."
+      }
+    }
+  ],
+  "dictionary": {
+    "w": 6962,
+    "p": 143,
+    "n": 59,
+    "u": 51
+  },
+  "file": "NKE_2027Q2.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}

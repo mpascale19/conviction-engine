@@ -1229,6 +1229,33 @@ open(os.path.join(_xd, "AAA_2026Q3.json"), "w").write("{}")
 check("le call già estratte in input/extracted si riconoscono dal nome del file",
       TR.extracted_pairs(_xd, _cards, {"AAA": 12}) == {("AAA", "2026-10-20")})
 
+# un pacchetto scaduto prima dell'estrazione: le sue call tornano in coda (25 dicembre 2026)
+_A, _B, _C, _D = (("AAA", "2026-10-20"), ("BBB", "2026-10-28"), ("CCC", "2026-10-30"), ("AAA", "2026-07-21"))
+_all = {_A, _B, _C, _D}
+_ls = {"done": [list(x) for x in (_A, _B, _C)]}
+_go, _wa = TR.lost(_ls, {_B}, _all, today=date(2026, 12, 30))
+check("senza data vale l'ordine: persa la call saltata, in attesa quella arrivata dopo l'ultima estratta",
+      _go == [_A] and [x[:2] for x in _wa] == [_C] and _ls["done"] == [list(_B), list(_C)]
+      and _ls["again"] == {"AAA|2026-10-20": 1} and _ls["got"] == {"CCC|2026-10-30": ["2026-12-30", ""]}, (_go, _wa, _ls))
+check("e la call persa si richiede",
+      _A in TR.wanted(_idx, _cards, {tuple(x) for x in _ls["done"]}, per_company=2, today=date(2026, 12, 30)))
+_ls = {"done": [list(_A), list(_B)], "got": {"AAA|2026-10-20": ["2026-12-30", "80"], "BBB|2026-10-28": ["2026-12-31", "84"]}}
+check(f"con la data si aspettano {TR.WAIT_DAYS} giorni",
+      TR.lost(_ls, set(), _all, today=date(2027, 1, 4)) == ([], [(*_A, "2026-12-30", "80"), (*_B, "2026-12-31", "84")]))
+_go, _wa = TR.lost(_ls, {_B}, _all, today=date(2027, 1, 5))
+check("poi la call è persa e la sua data si dimentica", _go == [_A] and not _wa and "AAA|2026-10-20" not in _ls["got"], _ls)
+_ls = {"done": [list(_A)], "again": {"AAA|2026-10-20": TR.AGAIN}}
+check(f"dopo {TR.AGAIN} volte non si richiede più",
+      TR.lost(_ls, {_B}, _all, today=date(2027, 2, 1)) == ([], []) and _ls["done"] == [list(_A)])
+_ls = {"done": [["ZZZ", "2026-10-01"], list(_B)]}
+check("un'azienda uscita dall'elenco non conta come persa",
+      TR.lost(_ls, {_B}, _all, today=date(2027, 2, 1)) == ([], []) and len(_ls["done"]) == 2)
+_ll = TR.lost_log([_A], [(*_B, "2026-12-29", "78"), (*_C, "2026-12-29", "78"), (*_D, "2026-12-30", "")])
+check("il riepilogo dice quali call tornano in coda e quale pacchetto manca",
+      len(_ll) == 3 and _ll[0].startswith("PERSE AAA (2026-10-20)") and "trascrizioni-78, 2026-12-29: BBB, CCC (2)" in _ll[1]
+      and _ll[2].startswith("ATTESA 2026-12-30: AAA (1)"), _ll)
+check("niente da dire, niente righe", TR.lost_log([], []) == [])
+
 check("una trascrizione di Alpha Vantage diventa una lista di interventi",
       TR.parse_av({"symbol": "AAA", "quarter": "2026Q3", "transcript": [
           {"speaker": "Jane Doe", "title": "CEO", "content": "We raised guidance.", "sentiment": "0.7"},

@@ -1,0 +1,218 @@
+{
+  "ticker": "RGEN",
+  "quarter": "T3 '26",
+  "call_date": "2026-10-27",
+  "tone": 80,
+  "tone_why": {
+    "it": "Trimestre record e guida alzata per questo fornitore di strumenti per produrre farmaci biologici: ricavi 209 milioni, +12,5% organico, utile per azione +15%. Volano proteine, colonne e analisi; la filtrazione cala dell'11%, per frenate attese di alcuni clienti e perché le macchine ordinate adesso si consegnano nel 2027. L'acquisizione di BioLife, appena chiusa, porterà i ricavi oltre il miliardo l'anno prossimo. Il tono è entusiasta, ma il capo ammette che i grandi investimenti delle aziende farmaceutiche arrivano con quasi un anno di ritardo.",
+    "en": "A record quarter and higher guidance for this supplier of tools for making biological drugs: revenue of $209 million, up 12.5% organically, EPS up 15%. Proteins, columns and analytics are flying; filtration fell 11%, on expected declines at some customers and because machines ordered now will be delivered in 2027. The BioLife acquisition, just closed, will take revenue past $1 billion next year. The tone is enthusiastic, but the CEO admits that drugmakers' big investments are coming nine to 12 months later than he expected."
+  },
+  "guidance": [
+    {
+      "metric": {
+        "it": "Ricavi 2026",
+        "en": "2026 revenue"
+      },
+      "value": {
+        "it": "844–852 milioni di dollari, con 24 da BioLife",
+        "en": "$844–852 million, with $24 million from BioLife"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Crescita organica 2026",
+        "en": "2026 organic growth"
+      },
+      "value": {
+        "it": "12–13%, mezzo punto in più al centro",
+        "en": "12–13%, half a point more at the midpoint"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Utile operativo rettificato 2026",
+        "en": "2026 adjusted operating income"
+      },
+      "value": {
+        "it": "135–139 milioni di dollari",
+        "en": "$135–139 million"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Utile per azione rettificato 2026",
+        "en": "2026 adjusted EPS"
+      },
+      "value": {
+        "it": "2,05–2,09 $, un centesimo in più al centro",
+        "en": "$2.05–2.09, one cent more at the midpoint"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Ricavi dalla filtrazione 2026",
+        "en": "2026 filtration revenue"
+      },
+      "value": {
+        "it": "fermi o in lieve calo",
+        "en": "flat to slightly down"
+      },
+      "direction": "ridotta"
+    },
+    {
+      "metric": {
+        "it": "Ricavi 2027",
+        "en": "2027 revenue"
+      },
+      "value": {
+        "it": "oltre 1 miliardo di dollari, almeno +25% con BioLife",
+        "en": "more than $1 billion, at least +25% with BioLife"
+      },
+      "direction": "prima"
+    }
+  ],
+  "qa": [
+    {
+      "question": {
+        "it": "Se gli ordini di macchine sono ai massimi, perché i ricavi calano?",
+        "en": "If equipment orders are at a high, why is revenue falling?"
+      },
+      "answer_summary": {
+        "it": "I clienti vogliono le consegne nel 2027; decidono ancora lentamente.",
+        "en": "Customers want delivery in 2027; they are still slow to decide."
+      },
+      "directness": 5
+    },
+    {
+      "question": {
+        "it": "Quanto crescerete nel 2027 senza BioLife?",
+        "en": "How much will you grow in 2027 without BioLife?"
+      },
+      "answer_summary": {
+        "it": "Nessuna guida: ripete solo che vuole battere il mercato di oltre 5 punti.",
+        "en": "No guidance: only repeats that it aims to beat the market by more than 500 basis points."
+      },
+      "directness": 3
+    },
+    {
+      "question": {
+        "it": "Le nuove fabbriche negli Stati Uniti portano già ordini?",
+        "en": "Are new U.S. plants already bringing orders?"
+      },
+      "answer_summary": {
+        "it": "Pochi: è tutto in ritardo di 9–12 mesi, consegne soprattutto dal 2028.",
+        "en": "Few: everything is nine to 12 months late, with deliveries mostly from 2028."
+      },
+      "directness": 5
+    },
+    {
+      "question": {
+        "it": "BioLife cresce ancora del 20%?",
+        "en": "Is BioLife still growing 20%?"
+      },
+      "answer_summary": {
+        "it": "Non lo conferma: la possiede da soli 20 giorni.",
+        "en": "Does not confirm: it has owned it for only about 20 days."
+      },
+      "directness": 3
+    },
+    {
+      "question": {
+        "it": "Le proteine possono crescere ancora del 40%?",
+        "en": "Can proteins grow 40% again?"
+      },
+      "answer_summary": {
+        "it": "Vendite irregolari: il quarto trimestre sarà più difficile.",
+        "en": "Sales are lumpy: the fourth quarter will be more challenging."
+      },
+      "directness": 4
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {
+        "it": "Macchine",
+        "en": "Equipment"
+      },
+      "from": {
+        "it": "ricavi ancora in calo",
+        "en": "revenue still declining"
+      },
+      "to": {
+        "it": "ordini ai massimi da cinque anni",
+        "en": "orders at a five-year high"
+      },
+      "note": {
+        "it": "Il «rubinetto», dice, è aperto al 5–10%.",
+        "en": "The \"tap\", it says, is 5% or 10% open."
+      }
+    },
+    {
+      "topic": {
+        "it": "Proteine",
+        "en": "Proteins"
+      },
+      "from": {
+        "it": "pochi anni fa, fornitore di tre sole aziende",
+        "en": "a supplier to just three companies a few years ago"
+      },
+      "to": {
+        "it": "anche prodotti propri, +34% da inizio anno",
+        "en": "its own products too, up 34% year to date"
+      },
+      "note": {
+        "it": "Il quarto trimestre sarà più difficile.",
+        "en": "The fourth quarter will be more challenging."
+      }
+    },
+    {
+      "topic": {
+        "it": "Strumenti di analisi in linea",
+        "en": "In-line analytics"
+      },
+      "from": {
+        "it": "su un sistema su quattro o cinque",
+        "en": "on one system in four or five"
+      },
+      "to": {
+        "it": "sul 75–80% dei sistemi venduti",
+        "en": "on 75% to 80% of systems sold"
+      },
+      "note": {
+        "it": "Li distingue dai concorrenti.",
+        "en": "It sets it apart from rivals."
+      }
+    },
+    {
+      "topic": {
+        "it": "Cina",
+        "en": "China"
+      },
+      "from": {
+        "it": "un mercato da riconquistare",
+        "en": "a market to win back"
+      },
+      "to": {
+        "it": "oltre +40% nel trimestre",
+        "en": "more than +40% in the quarter"
+      },
+      "note": {
+        "it": "Il governo punta sulle biotecnologie.",
+        "en": "The government is betting on biotech."
+      }
+    }
+  ],
+  "dictionary": {
+    "w": 8299,
+    "p": 216,
+    "n": 65,
+    "u": 89
+  },
+  "file": "RGEN_2026Q3.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}

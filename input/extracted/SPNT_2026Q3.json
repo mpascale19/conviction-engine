@@ -1,0 +1,196 @@
+{
+  "ticker": "SPNT",
+  "quarter": "T3 '26",
+  "call_date": "2026-11-05",
+  "tone": 77,
+  "tone_why": {
+    "it": "Un altro trimestre sopra gli obiettivi per questo assicuratore specializzato: rendimento sul capitale del 17,6%, contro un traguardo del 12–15%, e utile per azione +19%. La notizia è la cessione dei vecchi contratti, quelli firmati prima del 2023: costa circa 60 milioni ma libera oltre 200 milioni di capitale e «chiude il capitolo». Il tono è orgoglioso. Restano due ombre: la concorrenza sui prezzi nella riassicurazione e poche indicazioni sul 2027.",
+    "en": "Another quarter above target for this specialty insurer: a 17.6% return on equity against a 12–15% goal, and EPS up 19%. The news is the transfer of old contracts written before 2023: it costs about $60 million but frees more than $200 million of capital and lets it \"close the chapter\". The tone is proud. Two shadows remain: price competition in reinsurance and few details on 2027."
+  },
+  "guidance": [
+    {
+      "metric": {
+        "it": "Rendimento del capitale lungo il ciclo",
+        "en": "Return on equity across the cycle"
+      },
+      "value": {
+        "it": "12–15%, con la fiducia di fare meglio",
+        "en": "12–15%, with confidence of doing better"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Premi di infortuni e salute T4 2026",
+        "en": "Q4 2026 accident and health premiums"
+      },
+      "value": {
+        "it": "di nuovo in crescita, a una cifra bassa",
+        "en": "back to low-single-digit growth"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Premi degli altri rami T4 2026",
+        "en": "Q4 2026 premiums in the other lines"
+      },
+      "value": {
+        "it": "poco sotto un anno fa, poi crescita nel 2027",
+        "en": "modestly lower than a year ago, then growth in 2027"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Capitale liberato dalla cessione",
+        "en": "Capital freed by the transfer"
+      },
+      "value": {
+        "it": "oltre 200 milioni di dollari, a un costo iniziale di circa 60",
+        "en": "over $200 million, at an initial cost of about $60 million"
+      },
+      "direction": "prima"
+    }
+  ],
+  "qa": [
+    {
+      "question": {
+        "it": "Perché avete lasciato un grande programma internazionale?",
+        "en": "Why did you leave a large international program?"
+      },
+      "answer_summary": {
+        "it": "Non rendeva abbastanza nonostante le correzioni; dice che pesa poco.",
+        "en": "It was not performing despite corrective action; says it is \"not really a huge deal\"."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Quando si chiude la cessione dei vecchi contratti?",
+        "en": "When does the transfer of old contracts close?"
+      },
+      "answer_summary": {
+        "it": "Dipende dalle autorità: spera nel quarto trimestre, può slittare al primo.",
+        "en": "It depends on regulators: hopes for the fourth quarter, may slip to the first."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Quanto cresceranno i premi nel 2027?",
+        "en": "How much will premiums grow in 2027?"
+      },
+      "answer_summary": {
+        "it": "Trattative incoraggianti in vari rami, riassicurazione più dura; numeri a inizio anno.",
+        "en": "An encouraging pipeline in several lines, tougher reinsurance; numbers early next year."
+      },
+      "directness": 3
+    },
+    {
+      "question": {
+        "it": "I rialzi del 20% bastano a coprire i costi sanitari?",
+        "en": "Are 20% price increases enough to cover medical costs?"
+      },
+      "answer_summary": {
+        "it": "Preferisce non dire troppo: ne riparla a fine anno.",
+        "en": "Is \"a bit reticent to say too much\": will come back to it at year-end."
+      },
+      "directness": 2
+    },
+    {
+      "question": {
+        "it": "Sposterete la sede dalle Bermuda?",
+        "en": "Will you move out of Bermuda?"
+      },
+      "answer_summary": {
+        "it": "Non entra nei dettagli; per ora la struttura va bene così.",
+        "en": "Will not go into details; happy with the structure for now."
+      },
+      "directness": 2
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {
+        "it": "Identità dell'azienda",
+        "en": "Company identity"
+      },
+      "from": {
+        "it": "riassicuratore delle Bermuda",
+        "en": "a Bermudian reinsurer"
+      },
+      "to": {
+        "it": "assicuratore specializzato",
+        "en": "a specialty insurer"
+      },
+      "note": {
+        "it": "Cambia anche il modo di presentare i conti.",
+        "en": "It is changing how it reports results too."
+      }
+    },
+    {
+      "topic": {
+        "it": "Vecchi contratti",
+        "en": "Legacy contracts"
+      },
+      "from": {
+        "it": "perdite che riaffioravano, 60 milioni di dollari dal 2024",
+        "en": "recurring losses, $60 million since 2024"
+      },
+      "to": {
+        "it": "ceduti quasi per intero",
+        "en": "transferred almost entirely"
+      },
+      "note": {
+        "it": "Serve ancora il via libera delle autorità.",
+        "en": "Regulatory approval is still needed."
+      }
+    },
+    {
+      "topic": {
+        "it": "Riassicurazione",
+        "en": "Reinsurance"
+      },
+      "from": {
+        "it": "premi in calo per scelta",
+        "en": "premiums shrinking by choice"
+      },
+      "to": {
+        "it": "+3% nel trimestre, solo dove rende",
+        "en": "+3% in the quarter, only where it pays"
+      },
+      "note": {
+        "it": "Le catastrofi naturali pesano ormai circa il 4%.",
+        "en": "Property catastrophe is now only about 4%."
+      }
+    },
+    {
+      "topic": {
+        "it": "Riacquisto di azioni",
+        "en": "Share buybacks"
+      },
+      "from": {
+        "it": "sospeso durante la trattativa",
+        "en": "on hold during the deal talks"
+      },
+      "to": {
+        "it": "ripreso, con 74 milioni di dollari disponibili",
+        "en": "resuming, with $74 million available"
+      },
+      "note": {
+        "it": "Conta di usarne gran parte entro l'anno.",
+        "en": "It expects to use most of it by year-end."
+      }
+    }
+  ],
+  "dictionary": {
+    "w": 7676,
+    "p": 175,
+    "n": 100,
+    "u": 81
+  },
+  "file": "SPNT_2026Q3.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}

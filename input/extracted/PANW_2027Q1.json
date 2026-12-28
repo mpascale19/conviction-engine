@@ -1,0 +1,207 @@
+{
+  "ticker": "PANW",
+  "quarter": "T1 '27 (anno fiscale)",
+  "call_date": "2026-11-18",
+  "tone": 85,
+  "tone_why": {
+    "it": "Trimestre sopra la guida su ogni voce e previsioni alzate per il leader della sicurezza informatica: ricavi +39%, abbonamenti di nuova generazione +66%. Arora descrive un mondo in cui l'IA trova falle più in fretta di quanto le aziende le chiudano, e i clienti spendono anche dai fondi d'emergenza. Il tono è trionfale. La novità divide: 4,5 miliardi in azioni per Applied Compute, che addestra modelli di IA, un mestiere nuovo che per due anni abbasserà il margine. Sulla mancanza d'esperienza scherza.",
+    "en": "A quarter above guidance on every line and higher forecasts for the cybersecurity leader: revenue up 39%, next-generation subscriptions up 66%. Arora describes a world where AI finds flaws faster than companies can fix them, and customers are even spending \"emergency funds\". The tone is triumphant. The big news divides opinion: $4.5 billion in stock for Applied Compute, which trains AI models, a new trade that will lower margins for two years. On the lack of experience he jokes."
+  },
+  "guidance": [
+    {
+      "metric": {
+        "it": "Ricavi 2027",
+        "en": "2027 revenue"
+      },
+      "value": {
+        "it": "14,52–14,57 miliardi di dollari, +26–27%",
+        "en": "$14.52–14.57 billion, +26–27%"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Abbonamenti di nuova generazione a fine 2027",
+        "en": "Next-generation subscriptions at the end of 2027"
+      },
+      "value": {
+        "it": "11,475–11,52 miliardi di dollari l'anno",
+        "en": "$11.475–11.52 billion a year"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Utile per azione rettificato 2027",
+        "en": "2027 adjusted EPS"
+      },
+      "value": {
+        "it": "4,26–4,30 $",
+        "en": "$4.26–4.30"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Margine operativo rettificato 2027",
+        "en": "2027 adjusted operating margin"
+      },
+      "value": {
+        "it": "29,5%, esclusa l'acquisizione",
+        "en": "29.5%, excluding the acquisition"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Margine operativo dopo l'acquisizione",
+        "en": "Operating margin after the acquisition"
+      },
+      "value": {
+        "it": "fino a 1 punto in meno nel 2027 e 2 nel 2028",
+        "en": "up to 100 basis points less in 2027 and 200 in 2028"
+      },
+      "direction": "prima"
+    }
+  ],
+  "qa": [
+    {
+      "question": {
+        "it": "Quanto durerà la corsa a cercare falle con l'IA?",
+        "en": "How long will the rush to hunt flaws with AI last?"
+      },
+      "answer_summary": {
+        "it": "Altri 12–18 mesi; poi, fra circa due anni, sarà dentro le piattaforme.",
+        "en": "Another 12 to 18 months; then, about two years out, it will be part of the platforms."
+      },
+      "directness": 5
+    },
+    {
+      "question": {
+        "it": "La domanda di firewall è un ciclo o qualcosa di duraturo?",
+        "en": "Is firewall demand cyclical or lasting?"
+      },
+      "answer_summary": {
+        "it": "Tutti e due, compresi acquisti anticipati per i rincari; durerà almeno 12 mesi.",
+        "en": "Both, including purchases brought forward by price rises; it lasts at least 12 months."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Con Applied Compute diventate concorrenti dei vostri clienti?",
+        "en": "With Applied Compute, do you become a rival to your customers?"
+      },
+      "answer_summary": {
+        "it": "Non risponde sul punto: spiega perché serve saper addestrare i modelli.",
+        "en": "Does not address the point: explains why it needs to know how to train models."
+      },
+      "directness": 2
+    },
+    {
+      "question": {
+        "it": "Che esperienza avete nei centri di calcolo?",
+        "en": "What experience do you have in compute?"
+      },
+      "answer_summary": {
+        "it": "Scherza sul non averne; per ora userà capacità affittata.",
+        "en": "Jokes about having none; for now it will use rented capacity."
+      },
+      "directness": 3
+    },
+    {
+      "question": {
+        "it": "Fate già pagare il traffico degli agenti?",
+        "en": "Do you already charge for agent traffic?"
+      },
+      "answer_summary": {
+        "it": "Non ancora: servono altri sei o nove mesi.",
+        "en": "Not yet: it is still six to nine months out."
+      },
+      "directness": 5
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {
+        "it": "Attacchi con l'IA",
+        "en": "AI-powered attacks"
+      },
+      "from": {
+        "it": "una previsione di sei mesi fa",
+        "en": "a prediction made six months ago"
+      },
+      "to": {
+        "it": "una realtà: vulnerabilità gravi quasi sette volte la media del 2025",
+        "en": "a reality: severe flaws at nearly seven times last year's average"
+      },
+      "note": {
+        "it": "Le correzioni affrettate causano blackout.",
+        "en": "Rushed patches are causing outages."
+      }
+    },
+    {
+      "topic": {
+        "it": "Come si paga",
+        "en": "How customers pay"
+      },
+      "from": {
+        "it": "per utente",
+        "en": "per user"
+      },
+      "to": {
+        "it": "per volume di traffico e di token",
+        "en": "by volume of traffic and tokens"
+      },
+      "note": {
+        "it": "Così cresce insieme all'uso dell'IA.",
+        "en": "That way it grows with AI use."
+      }
+    },
+    {
+      "topic": {
+        "it": "Investimenti",
+        "en": "Capital spending"
+      },
+      "from": {
+        "it": "pochi impianti propri",
+        "en": "few facilities of its own"
+      },
+      "to": {
+        "it": "meno di 3 miliardi di dollari fino al 2030 per centri di calcolo",
+        "en": "less than $3 billion through 2030 on compute"
+      },
+      "note": {
+        "it": "Dice di voler restare «leggera».",
+        "en": "It says it will remain \"capital-light\"."
+      }
+    },
+    {
+      "topic": {
+        "it": "Clienti sulla piattaforma unica",
+        "en": "Customers on the single platform"
+      },
+      "from": {
+        "it": "acquisti di singoli prodotti",
+        "en": "buying single products"
+      },
+      "to": {
+        "it": "170 nuovi passaggi, record per un primo trimestre",
+        "en": "170 new conversions, a record for a first quarter"
+      },
+      "note": {
+        "it": "Valgono due terzi degli abbonamenti.",
+        "en": "They make up two-thirds of subscriptions."
+      }
+    }
+  ],
+  "dictionary": {
+    "w": 9364,
+    "p": 97,
+    "n": 107,
+    "u": 78
+  },
+  "file": "PANW_2027Q1.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}

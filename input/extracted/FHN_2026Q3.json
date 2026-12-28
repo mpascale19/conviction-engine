@@ -1,0 +1,207 @@
+{
+  "ticker": "FHN",
+  "quarter": "T3 '26",
+  "call_date": "2026-10-15",
+  "tone": 64,
+  "tone_why": {
+    "it": "Un trimestre di svolta più che di crescita per questa banca del Sud degli Stati Uniti. Vende 4,5 miliardi di mutui a basso rendimento, con uno sconto di circa il 10%, per fare spazio a clienti più redditizi: nel 2027 l'utile per azione dovrebbe salire di circa il 4%, di più se quei soldi tornano in prestiti. I conti del trimestre sono piatti, la guida sui ricavi 2026 scende. Il tono è fiducioso ma sulla difensiva: molte domande chiedono perché proprio adesso.",
+    "en": "More a turning point than a growth quarter for this bank in the U.S. South. It is selling $4.5 billion of low-yielding mortgages, at a discount of about 10%, to make room for more profitable clients: EPS should rise about 4% in 2027, more if that money goes back into loans. The quarter's numbers are flat and the 2026 revenue outlook is lowered. The tone is confident but defensive: many questions ask why now."
+  },
+  "guidance": [
+    {
+      "metric": {
+        "it": "Utile per azione 2027 dalla vendita dei mutui",
+        "en": "2027 EPS lift from the mortgage sale"
+      },
+      "value": {
+        "it": "circa +4%, senza contare i nuovi prestiti",
+        "en": "about +4%, before any new lending"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Margine di interesse",
+        "en": "Net interest margin"
+      },
+      "value": {
+        "it": "verso il 3,50% e oltre (3,48% nel T3)",
+        "en": "into the 3.50s (3.48% in Q3)"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Ricavi 2026",
+        "en": "2026 revenue"
+      },
+      "value": {
+        "it": "previsione abbassata: il T4 dell'anno scorso era stato molto forte",
+        "en": "outlook lowered: last year's Q4 was very strong"
+      },
+      "direction": "ridotta"
+    },
+    {
+      "metric": {
+        "it": "Costi 2026",
+        "en": "2026 expenses"
+      },
+      "value": {
+        "it": "invariati sull'anno",
+        "en": "flat for the year"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Rialzi dei tassi passati ai depositi",
+        "en": "Rate hikes passed on to deposits"
+      },
+      "value": {
+        "it": "circa il 60%",
+        "en": "about 60%"
+      },
+      "direction": "prima"
+    }
+  ],
+  "qa": [
+    {
+      "question": {
+        "it": "Perché vendere i mutui proprio adesso?",
+        "en": "Why sell the mortgages now?"
+      },
+      "answer_summary": {
+        "it": "Perché i tassi salgono e quei clienti avevano solo il mutuo, che rende il 3,85%.",
+        "en": "Because rates are rising and those clients had only a mortgage, yielding 3.85%."
+      },
+      "directness": 5
+    },
+    {
+      "question": {
+        "it": "Quanto dei 4,5 miliardi tornerà in prestiti?",
+        "en": "How much of the $4.5 billion will go back into loans?"
+      },
+      "answer_summary": {
+        "it": "Circa la metà in due o tre anni, se l'economia lo permette.",
+        "en": "About half over two to three years, if the economy allows."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Perché abbassate la previsione sui ricavi?",
+        "en": "Why cut the revenue outlook?"
+      },
+      "answer_summary": {
+        "it": "Il quarto trimestre 2025 fu molto forte nei prestiti a chi eroga mutui e nelle obbligazioni; non si ripeterà.",
+        "en": "Late 2025 was very strong in mortgage warehouse lending and fixed income; it will not repeat."
+      },
+      "directness": 5
+    },
+    {
+      "question": {
+        "it": "Con più liquidità non potete pagare meno i depositi?",
+        "en": "With more liquidity, can you not pay less for deposits?"
+      },
+      "answer_summary": {
+        "it": "È una stima iniziale, poco sotto il ciclo scorso; la concorrenza è un'incognita.",
+        "en": "It is an early guess, slightly below the last cycle; competition is an unknown."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "La vendita dice qualcosa sulla volontà di restare indipendenti?",
+        "en": "Does the sale say anything about staying independent?"
+      },
+      "answer_summary": {
+        "it": "Risposta generica: aumenta le opzioni e la banca lavora per il lungo periodo.",
+        "en": "A generic answer: it increases optionality and the bank is run for the long term."
+      },
+      "directness": 2
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {
+        "it": "Mutui in bilancio",
+        "en": "Mortgages on the books"
+      },
+      "from": {
+        "it": "clienti da legare col tempo",
+        "en": "clients to win over with time"
+      },
+      "to": {
+        "it": "venduti, perché il rapporto non si è approfondito",
+        "en": "sold, because the relationship never deepened"
+      },
+      "note": {
+        "it": "Contano solo i clienti completi.",
+        "en": "Only full relationships count."
+      }
+    },
+    {
+      "topic": {
+        "it": "Acquisizioni",
+        "en": "Acquisitions"
+      },
+      "from": {
+        "it": "una piccola banca per avere più depositi",
+        "en": "a small bank for extra liquidity"
+      },
+      "to": {
+        "it": "molto meno prioritarie",
+        "en": "significantly less of a priority"
+      },
+      "note": {
+        "it": "La vendita dei mutui risolve lo stesso problema.",
+        "en": "The mortgage sale solves the same problem."
+      }
+    },
+    {
+      "topic": {
+        "it": "Tassi",
+        "en": "Rates"
+      },
+      "from": {
+        "it": "attesi in discesa",
+        "en": "expected to fall"
+      },
+      "to": {
+        "it": "fermi o in salita",
+        "en": "flat to up"
+      },
+      "note": {
+        "it": "La banca ora ci guadagna di più se salgono.",
+        "en": "The bank now gains more if they rise."
+      }
+    },
+    {
+      "topic": {
+        "it": "Crescita dei prestiti",
+        "en": "Loan growth"
+      },
+      "from": {
+        "it": "legata alla raccolta di depositi",
+        "en": "tied to deposit gathering"
+      },
+      "to": {
+        "it": "più libera, con prestiti all'88% dei depositi",
+        "en": "freer, with loans at 88% of deposits"
+      },
+      "note": {
+        "it": "È lo spazio creato dalla vendita.",
+        "en": "This is the room the sale creates."
+      }
+    }
+  ],
+  "dictionary": {
+    "w": 10167,
+    "p": 150,
+    "n": 82,
+    "u": 92
+  },
+  "file": "FHN_2026Q3.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}

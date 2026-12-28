@@ -1,0 +1,207 @@
+{
+  "ticker": "TRGP",
+  "quarter": "T3 '26",
+  "call_date": "2026-11-05",
+  "tone": 82,
+  "tone_why": {
+    "it": "Volumi record e guida alzata per questa società che raccoglie, trasporta ed esporta gas e liquidi del Texas: nel 2026 l'EBITDA sarà di almeno 6 miliardi, oltre un miliardo più del 2025. Un accordo di vent'anni con ExxonMobil allunga la crescita, che il management vede «a due cifre» per anni, e il dividendo salirà del 20%. Il trimestre in sé è del 6% sotto il precedente. Il tono è molto fiducioso, ma sulle cifre del 2027 rimanda a febbraio.",
+    "en": "Record volumes and higher guidance for this company that gathers, moves and exports Texas gas and liquids: 2026 EBITDA will be at least $6 billion, over $1 billion more than 2025. A 20-year agreement with ExxonMobil extends growth that management sees at \"double-digit\" rates for years, and the dividend will rise 20%. The quarter itself came in 6% below the previous one. The tone is very confident, but for 2027 figures it points to February."
+  },
+  "guidance": [
+    {
+      "metric": {
+        "it": "EBITDA rettificato 2026",
+        "en": "2026 adjusted EBITDA"
+      },
+      "value": {
+        "it": "almeno 6 miliardi di dollari, oltre +21%",
+        "en": "at least $6 billion, more than +21%"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Volumi del Permiano 2027",
+        "en": "2027 Permian volumes"
+      },
+      "value": {
+        "it": "crescita simile al 2026, poi anni a due cifre",
+        "en": "growth similar to 2026, then years of double digits"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Dividendo 2027",
+        "en": "2027 dividend"
+      },
+      "value": {
+        "it": "6 $ per azione, +20%",
+        "en": "$6 per share, +20%"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Cassa libera",
+        "en": "Free cash flow"
+      },
+      "value": {
+        "it": "in forte crescita dal 2028, dopo i grandi cantieri",
+        "en": "growing meaningfully from 2028, after the big projects"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Debito netto sull'EBITDA",
+        "en": "Net debt to EBITDA"
+      },
+      "value": {
+        "it": "3–4 volte (3,4 ora)",
+        "en": "3x to 4x (3.4x now)"
+      },
+      "direction": "confermata"
+    }
+  ],
+  "qa": [
+    {
+      "question": {
+        "it": "Quali sconti avete fatto a Exxon?",
+        "en": "What concessions did you make to Exxon?"
+      },
+      "answer_summary": {
+        "it": "Ammette che ha «trattato duramente»; dice che il rendimento resta buono, senza numeri.",
+        "en": "Admits it \"drove a hard bargain\"; says returns are still attractive, without numbers."
+      },
+      "directness": 3
+    },
+    {
+      "question": {
+        "it": "A che prezzo del petrolio la crescita si ferma?",
+        "en": "At what oil price does growth stop?"
+      },
+      "answer_summary": {
+        "it": "Regge a 90, 80, 70 e anche 60 dollari; con prezzi alti va solo un po' meglio.",
+        "en": "It holds at $90, $80, $70 or even $60; higher prices only make it a bit better."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Quanto crescerà l'EBITDA nei prossimi anni?",
+        "en": "How much will EBITDA grow in the coming years?"
+      },
+      "answer_summary": {
+        "it": "Nessuna cifra prima di febbraio: suggerisce di partire dai volumi.",
+        "en": "No figure before February: suggests starting from the volumes."
+      },
+      "directness": 2
+    },
+    {
+      "question": {
+        "it": "Gli strati più profondi del Permiano sono già nei piani?",
+        "en": "Are the deeper Permian zones already in the plans?"
+      },
+      "answer_summary": {
+        "it": "Quasi per niente: i primi risultati sono buoni e li considera un di più.",
+        "en": "Hardly: early results are good and it treats them as upside."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Perché gli impianti aprono in anticipo?",
+        "en": "Why are plants opening early?"
+      },
+      "answer_summary": {
+        "it": "Date prudenti e materiali arrivati in tempo; niente di strutturale.",
+        "en": "Cautious schedules and materials that arrived on time; nothing structural."
+      },
+      "directness": 5
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {
+        "it": "Impianti di trattamento",
+        "en": "Processing plants"
+      },
+      "from": {
+        "it": "due in arrivo nel 2027 e cinque nel 2028",
+        "en": "two coming in 2027 and five in 2028"
+      },
+      "to": {
+        "it": "ordinati i pezzi per altri tre",
+        "en": "long-lead items ordered for three more"
+      },
+      "note": {
+        "it": "Serviranno fra il 2028 e l'inizio del 2029.",
+        "en": "They will be needed in 2028 or early 2029."
+      }
+    },
+    {
+      "topic": {
+        "it": "Produzione tagliata per i prezzi bassi",
+        "en": "Output curtailed by low prices"
+      },
+      "from": {
+        "it": "un freno nella prima metà dell'anno",
+        "en": "a drag in the first half"
+      },
+      "to": {
+        "it": "tornata quasi tutta sulla rete",
+        "en": "back on the system"
+      },
+      "note": {
+        "it": "Aiutano i nuovi gasdotti.",
+        "en": "New pipelines are helping."
+      }
+    },
+    {
+      "topic": {
+        "it": "Esportazioni di GPL",
+        "en": "LPG exports"
+      },
+      "from": {
+        "it": "13,7 milioni di barili al mese",
+        "en": "13.7 million barrels per month"
+      },
+      "to": {
+        "it": "circa 19 milioni dal terzo trimestre 2027",
+        "en": "about 19 million from the third quarter of 2027"
+      },
+      "note": {
+        "it": "Le interruzioni in Medio Oriente spingono la domanda.",
+        "en": "Middle East disruptions are lifting demand."
+      }
+    },
+    {
+      "topic": {
+        "it": "Squadra di vertice",
+        "en": "Leadership team"
+      },
+      "from": {
+        "it": "la direzione storica",
+        "en": "the long-standing team"
+      },
+      "to": {
+        "it": "nuovo direttore finanziario e nuovo presidente della logistica",
+        "en": "a new CFO and a new logistics president"
+      },
+      "note": {
+        "it": "In carica dal 1° settembre.",
+        "en": "In place since September 1."
+      }
+    }
+  ],
+  "dictionary": {
+    "w": 7077,
+    "p": 136,
+    "n": 19,
+    "u": 71
+  },
+  "file": "TRGP_2026Q3.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}

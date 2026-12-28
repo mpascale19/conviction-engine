@@ -1,0 +1,207 @@
+{
+  "ticker": "ROP",
+  "quarter": "T3 '26",
+  "call_date": "2026-10-22",
+  "tone": 73,
+  "tone_why": {
+    "it": "Trimestre solido e guida sull'utile alzata per questo gruppo di software specializzati: ricavi +8%, utile per azione +15% a 5,89 dollari. Quasi tutte le aziende software del gruppo hanno già un prodotto con agenti di IA: la domanda, dice il capo, ora è se si riesce a venderli su larga scala. Tornano le acquisizioni, tre per 436 milioni. Deludono i contatori d'acqua di Neptune, con ricavi in lieve calo nel semestre. Tono fiducioso, con parecchi «vedremo».",
+    "en": "A solid quarter and a higher earnings guide for this group of specialized software companies: revenue up 8%, EPS up 15% to $5.89. Almost all of its software businesses already have an AI agent product: the question, says the CEO, is now whether they can sell them at scale. Acquisitions are back, three for $436 million. Neptune's water meters disappoint, with second-half revenue slightly down. The tone is confident, with a good deal of \"wait-and-see\"."
+  },
+  "guidance": [
+    {
+      "metric": {
+        "it": "Utile per azione rettificato 2026",
+        "en": "2026 adjusted EPS"
+      },
+      "value": {
+        "it": "22,35–22,40 $, 15 centesimi in più al centro",
+        "en": "$22.35–22.40, 15 cents more at the midpoint"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Utile per azione rettificato T4 2026",
+        "en": "Q4 2026 adjusted EPS"
+      },
+      "value": {
+        "it": "5,95–6,00 $",
+        "en": "$5.95–6.00"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Crescita dei ricavi 2026",
+        "en": "2026 revenue growth"
+      },
+      "value": {
+        "it": "oltre l'8%, di cui circa il 6% organica",
+        "en": "above 8%, of which about 6% organic"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Ricavi dei contatori d'acqua, secondo semestre 2026",
+        "en": "Water meter revenue, second half of 2026"
+      },
+      "value": {
+        "it": "in lieve calo (prima in lieve crescita)",
+        "en": "slightly down (modest growth before)"
+      },
+      "direction": "ridotta"
+    },
+    {
+      "metric": {
+        "it": "Cassa libera 2026",
+        "en": "2026 free cash flow"
+      },
+      "value": {
+        "it": "almeno il 30% dei ricavi",
+        "en": "30% or more of revenue"
+      },
+      "direction": "confermata"
+    }
+  ],
+  "qa": [
+    {
+      "question": {
+        "it": "Dove l'IA porta già soldi?",
+        "en": "Where is AI already bringing in money?"
+      },
+      "answer_summary": {
+        "it": "In CentralReach vale circa il 75% dei nuovi ordini, in Aderant il 25%; le altre sono un anno indietro.",
+        "en": "At CentralReach it is about 75% of bookings, at Aderant 25%; the others are a year behind."
+      },
+      "directness": 5
+    },
+    {
+      "question": {
+        "it": "Il ritmo di fine anno vale anche per il 2027?",
+        "en": "Does the year-end pace carry into 2027?"
+      },
+      "answer_summary": {
+        "it": "Quadro «in genere costruttivo», ma la pianificazione comincia la settimana dopo.",
+        "en": "A \"generally constructive\" setup, but planning only starts the following week."
+      },
+      "directness": 3
+    },
+    {
+      "question": {
+        "it": "Deltek è a una svolta?",
+        "en": "Has Deltek reached a turning point?"
+      },
+      "answer_summary": {
+        "it": "Ordini forti, ma vuole vedere un altro trimestre.",
+        "en": "Strong bookings, but he wants to see one more quarter."
+      },
+      "directness": 3
+    },
+    {
+      "question": {
+        "it": "Perché avete fermato i riacquisti di azioni?",
+        "en": "Why did you pause buybacks?"
+      },
+      "answer_summary": {
+        "it": "Per tenersi le mani libere sulle acquisizioni; se non arrivano, riparte.",
+        "en": "To keep its hands free for acquisitions; if they do not come, buybacks resume."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Quanto è costato il ritardo negli incassi di Illumia?",
+        "en": "How much did Illumia's collection delays cost?"
+      },
+      "answer_summary": {
+        "it": "Non dà una cifra; una parte può slittare all'inizio del 2027.",
+        "en": "Gives no figure; part of it may slip into early 2027."
+      },
+      "directness": 2
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {
+        "it": "Prodotti con l'IA",
+        "en": "AI products"
+      },
+      "from": {
+        "it": "riusciamo a costruirli?",
+        "en": "can we build them?"
+      },
+      "to": {
+        "it": "riusciamo a venderli su larga scala?",
+        "en": "can we sell them at scale?"
+      },
+      "note": {
+        "it": "Per ora nessun lancio è fallito.",
+        "en": "No launch has flopped so far."
+      }
+    },
+    {
+      "topic": {
+        "it": "Acquisizioni",
+        "en": "Acquisitions"
+      },
+      "from": {
+        "it": "in pausa nei mesi scorsi",
+        "en": "on pause in recent months"
+      },
+      "to": {
+        "it": "tre nel trimestre e oltre 6 miliardi di dollari da investire in un anno",
+        "en": "three in the quarter and more than $6 billion to deploy in a year"
+      },
+      "note": {
+        "it": "Parla di «cauto ottimismo».",
+        "en": "It speaks of \"cautious optimism\"."
+      }
+    },
+    {
+      "topic": {
+        "it": "Contatori d'acqua (Neptune)",
+        "en": "Water meters (Neptune)"
+      },
+      "from": {
+        "it": "meglio del previsto nel primo semestre",
+        "en": "better than expected in the first half"
+      },
+      "to": {
+        "it": "più modelli meccanici, che rendono meno",
+        "en": "more mechanical models, which earn less"
+      },
+      "note": {
+        "it": "La chiama una fase temporanea.",
+        "en": "It calls this temporary."
+      }
+    },
+    {
+      "topic": {
+        "it": "Deltek",
+        "en": "Deltek"
+      },
+      "from": {
+        "it": "licenze comprate una volta",
+        "en": "one-time licenses"
+      },
+      "to": {
+        "it": "clienti che passano al cloud",
+        "en": "customers moving to the cloud"
+      },
+      "note": {
+        "it": "La vecchia versione non avrà più assistenza dal 2028.",
+        "en": "Support for the old version ends in 2028."
+      }
+    }
+  ],
+  "dictionary": {
+    "w": 8556,
+    "p": 160,
+    "n": 64,
+    "u": 50
+  },
+  "file": "ROP_2026Q3.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}

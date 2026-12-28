@@ -1,0 +1,196 @@
+{
+  "ticker": "REGN",
+  "quarter": "T3 '26",
+  "call_date": "2026-10-30",
+  "tone": 84,
+  "tone_why": {
+    "it": "Trimestre «eccezionale» secondo l'azienda, e i numeri aiutano: ricavi +36% a 5,1 miliardi, utile per azione +70%, record per Dupixent, Eylea HD e Libtayo. Pesa anche un fatto tecnico: per la prima volta incassa la sua parte intera degli utili con Sanofi. Gli scienziati parlano dei farmaci in arrivo con toni da svolta storica, su dati spesso di poche decine di pazienti. Quando le domande chiedono strategie e tempi di lancio, le risposte rimandano ad altri incontri.",
+    "en": "An \"exceptional quarter\", the company says, and the numbers help: revenue up 36% to $5.1 billion, EPS up 70%, records for Dupixent, Eylea HD and Libtayo. A technical factor plays a part: for the first time it books its full share of profits with Sanofi. The scientists describe upcoming drugs as historic breakthroughs, often on data from a few dozen patients. When questions turn to strategy and launch plans, the answers defer to other events."
+  },
+  "guidance": [
+    {
+      "metric": {
+        "it": "Vendite di Eylea HD negli Stati Uniti 2026",
+        "en": "2026 U.S. Eylea HD sales"
+      },
+      "value": {
+        "it": "oltre +50%, con circa +10% nel T4 sul T3",
+        "en": "more than +50%, with about +10% in Q4 over Q3"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Domanda della vecchia Eylea T4 2026",
+        "en": "Q4 2026 demand for the older Eylea"
+      },
+      "value": {
+        "it": "in calo a due cifre sul T3",
+        "en": "down in the low to mid-teens on Q3"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Pagamento iniziale da Sanofi T4 2026",
+        "en": "Upfront payment from Sanofi, Q4 2026"
+      },
+      "value": {
+        "it": "1 miliardo di dollari",
+        "en": "$1 billion"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Spesa in ricerca 2027",
+        "en": "2027 research spending"
+      },
+      "value": {
+        "it": "in aumento intorno al 15%",
+        "en": "up by a mid-teens percentage"
+      },
+      "direction": "prima"
+    }
+  ],
+  "qa": [
+    {
+      "question": {
+        "it": "Come lancerete il nuovo farmaco per la miastenia?",
+        "en": "How will you launch the new myasthenia drug?"
+      },
+      "answer_summary": {
+        "it": "«Non dirò molto sulla strategia»; assicura che la squadra è pronta.",
+        "en": "\"I am not going to say a lot about launch strategy\"; says the team is ready."
+      },
+      "directness": 2
+    },
+    {
+      "question": {
+        "it": "I nuovi anticorpi con Sanofi allargano Dupixent o lo sostituiranno?",
+        "en": "Will the new antibodies with Sanofi extend Dupixent or replace it?"
+      },
+      "answer_summary": {
+        "it": "Non risponde: non è la sede giusta.",
+        "en": "Does not answer: \"I do not think this is the format\"."
+      },
+      "directness": 1
+    },
+    {
+      "question": {
+        "it": "Diventerete più aggressivi nelle acquisizioni?",
+        "en": "Will you be more aggressive on acquisitions?"
+      },
+      "answer_summary": {
+        "it": "Aperti a tutto, ma quasi sempre preferiscono i progetti interni.",
+        "en": "Open to anything, but they almost always prefer in-house projects."
+      },
+      "directness": 3
+    },
+    {
+      "question": {
+        "it": "Troppe aree diverse non sono un rischio?",
+        "en": "Are too many different areas not a risk?"
+      },
+      "answer_summary": {
+        "it": "Ammette che la cosa li preoccupa; conta sull'esperienza con tanti specialisti.",
+        "en": "Admits it \"concerns us a lot\"; relies on experience with many kinds of specialists."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Perché il farmaco per il fegato grasso è diverso?",
+        "en": "Why is the fatty liver drug different?"
+      },
+      "answer_summary": {
+        "it": "Agisce su un gene protettivo: grasso nel fegato −70%, ma su soli 40 volontari.",
+        "en": "It targets a protective gene: liver fat down 70%, but in only 40 participants."
+      },
+      "directness": 4
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {
+        "it": "Utili condivisi con Sanofi",
+        "en": "Profits shared with Sanofi"
+      },
+      "from": {
+        "it": "in parte usati per rimborsare lo sviluppo",
+        "en": "partly used to repay development costs"
+      },
+      "to": {
+        "it": "incassati per intero",
+        "en": "booked in full"
+      },
+      "note": {
+        "it": "Fa salire l'utile più delle vendite.",
+        "en": "It lifts earnings more than sales."
+      }
+    },
+    {
+      "topic": {
+        "it": "Farmaci per la vista",
+        "en": "Eye drugs"
+      },
+      "from": {
+        "it": "la vecchia Eylea",
+        "en": "the older Eylea"
+      },
+      "to": {
+        "it": "Eylea HD, quasi due terzi delle vendite",
+        "en": "Eylea HD, nearly two-thirds of sales"
+      },
+      "note": {
+        "it": "Insieme però calano dell'1%.",
+        "en": "Together, though, they are down 1%."
+      }
+    },
+    {
+      "topic": {
+        "it": "Farmaci dopo Dupixent",
+        "en": "Drugs after Dupixent"
+      },
+      "from": {
+        "it": "un solo farmaco",
+        "en": "a single drug"
+      },
+      "to": {
+        "it": "quattro anticorpi a lunga durata, il primo ogni 3–6 mesi",
+        "en": "four long-acting antibodies, the first every 3 to 6 months"
+      },
+      "note": {
+        "it": "Costi e utili sono divisi a metà con Sanofi.",
+        "en": "Costs and profits are split equally with Sanofi."
+      }
+    },
+    {
+      "topic": {
+        "it": "Idee nuove",
+        "en": "New ideas"
+      },
+      "from": {
+        "it": "soprattutto cedute ad altri",
+        "en": "mostly licensed out"
+      },
+      "to": {
+        "it": "ora anche comprate fuori, a ogni stadio",
+        "en": "now also brought in from outside, at any stage"
+      },
+      "note": {
+        "it": "Quasi sempre, però, preferisce le proprie.",
+        "en": "It almost always prefers its own, though."
+      }
+    }
+  ],
+  "dictionary": {
+    "w": 8281,
+    "p": 198,
+    "n": 83,
+    "u": 88
+  },
+  "file": "REGN_2026Q3.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}

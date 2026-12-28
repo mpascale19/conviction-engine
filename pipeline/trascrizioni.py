@@ -38,6 +38,11 @@ utili contro le attese di al massimo `--earnings` aziende: vedi
 pipeline/alphavantage.py. Le 25 richieste della chiave sono una sola quota, e
 passano tutte da qui.
 
+Un pacchetto può scadere prima che qualcuno lo scarichi: il 25 dicembre 2026 è
+successo, e quelle call non sarebbero più state chieste. Ora una call scaricata e
+mai estratta torna in coda da sola (vedi `lost`), e il riepilogo dice quali
+pacchetti risultano ancora da estrarre.
+
 Serve la variabile d'ambiente ALPHAVANTAGE_KEY (un segreto del repository).
 """
 import argparse
@@ -54,6 +59,8 @@ PER_DAY = 25
 OUT = "trascrizioni"
 STATE = "cache-trascrizioni/scaricate.json"
 EMPTY_TRIES = 2   # dopo due risposte vuote per la stessa call si smette di chiederla
+WAIT_DAYS = 5     # il pacchetto dura tre giorni, più due per estrarlo: poi la call si dà per persa
+AGAIN = 2         # una call persa si richiede al massimo due volte
 
 
 Limit = alphavantage.Limit      # Alpha Vantage dice che le richieste di oggi sono finite
@@ -130,6 +137,58 @@ def extracted_pairs(folder, cards, fy_end):
                 if any(f"{t}_{lab}" in names for lab in labels):
                     out.add((t, e[0]))
     return out
+
+
+def lost(state, extracted, useful, today=None):
+    """Le call scaricate e mai estratte: chi torna in coda e chi aspetta ancora.
+
+    Una call in `state["done"]` non si chiede più, ma il suo pacchetto dura solo tre
+    giorni: se scade prima di essere estratto, la call resterebbe fuori per sempre.
+    Qui esce da `done`, e quindi torna in coda, quando sono passati più di WAIT_DAYS
+    giorni dallo scaricamento (`state["got"]`: giorno e numero del pacchetto), al
+    massimo AGAIN volte.
+
+    Delle call scaricate prima del 29 dicembre 2026 il giorno non è segnato. Per
+    quelle vale l'ordine di arrivo: se una call arrivata dopo è già stata estratta, il
+    pacchetto è stato saltato; altrimenti il conto dei giorni parte da oggi.
+
+    `useful` sono le call che servono ancora (vedi `wanted`): le altre non si guardano.
+    Restituisce (perse, in attesa): [(ticker, data)] e [(ticker, data, giorno, numero)].
+    """
+    today = today or date.today()
+    got, again = state.setdefault("got", {}), state.setdefault("again", {})
+    done = [tuple(x) for x in state.get("done") or []]
+    last = max((i for i, c in enumerate(done) if c in extracted), default=-1)
+    gone, waiting = [], []
+    for i, c in enumerate(done):
+        k = "|".join(c)
+        if c in extracted or c not in useful or again.get(k, 0) >= AGAIN:
+            continue
+        if k not in got and i > last:
+            got[k] = [today.isoformat(), ""]
+        if k in got and (today - date.fromisoformat(got[k][0])).days <= WAIT_DAYS:
+            waiting.append((*c, *got[k]))
+        else:
+            gone.append(c)
+            again[k] = again.get(k, 0) + 1
+            got.pop(k, None)
+    state["done"] = [list(c) for c in done if c not in set(gone)]
+    return gone, waiting
+
+
+def lost_log(gone, waiting):
+    """Le righe del riepilogo: le call tornate in coda e i pacchetti ancora da estrarre."""
+    log = []
+    if gone:
+        log.append("PERSE " + ", ".join(f"{t} ({d})" for t, d in gone) +
+                   ": scaricate e mai estratte, il pacchetto è scaduto. Tornano in coda.")
+    packs = {}
+    for t, _, day, n in waiting:
+        packs.setdefault((day, n), []).append(t)
+    for (day, n), names in sorted(packs.items()):
+        log.append(f"ATTESA {'trascrizioni-' + n + ', ' if n else ''}{day}: {', '.join(names)} "
+                   f"({len(names)}) non ancora in input/extracted")
+    return log
 
 
 # ------------------------------------------------------------------ Alpha Vantage
@@ -299,7 +358,9 @@ def main():
     fixed = refresh_fy(state, cards, ua)
     fy_end = {k: int(v) for k, v in (state.get("fy_end") or {}).items()}
     state = clean_state(state, fy_end)
-    have = {tuple(x) for x in state.get("done") or []} | extracted_pairs("input/extracted", cards, fy_end)
+    extracted = extracted_pairs("input/extracted", cards, fy_end)
+    gone, waiting = lost(state, extracted, set(wanted(index, cards, set(), a.per_company)))
+    have = {tuple(x) for x in state.get("done") or []} | extracted
     # le call che Alpha Vantage non ha: dopo EMPTY_TRIES giorni a vuoto non si chiedono più
     empty = state.setdefault("empty", {})
     have |= {tuple(k.split("|")) for k, n in empty.items() if n >= EMPTY_TRIES}
@@ -320,6 +381,8 @@ def main():
     if fixed:
         log.append("ANNO  chiusura dell'anno fiscale corretta per " + ", ".join(fixed) +
                    ": le loro call vuote si chiedono di nuovo")
+    log += lost_log(gone, waiting)
+    pack = os.environ.get("GITHUB_RUN_NUMBER", "")      # il numero del pacchetto: trascrizioni-N
     used, got = av_used, 0
     diz = calltest.load_dict()          # il tono col dizionario di ogni call arrivata (calltest.py)
     for t, day in ([] if stopped else wanted(index, cards, have, a.per_company)):
@@ -350,6 +413,7 @@ def main():
                 to_docx(os.path.join(a.out, f"{t}_{lab}.docx"), t, name, lab, day, rows)
                 diz[calltest.dict_key(t, day)] = calltest.counts_of_rows(rows)
                 state.setdefault("done", []).append([t, day])
+                state["got"][f"{t}|{day}"] = [date.today().isoformat(), pack]
                 got += 1
                 log.append(f"OK    {t} {lab} (call del {day}): {len(rows)} interventi")
             else:

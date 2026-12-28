@@ -1,0 +1,207 @@
+{
+  "ticker": "DCI",
+  "quarter": "T1 '27 (anno fiscale)",
+  "call_date": "2026-12-02",
+  "tone": 76,
+  "tone_why": {
+    "it": "Inizio d'anno fiscale sopra i piani per il produttore di filtri: vendite +10%, utile per azione +14% a 1,07 dollari e guida alzata su margine e utile. Crescono i ricambi, le scienze della vita e i filtri per i dischi dei centri dati. Due punti deboli sono dichiarati: una commessa di grandi turbine in Messico toglie un punto di margine alla divisione industriale, con il fondo nel prossimo trimestre, e l'inflazione è «più alta del previsto».",
+    "en": "A start to the fiscal year ahead of plan for the filter maker: sales up 10%, EPS up 14% to $1.07 and guidance raised on margin and earnings. Spare parts, life sciences and filters for data center disk drives are all growing. Two weak spots are stated openly: a large turbine order in Mexico takes a point of margin from the industrial division, with the low point next quarter, and inflation is \"hotter than expected\"."
+  },
+  "guidance": [
+    {
+      "metric": {
+        "it": "Utile per azione rettificato 2027",
+        "en": "2027 adjusted EPS"
+      },
+      "value": {
+        "it": "4,29–4,45 $, 7 centesimi in più",
+        "en": "$4.29–4.45, 7 cents more"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Margine operativo 2027",
+        "en": "2027 operating margin"
+      },
+      "value": {
+        "it": "16,8–17,4%, 20 punti base in più al centro",
+        "en": "16.8–17.4%, 20 basis points more at the midpoint"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Crescita delle vendite 2027",
+        "en": "2027 sales growth"
+      },
+      "value": {
+        "it": "5,5–9,5%: più prezzi e volumi, meno cambio",
+        "en": "5.5–9.5%: more pricing and volume, less currency"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Crescita delle scienze della vita 2027",
+        "en": "2027 life sciences growth"
+      },
+      "value": {
+        "it": "8–12% (da 7–11%)",
+        "en": "8–12% (from 7–11%)"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Margine operativo T2 2027",
+        "en": "Q2 2027 operating margin"
+      },
+      "value": {
+        "it": "sotto il 16,8% del T1, ma ben sopra un anno fa",
+        "en": "below Q1's 16.8%, but well above a year ago"
+      },
+      "direction": "prima"
+    }
+  ],
+  "qa": [
+    {
+      "question": {
+        "it": "L'aumento della guida è solo il buon primo trimestre?",
+        "en": "Is the raise just the strong first quarter?"
+      },
+      "answer_summary": {
+        "it": "Più o meno sì: per il resto dell'anno i prezzi più alti coprono solo l'inflazione.",
+        "en": "More or less, yes: for the rest of the year higher prices only offset inflation."
+      },
+      "directness": 5
+    },
+    {
+      "question": {
+        "it": "Quanto scenderà il margine nel secondo trimestre?",
+        "en": "How far will the margin fall in the second quarter?"
+      },
+      "answer_summary": {
+        "it": "Conferma il calo, per la stagione e perché i prezzi arrivano dopo i costi; non dà una cifra.",
+        "en": "Confirms the drop, due to seasonality and pricing that lags costs; gives no figure."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Perché non alzate la guida sui ricambi dopo un +7%?",
+        "en": "Why not raise the spare parts guide after +7%?"
+      },
+      "answer_summary": {
+        "it": "Nella seconda metà i confronti sono più difficili; lascia però capire che si può fare meglio.",
+        "en": "Comparisons get tougher in the second half; but he hints there is upside."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Quando torna normale il margine industriale?",
+        "en": "When does the industrial margin get back to normal?"
+      },
+      "answer_summary": {
+        "it": "A fine anno fiscale. Sulle turbine ci sono ancora problemi da risolvere nel prossimo trimestre.",
+        "en": "By the end of the fiscal year. On turbines there are still issues to sort out next quarter."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "L'agricoltura riparte nel 2027?",
+        "en": "Will agriculture recover in 2027?"
+      },
+      "answer_summary": {
+        "it": "Solo qualche segnale nelle macchine piccole; nella guida non c'è nessuna ripresa.",
+        "en": "Only some green shoots in small equipment; no recovery is built into guidance."
+      },
+      "directness": 5
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {
+        "it": "Inflazione",
+        "en": "Inflation"
+      },
+      "from": {
+        "it": "prezzi in aumento di 2 punti nella guida",
+        "en": "2 points of pricing in the guide"
+      },
+      "to": {
+        "it": "3 punti, per coprire costi più alti",
+        "en": "3 points, to offset higher costs"
+      },
+      "note": {
+        "it": "Pesa anche il conflitto in Medio Oriente.",
+        "en": "The conflict in the Middle East weighs too."
+      }
+    },
+    {
+      "topic": {
+        "it": "Cambio",
+        "en": "Currency"
+      },
+      "from": {
+        "it": "un aiuto dell'1%",
+        "en": "a 1% benefit"
+      },
+      "to": {
+        "it": "un freno dell'1%",
+        "en": "a 1% headwind"
+      },
+      "note": {
+        "it": "L'euro si è indebolito.",
+        "en": "The euro has weakened."
+      }
+    },
+    {
+      "topic": {
+        "it": "Impianti contro le polveri",
+        "en": "Dust collection"
+      },
+      "from": {
+        "it": "molti preventivi, pochi ordini",
+        "en": "many quotes, few orders"
+      },
+      "to": {
+        "it": "ordini e portafoglio in crescita",
+        "en": "orders and backlog growing"
+      },
+      "note": {
+        "it": "I clienti sono tornati a decidere.",
+        "en": "Customers are deciding again."
+      }
+    },
+    {
+      "topic": {
+        "it": "Stabilimento in Messico",
+        "en": "Mexico plant"
+      },
+      "from": {
+        "it": "grandi turbine su misura",
+        "en": "large custom turbines"
+      },
+      "to": {
+        "it": "turbine piccole e medie, quelle per cui è fatto",
+        "en": "small and medium turbines, what it was built for"
+      },
+      "note": {
+        "it": "La domanda per riempirlo c'è già.",
+        "en": "The demand to refill it is there."
+      }
+    }
+  ],
+  "dictionary": {
+    "w": 6534,
+    "p": 159,
+    "n": 33,
+    "u": 37
+  },
+  "file": "DCI_2027Q1.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}

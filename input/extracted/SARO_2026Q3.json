@@ -1,0 +1,207 @@
+{
+  "ticker": "SARO",
+  "quarter": "T3 '26",
+  "call_date": "2026-11-05",
+  "tone": 79,
+  "tone_why": {
+    "it": "Utili in forte crescita e guida alzata per questa rete di officine per motori d'aereo: utile per azione +30%, margine in aumento di 1,3 punti. I ricavi salgono solo del 4% perché l'azienda ha tolto dai contratti i pezzi rivenduti senza guadagno. È la prima call del nuovo amministratore delegato, molto convinto del motore LEAP e pronto a ricomprare azioni per 350 milioni subito. Il punto debole sono i componenti militari da riparare, che arrivano a rilento finché dura il conflitto in Medio Oriente.",
+    "en": "Strong earnings growth and higher guidance for this network of aircraft engine shops: EPS up 30%, margin up 130 basis points. Revenue rises only 4% because the company removed parts resold at no profit from its contracts. It is the first call for the new CEO, a strong believer in the LEAP engine and ready to buy back $350 million of shares right away. The weak spot is military component repair, held back as long as the Middle East conflict lasts."
+  },
+  "guidance": [
+    {
+      "metric": {
+        "it": "Ricavi 2026",
+        "en": "2026 revenue"
+      },
+      "value": {
+        "it": "6,525–6,645 miliardi di dollari, circa +9% (prima +6%)",
+        "en": "$6.525–6.645 billion, about +9% (+6% before)"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "EBITDA rettificato 2026",
+        "en": "2026 adjusted EBITDA"
+      },
+      "value": {
+        "it": "905–920 milioni di dollari",
+        "en": "$905–920 million"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Utile per azione rettificato 2026",
+        "en": "2026 adjusted EPS"
+      },
+      "value": {
+        "it": "1,57–1,62 $, circa +26%",
+        "en": "$1.57–1.62, about +26%"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Cassa libera 2026",
+        "en": "2026 free cash flow"
+      },
+      "value": {
+        "it": "270–300 milioni di dollari",
+        "en": "$270–300 million"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Ricavi dal motore LEAP",
+        "en": "LEAP engine revenue"
+      },
+      "value": {
+        "it": "oltre 1 miliardo di dollari l'anno entro fine decennio",
+        "en": "more than $1 billion a year by the end of the decade"
+      },
+      "direction": "confermata"
+    }
+  ],
+  "qa": [
+    {
+      "question": {
+        "it": "Il carburante caro riduce la manutenzione dei motori?",
+        "en": "Is expensive fuel reducing engine maintenance?"
+      },
+      "answer_summary": {
+        "it": "«Impatto zero»: lavoro già prenotato fino all'inizio del 2028.",
+        "en": "\"Zero impact\": work is already booked through early 2028."
+      },
+      "directness": 5
+    },
+    {
+      "question": {
+        "it": "Perché il margine sui motori scenderà a fine anno?",
+        "en": "Why will the engine margin fall at year-end?"
+      },
+      "answer_summary": {
+        "it": "Nel trimestre aveva trovato pezzi usati a buon prezzo, e crescono i programmi meno redditizi.",
+        "en": "In the quarter it found used parts at good prices, and less profitable programs are growing."
+      },
+      "directness": 5
+    },
+    {
+      "question": {
+        "it": "Quando ripartono le riparazioni militari?",
+        "en": "When will military repairs pick up again?"
+      },
+      "answer_summary": {
+        "it": "Non dà una data: dipende dalla durata del conflitto.",
+        "en": "Gives no date: it depends on how long the conflict lasts."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Quale mercato crescerà di più nel 2027?",
+        "en": "Which market will grow most in 2027?"
+      },
+      "answer_summary": {
+        "it": "Più o meno come oggi; dettagli a febbraio.",
+        "en": "Roughly as today; details in February."
+      },
+      "directness": 2
+    },
+    {
+      "question": {
+        "it": "Quanti ricavi porta la nuova licenza sui motori?",
+        "en": "How much revenue does the new engine license bring?"
+      },
+      "answer_summary": {
+        "it": "Non lo dice; dà solo l'utile, 25–30 milioni l'anno.",
+        "en": "Does not say; gives only earnings, $25 million to $30 million a year."
+      },
+      "directness": 3
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {
+        "it": "Amministratore delegato",
+        "en": "CEO"
+      },
+      "from": {
+        "it": "Russell Ford",
+        "en": "Russell Ford"
+      },
+      "to": {
+        "it": "Paul McElhinney, da ottobre",
+        "en": "Paul McElhinney, since October"
+      },
+      "note": {
+        "it": "Viene da GE, dove si occupava proprio di LEAP.",
+        "en": "He comes from GE, where he worked on LEAP."
+      }
+    },
+    {
+      "topic": {
+        "it": "Programmi LEAP e CFM56",
+        "en": "LEAP and CFM56 programs"
+      },
+      "from": {
+        "it": "in perdita per l'avviamento",
+        "en": "loss-making during ramp-up"
+      },
+      "to": {
+        "it": "in utile e in miglioramento",
+        "en": "profitable and improving"
+      },
+      "note": {
+        "it": "Spiegano circa metà del margine in più.",
+        "en": "They explain about half of the margin gain."
+      }
+    },
+    {
+      "topic": {
+        "it": "Pezzi rivenduti senza guadagno",
+        "en": "Parts resold at no profit"
+      },
+      "from": {
+        "it": "350–400 milioni di dollari da togliere nel 2026",
+        "en": "$350–400 million to remove in 2026"
+      },
+      "to": {
+        "it": "circa 300",
+        "en": "about $300 million"
+      },
+      "note": {
+        "it": "A inizio anno l'effetto è stato minimo.",
+        "en": "Early in the year the effect was minimal."
+      }
+    },
+    {
+      "topic": {
+        "it": "Uso della cassa",
+        "en": "Use of cash"
+      },
+      "from": {
+        "it": "soprattutto acquisizioni e impianti",
+        "en": "mostly acquisitions and plants"
+      },
+      "to": {
+        "it": "anche riacquisti, con oltre 1 miliardo autorizzato",
+        "en": "buybacks too, with over $1 billion authorized"
+      },
+      "note": {
+        "it": "Ritiene le azioni sottovalutate.",
+        "en": "It considers the shares undervalued."
+      }
+    }
+  ],
+  "dictionary": {
+    "w": 7585,
+    "p": 217,
+    "n": 45,
+    "u": 60
+  },
+  "file": "SARO_2026Q3.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}

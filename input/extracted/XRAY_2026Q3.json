@@ -1,0 +1,196 @@
+{
+  "ticker": "XRAY",
+  "quarter": "T3 '26",
+  "call_date": "2026-11-05",
+  "tone": 45,
+  "tone_why": {
+    "it": "Un altro taglio alla guida per il produttore di attrezzature per dentisti: ricavi −7,6%, utile per azione a 0,29 dollari e previsione annuale abbassata a 1,20–1,30. Dentro quella cifra c'è anche un beneficio contabile una tantum di 39 milioni. Il management non nasconde che i risultati non sono ancora dove dovrebbero essere, ma indica dei «germogli»: impianti economici, endodonzia e cateteri crescono. Le domande sono scettiche, le risposte sul 2027 evasive.",
+    "en": "Another guidance cut for the maker of dental equipment: revenue down 7.6%, EPS of $0.29 and a full-year forecast lowered to $1.20–1.30. That figure even includes a one-time accounting benefit of $39 million. Management does not hide that results \"are not yet where they need to be\", but points to green shoots: low-cost implants, endodontics and catheters are growing. The questions are skeptical, the answers on 2027 evasive."
+  },
+  "guidance": [
+    {
+      "metric": {
+        "it": "Utile per azione rettificato 2026",
+        "en": "2026 adjusted EPS"
+      },
+      "value": {
+        "it": "1,20–1,30 $ (da 1,40–1,50)",
+        "en": "$1.20–1.30 (from $1.40–1.50)"
+      },
+      "direction": "ridotta"
+    },
+    {
+      "metric": {
+        "it": "Ricavi 2026",
+        "en": "2026 revenue"
+      },
+      "value": {
+        "it": "circa 3,5 miliardi di dollari (da 3,5–3,6)",
+        "en": "about $3.5 billion (from $3.5–3.6 billion)"
+      },
+      "direction": "ridotta"
+    },
+    {
+      "metric": {
+        "it": "Risparmi 2026",
+        "en": "2026 savings"
+      },
+      "value": {
+        "it": "circa 120 milioni di dollari",
+        "en": "about $120 million"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Vendite negli Stati Uniti T4 2026",
+        "en": "Q4 2026 U.S. sales"
+      },
+      "value": {
+        "it": "ritorno alla crescita possibile, ma difficile",
+        "en": "a return to growth is possible, but a stretch"
+      },
+      "direction": "confermata"
+    }
+  ],
+  "qa": [
+    {
+      "question": {
+        "it": "Il beneficio di 39 milioni è dentro la guida?",
+        "en": "Is the $39 million benefit in the guidance?"
+      },
+      "answer_summary": {
+        "it": "Sì, circa 30 milioni dopo le tasse.",
+        "en": "Yes, about $30 million after tax."
+      },
+      "directness": 5
+    },
+    {
+      "question": {
+        "it": "Perché contarlo, se riguarda più anni?",
+        "en": "Why count it, if it covers several years?"
+      },
+      "answer_summary": {
+        "it": "Perché andava registrato ora; dice che altre voci lo compensano quasi tutto.",
+        "en": "Because it had to be booked now; says other items offset almost all of it."
+      },
+      "directness": 3
+    },
+    {
+      "question": {
+        "it": "Gli Stati Uniti torneranno a crescere nel quarto trimestre?",
+        "en": "Will the U.S. return to growth in the fourth quarter?"
+      },
+      "answer_summary": {
+        "it": "È l'obiettivo, ma «è una forzatura»: se non succede, sarà nel primo.",
+        "en": "It is the aim, but \"it is a stretch\": if missed, it will come in the first."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Che cosa vi aspettate nel 2027?",
+        "en": "What do you expect in 2027?"
+      },
+      "answer_summary": {
+        "it": "Non aggiunge nulla: serve ancora un mese o due di lavoro sul piano.",
+        "en": "Adds nothing: the plan needs another month or two of work."
+      },
+      "directness": 2
+    },
+    {
+      "question": {
+        "it": "Come si arriva all'utile del quarto trimestre?",
+        "en": "How do you get to the fourth-quarter earnings?"
+      },
+      "answer_summary": {
+        "it": "«Fattibile», se alcuni mercati ripartono e si vendono più attrezzature.",
+        "en": "\"Fairly doable\", if some markets pick up and more equipment is sold."
+      },
+      "directness": 3
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {
+        "it": "Venditori mancanti negli Stati Uniti",
+        "en": "U.S. sales vacancies"
+      },
+      "from": {
+        "it": "oltre il 20% dei posti",
+        "en": "more than 20% of positions"
+      },
+      "to": {
+        "it": "intorno al 5%",
+        "en": "mid-single digits"
+      },
+      "note": {
+        "it": "Meno persone lasciano l'azienda.",
+        "en": "Fewer people are leaving."
+      }
+    },
+    {
+      "topic": {
+        "it": "Endodonzia negli Stati Uniti",
+        "en": "U.S. endodontics"
+      },
+      "from": {
+        "it": "in calo da oltre un anno",
+        "en": "declining for over a year"
+      },
+      "to": {
+        "it": "+4% nel trimestre",
+        "en": "+4% in the quarter"
+      },
+      "note": {
+        "it": "È uno dei primi segnali positivi.",
+        "en": "One of the first positive signs."
+      }
+    },
+    {
+      "topic": {
+        "it": "Fase del piano",
+        "en": "Stage of the plan"
+      },
+      "from": {
+        "it": "stabilizzare l'azienda",
+        "en": "stabilizing the company"
+      },
+      "to": {
+        "it": "creare valore",
+        "en": "creating value"
+      },
+      "note": {
+        "it": "I conti non lo mostrano ancora.",
+        "en": "The numbers do not show it yet."
+      }
+    },
+    {
+      "topic": {
+        "it": "Europa e Medio Oriente",
+        "en": "Europe and the Middle East"
+      },
+      "from": {
+        "it": "attesi più forti nella guida precedente",
+        "en": "assumed stronger in the previous guide"
+      },
+      "to": {
+        "it": "la causa di circa tre quarti del taglio",
+        "en": "the cause of about three quarters of the cut"
+      },
+      "note": {
+        "it": "Pesano il conflitto e i distributori con meno scorte.",
+        "en": "The conflict and leaner dealer stocks weigh."
+      }
+    }
+  ],
+  "dictionary": {
+    "w": 4463,
+    "p": 126,
+    "n": 43,
+    "u": 33
+  },
+  "file": "XRAY_2026Q3.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}

@@ -1,0 +1,207 @@
+{
+  "ticker": "MSFT",
+  "quarter": "T1 '27 (anno fiscale)",
+  "call_date": "2026-10-28",
+  "tone": 83,
+  "tone_why": {
+    "it": "Inizio d'anno fiscale «veloce», sopra le attese su tutto: ricavi +19% a 92,3 miliardi, cloud +30% e Azure +48%, con una previsione di 49–50% per il prossimo trimestre. La domanda supera ancora la capacità, e parte della crescita viene dal far lavorare meglio le macchine che ci sono. Nadella dice di non essere mai stato così fiducioso nel ritorno degli investimenti. Restano fuori dal coro Windows, in forte calo, e il numero di utenti di Copilot, che non viene aggiornato.",
+    "en": "A \"fast start\" to the fiscal year, ahead of expectations across the board: revenue up 19% to $92.3 billion, cloud up 30% and Azure up 48%, with 49–50% expected next quarter. Demand still exceeds capacity, and part of the growth comes from making existing machines work harder. Nadella says he has never been more confident in the return on investment. Out of tune are Windows, falling sharply, and the number of Copilot users, which is not updated."
+  },
+  "guidance": [
+    {
+      "metric": {
+        "it": "Crescita di Azure T2 2027",
+        "en": "Q2 2027 Azure growth"
+      },
+      "value": {
+        "it": "49–50% a cambi costanti (48% nel T1)",
+        "en": "49–50% in constant currency (48% in Q1)"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Ricavi T2 2027",
+        "en": "Q2 2027 revenue"
+      },
+      "value": {
+        "it": "96–97,1 miliardi di dollari, +18–19%",
+        "en": "$96–97.1 billion, +18–19%"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Ricavi di Windows e dispositivi T2 2027",
+        "en": "Q2 2027 Windows and devices revenue"
+      },
+      "value": {
+        "it": "in calo di circa il 35%",
+        "en": "down in the mid-30s percent"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Margine lordo del cloud T2 2027",
+        "en": "Q2 2027 cloud gross margin"
+      },
+      "value": {
+        "it": "circa 65% (66% nel T1)",
+        "en": "roughly 65% (66% in Q1)"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Cassa libera 2027",
+        "en": "2027 free cash flow"
+      },
+      "value": {
+        "it": "ancora positiva, nonostante gli investimenti",
+        "en": "still positive, despite the investment"
+      },
+      "direction": "confermata"
+    }
+  ],
+  "qa": [
+    {
+      "question": {
+        "it": "Che cosa spinge Azure verso il 50%?",
+        "en": "What is driving Azure toward 50%?"
+      },
+      "answer_summary": {
+        "it": "Macchine usate meglio e prezzi dei token più alti; ammette che non tutto è prevedibile.",
+        "en": "Better-used machines and higher token prices; admits not all of it is predictable."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Quanti utenti ha Copilot ora?",
+        "en": "How many Copilot users are there now?"
+      },
+      "answer_summary": {
+        "it": "Il numero non è stato dato; parla di ricavi e uso in crescita.",
+        "en": "The number was not disclosed; talks about growing revenue and usage."
+      },
+      "directness": 2
+    },
+    {
+      "question": {
+        "it": "Come raccoglierete capitali, se servirà?",
+        "en": "How will you raise capital if needed?"
+      },
+      "answer_summary": {
+        "it": "Leasing e debito, che finora non ha toccato; sul resto dice solo che ci sono altre opzioni.",
+        "en": "Leasing and debt, which it has not yet tapped; beyond that, only \"other options\"."
+      },
+      "directness": 3
+    },
+    {
+      "question": {
+        "it": "Chi compra l'IA: grandi aziende o società nate con l'IA?",
+        "en": "Who is buying AI: large companies or AI-native firms?"
+      },
+      "answer_summary": {
+        "it": "Porta esempi di grandi clienti, ma non dà la ripartizione.",
+        "en": "Gives examples of large customers, but no breakdown."
+      },
+      "directness": 2
+    },
+    {
+      "question": {
+        "it": "Un margine operativo del 50% può durare?",
+        "en": "Can a 50% operating margin last?"
+      },
+      "answer_summary": {
+        "it": "Punta su crescita dei ricavi ed efficienza, senza impegni.",
+        "en": "Points to revenue growth and efficiency, with no commitment."
+      },
+      "directness": 3
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {
+        "it": "Come si paga Copilot",
+        "en": "How Copilot is paid for"
+      },
+      "from": {
+        "it": "un abbonamento per utente",
+        "en": "a subscription per seat"
+      },
+      "to": {
+        "it": "abbonamento più consumo",
+        "en": "subscription plus consumption"
+      },
+      "note": {
+        "it": "Nella programmazione ha già funzionato.",
+        "en": "It has already worked in coding."
+      }
+    },
+    {
+      "topic": {
+        "it": "Windows",
+        "en": "Windows"
+      },
+      "from": {
+        "it": "spinto dalla fine di Windows 10",
+        "en": "lifted by the end of Windows 10"
+      },
+      "to": {
+        "it": "in calo del 27% per i PC nuovi",
+        "en": "down 27% on new PCs"
+      },
+      "note": {
+        "it": "I produttori hanno troppe scorte.",
+        "en": "PC makers hold too much inventory."
+      }
+    },
+    {
+      "topic": {
+        "it": "Capacità affittata da altri",
+        "en": "Capacity leased from others"
+      },
+      "from": {
+        "it": "attesa in questi mesi",
+        "en": "expected in these months"
+      },
+      "to": {
+        "it": "rinviata al secondo semestre fiscale",
+        "en": "delayed to the second half of the fiscal year"
+      },
+      "note": {
+        "it": "La compensa con macchine usate meglio.",
+        "en": "It offsets this by using its machines better."
+      }
+    },
+    {
+      "topic": {
+        "it": "Modelli di IA",
+        "en": "AI models"
+      },
+      "from": {
+        "it": "quelli di OpenAI",
+        "en": "OpenAI's"
+      },
+      "to": {
+        "it": "anche modelli propri, da tre a sei mesi dietro i migliori",
+        "en": "also its own, three to six months behind the best"
+      },
+      "note": {
+        "it": "Costano molto meno da addestrare.",
+        "en": "They cost far less to train."
+      }
+    }
+  ],
+  "dictionary": {
+    "w": 8011,
+    "p": 166,
+    "n": 46,
+    "u": 57
+  },
+  "file": "MSFT_2027Q1.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}

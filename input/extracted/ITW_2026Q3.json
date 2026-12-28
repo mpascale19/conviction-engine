@@ -1,0 +1,218 @@
+{
+  "ticker": "ITW",
+  "quarter": "T3 '26",
+  "call_date": "2026-10-27",
+  "tone": 79,
+  "tone_why": {
+    "it": "Trimestre solido e terza guida alzata dell'anno per questo gruppo industriale: crescita organica del 4%, utile operativo record e slancio forte nella saldatura e nell'elettronica (+31%), spinta dall'IA. Un tornado ha danneggiato due stabilimenti e tolto un punto di crescita, ma l'assicurazione ha coperto l'utile perso. Restano indietro auto ed edilizia, dove i prezzi rincorrono i costi, e l'Europa, sulla quale è «difficile essere super ottimisti».",
+    "en": "A solid quarter and the third guidance raise of the year for this industrial group: organic growth of 4%, record operating income and strong momentum in welding and electronics (+31%), driven by AI. A tornado damaged two plants and took away a point of growth, but insurance covered the lost income. Lagging behind are automotive and construction, where prices are still chasing costs, and Europe, about which it is \"tough to be super optimistic\"."
+  },
+  "guidance": [
+    {
+      "metric": {
+        "it": "Utile per azione 2026",
+        "en": "2026 EPS"
+      },
+      "value": {
+        "it": "11,45–11,55 $, 5 centesimi in più al centro",
+        "en": "$11.45–11.55, 5 cents more at the midpoint"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Crescita dei ricavi 2026",
+        "en": "2026 revenue growth"
+      },
+      "value": {
+        "it": "4,5–5,5%, mezzo punto in più per il cambio",
+        "en": "4.5–5.5%, half a point more on currency"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Crescita organica 2026",
+        "en": "2026 organic growth"
+      },
+      "value": {
+        "it": "3–4%, con oltre il 5% nel T4",
+        "en": "3–4%, with 5% plus in Q4"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Crescita dai prodotti nuovi 2026",
+        "en": "2026 growth from new products"
+      },
+      "value": {
+        "it": "oltre il 3% (2,4% nel 2025)",
+        "en": "3% plus (2.4% in 2025)"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Margine operativo 2026",
+        "en": "2026 operating margin"
+      },
+      "value": {
+        "it": "26,5–27,5%",
+        "en": "26.5–27.5%"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Obiettivi 2030",
+        "en": "2030 goals"
+      },
+      "value": {
+        "it": "crescita organica oltre il 4%, margine operativo al 30%",
+        "en": "organic growth of 4% plus, operating margin of 30%"
+      },
+      "direction": "confermata"
+    }
+  ],
+  "qa": [
+    {
+      "question": {
+        "it": "Quanto hanno pesato prezzi e costi sul margine?",
+        "en": "How much did price and cost move the margin?"
+      },
+      "answer_summary": {
+        "it": "Un piccolo vantaggio nel trimestre, neutro sull'anno; i punti base non li dà.",
+        "en": "Modestly favorable in the quarter, neutral for the year; will not quantify the basis points."
+      },
+      "directness": 3
+    },
+    {
+      "question": {
+        "it": "Avete ordini in portafoglio per il 2027?",
+        "en": "Do you have a backlog for 2027?"
+      },
+      "answer_summary": {
+        "it": "Un po' più del solito, ma sono mesi e non anni; contano di più lo slancio e i prodotti nuovi.",
+        "en": "A bit more than usual, but months and not years; momentum and new products matter more."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Il +31% dell'elettronica può durare?",
+        "en": "Can electronics' 31% growth last?"
+      },
+      "answer_summary": {
+        "it": "«Molto, molto sostenibile» grazie agli ordini per chip e circuiti; nessuna cifra.",
+        "en": "\"Very, very sustainable\" given orders for chips and circuit boards; no figure."
+      },
+      "directness": 3
+    },
+    {
+      "question": {
+        "it": "I tassi alti frenano qualche attività?",
+        "en": "Are high rates slowing any business?"
+      },
+      "answer_summary": {
+        "it": "Sì, edilizia e in parte auto; le attività più industriali invece crescono.",
+        "en": "Yes, construction and to some extent automotive; the more industrial businesses are growing."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Come tengono i margini nel quarto trimestre senza l'indennizzo?",
+        "en": "How do margins hold in the fourth quarter without the insurance gain?"
+      },
+      "answer_summary": {
+        "it": "Con ricavi in aumento dell'1–2% sul trimestre e 100 punti base dalle iniziative interne.",
+        "en": "With revenue up 1% to 2% on the quarter and 100 basis points from internal initiatives."
+      },
+      "directness": 5
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {
+        "it": "Prodotti nuovi",
+        "en": "New products"
+      },
+      "from": {
+        "it": "2,4% di crescita nel 2025",
+        "en": "2.4% of growth in 2025"
+      },
+      "to": {
+        "it": "oltre il 3%",
+        "en": "3% plus"
+      },
+      "note": {
+        "it": "Cinque anni fa era l'1%.",
+        "en": "Five years ago it was 1%."
+      }
+    },
+    {
+      "topic": {
+        "it": "Attrezzature per cucine",
+        "en": "Food equipment"
+      },
+      "from": {
+        "it": "vendite in calo a una cifra media nel primo semestre",
+        "en": "mid-single-digit declines in the first half"
+      },
+      "to": {
+        "it": "calo del 2% e ordini di nuovo in crescita",
+        "en": "a 2% decline, with orders growing again"
+      },
+      "note": {
+        "it": "Attesa una lieve crescita nel quarto trimestre.",
+        "en": "Slight growth is expected in the fourth quarter."
+      }
+    },
+    {
+      "topic": {
+        "it": "Saldatura",
+        "en": "Welding"
+      },
+      "from": {
+        "it": "fermata da un tornado a luglio",
+        "en": "hit by a tornado in July"
+      },
+      "to": {
+        "it": "ordini molto più veloci delle vendite",
+        "en": "orders running well ahead of revenue"
+      },
+      "note": {
+        "it": "Dovrebbe tornare a correre a fine anno.",
+        "en": "It should return to strong growth by year-end."
+      }
+    },
+    {
+      "topic": {
+        "it": "Cina",
+        "en": "China"
+      },
+      "from": {
+        "it": "anni di crescita a due cifre",
+        "en": "years of double-digit growth"
+      },
+      "to": {
+        "it": "ferma o in lieve calo",
+        "en": "flat or slightly down"
+      },
+      "note": {
+        "it": "Ci vede ancora «molto potenziale».",
+        "en": "Still sees \"a lot of potential\" there."
+      }
+    }
+  ],
+  "dictionary": {
+    "w": 4795,
+    "p": 125,
+    "n": 24,
+    "u": 39
+  },
+  "file": "ITW_2026Q3.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}

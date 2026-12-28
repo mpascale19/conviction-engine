@@ -1,0 +1,207 @@
+{
+  "ticker": "FCF",
+  "quarter": "T3 '26",
+  "call_date": "2026-10-28",
+  "tone": 60,
+  "tone_why": {
+    "it": "Due storie che si compensano per questa banca di Pennsylvania e Ohio. Il margine di interesse sale al 4,11% e i prestiti tornano a crescere; dall'altra parte gli accantonamenti arrivano a 14,2 milioni, probabilmente il trimestre più pesante di sempre, per tre prestiti già noti. Un credito d'imposta pareggia i conti. Il management è franco: sulle perdite future il capo vorrebbe avere «una sfera di cristallo», e ammette che i tassi alti freneranno la domanda.",
+    "en": "Two stories that offset each other at this Pennsylvania and Ohio bank. The net interest margin rises to 4.11% and loans are growing again; on the other side provisions reach $14.2 million, probably the heaviest quarter ever, because of three loans already flagged. A tax credit balances the books. Management is frank: on future losses the CEO wishes he had \"a crystal ball\", and he admits high rates will dampen demand."
+  },
+  "guidance": [
+    {
+      "metric": {
+        "it": "Margine di interesse T4 2026",
+        "en": "Q4 2026 net interest margin"
+      },
+      "value": {
+        "it": "circa 4,20% (4,11% nel T3)",
+        "en": "around 4.20% (4.11% in Q3)"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Margine di interesse 2027",
+        "en": "2027 net interest margin"
+      },
+      "value": {
+        "it": "circa 4,25% se i tassi restano fermi",
+        "en": "mid-4.20s if rates stay put"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Crescita dei prestiti",
+        "en": "Loan growth"
+      },
+      "value": {
+        "it": "a una cifra media",
+        "en": "mid-single digits"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Commissioni T4 2026",
+        "en": "Q4 2026 fee income"
+      },
+      "value": {
+        "it": "24–25 milioni di dollari",
+        "en": "$24–25 million"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Costi T4 2026",
+        "en": "Q4 2026 expenses"
+      },
+      "value": {
+        "it": "74–76 milioni di dollari",
+        "en": "$74–76 million"
+      },
+      "direction": "confermata"
+    }
+  ],
+  "qa": [
+    {
+      "question": {
+        "it": "Come si risolveranno i tre prestiti problematici?",
+        "en": "How will the three problem loans be resolved?"
+      },
+      "answer_summary": {
+        "it": "Ci vorranno un paio di trimestri; sono casi singoli, non un peggioramento generale.",
+        "en": "It will take a couple of quarters; they are single cases, not broad deterioration."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Quanto accantonerete nei prossimi trimestri?",
+        "en": "How much will you set aside in the coming quarters?"
+      },
+      "answer_summary": {
+        "it": "Nessuna guida; «si spera» di tornare sotto i 10 milioni.",
+        "en": "No guidance; \"hopefully\" back under $10 million."
+      },
+      "directness": 3
+    },
+    {
+      "question": {
+        "it": "Il costo dei depositi può restare basso se i tassi salgono?",
+        "en": "Can deposit costs stay low if rates rise?"
+      },
+      "answer_summary": {
+        "it": "Prevede di passare ai clienti circa il 25% dei rialzi; se la concorrenza corre, dovrà seguirla.",
+        "en": "Expects to pass on about 25% of rate hikes; if competition moves, it will have to follow."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Quante azioni ricomprerete?",
+        "en": "How many shares will you buy back?"
+      },
+      "answer_summary": {
+        "it": "Si riparte la settimana dopo la call, con altri 25 milioni autorizzati; i tempi non li dice.",
+        "en": "Buying resumes the week after the call, with another $25 million authorized; timing is not disclosed."
+      },
+      "directness": 3
+    },
+    {
+      "question": {
+        "it": "I tassi più alti freneranno i prestiti?",
+        "en": "Will higher rates slow lending?"
+      },
+      "answer_summary": {
+        "it": "Sì, soprattutto nell'immobiliare: qualche progetto non sta più in piedi.",
+        "en": "Yes, above all in commercial real estate: some projects become \"unfinanceable\"."
+      },
+      "directness": 5
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {
+        "it": "Costo dei depositi",
+        "en": "Deposit costs"
+      },
+      "from": {
+        "it": "difficile da abbassare ancora",
+        "en": "hard to lower any further"
+      },
+      "to": {
+        "it": "sceso di 7 punti base",
+        "en": "down 7 basis points"
+      },
+      "note": {
+        "it": "Il direttore finanziario ammette di essersi sbagliato.",
+        "en": "The CFO admits he got it wrong."
+      }
+    },
+    {
+      "topic": {
+        "it": "Crescita dei prestiti",
+        "en": "Loan growth"
+      },
+      "from": {
+        "it": "frenata dai rimborsi anticipati",
+        "en": "held back by payoffs"
+      },
+      "to": {
+        "it": "rimborsi in calo per la prima volta in cinque trimestri",
+        "en": "payoffs slowing for the first time in five quarters"
+      },
+      "note": {
+        "it": "Riparte, ma il capo resta cauto.",
+        "en": "It is restarting, but the CEO stays cautious."
+      }
+    },
+    {
+      "topic": {
+        "it": "Centro della Pennsylvania",
+        "en": "Central Pennsylvania"
+      },
+      "from": {
+        "it": "quasi un miliardo di prestiti comprati con un'acquisizione",
+        "en": "almost $1 billion of loans bought in an acquisition"
+      },
+      "to": {
+        "it": "circa 300 milioni, di cui 60 a rischio",
+        "en": "about $300 million, of which $60 million criticized"
+      },
+      "note": {
+        "it": "La pulizia è alle ultime battute, dice.",
+        "en": "The cleanup is in its latter innings, he says."
+      }
+    },
+    {
+      "topic": {
+        "it": "Tasse",
+        "en": "Taxes"
+      },
+      "from": {
+        "it": "aliquota poco sopra il 20%",
+        "en": "a rate just above 20%"
+      },
+      "to": {
+        "it": "1–2 punti in meno comprando crediti d'imposta sull'energia",
+        "en": "1–2 points less by buying energy tax credits"
+      },
+      "note": {
+        "it": "L'effetto sarà irregolare all'inizio.",
+        "en": "The effect will be lumpy at first."
+      }
+    }
+  ],
+  "dictionary": {
+    "w": 6785,
+    "p": 93,
+    "n": 72,
+    "u": 63
+  },
+  "file": "FCF_2026Q3.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}

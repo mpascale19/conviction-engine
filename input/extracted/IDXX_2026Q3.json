@@ -1,0 +1,207 @@
+{
+  "ticker": "IDXX",
+  "quarter": "T3 '26",
+  "call_date": "2026-11-02",
+  "tone": 84,
+  "tone_why": {
+    "it": "Trimestre «eccezionale», parola dell'azienda, per il leader delle analisi veterinarie: ricavi organici +10%, utile per azione +18% e guida alzata, anche se negli Stati Uniti le visite dal veterinario calano dell'1,8%. La crescita viene dai prodotti nuovi: l'analizzatore InVue, l'esame per i tumori del cane da 15 dollari e un assistente con l'IA appena comprato. Il tono è entusiasta e molto promozionale; silenzio solo sul prossimo strumento, che sarà mostrato a gennaio.",
+    "en": "An \"exceptional\" quarter, in the company's words, for the leader in veterinary diagnostics: organic revenue up 10%, EPS up 18% and guidance raised, even though U.S. clinical visits fell 1.8%. Growth comes from new products: the InVue analyzer, a $15 cancer test for dogs and an AI assistant it has just bought. The tone is enthusiastic and very promotional; silence only on the next instrument, to be shown in January."
+  },
+  "guidance": [
+    {
+      "metric": {
+        "it": "Ricavi 2026",
+        "en": "2026 revenue"
+      },
+      "value": {
+        "it": "4,741–4,767 miliardi di dollari, 32 milioni in più al centro",
+        "en": "$4.741–4.767 billion, $32 million more at the midpoint"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Crescita organica 2026",
+        "en": "2026 organic growth"
+      },
+      "value": {
+        "it": "9,3–10%",
+        "en": "9.3–10%"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Utile per azione 2026",
+        "en": "2026 EPS"
+      },
+      "value": {
+        "it": "14,96–15,16 $, 0,25 in più al centro",
+        "en": "$14.96–15.16, $0.25 more at the midpoint"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Margine operativo 2026",
+        "en": "2026 operating margin"
+      },
+      "value": {
+        "it": "32,1–32,3%, con circa 30 punti base tolti dall'acquisizione",
+        "en": "32.1–32.3%, with about 30 basis points taken by the acquisition"
+      },
+      "direction": "ridotta"
+    },
+    {
+      "metric": {
+        "it": "Analizzatori InVue 2026",
+        "en": "2026 InVue placements"
+      },
+      "value": {
+        "it": "oltre l'obiettivo di 5.500",
+        "en": "above the goal of 5.5 thousand"
+      },
+      "direction": "confermata"
+    }
+  ],
+  "qa": [
+    {
+      "question": {
+        "it": "Come crescete se le visite non aumentano?",
+        "en": "How do you grow if visits do not?"
+      },
+      "answer_summary": {
+        "it": "Con più esami per visita, prodotti nuovi e animali più anziani: può crescere anche se le visite non salgono.",
+        "en": "With more tests per visit, new products and older pets: \"Our growth does not rely on seeing positive visits.\""
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "L'obiettivo di 20.000 analizzatori in cinque anni va alzato?",
+        "en": "Should the goal of 20 thousand analyzers in five years go up?"
+      },
+      "answer_summary": {
+        "it": "Dice che sarà superato, ma non dà un numero nuovo.",
+        "en": "Says it will be exceeded, but gives no new number."
+      },
+      "directness": 3
+    },
+    {
+      "question": {
+        "it": "L'acquisizione peserà sul margine anche nel 2027?",
+        "en": "Will the acquisition weigh on the 2027 margin too?"
+      },
+      "answer_summary": {
+        "it": "Ripete l'obiettivo di 50–100 punti base in più l'anno, senza una cifra per il 2027.",
+        "en": "Repeats the goal of 50 to 100 basis points a year, with no figure for 2027."
+      },
+      "directness": 3
+    },
+    {
+      "question": {
+        "it": "Quante cliniche ripetono l'esame per i tumori?",
+        "en": "How many clinics reorder the cancer test?"
+      },
+      "answer_summary": {
+        "it": "Non lo dice: l'hanno ordinato oltre 14.000 clienti, il dato sui ritorni non lo divide.",
+        "en": "Does not say: over 14 thousand customers have ordered it, repeat orders are not split out."
+      },
+      "directness": 2
+    },
+    {
+      "question": {
+        "it": "Che cosa farà il nuovo strumento Multi-Q, e quando esce?",
+        "en": "What will the new Multi-Q instrument do, and when does it launch?"
+      },
+      "answer_summary": {
+        "it": "Niente fino all'incontro con gli investitori del 18 gennaio.",
+        "en": "Nothing until the investor event on January 18."
+      },
+      "directness": 1
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {
+        "it": "Esame per i tumori del cane",
+        "en": "Canine cancer test"
+      },
+      "from": {
+        "it": "un test per un solo tumore",
+        "en": "a test for one cancer"
+      },
+      "to": {
+        "it": "un pannello per più tumori, allo stesso prezzo",
+        "en": "a multi-cancer panel at the same price"
+      },
+      "note": {
+        "it": "Un terzo tumore si aggiunge entro l'anno.",
+        "en": "A third cancer is added by year-end."
+      }
+    },
+    {
+      "topic": {
+        "it": "Visite dal veterinario",
+        "en": "Clinical visits"
+      },
+      "from": {
+        "it": "il termometro della crescita",
+        "en": "the yardstick of growth"
+      },
+      "to": {
+        "it": "contano meno della loro qualità",
+        "en": "less important than their quality"
+      },
+      "note": {
+        "it": "Cioè quanti esami si fanno a ogni visita.",
+        "en": "That is, how many tests are run per visit."
+      }
+    },
+    {
+      "topic": {
+        "it": "Crescita organica 2026",
+        "en": "2026 organic growth"
+      },
+      "from": {
+        "it": "circa l'8% a inizio anno",
+        "en": "about 8% at the start of the year"
+      },
+      "to": {
+        "it": "quasi il 10%",
+        "en": "close to 10%"
+      },
+      "note": {
+        "it": "Alzata più volte.",
+        "en": "Raised over the course of the year."
+      }
+    },
+    {
+      "topic": {
+        "it": "Software",
+        "en": "Software"
+      },
+      "from": {
+        "it": "gestione della clinica",
+        "en": "practice management"
+      },
+      "to": {
+        "it": "un assistente con l'IA che ascolta la visita e prepara le cure",
+        "en": "an AI assistant that listens to the exam and drafts treatment plans"
+      },
+      "note": {
+        "it": "Fattura circa 20 milioni l'anno e cresce in fretta.",
+        "en": "It makes about $20 million a year and is growing fast."
+      }
+    }
+  ],
+  "dictionary": {
+    "w": 7606,
+    "p": 194,
+    "n": 38,
+    "u": 51
+  },
+  "file": "IDXX_2026Q3.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}

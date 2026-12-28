@@ -1,0 +1,207 @@
+{
+  "ticker": "KNTK",
+  "quarter": "T3 '26",
+  "call_date": "2026-11-04",
+  "tone": 82,
+  "tone_why": {
+    "it": "Volumi record e molto entusiasmo per questa società che raccoglie e tratta il gas del bacino Permiano. L'EBITDA del trimestre è di 278 milioni, quello dell'anno è atteso nella parte alta della forchetta e a ottobre i volumi erano già vicini all'obiettivo di fine anno. Il 2027 è presentato come un salto di qualità, per volumi e per margini, ma senza una cifra. Il tono è esuberante: sul gas della formazione Woodford il capo dice che «è come Natale». Più vago sul 2028.",
+    "en": "Record volumes and plenty of enthusiasm at this company that gathers and processes gas in the Permian Basin. EBITDA was $278 million in the quarter, the full year is expected at the high end of the range, and October volumes were already close to the year-end target. 2027 is presented as a step change in both volumes and margins, but without a figure. The tone is exuberant: gas from the Woodford formation is \"like Christmas came all at once\". He is vaguer on 2028."
+  },
+  "guidance": [
+    {
+      "metric": {
+        "it": "EBITDA rettificato 2026",
+        "en": "2026 adjusted EBITDA"
+      },
+      "value": {
+        "it": "nella parte alta della forchetta",
+        "en": "at the high end of the range"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Gas trattato T4 2026",
+        "en": "Q4 2026 processed gas"
+      },
+      "value": {
+        "it": "circa 2,2 miliardi di piedi cubi al giorno (1,94 nel T3)",
+        "en": "about 2.2 Bcf per day (1.94 in Q3)"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Margine dai nuovi contratti sui liquidi 2027",
+        "en": "2027 margin from new NGL contracts"
+      },
+      "value": {
+        "it": "oltre il 50% in più dei circa 40 milioni di dollari l'anno previsti",
+        "en": "over 50% more than the roughly $40 million a year planned"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Debito netto sull'EBITDA a fine 2026",
+        "en": "Net debt to EBITDA at the end of 2026"
+      },
+      "value": {
+        "it": "intorno a 3,5 volte (3,7 nel T3)",
+        "en": "around 3.5 times (3.7 in Q3)"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Aumento del dividendo a gennaio",
+        "en": "Dividend increase in January"
+      },
+      "value": {
+        "it": "nella parte alta del 3–5%",
+        "en": "at the high end of 3–5%"
+      },
+      "direction": "prima"
+    }
+  ],
+  "qa": [
+    {
+      "question": {
+        "it": "Come arrivate a 2,2 miliardi di piedi cubi al giorno nel T4?",
+        "en": "How do you get to 2.2 Bcf per day in Q4?"
+      },
+      "answer_summary": {
+        "it": "A ottobre la media era già 2,14.",
+        "en": "October already averaged 2.14."
+      },
+      "directness": 5
+    },
+    {
+      "question": {
+        "it": "A che ritmo cresceranno i volumi dopo il 2027?",
+        "en": "How fast will volumes grow after 2027?"
+      },
+      "answer_summary": {
+        "it": "Un impianto da 400 milioni di piedi cubi al giorno ogni 18–24 mesi, il doppio di prima.",
+        "en": "One plant of 400 a day every 18 to 24 months, double the earlier pace."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Quanto margine porta il progetto sul gas acido?",
+        "en": "How much margin will the sour gas project bring?"
+      },
+      "answer_summary": {
+        "it": "Circa 100 milioni di dollari investiti a 5–6 volte il margine; nel 2027 userà solo il 20% della capacità.",
+        "en": "About $100 million invested at 5 to 6 times margin; in 2027 it will use only 20% of capacity."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Che cosa succede se il petrolio scende?",
+        "en": "What happens if oil prices fall?"
+      },
+      "answer_summary": {
+        "it": "Il 2027 è già «in forno»; sul 2028 non si sbilancia.",
+        "en": "2027 is \"baked\"; he does not commit on 2028."
+      },
+      "directness": 3
+    },
+    {
+      "question": {
+        "it": "Comprerete altre società?",
+        "en": "Will you buy other companies?"
+      },
+      "answer_summary": {
+        "it": "Per ora no: i prezzi sono alti e rende di più crescere da soli.",
+        "en": "Not for now: prices are high and organic growth pays more."
+      },
+      "directness": 4
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {
+        "it": "Nuovi impianti",
+        "en": "New plants"
+      },
+      "from": {
+        "it": "200 milioni di piedi cubi al giorno in più ogni 18–24 mesi",
+        "en": "200 a day more every 18 to 24 months"
+      },
+      "to": {
+        "it": "400",
+        "en": "400"
+      },
+      "note": {
+        "it": "La crescita attesa è raddoppiata.",
+        "en": "Expected growth has doubled."
+      }
+    },
+    {
+      "topic": {
+        "it": "Gasdotti in uscita dal Texas occidentale",
+        "en": "Pipelines out of West Texas"
+      },
+      "from": {
+        "it": "un collo di bottiglia che faceva crollare i prezzi",
+        "en": "a bottleneck that destroyed value"
+      },
+      "to": {
+        "it": "oltre 13 miliardi di piedi cubi al giorno in più fra il 2028 e il 2030",
+        "en": "more than 13 Bcf per day more from 2028 through 2030"
+      },
+      "note": {
+        "it": "È lo sfogo che mancava al gas della zona.",
+        "en": "It is the relief valve the region lacked."
+      }
+    },
+    {
+      "topic": {
+        "it": "Impianto Kings Landing 2",
+        "en": "Kings Landing 2 plant"
+      },
+      "from": {
+        "it": "300 milioni di piedi cubi al giorno",
+        "en": "300 MMcf per day"
+      },
+      "to": {
+        "it": "380, allo stesso costo di circa 260 milioni di dollari",
+        "en": "380, at the same cost of about $260 million"
+      },
+      "note": {
+        "it": "Attrezzature comprate a meno del previsto.",
+        "en": "Equipment came in below budget."
+      }
+    },
+    {
+      "topic": {
+        "it": "Acquisizioni",
+        "en": "Acquisitions"
+      },
+      "from": {
+        "it": "tre nel 2024",
+        "en": "three in 2024"
+      },
+      "to": {
+        "it": "nessuna: le offerte valutate non tornano",
+        "en": "none: the deals it studied do not add up"
+      },
+      "note": {
+        "it": "La concorrenza è forte.",
+        "en": "Competition is strong."
+      }
+    }
+  ],
+  "dictionary": {
+    "w": 7855,
+    "p": 111,
+    "n": 49,
+    "u": 74
+  },
+  "file": "KNTK_2026Q3.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}

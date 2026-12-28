@@ -1,0 +1,196 @@
+{
+  "ticker": "CASH",
+  "quarter": "T4 '26 (anno fiscale)",
+  "call_date": "2026-10-21",
+  "tone": 62,
+  "tone_why": {
+    "it": "Anno chiuso con 175,7 milioni di utile per questa banca che presta la licenza a società di pagamenti e di credito. Le erogazioni salgono da 1,3 a 2,2 miliardi, il contratto con H&R Block è rinnovato fino al 2030 e la guida 2027 resta 9,50–10 dollari per azione. Il punto dolente è il credito: 52 milioni di perdite nel trimestre e prestiti in difficoltà al 5,61%, legati a pochi progetti di energia rinnovabile. Il management lo dice apertamente e si aspetta un ritorno alla normalità.",
+    "en": "A year closed with $175.7 million of net income for this bank that lends its license to payment and credit companies. Originations rise from $1.3 billion to $2.2 billion, the H&R Block contract is renewed to 2030 and the 2027 guide stays at $9.50–10 per share. The sore point is credit: $52 million of charge-offs in the quarter and nonperforming loans at 5.61%, tied to a few renewable energy projects. Management says so openly and expects credit to \"normalize in 2027\"."
+  },
+  "guidance": [
+    {
+      "metric": {
+        "it": "Utile per azione 2027",
+        "en": "2027 EPS"
+      },
+      "value": {
+        "it": "9,50–10 $ (8,14 nel 2026)",
+        "en": "$9.50–10 ($8.14 in 2026)"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Costo del credito 2027",
+        "en": "2027 credit costs"
+      },
+      "value": {
+        "it": "di nuovo sui livelli storici",
+        "en": "back to historic levels"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Ricavi dalla vendita di prestiti 2027",
+        "en": "2027 loan sale revenue"
+      },
+      "value": {
+        "it": "5–7 milioni di dollari a trimestre",
+        "en": "$5–7 million per quarter"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Aliquota fiscale 2027",
+        "en": "2027 tax rate"
+      },
+      "value": {
+        "it": "18–22%",
+        "en": "18–22%"
+      },
+      "direction": "prima"
+    }
+  ],
+  "qa": [
+    {
+      "question": {
+        "it": "Ci saranno altre perdite sui crediti nel 2027?",
+        "en": "Will there be more charge-offs in 2027?"
+      },
+      "answer_summary": {
+        "it": "Possibili, ma già coperte da riserve; le nuove riserve torneranno normali.",
+        "en": "Possible, but already covered by reserves; new provisioning goes back to normal."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "In quali settori sono i prestiti in difficoltà?",
+        "en": "Which sectors are the troubled loans in?"
+      },
+      "answer_summary": {
+        "it": "Non indica un settore: sono gli stessi casi già noti.",
+        "en": "Names no sector: they are the same cases already disclosed."
+      },
+      "directness": 3
+    },
+    {
+      "question": {
+        "it": "Il salto delle erogazioni è il nuovo ritmo normale?",
+        "en": "Is the jump in originations the new normal pace?"
+      },
+      "answer_summary": {
+        "it": "Sì; da qui crescerà con i partner esistenti e con quelli nuovi.",
+        "en": "Yes; from here it grows with existing partners and new ones."
+      },
+      "directness": 5
+    },
+    {
+      "question": {
+        "it": "I partner vogliono diventare banche per conto loro?",
+        "en": "Do partners want to become banks themselves?"
+      },
+      "answer_summary": {
+        "it": "Solo pochi ci pensano, e nessuno vale più del 5% dei ricavi.",
+        "en": "Only a few are considering it, and none is worth more than 5% of revenue."
+      },
+      "directness": 5
+    },
+    {
+      "question": {
+        "it": "Come sarà questo settore fra cinque anni?",
+        "en": "What will this industry look like in five years?"
+      },
+      "answer_summary": {
+        "it": "Risposta ampia, senza previsioni: molto dipenderà dall'IA.",
+        "en": "A broad answer with no forecast: much will depend on AI."
+      },
+      "directness": 3
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {
+        "it": "Investimenti in persone e tecnologia",
+        "en": "Investment in people and technology"
+      },
+      "from": {
+        "it": "distribuiti durante l'anno",
+        "en": "ramping through the year"
+      },
+      "to": {
+        "it": "concentrati all'inizio del 2027",
+        "en": "starting early in fiscal 2027"
+      },
+      "note": {
+        "it": "I costi saliranno prima del solito.",
+        "en": "Costs will rise earlier than usual."
+      }
+    },
+    {
+      "topic": {
+        "it": "Portafoglio titoli",
+        "en": "Securities portfolio"
+      },
+      "from": {
+        "it": "quasi 1,2 miliardi di dollari",
+        "en": "just under $1.2 billion"
+      },
+      "to": {
+        "it": "verso 800 milioni–1 miliardo",
+        "en": "toward $800 million to $1 billion"
+      },
+      "note": {
+        "it": "I soldi passano ai prestiti, che rendono di più.",
+        "en": "The money moves to loans, which pay more."
+      }
+    },
+    {
+      "topic": {
+        "it": "Tassi",
+        "en": "Rates"
+      },
+      "from": {
+        "it": "quasi neutrali per la banca",
+        "en": "close to neutral for the bank"
+      },
+      "to": {
+        "it": "un rialzo ora aiuta, di circa 2 milioni di dollari l'anno",
+        "en": "a hike now helps, by about $2 million a year"
+      },
+      "note": {
+        "it": "Dipende dai prestiti per i cantieri.",
+        "en": "It depends on construction loans."
+      }
+    },
+    {
+      "topic": {
+        "it": "Prestiti garantiti dallo Stato",
+        "en": "Government-backed loans"
+      },
+      "from": {
+        "it": "fra i primi 20 operatori del Paese",
+        "en": "among the country's top 20 lenders"
+      },
+      "to": {
+        "it": "più in alto nella classifica",
+        "en": "higher up that ranking"
+      },
+      "note": {
+        "it": "Sono i prestiti per le piccole imprese.",
+        "en": "These are small business loans."
+      }
+    }
+  ],
+  "dictionary": {
+    "w": 6023,
+    "p": 84,
+    "n": 36,
+    "u": 67
+  },
+  "file": "CASH_2026Q4.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}

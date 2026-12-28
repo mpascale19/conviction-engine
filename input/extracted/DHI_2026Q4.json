@@ -1,0 +1,207 @@
+{
+  "ticker": "DHI",
+  "quarter": "T4 '26 (anno fiscale)",
+  "call_date": "2026-10-29",
+  "tone": 50,
+  "tone_why": {
+    "it": "Il primo costruttore di case degli Stati Uniti si prepara a un altro anno difficile. Con i mutui più cari gli ordini calano del 7%, il margine lordo scende al 19,5%, sotto le attese, e nel prossimo trimestre andrà al 18–18,5%. Per il 2027 vede ricavi più bassi. In cambio la cassa resta forte, con 3 miliardi di azioni da ricomprare. Il tono è sobrio e realistico: i compratori ci sono, ma «esitano», e aspettarsi tassi in calo non sarebbe prudente.",
+    "en": "America's largest homebuilder is preparing for another difficult year. With mortgages more expensive, orders fell 7%, gross margin dropped to 19.5%, below expectations, and will go to 18–18.5% next quarter. For 2027 it sees lower revenue. In exchange cash stays strong, with $3 billion of shares to buy back. The tone is sober and realistic: buyers are there but tentative, and counting on lower rates \"is not prudent at all\"."
+  },
+  "guidance": [
+    {
+      "metric": {
+        "it": "Ricavi 2027",
+        "en": "2027 revenue"
+      },
+      "value": {
+        "it": "30–32 miliardi di dollari (33 nel 2026)",
+        "en": "$30–32 billion ($33 billion in 2026)"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Case consegnate 2027",
+        "en": "2027 homes closed"
+      },
+      "value": {
+        "it": "79.000–84.000",
+        "en": "79,000–84,000"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Margine lordo sulle case T1 2027",
+        "en": "Q1 2027 home sales gross margin"
+      },
+      "value": {
+        "it": "18–18,5% (19,5% nel T4)",
+        "en": "18–18.5% (19.5% in Q4)"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Cassa operativa 2027",
+        "en": "2027 operating cash flow"
+      },
+      "value": {
+        "it": "circa 3,5 miliardi di dollari",
+        "en": "about $3.5 billion"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Riacquisto di azioni 2027",
+        "en": "2027 share buybacks"
+      },
+      "value": {
+        "it": "circa 3 miliardi di dollari (3,6 nel 2026)",
+        "en": "about $3 billion ($3.6 billion in 2026)"
+      },
+      "direction": "prima"
+    }
+  ],
+  "qa": [
+    {
+      "question": {
+        "it": "Un margine del 18% è la nuova normalità?",
+        "en": "Is an 18% margin the new normal?"
+      },
+      "answer_summary": {
+        "it": "No, riflette il mercato di oggi; nel lungo periodo si aspetta di più.",
+        "en": "No, it reflects today's market; long term he expects more."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Che tassi sui mutui ipotizzate per il 2027?",
+        "en": "What mortgage rates do you assume for 2027?"
+      },
+      "answer_summary": {
+        "it": "Ancora alti: nessuna discesa significativa.",
+        "en": "Still high: no meaningful decline."
+      },
+      "directness": 5
+    },
+    {
+      "question": {
+        "it": "Com'è andato ottobre?",
+        "en": "How was October?"
+      },
+      "answer_summary": {
+        "it": "Come settembre, cioè sotto il normale per la stagione.",
+        "en": "Like September, that is, below the seasonal norm."
+      },
+      "directness": 5
+    },
+    {
+      "question": {
+        "it": "Difenderete il margine o i volumi?",
+        "en": "Will you defend margin or volume?"
+      },
+      "answer_summary": {
+        "it": "Si decide quartiere per quartiere; non indica una priorità.",
+        "en": "It is decided community by community; names no priority."
+      },
+      "directness": 3
+    },
+    {
+      "question": {
+        "it": "La previsione sulle consegne non è ottimistica?",
+        "en": "Is the closings forecast not optimistic?"
+      },
+      "answer_summary": {
+        "it": "Dice di no, perché ha più cantieri; ammette di aver dovuto abbassarla negli ultimi due anni.",
+        "en": "Says no, because it has more communities; admits it had to lower it in the last two years."
+      },
+      "directness": 5
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {
+        "it": "Nuovi cantieri",
+        "en": "Housing starts"
+      },
+      "from": {
+        "it": "tanti nel trimestre di giugno",
+        "en": "high in the June quarter"
+      },
+      "to": {
+        "it": "ridotti del 45%",
+        "en": "cut by 45%"
+      },
+      "note": {
+        "it": "Vuole meno case invendute.",
+        "en": "It wants fewer unsold homes."
+      }
+    },
+    {
+      "topic": {
+        "it": "Tipo di casa",
+        "en": "Type of home"
+      },
+      "from": {
+        "it": "case più grandi e singole",
+        "en": "larger, detached homes"
+      },
+      "to": {
+        "it": "più piccole, e il 16% a schiera o bifamiliari",
+        "en": "smaller, with 16% attached"
+      },
+      "note": {
+        "it": "Un anno fa erano il 10%.",
+        "en": "A year ago the share was 10%."
+      }
+    },
+    {
+      "topic": {
+        "it": "Terreni",
+        "en": "Land"
+      },
+      "from": {
+        "it": "costo dei lotti in salita del 6%",
+        "en": "lot costs up 6%"
+      },
+      "to": {
+        "it": "ancora in lieve aumento per qualche trimestre",
+        "en": "still slightly up for a few quarters"
+      },
+      "note": {
+        "it": "Si adeguano tardi al calo dei prezzi delle case.",
+        "en": "They are slow to follow lower home prices."
+      }
+    },
+    {
+      "topic": {
+        "it": "Case in affitto",
+        "en": "Rental homes"
+      },
+      "from": {
+        "it": "un'attività in utile",
+        "en": "a profitable business"
+      },
+      "to": {
+        "it": "91,4 milioni di dollari di svalutazioni",
+        "en": "$91.4 million of impairments"
+      },
+      "note": {
+        "it": "I tassi più alti abbassano il valore dei palazzi.",
+        "en": "Higher rates lower the value of apartment buildings."
+      }
+    }
+  ],
+  "dictionary": {
+    "w": 9560,
+    "p": 130,
+    "n": 116,
+    "u": 102
+  },
+  "file": "DHI_2026Q4.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}

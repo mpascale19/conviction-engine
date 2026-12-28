@@ -1,0 +1,218 @@
+{
+  "ticker": "ONTO",
+  "quarter": "T3 '26",
+  "call_date": "2026-11-09",
+  "tone": 87,
+  "tone_why": {
+    "it": "Trimestre oltre la guida su tutto per questo produttore di macchine che controllano i chip durante la lavorazione: ricavi quasi raddoppiati a 410 milioni, margini record, utile per azione a 2,44 dollari e previsione alzata per fine anno. Gli ordini in portafoglio superano 1,3 miliardi e alcuni arrivano al 2028. La parola che il capo ripete è «slancio», e dei timori sui centri dati dice che nei clienti non ne vede traccia. Più cauto solo sul secondo semestre 2027.",
+    "en": "A quarter ahead of guidance on every line for this maker of machines that inspect chips during production: revenue almost doubled to $410 million, record margins, EPS of $2.44 and a higher forecast for year-end. The backlog is above $1.3 billion and some orders stretch to 2028. The word the CEO keeps repeating is \"momentum\", and on data center worries he says he sees no sign among customers. He is more cautious only on the second half of 2027."
+  },
+  "guidance": [
+    {
+      "metric": {
+        "it": "Ricavi T4 2026",
+        "en": "Q4 2026 revenue"
+      },
+      "value": {
+        "it": "430–450 milioni di dollari, oltre +7% sul T3",
+        "en": "$430–450 million, more than 7% above Q3"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Margine operativo rettificato T4 2026",
+        "en": "Q4 2026 adjusted operating margin"
+      },
+      "value": {
+        "it": "34% (32,6% nel T3)",
+        "en": "34% (32.6% in Q3)"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Utile per azione rettificato T4 2026",
+        "en": "Q4 2026 adjusted EPS"
+      },
+      "value": {
+        "it": "2,69 $ al centro della forchetta",
+        "en": "$2.69 at the midpoint"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Ricavi dal packaging avanzato 2026",
+        "en": "2026 advanced packaging revenue"
+      },
+      "value": {
+        "it": "oltre +80%",
+        "en": "more than +80%"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Ricavi del primo semestre 2027",
+        "en": "Revenue in the first half of 2027"
+      },
+      "value": {
+        "it": "ancora in crescita di trimestre in trimestre",
+        "en": "still growing sequentially"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Margine lordo 2027",
+        "en": "2027 gross margin"
+      },
+      "value": {
+        "it": "circa 0,5 punti in più a trimestre",
+        "en": "about 50 basis points more per quarter"
+      },
+      "direction": "prima"
+    }
+  ],
+  "qa": [
+    {
+      "question": {
+        "it": "I dubbi sui centri dati hanno cambiato gli ordini?",
+        "en": "Have doubts about data centers changed orders?"
+      },
+      "answer_summary": {
+        "it": "«No, per niente»: la domanda supera già di molto la capacità.",
+        "en": "\"No, not at all\": demand already far exceeds capacity."
+      },
+      "directness": 5
+    },
+    {
+      "question": {
+        "it": "Il portafoglio cresce perché consegnate più tardi?",
+        "en": "Is the backlog growing because you deliver later?"
+      },
+      "answer_summary": {
+        "it": "No, i clienti ordinano prima per assicurarsi le macchine.",
+        "en": "No, customers order ahead to secure their machines."
+      },
+      "directness": 5
+    },
+    {
+      "question": {
+        "it": "Il secondo semestre 2027 crescerà ancora?",
+        "en": "Will the second half of 2027 keep growing?"
+      },
+      "answer_summary": {
+        "it": "Pensa di sì; di quanto, «si vedrà».",
+        "en": "He thinks so; by how much, \"we'll have to wait and see\"."
+      },
+      "directness": 3
+    },
+    {
+      "question": {
+        "it": "Quanto crescerà il packaging avanzato nel 2027?",
+        "en": "How much will advanced packaging grow in 2027?"
+      },
+      "answer_summary": {
+        "it": "Più del 35%; un numero preciso più avanti.",
+        "en": "More than 35%; a precise number later."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Quanto pesano i componenti più cari sul margine?",
+        "en": "How much do pricier components weigh on the margin?"
+      },
+      "answer_summary": {
+        "it": "Senza, il margine salirebbe di più; la cifra non la dà.",
+        "en": "Without them the margin would rise more; he will not quantify it."
+      },
+      "directness": 3
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {
+        "it": "Macchina Dragonfly G5",
+        "en": "Dragonfly G5 machine"
+      },
+      "from": {
+        "it": "lanciata quest'anno con pochi clienti",
+        "en": "launched this year with a few customers"
+      },
+      "to": {
+        "it": "più di 10 clienti, e ordini 2027 pari al doppio del 2026",
+        "en": "more than 10 customers, and 2027 orders at double 2026"
+      },
+      "note": {
+        "it": "I clienti le trovano usi nuovi.",
+        "en": "Customers are finding new uses for it."
+      }
+    },
+    {
+      "topic": {
+        "it": "Packaging dei chip",
+        "en": "Chip packaging"
+      },
+      "from": {
+        "it": "il 10% del valore di un processore",
+        "en": "10% of a processor's value"
+      },
+      "to": {
+        "it": "oltre il 30%",
+        "en": "more than 30%"
+      },
+      "note": {
+        "it": "Più valore, quindi più controlli.",
+        "en": "More value, hence more inspection."
+      }
+    },
+    {
+      "topic": {
+        "it": "Misura dei circuiti",
+        "en": "Circuit measurement"
+      },
+      "from": {
+        "it": "su strutture di prova",
+        "en": "on test structures"
+      },
+      "to": {
+        "it": "direttamente dentro il chip",
+        "en": "directly inside the chip"
+      },
+      "note": {
+        "it": "Servono macchine più precise, come Atlas G6.",
+        "en": "It takes more precise machines, like Atlas G6."
+      }
+    },
+    {
+      "topic": {
+        "it": "Portafoglio ordini",
+        "en": "Backlog"
+      },
+      "from": {
+        "it": "un quinto più basso tre mesi fa",
+        "en": "about a fifth lower three months ago"
+      },
+      "to": {
+        "it": "oltre 1,3 miliardi",
+        "en": "more than $1.3 billion"
+      },
+      "note": {
+        "it": "È il 20% in più in un trimestre.",
+        "en": "That is a 20% increase in one quarter."
+      }
+    }
+  ],
+  "dictionary": {
+    "w": 6266,
+    "p": 115,
+    "n": 35,
+    "u": 62
+  },
+  "file": "ONTO_2026Q3.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}

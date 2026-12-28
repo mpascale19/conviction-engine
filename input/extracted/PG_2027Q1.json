@@ -1,0 +1,207 @@
+{
+  "ticker": "PG",
+  "quarter": "T1 '27 (anno fiscale)",
+  "call_date": "2026-10-22",
+  "tone": 70,
+  "tone_why": {
+    "it": "Partenza migliore del previsto per il gigante dei prodotti per la casa: vendite organiche +4%, tutte e dieci le categorie in crescita e quote che risalgono negli Stati Uniti. Ma il petrolio caro pesa: il conto dei costi sale a 1,4 miliardi, il margine lordo perde 1,5 punti e l'utile per azione cresce appena, a 2 dollari. La guida resta ferma. Il direttore finanziario è fiducioso sui progressi e prudente sul resto: «non sarà una linea retta», e sui prezzi non anticipa nulla.",
+    "en": "A better start than expected for the household products giant: organic sales up 4%, all 10 categories growing and U.S. share recovering. But expensive oil weighs: the cost headwind rises to $1.4 billion, gross margin loses 150 basis points and EPS barely grows, to $2. Guidance is unchanged. The CFO is confident about progress and cautious about the rest: \"it will not be a straight line\", and he gives nothing away on pricing."
+  },
+  "guidance": [
+    {
+      "metric": {
+        "it": "Crescita organica 2027",
+        "en": "2027 organic growth"
+      },
+      "value": {
+        "it": "1–3%",
+        "en": "1–3%"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Utile per azione rettificato 2027",
+        "en": "2027 adjusted EPS"
+      },
+      "value": {
+        "it": "6,89–7,11 $, fra 0% e +3%",
+        "en": "$6.89–7.11, 0% to +3%"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Peso di costi, cambio e interessi sull'utile 2027",
+        "en": "Drag from costs, currency and interest on 2027 EPS"
+      },
+      "value": {
+        "it": "−0,79 $ per azione (−0,56 a luglio)",
+        "en": "−$0.79 per share (−$0.56 in July)"
+      },
+      "direction": "ridotta"
+    },
+    {
+      "metric": {
+        "it": "Crescita organica del primo semestre 2027",
+        "en": "Organic growth in the first half of 2027"
+      },
+      "value": {
+        "it": "circa 3%",
+        "en": "about 3%"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Cassa restituita agli azionisti 2027",
+        "en": "2027 cash returned to shareholders"
+      },
+      "value": {
+        "it": "15 miliardi di dollari",
+        "en": "$15 billion"
+      },
+      "direction": "confermata"
+    }
+  ],
+  "qa": [
+    {
+      "question": {
+        "it": "In quale punto della forchetta dell'utile finirete?",
+        "en": "Where in the earnings range will you land?"
+      },
+      "answer_summary": {
+        "it": "«Non voglio eludere la domanda», ma dice solo che ci sarà dentro.",
+        "en": "\"I do not want to evade your question\", but he only says it will be inside the range."
+      },
+      "directness": 2
+    },
+    {
+      "question": {
+        "it": "Alzerete i prezzi per coprire i costi?",
+        "en": "Will you raise prices to cover costs?"
+      },
+      "answer_summary": {
+        "it": "«Non annuncerò prezzi»: li alza insieme alle novità di prodotto.",
+        "en": "\"I will not announce pricing\": it raises prices along with product innovation."
+      },
+      "directness": 2
+    },
+    {
+      "question": {
+        "it": "Quanto della Cina viene dai guai di un concorrente?",
+        "en": "How much of China comes from a rival's troubles?"
+      },
+      "answer_summary": {
+        "it": "Circa 3 punti; senza, crescerebbe comunque del 5%.",
+        "en": "About 3 points; without them it would still grow 5%."
+      },
+      "directness": 5
+    },
+    {
+      "question": {
+        "it": "Se tutto funziona, perché rallentare nel secondo trimestre?",
+        "en": "If everything works, why slow down in the second quarter?"
+      },
+      "answer_summary": {
+        "it": "Consumatori sotto pressione per il carburante e consegne anticipate in Europa.",
+        "en": "Consumers squeezed by fuel prices and shipments brought forward in Europe."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Quando si sentirà di più il petrolio caro?",
+        "en": "When will expensive oil bite the most?"
+      },
+      "answer_summary": {
+        "it": "Dal secondo trimestre: dal 5% all'8% dell'utile, forse di più dopo.",
+        "en": "From the second quarter: from 5% to 8% of earnings, maybe more later."
+      },
+      "directness": 5
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {
+        "it": "Grandi clienti americani in crescita di quota",
+        "en": "Large U.S. customers holding or growing share"
+      },
+      "from": {
+        "it": "meno del 10% un anno fa",
+        "en": "less than 10% a year ago"
+      },
+      "to": {
+        "it": "oltre il 70%",
+        "en": "over 70%"
+      },
+      "note": {
+        "it": "Vuole superare l'80% entro dicembre.",
+        "en": "It wants to be above 80% by December."
+      }
+    },
+    {
+      "topic": {
+        "it": "Costi delle materie prime",
+        "en": "Raw material costs"
+      },
+      "from": {
+        "it": "un peso già annunciato a luglio",
+        "en": "a burden already flagged in July"
+      },
+      "to": {
+        "it": "«materialmente» più alti da ottobre",
+        "en": "\"materially higher\" from October"
+      },
+      "note": {
+        "it": "Ipotizza il petrolio a 100 dollari al barile.",
+        "en": "It assumes oil at $100 a barrel."
+      }
+    },
+    {
+      "topic": {
+        "it": "Pannolini in Cina",
+        "en": "Diapers in China"
+      },
+      "from": {
+        "it": "crescita intorno al 20%",
+        "en": "growth of around 20%"
+      },
+      "to": {
+        "it": "quasi 50%",
+        "en": "almost 50%"
+      },
+      "note": {
+        "it": "Deve trattenere i clienti arrivati ora.",
+        "en": "It must now keep the new customers."
+      }
+    },
+    {
+      "topic": {
+        "it": "Carta igienica e da cucina",
+        "en": "Toilet paper and paper towels"
+      },
+      "from": {
+        "it": "fascia economica trascurata dopo il Covid",
+        "en": "value tier deprioritized after COVID"
+      },
+      "to": {
+        "it": "linee Essentials rilanciate",
+        "en": "Essentials lines relaunched"
+      },
+      "note": {
+        "it": "Le quote però non risalgono ancora.",
+        "en": "Share has not turned up yet, though."
+      }
+    }
+  ],
+  "dictionary": {
+    "w": 8719,
+    "p": 217,
+    "n": 77,
+    "u": 63
+  },
+  "file": "PG_2027Q1.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}

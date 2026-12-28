@@ -1,0 +1,218 @@
+{
+  "ticker": "ICHR",
+  "quarter": "T3 '26",
+  "call_date": "2026-11-02",
+  "tone": 78,
+  "tone_why": {
+    "it": "Crescita ripida e margini in anticipo sui piani per questo fornitore di sistemi per il gas nelle macchine per chip: ricavi +37%, margine lordo al 16% un trimestre prima del previsto e utile per azione oltre la guida. Il limite è la disponibilità di componenti, che toglie qualche milione di ricavi al secondo semestre. Sul 2027 il capo è netto, ogni trimestre sarà in crescita; sui colli di bottiglia invece non fa nomi.",
+    "en": "Steep growth and margins ahead of plan for this supplier of gas systems for chip equipment: revenue up 37%, gross margin at 16% a quarter earlier than expected and EPS above the guide. The limit is the availability of components, which takes a few million of revenue out of the second half. On 2027 the CEO is clear, every quarter \"will be a growth quarter\"; on the bottlenecks he names no names."
+  },
+  "guidance": [
+    {
+      "metric": {
+        "it": "Ricavi T4 2026",
+        "en": "Q4 2026 revenue"
+      },
+      "value": {
+        "it": "345–365 milioni di dollari",
+        "en": "$345–365 million"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Margine lordo T4 2026",
+        "en": "Q4 2026 gross margin"
+      },
+      "value": {
+        "it": "16,5% più o meno 0,5",
+        "en": "16.5% plus or minus 0.5%"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Utile per azione rettificato T4 2026",
+        "en": "Q4 2026 adjusted EPS"
+      },
+      "value": {
+        "it": "0,65–0,75 $",
+        "en": "$0.65–0.75"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Crescita del secondo semestre 2026 sul primo",
+        "en": "Second-half 2026 growth over the first half"
+      },
+      "value": {
+        "it": "24% (prima almeno 25%)",
+        "en": "24% (at least 25% before)"
+      },
+      "direction": "ridotta"
+    },
+    {
+      "metric": {
+        "it": "Componenti prodotti in casa a fine 2026",
+        "en": "In-house components at the end of 2026"
+      },
+      "value": {
+        "it": "circa il 35%",
+        "en": "about 35%"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Utile 2027",
+        "en": "2027 earnings"
+      },
+      "value": {
+        "it": "in crescita a più del doppio del ritmo dei ricavi",
+        "en": "growing at more than twice the pace of revenue"
+      },
+      "direction": "prima"
+    }
+  ],
+  "qa": [
+    {
+      "question": {
+        "it": "Quanto è sicuro il centro della guida?",
+        "en": "How safe is the midpoint of the guide?"
+      },
+      "answer_summary": {
+        "it": "Si dice «molto, molto fiducioso»; metà dei ricavi mancanti viene dallo spazio, non dai chip.",
+        "en": "Is \"very, very confident\"; half of the missing revenue comes from space, not chips."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Quali componenti mancano di più?",
+        "en": "Which components are scarcest?"
+      },
+      "answer_summary": {
+        "it": "Quattro fornitori «mi tengono sveglio la notte», e cambiano ogni giorno: non li nomina.",
+        "en": "Four suppliers \"keep me up at night\", and they change every day: he does not name them."
+      },
+      "directness": 2
+    },
+    {
+      "question": {
+        "it": "Quando si allenteranno le carenze?",
+        "en": "When will shortages ease?"
+      },
+      "answer_summary": {
+        "it": "Vede un miglioramento, ma non dà una data.",
+        "en": "Sees some improvement, but gives no date."
+      },
+      "directness": 3
+    },
+    {
+      "question": {
+        "it": "Potete spedire un sistema se manca un pezzo?",
+        "en": "Can you ship a system if a part is missing?"
+      },
+      "answer_summary": {
+        "it": "Sì, col permesso del cliente, e quasi sempre a prezzo pieno.",
+        "en": "Yes, with the customer's authorization, and mostly at full value."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Il margine può arrivare al 25%?",
+        "en": "Can gross margin reach 25%?"
+      },
+      "answer_summary": {
+        "it": "No: l'obiettivo resta il 20%.",
+        "en": "No: the target is still 20%."
+      },
+      "directness": 5
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {
+        "it": "Margine lordo",
+        "en": "Gross margin"
+      },
+      "from": {
+        "it": "16% previsto a fine anno",
+        "en": "16% planned for the end of the year"
+      },
+      "to": {
+        "it": "raggiunto un trimestre prima",
+        "en": "reached a quarter early"
+      },
+      "note": {
+        "it": "Aiuta la vendita di componenti.",
+        "en": "Component sales are helping."
+      }
+    },
+    {
+      "topic": {
+        "it": "Componenti",
+        "en": "Components"
+      },
+      "from": {
+        "it": "usati solo nei propri sistemi",
+        "en": "used only inside its own systems"
+      },
+      "to": {
+        "it": "venduti anche per altre parti delle macchine",
+        "en": "also sold for other parts of the equipment"
+      },
+      "note": {
+        "it": "Un'attività cresciuta del 250% da inizio anno.",
+        "en": "A business that grew 250% since the start of the year."
+      }
+    },
+    {
+      "topic": {
+        "it": "Regolatori di flusso del gas",
+        "en": "Gas flow controllers"
+      },
+      "from": {
+        "it": "comprati da altri",
+        "en": "bought from others"
+      },
+      "to": {
+        "it": "di produzione propria, ricavi dal 2027",
+        "en": "its own, with revenue from 2027"
+      },
+      "note": {
+        "it": "I clienti sono più aperti a un nuovo fornitore.",
+        "en": "Customers are more open to a new supplier."
+      }
+    },
+    {
+      "topic": {
+        "it": "Fabbriche",
+        "en": "Factories"
+      },
+      "from": {
+        "it": "trasferimenti in corso",
+        "en": "moves under way"
+      },
+      "to": {
+        "it": "Messico completato, Malesia in crescita",
+        "en": "Mexico complete, Malaysia ramping"
+      },
+      "note": {
+        "it": "Con gli spazi attuali può arrivare a 3 miliardi di ricavi.",
+        "en": "Its current space can support $3 billion of revenue."
+      }
+    }
+  ],
+  "dictionary": {
+    "w": 5975,
+    "p": 77,
+    "n": 22,
+    "u": 51
+  },
+  "file": "ICHR_2026Q3.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}

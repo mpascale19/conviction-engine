@@ -1,0 +1,218 @@
+{
+  "ticker": "AMAT",
+  "quarter": "T4 '26 (anno fiscale)",
+  "call_date": "2026-11-12",
+  "tone": 88,
+  "tone_why": {
+    "it": "Anno record per il produttore di macchine per fare i chip, e un tono difficile da superare: Applied «non è mai stata messa meglio». Nel trimestre ricavi +53% a 10,4 miliardi e utile per azione quasi raddoppiato; per il 2027 vede un mercato in crescita di oltre il 30% e un altro anno record. I clienti chiedono di consegnare prima, non dopo. L'unico freno ammesso è fisico: mancano camere bianche e alcuni componenti.",
+    "en": "A record year for the chip equipment maker, and a tone that is hard to top: Applied \"has never been better positioned\". In the quarter revenue rose 53% to $10.4 billion and EPS almost doubled; for 2027 it sees a market growing more than 30% and another record year. Customers are asking for earlier deliveries, not later ones. The only brake it admits is physical: clean rooms and some components are in short supply."
+  },
+  "guidance": [
+    {
+      "metric": {
+        "it": "Ricavi T1 2027",
+        "en": "Q1 2027 revenue"
+      },
+      "value": {
+        "it": "11,1 miliardi di dollari più o meno 0,5, circa +58%",
+        "en": "$11.1 billion plus or minus $0.5 billion, about +58%"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Utile per azione rettificato T1 2027",
+        "en": "Q1 2027 adjusted EPS"
+      },
+      "value": {
+        "it": "4,35 $ più o meno 0,20",
+        "en": "$4.35 plus or minus $0.20"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Mercato delle macchine per chip 2027",
+        "en": "2027 chip equipment market"
+      },
+      "value": {
+        "it": "oltre +30%, con Applied sopra il mercato",
+        "en": "more than +30%, with Applied outgrowing it"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Ricavi dal packaging avanzato 2026",
+        "en": "2026 advanced packaging revenue"
+      },
+      "value": {
+        "it": "circa +90%",
+        "en": "about +90%"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Margini al 2030",
+        "en": "2030 margins"
+      },
+      "value": {
+        "it": "5 punti in più di margine lordo e 10 di margine operativo rispetto al 2025",
+        "en": "5 more points of gross margin and 10 of operating margin versus 2025"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Quota della Cina 2027",
+        "en": "2027 China share"
+      },
+      "value": {
+        "it": "probabilmente sotto il 25% dell'attività",
+        "en": "probably less than 25% of the business"
+      },
+      "direction": "prima"
+    }
+  ],
+  "qa": [
+    {
+      "question": {
+        "it": "Qualche cliente chiede di ritardare le consegne?",
+        "en": "Are any customers asking to delay deliveries?"
+      },
+      "answer_summary": {
+        "it": "«La risposta è no»: chiedono tutti di accelerare.",
+        "en": "\"The answer is no\": they all ask to go faster."
+      },
+      "directness": 5
+    },
+    {
+      "question": {
+        "it": "Se i centri dati rallentano, che cosa succede agli investimenti?",
+        "en": "If data centers slow down, what happens to spending?"
+      },
+      "answer_summary": {
+        "it": "Non vede segnali; PC, telefoni e TV oggi sono a corto di chip e farebbero da cuscinetto. Nessuna stima.",
+        "en": "Sees no sign of it; PCs, phones and TVs are short of chips today and would act as a buffer. No estimate."
+      },
+      "directness": 3
+    },
+    {
+      "question": {
+        "it": "Che cosa può far crescere il mercato più del 30%?",
+        "en": "What could make the market grow more than 30%?"
+      },
+      "answer_summary": {
+        "it": "Più camere bianche: è il limite vero. Nel 2026 i clienti ne hanno trovate più del previsto.",
+        "en": "More clean rooms: that is the real limit. In 2026 customers found more than expected."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "I problemi di fornitura frenano la guida?",
+        "en": "Do supply problems hold the guidance back?"
+      },
+      "answer_summary": {
+        "it": "Poco: con tutto disponibile il primo trimestre sarebbe appena più alto.",
+        "en": "A little: with everything available the first quarter would be slightly higher."
+      },
+      "directness": 5
+    },
+    {
+      "question": {
+        "it": "Quante macchine venderete nel trimestre di aprile?",
+        "en": "How much equipment will you sell in the April quarter?"
+      },
+      "answer_summary": {
+        "it": "«Niente di preciso per ora»; la produzione salirà ogni trimestre.",
+        "en": "\"Nothing specific at this point\"; output will rise every quarter."
+      },
+      "directness": 2
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {
+        "it": "Chip maturi",
+        "en": "Mature chips"
+      },
+      "from": {
+        "it": "anni passati a smaltire la capacità comprata",
+        "en": "years spent digesting the capacity bought"
+      },
+      "to": {
+        "it": "di nuovo in crescita nel 2027, soprattutto fuori dalla Cina",
+        "en": "growing again in 2027, mostly outside China"
+      },
+      "note": {
+        "it": "Un motore in più accanto all'IA.",
+        "en": "One more engine beside AI."
+      }
+    },
+    {
+      "topic": {
+        "it": "Nuove fabbriche",
+        "en": "New fabs"
+      },
+      "from": {
+        "it": "piani più bassi a cinque e dieci anni",
+        "en": "lower five- and ten-year plans"
+      },
+      "to": {
+        "it": "oltre 10 grandi progetti in più per il terzo trimestre di fila, molti per il 2029 e il 2030",
+        "en": "more than 10 major projects added for the third quarter in a row, many for 2029 and 2030"
+      },
+      "note": {
+        "it": "L'orizzonte della domanda si allunga.",
+        "en": "The demand horizon gets longer."
+      }
+    },
+    {
+      "topic": {
+        "it": "Capacità produttiva",
+        "en": "Production capacity"
+      },
+      "from": {
+        "it": "il livello di fine 2026",
+        "en": "the late-2026 level"
+      },
+      "to": {
+        "it": "il doppio delle macchine entro il 2028",
+        "en": "twice the systems by 2028"
+      },
+      "note": {
+        "it": "Vuole coprire ogni scenario di crescita.",
+        "en": "It wants to cover every growth scenario."
+      }
+    },
+    {
+      "topic": {
+        "it": "Richieste dei clienti",
+        "en": "Customer requests"
+      },
+      "from": {
+        "it": "chip più veloci",
+        "en": "faster chips"
+      },
+      "to": {
+        "it": "più chip buoni da ogni fetta e più fette",
+        "en": "more good chips per wafer and more wafers"
+      },
+      "note": {
+        "it": "Il capo non aveva mai visto tanta attenzione alla resa.",
+        "en": "The CEO has never seen so much focus on yield."
+      }
+    }
+  ],
+  "dictionary": {
+    "w": 8098,
+    "p": 210,
+    "n": 35,
+    "u": 52
+  },
+  "file": "AMAT_2026Q4.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}

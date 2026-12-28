@@ -1,0 +1,196 @@
+{
+  "ticker": "DDOG",
+  "quarter": "T3 '26",
+  "call_date": "2026-11-04",
+  "tone": 80,
+  "tone_why": {
+    "it": "Trimestre molto forte per questa società di software che controlla i sistemi informatici: ricavi +35%, guida annuale alzata e crescita dei clienti fuori dall'IA in accelerazione per il quinto trimestre di fila. Il dubbio è il quarto trimestre, previsto piatto: il cliente più grande sta usando meno il servizio e altri grandi clienti hanno rinnovato in anticipo a prezzi più bassi. Il management è entusiasta e spiega il perché, ma non quantifica l'effetto.",
+    "en": "A very strong quarter for this company whose software monitors IT systems: revenue up 35%, full-year guidance raised and growth outside AI customers accelerating for the fifth straight quarter. The doubt is the fourth quarter, guided flat: the largest customer is using the service less and other big customers renewed early at lower prices. Management is enthusiastic and explains why, but does not quantify the effect."
+  },
+  "guidance": [
+    {
+      "metric": {
+        "it": "Ricavi 2026",
+        "en": "2026 revenue"
+      },
+      "value": {
+        "it": "4,515–4,525 miliardi di dollari, circa +32%",
+        "en": "$4.515–4.525 billion, about +32%"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Utile operativo rettificato 2026",
+        "en": "2026 adjusted operating income"
+      },
+      "value": {
+        "it": "1,09–1,105 miliardi di dollari",
+        "en": "$1.09–1.105 billion"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Utile per azione rettificato 2026",
+        "en": "2026 adjusted EPS"
+      },
+      "value": {
+        "it": "2,73–2,75 $",
+        "en": "$2.73–2.75"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Ricavi T4 2026",
+        "en": "Q4 2026 revenue"
+      },
+      "value": {
+        "it": "1,19–1,20 miliardi di dollari, fermi sul T3",
+        "en": "$1.19–1.20 billion, flat on Q3"
+      },
+      "direction": "prima"
+    }
+  ],
+  "qa": [
+    {
+      "question": {
+        "it": "Che cosa è cambiato nelle previsioni da agosto?",
+        "en": "What has changed in the outlook since August?"
+      },
+      "answer_summary": {
+        "it": "Per il cliente più grande conta solo il minimo garantito, e altri grandi clienti hanno rinnovato prima con sconti.",
+        "en": "It counts only the minimum commitment for the largest customer, and other big customers renewed early at better prices."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Quanto dei risultati oltre le attese viene dal cliente più grande?",
+        "en": "How much of the beat came from the largest customer?"
+      },
+      "answer_summary": {
+        "it": "«Non entriamo nello specifico»: spende più del minimo, ma non dice quanto.",
+        "en": "\"We are not being specific\": it spends above the minimum, but no figure is given."
+      },
+      "directness": 2
+    },
+    {
+      "question": {
+        "it": "La crescita fuori dall'IA può accelerare ancora?",
+        "en": "Can growth outside AI accelerate further?"
+      },
+      "answer_summary": {
+        "it": "«Difficile dirlo»; è fiduciosa sulla tendenza lunga.",
+        "en": "\"It is hard to say\"; confident in the long-term trend."
+      },
+      "directness": 3
+    },
+    {
+      "question": {
+        "it": "I clienti rinnovano prima perché devono risparmiare?",
+        "en": "Are customers renewing early to save money?"
+      },
+      "answer_summary": {
+        "it": "No: sono aziende tecnologiche in forte crescita, che si impegnano per cifre più alte.",
+        "en": "No: they are fast-growing tech companies, committing to higher amounts."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Quanto si usa l'assistente Bits AI?",
+        "en": "How widely used is the Bits AI assistant?"
+      },
+      "answer_summary": {
+        "it": "Dice che è il lancio migliore di sempre, senza dare numeri.",
+        "en": "Says it is the strongest launch ever, without giving numbers."
+      },
+      "directness": 2
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {
+        "it": "Cliente più grande",
+        "en": "Largest customer"
+      },
+      "from": {
+        "it": "un motore della crescita",
+        "en": "a driver of growth"
+      },
+      "to": {
+        "it": "consumi in calo, contati al minimo garantito",
+        "en": "lower usage, counted at the minimum commitment"
+      },
+      "note": {
+        "it": "Se spende di più, i ricavi superano la guida.",
+        "en": "If it spends more, revenue beats the guide."
+      }
+    },
+    {
+      "topic": {
+        "it": "Clienti che si occupano di IA",
+        "en": "AI customers"
+      },
+      "from": {
+        "it": "circa 750",
+        "en": "about 750"
+      },
+      "to": {
+        "it": "oltre 850",
+        "en": "over 850"
+      },
+      "note": {
+        "it": "Fra loro ci sono tutti i primi 15.",
+        "en": "They include all of the top 15."
+      }
+    },
+    {
+      "topic": {
+        "it": "Prezzo dell'assistente Bits AI",
+        "en": "Bits AI pricing"
+      },
+      "from": {
+        "it": "a indagine",
+        "en": "per investigation"
+      },
+      "to": {
+        "it": "a crediti",
+        "en": "AI credits"
+      },
+      "note": {
+        "it": "Vicino al costo del calcolo, per farlo usare di più.",
+        "en": "Kept close to compute cost to encourage use."
+      }
+    },
+    {
+      "topic": {
+        "it": "Clienti che addestrano modelli",
+        "en": "Customers training models"
+      },
+      "from": {
+        "it": "pochi grandi laboratori",
+        "en": "a few frontier labs"
+      },
+      "to": {
+        "it": "dieci volte tanti",
+        "en": "an order of magnitude more"
+      },
+      "note": {
+        "it": "Non è ancora un mercato di massa.",
+        "en": "It is not a mass market yet."
+      }
+    }
+  ],
+  "dictionary": {
+    "w": 8997,
+    "p": 128,
+    "n": 44,
+    "u": 66
+  },
+  "file": "DDOG_2026Q3.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}

@@ -1,0 +1,207 @@
+{
+  "ticker": "ATI",
+  "quarter": "T3 '26",
+  "call_date": "2026-10-29",
+  "tone": 85,
+  "tone_why": {
+    "it": "Terzo rialzo della guida in un anno per questo produttore di leghe speciali per motori d'aereo, difesa e centrali nucleari. Ricavi +26%, EBITDA +46% a 328 milioni, il più alto dal 2007, e un quarto trimestre atteso ancora migliore. Un costruttore di motori comprerebbe anche il doppio di quello che ATI produce oggi. L'unica ombra è interna: avviare la produzione di una lega nuova è costato circa due punti di margine in una delle due divisioni.",
+    "en": "Third guidance raise in a year for this maker of specialty alloys for aircraft engines, defense and nuclear plants. Revenue rose 26%, EBITDA 46% to $328 million, the highest since 2007, and the fourth quarter should be even better. One engine maker would take twice what ATI produces today. The only shadow is internal: ramping a new alloy cost about two points of margin in one of its two divisions."
+  },
+  "guidance": [
+    {
+      "metric": {
+        "it": "EBITDA rettificato 2026",
+        "en": "2026 adjusted EBITDA"
+      },
+      "value": {
+        "it": "1,19–1,20 miliardi di dollari, 35 milioni in più",
+        "en": "$1.19–1.20 billion, $35 million more"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Utile per azione rettificato 2026",
+        "en": "2026 adjusted EPS"
+      },
+      "value": {
+        "it": "5,17–5,23 $",
+        "en": "$5.17–5.23"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Ricavi dai motori d'aereo 2026",
+        "en": "2026 jet engine revenue"
+      },
+      "value": {
+        "it": "crescita fra il 20% e il 25% circa (prima sotto il 20%)",
+        "en": "low to mid 20% growth (previously high teens)"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "EBITDA rettificato T4 2026",
+        "en": "Q4 2026 adjusted EBITDA"
+      },
+      "value": {
+        "it": "345–355 milioni di dollari, il trimestre migliore dell'anno",
+        "en": "$345–355 million, the best quarter of the year"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Cassa libera 2026",
+        "en": "2026 free cash flow"
+      },
+      "value": {
+        "it": "550–600 milioni di dollari, centro invariato a 575",
+        "en": "$550–600 million, midpoint unchanged at $575 million"
+      },
+      "direction": "confermata"
+    }
+  ],
+  "qa": [
+    {
+      "question": {
+        "it": "Airbus e Boeing vanno piano: c'è il rischio di scorte in eccesso?",
+        "en": "Airbus and Boeing are slower: is there a risk of excess inventory?"
+      },
+      "answer_summary": {
+        "it": "Non ne vede, nemmeno guardando al 2027: le scorte si sono normalizzate e gli ordini seguono la produzione.",
+        "en": "Sees none, even looking into 2027: inventories have normalized and orders follow production."
+      },
+      "directness": 5
+    },
+    {
+      "question": {
+        "it": "I margini record della divisione AA&S dureranno?",
+        "en": "Will the record margins of the AA&S division last?"
+      },
+      "answer_summary": {
+        "it": "Sì, intorno al 25%: contratti lunghi e più aerospazio e difesa, 45% delle vendite contro il 18% del 2021.",
+        "en": "Yes, around the mid-20s: long contracts and more aerospace and defense, 45% of sales versus 18% in 2021."
+      },
+      "directness": 5
+    },
+    {
+      "question": {
+        "it": "Quanto è costato l'avvio della nuova lega?",
+        "en": "How much did the new alloy ramp cost?"
+      },
+      "answer_summary": {
+        "it": "Circa due punti di margine, cioè 15–20 milioni di dollari; a fine anno sarà alle spalle.",
+        "en": "About two points of margin, or $15–20 million; it will be behind them by year-end."
+      },
+      "directness": 5
+    },
+    {
+      "question": {
+        "it": "Le vendite per i motori accelereranno nei prossimi anni?",
+        "en": "Will engine sales accelerate in the coming years?"
+      },
+      "answer_summary": {
+        "it": "Rimanda all'incontro del 12 novembre; per ora dice solo che la domanda non cala.",
+        "en": "Defers to the November 12 investor day; for now says only that demand is not abating."
+      },
+      "directness": 2
+    },
+    {
+      "question": {
+        "it": "Il carburante caro per la guerra in Iran frena la domanda?",
+        "en": "Are higher fuel prices from the Iran war slowing demand?"
+      },
+      "answer_summary": {
+        "it": "Nessun effetto finora. E se si ritirano aerei vecchi, i motori nuovi contengono il doppio dei suoi materiali.",
+        "en": "No effect so far. And if older aircraft retire, new engines hold twice as much of its material."
+      },
+      "directness": 5
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {
+        "it": "Motori d'aereo",
+        "en": "Jet engines"
+      },
+      "from": {
+        "it": "crescita 2026 sotto il 20%",
+        "en": "2026 growth in the high teens"
+      },
+      "to": {
+        "it": "fra il 20% e il 25%",
+        "en": "low to mid 20%"
+      },
+      "note": {
+        "it": "È il mercato più grande dell'azienda.",
+        "en": "It is the company's largest market."
+      }
+    },
+    {
+      "topic": {
+        "it": "Divisione AA&S",
+        "en": "AA&S division"
+      },
+      "from": {
+        "it": "acciaio inossidabile comune",
+        "en": "commodity stainless steel"
+      },
+      "to": {
+        "it": "aerospazio, difesa ed energia, con margine record del 25,8%",
+        "en": "aerospace, defense and energy, with a record 25.8% margin"
+      },
+      "note": {
+        "it": "La chiama una trasformazione strutturale.",
+        "en": "It calls this a structural transformation."
+      }
+    },
+    {
+      "topic": {
+        "it": "Strutture degli aerei",
+        "en": "Airframe"
+      },
+      "from": {
+        "it": "primo semestre quasi piatto",
+        "en": "a relatively flat first half"
+      },
+      "to": {
+        "it": "in accelerazione: +14% in tre mesi",
+        "en": "accelerating: +14% in three months"
+      },
+      "note": {
+        "it": "Va come annunciato a inizio anno.",
+        "en": "It is unfolding as announced at the start of the year."
+      }
+    },
+    {
+      "topic": {
+        "it": "Ritiro degli aerei vecchi",
+        "en": "Retirement of older aircraft"
+      },
+      "from": {
+        "it": "un rischio per i ricambi",
+        "en": "a risk for spare parts"
+      },
+      "to": {
+        "it": "un vantaggio, perché i motori nuovi usano più materiale ATI",
+        "en": "a benefit, as new engines use more ATI material"
+      },
+      "note": {
+        "it": "Risponde a un timore del mercato.",
+        "en": "It answers a market worry."
+      }
+    }
+  ],
+  "dictionary": {
+    "w": 6737,
+    "p": 158,
+    "n": 19,
+    "u": 38
+  },
+  "file": "ATI_2026Q3.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}

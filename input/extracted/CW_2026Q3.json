@@ -1,0 +1,207 @@
+{
+  "ticker": "CW",
+  "quarter": "T3 '26",
+  "call_date": "2026-11-05",
+  "tone": 83,
+  "tone_why": {
+    "it": "Trimestre sopra le attese e guida alzata su tutto per questo fornitore della difesa e delle centrali nucleari: vendite +10%, utile per azione +16%, ordini +15% e portafoglio record di circa 4,6 miliardi. È anche un passaggio di consegne: a gennaio cambia l'amministratore delegato e il direttore finanziario è ad interim. Il tono è caldo e sicuro, ma su due punti mancano i numeri: il 2027 e l'ordine per i reattori AP1000, che dice di aspettarsi entro dicembre.",
+    "en": "A quarter above expectations and guidance raised across the board for this supplier to defense and nuclear plants: sales up 10%, EPS up 16%, orders up 15% and a record backlog of about $4.6 billion. It is also a handover: the CEO changes in January and the CFO is interim. The tone is warm and confident, but two points come without numbers: 2027 and the order for AP1000 reactors, which it still expects by December."
+  },
+  "guidance": [
+    {
+      "metric": {
+        "it": "Crescita delle vendite 2026",
+        "en": "2026 sales growth"
+      },
+      "value": {
+        "it": "8–10% (alzato il massimo)",
+        "en": "8–10% (upper end raised)"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Utile per azione rettificato 2026",
+        "en": "2026 adjusted EPS"
+      },
+      "value": {
+        "it": "15,40–15,50 $, +16–18%",
+        "en": "$15.40–15.50, +16–18%"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Margine operativo 2026",
+        "en": "2026 operating margin"
+      },
+      "value": {
+        "it": "19,2–19,4%, un record",
+        "en": "19.2–19.4%, a record"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Cassa libera 2026",
+        "en": "2026 free cash flow"
+      },
+      "value": {
+        "it": "595–615 milioni di dollari, 10 in più",
+        "en": "$595–615 million, $10 million more"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Ordine per i reattori AP1000",
+        "en": "AP1000 reactor order"
+      },
+      "value": {
+        "it": "ancora atteso nel 2026, con i primi ricavi nel 2027",
+        "en": "still expected in 2026, with first revenue in 2027"
+      },
+      "direction": "confermata"
+    }
+  ],
+  "qa": [
+    {
+      "question": {
+        "it": "Quando arriva l'ordine per i reattori AP1000?",
+        "en": "When will the AP1000 reactor order come?"
+      },
+      "answer_summary": {
+        "it": "Ancora entro il 2026, anche se il tempo si accorcia. In testa ora vede la Polonia.",
+        "en": "Still in 2026, although \"the runway is getting shorter\". It now sees Poland in the lead."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Nel 2027 crescerete come nel 2026?",
+        "en": "Will 2027 growth match 2026?"
+      },
+      "answer_summary": {
+        "it": "Nessun numero prima di febbraio; prospettive «molto buone».",
+        "en": "No numbers before February; prospects are \"very good\"."
+      },
+      "directness": 2
+    },
+    {
+      "question": {
+        "it": "Senza fondi straordinari per la difesa i piani reggono?",
+        "en": "Do the plans hold without extra defense funding?"
+      },
+      "answer_summary": {
+        "it": "Si dice fiducioso perché lavora sui programmi del bilancio ordinario; non quantifica quanto perderebbe.",
+        "en": "Says he is confident because it works on base-budget programs; does not quantify what it would lose."
+      },
+      "directness": 3
+    },
+    {
+      "question": {
+        "it": "Il margine dell'elettronica per la difesa salirà ancora?",
+        "en": "Will the defense electronics margin keep rising?"
+      },
+      "answer_summary": {
+        "it": "Non lo dice: lo bilancia con la ricerca. Il calo del trimestre invece è temporaneo.",
+        "en": "Does not say: it balances it with research. The quarter's dip, though, is temporary."
+      },
+      "directness": 2
+    },
+    {
+      "question": {
+        "it": "La Cina può fornire le pompe dei reattori all'estero?",
+        "en": "Could China supply the reactor pumps abroad?"
+      },
+      "answer_summary": {
+        "it": "Conta sul rapporto con Westinghouse, che non vuole cambiare il progetto, e sui vincoli di legge.",
+        "en": "Relies on its relationship with Westinghouse, which does not want to change the design, and on regulatory limits."
+      },
+      "directness": 3
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {
+        "it": "Guida dell'azienda",
+        "en": "Leadership"
+      },
+      "from": {
+        "it": "Lynn Bamford amministratrice delegata",
+        "en": "Lynn Bamford as CEO"
+      },
+      "to": {
+        "it": "Kevin Rayment dal 1° gennaio, con un direttore finanziario ad interim",
+        "en": "Kevin Rayment from January 1, with an interim CFO"
+      },
+      "note": {
+        "it": "Rayment è in azienda dal 2004.",
+        "en": "Rayment has been with the company since 2004."
+      }
+    },
+    {
+      "topic": {
+        "it": "Primo ordine AP1000",
+        "en": "First AP1000 order"
+      },
+      "from": {
+        "it": "atteso dagli Stati Uniti",
+        "en": "expected from the U.S."
+      },
+      "to": {
+        "it": "più probabile dalla Polonia",
+        "en": "more likely from Poland"
+      },
+      "note": {
+        "it": "La scadenza resta il 2026.",
+        "en": "The deadline is still 2026."
+      }
+    },
+    {
+      "topic": {
+        "it": "Reattori Rolls-Royce",
+        "en": "Rolls-Royce reactors"
+      },
+      "from": {
+        "it": "una collaborazione avviata",
+        "en": "a partnership under way"
+      },
+      "to": {
+        "it": "oltre 100 milioni di dollari di ricavi per impianto",
+        "en": "over $100 million of revenue per plant"
+      },
+      "note": {
+        "it": "Un contratto importante appena firmato.",
+        "en": "A significant contract just signed."
+      }
+    },
+    {
+      "topic": {
+        "it": "Componenti elettronici",
+        "en": "Electronic components"
+      },
+      "from": {
+        "it": "primi segni di scarsità l'anno scorso",
+        "en": "early warning signs of shortages last year"
+      },
+      "to": {
+        "it": "materiali comprati in anticipo, fornitura al sicuro per il 2026",
+        "en": "materials bought in advance, supply in hand for 2026"
+      },
+      "note": {
+        "it": "I prezzi delle memorie però salgono.",
+        "en": "Memory prices are rising, though."
+      }
+    }
+  ],
+  "dictionary": {
+    "w": 8532,
+    "p": 222,
+    "n": 35,
+    "u": 44
+  },
+  "file": "CW_2026Q3.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}

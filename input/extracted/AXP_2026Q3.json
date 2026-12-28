@@ -1,0 +1,196 @@
+{
+  "ticker": "AXP",
+  "quarter": "T3 '26",
+  "call_date": "2026-10-23",
+  "tone": 80,
+  "tone_why": {
+    "it": "Ricavi record e guida sull'utile alzata per American Express: +9% a 20 miliardi, quote annuali delle carte +17%, clienti che spendono e pagano puntuali. Il tono è sicuro e guarda all'IA come a un'occasione, non a una minaccia. Due note stonate: una multa dell'autorità bancaria per controlli insufficienti, che il capo definisce un errore da non ripetere, e il taglio di circa il 5% dei posti. Sul 2027 rimanda a gennaio.",
+    "en": "Record revenue and higher earnings guidance at American Express: up 9% to $20 billion, card fees up 17%, customers who spend and pay on time. The tone is assured and treats AI as an opportunity, not a threat. Two off notes: a penalty from the banking regulator over deficiencies that, the CEO says, \"should not have occurred\", and cuts to about 5% of positions. For 2027 it points to January."
+  },
+  "guidance": [
+    {
+      "metric": {
+        "it": "Utile per azione rettificato 2026",
+        "en": "2026 adjusted EPS"
+      },
+      "value": {
+        "it": "17,60–17,90 $",
+        "en": "$17.60–17.90"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Crescita dei ricavi 2026",
+        "en": "2026 revenue growth"
+      },
+      "value": {
+        "it": "10%",
+        "en": "10%"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Crescita delle spese per i clienti T4 2026",
+        "en": "Q4 2026 growth in customer benefits"
+      },
+      "value": {
+        "it": "molto più lenta, dopo il rilancio della carta Platinum",
+        "en": "much slower, after the Platinum refresh"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Crescita dell'utile nel tempo",
+        "en": "Earnings growth over time"
+      },
+      "value": {
+        "it": "intorno al 15% l'anno, l'ambizione di sempre",
+        "en": "mid-teens, the long-standing ambition"
+      },
+      "direction": "confermata"
+    }
+  ],
+  "qa": [
+    {
+      "question": {
+        "it": "Gli assistenti con l'IA aiuteranno i clienti a spremere i premi?",
+        "en": "Will AI assistants help customers squeeze the rewards?"
+      },
+      "answer_summary": {
+        "it": "È già così: ha soglie di spesa e controlli. Sull'effetto nei conti dice che è presto.",
+        "en": "It already happens: it has spending thresholds and controls. On the financial effect, says it is too early."
+      },
+      "directness": 3
+    },
+    {
+      "question": {
+        "it": "L'utile crescerà ancora del 15% circa nel 2027?",
+        "en": "Will earnings grow in the mid-teens again in 2027?"
+      },
+      "answer_summary": {
+        "it": "Conferma l'ambizione; la guida arriva a gennaio.",
+        "en": "Repeats the ambition; guidance comes in January."
+      },
+      "directness": 3
+    },
+    {
+      "question": {
+        "it": "Le banche spingono sulle carte di lusso: sentite la pressione?",
+        "en": "Banks are pushing premium cards: do you feel the pressure?"
+      },
+      "answer_summary": {
+        "it": "Dice che è una battaglia da dieci anni e che allarga il mercato; non vede differenze.",
+        "en": "Says it has been a battle for 10 years and widens the market; sees no real change."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Le quote annuali rallenteranno?",
+        "en": "Will card fees slow down?"
+      },
+      "answer_summary": {
+        "it": "Nessuna guida su questa voce; +17% nel trimestre è la svolta che aspettava.",
+        "en": "No guidance on this line; 17% in the quarter is the inflection it expected."
+      },
+      "directness": 3
+    },
+    {
+      "question": {
+        "it": "Perché le aziende medie crescono poco?",
+        "en": "Why are mid-size companies growing slowly?"
+      },
+      "answer_summary": {
+        "it": "Ammette di non essere cresciuto come voleva; ora ha prodotti nuovi contro Ramp e Brex.",
+        "en": "Admits it has \"not grown the way we want to grow\"; now has new products against Ramp and Brex."
+      },
+      "directness": 5
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {
+        "it": "Organizzazione",
+        "en": "Organization"
+      },
+      "from": {
+        "it": "una struttura con molti livelli",
+        "en": "a structure with many layers"
+      },
+      "to": {
+        "it": "circa il 5% dei posti in meno",
+        "en": "about 5% fewer positions"
+      },
+      "note": {
+        "it": "Costa 336 milioni, coperti da una vendita.",
+        "en": "It costs $336 million, covered by a sale."
+      }
+    },
+    {
+      "topic": {
+        "it": "Accordi con le banche",
+        "en": "Bank partnerships"
+      },
+      "from": {
+        "it": "le grandi banche",
+        "en": "the big banks"
+      },
+      "to": {
+        "it": "istituti medi e piccoli",
+        "en": "small and mid-size banks"
+      },
+      "note": {
+        "it": "I tentativi con le grandi non hanno reso.",
+        "en": "Efforts with the big ones did not pay off."
+      }
+    },
+    {
+      "topic": {
+        "it": "Quote annuali delle carte",
+        "en": "Card fees"
+      },
+      "from": {
+        "it": "+15% nel secondo trimestre",
+        "en": "+15% in the second quarter"
+      },
+      "to": {
+        "it": "+17%",
+        "en": "+17%"
+      },
+      "note": {
+        "it": "Rilanciate dalla nuova Platinum.",
+        "en": "Lifted by the new Platinum card."
+      }
+    },
+    {
+      "topic": {
+        "it": "Accettazione nel mondo",
+        "en": "Global acceptance"
+      },
+      "from": {
+        "it": "160 milioni di negozi un anno fa",
+        "en": "160 million locations a year ago"
+      },
+      "to": {
+        "it": "oltre 190 milioni",
+        "en": "over 190 million"
+      },
+      "note": {
+        "it": "Fuori dagli Stati Uniti sono raddoppiati in quattro anni.",
+        "en": "Outside the U.S. they doubled in four years."
+      }
+    }
+  ],
+  "dictionary": {
+    "w": 8010,
+    "p": 192,
+    "n": 47,
+    "u": 37
+  },
+  "file": "AXP_2026Q3.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}

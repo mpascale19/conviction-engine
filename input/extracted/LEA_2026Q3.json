@@ -1,0 +1,218 @@
+{
+  "ticker": "LEA",
+  "quarter": "T3 '26",
+  "call_date": "2026-10-30",
+  "tone": 67,
+  "tone_why": {
+    "it": "Quarto trimestre di fila con utili operativi in crescita per il produttore di sedili e cablaggi per auto: vendite +2% in un mercato in calo del 2%, utile per azione +33% a 3,71 dollari anche grazie alle azioni ricomprate. Il punto debole è la Cina, che costringe a tagliare di circa 225 milioni la previsione sulle vendite; l'utile previsto invece non cambia. Tono orgoglioso, molto spazio alla nuova fabbrica automatizzata. Per tornare a crescere più del mercato bisogna aspettare il 2029.",
+    "en": "Fourth straight quarter of rising operating earnings for the maker of car seats and wiring: sales up 2% in a market down 2%, EPS up 33% to $3.71, helped by share buybacks. The weak spot is China, which forces a cut of about $225 million to the sales forecast; expected earnings do not change. The tone is proud, with plenty of time spent on the new automated plant. Growth above the market will have to wait until 2029."
+  },
+  "guidance": [
+    {
+      "metric": {
+        "it": "Vendite 2026",
+        "en": "2026 sales"
+      },
+      "value": {
+        "it": "circa 225 milioni di dollari in meno al centro",
+        "en": "about $225 million less at the midpoint"
+      },
+      "direction": "ridotta"
+    },
+    {
+      "metric": {
+        "it": "Utile operativo 2026",
+        "en": "2026 operating earnings"
+      },
+      "value": {
+        "it": "invariato, vicino al centro della forchetta",
+        "en": "unchanged, near the midpoint of the range"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Cassa libera 2026",
+        "en": "2026 free cash flow"
+      },
+      "value": {
+        "it": "un po' più bassa, per ristrutturare di più",
+        "en": "somewhat lower, to fund more restructuring"
+      },
+      "direction": "ridotta"
+    },
+    {
+      "metric": {
+        "it": "Risparmi da ristrutturazione 2026",
+        "en": "2026 restructuring savings"
+      },
+      "value": {
+        "it": "95 milioni di dollari (prima 80)",
+        "en": "$95 million (previously $80 million)"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Guadagni di efficienza 2027",
+        "en": "2027 efficiency gains"
+      },
+      "value": {
+        "it": "40 punti base nei sedili e 80 nei cablaggi",
+        "en": "40 basis points in Seating and 80 in E-Systems"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Crescita sopra il mercato",
+        "en": "Growth above the market"
+      },
+      "value": {
+        "it": "dal 2029: 3–4% nei sedili, 4–6% nei cablaggi",
+        "en": "from 2029: 3% to 4% in Seating, 4% to 6% in E-Systems"
+      },
+      "direction": "confermata"
+    }
+  ],
+  "qa": [
+    {
+      "question": {
+        "it": "Quando la Cina crescerà come il mercato?",
+        "en": "When will China grow in line with the market?"
+      },
+      "answer_summary": {
+        "it": "Spiega perché è indietro e punta sui marchi cinesi, dal 44% a oltre il 50% l'anno prossimo; una data non la dà.",
+        "en": "Explains why it lags and bets on Chinese brands, from 44% to above 50% next year; gives no date."
+      },
+      "directness": 3
+    },
+    {
+      "question": {
+        "it": "Dove cadrete nella forchetta dell'utile 2026?",
+        "en": "Where will you land in the 2026 earnings range?"
+      },
+      "answer_summary": {
+        "it": "Al centro, dice: dipende da trattative con i clienti e dalla Cina.",
+        "en": "At the midpoint, he says: it depends on customer negotiations and China."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Quanto pesano le materie prime?",
+        "en": "How much do raw materials weigh?"
+      },
+      "answer_summary": {
+        "it": "Oltre 300 milioni lordi, ma solo circa 10 netti grazie agli accordi con i clienti.",
+        "en": "Over $300 million gross, but only about $10 million net thanks to customer agreements."
+      },
+      "directness": 5
+    },
+    {
+      "question": {
+        "it": "La fabbrica modello di Orion si può replicare ovunque?",
+        "en": "Can the model plant at Orion be replicated everywhere?"
+      },
+      "answer_summary": {
+        "it": "Sì nelle fabbriche nuove, a pezzi in quelle esistenti; sui tempi resta vago.",
+        "en": "Yes in new plants, piece by piece in existing ones; vague on timing."
+      },
+      "directness": 3
+    },
+    {
+      "question": {
+        "it": "Come sarà il 2027?",
+        "en": "What will 2027 look like?"
+      },
+      "answer_summary": {
+        "it": "Nessuna novità: guida completa a febbraio.",
+        "en": "Nothing new: full guidance in February."
+      },
+      "directness": 2
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {
+        "it": "Domanda interna in Cina",
+        "en": "Domestic demand in China"
+      },
+      "from": {
+        "it": "debole",
+        "en": "weak"
+      },
+      "to": {
+        "it": "in peggioramento negli ultimi mesi",
+        "en": "deteriorating in recent months"
+      },
+      "note": {
+        "it": "Lear è poco presente sulle auto esportate.",
+        "en": "Lear is under-indexed on exported cars."
+      }
+    },
+    {
+      "topic": {
+        "it": "Contratti con i marchi cinesi",
+        "en": "Contracts with Chinese brands"
+      },
+      "from": {
+        "it": "8,5% dei ricavi di oggi",
+        "en": "8.5% of today's revenue"
+      },
+      "to": {
+        "it": "23% dei nuovi contratti dell'anno",
+        "en": "23% of this year's new awards"
+      },
+      "note": {
+        "it": "BYD la porta anche in Thailandia e Indonesia.",
+        "en": "BYD is taking it to Thailand and Indonesia too."
+      }
+    },
+    {
+      "topic": {
+        "it": "Direttore finanziario",
+        "en": "CFO"
+      },
+      "from": {
+        "it": "Jason Cardew, in azienda da oltre 34 anni",
+        "en": "Jason Cardew, over 34 years at the company"
+      },
+      "to": {
+        "it": "James Fidale dal 1° marzo",
+        "en": "James Fidale from March 1"
+      },
+      "note": {
+        "it": "È un passaggio preparato da tempo.",
+        "en": "The handover has long been prepared."
+      }
+    },
+    {
+      "topic": {
+        "it": "Riacquisto di azioni",
+        "en": "Share buybacks"
+      },
+      "from": {
+        "it": "autorizzazione vicina alla scadenza",
+        "en": "an authorization close to expiry"
+      },
+      "to": {
+        "it": "1,5 miliardi di dollari fino al 2029",
+        "en": "$1.5 billion through 2029"
+      },
+      "note": {
+        "it": "L'obiettivo del 2026 è già raggiunto.",
+        "en": "The 2026 target has already been met."
+      }
+    }
+  ],
+  "dictionary": {
+    "w": 8368,
+    "p": 150,
+    "n": 61,
+    "u": 56
+  },
+  "file": "LEA_2026Q3.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}

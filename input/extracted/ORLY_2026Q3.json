@@ -1,0 +1,218 @@
+{
+  "ticker": "ORLY",
+  "quarter": "T3 '26",
+  "call_date": "2026-10-28",
+  "tone": 78,
+  "tone_why": {
+    "it": "Vendite a parità di negozi in crescita del 7,2%, ben oltre le attese, e guida alzata per questa catena di ricambi auto. Tirano soprattutto le officine, oltre +10%, con l'aiuto di un'estate calda e di prezzi più alti. Sotto la superficie ci sono due cautele: senza 39 milioni di rimborsi sui dazi il margine lordo sarebbe stato al minimo della forchetta, e i clienti fai da te comprano meno spesso. Sul 2027 si parla solo di nuovi negozi.",
+    "en": "Same-store sales up 7.2%, well above expectations, and guidance raised at this auto parts chain. Repair shops lead, up more than 10%, helped by a hot summer and higher prices. Below the surface there are two notes of caution: without $39 million of tariff refunds gross margin would have been at the bottom of the range, and do-it-yourself customers are buying less often. On 2027 it only talks about new stores."
+  },
+  "guidance": [
+    {
+      "metric": {
+        "it": "Vendite a parità di negozi 2026",
+        "en": "2026 same-store sales"
+      },
+      "value": {
+        "it": "+5,5–6,5% (da 4–6%)",
+        "en": "+5.5–6.5% (from 4–6%)"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Utile per azione 2026",
+        "en": "2026 EPS"
+      },
+      "value": {
+        "it": "3,25–3,35 $, 2% in più al centro",
+        "en": "$3.25–3.35, 2% more at the midpoint"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Margine operativo 2026",
+        "en": "2026 operating margin"
+      },
+      "value": {
+        "it": "19,5–20%, 20 punti base in più",
+        "en": "19.5–20%, 20 basis points more"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Margine lordo 2026",
+        "en": "2026 gross margin"
+      },
+      "value": {
+        "it": "51,6–52,1%, 10 punti base in più",
+        "en": "51.6–52.1%, 10 basis points more"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Cassa libera 2026",
+        "en": "2026 free cash flow"
+      },
+      "value": {
+        "it": "1,9–2,2 miliardi di dollari",
+        "en": "$1.9–2.2 billion"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Nuovi negozi 2027",
+        "en": "2027 new stores"
+      },
+      "value": {
+        "it": "265–275 (225–235 nel 2026)",
+        "en": "265–275 (225–235 in 2026)"
+      },
+      "direction": "prima"
+    }
+  ],
+  "qa": [
+    {
+      "question": {
+        "it": "Com'è il margine lordo senza i rimborsi sui dazi?",
+        "en": "What is gross margin without the tariff refunds?"
+      },
+      "answer_summary": {
+        "it": "Va guardato proprio così, senza i 39 milioni: sono una voce una tantum.",
+        "en": "That is the right way to look at it, without the $39 million: it is a one-off item."
+      },
+      "directness": 5
+    },
+    {
+      "question": {
+        "it": "Recupererete il margine perso sull'olio motore?",
+        "en": "Will you win back the margin lost on motor oil?"
+      },
+      "answer_summary": {
+        "it": "Nel tempo sì, come dopo il Covid; quando, non lo sa nessuno.",
+        "en": "Over time yes, as after COVID; on timing, \"nobody has a crystal ball\"."
+      },
+      "directness": 3
+    },
+    {
+      "question": {
+        "it": "Quanta inflazione vi aspettate nel quarto trimestre?",
+        "en": "How much inflation do you expect in the fourth quarter?"
+      },
+      "answer_summary": {
+        "it": "Fra il 2,5% e il 3%; tre mesi fa pensava all'1%.",
+        "en": "Between 2.5% and 3%; three months ago it was thinking of about 1%."
+      },
+      "directness": 5
+    },
+    {
+      "question": {
+        "it": "Il 2027 sarà sotto la media dopo un anno così?",
+        "en": "Will 2027 be below average after a year like this?"
+      },
+      "answer_summary": {
+        "it": "Non si sbilancia: prima vuole vedere prezzi e inverno. In azienda nessuno si aspetta un passo indietro.",
+        "en": "Will not commit: wants to see prices and winter first. Nobody inside expects a step back."
+      },
+      "directness": 2
+    },
+    {
+      "question": {
+        "it": "I costi per negozio torneranno a crescere del 2,5%?",
+        "en": "Will costs per store go back to growing 2.5%?"
+      },
+      "answer_summary": {
+        "it": "Non risponde: parla di investimenti e di servizio.",
+        "en": "Does not answer: talks about investment and service."
+      },
+      "directness": 2
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {
+        "it": "Inflazione nel quarto trimestre",
+        "en": "Fourth-quarter inflation"
+      },
+      "from": {
+        "it": "circa l'1%",
+        "en": "around 1%"
+      },
+      "to": {
+        "it": "2,5–3%",
+        "en": "2.5% to 3%"
+      },
+      "note": {
+        "it": "La spingono olio e lubrificanti.",
+        "en": "Oil and lubricants drive it."
+      }
+    },
+    {
+      "topic": {
+        "it": "Dazi",
+        "en": "Tariffs"
+      },
+      "from": {
+        "it": "un costo passato sui prezzi",
+        "en": "a cost passed on in prices"
+      },
+      "to": {
+        "it": "39 milioni di dollari restituiti dai fornitori",
+        "en": "$39 million handed back by suppliers"
+      },
+      "note": {
+        "it": "Altri rimborsi sono in trattativa.",
+        "en": "Other refunds are under negotiation."
+      }
+    },
+    {
+      "topic": {
+        "it": "Clienti fai da te",
+        "en": "Do-it-yourself customers"
+      },
+      "from": {
+        "it": "un consumatore in buona salute",
+        "en": "a healthy consumer"
+      },
+      "to": {
+        "it": "meno acquisti, soprattutto fra i redditi bassi",
+        "en": "fewer purchases, mostly among lower incomes"
+      },
+      "note": {
+        "it": "Teme che la pressione possa aumentare.",
+        "en": "It fears the pressure could intensify."
+      }
+    },
+    {
+      "topic": {
+        "it": "Debito",
+        "en": "Debt"
+      },
+      "from": {
+        "it": "2,04 volte l'EBITDA a fine 2025",
+        "en": "2.04 times EBITDA at the end of 2025"
+      },
+      "to": {
+        "it": "2,26, verso l'obiettivo di 2,5",
+        "en": "2.26, heading for the 2.5 target"
+      },
+      "note": {
+        "it": "Serve anche a ricomprare più azioni.",
+        "en": "It also funds larger buybacks."
+      }
+    }
+  ],
+  "dictionary": {
+    "w": 8875,
+    "p": 201,
+    "n": 43,
+    "u": 66
+  },
+  "file": "ORLY_2026Q3.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}

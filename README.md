@@ -15,7 +15,7 @@ legge le trascrizioni e ne tira fuori campi strutturati; il punteggio lo calcola
 | Prezzi e volumi | Yahoo Finance, con stooq.com come riserva | sì, senza chiave |
 | Operazioni degli insider (Form 4) | SEC EDGAR | sì, senza chiave |
 | Rendimento del settore | Yahoo / stooq (ETF di settore) | sì |
-| Tono e guidance dalle call | Alpha Vantage (chiave gratuita) + estrazione in una conversazione con Claude, oppure un LLM via API | sì, se metti i testi in `input/transcripts/` **e** nei segreti del repository c'è `ANTHROPIC_API_KEY`; finora le 24 estrazioni sono state fatte a mano, con lo stesso schema |
+| Tono e guidance dalle call | Alpha Vantage (chiave gratuita) + estrazione in una conversazione con Claude, oppure un LLM via API | sì, se metti i testi in `input/transcripts/` **e** nei segreti del repository c'è `ANTHROPIC_API_KEY`; finora le estrazioni sono state fatte tutte a mano, con lo stesso schema |
 | Short interest | FINRA, file pubblici (riserva: export Bloomberg) | sì, senza chiave |
 | Concorrenti | SEC EDGAR | sì, quando aggiungi i loro ticker |
 | Fatti rilevanti (8-K) | SEC EDGAR | sì, senza chiave e senza richieste in più |
@@ -180,6 +180,12 @@ scarica dalla pagina del giro (sezione *Artifacts*) e resta lì tre giorni, con
 un `riepilogo.txt` di che cosa è arrivato e che cosa no. **Non entra nel
 repository né sul sito**: sono testi protetti, e il repository è pubblico.
 
+Se un pacchetto scade prima che qualcuno lo scarichi, le sue call non si
+perdono: dopo cinque giorni senza estrazione in `input/extracted/` tornano in
+coda da sole, al massimo due volte (`lost` in `pipeline/trascrizioni.py`). Il
+riepilogo le segna con `PERSE`, e con `ATTESA` elenca i pacchetti che risultano
+ancora da estrarre, con il numero e il giorno.
+
 Per non scaricarli a mano dalla pagina di ogni giro c'è
 `strumenti/scarica_trascrizioni.py`: si lancia sul proprio computer (serve solo
 Python 3), cerca su GitHub tutti i pacchetti `trascrizioni-N` ancora
@@ -197,9 +203,9 @@ dicembre 2026, dalla più recente.
 
 Il passo dopo è a mano, e per questo è gratis: i file Word si danno a Claude in
 una conversazione, Claude ne estrae i fatti con lo schema qui sotto, e il JSON
-che ne esce si carica in `input/extracted/`. Le 24 estrazioni di prima sono
-state fatte nello stesso modo. Chi ha una chiave API di un modello può invece
-mettere i testi in `input/transcripts/` e lasciare che lo faccia `extract.py`.
+che ne esce si carica in `input/extracted/`. Finora sono state fatte tutte così.
+Chi ha una chiave API di un modello può invece mettere i testi in
+`input/transcripts/` e lasciare che lo faccia `extract.py`.
 
 Per farlo funzionare serve un segreto del repository, `ALPHAVANTAGE_KEY`: la
 chiave gratuita si chiede su alphavantage.co con un indirizzo email.
@@ -220,12 +226,19 @@ all'inizio, prima del primo trattino o underscore. `INTC_2026Q3.txt` finisce su
 Intel, `transcript (3).txt` su nessuno. Se un export contiene più call
 accodate, va diviso in un file per trimestre.
 
-**Che cosa c'è dentro oggi.** 24 call estratte su 5 aziende: Intel (8 trimestri),
-Oracle, NVIDIA, Bank of America e Coca-Cola (4 ciascuna). Per ogni azienda si
-tengono le quattro call più recenti, che sono quelle che il punteggio usa
-davvero: la media del tono sulle ultime quattro e la guidance dell'ultima. Le
-call più vecchie restano archiviate in `input/transcripts/` e si possono
-estrarre quando servono.
+**Che cosa c'è dentro.** Al 28 dicembre 2026, 284 call di 265 aziende: quasi
+sempre una sola, la più recente. Ne hanno di più Intel (8 trimestri), Oracle,
+NVIDIA, Bank of America e Coca-Cola (4 ciascuna). Il punteggio usa al massimo le
+ultime quattro: la media del loro tono e la guidance dell'ultima.
+
+**Il metro del tono.** Chi legge può diventare più generoso senza accorgersene.
+Il 28 dicembre 2026, prima di caricare 40 estrazioni, il loro tono è stato
+confrontato con quello di 77 call precedenti, a parità di parole del dizionario e
+di guidance: le nuove erano in media 5,6 punti più alte. Sono state riviste una
+per una sulla scala di prima e lo scarto è sceso a 1,9 punti, con un errore di
+1,5. Una deriva più piccola c'è anche fra le vecchie: a parità di parole, le call
+lette a fine novembre stanno qualche punto sotto quelle di fine dicembre. Quelle
+non sono state toccate.
 
 **Lo short interest** copre 36 aziende su 40. Mancano PG, UNH, WMT e XOM: per
 loro il punteggio redistribuisce il peso sulle altre componenti invece di

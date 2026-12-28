@@ -1,0 +1,196 @@
+{
+  "ticker": "ALV",
+  "quarter": "T3 '26",
+  "call_date": "2026-10-23",
+  "tone": 61,
+  "tone_why": {
+    "it": "Risultati un po' sopra le attese in un mercato dell'auto che scende, ma guida sul margine ridotta al minimo della forchetta per il produttore di airbag e cinture. I costi di materie prime e trasporti sono 1,7–1,8 punti peggiori di quanto previsto a gennaio: quasi tutto è stato recuperato, non tutto. Il piano punta su un quarto trimestre molto forte, e diverse domande chiedono quanto sia sicuro. Il tono è composto e fiducioso, con pochi numeri sul 2027.",
+    "en": "Results slightly ahead of expectations in a declining car market, but the margin guide is cut to the low end of the range for the maker of airbags and seat belts. Raw material and freight costs are 170 to 180 basis points worse than assumed in January: most of it has been offset, not all. The plan relies on a very strong fourth quarter, and several questions ask how safe that is. The tone is composed and confident, with few numbers on 2027."
+  },
+  "guidance": [
+    {
+      "metric": {
+        "it": "Margine operativo 2026",
+        "en": "2026 operating margin"
+      },
+      "value": {
+        "it": "circa 10,5% (da 10,5–11%)",
+        "en": "around 10.5% (from 10.5–11%)"
+      },
+      "direction": "ridotta"
+    },
+    {
+      "metric": {
+        "it": "Vendite organiche 2026",
+        "en": "2026 organic sales"
+      },
+      "value": {
+        "it": "stabili, con il mercato in calo del 2%",
+        "en": "flat, in a market down 2%"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Cassa operativa 2026",
+        "en": "2026 operating cash flow"
+      },
+      "value": {
+        "it": "circa 1,2 miliardi di dollari",
+        "en": "around $1.2 billion"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Margine di lungo periodo",
+        "en": "Long-term margin"
+      },
+      "value": {
+        "it": "12%",
+        "en": "12%"
+      },
+      "direction": "confermata"
+    }
+  ],
+  "qa": [
+    {
+      "question": {
+        "it": "Il quarto trimestre richiede un margine del 14%: è sicuro?",
+        "en": "The fourth quarter needs a 14% margin: is it safe?"
+      },
+      "answer_summary": {
+        "it": "Conta su più vendite e sui rimborsi dei clienti; ammette che i tempi per chiuderli sono stretti.",
+        "en": "Counts on higher sales and customer compensation; admits timing to close it is tight."
+      },
+      "directness": 3
+    },
+    {
+      "question": {
+        "it": "Le materie prime peseranno anche nel 2027?",
+        "en": "Will raw materials weigh in 2027 too?"
+      },
+      "answer_summary": {
+        "it": "Saranno difficili quanto nel 2026, né meglio né peggio.",
+        "en": "As challenging as in 2026, no better and no worse."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "In Cina tornerete a crescere nel quarto trimestre?",
+        "en": "Will you return to growth in China in the fourth quarter?"
+      },
+      "answer_summary": {
+        "it": "Non dà un numero: il mercato scende, i clienti cinesi crescono.",
+        "en": "Gives no number: the market is falling, Chinese customers are growing."
+      },
+      "directness": 2
+    },
+    {
+      "question": {
+        "it": "Il 10,5% è un minimo garantito?",
+        "en": "Is 10.5% a floor?"
+      },
+      "answer_summary": {
+        "it": "Domanda «molto difficile»: dipende da ciò che succede fuori.",
+        "en": "\"A very difficult question\": it depends on external circumstances."
+      },
+      "directness": 3
+    },
+    {
+      "question": {
+        "it": "Ci saranno più lanci nel 2027?",
+        "en": "Will there be more launches in 2027?"
+      },
+      "answer_summary": {
+        "it": "Sì, un nuovo record dopo quello del 2026.",
+        "en": "Yes, another record after 2026's."
+      },
+      "directness": 5
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {
+        "it": "Costi del 2026",
+        "en": "2026 costs"
+      },
+      "from": {
+        "it": "un quadro molto più favorevole a gennaio",
+        "en": "a much more favorable picture in January"
+      },
+      "to": {
+        "it": "1,7–1,8 punti di margine in più da recuperare",
+        "en": "170 to 180 basis points more to offset"
+      },
+      "note": {
+        "it": "Ne ha recuperati la maggior parte.",
+        "en": "It has offset most of them."
+      }
+    },
+    {
+      "topic": {
+        "it": "Clienti in Cina",
+        "en": "Customers in China"
+      },
+      "from": {
+        "it": "marchi cinesi al 46% delle vendite",
+        "en": "Chinese brands at 46% of sales"
+      },
+      "to": {
+        "it": "58%",
+        "en": "58%"
+      },
+      "note": {
+        "it": "Cresce con loro più del mercato.",
+        "en": "It is outgrowing the market with them."
+      }
+    },
+    {
+      "topic": {
+        "it": "Investimenti",
+        "en": "Capital spending"
+      },
+      "from": {
+        "it": "meno del 5% delle vendite",
+        "en": "less than 5% of sales"
+      },
+      "to": {
+        "it": "circa il 4%",
+        "en": "around 4%"
+      },
+      "note": {
+        "it": "Prima i progetti che rendono di più.",
+        "en": "Projects with faster payback come first."
+      }
+    },
+    {
+      "topic": {
+        "it": "Auto cinesi esportate",
+        "en": "Chinese car exports"
+      },
+      "from": {
+        "it": "compensavano il calo interno",
+        "en": "offsetting the domestic decline"
+      },
+      "to": {
+        "it": "bastano meno",
+        "en": "offsetting less of it"
+      },
+      "note": {
+        "it": "In Cina la produzione è vista in calo del 9% a fine anno.",
+        "en": "Chinese output is seen down 9% at year-end."
+      }
+    }
+  ],
+  "dictionary": {
+    "w": 6883,
+    "p": 144,
+    "n": 95,
+    "u": 61
+  },
+  "file": "ALV_2026Q3.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}

@@ -1,0 +1,207 @@
+{
+  "ticker": "USFD",
+  "quarter": "T3 '26",
+  "call_date": "2026-11-05",
+  "tone": 66,
+  "tone_why": {
+    "it": "Utili in forte crescita e clima più difficile per questo distributore di alimentari ai ristoranti. EBITDA +10% e utile per azione +18%, con i ristoranti indipendenti a +5%; ma i volumi totali, +1,3%, sono sotto le attese e la parte alta della guida viene tagliata. Il management insiste su ciò che controlla: risparmi, nuovi strumenti con l'IA, quote di mercato. Spiega bene perché il quarto trimestre rallenterà: carburante e nuovi stipendi dei venditori.",
+    "en": "Strong earnings growth and a tougher climate for this distributor of food to restaurants. EBITDA rose 10% and EPS 18%, with independent restaurants up 5%; but total volume, up 1.3%, was below expectations and the top of the guidance range is cut. Management stresses what it controls: savings, new AI tools, market share. It explains clearly why the fourth quarter will slow: fuel and the new pay plan for sellers."
+  },
+  "guidance": [
+    {
+      "metric": {
+        "it": "Crescita dell'utile per azione 2026",
+        "en": "2026 EPS growth"
+      },
+      "value": {
+        "it": "18–20%",
+        "en": "18–20%"
+      },
+      "direction": "ridotta"
+    },
+    {
+      "metric": {
+        "it": "Crescita dell'EBITDA 2026",
+        "en": "2026 EBITDA growth"
+      },
+      "value": {
+        "it": "9–11%",
+        "en": "9–11%"
+      },
+      "direction": "ridotta"
+    },
+    {
+      "metric": {
+        "it": "Crescita delle vendite 2026",
+        "en": "2026 sales growth"
+      },
+      "value": {
+        "it": "4–5%",
+        "en": "4–5%"
+      },
+      "direction": "ridotta"
+    },
+    {
+      "metric": {
+        "it": "Vendite del servizio Pronto",
+        "en": "Pronto sales"
+      },
+      "value": {
+        "it": "1,3 miliardi di dollari nel 2026, oltre 1,7 nel 2027",
+        "en": "$1.3 billion in 2026, more than $1.7 billion in 2027"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Contributo dell'IA all'EBITDA 2027",
+        "en": "AI contribution to 2027 EBITDA"
+      },
+      "value": {
+        "it": "oltre 110 milioni di dollari (75 ora)",
+        "en": "more than $110 million ($75 million now)"
+      },
+      "direction": "prima"
+    }
+  ],
+  "qa": [
+    {
+      "question": {
+        "it": "Perché il quarto trimestre crescerà meno?",
+        "en": "Why will the fourth quarter grow less?"
+      },
+      "answer_summary": {
+        "it": "Un punto in meno dai costi di vendita, 1–1,5 dal carburante; il primo sparisce entro metà 2027.",
+        "en": "One point from selling costs, 1 to 1.5 from fuel; the first is gone by the second quarter of 2027."
+      },
+      "directness": 5
+    },
+    {
+      "question": {
+        "it": "Come crescete con meno nuovi venditori?",
+        "en": "How do you grow with fewer new sellers?"
+      },
+      "answer_summary": {
+        "it": "Grazie agli strumenti con l'IA e alla paga tutta variabile, che riguarda già il 40% dei venditori.",
+        "en": "Through AI tools and fully variable pay, which already covers 40% of sellers."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Perché i volumi totali crescono così poco?",
+        "en": "Why is total volume growing so little?"
+      },
+      "answer_summary": {
+        "it": "Un cliente al dettaglio che ha chiuso, meno incendi e scuole perse sul prezzo.",
+        "en": "A retail customer that shut down, fewer wildfires and school business lost on price."
+      },
+      "directness": 5
+    },
+    {
+      "question": {
+        "it": "I venditori a paga variabile vendono di più?",
+        "en": "Do sellers on variable pay sell more?"
+      },
+      "answer_summary": {
+        "it": "Dice che va «esattamente come previsto», senza numeri.",
+        "en": "Says it is performing \"exactly like you would expect\", without numbers."
+      },
+      "directness": 2
+    },
+    {
+      "question": {
+        "it": "Il 2027 accelererà?",
+        "en": "Will 2027 accelerate?"
+      },
+      "answer_summary": {
+        "it": "La guida arriva a febbraio; il piano, dice, resta in linea.",
+        "en": "Guidance comes in February; the plan, he says, remains on track."
+      },
+      "directness": 3
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {
+        "it": "Nuovi venditori",
+        "en": "New sellers"
+      },
+      "from": {
+        "it": "in crescita a una cifra media",
+        "en": "growing mid-single digits"
+      },
+      "to": {
+        "it": "a una cifra bassa",
+        "en": "low single digits"
+      },
+      "note": {
+        "it": "L'IA fa risparmiare tempo a chi c'è già.",
+        "en": "AI frees up time for the existing team."
+      }
+    },
+    {
+      "topic": {
+        "it": "Clima di mercato",
+        "en": "Market climate"
+      },
+      "from": {
+        "it": "difficile",
+        "en": "challenging"
+      },
+      "to": {
+        "it": "peggiorato nel corso del trimestre",
+        "en": "deteriorated during the quarter"
+      },
+      "note": {
+        "it": "Fiducia dei consumatori giù, carburante su.",
+        "en": "Consumer confidence down, fuel up."
+      }
+    },
+    {
+      "topic": {
+        "it": "Inflazione degli alimentari",
+        "en": "Food inflation"
+      },
+      "from": {
+        "it": "2,3% nel secondo trimestre",
+        "en": "2.3% in the second quarter"
+      },
+      "to": {
+        "it": "0,4% nel terzo",
+        "en": "0.4% in the third"
+      },
+      "note": {
+        "it": "Pesa sulle vendite, molto meno sugli utili.",
+        "en": "It weighs on sales, far less on earnings."
+      }
+    },
+    {
+      "topic": {
+        "it": "Specialità italiane",
+        "en": "Italian specialties"
+      },
+      "from": {
+        "it": "poco presidiate",
+        "en": "barely covered"
+      },
+      "to": {
+        "it": "un mercato da 20–30 miliardi di dollari con Prime Line",
+        "en": "a $20–30 billion market with Prime Line"
+      },
+      "note": {
+        "it": "L'acquisizione è di ottobre.",
+        "en": "The acquisition closed in October."
+      }
+    }
+  ],
+  "dictionary": {
+    "w": 9231,
+    "p": 269,
+    "n": 75,
+    "u": 63
+  },
+  "file": "USFD_2026Q3.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}

@@ -1,0 +1,207 @@
+{
+  "ticker": "RTX",
+  "quarter": "T3 '26",
+  "call_date": "2026-10-20",
+  "tone": 84,
+  "tone_why": {
+    "it": "Terzo trimestre forte in tutte le attività e guida alzata su ricavi, utile e cassa per il gruppo aerospaziale e della difesa: vendite +12% organico a 25 miliardi, utile per azione +33%. Il portafoglio ordini tocca il record di 340 miliardi grazie a contratti pluriennali per i missili. Attenzione però: quasi metà dell'aumento della guida sull'utile viene dai rimborsi dei dazi, che non si ripeteranno. Il tono è sicuro e concreto; il limite, dice, è trovare abbastanza fornitori.",
+    "en": "A strong third quarter in every business and higher guidance on sales, earnings and cash for the aerospace and defense group: sales up 12% organically to $25 billion, EPS up 33%. The backlog reaches a record $340 billion thanks to multiyear missile contracts. A caution, though: almost half of the increase in earnings guidance comes from tariff refunds, which will not repeat. The tone is assured and concrete; the limit, it says, is finding enough suppliers."
+  },
+  "guidance": [
+    {
+      "metric": {
+        "it": "Vendite 2026",
+        "en": "2026 sales"
+      },
+      "value": {
+        "it": "97–97,5 miliardi di dollari (da 95–96)",
+        "en": "$97–97.5 billion (from $95–96 billion)"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Utile per azione rettificato 2026",
+        "en": "2026 adjusted EPS"
+      },
+      "value": {
+        "it": "7,65–7,75 $ (da 7,10–7,25)",
+        "en": "$7.65–7.75 (from $7.10–7.25)"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Cassa libera 2026",
+        "en": "2026 free cash flow"
+      },
+      "value": {
+        "it": "9–9,2 miliardi di dollari (da 8,5–8,75)",
+        "en": "$9.0–9.2 billion (from $8.5–8.75 billion)"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Vendite alla difesa 2026",
+        "en": "2026 defense sales"
+      },
+      "value": {
+        "it": "in crescita di poco oltre il 10%",
+        "en": "low double-digit growth"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Produzione di missili",
+        "en": "Missile production"
+      },
+      "value": {
+        "it": "da 2 a 4 volte quella di oggi, su contratti di 7–10 anni",
+        "en": "2x to 4x today's rates, on contracts lasting seven to 10 years"
+      },
+      "direction": "confermata"
+    }
+  ],
+  "qa": [
+    {
+      "question": {
+        "it": "Siete protetti se il bilancio della difesa cambia?",
+        "en": "Are you protected if the defense budget changes?"
+      },
+      "answer_summary": {
+        "it": "Sì, dice, era un punto chiave della trattativa; i termini non li spiega.",
+        "en": "Yes, he says, it was critical in the talks; he does not explain the terms."
+      },
+      "directness": 3
+    },
+    {
+      "question": {
+        "it": "Quando arriveranno i ricavi dei nuovi contratti sui missili?",
+        "en": "When will revenue from the new missile contracts arrive?"
+      },
+      "answer_summary": {
+        "it": "Un po' nel 2027, poi in crescita fino al 2030.",
+        "en": "Some in 2027, then ramping through 2030."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Le compagnie aeree tagliano i voli: cambia qualcosa?",
+        "en": "Airlines are cutting flights: does anything change?"
+      },
+      "answer_summary": {
+        "it": "Per ora no: ricambi e revisioni +16%; tiene d'occhio il carburante.",
+        "en": "Not so far: aftermarket up 16%; it is watching fuel prices."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Perché il margine di Collins scenderà nel quarto trimestre?",
+        "en": "Why will Collins' margin fall in the fourth quarter?"
+      },
+      "answer_summary": {
+        "it": "Finiscono i rimborsi dei dazi e salgono ricerca e consegne di prodotti nuovi.",
+        "en": "Tariff refunds end, while research and new equipment deliveries rise."
+      },
+      "directness": 5
+    },
+    {
+      "question": {
+        "it": "Le norme sul diritto alla riparazione vi danneggiano?",
+        "en": "Do right-to-repair rules hurt you?"
+      },
+      "answer_summary": {
+        "it": "Non fa ipotesi: la legge è ancora in discussione.",
+        "en": "Will not speculate: the bill is still being debated."
+      },
+      "directness": 2
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {
+        "it": "Accordi sui missili",
+        "en": "Missile agreements"
+      },
+      "from": {
+        "it": "intese quadro",
+        "en": "framework agreements"
+      },
+      "to": {
+        "it": "contratti vincolanti per circa 70 miliardi di dollari",
+        "en": "binding contracts worth about $70 billion"
+      },
+      "note": {
+        "it": "Danno quasi dieci anni di lavoro.",
+        "en": "They give almost a decade of visibility."
+      }
+    },
+    {
+      "topic": {
+        "it": "Dazi",
+        "en": "Tariffs"
+      },
+      "from": {
+        "it": "un costo",
+        "en": "a cost"
+      },
+      "to": {
+        "it": "un rimborso da 25 centesimi per azione",
+        "en": "a refund worth 25 cents per share"
+      },
+      "note": {
+        "it": "Quasi tutto è già nei conti del trimestre.",
+        "en": "Almost all of it is already in the quarter."
+      }
+    },
+    {
+      "topic": {
+        "it": "Motore GTF",
+        "en": "GTF engine"
+      },
+      "from": {
+        "it": "la durata di oggi fra due revisioni",
+        "en": "today's time between overhauls"
+      },
+      "to": {
+        "it": "il doppio con la nuova versione, in servizio da ottobre",
+        "en": "double with the new version, in service since October"
+      },
+      "note": {
+        "it": "Le revisioni completate intanto crescono del 35%.",
+        "en": "Completed overhauls, meanwhile, are up 35%."
+      }
+    },
+    {
+      "topic": {
+        "it": "Guida di Pratt & Whitney",
+        "en": "Head of Pratt & Whitney"
+      },
+      "from": {
+        "it": "Shane Eddy, oltre 40 anni nel settore",
+        "en": "Shane Eddy, more than 40 years in the industry"
+      },
+      "to": {
+        "it": "Jill Albertelli",
+        "en": "Jill Albertelli"
+      },
+      "note": {
+        "it": "Arriva dai motori militari.",
+        "en": "She comes from military engines."
+      }
+    }
+  ],
+  "dictionary": {
+    "w": 8202,
+    "p": 147,
+    "n": 40,
+    "u": 53
+  },
+  "file": "RTX_2026Q3.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}

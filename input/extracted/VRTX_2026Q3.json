@@ -1,0 +1,207 @@
+{
+  "ticker": "VRTX",
+  "quarter": "T3 '26",
+  "call_date": "2026-11-02",
+  "tone": 82,
+  "tone_why": {
+    "it": "Trimestre «eccellente» per il leader della fibrosi cistica, che si allarga ad altre malattie. Ricavi +12%, guida alzata grazie all'acquisizione di Crinetics e ricette dell'antidolorifico Journavx in crescita del 40% in tre mesi. Il tono è entusiasta soprattutto sul nuovo farmaco per i reni, sul quale l'autorità americana decide il 30 novembre. Più prudenza sui conti: le spese salgono a circa 6 miliardi e i programmi di sconto per Journavx durano fino a metà 2027.",
+    "en": "An \"excellent\" quarter for the leader in cystic fibrosis, which is expanding into other diseases. Revenue rose 12%, guidance goes up thanks to the Crinetics acquisition and prescriptions of the painkiller Journavx grew 40% in three months. The tone is enthusiastic, above all on the new kidney drug, on which the U.S. regulator decides on November 30. There is more caution in the numbers: spending rises to about $6 billion and the Journavx discount program runs until mid-2027."
+  },
+  "guidance": [
+    {
+      "metric": {
+        "it": "Ricavi 2026",
+        "en": "2026 revenue"
+      },
+      "value": {
+        "it": "13,15–13,25 miliardi di dollari, con 40–50 milioni da Crinetics",
+        "en": "$13.15–13.25 billion, with $40–50 million from Crinetics"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Ricavi da Casgevy e Journavx 2026",
+        "en": "2026 revenue from Casgevy and Journavx"
+      },
+      "value": {
+        "it": "oltre 500 milioni di dollari",
+        "en": "more than $500 million"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Margine lordo 2026",
+        "en": "2026 gross margin"
+      },
+      "value": {
+        "it": "poco sotto l'86%",
+        "en": "slightly below 86%"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Ricette di Journavx 2026",
+        "en": "2026 Journavx prescriptions"
+      },
+      "value": {
+        "it": "oltre il triplo del 2025",
+        "en": "more than three times 2025"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Aliquota fiscale 2026",
+        "en": "2026 tax rate"
+      },
+      "value": {
+        "it": "19,5–20,5%",
+        "en": "19.5–20.5%"
+      },
+      "direction": "confermata"
+    }
+  ],
+  "qa": [
+    {
+      "question": {
+        "it": "Nello studio sui reni gli anticorpi scendevano troppo?",
+        "en": "Did antibodies fall too low in the kidney study?"
+      },
+      "answer_summary": {
+        "it": "Non dice in quanti pazienti; sottolinea che le infezioni gravi erano lo 0,5%, come col placebo.",
+        "en": "Does not say in how many patients; stresses that serious infections were 0.5%, the same as placebo."
+      },
+      "directness": 3
+    },
+    {
+      "question": {
+        "it": "Che cosa sarebbe un successo per l'altro farmaco renale?",
+        "en": "What would success look like for the other kidney drug?"
+      },
+      "answer_summary": {
+        "it": "Un miglioramento statisticamente significativo della funzione renale, a inizio 2027.",
+        "en": "A statistically significant improvement in kidney function, early in 2027."
+      },
+      "directness": 5
+    },
+    {
+      "question": {
+        "it": "Quando le ricette di Journavx diventeranno ricavi?",
+        "en": "When will Journavx prescriptions turn into revenue?"
+      },
+      "answer_summary": {
+        "it": "Da metà 2027, quando finiranno gli sconti ai pazienti senza copertura.",
+        "en": "From mid-2027, when discounts for uncovered patients end."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "La produzione del nuovo farmaco può creare problemi?",
+        "en": "Could manufacturing of the new drug be a problem?"
+      },
+      "answer_summary": {
+        "it": "Si dice tranquilla; sul metodo di produzione non entra nel merito.",
+        "en": "Says she feels good about it; does not address the manufacturing method."
+      },
+      "directness": 3
+    },
+    {
+      "question": {
+        "it": "Perché non avanzare subito con la nuova pillola per la fibrosi cistica?",
+        "en": "Why not advance the new cystic fibrosis pill now?"
+      },
+      "answer_summary": {
+        "it": "Vuole confrontarla con altre due nel 2027 e scegliere la migliore.",
+        "en": "Wants to compare it with two others in 2027 and pick the best."
+      },
+      "directness": 5
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {
+        "it": "L'azienda",
+        "en": "The company"
+      },
+      "from": {
+        "it": "una sola malattia e 4 miliardi di dollari di ricavi nel 2019",
+        "en": "one disease and $4 billion of revenue in 2019"
+      },
+      "to": {
+        "it": "quattro aree, cinque a breve, e oltre 13 miliardi",
+        "en": "four areas, soon five, and over $13 billion"
+      },
+      "note": {
+        "it": "La fibrosi cistica resta il grosso.",
+        "en": "Cystic fibrosis is still the bulk of it."
+      }
+    },
+    {
+      "topic": {
+        "it": "Diabete di tipo 1",
+        "en": "Type 1 diabetes"
+      },
+      "from": {
+        "it": "una terapia adatta a metà dei pazienti",
+        "en": "a therapy suited to half the patients"
+      },
+      "to": {
+        "it": "priorità a quella per tutti i gruppi sanguigni",
+        "en": "priority to the one for all blood types"
+      },
+      "note": {
+        "it": "Raddoppia i pazienti possibili, a circa 120.000.",
+        "en": "It doubles eligible patients to about 120,000."
+      }
+    },
+    {
+      "topic": {
+        "it": "Sconti su Journavx",
+        "en": "Journavx discounts"
+      },
+      "from": {
+        "it": "attesi in riduzione",
+        "en": "expected to shrink"
+      },
+      "to": {
+        "it": "prolungati fino a metà 2027",
+        "en": "extended to mid-2027"
+      },
+      "note": {
+        "it": "Tengono bassi i ricavi per ricetta.",
+        "en": "They keep revenue per prescription low."
+      }
+    },
+    {
+      "topic": {
+        "it": "Direttore finanziario",
+        "en": "CFO"
+      },
+      "from": {
+        "it": "Charles Wagner, dopo 31 trimestri",
+        "en": "Charles Wagner, after 31 quarters"
+      },
+      "to": {
+        "it": "Jonathan Pool dal 1° gennaio",
+        "en": "Jonathan Pool from January 1"
+      },
+      "note": {
+        "it": "Wagner resta come direttore operativo.",
+        "en": "Wagner stays on as COO."
+      }
+    }
+  ],
+  "dictionary": {
+    "w": 8142,
+    "p": 152,
+    "n": 67,
+    "u": 63
+  },
+  "file": "VRTX_2026Q3.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}

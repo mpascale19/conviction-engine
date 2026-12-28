@@ -1,0 +1,207 @@
+{
+  "ticker": "MAR",
+  "quarter": "T3 '26",
+  "call_date": "2026-11-02",
+  "tone": 82,
+  "tone_why": {
+    "it": "Trimestre «eccellente» e guida alzata ancora per la catena di alberghi: ricavi per camera +6,5% nel mondo, +7,4% in Nord America, utile per azione +22%. Per l'anno vede +4,5–5%, quando a febbraio ne prevedeva la metà o meno, e per il 2027 anticipa un 3,5–4,5%. Tirano lusso e vacanze, ma migliorano anche gli alberghi economici. Unica zona in rosso il Medio Oriente, che peggiorerà a fine anno. Sul malcontento di alcuni proprietari le risposte restano generiche.",
+    "en": "An \"excellent\" quarter and another guidance raise for the hotel chain: revenue per room up 6.5% worldwide and 7.4% in North America, EPS up 22%. For the year it sees +4.5–5%, when in February it expected half that or less, and for 2027 it offers a first look at 3.5–4.5%. Luxury and leisure lead, but cheaper hotels are improving too. The only region in the red is the Middle East, which will get worse at year-end. On some owners' discontent the answers stay generic."
+  },
+  "guidance": [
+    {
+      "metric": {
+        "it": "Crescita dei ricavi per camera 2026",
+        "en": "2026 revenue per room growth"
+      },
+      "value": {
+        "it": "4,5–5% (1,5–2,5% la prima stima)",
+        "en": "4.5–5% (1.5–2.5% in the first estimate)"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Crescita delle commissioni 2026",
+        "en": "2026 fee growth"
+      },
+      "value": {
+        "it": "circa 13%",
+        "en": "about 13%"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Crescita dell'utile per azione 2026",
+        "en": "2026 EPS growth"
+      },
+      "value": {
+        "it": "20–21%",
+        "en": "20–21%"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Crescita del numero di camere 2026",
+        "en": "2026 net rooms growth"
+      },
+      "value": {
+        "it": "nella parte bassa del 4,5–5%",
+        "en": "at the low end of 4.5–5%"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Crescita dei ricavi per camera 2027",
+        "en": "2027 revenue per room growth"
+      },
+      "value": {
+        "it": "3,5–4,5%, stima preliminare",
+        "en": "3.5–4.5%, a preliminary view"
+      },
+      "direction": "prima"
+    }
+  ],
+  "qa": [
+    {
+      "question": {
+        "it": "A che punto è il confronto con i proprietari scontenti?",
+        "en": "Where do talks with unhappy owners stand?"
+      },
+      "answer_summary": {
+        "it": "Parla di dialogo «trasparente e costruttivo»; nessuna concessione nuova.",
+        "en": "Describes the talks as \"transparent, collaborative, and constructive\"; no new concessions."
+      },
+      "directness": 2
+    },
+    {
+      "question": {
+        "it": "Quanto pesa il Medio Oriente?",
+        "en": "How much does the Middle East matter?"
+      },
+      "answer_summary": {
+        "it": "Circa il 3% delle camere e delle commissioni; ipotizza un miglioramento graduale nel 2027.",
+        "en": "About 3% of rooms and fees; assumes gradual improvement in 2027."
+      },
+      "directness": 5
+    },
+    {
+      "question": {
+        "it": "Nel 2027 crescerete per prezzi o per occupazione?",
+        "en": "Will 2027 growth come from rates or occupancy?"
+      },
+      "answer_summary": {
+        "it": "«È presto»: il bilancio è ancora in preparazione.",
+        "en": "\"It's probably a little early\": the budget is still being prepared."
+      },
+      "directness": 2
+    },
+    {
+      "question": {
+        "it": "I contributi ai proprietari resteranno così alti?",
+        "en": "Will payments to owners stay this high?"
+      },
+      "answer_summary": {
+        "it": "Probabilmente cresceranno; sostiene che quei contratti valgono molto di più.",
+        "en": "They will likely keep rising; argues those deals are worth much more."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Gli assistenti con l'IA abbasseranno i costi di prenotazione?",
+        "en": "Will AI assistants lower booking costs?"
+      },
+      "answer_summary": {
+        "it": "Per ora cambiano la ricerca, non la prenotazione: il resto è da vedere.",
+        "en": "For now they change search, not booking: the rest \"remains to be told\"."
+      },
+      "directness": 3
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {
+        "it": "Medio Oriente",
+        "en": "Middle East"
+      },
+      "from": {
+        "it": "oltre −40% nel secondo trimestre",
+        "en": "down more than 40% in the second quarter"
+      },
+      "to": {
+        "it": "−12%, ma di nuovo peggio a fine anno",
+        "en": "down 12%, but worse again at year-end"
+      },
+      "note": {
+        "it": "In Arabia Saudita sono saltati grandi eventi.",
+        "en": "Large events have been canceled in Saudi Arabia."
+      }
+    },
+    {
+      "topic": {
+        "it": "Alberghi economici",
+        "en": "Lower-priced hotels"
+      },
+      "from": {
+        "it": "in ritardo rispetto al lusso",
+        "en": "lagging behind luxury"
+      },
+      "to": {
+        "it": "+6% e terzo trimestre positivo",
+        "en": "+6% and a third positive quarter"
+      },
+      "note": {
+        "it": "Il lusso corre ancora di più, +12%.",
+        "en": "Luxury is running even faster, +12%."
+      }
+    },
+    {
+      "topic": {
+        "it": "Nuovi cantieri negli Stati Uniti",
+        "en": "U.S. construction starts"
+      },
+      "from": {
+        "it": "+7% nel 2025",
+        "en": "+7% in 2025"
+      },
+      "to": {
+        "it": "+20% da inizio anno",
+        "en": "+20% so far this year"
+      },
+      "note": {
+        "it": "Non sono ancora ai livelli del 2019.",
+        "en": "They are not yet back to 2019 levels."
+      }
+    },
+    {
+      "topic": {
+        "it": "Cina",
+        "en": "China"
+      },
+      "from": {
+        "it": "ricavi per camera in calo",
+        "en": "falling revenue per room"
+      },
+      "to": {
+        "it": "fermi",
+        "en": "flat"
+      },
+      "note": {
+        "it": "La spesa per le vacanze resta debole.",
+        "en": "Leisure spending is still soft."
+      }
+    }
+  ],
+  "dictionary": {
+    "w": 6675,
+    "p": 140,
+    "n": 67,
+    "u": 72
+  },
+  "file": "MAR_2026Q3.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}

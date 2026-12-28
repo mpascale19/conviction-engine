@@ -1,0 +1,207 @@
+{
+  "ticker": "MRK",
+  "quarter": "T3 '26",
+  "call_date": "2026-10-29",
+  "tone": 76,
+  "tone_why": {
+    "it": "Molto ottimismo sui farmaci in arrivo e un 2027 da mettere in conto. Nel trimestre i ricavi crescono del 5% a 18,1 miliardi, con 550 milioni di acquisti anticipati che si riassorbiranno, e la guida annuale sale al centro. I risultati sul vaccino contro il melanoma e su un nuovo farmaco oncologico rafforzano la fiducia. Ma Keytruda rallenta, i generici tolgono oltre 2 miliardi e il 2027 sarà «un anno di investimento», con crescita moderata.",
+    "en": "Plenty of optimism on upcoming drugs, and a 2027 to reckon with. Revenue rose 5% to $18.1 billion in the quarter, with $550 million of early purchases that will unwind, and the full-year guide moves up at the midpoint. Results on the melanoma vaccine and a new cancer drug add confidence. But Keytruda is slowing, generics take away more than $2 billion and 2027 will be \"another year of investment\", with moderate growth."
+  },
+  "guidance": [
+    {
+      "metric": {
+        "it": "Ricavi 2026",
+        "en": "2026 revenue"
+      },
+      "value": {
+        "it": "66,8–67,3 miliardi di dollari",
+        "en": "$66.8–67.3 billion"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Utile per azione rettificato 2026",
+        "en": "2026 adjusted EPS"
+      },
+      "value": {
+        "it": "2,77–2,82 $",
+        "en": "$2.77–2.82"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Margine lordo 2026",
+        "en": "2026 gross margin"
+      },
+      "value": {
+        "it": "circa 81%",
+        "en": "about 81%"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Ricavi 2027",
+        "en": "2027 revenue"
+      },
+      "value": {
+        "it": "crescita moderata, con oltre 2 miliardi di dollari tolti dai generici",
+        "en": "moderate growth, with more than $2 billion lost to generics"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Ricavi possibili dai prodotti nuovi a metà anni 2030",
+        "en": "Revenue opportunity from new products by the mid-2030s"
+      },
+      "value": {
+        "it": "70 miliardi di dollari, e pensa di alzare la cifra",
+        "en": "$70 billion, a number it expects to raise"
+      },
+      "direction": "confermata"
+    }
+  ],
+  "qa": [
+    {
+      "question": {
+        "it": "Il 2027 debole è già nelle stime degli analisti?",
+        "en": "Is the softer 2027 already in analysts' estimates?"
+      },
+      "answer_summary": {
+        "it": "In alcune sì, in molte non ancora. Prevede un calo lieve dei ricavi quando scadrà il brevetto di Keytruda, poi di nuovo crescita.",
+        "en": "In some, in many not yet. Expects a shallow dip in revenue when the Keytruda patent expires, then growth again."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Quanto hanno aiutato gli acquisti anticipati?",
+        "en": "How much did early purchases help?"
+      },
+      "answer_summary": {
+        "it": "550 milioni: 200 Keytruda, 50 Winrevair, 300 vaccini. Spiega anche quando si riassorbiranno.",
+        "en": "$550 million: 200 Keytruda, 50 Winrevair, 300 vaccines. Also explains when they will unwind."
+      },
+      "directness": 5
+    },
+    {
+      "question": {
+        "it": "Quanto pesa il blocco di Keytruda sottocute in Europa?",
+        "en": "How much does the European block on subcutaneous Keytruda matter?"
+      },
+      "answer_summary": {
+        "it": "Niente vendite in sei Paesi, volumi trascurabili; contesta la decisione olandese.",
+        "en": "No sales in six countries, \"immaterial\" volumes; it disputes the Dutch ruling."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Quanto ha venduto la nuova pillola per il colesterolo?",
+        "en": "What were sales of the new cholesterol pill?"
+      },
+      "answer_summary": {
+        "it": "Non lo dice: 11.000 ricette da 6.500 medici, molte con campioni e sconti.",
+        "en": "Does not say: 11,000 prescriptions from 6,500 prescribers, with samples and coupons."
+      },
+      "directness": 2
+    },
+    {
+      "question": {
+        "it": "Il vaccino funziona anche nei tumori con poche mutazioni?",
+        "en": "Does the vaccine work in tumors with few mutations too?"
+      },
+      "answer_summary": {
+        "it": "Invita alla cautela e rimanda ai dati futuri.",
+        "en": "Urges caution and defers to future data."
+      },
+      "directness": 2
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {
+        "it": "Keytruda",
+        "en": "Keytruda"
+      },
+      "from": {
+        "it": "il motore della crescita",
+        "en": "the growth engine"
+      },
+      "to": {
+        "it": "vicina al picco in alcune cure, crescita in rallentamento",
+        "en": "near peak in certain uses, with growth moderating"
+      },
+      "note": {
+        "it": "Nel trimestre cresce ancora del 6%.",
+        "en": "It still grew 6% in the quarter."
+      }
+    },
+    {
+      "topic": {
+        "it": "Scadenza del brevetto",
+        "en": "Patent expiry"
+      },
+      "from": {
+        "it": "il grande timore del mercato",
+        "en": "the market's great fear"
+      },
+      "to": {
+        "it": "«più una collina»",
+        "en": "\"more of a hill\""
+      },
+      "note": {
+        "it": "Conta sui prodotti nuovi per ripartire.",
+        "en": "It counts on new products to return to growth."
+      }
+    },
+    {
+      "topic": {
+        "it": "Vaccino contro il melanoma",
+        "en": "Melanoma vaccine"
+      },
+      "from": {
+        "it": "una scommessa con Moderna",
+        "en": "a bet with Moderna"
+      },
+      "to": {
+        "it": "risultati positivi in fase 3 e domanda in preparazione",
+        "en": "positive Phase 3 results, with a filing in preparation"
+      },
+      "note": {
+        "it": "Ora si aspetta di venderne di più.",
+        "en": "It now expects a better commercial profile."
+      }
+    },
+    {
+      "topic": {
+        "it": "Vaccini negli Stati Uniti",
+        "en": "U.S. vaccines"
+      },
+      "from": {
+        "it": "una crescita stabile",
+        "en": "steady growth"
+      },
+      "to": {
+        "it": "meno adulti vaccinati e più esitazione",
+        "en": "fewer adults vaccinated and more hesitancy"
+      },
+      "note": {
+        "it": "Un vaccino per la polmonite cala del 13%.",
+        "en": "A pneumonia vaccine is down 13%."
+      }
+    }
+  ],
+  "dictionary": {
+    "w": 8221,
+    "p": 154,
+    "n": 81,
+    "u": 84
+  },
+  "file": "MRK_2026Q3.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}

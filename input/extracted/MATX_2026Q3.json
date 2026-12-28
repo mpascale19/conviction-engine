@@ -1,0 +1,207 @@
+{
+  "ticker": "MATX",
+  "quarter": "T3 '26",
+  "call_date": "2026-11-04",
+  "tone": 77,
+  "tone_why": {
+    "it": "L'alta stagione dura più del previsto e questa compagnia di navigazione del Pacifico ne approfitta: utile operativo del trimestre in aumento di 94 milioni a 255, utile per azione +64%, volumi dalla Cina +16%. Per il quarto trimestre si aspetta il 50% in più dell'anno scorso, mentre ad agosto vedeva un leggero calo. Il tono è sicuro ma onesto: una parte della spinta viene da tempeste e porti intasati, e il capo ammette che è difficile separarla dalla domanda vera.",
+    "en": "Peak season is lasting longer than expected and this Pacific shipping company is making the most of it: operating income rose $94 million to $255 million in the quarter, EPS 64%, China volume 16%. For the fourth quarter it expects about 50% more than last year. The tone is confident but honest: part of the boost comes from storms and congested ports, and the CEO admits it is \"a little hard to separate\" from underlying demand."
+  },
+  "guidance": [
+    {
+      "metric": {
+        "it": "Utile operativo T4 2026",
+        "en": "Q4 2026 operating income"
+      },
+      "value": {
+        "it": "circa il 50% in più del T4 2025",
+        "en": "about 50% higher than Q4 2025"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Utile operativo della logistica T4 2026",
+        "en": "Q4 2026 logistics operating income"
+      },
+      "value": {
+        "it": "poco sopra i 7,7 milioni di dollari di un anno fa",
+        "en": "modestly higher than the $7.7 million of a year ago"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Domanda e tariffe dalla Cina",
+        "en": "China demand and freight rates"
+      },
+      "value": {
+        "it": "forti fino a inizio 2027",
+        "en": "strong into early 2027"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Volumi delle Hawaii 2026",
+        "en": "2026 Hawaii volume"
+      },
+      "value": {
+        "it": "poco sotto il 2025",
+        "en": "modestly lower than 2025"
+      },
+      "direction": "ridotta"
+    },
+    {
+      "metric": {
+        "it": "Capacità in più dalle tre navi nuove",
+        "en": "Extra capacity from the three new ships"
+      },
+      "value": {
+        "it": "circa 12.000 container l'anno (prima 15.000)",
+        "en": "about 12,000 containers a year (15,000 before)"
+      },
+      "direction": "ridotta"
+    }
+  ],
+  "qa": [
+    {
+      "question": {
+        "it": "Quanta di questa domanda è temporanea?",
+        "en": "How much of this demand is temporary?"
+      },
+      "answer_summary": {
+        "it": "Ammette che una parte lo è, ma non sa separarla; punta su commercio online ed elettronica.",
+        "en": "Admits part of it is, but cannot separate it; bets on e-commerce and electronics."
+      },
+      "directness": 3
+    },
+    {
+      "question": {
+        "it": "Il calo previsto nel quarto trimestre dipende dalla Cina?",
+        "en": "Is the sequential decline in the fourth quarter due to China?"
+      },
+      "answer_summary": {
+        "it": "No, è la stagionalità normale delle altre linee.",
+        "en": "No, it is normal seasonality in the other businesses."
+      },
+      "directness": 5
+    },
+    {
+      "question": {
+        "it": "Un concorrente aggiunge un servizio veloce: cambierete i prezzi?",
+        "en": "A rival is adding a fast service: will you change prices?"
+      },
+      "answer_summary": {
+        "it": "No: gli altri sono più lenti e lavorano con il carico che Matson non riesce a prendere.",
+        "en": "No: the others are slower and take the cargo Matson cannot carry."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Quanta parte dei volumi dalla Cina va ai centri dati?",
+        "en": "How much of China volume goes to data centers?"
+      },
+      "answer_summary": {
+        "it": "Non dà una quota: è una parte dell'elettronica, il grosso viaggia in aereo.",
+        "en": "Gives no share: it is part of electronics, and most of it still goes by air."
+      },
+      "directness": 2
+    },
+    {
+      "question": {
+        "it": "Il carburante ha aiutato o pesato?",
+        "en": "Did fuel help or hurt?"
+      },
+      "answer_summary": {
+        "it": "Ha aiutato nel trimestre, recuperando il ritardo di inizio anno; sull'anno è neutro.",
+        "en": "It helped in the quarter, making up for the lag earlier in the year; neutral for the full year."
+      },
+      "directness": 4
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {
+        "it": "Alta stagione",
+        "en": "Peak season"
+      },
+      "from": {
+        "it": "sottotono nel 2025",
+        "en": "muted in 2025"
+      },
+      "to": {
+        "it": "ancora in corso a ottobre, «più lunga del previsto»",
+        "en": "still running in October, \"lasting longer than expected\""
+      },
+      "note": {
+        "it": "La spinge il commercio online.",
+        "en": "E-commerce is driving it."
+      }
+    },
+    {
+      "topic": {
+        "it": "Porti asiatici intasati",
+        "en": "Congested Asian ports"
+      },
+      "from": {
+        "it": "un freno per tutto il terzo trimestre",
+        "en": "a constraint through the third quarter"
+      },
+      "to": {
+        "it": "alcuni iniziano a liberarsi a ottobre",
+        "en": "some starting to ease in October"
+      },
+      "note": {
+        "it": "Restano carichi arretrati e partenze cancellate.",
+        "en": "Cargo backlogs and blank sailings remain."
+      }
+    },
+    {
+      "topic": {
+        "it": "Origine dei carichi",
+        "en": "Where cargo comes from"
+      },
+      "from": {
+        "it": "quasi solo Cina",
+        "en": "almost only China"
+      },
+      "to": {
+        "it": "il 20–25% dal Sud-est asiatico, soprattutto Vietnam",
+        "en": "20% to 25% from Southeast Asia, mainly Vietnam"
+      },
+      "note": {
+        "it": "Dice di essere dove voleva.",
+        "en": "It says it is about where it wants to be."
+      }
+    },
+    {
+      "topic": {
+        "it": "Trasporto aereo",
+        "en": "Air freight"
+      },
+      "from": {
+        "it": "un'alternativa per il commercio online",
+        "en": "an alternative for e-commerce"
+      },
+      "to": {
+        "it": "occupato dai prodotti per l'IA",
+        "en": "taken up by AI products"
+      },
+      "note": {
+        "it": "Il carico escluso passa alle navi veloci.",
+        "en": "Displaced cargo moves to fast ships."
+      }
+    }
+  ],
+  "dictionary": {
+    "w": 5106,
+    "p": 79,
+    "n": 34,
+    "u": 56
+  },
+  "file": "MATX_2026Q3.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}
