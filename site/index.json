@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-28T16:45:29+00:00",
- "changed_at": "2026-12-28T16:45:29+00:00",
+ "generated_at": "2026-12-28T17:07:46+00:00",
+ "changed_at": "2026-12-28T17:07:46+00:00",
  "groups": [
   {
    "nome": {
@@ -358,52 +358,52 @@
   "hi": 2.0,
   "top": 10,
   "equal": {
-   "rho": 0.96,
+   "rho": 0.959,
    "shift": 1.1,
    "top": 8
   },
   "drop": [
    {
     "id": "guid",
-    "n": 225,
-    "rho": 0.644,
-    "shift": 2.2
+    "n": 265,
+    "rho": 0.672,
+    "shift": 2.4
    },
    {
     "id": "market",
     "n": 400,
-    "rho": 0.722,
-    "shift": 2.6
+    "rho": 0.731,
+    "shift": 2.5
    },
    {
     "id": "insider",
     "n": 400,
-    "rho": 0.884,
+    "rho": 0.896,
     "shift": 2.5
    },
    {
     "id": "sector",
     "n": 400,
-    "rho": 0.959,
+    "rho": 0.957,
     "shift": 0.9
    },
    {
     "id": "events",
     "n": 400,
-    "rho": 0.984,
+    "rho": 0.983,
     "shift": 0.6
    },
    {
     "id": "price",
     "n": 400,
     "rho": 0.992,
-    "shift": 1.3
+    "shift": 1.2
    }
   ],
   "rho": {
-   "med": 0.959,
-   "p5": 0.903,
-   "min": 0.842
+   "med": 0.955,
+   "p5": 0.894,
+   "min": 0.824
   },
   "top_overlap": {
    "med": 8,
@@ -827,7 +827,7 @@
       -0.93,
       -0.89,
       -0.83,
-      -0.78,
+      -0.79,
       -0.83,
       -0.75,
       -0.76,
@@ -1347,7 +1347,7 @@
       -8.09,
       -7.93,
       -7.76,
-      -7.95,
+      -7.96,
       -7.87,
       -7.98,
       -8.03,
@@ -1844,7 +1844,7 @@
       0.62,
       0.63,
       0.64,
-      0.69,
+      0.68,
       0.73,
       0.86,
       0.86,
@@ -1973,7 +1973,7 @@
       -0.6,
       -0.41,
       -0.45,
-      -0.44,
+      -0.45,
       -0.44,
       -0.45,
       -0.5,
@@ -2035,7 +2035,7 @@
       -0.63,
       -0.56,
       -0.57,
-      -0.44,
+      -0.43,
       -0.27,
       -0.29,
       -0.35,
@@ -2670,7 +2670,7 @@
       -2.44,
       -2.39,
       -2.27,
-      -2.26,
+      -2.25,
       -2.16,
       -2.13,
       -2.12,
@@ -2744,7 +2744,7 @@
       -0.55,
       -0.42,
       -0.3,
-      -0.31,
+      -0.3,
       -0.27,
       -0.26,
       -0.2,
@@ -3128,7 +3128,7 @@
       -1.29,
       -1.25,
       -1.29,
-      -1.32,
+      -1.33,
       -1.37,
       -1.32,
       -1.36,
@@ -3209,7 +3209,7 @@
       -0.34,
       -0.37,
       -0.41,
-      -0.37,
+      -0.38,
       -0.35,
       -0.2,
       -0.22,
@@ -3577,7 +3577,7 @@
       -1.64,
       -1.3,
       -0.97,
-      -1.01,
+      -1.0,
       -1.03,
       -1.04,
       -0.98,
@@ -3603,7 +3603,7 @@
       -0.36,
       -0.28,
       -0.3,
-      -0.28,
+      -0.29,
       -0.21,
       -0.07,
       -0.02,
@@ -3866,7 +3866,7 @@
       -0.27,
       -0.27,
       -0.27,
-      -0.18,
+      -0.17,
       -0.17,
       -0.05,
       0.1,
@@ -5132,7 +5132,7 @@
       0.18,
       0.2,
       0.23,
-      0.22,
+      0.23,
       0.18,
       0.15,
       0.14,
@@ -5435,8 +5435,8 @@
       -0.42,
       -0.38,
       -0.4,
-      -0.57,
-      -0.51,
+      -0.56,
+      -0.52,
       -0.6,
       -0.54,
       -0.34,
@@ -5571,14 +5571,14 @@
       -2.39,
       -2.36,
       -2.29,
-      -2.46,
+      -2.45,
       -2.49,
       -2.62,
       -2.64,
       -2.41,
       -2.32,
       -2.38,
-      -2.62,
+      -2.61,
       -2.54,
       -2.68,
       -2.66,
@@ -5776,7 +5776,7 @@
       3.44,
       3.5,
       3.39,
-      3.44,
+      3.43,
       3.52,
       3.62,
       3.59,
@@ -6050,7 +6050,7 @@
       -3.06,
       -3.0,
       -2.74,
-      -2.75,
+      -2.74,
       -2.65,
       -2.61,
       -2.67,
@@ -6326,7 +6326,7 @@
       -1.7,
       -1.68,
       -1.54,
-      -1.49,
+      -1.5,
       -1.55,
       -1.42,
       -1.53,
@@ -6800,7 +6800,7 @@
       1.91,
       1.9,
       1.93,
-      1.95,
+      1.96,
       1.97,
       2.0,
       2.01,
@@ -6960,7 +6960,7 @@
       2.76,
       2.8,
       2.82,
-      2.87,
+      2.88,
       2.93,
       3.02,
       3.05,
@@ -7475,7 +7475,7 @@
       2.98,
       2.96,
       2.99,
-      3.01,
+      3.02,
       3.09,
       3.13,
       3.15,
@@ -7869,7 +7869,7 @@
       3.09,
       3.1,
       3.13,
-      3.15,
+      3.16,
       3.17,
       3.2,
       3.24,
@@ -8695,7 +8695,7 @@
       0.63,
       0.66,
       0.7,
-      0.72,
+      0.71,
       0.78,
       0.79,
       0.84,
@@ -9399,7 +9399,7 @@
       3.21,
       3.22,
       3.24,
-      3.26,
+      3.27,
       3.31,
       3.35,
       3.38,
@@ -9745,7 +9745,7 @@
       2.23,
       2.24,
       2.28,
-      2.29,
+      2.28,
       2.34,
       2.36,
       2.38,
@@ -10076,7 +10076,7 @@
       3.55,
       3.54,
       3.57,
-      3.59,
+      3.6,
       3.71,
       3.74,
       3.8,
@@ -10463,7 +10463,7 @@
       1.52,
       1.5,
       1.53,
-      1.54,
+      1.55,
       1.57,
       1.59,
       1.6,
@@ -10978,7 +10978,7 @@
       4.17,
       4.26,
       4.26,
-      4.26,
+      4.27,
       4.33,
       4.42,
       4.36,
@@ -11109,7 +11109,7 @@
       3.12,
       3.12,
       3.13,
-      3.2,
+      3.21,
       3.16,
       3.2,
       3.13,
@@ -11162,7 +11162,7 @@
       3.9,
       3.95,
       4.0,
-      4.02,
+      4.01,
       4.09,
       4.15,
       4.11,
@@ -11686,7 +11686,7 @@
       1.53,
       1.43,
       1.49,
-      1.53,
+      1.52,
       1.55,
       1.58,
       1.69,
@@ -11694,7 +11694,7 @@
       1.63,
       1.65,
       1.71,
-      1.79,
+      1.8,
       1.9,
       1.84,
       1.72,
@@ -12165,7 +12165,7 @@
       3.62,
       3.61,
       3.6,
-      3.56,
+      3.55,
       3.57,
       3.54,
       3.53,
@@ -12373,7 +12373,7 @@
       2.88,
       2.89,
       2.9,
-      2.9,
+      2.89,
       2.78,
       2.74,
       2.68,
@@ -12961,7 +12961,7 @@
       2.63,
       2.61,
       2.57,
-      2.52,
+      2.53,
       2.53,
       2.54,
       2.5,
@@ -13585,7 +13585,7 @@
       3.28,
       3.15,
       3.03,
-      3.11,
+      3.12,
       3.32,
       3.43,
       3.49,
@@ -14005,7 +14005,7 @@
       4.0,
       4.04,
       4.12,
-      4.23,
+      4.22,
       4.26,
       4.4,
       4.51,
@@ -14229,7 +14229,7 @@
       3.67,
       3.68,
       3.84,
-      3.87,
+      3.88,
       4.2,
       4.28,
       4.04,
@@ -16850,8 +16850,8 @@
       {
        "t": "ADI",
        "entry": "2026-12-24",
-       "ret": -0.3,
-       "hedge": 0.5,
+       "ret": 0.0,
+       "hedge": 0.6,
        "people": 1,
        "senior": false,
        "left": 59
@@ -16868,8 +16868,8 @@
       {
        "t": "FBNC",
        "entry": "2026-12-21",
-       "ret": 2.4,
-       "hedge": 2.1,
+       "ret": 2.5,
+       "hedge": 2.2,
        "people": 1,
        "senior": false,
        "left": 56
@@ -16877,8 +16877,8 @@
       {
        "t": "SSB",
        "entry": "2026-12-18",
-       "ret": 1.7,
-       "hedge": 1.3,
+       "ret": 1.6,
+       "hedge": 1.2,
        "people": 1,
        "senior": false,
        "left": 55
@@ -16886,8 +16886,8 @@
       {
        "t": "WAL",
        "entry": "2026-12-17",
-       "ret": 2.2,
-       "hedge": 2.0,
+       "ret": 2.3,
+       "hedge": 2.2,
        "people": 1,
        "senior": false,
        "left": 54
@@ -16895,7 +16895,7 @@
       {
        "t": "NWBI",
        "entry": "2026-12-16",
-       "ret": 1.6,
+       "ret": 1.7,
        "hedge": -1.9,
        "people": 1,
        "senior": false,
@@ -16904,7 +16904,7 @@
       {
        "t": "AVTR",
        "entry": "2026-12-11",
-       "ret": 5.7,
+       "ret": 5.8,
        "hedge": 4.1,
        "people": 1,
        "senior": false,
@@ -16913,8 +16913,8 @@
       {
        "t": "UTI",
        "entry": "2026-12-11",
-       "ret": 21.0,
-       "hedge": 19.5,
+       "ret": 21.2,
+       "hedge": 19.6,
        "people": 1,
        "senior": false,
        "left": 50
@@ -16923,7 +16923,7 @@
        "t": "NE",
        "entry": "2026-12-10",
        "ret": 2.0,
-       "hedge": 1.6,
+       "hedge": 1.5,
        "people": 1,
        "senior": false,
        "left": 49
@@ -16931,7 +16931,7 @@
       {
        "t": "CMI",
        "entry": "2026-12-08",
-       "ret": 3.6,
+       "ret": 3.7,
        "hedge": 2.0,
        "people": 1,
        "senior": true,
@@ -16940,8 +16940,8 @@
       {
        "t": "UVV",
        "entry": "2026-12-02",
-       "ret": -0.6,
-       "hedge": 3.1,
+       "ret": -0.7,
+       "hedge": 3.0,
        "people": 1,
        "senior": true,
        "left": 43
@@ -16949,8 +16949,8 @@
       {
        "t": "DTM",
        "entry": "2026-11-30",
-       "ret": 9.6,
-       "hedge": 10.2,
+       "ret": 10.0,
+       "hedge": 10.6,
        "people": 1,
        "senior": false,
        "left": 41
@@ -16958,8 +16958,8 @@
       {
        "t": "ALG",
        "entry": "2026-11-27",
-       "ret": -1.4,
-       "hedge": 2.4,
+       "ret": -1.7,
+       "hedge": 2.0,
        "people": 1,
        "senior": false,
        "left": 40
@@ -16967,8 +16967,8 @@
       {
        "t": "PLTR",
        "entry": "2026-11-25",
-       "ret": 25.6,
-       "hedge": 14.7,
+       "ret": 25.8,
+       "hedge": 14.6,
        "people": 1,
        "senior": false,
        "left": 39
@@ -16985,8 +16985,8 @@
       {
        "t": "TJX",
        "entry": "2026-11-25",
-       "ret": -3.7,
-       "hedge": -4.3,
+       "ret": -3.8,
+       "hedge": -4.4,
        "people": 1,
        "senior": false,
        "left": 39
@@ -17003,8 +17003,8 @@
       {
        "t": "ELV",
        "entry": "2026-11-24",
-       "ret": -0.9,
-       "hedge": 1.1,
+       "ret": -0.7,
+       "hedge": 1.2,
        "people": 1,
        "senior": false,
        "left": 38
@@ -17012,8 +17012,8 @@
       {
        "t": "WMB",
        "entry": "2026-11-24",
-       "ret": 12.6,
-       "hedge": 9.0,
+       "ret": 12.9,
+       "hedge": 9.3,
        "people": 1,
        "senior": false,
        "left": 38
@@ -17021,8 +17021,8 @@
       {
        "t": "FFIN",
        "entry": "2026-11-20",
-       "ret": -13.1,
-       "hedge": -18.8,
+       "ret": -13.3,
+       "hedge": -19.0,
        "people": 4,
        "senior": false,
        "left": 36
@@ -17030,8 +17030,8 @@
       {
        "t": "ETN",
        "entry": "2026-11-19",
-       "ret": 1.5,
-       "hedge": -2.3,
+       "ret": 1.6,
+       "hedge": -2.2,
        "people": 1,
        "senior": false,
        "left": 35
@@ -17039,8 +17039,8 @@
       {
        "t": "TRST",
        "entry": "2026-11-19",
-       "ret": -13.9,
-       "hedge": -14.4,
+       "ret": -14.1,
+       "hedge": -14.7,
        "people": 1,
        "senior": false,
        "left": 35
@@ -17048,8 +17048,8 @@
       {
        "t": "HUBS",
        "entry": "2026-11-18",
-       "ret": -22.8,
-       "hedge": -32.1,
+       "ret": -22.4,
+       "hedge": -31.9,
        "people": 1,
        "senior": true,
        "left": 34
@@ -17057,8 +17057,8 @@
       {
        "t": "SANM",
        "entry": "2026-11-18",
-       "ret": 10.0,
-       "hedge": 12.7,
+       "ret": 10.6,
+       "hedge": 13.2,
        "people": 1,
        "senior": false,
        "left": 34
@@ -17066,8 +17066,8 @@
       {
        "t": "AMG",
        "entry": "2026-11-17",
-       "ret": -1.3,
-       "hedge": -1.0,
+       "ret": -1.4,
+       "hedge": -1.1,
        "people": 1,
        "senior": false,
        "left": 33
@@ -17075,7 +17075,7 @@
       {
        "t": "CNH",
        "entry": "2026-11-17",
-       "ret": 7.2,
+       "ret": 7.3,
        "hedge": 7.6,
        "people": 1,
        "senior": false,
@@ -17084,8 +17084,8 @@
       {
        "t": "TEAM",
        "entry": "2026-11-16",
-       "ret": -15.4,
-       "hedge": -20.9,
+       "ret": -14.9,
+       "hedge": -20.5,
        "people": 1,
        "senior": true,
        "left": 32
@@ -17093,8 +17093,8 @@
       {
        "t": "STWD",
        "entry": "2026-11-16",
-       "ret": -3.9,
-       "hedge": -2.5,
+       "ret": -3.7,
+       "hedge": -2.3,
        "people": 1,
        "senior": false,
        "left": 32
@@ -17111,7 +17111,7 @@
       {
        "t": "EGBN",
        "entry": "2026-11-13",
-       "ret": -15.2,
+       "ret": -15.1,
        "hedge": -11.5,
        "people": 1,
        "senior": true,
@@ -17120,7 +17120,7 @@
       {
        "t": "AIG",
        "entry": "2026-11-12",
-       "ret": -5.7,
+       "ret": -5.8,
        "hedge": -2.1,
        "people": 1,
        "senior": false,
@@ -17129,8 +17129,8 @@
       {
        "t": "ARLO",
        "entry": "2026-11-12",
-       "ret": 23.3,
-       "hedge": 26.6,
+       "ret": 23.7,
+       "hedge": 26.8,
        "people": 1,
        "senior": false,
        "left": 30
@@ -17138,8 +17138,8 @@
       {
        "t": "CNXN",
        "entry": "2026-11-12",
-       "ret": -1.2,
-       "hedge": 3.9,
+       "ret": -1.0,
+       "hedge": 4.0,
        "people": 1,
        "senior": true,
        "left": 30
@@ -17156,8 +17156,8 @@
       {
        "t": "KMI",
        "entry": "2026-11-11",
-       "ret": 7.4,
-       "hedge": 8.9,
+       "ret": 7.5,
+       "hedge": 9.0,
        "people": 1,
        "senior": false,
        "left": 29
@@ -17165,8 +17165,8 @@
       {
        "t": "UFCS",
        "entry": "2026-11-11",
-       "ret": -6.7,
-       "hedge": -1.0,
+       "ret": -7.1,
+       "hedge": -1.4,
        "people": 1,
        "senior": false,
        "left": 29
@@ -17174,8 +17174,8 @@
       {
        "t": "CRC",
        "entry": "2026-11-11",
-       "ret": -11.9,
-       "hedge": -6.1,
+       "ret": -12.0,
+       "hedge": -6.2,
        "people": 1,
        "senior": true,
        "left": 29
@@ -17184,7 +17184,7 @@
        "t": "ADM",
        "entry": "2026-11-10",
        "ret": -10.2,
-       "hedge": -8.8,
+       "hedge": -8.7,
        "people": 1,
        "senior": false,
        "left": 28
@@ -17192,8 +17192,8 @@
       {
        "t": "CLX",
        "entry": "2026-11-09",
-       "ret": -1.3,
-       "hedge": 0.6,
+       "ret": -1.6,
+       "hedge": 0.4,
        "people": 1,
        "senior": false,
        "left": 27
@@ -19445,8 +19445,8 @@
       {
        "t": "MTDR",
        "entry": "2026-11-27",
-       "ret": -5.2,
-       "hedge": -3.6,
+       "ret": -5.1,
+       "hedge": -3.5,
        "people": 9,
        "senior": true,
        "left": 40
@@ -19454,8 +19454,8 @@
       {
        "t": "ETN",
        "entry": "2026-11-25",
-       "ret": 5.6,
-       "hedge": 2.1,
+       "ret": 5.7,
+       "hedge": 2.2,
        "people": 3,
        "senior": false,
        "left": 39
@@ -19463,7 +19463,7 @@
       {
        "t": "BA",
        "entry": "2026-11-20",
-       "ret": 2.9,
+       "ret": 3.0,
        "hedge": -4.9,
        "people": 3,
        "senior": false,
@@ -19472,8 +19472,8 @@
       {
        "t": "STWD",
        "entry": "2026-11-19",
-       "ret": 0.4,
-       "hedge": -1.2,
+       "ret": 0.6,
+       "hedge": -1.1,
        "people": 3,
        "senior": false,
        "left": 35
@@ -19481,8 +19481,8 @@
       {
        "t": "AN",
        "entry": "2026-11-06",
-       "ret": -2.2,
-       "hedge": -1.7,
+       "ret": -2.5,
+       "hedge": -2.0,
        "people": 3,
        "senior": false,
        "left": 26
@@ -19490,8 +19490,8 @@
       {
        "t": "FFIN",
        "entry": "2026-11-04",
-       "ret": -19.5,
-       "hedge": -18.1,
+       "ret": -19.6,
+       "hedge": -18.3,
        "people": 3,
        "senior": false,
        "left": 24
@@ -19500,7 +19500,7 @@
        "t": "BBT",
        "entry": "2026-10-30",
        "ret": -10.5,
-       "hedge": -6.5,
+       "hedge": -6.6,
        "people": 3,
        "senior": false,
        "left": 21
@@ -21743,7 +21743,7 @@
       {
        "t": "CMI",
        "entry": "2026-12-08",
-       "ret": 3.6,
+       "ret": 3.7,
        "hedge": 2.0,
        "people": 1,
        "senior": true,
@@ -21752,8 +21752,8 @@
       {
        "t": "UVV",
        "entry": "2026-12-02",
-       "ret": -0.6,
-       "hedge": 3.1,
+       "ret": -0.7,
+       "hedge": 3.0,
        "people": 1,
        "senior": true,
        "left": 43
@@ -21770,8 +21770,8 @@
       {
        "t": "HUBS",
        "entry": "2026-11-18",
-       "ret": -22.8,
-       "hedge": -32.1,
+       "ret": -22.4,
+       "hedge": -31.9,
        "people": 1,
        "senior": true,
        "left": 34
@@ -21779,8 +21779,8 @@
       {
        "t": "TEAM",
        "entry": "2026-11-16",
-       "ret": -15.4,
-       "hedge": -20.9,
+       "ret": -14.9,
+       "hedge": -20.5,
        "people": 1,
        "senior": true,
        "left": 32
@@ -21788,8 +21788,8 @@
       {
        "t": "STWD",
        "entry": "2026-11-16",
-       "ret": -3.9,
-       "hedge": -2.5,
+       "ret": -3.7,
+       "hedge": -2.3,
        "people": 2,
        "senior": true,
        "left": 32
@@ -21797,7 +21797,7 @@
       {
        "t": "EGBN",
        "entry": "2026-11-13",
-       "ret": -15.2,
+       "ret": -15.1,
        "hedge": -11.5,
        "people": 1,
        "senior": true,
@@ -21806,8 +21806,8 @@
       {
        "t": "CNXN",
        "entry": "2026-11-12",
-       "ret": -1.2,
-       "hedge": 3.9,
+       "ret": -1.0,
+       "hedge": 4.0,
        "people": 1,
        "senior": true,
        "left": 30
@@ -21824,8 +21824,8 @@
       {
        "t": "CRC",
        "entry": "2026-11-11",
-       "ret": -11.9,
-       "hedge": -6.1,
+       "ret": -12.0,
+       "hedge": -6.2,
        "people": 1,
        "senior": true,
        "left": 29
@@ -21833,8 +21833,8 @@
       {
        "t": "AN",
        "entry": "2026-11-05",
-       "ret": -4.4,
-       "hedge": -4.5,
+       "ret": -4.7,
+       "hedge": -4.8,
        "people": 1,
        "senior": true,
        "left": 25
@@ -22017,10 +22017,10 @@
   ]
  },
  "calls": {
-  "companies": 225,
+  "companies": 265,
   "total": 400,
-  "extractions": 244,
-  "recent": 222,
+  "extractions": 284,
+  "recent": 262,
   "recent_days": 135,
   "latest": "2026-12-18"
  },
@@ -23157,9 +23157,9 @@
   }
  },
  "calltest": {
-  "calls": 236,
-  "with_dict": 86,
-  "with_sp": 233,
+  "calls": 276,
+  "with_dict": 126,
+  "with_sp": 273,
   "from": "2025-01-31",
   "to": "2026-12-18",
   "min": 30,
@@ -23170,401 +23170,401 @@
    60
   ],
   "agree": {
-   "r": 0.404,
-   "t": 4.05,
-   "n": 86
+   "r": 0.398,
+   "t": 4.83,
+   "n": 126
   },
   "h": {
    "1": {
-    "n": 236,
+    "n": 276,
     "all": {
-     "n": 236,
-     "mean": 0.41,
-     "se": 0.58,
+     "n": 276,
+     "mean": 0.52,
+     "se": 0.52,
      "pos": 50
     },
     "terc": [
      {
-      "n": 79,
-      "mean": -1.33,
-      "se": 1.03,
-      "pos": 42,
+      "n": 92,
+      "mean": -1.18,
+      "se": 0.91,
+      "pos": 43,
       "from": 28.0,
-      "to": 66.0
+      "to": 68.0
      },
      {
-      "n": 78,
-      "mean": 0.57,
-      "se": 0.95,
-      "pos": 50,
-      "from": 67.0,
+      "n": 92,
+      "mean": 0.92,
+      "se": 0.84,
+      "pos": 52,
+      "from": 68.0,
       "to": 76.0
      },
      {
-      "n": 79,
-      "mean": 2.01,
-      "se": 0.99,
-      "pos": 59,
+      "n": 92,
+      "mean": 1.82,
+      "se": 0.95,
+      "pos": 54,
       "from": 76.0,
       "to": 90.0
      }
     ],
     "hl": {
-     "mean": 3.34,
-     "se": 1.43,
-     "t": 2.33
+     "mean": 3.01,
+     "se": 1.31,
+     "t": 2.29
     },
     "rho": {
-     "r": 0.145,
-     "t": 2.24,
-     "n": 236
+     "r": 0.156,
+     "t": 2.61,
+     "n": 276
     },
     "guid": {
      "up": {
-      "n": 120,
-      "mean": 1.06,
-      "se": 0.88,
-      "pos": 52
+      "n": 139,
+      "mean": 1.17,
+      "se": 0.81,
+      "pos": 53
      },
      "down": {
-      "n": 42,
-      "mean": -2.8,
-      "se": 1.46,
-      "pos": 33
+      "n": 52,
+      "mean": -2.45,
+      "se": 1.21,
+      "pos": 35
      },
      "none": {
-      "n": 74,
-      "mean": 1.19,
-      "se": 0.78,
-      "pos": 57
+      "n": 85,
+      "mean": 1.27,
+      "se": 0.73,
+      "pos": 55
      },
      "diff": {
-      "mean": 3.86,
-      "se": 1.7,
-      "t": 2.27
+      "mean": 3.62,
+      "se": 1.46,
+      "t": 2.49
      }
     },
     "dir": {
-     "n": 235,
+     "n": 275,
      "terc": [
       {
-       "n": 78,
-       "mean": -1.43,
-       "se": 0.88,
-       "pos": 44,
+       "n": 92,
+       "mean": -0.9,
+       "se": 0.87,
+       "pos": 46,
        "from": 2.4,
        "to": 3.4
       },
       {
-       "n": 79,
-       "mean": 1.76,
-       "se": 1.11,
-       "pos": 56,
+       "n": 91,
+       "mean": 1.59,
+       "se": 0.99,
+       "pos": 52,
        "from": 3.4,
        "to": 3.8
       },
       {
-       "n": 78,
-       "mean": 0.98,
-       "se": 0.98,
+       "n": 92,
+       "mean": 0.96,
+       "se": 0.86,
        "pos": 53,
        "from": 3.8,
        "to": 4.8
       }
      ],
      "hl": {
-      "mean": 2.4,
-      "se": 1.32,
-      "t": 1.82
+      "mean": 1.86,
+      "se": 1.22,
+      "t": 1.53
      },
      "rho": {
-      "r": 0.092,
-      "t": 1.4,
-      "n": 235
+      "r": 0.061,
+      "t": 1.01,
+      "n": 275
      },
      "race": {
       "llm": {
-       "b": 1.36,
-       "se": 0.59,
-       "t": 2.29
+       "b": 1.47,
+       "se": 0.53,
+       "t": 2.75
       },
       "dir": {
-       "b": 0.58,
-       "se": 0.54,
-       "t": 1.09
+       "b": 0.36,
+       "se": 0.51,
+       "t": 0.72
       }
      }
     },
     "dict": {
-     "n": 86,
+     "n": 126,
      "terc": [
       {
-       "n": 29,
-       "mean": 0.18,
-       "se": 1.68,
-       "pos": 55,
+       "n": 42,
+       "mean": -0.29,
+       "se": 1.32,
+       "pos": 48,
        "from": -0.33,
-       "to": 0.99
+       "to": 0.97
       },
       {
-       "n": 28,
-       "mean": -0.94,
-       "se": 1.39,
-       "pos": 46,
-       "from": 0.99,
-       "to": 1.36
+       "n": 42,
+       "mean": 0.03,
+       "se": 1.14,
+       "pos": 48,
+       "from": 0.98,
+       "to": 1.42
       },
       {
-       "n": 29,
-       "mean": 0.97,
-       "se": 1.15,
+       "n": 42,
+       "mean": 1.52,
+       "se": 1.03,
        "pos": 62,
-       "from": 1.42,
+       "from": 1.43,
        "to": 2.86
       }
      ],
      "hl": {
-      "mean": 0.79,
-      "se": 2.04,
-      "t": 0.39
+      "mean": 1.81,
+      "se": 1.67,
+      "t": 1.08
      },
      "rho": {
-      "r": 0.095,
-      "t": 0.87,
-      "n": 86
+      "r": 0.13,
+      "t": 1.46,
+      "n": 126
      },
      "rho_llm": {
-      "r": 0.099,
-      "t": 0.91,
-      "n": 86
+      "r": 0.135,
+      "t": 1.51,
+      "n": 126
      },
      "race": {
       "llm": {
-       "b": 0.78,
-       "se": 0.88,
-       "t": 0.88
+       "b": 0.99,
+       "se": 0.77,
+       "t": 1.28
       },
       "dict": {
-       "b": 0.25,
-       "se": 0.97,
-       "t": 0.26
+       "b": 0.56,
+       "se": 0.8,
+       "t": 0.7
       }
      }
     },
     "surp": {
-     "n": 233,
+     "n": 273,
      "rho": {
-      "r": 0.012,
-      "t": 0.19,
-      "n": 233
+      "r": 0.025,
+      "t": 0.41,
+      "n": 273
      },
      "race": {
       "llm": {
-       "b": 1.39,
-       "se": 0.58,
-       "t": 2.4
+       "b": 1.47,
+       "se": 0.52,
+       "t": 2.8
       },
       "sp": {
-       "b": 0.27,
-       "se": 0.68,
-       "t": 0.39
+       "b": 0.2,
+       "se": 0.62,
+       "t": 0.31
       }
      }
     }
    },
    "20": {
-    "n": 233,
+    "n": 271,
     "all": {
-     "n": 233,
-     "mean": 0.8,
-     "se": 0.88,
-     "pos": 52
+     "n": 271,
+     "mean": 1.19,
+     "se": 0.8,
+     "pos": 53
     },
     "terc": [
      {
-      "n": 78,
-      "mean": -1.27,
-      "se": 1.58,
-      "pos": 45,
+      "n": 90,
+      "mean": -1.29,
+      "se": 1.41,
+      "pos": 46,
       "from": 28.0,
-      "to": 66.0
+      "to": 67.0
      },
      {
-      "n": 77,
-      "mean": 1.15,
-      "se": 1.53,
-      "pos": 51,
-      "from": 66.0,
+      "n": 91,
+      "mean": 1.53,
+      "se": 1.4,
+      "pos": 53,
+      "from": 68.0,
       "to": 76.0
      },
      {
-      "n": 78,
-      "mean": 2.54,
-      "se": 1.43,
-      "pos": 62,
+      "n": 90,
+      "mean": 3.33,
+      "se": 1.35,
+      "pos": 60,
       "from": 76.0,
       "to": 90.0
      }
     ],
     "hl": {
-     "mean": 3.81,
-     "se": 2.13,
-     "t": 1.79
+     "mean": 4.62,
+     "se": 1.95,
+     "t": 2.37
     },
     "rho": {
-     "r": 0.143,
-     "t": 2.19,
-     "n": 233
+     "r": 0.173,
+     "t": 2.87,
+     "n": 271
     },
     "guid": {
      "up": {
-      "n": 118,
-      "mean": 1.96,
-      "se": 1.3,
-      "pos": 54
+      "n": 136,
+      "mean": 2.58,
+      "se": 1.2,
+      "pos": 56
      },
      "down": {
-      "n": 42,
-      "mean": -3.05,
-      "se": 2.58,
-      "pos": 45
+      "n": 52,
+      "mean": -3.09,
+      "se": 2.19,
+      "pos": 44
      },
      "none": {
-      "n": 73,
-      "mean": 1.15,
-      "se": 1.05,
+      "n": 83,
+      "mean": 1.58,
+      "se": 1.01,
       "pos": 53
      },
      "diff": {
-      "mean": 5.01,
-      "se": 2.89,
-      "t": 1.73
+      "mean": 5.67,
+      "se": 2.5,
+      "t": 2.27
      }
     },
     "dir": {
-     "n": 232,
+     "n": 270,
      "terc": [
       {
-       "n": 77,
-       "mean": -1.65,
-       "se": 1.37,
-       "pos": 42,
+       "n": 90,
+       "mean": -0.63,
+       "se": 1.3,
+       "pos": 44,
        "from": 2.4,
        "to": 3.4
       },
       {
-       "n": 78,
-       "mean": 1.28,
-       "se": 1.66,
-       "pos": 51,
+       "n": 90,
+       "mean": 1.38,
+       "se": 1.56,
+       "pos": 52,
        "from": 3.4,
        "to": 3.8
       },
       {
-       "n": 77,
-       "mean": 2.83,
-       "se": 1.5,
-       "pos": 65,
+       "n": 90,
+       "mean": 2.86,
+       "se": 1.32,
+       "pos": 62,
        "from": 3.8,
        "to": 4.8
       }
      ],
      "hl": {
-      "mean": 4.48,
-      "se": 2.03,
-      "t": 2.21
+      "mean": 3.5,
+      "se": 1.85,
+      "t": 1.89
      },
      "rho": {
-      "r": 0.142,
-      "t": 2.18,
-      "n": 232
+      "r": 0.117,
+      "t": 1.93,
+      "n": 270
      },
      "race": {
       "llm": {
-       "b": 1.36,
-       "se": 0.89,
-       "t": 1.53
+       "b": 1.94,
+       "se": 0.82,
+       "t": 2.38
       },
       "dir": {
-       "b": 1.15,
-       "se": 0.82,
-       "t": 1.39
+       "b": 0.86,
+       "se": 0.76,
+       "t": 1.14
       }
      }
     },
     "dict": {
-     "n": 84,
+     "n": 122,
      "terc": [
       {
-       "n": 28,
-       "mean": 0.49,
-       "se": 2.03,
-       "pos": 50,
+       "n": 41,
+       "mean": 0.33,
+       "se": 1.78,
+       "pos": 44,
        "from": -0.33,
-       "to": 0.97
+       "to": 0.95
       },
       {
-       "n": 28,
-       "mean": -0.52,
-       "se": 2.35,
-       "pos": 54,
-       "from": 0.99,
-       "to": 1.36
+       "n": 40,
+       "mean": 1.27,
+       "se": 1.92,
+       "pos": 57,
+       "from": 0.97,
+       "to": 1.42
       },
       {
-       "n": 28,
-       "mean": 3.11,
-       "se": 1.54,
+       "n": 41,
+       "mean": 3.81,
+       "se": 1.53,
        "pos": 71,
        "from": 1.42,
        "to": 2.86
       }
      ],
      "hl": {
-      "mean": 2.63,
-      "se": 2.54,
-      "t": 1.03
+      "mean": 3.49,
+      "se": 2.35,
+      "t": 1.48
      },
      "rho": {
-      "r": 0.2,
-      "t": 1.85,
-      "n": 84
+      "r": 0.208,
+      "t": 2.33,
+      "n": 122
      },
      "rho_llm": {
-      "r": 0.163,
-      "t": 1.49,
-      "n": 84
+      "r": 0.21,
+      "t": 2.35,
+      "n": 122
      },
      "race": {
       "llm": {
-       "b": 1.28,
-       "se": 1.34,
-       "t": 0.95
+       "b": 2.39,
+       "se": 1.32,
+       "t": 1.82
       },
       "dict": {
-       "b": 0.7,
+       "b": 0.32,
        "se": 1.3,
-       "t": 0.54
+       "t": 0.25
       }
      }
     },
     "surp": {
-     "n": 232,
+     "n": 270,
      "rho": {
-      "r": -0.036,
-      "t": -0.54,
-      "n": 232
+      "r": -0.051,
+      "t": -0.84,
+      "n": 270
      },
      "race": {
       "llm": {
-       "b": 1.37,
-       "se": 0.89,
-       "t": 1.53
+       "b": 1.97,
+       "se": 0.84,
+       "t": 2.36
       },
       "sp": {
-       "b": 0.31,
-       "se": 1.05,
-       "t": 0.29
+       "b": -0.17,
+       "se": 0.97,
+       "t": -0.17
       }
      }
     }
@@ -23587,6 +23587,17 @@
      2
     ],
     [
+     "NKE",
+     "2026-12-17",
+     "T2 '27 (anno fiscale)",
+     55,
+     3.2,
+     0,
+     0,
+     5,
+     0
+    ],
+    [
      "BRC",
      "2026-12-08",
      "T1 '27 (anno fiscale)",
@@ -23595,6 +23606,17 @@
      0,
      0,
      5,
+     1
+    ],
+    [
+     "DCI",
+     "2026-12-02",
+     "T1 '27 (anno fiscale)",
+     76,
+     4.4,
+     3,
+     0,
+     1,
      1
     ],
     [
@@ -23686,6 +23708,17 @@
      5
     ],
     [
+     "PANW",
+     "2026-11-18",
+     "T1 '27 (anno fiscale)",
+     85,
+     3.8,
+     3,
+     0,
+     1,
+     1
+    ],
+    [
      "UTI",
      "2026-11-18",
      "T4 '26 (anno fiscale)",
@@ -23752,6 +23785,17 @@
      4
     ],
     [
+     "AMAT",
+     "2026-11-12",
+     "T4 '26 (anno fiscale)",
+     88,
+     3.8,
+     1,
+     0,
+     1,
+     4
+    ],
+    [
      "ARWR",
      "2026-11-12",
      "T4 '26 (anno fiscale)",
@@ -23772,6 +23816,17 @@
      1,
      0,
      5
+    ],
+    [
+     "ONTO",
+     "2026-11-09",
+     "T3 '26",
+     87,
+     4.0,
+     1,
+     0,
+     1,
+     4
     ],
     [
      "OXY",
@@ -23950,6 +24005,17 @@
      3
     ],
     [
+     "TRGP",
+     "2026-11-05",
+     "T3 '26",
+     82,
+     3.6,
+     1,
+     0,
+     2,
+     2
+    ],
+    [
      "KMB",
      "2026-11-05",
      "T3 '26",
@@ -24005,6 +24071,39 @@
      1
     ],
     [
+     "XRAY",
+     "2026-11-05",
+     "T3 '26",
+     45,
+     3.4,
+     0,
+     2,
+     2,
+     0
+    ],
+    [
+     "CW",
+     "2026-11-05",
+     "T3 '26",
+     83,
+     2.8,
+     4,
+     0,
+     1,
+     0
+    ],
+    [
+     "SARO",
+     "2026-11-05",
+     "T3 '26",
+     79,
+     3.8,
+     3,
+     0,
+     2,
+     0
+    ],
+    [
      "TXRH",
      "2026-11-05",
      "T3 '26",
@@ -24025,6 +24124,17 @@
      1,
      2,
      2
+    ],
+    [
+     "USFD",
+     "2026-11-05",
+     "T3 '26",
+     66,
+     3.8,
+     0,
+     3,
+     1,
+     1
     ],
     [
      "ACIW",
@@ -24049,6 +24159,17 @@
      3
     ],
     [
+     "PDFS",
+     "2026-11-05",
+     "T3 '26",
+     76,
+     3.8,
+     0,
+     0,
+     5,
+     0
+    ],
+    [
      "MC",
      "2026-11-05",
      "T3 '26",
@@ -24058,6 +24179,17 @@
      0,
      3,
      2
+    ],
+    [
+     "SPNT",
+     "2026-11-05",
+     "T3 '26",
+     77,
+     3.0,
+     0,
+     0,
+     1,
+     3
     ],
     [
      "AMN",
@@ -24181,6 +24313,17 @@
      5
     ],
     [
+     "DDOG",
+     "2026-11-04",
+     "T3 '26",
+     80,
+     3.0,
+     3,
+     0,
+     0,
+     1
+    ],
+    [
      "HUBS",
      "2026-11-04",
      "T3 '26",
@@ -24291,6 +24434,17 @@
      2
     ],
     [
+     "ESAB",
+     "2026-11-04",
+     "T3 '26",
+     63,
+     3.4,
+     0,
+     3,
+     1,
+     1
+    ],
+    [
      "OC",
      "2026-11-04",
      "T3 '26",
@@ -24357,6 +24511,17 @@
      1
     ],
     [
+     "MATX",
+     "2026-11-04",
+     "T3 '26",
+     77,
+     3.6,
+     2,
+     2,
+     1,
+     0
+    ],
+    [
      "MWA",
      "2026-11-04",
      "T4 '26 (anno fiscale)",
@@ -24376,6 +24541,17 @@
      3,
      0,
      0,
+     2
+    ],
+    [
+     "KNTK",
+     "2026-11-04",
+     "T3 '26",
+     82,
+     4.0,
+     2,
+     0,
+     1,
      2
     ],
     [
@@ -24555,6 +24731,39 @@
      3
     ],
     [
+     "ICHR",
+     "2026-11-02",
+     "T3 '26",
+     78,
+     3.6,
+     0,
+     1,
+     1,
+     4
+    ],
+    [
+     "IDXX",
+     "2026-11-02",
+     "T3 '26",
+     84,
+     2.6,
+     3,
+     1,
+     1,
+     0
+    ],
+    [
+     "VRTX",
+     "2026-11-02",
+     "T3 '26",
+     82,
+     4.0,
+     1,
+     0,
+     4,
+     0
+    ],
+    [
      "WMB",
      "2026-11-02",
      "T3 '26",
@@ -24575,6 +24784,17 @@
      0,
      2,
      3
+    ],
+    [
+     "MAR",
+     "2026-11-02",
+     "T3 '26",
+     82,
+     3.2,
+     3,
+     0,
+     1,
+     1
     ],
     [
      "EQH",
@@ -24632,6 +24852,17 @@
      1
     ],
     [
+     "REGN",
+     "2026-10-30",
+     "T3 '26",
+     84,
+     2.8,
+     0,
+     0,
+     0,
+     4
+    ],
+    [
      "GD",
      "2026-10-30",
      "T3 '26",
@@ -24665,6 +24896,17 @@
      3
     ],
     [
+     "RBC",
+     "2026-10-30",
+     "T2 '27 (anno fiscale)",
+     74,
+     4.2,
+     0,
+     0,
+     2,
+     3
+    ],
+    [
      "AN",
      "2026-10-30",
      "T3 '26",
@@ -24674,6 +24916,17 @@
      1,
      2,
      1
+    ],
+    [
+     "LEA",
+     "2026-10-30",
+     "T3 '26",
+     67,
+     3.4,
+     1,
+     2,
+     3,
+     0
     ],
     [
      "AMZN",
@@ -24728,6 +24981,17 @@
      6,
      0,
      0,
+     1
+    ],
+    [
+     "MRK",
+     "2026-10-29",
+     "T3 '26",
+     76,
+     3.4,
+     2,
+     0,
+     2,
      1
     ],
     [
@@ -24786,6 +25050,17 @@
      6
     ],
     [
+     "DHI",
+     "2026-10-29",
+     "T4 '26 (anno fiscale)",
+     50,
+     4.4,
+     0,
+     0,
+     0,
+     5
+    ],
+    [
      "MO",
      "2026-10-29",
      "T3 '26",
@@ -24828,6 +25103,17 @@
      0,
      0,
      2
+    ],
+    [
+     "ATI",
+     "2026-10-29",
+     "T3 '26",
+     85,
+     4.4,
+     4,
+     0,
+     1,
+     0
     ],
     [
      "OSK",
@@ -24984,6 +25270,17 @@
      4
     ],
     [
+     "MSFT",
+     "2026-10-28",
+     "T1 '27 (anno fiscale)",
+     83,
+     2.8,
+     0,
+     0,
+     1,
+     4
+    ],
+    [
      "GOOGL",
      "2026-10-28",
      "T3 '26",
@@ -25048,6 +25345,17 @@
      0,
      1,
      5
+    ],
+    [
+     "ORLY",
+     "2026-10-28",
+     "T3 '26",
+     78,
+     3.4,
+     5,
+     0,
+     0,
+     1
     ],
     [
      "F",
@@ -25160,6 +25468,17 @@
      5
     ],
     [
+     "FCF",
+     "2026-10-28",
+     "T3 '26",
+     60,
+     3.8,
+     0,
+     0,
+     3,
+     2
+    ],
+    [
      "NEO",
      "2026-10-28",
      "T3 '26",
@@ -25248,6 +25567,17 @@
      1
     ],
     [
+     "ITW",
+     "2026-10-27",
+     "T3 '26",
+     79,
+     3.8,
+     3,
+     0,
+     3,
+     0
+    ],
+    [
      "WM",
      "2026-10-27",
      "T3 '26",
@@ -25279,6 +25609,17 @@
      1,
      2,
      3
+    ],
+    [
+     "RGEN",
+     "2026-10-27",
+     "T3 '26",
+     80,
+     4.0,
+     4,
+     1,
+     0,
+     1
     ],
     [
      "AWI",
@@ -25347,6 +25688,39 @@
      1
     ],
     [
+     "AXP",
+     "2026-10-23",
+     "T3 '26",
+     80,
+     3.6,
+     1,
+     0,
+     3,
+     0
+    ],
+    [
+     "ALV",
+     "2026-10-23",
+     "T3 '26",
+     61,
+     3.4,
+     0,
+     1,
+     3,
+     0
+    ],
+    [
+     "GNTX",
+     "2026-10-23",
+     "T3 '26",
+     50,
+     4.0,
+     0,
+     2,
+     2,
+     1
+    ],
+    [
      "INTC",
      "2026-10-22",
      "T3 '26",
@@ -25356,6 +25730,28 @@
      5,
      1,
      2
+    ],
+    [
+     "PG",
+     "2026-10-22",
+     "T1 '27 (anno fiscale)",
+     70,
+     3.6,
+     0,
+     1,
+     3,
+     1
+    ],
+    [
+     "ROP",
+     "2026-10-22",
+     "T3 '26",
+     73,
+     3.4,
+     1,
+     1,
+     2,
+     1
     ],
     [
      "HBAN",
@@ -25622,6 +26018,17 @@
      0
     ],
     [
+     "CASH",
+     "2026-10-21",
+     "T4 '26 (anno fiscale)",
+     62,
+     4.0,
+     0,
+     0,
+     2,
+     2
+    ],
+    [
      "EGBN",
      "2026-10-21",
      "T3 '26",
@@ -25631,6 +26038,17 @@
      0,
      0,
      5
+    ],
+    [
+     "OFG",
+     "2026-10-21",
+     "T3 '26",
+     72,
+     3.8,
+     0,
+     1,
+     3,
+     1
     ],
     [
      "HCSG",
@@ -25718,6 +26136,17 @@
      1,
      1,
      3,
+     0
+    ],
+    [
+     "RTX",
+     "2026-10-20",
+     "T3 '26",
+     84,
+     3.6,
+     4,
+     0,
+     1,
      0
     ],
     [
@@ -25862,6 +26291,17 @@
      0,
      2,
      2
+    ],
+    [
+     "FHN",
+     "2026-10-15",
+     "T3 '26",
+     64,
+     4.0,
+     0,
+     1,
+     1,
+     3
     ],
     [
      "CNS",
@@ -26034,9 +26474,17 @@
      "it": "Vendite forti e utile sotto le attese per il gruppo di Olive Garden: i ristoranti aperti da più di un anno crescono del 3,6%, Olive Garden del 5,2%, ma oltre 10 milioni di costi imprevisti su verdure e distribuzione frenano l'utile a 2,21 $ (+6,3%). La guida annuale sale verso la parte alta su vendite e utile, con un'inflazione però più pesante. La notizia è l'accordo esclusivo con Uber Eats: l'azienda è «estremamente entusiasta» ma non dice né durata né ricavi attesi.",
      "en": "Strong sales and earnings below expectations for the owner of Olive Garden: same-restaurant sales grow 3.6%, Olive Garden 5.2%, but over $10 million of unexpected produce and distribution costs hold EPS at $2.21 (+6.3%). Full-year guidance moves to the high end on sales and earnings, though with heavier inflation. The news is an exclusive deal with Uber Eats: the company is \"extremely excited\" but gives neither its length nor the sales it expects."
     },
+    "NKE": {
+     "it": "Nike è in mezzo al guado e lo dice. Ricavi −11% a 11 miliardi, Cina −32%, utile per azione di 0,37 dollari: tutto «in linea» con piani che prevedono un 2027 in calo. La guida è confermata, anche se arrivano oltre un miliardo di dazi in più, porti intasati e clienti più cauti. Il capo racconta con entusiasmo scarpe nuove e campagne riuscite, il direttore finanziario ripete che ci vorrà tempo. Sulle quantità da tagliare per Jordan nessun dettaglio.",
+     "en": "Nike is in midstream and says so. Revenue fell 11% to $11 billion, China 32%, EPS was $0.37: all \"in line\" with plans that assume a declining 2027. Guidance is confirmed, even with over a billion dollars of extra tariffs, congested ports and a \"more cautious consumer\". The CEO talks with enthusiasm about new shoes and successful launches, the CFO repeats that it will take time. No detail on how much Jordan supply will be cut."
+    },
     "BRC": {
      "it": "Primo trimestre forte per il produttore di etichette e stampanti industriali, il primo con dentro IPS appena acquistata. Il business storico (IDS) cresce del 9% organico, spinto dai cantieri dei data center, con margine lordo al 53,2%. Utile per azione rettificato di 1,60 $ (+32%), guida annuale confermata e nuovo riacquisto di azioni da 100 milioni. Su IPS il tono è fiducioso ma prudente: margini su grazie ai prezzi, il costo della memoria 4–5 volte più alto e «c'è ancora lavoro da fare».",
      "en": "A strong first quarter for the maker of industrial labels and printers, the first one including the newly acquired IPS. The legacy business (IDS) grows 9% organically on data center construction, with a 53.2% gross margin. Adjusted EPS of $1.60 (+32%), full-year guidance reaffirmed and a new $100 million buyback. On IPS the tone is confident but careful: margins up on pricing, memory costs 4–5x higher, and \"there is still work to do\"."
+    },
+    "DCI": {
+     "it": "Inizio d'anno fiscale sopra i piani per il produttore di filtri: vendite +10%, utile per azione +14% a 1,07 dollari e guida alzata su margine e utile. Crescono i ricambi, le scienze della vita e i filtri per i dischi dei centri dati. Due punti deboli sono dichiarati: una commessa di grandi turbine in Messico toglie un punto di margine alla divisione industriale, con il fondo nel prossimo trimestre, e l'inflazione è «più alta del previsto».",
+     "en": "A start to the fiscal year ahead of plan for the filter maker: sales up 10%, EPS up 14% to $1.07 and guidance raised on margin and earnings. Spare parts, life sciences and filters for data center disk drives are all growing. Two weak spots are stated openly: a large turbine order in Mexico takes a point of margin from the industrial division, with the low point next quarter, and inflation is \"hotter than expected\"."
     },
     "TREX": {
      "it": "Vendite record e una guida alzata, con margini sotto pressione. Vendite nette circa 360 milioni di dollari (+26%), di cui circa 30 milioni dal primo carico dei nuovi distributori: la crescita sottostante, intorno al 15%, è più del doppio del mercato dei pavimenti per esterni (+6%). EBITDA rettificato +10% a circa 100 milioni e 135 milioni di cassa libera. Alzate le stime 2026 di vendite (+11%) ed EBITDA, nuovo obiettivo di 2 miliardi di ricavi entro il 2030. Note negative: margine lordo rettificato 36,9%, in calo per ammortamenti, inefficienze, gasolio caro e un guasto nel nuovo stabilimento di Little Rock (risolto).",
@@ -26069,14 +26517,6 @@
     "VVV": {
      "it": "Anno solido per la catena di cambio olio rapido, ma con margini schiacciati dal costo dei lubrificanti. Ventesimo anno di fila di vendite in crescita a parità di negozi (+7,9% nel 2026, +9,4% nel quarto trimestre), vendite di sistema oltre 4 miliardi di dollari, EBITDA rettificato di 557 milioni e cassa libera di 204 milioni, più che quadruplicata. La scarsità di oli base ha fatto salire del 60% il costo dei lubrificanti: gli aumenti di prezzo l'hanno compensato in dollari, ma il margine lordo è sceso di 300 punti base. I clienti tengono, anche se i negozi nelle zone a basso reddito sono più deboli. Per il 2027 prevista crescita ma margini ancora sotto pressione; ripartono i riacquisti di azioni.",
      "en": "A solid year for the quick-lube chain, but with margins squeezed by lubricant costs. A 20th straight year of same-store sales growth (+7.9% in 2026, +9.4% in the fourth quarter), system sales above $4 billion, adjusted EBITDA of $557 million and free cash flow of $204 million, more than quadrupled. Scarce base oils lifted lubricant costs by 60%: price increases offset this in dollars, but gross margin fell 300 basis points. Customers hold up, although stores in lower-income areas are weaker. 2027 is guided to growth but with margins still under pressure; share buybacks resume."
-    },
-    "UTI": {
-     "it": "Una call difensiva dopo un trimestre deludente, che spinge molto sugli obiettivi lontani. Nell'anno ricavi +7% a 897 milioni $, studenti attivi +7%, tre nuovi campus sopra le attese. Ma nel T4 le nuove iscrizioni crescono solo del 3,3%, per problemi di personale nel canale delle scuole superiori (circa 1.000 studenti persi in 5 campus su 17, soprattutto auto e diesel) e per posti esauriti nei mestieri tecnici. Il 2027 ne paga il conto: ricavi solo +4% al punto medio nonostante iscrizioni +9%, utile netto tra 0 e 5 milioni, EBITDA piatto, investimenti saliti a 160-170 milioni. Il management ripete più volte gli obiettivi 2029 (oltre 1,2 miliardi di ricavi, EBITDA vicino a 220 milioni) e dice che il problema è «risolto», ma i primi riscontri arriveranno solo nel T4 2027.",
-     "en": "A defensive call after a disappointing quarter, leaning hard on distant targets. For the year revenue +7% to $897m, active students +7%, three new campuses ahead of plan. But Q4 new starts grew only 3.3%, because of staffing problems in the high school channel (about 1,000 students lost at 5 of 17 campuses, mostly auto and diesel) and sold-out seats in skilled trades. 2027 pays the price: revenue only +4% at midpoint despite starts +9%, net income $0-5m, flat EBITDA, capex up to $160-170m. Management repeats the 2029 targets (over $1.2bn revenue, EBITDA approaching $220m) several times and says the problem is \"fixed\", but the first proof only arrives in Q4 2027."
-    },
-    "GFF": {
-     "it": "Una call soddisfatta per l'anno di trasformazione, prudente sul prossimo. Griffon è ora solo prodotti per l'edilizia: debito ridotto di 364 milioni $, leva a 2 volte, rating alzato, flusso di cassa libero di 267 milioni, nel trimestre ricavi +3% e margine EBITDA al 26%; riacquisti aumentati di 400 milioni e dividendo +14%. Ma i volumi calano del 3%, il mercato della casa e delle costruzioni commerciali resta debole e la guidance 2027 è piatta, con i costi coperti solo dagli aumenti di prezzo.",
-     "en": "A call pleased with the year of transformation, cautious on the next. Griffon is now pure building products: debt cut by $364m, leverage at 2x, rating upgraded, $267m of free cash flow, in the quarter revenue +3% and a 26% EBITDA margin; buybacks raised by $400m and the dividend +14%. But volumes fall 3%, housing and commercial construction remain weak and 2027 guidance is flat, with costs covered only by price increases."
     }
    }
   },
@@ -26251,6 +26691,12 @@
     null
    ],
    [
+    "FHN",
+    64,
+    -2.46,
+    0.67
+   ],
+   [
     "CNS",
     72,
     3.96,
@@ -26351,6 +26797,12 @@
     72,
     -5.3,
     null
+   ],
+   [
+    "RTX",
+    84,
+    4.29,
+    1.3
    ],
    [
     "NOC",
@@ -26455,10 +26907,22 @@
     null
    ],
    [
+    "CASH",
+    62,
+    -1.24,
+    0.8
+   ],
+   [
     "EGBN",
     72,
     17.05,
     0.76
+   ],
+   [
+    "OFG",
+    72,
+    -5.73,
+    0.94
    ],
    [
     "HCSG",
@@ -26471,6 +26935,18 @@
     63,
     -23.41,
     null
+   ],
+   [
+    "PG",
+    70,
+    14.58,
+    1.61
+   ],
+   [
+    "ROP",
+    73,
+    28.02,
+    1.12
    ],
    [
     "HBAN",
@@ -26533,6 +27009,24 @@
     0.97
    ],
    [
+    "AXP",
+    80,
+    -3.68,
+    1.81
+   ],
+   [
+    "ALV",
+    61,
+    2.8,
+    0.71
+   ],
+   [
+    "GNTX",
+    50,
+    -8.6,
+    0.49
+   ],
+   [
     "CDNS",
     87,
     11.79,
@@ -26575,6 +27069,12 @@
     1.66
    ],
    [
+    "ITW",
+    79,
+    5.87,
+    2.11
+   ],
+   [
     "WM",
     74,
     4.68,
@@ -26591,6 +27091,12 @@
     76,
     -4.9,
     null
+   ],
+   [
+    "RGEN",
+    80,
+    -2.97,
+    1.82
    ],
    [
     "AWI",
@@ -26621,6 +27127,12 @@
     84,
     1.67,
     0.89
+   ],
+   [
+    "MSFT",
+    83,
+    -0.8,
+    1.5
    ],
    [
     "GOOGL",
@@ -26657,6 +27169,12 @@
     56,
     27.84,
     null
+   ],
+   [
+    "ORLY",
+    78,
+    5.37,
+    1.78
    ],
    [
     "F",
@@ -26719,6 +27237,12 @@
     0.88
    ],
    [
+    "FCF",
+    60,
+    -1.21,
+    0.31
+   ],
+   [
     "NEO",
     80,
     -12.92,
@@ -26779,6 +27303,12 @@
     null
    ],
    [
+    "MRK",
+    76,
+    -1.89,
+    0.89
+   ],
+   [
     "BMY",
     72,
     -1.43,
@@ -26809,6 +27339,12 @@
     2.11
    ],
    [
+    "DHI",
+    50,
+    5.73,
+    0.15
+   ],
+   [
     "MO",
     66,
     -1.19,
@@ -26831,6 +27367,12 @@
     66,
     7.89,
     null
+   ],
+   [
+    "ATI",
+    85,
+    11.93,
+    2.06
    ],
    [
     "OSK",
@@ -26905,6 +27447,12 @@
     1.0
    ],
    [
+    "REGN",
+    84,
+    18.47,
+    1.39
+   ],
+   [
     "GD",
     90,
     -0.4,
@@ -26923,16 +27471,46 @@
     null
    ],
    [
+    "RBC",
+    74,
+    3.91,
+    0.38
+   ],
+   [
     "AN",
     57,
     10.94,
     null
    ],
    [
+    "LEA",
+    67,
+    -8.87,
+    1.06
+   ],
+   [
     "AEHR",
     74,
     20.72,
     0.43
+   ],
+   [
+    "ICHR",
+    78,
+    -14.62,
+    0.92
+   ],
+   [
+    "IDXX",
+    84,
+    29.82,
+    2.05
+   ],
+   [
+    "VRTX",
+    82,
+    -4.63,
+    1.04
    ],
    [
     "WMB",
@@ -26945,6 +27523,12 @@
     70,
     -2.08,
     1.0
+   ],
+   [
+    "MAR",
+    82,
+    1.58,
+    1.09
    ],
    [
     "EQH",
@@ -27067,6 +27651,12 @@
     null
    ],
    [
+    "DDOG",
+    80,
+    -11.85,
+    0.93
+   ],
+   [
     "HUBS",
     45,
     -14.98,
@@ -27127,6 +27717,12 @@
     null
    ],
    [
+    "ESAB",
+    63,
+    10.47,
+    1.27
+   ],
+   [
     "OC",
     31,
     4.54,
@@ -27163,6 +27759,12 @@
     null
    ],
    [
+    "MATX",
+    77,
+    -8.45,
+    0.88
+   ],
+   [
     "MWA",
     64,
     2.63,
@@ -27173,6 +27775,12 @@
     86,
     20.36,
     1.01
+   ],
+   [
+    "KNTK",
+    82,
+    9.45,
+    0.79
    ],
    [
     "ADNT",
@@ -27217,6 +27825,12 @@
     null
    ],
    [
+    "TRGP",
+    82,
+    10.46,
+    1.65
+   ],
+   [
     "KMB",
     58,
     0.32,
@@ -27247,6 +27861,24 @@
     1.71
    ],
    [
+    "XRAY",
+    45,
+    -24.94,
+    1.86
+   ],
+   [
+    "CW",
+    83,
+    5.79,
+    2.19
+   ],
+   [
+    "SARO",
+    79,
+    15.58,
+    2.27
+   ],
+   [
     "TXRH",
     60,
     0.32,
@@ -27257,6 +27889,12 @@
     55,
     12.28,
     null
+   ],
+   [
+    "USFD",
+    66,
+    4.79,
+    2.1
    ],
    [
     "ACIW",
@@ -27271,10 +27909,22 @@
     null
    ],
    [
+    "PDFS",
+    76,
+    -4.44,
+    1.27
+   ],
+   [
     "MC",
     70,
     -12.01,
     null
+   ],
+   [
+    "SPNT",
+    77,
+    7.29,
+    0.98
    ],
    [
     "AMN",
@@ -27349,6 +27999,12 @@
     1.98
    ],
    [
+    "ONTO",
+    87,
+    13.64,
+    1.28
+   ],
+   [
     "OXY",
     72,
     -5.08,
@@ -27391,6 +28047,12 @@
     null
    ],
    [
+    "AMAT",
+    88,
+    -6.61,
+    2.16
+   ],
+   [
     "ARWR",
     78,
     1.95,
@@ -27431,6 +28093,12 @@
     64,
     14.69,
     1.21
+   ],
+   [
+    "PANW",
+    85,
+    37.59,
+    -0.11
    ],
    [
     "UTI",
@@ -27558,9 +28226,33 @@
     0,
     0
    ],
+   "AMAT": [
+    "2026-11-12",
+    -6.2,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
    "TER": [
     "2026-10-28",
     -8.5,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "ONTO": [
+    "2026-11-09",
+    14.0,
     0,
     0,
     0,
@@ -27606,6 +28298,18 @@
     0,
     0
    ],
+   "ICHR": [
+    "2026-11-02",
+    -6.1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
    "COHU": [
     "2026-10-28",
     4.7,
@@ -27629,6 +28333,18 @@
     0,
     0,
     0
+   ],
+   "MSFT": [
+    "2026-10-28",
+    -0.2,
+    0,
+    0,
+    6631633,
+    2,
+    0,
+    0,
+    3976633,
+    1
    ],
    "GOOGL": [
     "2026-10-28",
@@ -27702,6 +28418,18 @@
     0,
     0
    ],
+   "PG": [
+    "2026-10-22",
+    2.7,
+    0,
+    0,
+    30525066,
+    9,
+    0,
+    0,
+    16440422,
+    2
+   ],
    "ORCL": [
     "2026-09-10",
     -7.0,
@@ -27733,6 +28461,18 @@
     0,
     0,
     0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "PANW": [
+    "2026-11-18",
+    17.0,
+    0,
+    0,
+    38911170,
+    2,
     0,
     0,
     0,
@@ -27786,6 +28526,18 @@
     0,
     0
    ],
+   "DDOG": [
+    "2026-11-04",
+    -20.8,
+    0,
+    0,
+    20301552,
+    8,
+    0,
+    0,
+    7544278,
+    2
+   ],
    "HUBS": [
     "2026-11-04",
     -9.4,
@@ -27797,6 +28549,18 @@
     1,
     0,
     0
+   ],
+   "ROP": [
+    "2026-10-22",
+    10.2,
+    0,
+    0,
+    34193367,
+    4,
+    0,
+    0,
+    29677149,
+    2
    ],
    "TYL": [
     "2026-10-29",
@@ -27845,6 +28609,18 @@
     0,
     0,
     0
+   ],
+   "AXP": [
+    "2026-10-23",
+    -3.1,
+    0,
+    0,
+    137069236,
+    3,
+    0,
+    0,
+    99448560,
+    1
    ],
    "CB": [
     "2026-10-20",
@@ -28062,6 +28838,18 @@
     0,
     0
    ],
+   "FHN": [
+    "2026-10-15",
+    0.9,
+    0,
+    0,
+    2379572,
+    1,
+    0,
+    0,
+    2379572,
+    1
+   ],
    "BOKF": [
     "2026-10-19",
     1.3,
@@ -28134,6 +28922,18 @@
     0,
     0
    ],
+   "MRK": [
+    "2026-10-29",
+    6.1,
+    0,
+    0,
+    8611875,
+    1,
+    0,
+    0,
+    0,
+    0
+   ],
    "PFE": [
     "2026-11-03",
     0.4,
@@ -28165,6 +28965,18 @@
     0,
     8423562,
     2,
+    0,
+    0,
+    0,
+    0
+   ],
+   "IDXX": [
+    "2026-11-02",
+    21.9,
+    0,
+    0,
+    27395758,
+    4,
     0,
     0,
     0,
@@ -28209,6 +29021,18 @@
    "GILD": [
     "2026-10-29",
     7.2,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "VRTX": [
+    "2026-11-02",
+    -5.0,
     0,
     0,
     0,
@@ -28278,6 +29102,18 @@
     0,
     0
    ],
+   "REGN": [
+    "2026-10-30",
+    17.4,
+    0,
+    0,
+    46429220,
+    5,
+    0,
+    0,
+    0,
+    0
+   ],
    "CAT": [
     "2026-10-29",
     -12.7,
@@ -28297,6 +29133,18 @@
     0,
     0,
     0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "RTX": [
+    "2026-10-20",
+    -0.3,
+    0,
+    0,
+    1829576,
+    1,
     0,
     0,
     0,
@@ -28357,6 +29205,18 @@
     4,
     0,
     0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "ITW": [
+    "2026-10-27",
+    -0.1,
+    0,
+    0,
+    17572280,
+    1,
     0,
     0,
     0,
@@ -28614,6 +29474,18 @@
     0,
     0
    ],
+   "TRGP": [
+    "2026-11-05",
+    -7.2,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
    "OVV": [
     "2026-11-03",
     -7.5,
@@ -28633,6 +29505,18 @@
     0,
     417180,
     1,
+    0,
+    0,
+    0,
+    0
+   ],
+   "NKE": [
+    "2026-12-17",
+    -5.5,
+    0,
+    0,
+    0,
+    0,
     0,
     0,
     0,
@@ -28674,6 +29558,30 @@
     0,
     0
    ],
+   "ORLY": [
+    "2026-10-28",
+    -1.9,
+    0,
+    0,
+    21145307,
+    13,
+    0,
+    0,
+    987623,
+    1
+   ],
+   "MAR": [
+    "2026-11-02",
+    4.3,
+    0,
+    0,
+    40397488,
+    8,
+    0,
+    0,
+    26616947,
+    1
+   ],
    "GM": [
     "2026-10-20",
     -8.0,
@@ -28693,6 +29601,18 @@
     0,
     0,
     0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "DHI": [
+    "2026-10-29",
+    2.1,
+    0,
+    0,
+    2908400,
+    1,
     0,
     0,
     0,
@@ -28727,8 +29647,8 @@
     4.4,
     0,
     0,
-    0,
-    0,
+    1087914,
+    1,
     0,
     0,
     0,
@@ -29142,6 +30062,18 @@
     0,
     0
    ],
+   "RGEN": [
+    "2026-10-27",
+    2.5,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
    "THC": [
     "2026-10-29",
     1.8,
@@ -29149,6 +30081,18 @@
     0,
     1810623,
     3,
+    0,
+    0,
+    0,
+    0
+   ],
+   "XRAY": [
+    "2026-11-05",
+    -11.2,
+    0,
+    0,
+    0,
+    0,
     0,
     0,
     0,
@@ -29190,6 +30134,18 @@
     0,
     0
    ],
+   "ATI": [
+    "2026-10-29",
+    0.2,
+    0,
+    0,
+    2429404,
+    2,
+    0,
+    0,
+    0,
+    0
+   ],
    "CACI": [
     "2026-10-21",
     1.9,
@@ -29201,6 +30157,42 @@
     0,
     13351936,
     1
+   ],
+   "CW": [
+    "2026-11-05",
+    2.5,
+    0,
+    0,
+    1872197,
+    2,
+    0,
+    0,
+    936039,
+    1
+   ],
+   "DCI": [
+    "2026-12-02",
+    7.8,
+    0,
+    0,
+    13807185,
+    2,
+    0,
+    0,
+    12086165,
+    1
+   ],
+   "ESAB": [
+    "2026-11-04",
+    4.0,
+    0,
+    0,
+    294392,
+    1,
+    0,
+    0,
+    0,
+    0
    ],
    "FCN": [
     "2026-10-30",
@@ -29273,6 +30265,30 @@
     0,
     342740,
     1
+   ],
+   "RBC": [
+    "2026-10-30",
+    -4.6,
+    0,
+    0,
+    2272988,
+    3,
+    0,
+    0,
+    0,
+    0
+   ],
+   "SARO": [
+    "2026-11-05",
+    7.5,
+    0,
+    0,
+    9091,
+    1,
+    0,
+    0,
+    0,
+    0
    ],
    "TREX": [
     "2026-12-01",
@@ -29358,6 +30374,18 @@
     0,
     0
    ],
+   "ALV": [
+    "2026-10-23",
+    -3.0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
    "AN": [
     "2026-10-30",
     9.8,
@@ -29406,6 +30434,18 @@
     0,
     0
    ],
+   "GNTX": [
+    "2026-10-23",
+    -5.1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
    "H": [
     "2026-10-29",
     4.2,
@@ -29429,6 +30469,18 @@
     0,
     0,
     0
+   ],
+   "LEA": [
+    "2026-10-30",
+    4.2,
+    0,
+    0,
+    588735,
+    1,
+    0,
+    0,
+    588735,
+    1
    ],
    "SCI": [
     "2026-10-28",
@@ -29490,6 +30542,18 @@
     1011600,
     1
    ],
+   "USFD": [
+    "2026-11-05",
+    -3.0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
    "ACIW": [
     "2026-11-05",
     1.4,
@@ -29550,6 +30614,18 @@
     0,
     0
    ],
+   "PDFS": [
+    "2026-11-05",
+    -5.5,
+    0,
+    0,
+    408200,
+    1,
+    0,
+    0,
+    0,
+    0
+   ],
    "PI": [
     "2026-10-28",
     4.4,
@@ -29577,6 +30653,18 @@
    "RAL": [
     "2026-11-04",
     -11.9,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "CASH": [
+    "2026-10-21",
+    3.8,
     0,
     0,
     0,
@@ -29621,6 +30709,18 @@
     0,
     0,
     0
+   ],
+   "FCF": [
+    "2026-10-28",
+    0.0,
+    0,
+    0,
+    93403,
+    1,
+    0,
+    0,
+    93403,
+    1
    ],
    "FIBK": [
     "2026-10-22",
@@ -29670,6 +30770,18 @@
     0,
     0
    ],
+   "OFG": [
+    "2026-10-21",
+    -3.0,
+    0,
+    0,
+    381999,
+    1,
+    0,
+    0,
+    0,
+    0
+   ],
    "PFS": [
     "2026-10-29",
     -0.8,
@@ -29677,6 +30789,18 @@
     0,
     200146,
     2,
+    0,
+    0,
+    0,
+    0
+   ],
+   "SPNT": [
+    "2026-11-05",
+    2.0,
+    0,
+    0,
+    0,
+    0,
     0,
     0,
     0,
@@ -29922,6 +31046,18 @@
     0,
     0
    ],
+   "MATX": [
+    "2026-11-04",
+    -3.5,
+    0,
+    0,
+    417410,
+    2,
+    0,
+    0,
+    0,
+    0
+   ],
    "MWA": [
     "2026-11-04",
     4.5,
@@ -29991,6 +31127,18 @@
     0,
     37308,
     1,
+    0,
+    0
+   ],
+   "KNTK": [
+    "2026-11-04",
+    -9.4,
+    0,
+    0,
+    177999646,
+    1,
+    0,
+    0,
     0,
     0
    ],
@@ -30164,70 +31312,70 @@
    ]
   },
   "test": {
-   "n": 220,
+   "n": 257,
    "from": "2025-01-31",
    "to": "2026-11-12",
    "tone": [
     {
-     "n": 73,
+     "n": 86,
      "buy": 16,
-     "sell": 20,
+     "sell": 26,
      "from": 28.0,
      "to": 68.0
     },
     {
-     "n": 74,
-     "buy": 11,
-     "sell": 31,
+     "n": 85,
+     "buy": 13,
+     "sell": 40,
      "from": 68.0,
      "to": 76.0
     },
     {
-     "n": 73,
-     "buy": 8,
-     "sell": 35,
+     "n": 86,
+     "buy": 6,
+     "sell": 45,
      "from": 76.0,
      "to": 90.0
     }
    ],
    "move": [
     {
-     "n": 73,
+     "n": 86,
      "buy": 19,
-     "sell": 23,
+     "sell": 28,
      "from": -29.1,
-     "to": -3.5
+     "to": -3.2
     },
     {
-     "n": 74,
+     "n": 85,
      "buy": 12,
-     "sell": 33,
-     "from": -3.4,
-     "to": 3.1
+     "sell": 44,
+     "from": -3.1,
+     "to": 3.0
     },
     {
-     "n": 73,
+     "n": 86,
      "buy": 4,
-     "sell": 30,
-     "from": 3.1,
+     "sell": 39,
+     "from": 3.0,
      "to": 52.7
     }
    ],
    "guid": {
     "up": {
-     "n": 109,
+     "n": 126,
      "buy": 18,
-     "sell": 46
+     "sell": 58
     },
     "none": {
-     "n": 69,
+     "n": 79,
      "buy": 6,
-     "sell": 28
+     "sell": 36
     },
     "down": {
-     "n": 42,
+     "n": 52,
      "buy": 11,
-     "sell": 12
+     "sell": 17
     }
    },
    "mean": {
@@ -30236,18 +31384,18 @@
      "tone": 66.4
     },
     "sell": {
-     "n": 79,
-     "tone": 72.2
+     "n": 104,
+     "tone": 73.0
     },
     "none": {
-     "n": 111,
-     "tone": 68.9
+     "n": 123,
+     "tone": 69.2
     }
    },
    "diff": {
-    "mean": -5.87,
-    "se": 2.42,
-    "t": -2.43
+    "mean": -6.63,
+    "se": 2.37,
+    "t": -2.8
    },
    "mic": {
     "buy": {
@@ -30255,36 +31403,36 @@
      "tone": 59.7
     },
     "sell": {
-     "n": 25,
-     "tone": 74.2
+     "n": 36,
+     "tone": 74.3
     },
     "none": {
-     "n": 185,
-     "tone": 69.7
+     "n": 211,
+     "tone": 70.3
     },
     "diff": {
-     "mean": -14.46,
-     "se": 3.97,
-     "t": -3.64
+     "mean": -14.58,
+     "se": 3.89,
+     "t": -3.75
     }
    },
    "ols": {
     "tone": {
-     "b": -0.09,
+     "b": -0.11,
      "se": 0.04,
-     "t": -2.1
+     "t": -2.72
     },
     "move": {
      "b": -0.11,
      "se": 0.04,
-     "t": -2.62
+     "t": -2.83
     }
    }
   }
  },
  "tone_ref": {
   "median": 74,
-  "n": 225
+  "n": 265
  },
  "thermometer": {
   "window": 3,
@@ -33340,21 +34488,21 @@
    {
     "m": "2026-12",
     "b": 102,
-    "s": 472,
-    "r": 17.8,
+    "s": 473,
+    "r": 17.7,
     "co": 400,
     "part": true
    }
   ],
   "now": {
    "m": "2026-12",
-   "r": 17.8,
+   "r": 17.7,
    "b": 102,
-   "s": 472,
+   "s": 473,
    "co": 400,
    "from": "2026-10-01",
    "to": "2026-12-28",
-   "pct": 77,
+   "pct": 76,
    "median": 14.3
   },
   "test": {
@@ -36506,8 +37654,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 126.85,
-    "v": 368525
+    "c": 127.635,
+    "v": 405754
    },
    "tx": 11718,
    "buyers": 1,
@@ -36545,8 +37693,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 205.44,
-    "v": 3631390
+    "c": 205.85,
+    "v": 4139582
    },
    "tx": 2038,
    "buyers": 1,
@@ -36584,8 +37732,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 33.93,
-    "v": 1706864
+    "c": 33.965,
+    "v": 1939979
    },
    "tx": 395,
    "buyers": 1,
@@ -36623,8 +37771,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 21.95,
-    "v": 1485260
+    "c": 22.0,
+    "v": 1603426
    },
    "tx": 338,
    "buyers": 2,
@@ -36662,8 +37810,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 232.065,
-    "v": 51191
+    "c": 231.88,
+    "v": 58032
    },
    "tx": 557,
    "buyers": 1,
@@ -36701,8 +37849,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 80.09,
-    "v": 1212973
+    "c": 80.13,
+    "v": 1814395
    },
    "tx": 743,
    "buyers": 1,
@@ -36740,8 +37888,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 44.55,
-    "v": 229283
+    "c": 44.575,
+    "v": 247261
    },
    "tx": 251,
    "buyers": 0,
@@ -36779,8 +37927,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 14.17,
-    "v": 561685
+    "c": 14.185,
+    "v": 699109
    },
    "tx": 644,
    "buyers": 2,
@@ -36818,8 +37966,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 56.4,
-    "v": 113825
+    "c": 56.43,
+    "v": 127834
    },
    "tx": 517,
    "buyers": 0,
@@ -36857,8 +38005,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 1349.5,
-    "v": 343411
+    "c": 1348.48,
+    "v": 365795
    },
    "tx": 2501,
    "buyers": 0,
@@ -36896,8 +38044,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 335.56,
-    "v": 450491
+    "c": 335.825,
+    "v": 511004
    },
    "tx": 1415,
    "buyers": 4,
@@ -36935,8 +38083,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 61.755,
-    "v": 413524
+    "c": 61.74,
+    "v": 450305
    },
    "tx": 2612,
    "buyers": 0,
@@ -36974,8 +38122,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 381.85,
-    "v": 40192
+    "c": 381.26,
+    "v": 43690
    },
    "tx": 489,
    "buyers": 1,
@@ -37013,8 +38161,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 80.23,
-    "v": 128828
+    "c": 80.34,
+    "v": 147309
    },
    "tx": 93,
    "buyers": 0,
@@ -37052,8 +38200,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 47.72,
-    "v": 9791
+    "c": 47.55,
+    "v": 12129
    },
    "tx": 590,
    "buyers": 1,
@@ -37091,8 +38239,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 29.77,
-    "v": 424450
+    "c": 29.74,
+    "v": 468921
    },
    "tx": 181,
    "buyers": 0,
@@ -37130,8 +38278,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 154.9531,
-    "v": 1961248
+    "c": 155.82,
+    "v": 2225480
    },
    "tx": 9119,
    "buyers": 0,
@@ -37169,8 +38317,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 79.44,
-    "v": 3532805
+    "c": 79.92,
+    "v": 4058668
    },
    "tx": 4745,
    "buyers": 0,
@@ -37208,8 +38356,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 115.515,
-    "v": 78439
+    "c": 115.3975,
+    "v": 91256
    },
    "tx": 5637,
    "buyers": 2,
@@ -37248,7 +38396,7 @@
    "last": {
     "d": "2026-12-28",
     "c": 42.27,
-    "v": 711784
+    "v": 790429
    },
    "tx": 576,
    "buyers": 1,
@@ -37286,8 +38434,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 140.64,
-    "v": 1157744
+    "c": 140.545,
+    "v": 1314897
    },
    "tx": 593,
    "buyers": 1,
@@ -37325,8 +38473,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 93.53,
-    "v": 171288
+    "c": 93.88,
+    "v": 196148
    },
    "tx": 594,
    "buyers": 0,
@@ -37364,8 +38512,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 12.11,
-    "v": 2660429
+    "c": 12.1199,
+    "v": 3064907
    },
    "tx": 90,
    "buyers": 1,
@@ -37403,8 +38551,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 208.32,
-    "v": 28884
+    "c": 208.27,
+    "v": 32299
    },
    "tx": 585,
    "buyers": 0,
@@ -37442,8 +38590,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 61.245,
-    "v": 202477
+    "c": 61.35,
+    "v": 247373
    },
    "tx": 1358,
    "buyers": 0,
@@ -37481,8 +38629,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 37.8618,
-    "v": 30593
+    "c": 37.811,
+    "v": 31889
    },
    "tx": 599,
    "buyers": 0,
@@ -37520,8 +38668,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 42.07,
-    "v": 117792
+    "c": 42.055,
+    "v": 147942
    },
    "tx": 310,
    "buyers": 1,
@@ -37559,8 +38707,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 117.19,
-    "v": 145365
+    "c": 117.79,
+    "v": 165550
    },
    "tx": 525,
    "buyers": 0,
@@ -37598,8 +38746,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 73.265,
-    "v": 232798
+    "c": 73.375,
+    "v": 259879
    },
    "tx": 583,
    "buyers": 0,
@@ -37637,8 +38785,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 116.24,
-    "v": 6566418
+    "c": 116.6308,
+    "v": 7405369
    },
    "tx": 1117,
    "buyers": 1,
@@ -37676,8 +38824,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 286.31,
-    "v": 165892
+    "c": 287.52,
+    "v": 178878
    },
    "tx": 1653,
    "buyers": 0,
@@ -37716,7 +38864,7 @@
    "last": {
     "d": "2026-12-28",
     "c": 196.9,
-    "v": 84350
+    "v": 92399
    },
    "tx": 1231,
    "buyers": 0,
@@ -37754,8 +38902,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 254.08,
-    "v": 248162
+    "c": 253.7,
+    "v": 285867
    },
    "tx": 634,
    "buyers": 0,
@@ -37793,8 +38941,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 36.87,
-    "v": 209031
+    "c": 36.98,
+    "v": 239943
    },
    "tx": 973,
    "buyers": 0,
@@ -37832,8 +38980,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 25.3,
-    "v": 213635
+    "c": 25.255,
+    "v": 226565
    },
    "tx": 817,
    "buyers": 4,
@@ -37871,8 +39019,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 126.3,
-    "v": 83911
+    "c": 126.35,
+    "v": 104596
    },
    "tx": 1045,
    "buyers": 0,
@@ -37910,8 +39058,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 194.63,
-    "v": 104199
+    "c": 194.46,
+    "v": 143772
    },
    "tx": 461,
    "buyers": 0,
@@ -37949,8 +39097,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 54.74,
-    "v": 45590
+    "c": 54.82,
+    "v": 47928
    },
    "tx": 402,
    "buyers": 2,
@@ -37988,8 +39136,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 26.265,
-    "v": 226601
+    "c": 26.32,
+    "v": 246327
    },
    "tx": 614,
    "buyers": 0,
@@ -38027,8 +39175,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 21.26,
-    "v": 126707
+    "c": 21.25,
+    "v": 149105
    },
    "tx": 147,
    "buyers": 0,
@@ -38066,8 +39214,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 22.11,
-    "v": 32504
+    "c": 22.15,
+    "v": 34156
    },
    "tx": 649,
    "buyers": 0,
@@ -38105,8 +39253,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 26.175,
-    "v": 129894
+    "c": 26.3,
+    "v": 148570
    },
    "tx": 572,
    "buyers": 0,
@@ -38144,8 +39292,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 182.285,
-    "v": 283456
+    "c": 182.2158,
+    "v": 317428
    },
    "tx": 1614,
    "buyers": 0,
@@ -38183,8 +39331,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 314.92,
-    "v": 271507
+    "c": 315.32,
+    "v": 300010
    },
    "tx": 659,
    "buyers": 0,
@@ -38222,8 +39370,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 151.61,
-    "v": 930194
+    "c": 151.68,
+    "v": 1028299
    },
    "tx": 1679,
    "buyers": 0,
@@ -38235,6 +39383,45 @@
    "hq": {
     "city": "Norwalk",
     "st": "CT",
+    "country": "United States"
+   }
+  },
+  {
+   "ticker": "ROST",
+   "name": "ROSS STORES, INC.",
+   "group": {
+    "it": "Consumi discrezionali",
+    "en": "Consumer discretionary"
+   },
+   "score": 53,
+   "verdict": {
+    "it": "Nessuna convinzione chiara",
+    "en": "No clear conviction"
+   },
+   "confidence": "Media",
+   "covered_pct": 80,
+   "driver": {
+    "name": {
+     "it": "Mercato",
+     "en": "Market"
+    },
+    "up": true
+   },
+   "last": {
+    "d": "2026-12-28",
+    "c": 195.38,
+    "v": 549316
+   },
+   "tx": 567,
+   "buyers": 0,
+   "sellers": 2,
+   "net_musd": -1.431,
+   "cluster": false,
+   "errors": 0,
+   "next_report": null,
+   "hq": {
+    "city": "Dublin",
+    "st": "CA",
     "country": "United States"
    }
   },
@@ -38261,8 +39448,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 185.6476,
-    "v": 548497
+    "c": 185.87,
+    "v": 627846
    },
    "tx": 637,
    "buyers": 0,
@@ -38300,8 +39487,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 77.4101,
-    "v": 1614622
+    "c": 77.445,
+    "v": 1813200
    },
    "tx": 430,
    "buyers": 0,
@@ -38339,8 +39526,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 189.07,
-    "v": 216378
+    "c": 189.785,
+    "v": 232879
    },
    "tx": 823,
    "buyers": 0,
@@ -38378,8 +39565,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 9.0664,
-    "v": 2928284
+    "c": 9.115,
+    "v": 3324162
    },
    "tx": 859,
    "buyers": 0,
@@ -38417,8 +39604,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 102.48,
-    "v": 54416
+    "c": 102.51,
+    "v": 59798
    },
    "tx": 731,
    "buyers": 0,
@@ -38456,8 +39643,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 278.65,
-    "v": 49821
+    "c": 278.76,
+    "v": 53389
    },
    "tx": 1096,
    "buyers": 0,
@@ -38495,8 +39682,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 15.35,
-    "v": 143720
+    "c": 15.4,
+    "v": 167117
    },
    "tx": 578,
    "buyers": 0,
@@ -38534,8 +39721,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 64.32,
-    "v": 183176
+    "c": 64.455,
+    "v": 203768
    },
    "tx": 128,
    "buyers": 0,
@@ -38573,8 +39760,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 199.495,
-    "v": 50124
+    "c": 200.16,
+    "v": 55536
    },
    "tx": 484,
    "buyers": 0,
@@ -38612,8 +39799,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 46.6,
-    "v": 97225
+    "c": 46.5299,
+    "v": 102365
    },
    "tx": 870,
    "buyers": 0,
@@ -38625,6 +39812,45 @@
    "hq": {
     "city": "Milwaukee",
     "st": "WI",
+    "country": "United States"
+   }
+  },
+  {
+   "ticker": "KNTK",
+   "name": "Kinetik Holdings Inc.",
+   "group": {
+    "it": "Piccole capitalizzazioni USA",
+    "en": "US small caps"
+   },
+   "score": 53,
+   "verdict": {
+    "it": "Nessuna convinzione chiara",
+    "en": "No clear conviction"
+   },
+   "confidence": "Alta",
+   "covered_pct": 100,
+   "driver": {
+    "name": {
+     "it": "Insider",
+     "en": "Insiders"
+    },
+    "up": false
+   },
+   "last": {
+    "d": "2026-12-28",
+    "c": 59.345,
+    "v": 269881
+   },
+   "tx": 395,
+   "buyers": 0,
+   "sellers": 1,
+   "net_musd": -310.494,
+   "cluster": false,
+   "errors": 0,
+   "next_report": null,
+   "hq": {
+    "city": "Houston",
+    "st": "TX",
     "country": "United States"
    }
   },
@@ -38651,8 +39877,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 94.0231,
-    "v": 23157
+    "c": 93.86,
+    "v": 26470
    },
    "tx": 620,
    "buyers": 0,
@@ -38690,8 +39916,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 38.64,
-    "v": 57516
+    "c": 38.69,
+    "v": 71061
    },
    "tx": 706,
    "buyers": 0,
@@ -38729,8 +39955,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 277.02,
-    "v": 413747
+    "c": 278.68,
+    "v": 463146
    },
    "tx": 1987,
    "buyers": 0,
@@ -38768,8 +39994,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 166.51,
-    "v": 479300
+    "c": 166.81,
+    "v": 520396
    },
    "tx": 3226,
    "buyers": 0,
@@ -38807,8 +40033,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 217.345,
-    "v": 236715
+    "c": 217.645,
+    "v": 270178
    },
    "tx": 838,
    "buyers": 0,
@@ -38846,8 +40072,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 201.325,
-    "v": 940689
+    "c": 201.615,
+    "v": 1020248
    },
    "tx": 2196,
    "buyers": 0,
@@ -38885,8 +40111,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 111.545,
-    "v": 1463856
+    "c": 111.455,
+    "v": 1616073
    },
    "tx": 1496,
    "buyers": 0,
@@ -38924,8 +40150,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 53.49,
-    "v": 1088802
+    "c": 53.495,
+    "v": 1201895
    },
    "tx": 913,
    "buyers": 0,
@@ -38963,8 +40189,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 171.0,
-    "v": 633930
+    "c": 171.345,
+    "v": 780075
    },
    "tx": 2175,
    "buyers": 0,
@@ -39003,7 +40229,7 @@
    "last": {
     "d": "2026-12-28",
     "c": 55.835,
-    "v": 511412
+    "v": 589852
    },
    "tx": 957,
    "buyers": 0,
@@ -39041,8 +40267,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 63.7,
-    "v": 214751
+    "c": 63.76,
+    "v": 235341
    },
    "tx": 1963,
    "buyers": 1,
@@ -39080,8 +40306,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 476.51,
-    "v": 177952
+    "c": 476.81,
+    "v": 198133
    },
    "tx": 959,
    "buyers": 0,
@@ -39119,8 +40345,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 165.35,
-    "v": 1069790
+    "c": 165.71,
+    "v": 1186904
    },
    "tx": 1176,
    "buyers": 0,
@@ -39158,8 +40384,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 107.48,
-    "v": 162697
+    "c": 107.43,
+    "v": 186474
    },
    "tx": 1373,
    "buyers": 0,
@@ -39197,8 +40423,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 52.98,
-    "v": 1400846
+    "c": 52.94,
+    "v": 1552390
    },
    "tx": 787,
    "buyers": 0,
@@ -39236,8 +40462,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 48.76,
-    "v": 695316
+    "c": 48.765,
+    "v": 775459
    },
    "tx": 747,
    "buyers": 1,
@@ -39275,8 +40501,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 220.18,
-    "v": 316160
+    "c": 219.73,
+    "v": 350410
    },
    "tx": 429,
    "buyers": 0,
@@ -39314,8 +40540,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 108.14,
-    "v": 907045
+    "c": 107.93,
+    "v": 1009122
    },
    "tx": 640,
    "buyers": 0,
@@ -39353,8 +40579,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 104.17,
-    "v": 341822
+    "c": 103.87,
+    "v": 403798
    },
    "tx": 791,
    "buyers": 1,
@@ -39392,8 +40618,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 62.26,
-    "v": 388732
+    "c": 62.2299,
+    "v": 429085
    },
    "tx": 556,
    "buyers": 1,
@@ -39431,8 +40657,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 231.26,
-    "v": 33917
+    "c": 231.87,
+    "v": 39802
    },
    "tx": 712,
    "buyers": 0,
@@ -39470,8 +40696,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 238.95,
-    "v": 68192
+    "c": 239.46,
+    "v": 74240
    },
    "tx": 2022,
    "buyers": 0,
@@ -39509,8 +40735,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 147.68,
-    "v": 20497
+    "c": 147.415,
+    "v": 27945
    },
    "tx": 633,
    "buyers": 0,
@@ -39548,8 +40774,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 51.39,
-    "v": 308813
+    "c": 51.42,
+    "v": 339388
    },
    "tx": 886,
    "buyers": 0,
@@ -39587,8 +40813,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 87.18,
-    "v": 152731
+    "c": 87.27,
+    "v": 171144
    },
    "tx": 113,
    "buyers": 1,
@@ -39626,8 +40852,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 310.435,
-    "v": 45571
+    "c": 310.33,
+    "v": 52968
    },
    "tx": 869,
    "buyers": 0,
@@ -39665,8 +40891,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 33.965,
-    "v": 677906
+    "c": 33.93,
+    "v": 735218
    },
    "tx": 705,
    "buyers": 0,
@@ -39704,8 +40930,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 45.495,
-    "v": 230596
+    "c": 45.51,
+    "v": 260616
    },
    "tx": 836,
    "buyers": 11,
@@ -39743,8 +40969,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 47.99,
-    "v": 136465
+    "c": 48.01,
+    "v": 154413
    },
    "tx": 700,
    "buyers": 1,
@@ -39782,8 +41008,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 19.83,
-    "v": 289364
+    "c": 19.845,
+    "v": 323081
    },
    "tx": 277,
    "buyers": 0,
@@ -39821,8 +41047,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 98.92,
-    "v": 35416
+    "c": 98.83,
+    "v": 38486
    },
    "tx": 384,
    "buyers": 0,
@@ -39860,8 +41086,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 61.25,
-    "v": 114183
+    "c": 61.56,
+    "v": 126864
    },
    "tx": 1244,
    "buyers": 0,
@@ -39899,8 +41125,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 327.58,
-    "v": 19222
+    "c": 326.18,
+    "v": 21179
    },
    "tx": 622,
    "buyers": 0,
@@ -39938,8 +41164,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 30.09,
-    "v": 239915
+    "c": 30.07,
+    "v": 272647
    },
    "tx": 438,
    "buyers": 0,
@@ -39977,8 +41203,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 26.54,
-    "v": 109892
+    "c": 26.59,
+    "v": 120911
    },
    "tx": 686,
    "buyers": 1,
@@ -40016,8 +41242,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 737.525,
-    "v": 12234995
+    "c": 738.9279,
+    "v": 13278345
    },
    "tx": 1993,
    "buyers": 0,
@@ -40055,8 +41281,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 288.615,
-    "v": 5934231
+    "c": 288.8699,
+    "v": 6662154
    },
    "tx": 10899,
    "buyers": 0,
@@ -40094,8 +41320,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 352.99,
-    "v": 773719
+    "c": 353.54,
+    "v": 1084715
    },
    "tx": 1961,
    "buyers": 0,
@@ -40133,8 +41359,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 276.36,
-    "v": 226425
+    "c": 278.07,
+    "v": 250898
    },
    "tx": 3312,
    "buyers": 0,
@@ -40172,8 +41398,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 51.14,
-    "v": 106268
+    "c": 51.17,
+    "v": 112850
    },
    "tx": 893,
    "buyers": 0,
@@ -40211,8 +41437,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 293.945,
-    "v": 665281
+    "c": 293.7762,
+    "v": 756947
    },
    "tx": 1117,
    "buyers": 0,
@@ -40250,8 +41476,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 265.42,
-    "v": 168709
+    "c": 265.27,
+    "v": 192043
    },
    "tx": 1038,
    "buyers": 0,
@@ -40289,8 +41515,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 624.88,
-    "v": 209432
+    "c": 624.14,
+    "v": 227318
    },
    "tx": 713,
    "buyers": 0,
@@ -40328,8 +41554,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 115.27,
-    "v": 641794
+    "c": 115.315,
+    "v": 744146
    },
    "tx": 983,
    "buyers": 0,
@@ -40368,7 +41594,7 @@
    "last": {
     "d": "2026-12-28",
     "c": 381.24,
-    "v": 156044
+    "v": 167272
    },
    "tx": 1534,
    "buyers": 0,
@@ -40406,8 +41632,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 365.735,
-    "v": 269942
+    "c": 364.755,
+    "v": 311521
    },
    "tx": 1075,
    "buyers": 0,
@@ -40445,8 +41671,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 94.82,
-    "v": 439603
+    "c": 95.04,
+    "v": 550602
    },
    "tx": 686,
    "buyers": 0,
@@ -40462,11 +41688,11 @@
    }
   },
   {
-   "ticker": "ROST",
-   "name": "ROSS STORES, INC.",
+   "ticker": "TRGP",
+   "name": "Targa Resources Corp.",
    "group": {
-    "it": "Consumi discrezionali",
-    "en": "Consumer discretionary"
+    "it": "Energia",
+    "en": "Energy"
    },
    "score": 51,
    "verdict": {
@@ -40474,29 +41700,29 @@
     "en": "No clear conviction"
    },
    "confidence": "Media",
-   "covered_pct": 80,
+   "covered_pct": 100,
    "driver": {
     "name": {
-     "it": "Mercato",
-     "en": "Market"
+     "it": "Guidance e tono",
+     "en": "Guidance and tone"
     },
     "up": true
    },
    "last": {
     "d": "2026-12-28",
-    "c": 195.3301,
-    "v": 506592
+    "c": 316.62,
+    "v": 154171
    },
-   "tx": 567,
+   "tx": 852,
    "buyers": 0,
-   "sellers": 2,
-   "net_musd": -1.431,
+   "sellers": 0,
+   "net_musd": 0.0,
    "cluster": false,
    "errors": 0,
-   "next_report": null,
+   "next_report": "2027-02-18",
    "hq": {
-    "city": "Dublin",
-    "st": "CA",
+    "city": "Houston",
+    "st": "TX",
     "country": "United States"
    }
   },
@@ -40523,8 +41749,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 173.34,
-    "v": 85292
+    "c": 174.3,
+    "v": 94357
    },
    "tx": 655,
    "buyers": 2,
@@ -40562,8 +41788,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 81.25,
-    "v": 133564
+    "c": 81.14,
+    "v": 150353
    },
    "tx": 453,
    "buyers": 0,
@@ -40601,8 +41827,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 107.985,
-    "v": 209535
+    "c": 108.02,
+    "v": 232550
    },
    "tx": 792,
    "buyers": 0,
@@ -40640,8 +41866,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 127.645,
-    "v": 62061
+    "c": 128.07,
+    "v": 97206
    },
    "tx": 207,
    "buyers": 1,
@@ -40679,8 +41905,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 33.71,
-    "v": 49611
+    "c": 33.8329,
+    "v": 58624
    },
    "tx": 678,
    "buyers": 0,
@@ -40718,8 +41944,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 23.786,
-    "v": 139743
+    "c": 23.92,
+    "v": 147206
    },
    "tx": 929,
    "buyers": 0,
@@ -40757,8 +41983,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 79.74,
-    "v": 49603
+    "c": 79.59,
+    "v": 58374
    },
    "tx": 1019,
    "buyers": 0,
@@ -40770,45 +41996,6 @@
    "hq": {
     "city": "Milwaukee",
     "st": "WI",
-    "country": "United States"
-   }
-  },
-  {
-   "ticker": "KNTK",
-   "name": "Kinetik Holdings Inc.",
-   "group": {
-    "it": "Piccole capitalizzazioni USA",
-    "en": "US small caps"
-   },
-   "score": 51,
-   "verdict": {
-    "it": "Nessuna convinzione chiara",
-    "en": "No clear conviction"
-   },
-   "confidence": "Media",
-   "covered_pct": 80,
-   "driver": {
-    "name": {
-     "it": "Insider",
-     "en": "Insiders"
-    },
-    "up": false
-   },
-   "last": {
-    "d": "2026-12-28",
-    "c": 59.35,
-    "v": 243834
-   },
-   "tx": 395,
-   "buyers": 0,
-   "sellers": 1,
-   "net_musd": -310.494,
-   "cluster": false,
-   "errors": 0,
-   "next_report": null,
-   "hq": {
-    "city": "Houston",
-    "st": "TX",
     "country": "United States"
    }
   },
@@ -40835,8 +42022,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 358.145,
-    "v": 383341
+    "c": 359.41,
+    "v": 453820
    },
    "tx": 1703,
    "buyers": 1,
@@ -40845,6 +42032,45 @@
    "cluster": false,
    "errors": 0,
    "next_report": "2027-02-17",
+   "hq": {
+    "city": "Wilmington",
+    "st": "MA",
+    "country": "United States"
+   }
+  },
+  {
+   "ticker": "ONTO",
+   "name": "ONTO INNOVATION INC.",
+   "group": {
+    "it": "Semiconduttori e apparecchiature",
+    "en": "Semiconductors and equipment"
+   },
+   "score": 50,
+   "verdict": {
+    "it": "Nessuna convinzione chiara",
+    "en": "No clear conviction"
+   },
+   "confidence": "Alta",
+   "covered_pct": 100,
+   "driver": {
+    "name": {
+     "it": "Mercato",
+     "en": "Market"
+    },
+    "up": false
+   },
+   "last": {
+    "d": "2026-12-28",
+    "c": 171.98,
+    "v": 198148
+   },
+   "tx": 719,
+   "buyers": 0,
+   "sellers": 0,
+   "net_musd": 0.0,
+   "cluster": false,
+   "errors": 0,
+   "next_report": "2027-02-18",
    "hq": {
     "city": "Wilmington",
     "st": "MA",
@@ -40874,8 +42100,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 311.42,
-    "v": 980323
+    "c": 311.41,
+    "v": 1096672
    },
    "tx": 1372,
    "buyers": 0,
@@ -40913,8 +42139,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 259.46,
-    "v": 766462
+    "c": 259.465,
+    "v": 894983
    },
    "tx": 1156,
    "buyers": 0,
@@ -40952,8 +42178,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 47.195,
-    "v": 4893775
+    "c": 47.185,
+    "v": 5331201
    },
    "tx": 2044,
    "buyers": 0,
@@ -40991,8 +42217,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 167.7,
-    "v": 578779
+    "c": 167.86,
+    "v": 667193
    },
    "tx": 924,
    "buyers": 0,
@@ -41030,8 +42256,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 88.23,
-    "v": 83947
+    "c": 88.12,
+    "v": 107421
    },
    "tx": 885,
    "buyers": 1,
@@ -41069,8 +42295,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 726.9,
-    "v": 204708
+    "c": 727.18,
+    "v": 222298
    },
    "tx": 2205,
    "buyers": 0,
@@ -41108,8 +42334,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 437.615,
-    "v": 272972
+    "c": 438.665,
+    "v": 310973
    },
    "tx": 2671,
    "buyers": 0,
@@ -41147,8 +42373,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 49.855,
-    "v": 1894221
+    "c": 49.83,
+    "v": 1973647
    },
    "tx": 645,
    "buyers": 0,
@@ -41186,8 +42412,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 958.5525,
-    "v": 48250
+    "c": 958.14,
+    "v": 52465
    },
    "tx": 1228,
    "buyers": 0,
@@ -41225,8 +42451,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 1137.575,
-    "v": 35240
+    "c": 1137.64,
+    "v": 40479
    },
    "tx": 925,
    "buyers": 1,
@@ -41264,8 +42490,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 364.64,
-    "v": 499666
+    "c": 364.14,
+    "v": 556092
    },
    "tx": 668,
    "buyers": 0,
@@ -41303,8 +42529,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 31.175,
-    "v": 849437
+    "c": 31.195,
+    "v": 939122
    },
    "tx": 899,
    "buyers": 0,
@@ -41316,6 +42542,45 @@
    "hq": {
     "city": "Houston",
     "st": "TX",
+    "country": "United States"
+   }
+  },
+  {
+   "ticker": "ORLY",
+   "name": "O REILLY AUTOMOTIVE INC",
+   "group": {
+    "it": "Consumi discrezionali",
+    "en": "Consumer discretionary"
+   },
+   "score": 50,
+   "verdict": {
+    "it": "Nessuna convinzione chiara",
+    "en": "No clear conviction"
+   },
+   "confidence": "Alta",
+   "covered_pct": 100,
+   "driver": {
+    "name": {
+     "it": "Insider",
+     "en": "Insiders"
+    },
+    "up": false
+   },
+   "last": {
+    "d": "2026-12-28",
+    "c": 90.455,
+    "v": 796733
+   },
+   "tx": 953,
+   "buyers": 0,
+   "sellers": 13,
+   "net_musd": -21.145,
+   "cluster": false,
+   "errors": 0,
+   "next_report": "2027-02-03",
+   "hq": {
+    "city": "Springfield",
+    "st": "MO",
     "country": "United States"
    }
   },
@@ -41342,8 +42607,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 12.49,
-    "v": 9744399
+    "c": 12.505,
+    "v": 13667628
    },
    "tx": 1109,
    "buyers": 0,
@@ -41381,8 +42646,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 21.44,
-    "v": 2038208
+    "c": 21.325,
+    "v": 2233997
    },
    "tx": 534,
    "buyers": 0,
@@ -41420,8 +42685,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 41.645,
-    "v": 141426
+    "c": 41.605,
+    "v": 157711
    },
    "tx": 813,
    "buyers": 0,
@@ -41459,8 +42724,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 700.17,
-    "v": 77128
+    "c": 699.635,
+    "v": 89663
    },
    "tx": 982,
    "buyers": 0,
@@ -41498,8 +42763,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 51.08,
-    "v": 107353
+    "c": 51.03,
+    "v": 128565
    },
    "tx": 911,
    "buyers": 0,
@@ -41537,8 +42802,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 181.785,
-    "v": 111205
+    "c": 181.65,
+    "v": 125022
    },
    "tx": 1815,
    "buyers": 0,
@@ -41576,8 +42841,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 44.03,
-    "v": 145788
+    "c": 44.01,
+    "v": 162234
    },
    "tx": 548,
    "buyers": 0,
@@ -41615,8 +42880,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 14.59,
-    "v": 179984
+    "c": 14.63,
+    "v": 208054
    },
    "tx": 440,
    "buyers": 1,
@@ -41654,8 +42919,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 12.8,
-    "v": 148464
+    "c": 12.81,
+    "v": 158030
    },
    "tx": 728,
    "buyers": 1,
@@ -41693,8 +42958,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 19.245,
-    "v": 79906
+    "c": 19.25,
+    "v": 91238
    },
    "tx": 1081,
    "buyers": 0,
@@ -41732,8 +42997,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 35.71,
-    "v": 64594
+    "c": 35.79,
+    "v": 70771
    },
    "tx": 355,
    "buyers": 0,
@@ -41771,8 +43036,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 18.435,
-    "v": 171730
+    "c": 18.51,
+    "v": 196191
    },
    "tx": 545,
    "buyers": 0,
@@ -41810,8 +43075,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 18.09,
-    "v": 154385
+    "c": 18.08,
+    "v": 172603
    },
    "tx": 551,
    "buyers": 0,
@@ -41850,7 +43115,7 @@
    "last": {
     "d": "2026-12-28",
     "c": 94.47,
-    "v": 23898
+    "v": 25258
    },
    "tx": 464,
    "buyers": 0,
@@ -41888,8 +43153,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 43.385,
-    "v": 33609
+    "c": 43.53,
+    "v": 38034
    },
    "tx": 1007,
    "buyers": 0,
@@ -41927,8 +43192,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 660.68,
-    "v": 47913
+    "c": 660.63,
+    "v": 50961
    },
    "tx": 480,
    "buyers": 0,
@@ -41966,8 +43231,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 26.375,
-    "v": 29774
+    "c": 26.35,
+    "v": 33108
    },
    "tx": 343,
    "buyers": 0,
@@ -42005,8 +43270,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 397.045,
-    "v": 4521014
+    "c": 397.8,
+    "v": 5042490
    },
    "tx": 1549,
    "buyers": 0,
@@ -42044,8 +43309,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 56.9301,
-    "v": 24499267
+    "c": 57.0514,
+    "v": 26860146
    },
    "tx": 1858,
    "buyers": 1,
@@ -42083,8 +43348,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 36.06,
-    "v": 78603
+    "c": 36.11,
+    "v": 81888
    },
    "tx": 552,
    "buyers": 0,
@@ -42122,8 +43387,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 273.1401,
-    "v": 6711769
+    "c": 273.445,
+    "v": 7884956
    },
    "tx": 4115,
    "buyers": 0,
@@ -42161,8 +43426,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 382.335,
-    "v": 10154692
+    "c": 382.43,
+    "v": 11127252
    },
    "tx": 3732,
    "buyers": 0,
@@ -42200,8 +43465,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 684.845,
-    "v": 358728
+    "c": 684.12,
+    "v": 395406
    },
    "tx": 1673,
    "buyers": 0,
@@ -42239,8 +43504,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 280.87,
-    "v": 620271
+    "c": 280.99,
+    "v": 693941
    },
    "tx": 3186,
    "buyers": 0,
@@ -42252,6 +43517,84 @@
    "hq": {
     "city": "Mountain View",
     "st": "CA",
+    "country": "United States"
+   }
+  },
+  {
+   "ticker": "PANW",
+   "name": "Palo Alto Networks Inc",
+   "group": {
+    "it": "Software",
+    "en": "Software"
+   },
+   "score": 49,
+   "verdict": {
+    "it": "Nessuna convinzione chiara",
+    "en": "No clear conviction"
+   },
+   "confidence": "Alta",
+   "covered_pct": 100,
+   "driver": {
+    "name": {
+     "it": "Insider",
+     "en": "Insiders"
+    },
+    "up": false
+   },
+   "last": {
+    "d": "2026-12-28",
+    "c": 497.6728,
+    "v": 1391327
+   },
+   "tx": 2575,
+   "buyers": 0,
+   "sellers": 2,
+   "net_musd": -39.014,
+   "cluster": false,
+   "errors": 0,
+   "next_report": "2027-02-16",
+   "hq": {
+    "city": "Santa Clara",
+    "st": "CA",
+    "country": "United States"
+   }
+  },
+  {
+   "ticker": "DDOG",
+   "name": "Datadog, Inc.",
+   "group": {
+    "it": "Software",
+    "en": "Software"
+   },
+   "score": 49,
+   "verdict": {
+    "it": "Nessuna convinzione chiara",
+    "en": "No clear conviction"
+   },
+   "confidence": "Alta",
+   "covered_pct": 100,
+   "driver": {
+    "name": {
+     "it": "Insider",
+     "en": "Insiders"
+    },
+    "up": false
+   },
+   "last": {
+    "d": "2026-12-28",
+    "c": 193.81,
+    "v": 513443
+   },
+   "tx": 5467,
+   "buyers": 0,
+   "sellers": 8,
+   "net_musd": -20.302,
+   "cluster": false,
+   "errors": 0,
+   "next_report": "2027-02-09",
+   "hq": {
+    "city": "New York",
+    "st": "NY",
     "country": "United States"
    }
   },
@@ -42278,8 +43621,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 816.25,
-    "v": 247903
+    "c": 816.7138,
+    "v": 276069
    },
    "tx": 866,
    "buyers": 0,
@@ -42317,8 +43660,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 24.585,
-    "v": 1894318
+    "c": 24.5999,
+    "v": 2342947
    },
    "tx": 1065,
    "buyers": 0,
@@ -42356,8 +43699,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 114.74,
-    "v": 59564
+    "c": 114.79,
+    "v": 68404
    },
    "tx": 463,
    "buyers": 0,
@@ -42395,8 +43738,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 26.71,
-    "v": 5874537
+    "c": 26.735,
+    "v": 6829093
    },
    "tx": 1191,
    "buyers": 0,
@@ -42408,6 +43751,45 @@
    "hq": {
     "city": "New York",
     "st": "NY",
+    "country": "United States"
+   }
+  },
+  {
+   "ticker": "IDXX",
+   "name": "IDEXX LABORATORIES INC /DE",
+   "group": {
+    "it": "Sanità",
+    "en": "Health care"
+   },
+   "score": 49,
+   "verdict": {
+    "it": "Nessuna convinzione chiara",
+    "en": "No clear conviction"
+   },
+   "confidence": "Alta",
+   "covered_pct": 100,
+   "driver": {
+    "name": {
+     "it": "Insider",
+     "en": "Insiders"
+    },
+    "up": false
+   },
+   "last": {
+    "d": "2026-12-28",
+    "c": 733.6,
+    "v": 38022
+   },
+   "tx": 1635,
+   "buyers": 0,
+   "sellers": 4,
+   "net_musd": -27.396,
+   "cluster": false,
+   "errors": 0,
+   "next_report": "2027-02-01",
+   "hq": {
+    "city": "Westbrook",
+    "st": "ME",
     "country": "United States"
    }
   },
@@ -42434,8 +43816,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 586.39,
-    "v": 432473
+    "c": 586.32,
+    "v": 485116
    },
    "tx": 938,
    "buyers": 2,
@@ -42473,8 +43855,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 292.622,
-    "v": 290762
+    "c": 292.55,
+    "v": 320524
    },
    "tx": 977,
    "buyers": 0,
@@ -42486,6 +43868,45 @@
    "hq": {
     "city": "Omaha",
     "st": "NE",
+    "country": "United States"
+   }
+  },
+  {
+   "ticker": "RTX",
+   "name": "RTX Corp",
+   "group": {
+    "it": "Industria",
+    "en": "Industrials"
+   },
+   "score": 49,
+   "verdict": {
+    "it": "Nessuna convinzione chiara",
+    "en": "No clear conviction"
+   },
+   "confidence": "Alta",
+   "covered_pct": 100,
+   "driver": {
+    "name": {
+     "it": "Guidance e tono",
+     "en": "Guidance and tone"
+    },
+    "up": true
+   },
+   "last": {
+    "d": "2026-12-28",
+    "c": 210.49,
+    "v": 660904
+   },
+   "tx": 878,
+   "buyers": 0,
+   "sellers": 1,
+   "net_musd": -1.83,
+   "cluster": false,
+   "errors": 0,
+   "next_report": "2027-01-26",
+   "hq": {
+    "city": "Arlington",
+    "st": "VA",
     "country": "United States"
    }
   },
@@ -42512,8 +43933,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 319.99,
-    "v": 255336
+    "c": 320.055,
+    "v": 275712
    },
    "tx": 1883,
    "buyers": 0,
@@ -42551,8 +43972,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 582.42,
-    "v": 102282
+    "c": 581.97,
+    "v": 109535
    },
    "tx": 1181,
    "buyers": 0,
@@ -42590,8 +44011,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 164.76,
-    "v": 232840
+    "c": 164.875,
+    "v": 266592
    },
    "tx": 712,
    "buyers": 0,
@@ -42629,8 +44050,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 43.515,
-    "v": 1629893
+    "c": 43.49,
+    "v": 1798512
    },
    "tx": 769,
    "buyers": 0,
@@ -42639,45 +44060,6 @@
    "cluster": false,
    "errors": 0,
    "next_report": "2027-02-16",
-   "hq": {
-    "city": "Houston",
-    "st": "TX",
-    "country": "United States"
-   }
-  },
-  {
-   "ticker": "TRGP",
-   "name": "Targa Resources Corp.",
-   "group": {
-    "it": "Energia",
-    "en": "Energy"
-   },
-   "score": 49,
-   "verdict": {
-    "it": "Nessuna convinzione chiara",
-    "en": "No clear conviction"
-   },
-   "confidence": "Media",
-   "covered_pct": 80,
-   "driver": {
-    "name": {
-     "it": "Mercato",
-     "en": "Market"
-    },
-    "up": false
-   },
-   "last": {
-    "d": "2026-12-28",
-    "c": 316.565,
-    "v": 134204
-   },
-   "tx": 852,
-   "buyers": 0,
-   "sellers": 0,
-   "net_musd": 0.0,
-   "cluster": false,
-   "errors": 0,
-   "next_report": "2027-02-18",
    "hq": {
     "city": "Houston",
     "st": "TX",
@@ -42707,8 +44089,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 58.42,
-    "v": 238871
+    "c": 58.3911,
+    "v": 281500
    },
    "tx": 465,
    "buyers": 0,
@@ -42746,8 +44128,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 142.335,
-    "v": 1104728
+    "c": 142.355,
+    "v": 1234660
    },
    "tx": 888,
    "buyers": 1,
@@ -42785,8 +44167,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 31.45,
-    "v": 2811959
+    "c": 31.415,
+    "v": 3066717
    },
    "tx": 1144,
    "buyers": 0,
@@ -42824,8 +44206,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 13.695,
-    "v": 3124421
+    "c": 13.7,
+    "v": 3646831
    },
    "tx": 710,
    "buyers": 0,
@@ -42863,8 +44245,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 108.56,
-    "v": 432427
+    "c": 109.0,
+    "v": 462391
    },
    "tx": 1570,
    "buyers": 0,
@@ -42902,8 +44284,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 78.735,
-    "v": 136441
+    "c": 78.96,
+    "v": 158787
    },
    "tx": 1161,
    "buyers": 0,
@@ -42941,8 +44323,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 68.43,
-    "v": 238305
+    "c": 68.51,
+    "v": 278551
    },
    "tx": 548,
    "buyers": 0,
@@ -42954,6 +44336,45 @@
    "hq": {
     "city": "Nashville",
     "st": "TN",
+    "country": "United States"
+   }
+  },
+  {
+   "ticker": "SARO",
+   "name": "StandardAero, Inc.",
+   "group": {
+    "it": "Medie capitalizzazioni USA",
+    "en": "US mid caps"
+   },
+   "score": 49,
+   "verdict": {
+    "it": "Nessuna convinzione chiara",
+    "en": "No clear conviction"
+   },
+   "confidence": "Alta",
+   "covered_pct": 100,
+   "driver": {
+    "name": {
+     "it": "Mercato",
+     "en": "Market"
+    },
+    "up": false
+   },
+   "last": {
+    "d": "2026-12-28",
+    "c": 28.98,
+    "v": 980680
+   },
+   "tx": 66,
+   "buyers": 0,
+   "sellers": 2,
+   "net_musd": -0.026,
+   "cluster": false,
+   "errors": 0,
+   "next_report": null,
+   "hq": {
+    "city": "Scottsdale",
+    "st": "AZ",
     "country": "United States"
    }
   },
@@ -42980,8 +44401,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 158.5,
-    "v": 44551
+    "c": 158.8363,
+    "v": 51755
    },
    "tx": 659,
    "buyers": 1,
@@ -43019,8 +44440,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 117.34,
-    "v": 35400
+    "c": 117.38,
+    "v": 42121
    },
    "tx": 1289,
    "buyers": 0,
@@ -43058,8 +44479,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 19.105,
-    "v": 1306151
+    "c": 19.14,
+    "v": 1440585
    },
    "tx": 1105,
    "buyers": 0,
@@ -43097,8 +44518,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 287.9096,
-    "v": 61665
+    "c": 288.96,
+    "v": 64900
    },
    "tx": 644,
    "buyers": 0,
@@ -43136,8 +44557,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 27.4,
-    "v": 89799
+    "c": 27.41,
+    "v": 100954
    },
    "tx": 843,
    "buyers": 10,
@@ -43175,8 +44596,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 225.91,
-    "v": 54124
+    "c": 225.875,
+    "v": 60967
    },
    "tx": 430,
    "buyers": 0,
@@ -43214,8 +44635,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 45.14,
-    "v": 182863
+    "c": 45.2,
+    "v": 201037
    },
    "tx": 1080,
    "buyers": 0,
@@ -43253,8 +44674,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 169.74,
-    "v": 25444
+    "c": 169.795,
+    "v": 26585
    },
    "tx": 1063,
    "buyers": 0,
@@ -43292,8 +44713,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 10.6289,
-    "v": 159771
+    "c": 10.66,
+    "v": 185201
    },
    "tx": 622,
    "buyers": 1,
@@ -43331,8 +44752,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 143.49,
-    "v": 68703
+    "c": 143.05,
+    "v": 71247
    },
    "tx": 724,
    "buyers": 1,
@@ -43370,8 +44791,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 53.015,
-    "v": 31826
+    "c": 53.01,
+    "v": 34797
    },
    "tx": 123,
    "buyers": 0,
@@ -43409,8 +44830,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 326.925,
-    "v": 57852
+    "c": 327.335,
+    "v": 73052
    },
    "tx": 665,
    "buyers": 0,
@@ -43448,8 +44869,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 20.715,
-    "v": 287812
+    "c": 20.71,
+    "v": 327801
    },
    "tx": 732,
    "buyers": 0,
@@ -43487,8 +44908,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 39.87,
-    "v": 75812
+    "c": 39.81,
+    "v": 78736
    },
    "tx": 406,
    "buyers": 0,
@@ -43526,8 +44947,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 18.565,
-    "v": 542084
+    "c": 18.55,
+    "v": 653266
    },
    "tx": 571,
    "buyers": 0,
@@ -43565,8 +44986,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 161.94,
-    "v": 981382
+    "c": 162.3,
+    "v": 1066025
    },
    "tx": 1544,
    "buyers": 0,
@@ -43577,6 +44998,45 @@
    "next_report": "2027-02-03",
    "hq": {
     "city": "San Diego",
+    "st": "CA",
+    "country": "United States"
+   }
+  },
+  {
+   "ticker": "AMAT",
+   "name": "APPLIED MATERIALS INC /DE",
+   "group": {
+    "it": "Semiconduttori e apparecchiature",
+    "en": "Semiconductors and equipment"
+   },
+   "score": 48,
+   "verdict": {
+    "it": "Nessuna convinzione chiara",
+    "en": "No clear conviction"
+   },
+   "confidence": "Alta",
+   "covered_pct": 100,
+   "driver": {
+    "name": {
+     "it": "Mercato",
+     "en": "Market"
+    },
+    "up": false
+   },
+   "last": {
+    "d": "2026-12-28",
+    "c": 299.82,
+    "v": 2046058
+   },
+   "tx": 661,
+   "buyers": 0,
+   "sellers": 1,
+   "net_musd": -0.395,
+   "cluster": false,
+   "errors": 0,
+   "next_report": "2027-02-11",
+   "hq": {
+    "city": "Santa Clara",
     "st": "CA",
     "country": "United States"
    }
@@ -43604,8 +45064,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 223.16,
-    "v": 1019706
+    "c": 223.55,
+    "v": 1066272
    },
    "tx": 1145,
    "buyers": 0,
@@ -43643,8 +45103,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 161.13,
-    "v": 2319888
+    "c": 161.01,
+    "v": 2525387
    },
    "tx": 768,
    "buyers": 0,
@@ -43682,8 +45142,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 158.455,
-    "v": 151097
+    "c": 159.145,
+    "v": 166434
    },
    "tx": 1681,
    "buyers": 1,
@@ -43721,8 +45181,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 79.67,
-    "v": 1366070
+    "c": 79.655,
+    "v": 1564886
    },
    "tx": 1266,
    "buyers": 0,
@@ -43760,8 +45220,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 365.02,
-    "v": 148018
+    "c": 364.67,
+    "v": 183292
    },
    "tx": 1409,
    "buyers": 0,
@@ -43799,8 +45259,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 231.55,
-    "v": 168452
+    "c": 231.315,
+    "v": 189137
    },
    "tx": 1172,
    "buyers": 0,
@@ -43838,8 +45298,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 203.08,
-    "v": 329760
+    "c": 203.164,
+    "v": 432669
    },
    "tx": 1401,
    "buyers": 0,
@@ -43877,8 +45337,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 42.855,
-    "v": 1518086
+    "c": 42.8598,
+    "v": 1746840
    },
    "tx": 1203,
    "buyers": 1,
@@ -43916,8 +45376,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 18.135,
-    "v": 2027073
+    "c": 18.145,
+    "v": 2335342
    },
    "tx": 1000,
    "buyers": 0,
@@ -43955,8 +45415,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 191.9839,
-    "v": 114787
+    "c": 191.99,
+    "v": 123239
    },
    "tx": 1677,
    "buyers": 0,
@@ -43995,7 +45455,7 @@
    "last": {
     "d": "2026-12-28",
     "c": 47.24,
-    "v": 1094946
+    "v": 1191469
    },
    "tx": 1342,
    "buyers": 0,
@@ -44033,8 +45493,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 131.37,
-    "v": 50023
+    "c": 131.38,
+    "v": 54308
    },
    "tx": 961,
    "buyers": 0,
@@ -44046,6 +45506,84 @@
    "hq": {
     "city": "Rosemont",
     "st": "IL",
+    "country": "United States"
+   }
+  },
+  {
+   "ticker": "VRTX",
+   "name": "VERTEX PHARMACEUTICALS INC / MA",
+   "group": {
+    "it": "Sanità",
+    "en": "Health care"
+   },
+   "score": 48,
+   "verdict": {
+    "it": "Nessuna convinzione chiara",
+    "en": "No clear conviction"
+   },
+   "confidence": "Alta",
+   "covered_pct": 100,
+   "driver": {
+    "name": {
+     "it": "Mercato",
+     "en": "Market"
+    },
+    "up": false
+   },
+   "last": {
+    "d": "2026-12-28",
+    "c": 524.03,
+    "v": 153566
+   },
+   "tx": 2970,
+   "buyers": 0,
+   "sellers": 0,
+   "net_musd": 0.0,
+   "cluster": false,
+   "errors": 0,
+   "next_report": "2027-02-11",
+   "hq": {
+    "city": "Boston",
+    "st": "MA",
+    "country": "United States"
+   }
+  },
+  {
+   "ticker": "REGN",
+   "name": "REGENERON PHARMACEUTICALS, INC.",
+   "group": {
+    "it": "Sanità",
+    "en": "Health care"
+   },
+   "score": 48,
+   "verdict": {
+    "it": "Nessuna convinzione chiara",
+    "en": "No clear conviction"
+   },
+   "confidence": "Alta",
+   "covered_pct": 100,
+   "driver": {
+    "name": {
+     "it": "Insider",
+     "en": "Insiders"
+    },
+    "up": false
+   },
+   "last": {
+    "d": "2026-12-28",
+    "c": 1048.645,
+    "v": 151424
+   },
+   "tx": 3602,
+   "buyers": 0,
+   "sellers": 5,
+   "net_musd": -46.429,
+   "cluster": false,
+   "errors": 0,
+   "next_report": "2027-01-29",
+   "hq": {
+    "city": "Tarrytown",
+    "st": "NY",
     "country": "United States"
    }
   },
@@ -44072,8 +45610,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 1428.52,
-    "v": 42936
+    "c": 1428.9399,
+    "v": 44735
    },
    "tx": 782,
    "buyers": 0,
@@ -44111,8 +45649,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 137.4801,
-    "v": 814997
+    "c": 137.355,
+    "v": 907649
    },
    "tx": 705,
    "buyers": 0,
@@ -44150,8 +45688,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 47.22,
-    "v": 1402831
+    "c": 47.265,
+    "v": 1595363
    },
    "tx": 980,
    "buyers": 0,
@@ -44189,8 +45727,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 74.31,
-    "v": 1026645
+    "c": 74.51,
+    "v": 1321024
    },
    "tx": 737,
    "buyers": 2,
@@ -44228,8 +45766,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 37.23,
-    "v": 2168439
+    "c": 37.2397,
+    "v": 2347394
    },
    "tx": 1138,
    "buyers": 0,
@@ -44241,6 +45779,45 @@
    "hq": {
     "city": "Newport Beach",
     "st": "CA",
+    "country": "United States"
+   }
+  },
+  {
+   "ticker": "MAR",
+   "name": "MARRIOTT INTERNATIONAL INC /MD/",
+   "group": {
+    "it": "Consumi discrezionali",
+    "en": "Consumer discretionary"
+   },
+   "score": 48,
+   "verdict": {
+    "it": "Nessuna convinzione chiara",
+    "en": "No clear conviction"
+   },
+   "confidence": "Alta",
+   "covered_pct": 100,
+   "driver": {
+    "name": {
+     "it": "Insider",
+     "en": "Insiders"
+    },
+    "up": false
+   },
+   "last": {
+    "d": "2026-12-28",
+    "c": 405.685,
+    "v": 163656
+   },
+   "tx": 1205,
+   "buyers": 0,
+   "sellers": 8,
+   "net_musd": -40.397,
+   "cluster": false,
+   "errors": 0,
+   "next_report": "2027-02-09",
+   "hq": {
+    "city": "Bethesda",
+    "st": "MD",
     "country": "United States"
    }
   },
@@ -44267,8 +45844,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 90.8415,
-    "v": 728949
+    "c": 90.675,
+    "v": 859542
    },
    "tx": 818,
    "buyers": 0,
@@ -44306,8 +45883,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 64.39,
-    "v": 1110672
+    "c": 64.38,
+    "v": 1229329
    },
    "tx": 550,
    "buyers": 0,
@@ -44345,8 +45922,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 64.99,
-    "v": 52933
+    "c": 64.875,
+    "v": 56291
    },
    "tx": 1159,
    "buyers": 0,
@@ -44384,8 +45961,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 36.9,
-    "v": 283489
+    "c": 36.97,
+    "v": 336762
    },
    "tx": 459,
    "buyers": 0,
@@ -44423,8 +46000,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 75.68,
-    "v": 182588
+    "c": 75.85,
+    "v": 193580
    },
    "tx": 445,
    "buyers": 0,
@@ -44462,8 +46039,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 44.24,
-    "v": 184174
+    "c": 44.245,
+    "v": 203481
    },
    "tx": 0,
    "buyers": 0,
@@ -44502,7 +46079,7 @@
    "last": {
     "d": "2026-12-28",
     "c": 58.16,
-    "v": 107777
+    "v": 128542
    },
    "tx": 435,
    "buyers": 0,
@@ -44540,8 +46117,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 86.7035,
-    "v": 121637
+    "c": 86.82,
+    "v": 131110
    },
    "tx": 1005,
    "buyers": 0,
@@ -44553,6 +46130,84 @@
    "hq": {
     "city": "Tulsa",
     "st": "OK",
+    "country": "United States"
+   }
+  },
+  {
+   "ticker": "ATI",
+   "name": "ATI INC",
+   "group": {
+    "it": "Medie capitalizzazioni USA",
+    "en": "US mid caps"
+   },
+   "score": 48,
+   "verdict": {
+    "it": "Nessuna convinzione chiara",
+    "en": "No clear conviction"
+   },
+   "confidence": "Alta",
+   "covered_pct": 100,
+   "driver": {
+    "name": {
+     "it": "Mercato",
+     "en": "Market"
+    },
+    "up": false
+   },
+   "last": {
+    "d": "2026-12-28",
+    "c": 222.785,
+    "v": 243799
+   },
+   "tx": 677,
+   "buyers": 0,
+   "sellers": 2,
+   "net_musd": -2.429,
+   "cluster": false,
+   "errors": 0,
+   "next_report": "2027-02-02",
+   "hq": {
+    "city": "Dallas",
+    "st": "TX",
+    "country": "United States"
+   }
+  },
+  {
+   "ticker": "CW",
+   "name": "CURTISS WRIGHT CORP",
+   "group": {
+    "it": "Medie capitalizzazioni USA",
+    "en": "US mid caps"
+   },
+   "score": 48,
+   "verdict": {
+    "it": "Nessuna convinzione chiara",
+    "en": "No clear conviction"
+   },
+   "confidence": "Alta",
+   "covered_pct": 100,
+   "driver": {
+    "name": {
+     "it": "Mercato",
+     "en": "Market"
+    },
+    "up": false
+   },
+   "last": {
+    "d": "2026-12-28",
+    "c": 507.38,
+    "v": 53837
+   },
+   "tx": 605,
+   "buyers": 0,
+   "sellers": 2,
+   "net_musd": -1.872,
+   "cluster": false,
+   "errors": 0,
+   "next_report": "2027-02-10",
+   "hq": {
+    "city": "Davidson",
+    "st": "NC",
     "country": "United States"
    }
   },
@@ -44579,8 +46234,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 199.245,
-    "v": 36356
+    "c": 199.435,
+    "v": 44268
    },
    "tx": 1500,
    "buyers": 0,
@@ -44618,8 +46273,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 162.285,
-    "v": 32754
+    "c": 161.19,
+    "v": 46397
    },
    "tx": 581,
    "buyers": 0,
@@ -44657,8 +46312,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 0.7611,
-    "v": 2245623
+    "c": 0.7689,
+    "v": 2504167
    },
    "tx": 583,
    "buyers": 0,
@@ -44697,7 +46352,7 @@
    "last": {
     "d": "2026-12-28",
     "c": 21.395,
-    "v": 146011
+    "v": 171945
    },
    "tx": 1786,
    "buyers": 0,
@@ -44735,8 +46390,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 32.28,
-    "v": 117663
+    "c": 32.2475,
+    "v": 132649
    },
    "tx": 826,
    "buyers": 0,
@@ -44774,8 +46429,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 13.54,
-    "v": 211656
+    "c": 13.545,
+    "v": 224828
    },
    "tx": 274,
    "buyers": 0,
@@ -44787,6 +46442,45 @@
    "hq": {
     "city": "Houston",
     "st": "TX",
+    "country": "United States"
+   }
+  },
+  {
+   "ticker": "MATX",
+   "name": "Matson, Inc.",
+   "group": {
+    "it": "Piccole capitalizzazioni USA",
+    "en": "US small caps"
+   },
+   "score": 48,
+   "verdict": {
+    "it": "Nessuna convinzione chiara",
+    "en": "No clear conviction"
+   },
+   "confidence": "Alta",
+   "covered_pct": 100,
+   "driver": {
+    "name": {
+     "it": "Mercato",
+     "en": "Market"
+    },
+    "up": false
+   },
+   "last": {
+    "d": "2026-12-28",
+    "c": 196.5,
+    "v": 59136
+   },
+   "tx": 1328,
+   "buyers": 0,
+   "sellers": 2,
+   "net_musd": -0.417,
+   "cluster": false,
+   "errors": 0,
+   "next_report": null,
+   "hq": {
+    "city": "Honolulu",
+    "st": "HI",
     "country": "United States"
    }
   },
@@ -44813,8 +46507,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 8.11,
-    "v": 195460
+    "c": 8.15,
+    "v": 216595
    },
    "tx": 115,
    "buyers": 0,
@@ -44852,8 +46546,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 41.795,
-    "v": 160687
+    "c": 41.77,
+    "v": 181457
    },
    "tx": 877,
    "buyers": 2,
@@ -44891,8 +46585,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 14.84,
-    "v": 83059
+    "c": 14.87,
+    "v": 96804
    },
    "tx": 578,
    "buyers": 0,
@@ -44930,8 +46624,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 27.175,
-    "v": 126783
+    "c": 27.11,
+    "v": 144678
    },
    "tx": 532,
    "buyers": 0,
@@ -44969,8 +46663,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 140.3,
-    "v": 58063661
+    "c": 140.7792,
+    "v": 64722930
    },
    "tx": 2934,
    "buyers": 0,
@@ -45008,8 +46702,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 95.76,
-    "v": 36228
+    "c": 96.06,
+    "v": 39364
    },
    "tx": 890,
    "buyers": 0,
@@ -45021,6 +46715,84 @@
    "hq": {
     "city": "Beverly",
     "st": "MA",
+    "country": "United States"
+   }
+  },
+  {
+   "ticker": "MSFT",
+   "name": "MICROSOFT CORP",
+   "group": {
+    "it": "Grandi capitalizzazioni USA",
+    "en": "US large caps"
+   },
+   "score": 47,
+   "verdict": {
+    "it": "Nessuna convinzione chiara",
+    "en": "No clear conviction"
+   },
+   "confidence": "Alta",
+   "covered_pct": 100,
+   "driver": {
+    "name": {
+     "it": "Insider",
+     "en": "Insiders"
+    },
+    "up": false
+   },
+   "last": {
+    "d": "2026-12-28",
+    "c": 465.95,
+    "v": 3633222
+   },
+   "tx": 1072,
+   "buyers": 0,
+   "sellers": 2,
+   "net_musd": -10.616,
+   "cluster": false,
+   "errors": 0,
+   "next_report": "2027-01-27",
+   "hq": {
+    "city": "Redmond",
+    "st": "WA",
+    "country": "United States"
+   }
+  },
+  {
+   "ticker": "AXP",
+   "name": "AMERICAN EXPRESS CO",
+   "group": {
+    "it": "Finanza",
+    "en": "Financials"
+   },
+   "score": 47,
+   "verdict": {
+    "it": "Nessuna convinzione chiara",
+    "en": "No clear conviction"
+   },
+   "confidence": "Alta",
+   "covered_pct": 100,
+   "driver": {
+    "name": {
+     "it": "Insider",
+     "en": "Insiders"
+    },
+    "up": false
+   },
+   "last": {
+    "d": "2026-12-28",
+    "c": 307.3,
+    "v": 611944
+   },
+   "tx": 811,
+   "buyers": 0,
+   "sellers": 3,
+   "net_musd": -137.069,
+   "cluster": false,
+   "errors": 0,
+   "next_report": "2027-01-29",
+   "hq": {
+    "city": "New York",
+    "st": "NY",
     "country": "United States"
    }
   },
@@ -45047,8 +46819,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 21.3582,
-    "v": 723436
+    "c": 21.3401,
+    "v": 774539
    },
    "tx": 1442,
    "buyers": 0,
@@ -45086,8 +46858,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 15.169,
-    "v": 723578
+    "c": 15.17,
+    "v": 1037283
    },
    "tx": 579,
    "buyers": 0,
@@ -45099,6 +46871,45 @@
    "hq": {
     "city": "Pittsburgh",
     "st": "PA",
+    "country": "United States"
+   }
+  },
+  {
+   "ticker": "MRK",
+   "name": "Merck & Co., Inc.",
+   "group": {
+    "it": "Sanità",
+    "en": "Health care"
+   },
+   "score": 47,
+   "verdict": {
+    "it": "Nessuna convinzione chiara",
+    "en": "No clear conviction"
+   },
+   "confidence": "Alta",
+   "covered_pct": 100,
+   "driver": {
+    "name": {
+     "it": "Insider",
+     "en": "Insiders"
+    },
+    "up": false
+   },
+   "last": {
+    "d": "2026-12-28",
+    "c": 138.115,
+    "v": 1251449
+   },
+   "tx": 727,
+   "buyers": 0,
+   "sellers": 1,
+   "net_musd": -8.612,
+   "cluster": false,
+   "errors": 0,
+   "next_report": "2027-02-02",
+   "hq": {
+    "city": "Rahway",
+    "st": "NJ",
     "country": "United States"
    }
   },
@@ -45125,8 +46936,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 387.83,
-    "v": 118823
+    "c": 388.31,
+    "v": 138413
    },
    "tx": 802,
    "buyers": 1,
@@ -45164,8 +46975,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 84.7,
-    "v": 630884
+    "c": 84.61,
+    "v": 675918
    },
    "tx": 939,
    "buyers": 0,
@@ -45203,8 +47014,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 516.93,
-    "v": 76970
+    "c": 516.16,
+    "v": 86172
    },
    "tx": 1746,
    "buyers": 0,
@@ -45242,8 +47053,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 637.47,
-    "v": 171005
+    "c": 637.9,
+    "v": 189123
    },
    "tx": 967,
    "buyers": 0,
@@ -45281,8 +47092,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 160.45,
-    "v": 1452383
+    "c": 160.565,
+    "v": 1731466
    },
    "tx": 692,
    "buyers": 3,
@@ -45294,6 +47105,45 @@
    "hq": {
     "city": "Arlington",
     "st": "VA",
+    "country": "United States"
+   }
+  },
+  {
+   "ticker": "ITW",
+   "name": "ILLINOIS TOOL WORKS INC",
+   "group": {
+    "it": "Industria",
+    "en": "Industrials"
+   },
+   "score": 47,
+   "verdict": {
+    "it": "Nessuna convinzione chiara",
+    "en": "No clear conviction"
+   },
+   "confidence": "Alta",
+   "covered_pct": 100,
+   "driver": {
+    "name": {
+     "it": "Insider",
+     "en": "Insiders"
+    },
+    "up": false
+   },
+   "last": {
+    "d": "2026-12-28",
+    "c": 283.015,
+    "v": 110562
+   },
+   "tx": 817,
+   "buyers": 0,
+   "sellers": 1,
+   "net_musd": -17.572,
+   "cluster": false,
+   "errors": 0,
+   "next_report": "2027-02-02",
+   "hq": {
+    "city": "Glenview",
+    "st": "IL",
     "country": "United States"
    }
   },
@@ -45320,8 +47170,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 243.465,
-    "v": 135378
+    "c": 243.36,
+    "v": 149315
    },
    "tx": 975,
    "buyers": 0,
@@ -45359,8 +47209,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 148.61,
-    "v": 443685
+    "c": 148.54,
+    "v": 507879
    },
    "tx": 1783,
    "buyers": 0,
@@ -45398,8 +47248,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 176.015,
-    "v": 223401
+    "c": 175.83,
+    "v": 272998
    },
    "tx": 817,
    "buyers": 0,
@@ -45411,84 +47261,6 @@
    "hq": {
     "city": "Midland",
     "st": "TX",
-    "country": "United States"
-   }
-  },
-  {
-   "ticker": "ORLY",
-   "name": "O REILLY AUTOMOTIVE INC",
-   "group": {
-    "it": "Consumi discrezionali",
-    "en": "Consumer discretionary"
-   },
-   "score": 47,
-   "verdict": {
-    "it": "Nessuna convinzione chiara",
-    "en": "No clear conviction"
-   },
-   "confidence": "Media",
-   "covered_pct": 80,
-   "driver": {
-    "name": {
-     "it": "Insider",
-     "en": "Insiders"
-    },
-    "up": false
-   },
-   "last": {
-    "d": "2026-12-28",
-    "c": 90.565,
-    "v": 729443
-   },
-   "tx": 953,
-   "buyers": 0,
-   "sellers": 13,
-   "net_musd": -21.145,
-   "cluster": false,
-   "errors": 0,
-   "next_report": "2027-02-03",
-   "hq": {
-    "city": "Springfield",
-    "st": "MO",
-    "country": "United States"
-   }
-  },
-  {
-   "ticker": "DRI",
-   "name": "DARDEN RESTAURANTS INC",
-   "group": {
-    "it": "Consumi discrezionali",
-    "en": "Consumer discretionary"
-   },
-   "score": 47,
-   "verdict": {
-    "it": "Nessuna convinzione chiara",
-    "en": "No clear conviction"
-   },
-   "confidence": "Alta",
-   "covered_pct": 100,
-   "driver": {
-    "name": {
-     "it": "Mercato",
-     "en": "Market"
-    },
-    "up": false
-   },
-   "last": {
-    "d": "2026-12-28",
-    "c": 246.15,
-    "v": 120765
-   },
-   "tx": 1177,
-   "buyers": 0,
-   "sellers": 1,
-   "net_musd": -0.448,
-   "cluster": false,
-   "errors": 0,
-   "next_report": null,
-   "hq": {
-    "city": "Orlando",
-    "st": "FL",
     "country": "United States"
    }
   },
@@ -45515,8 +47287,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 48.09,
-    "v": 757289
+    "c": 48.035,
+    "v": 825554
    },
    "tx": 1327,
    "buyers": 1,
@@ -45554,8 +47326,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 59.78,
-    "v": 86016
+    "c": 59.755,
+    "v": 107323
    },
    "tx": 399,
    "buyers": 0,
@@ -45593,8 +47365,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 41.085,
-    "v": 194476
+    "c": 41.15,
+    "v": 225206
    },
    "tx": 607,
    "buyers": 0,
@@ -45632,8 +47404,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 43.7,
-    "v": 145474
+    "c": 43.885,
+    "v": 175146
    },
    "tx": 642,
    "buyers": 0,
@@ -45645,6 +47417,84 @@
    "hq": {
     "city": "Pasadena",
     "st": "CA",
+    "country": "United States"
+   }
+  },
+  {
+   "ticker": "RGEN",
+   "name": "REPLIGEN CORP",
+   "group": {
+    "it": "Medie capitalizzazioni USA",
+    "en": "US mid caps"
+   },
+   "score": 47,
+   "verdict": {
+    "it": "Nessuna convinzione chiara",
+    "en": "No clear conviction"
+   },
+   "confidence": "Alta",
+   "covered_pct": 100,
+   "driver": {
+    "name": {
+     "it": "Mercato",
+     "en": "Market"
+    },
+    "up": false
+   },
+   "last": {
+    "d": "2026-12-28",
+    "c": 181.205,
+    "v": 42723
+   },
+   "tx": 724,
+   "buyers": 0,
+   "sellers": 0,
+   "net_musd": 0.0,
+   "cluster": false,
+   "errors": 0,
+   "next_report": null,
+   "hq": {
+    "city": "Waltham",
+    "st": "MA",
+    "country": "United States"
+   }
+  },
+  {
+   "ticker": "DCI",
+   "name": "DONALDSON Co INC",
+   "group": {
+    "it": "Medie capitalizzazioni USA",
+    "en": "US mid caps"
+   },
+   "score": 47,
+   "verdict": {
+    "it": "Nessuna convinzione chiara",
+    "en": "No clear conviction"
+   },
+   "confidence": "Alta",
+   "covered_pct": 100,
+   "driver": {
+    "name": {
+     "it": "Insider",
+     "en": "Insiders"
+    },
+    "up": false
+   },
+   "last": {
+    "d": "2026-12-28",
+    "c": 88.12,
+    "v": 64622
+   },
+   "tx": 847,
+   "buyers": 0,
+   "sellers": 2,
+   "net_musd": -13.807,
+   "cluster": false,
+   "errors": 0,
+   "next_report": null,
+   "hq": {
+    "city": "Bloomington",
+    "st": "MN",
     "country": "United States"
    }
   },
@@ -45671,8 +47521,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 55.605,
-    "v": 140801
+    "c": 55.57,
+    "v": 151891
    },
    "tx": 335,
    "buyers": 0,
@@ -45710,8 +47560,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 282.215,
-    "v": 80741
+    "c": 282.765,
+    "v": 89292
    },
    "tx": 138,
    "buyers": 0,
@@ -45749,8 +47599,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 37.08,
-    "v": 312124
+    "c": 37.05,
+    "v": 346760
    },
    "tx": 834,
    "buyers": 0,
@@ -45788,8 +47638,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 11.1301,
-    "v": 1428395
+    "c": 11.165,
+    "v": 1590133
    },
    "tx": 617,
    "buyers": 0,
@@ -45827,8 +47677,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 82.14,
-    "v": 10362
+    "c": 82.34,
+    "v": 11161
    },
    "tx": 667,
    "buyers": 1,
@@ -45866,8 +47716,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 59.29,
-    "v": 274778
+    "c": 59.2,
+    "v": 294720
    },
    "tx": 1460,
    "buyers": 0,
@@ -45905,8 +47755,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 48.305,
-    "v": 4532
+    "c": 48.21,
+    "v": 5212
    },
    "tx": 844,
    "buyers": 2,
@@ -45944,8 +47794,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 18.69,
-    "v": 47353
+    "c": 18.7,
+    "v": 56023
    },
    "tx": 229,
    "buyers": 0,
@@ -45983,8 +47833,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 33.86,
-    "v": 49352
+    "c": 33.91,
+    "v": 61751
    },
    "tx": 440,
    "buyers": 0,
@@ -46022,8 +47872,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 22.655,
-    "v": 201313
+    "c": 22.67,
+    "v": 220639
    },
    "tx": 760,
    "buyers": 1,
@@ -46061,8 +47911,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 62.92,
-    "v": 142023
+    "c": 62.7,
+    "v": 164356
    },
    "tx": 569,
    "buyers": 0,
@@ -46100,8 +47950,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 62.6251,
-    "v": 90419
+    "c": 62.6001,
+    "v": 101320
    },
    "tx": 769,
    "buyers": 0,
@@ -46139,8 +47989,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 35.29,
-    "v": 68361
+    "c": 35.28,
+    "v": 77373
    },
    "tx": 545,
    "buyers": 2,
@@ -46152,45 +48002,6 @@
    "hq": {
     "city": "Richmond",
     "st": "VA",
-    "country": "United States"
-   }
-  },
-  {
-   "ticker": "ONTO",
-   "name": "ONTO INNOVATION INC.",
-   "group": {
-    "it": "Semiconduttori e apparecchiature",
-    "en": "Semiconductors and equipment"
-   },
-   "score": 46,
-   "verdict": {
-    "it": "Nessuna convinzione chiara",
-    "en": "No clear conviction"
-   },
-   "confidence": "Media",
-   "covered_pct": 80,
-   "driver": {
-    "name": {
-     "it": "Mercato",
-     "en": "Market"
-    },
-    "up": false
-   },
-   "last": {
-    "d": "2026-12-28",
-    "c": 171.21,
-    "v": 183265
-   },
-   "tx": 719,
-   "buyers": 0,
-   "sellers": 0,
-   "net_musd": 0.0,
-   "cluster": false,
-   "errors": 0,
-   "next_report": "2027-02-18",
-   "hq": {
-    "city": "Wilmington",
-    "st": "MA",
     "country": "United States"
    }
   },
@@ -46217,8 +48028,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 49.625,
-    "v": 378035
+    "c": 50.265,
+    "v": 424393
    },
    "tx": 1240,
    "buyers": 0,
@@ -46230,6 +48041,45 @@
    "hq": {
     "city": "Fremont",
     "st": "CA",
+    "country": "United States"
+   }
+  },
+  {
+   "ticker": "ROP",
+   "name": "ROPER TECHNOLOGIES INC",
+   "group": {
+    "it": "Software",
+    "en": "Software"
+   },
+   "score": 46,
+   "verdict": {
+    "it": "Nessuna convinzione chiara",
+    "en": "No clear conviction"
+   },
+   "confidence": "Alta",
+   "covered_pct": 100,
+   "driver": {
+    "name": {
+     "it": "Insider",
+     "en": "Insiders"
+    },
+    "up": false
+   },
+   "last": {
+    "d": "2026-12-28",
+    "c": 457.38,
+    "v": 64051
+   },
+   "tx": 513,
+   "buyers": 0,
+   "sellers": 4,
+   "net_musd": -34.193,
+   "cluster": false,
+   "errors": 0,
+   "next_report": "2027-01-26",
+   "hq": {
+    "city": "Sarasota",
+    "st": "FL",
     "country": "United States"
    }
   },
@@ -46256,8 +48106,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 13.505,
-    "v": 3269909
+    "c": 13.5,
+    "v": 3782578
    },
    "tx": 2177,
    "buyers": 2,
@@ -46295,8 +48145,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 56.36,
-    "v": 344207
+    "c": 56.4,
+    "v": 373143
    },
    "tx": 2530,
    "buyers": 0,
@@ -46334,8 +48184,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 62.565,
-    "v": 87672
+    "c": 62.57,
+    "v": 96463
    },
    "tx": 828,
    "buyers": 0,
@@ -46373,8 +48223,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 56.735,
-    "v": 1678263
+    "c": 56.8,
+    "v": 2091324
    },
    "tx": 1727,
    "buyers": 0,
@@ -46412,8 +48262,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 103.48,
-    "v": 957124
+    "c": 103.58,
+    "v": 1050623
    },
    "tx": 640,
    "buyers": 0,
@@ -46452,7 +48302,7 @@
    "last": {
     "d": "2026-12-28",
     "c": 64.07,
-    "v": 307481
+    "v": 348154
    },
    "tx": 1115,
    "buyers": 0,
@@ -46490,8 +48340,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 32.885,
-    "v": 352602
+    "c": 32.86,
+    "v": 399674
    },
    "tx": 1595,
    "buyers": 0,
@@ -46530,7 +48380,7 @@
    "last": {
     "d": "2026-12-28",
     "c": 47.4,
-    "v": 104896
+    "v": 122592
    },
    "tx": 501,
    "buyers": 0,
@@ -46568,8 +48418,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 134.99,
-    "v": 61645
+    "c": 135.225,
+    "v": 134093
    },
    "tx": 737,
    "buyers": 0,
@@ -46607,8 +48457,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 292.775,
-    "v": 26644
+    "c": 292.75,
+    "v": 30643
    },
    "tx": 1111,
    "buyers": 1,
@@ -46646,8 +48496,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 95.24,
-    "v": 163024
+    "c": 95.39,
+    "v": 193337
    },
    "tx": 554,
    "buyers": 0,
@@ -46659,6 +48509,45 @@
    "hq": {
     "city": "Louisville",
     "st": "KY",
+    "country": "United States"
+   }
+  },
+  {
+   "ticker": "PDFS",
+   "name": "PDF SOLUTIONS INC",
+   "group": {
+    "it": "Piccole capitalizzazioni USA",
+    "en": "US small caps"
+   },
+   "score": 46,
+   "verdict": {
+    "it": "Nessuna convinzione chiara",
+    "en": "No clear conviction"
+   },
+   "confidence": "Alta",
+   "covered_pct": 100,
+   "driver": {
+    "name": {
+     "it": "Mercato",
+     "en": "Market"
+    },
+    "up": false
+   },
+   "last": {
+    "d": "2026-12-28",
+    "c": 34.155,
+    "v": 66446
+   },
+   "tx": 232,
+   "buyers": 0,
+   "sellers": 1,
+   "net_musd": -0.408,
+   "cluster": false,
+   "errors": 0,
+   "next_report": "2027-02-11",
+   "hq": {
+    "city": "Santa Clara",
+    "st": "CA",
     "country": "United States"
    }
   },
@@ -46686,7 +48575,7 @@
    "last": {
     "d": "2026-12-28",
     "c": 6.96,
-    "v": 182363
+    "v": 200044
    },
    "tx": 269,
    "buyers": 0,
@@ -46724,8 +48613,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 29.21,
-    "v": 61376
+    "c": 29.225,
+    "v": 66549
    },
    "tx": 729,
    "buyers": 2,
@@ -46763,8 +48652,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 104.385,
-    "v": 14099
+    "c": 104.365,
+    "v": 15731
    },
    "tx": 812,
    "buyers": 0,
@@ -46777,6 +48666,45 @@
     "city": "Boston",
     "st": "MA",
     "country": "United States"
+   }
+  },
+  {
+   "ticker": "SPNT",
+   "name": "SiriusPoint Ltd",
+   "group": {
+    "it": "Piccole capitalizzazioni USA",
+    "en": "US small caps"
+   },
+   "score": 46,
+   "verdict": {
+    "it": "Nessuna convinzione chiara",
+    "en": "No clear conviction"
+   },
+   "confidence": "Alta",
+   "covered_pct": 100,
+   "driver": {
+    "name": {
+     "it": "Mercato",
+     "en": "Market"
+    },
+    "up": false
+   },
+   "last": {
+    "d": "2026-12-28",
+    "c": 26.73,
+    "v": 118720
+   },
+   "tx": 437,
+   "buyers": 0,
+   "sellers": 0,
+   "net_musd": 0.0,
+   "cluster": false,
+   "errors": 0,
+   "next_report": "2027-02-17",
+   "hq": {
+    "city": "Pembroke",
+    "st": null,
+    "country": "Bermuda"
    }
   },
   {
@@ -46802,8 +48730,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 179.04,
-    "v": 46844
+    "c": 179.115,
+    "v": 55199
    },
    "tx": 342,
    "buyers": 0,
@@ -46841,8 +48769,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 98.33,
-    "v": 44799
+    "c": 98.29,
+    "v": 50197
    },
    "tx": 719,
    "buyers": 0,
@@ -46854,45 +48782,6 @@
    "hq": {
     "city": "Rutland",
     "st": "VT",
-    "country": "United States"
-   }
-  },
-  {
-   "ticker": "MATX",
-   "name": "Matson, Inc.",
-   "group": {
-    "it": "Piccole capitalizzazioni USA",
-    "en": "US small caps"
-   },
-   "score": 46,
-   "verdict": {
-    "it": "Nessuna convinzione chiara",
-    "en": "No clear conviction"
-   },
-   "confidence": "Media",
-   "covered_pct": 80,
-   "driver": {
-    "name": {
-     "it": "Mercato",
-     "en": "Market"
-    },
-    "up": false
-   },
-   "last": {
-    "d": "2026-12-28",
-    "c": 196.76,
-    "v": 51350
-   },
-   "tx": 1328,
-   "buyers": 0,
-   "sellers": 2,
-   "net_musd": -0.417,
-   "cluster": false,
-   "errors": 0,
-   "next_report": null,
-   "hq": {
-    "city": "Honolulu",
-    "st": "HI",
     "country": "United States"
    }
   },
@@ -46919,8 +48808,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 86.1,
-    "v": 51855
+    "c": 86.23,
+    "v": 61270
    },
    "tx": 685,
    "buyers": 0,
@@ -46958,8 +48847,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 22.0501,
-    "v": 289134
+    "c": 22.115,
+    "v": 318350
    },
    "tx": 1296,
    "buyers": 0,
@@ -46997,8 +48886,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 27.99,
-    "v": 195442
+    "c": 28.03,
+    "v": 213569
    },
    "tx": 1142,
    "buyers": 0,
@@ -47036,8 +48925,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 62.78,
-    "v": 513662
+    "c": 63.04,
+    "v": 558171
    },
    "tx": 1112,
    "buyers": 0,
@@ -47075,8 +48964,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 4.245,
-    "v": 2102604
+    "c": 4.23,
+    "v": 2413820
    },
    "tx": 842,
    "buyers": 0,
@@ -47114,8 +49003,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 181.78,
-    "v": 2875698
+    "c": 182.12,
+    "v": 3114052
    },
    "tx": 1217,
    "buyers": 0,
@@ -47153,8 +49042,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 138.575,
-    "v": 1651610
+    "c": 138.905,
+    "v": 1840226
    },
    "tx": 1739,
    "buyers": 0,
@@ -47192,8 +49081,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 417.16,
-    "v": 452001
+    "c": 420.625,
+    "v": 589651
    },
    "tx": 1456,
    "buyers": 0,
@@ -47205,84 +49094,6 @@
    "hq": {
     "city": "Sunnyvale",
     "st": "CA",
-    "country": "United States"
-   }
-  },
-  {
-   "ticker": "DDOG",
-   "name": "Datadog, Inc.",
-   "group": {
-    "it": "Software",
-    "en": "Software"
-   },
-   "score": 45,
-   "verdict": {
-    "it": "Leggermente ribassista",
-    "en": "Mildly bearish"
-   },
-   "confidence": "Media",
-   "covered_pct": 80,
-   "driver": {
-    "name": {
-     "it": "Insider",
-     "en": "Insiders"
-    },
-    "up": false
-   },
-   "last": {
-    "d": "2026-12-28",
-    "c": 192.705,
-    "v": 453874
-   },
-   "tx": 5467,
-   "buyers": 0,
-   "sellers": 8,
-   "net_musd": -20.302,
-   "cluster": false,
-   "errors": 0,
-   "next_report": "2027-02-09",
-   "hq": {
-    "city": "New York",
-    "st": "NY",
-    "country": "United States"
-   }
-  },
-  {
-   "ticker": "ROP",
-   "name": "ROPER TECHNOLOGIES INC",
-   "group": {
-    "it": "Software",
-    "en": "Software"
-   },
-   "score": 45,
-   "verdict": {
-    "it": "Leggermente ribassista",
-    "en": "Mildly bearish"
-   },
-   "confidence": "Media",
-   "covered_pct": 80,
-   "driver": {
-    "name": {
-     "it": "Insider",
-     "en": "Insiders"
-    },
-    "up": false
-   },
-   "last": {
-    "d": "2026-12-28",
-    "c": 456.39,
-    "v": 53537
-   },
-   "tx": 513,
-   "buyers": 0,
-   "sellers": 4,
-   "net_musd": -34.193,
-   "cluster": false,
-   "errors": 0,
-   "next_report": "2027-01-26",
-   "hq": {
-    "city": "Sarasota",
-    "st": "FL",
     "country": "United States"
    }
   },
@@ -47309,8 +49120,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 1139.2301,
-    "v": 76840
+    "c": 1138.8199,
+    "v": 85395
    },
    "tx": 1565,
    "buyers": 0,
@@ -47319,45 +49130,6 @@
    "cluster": false,
    "errors": 0,
    "next_report": "2027-01-21",
-   "hq": {
-    "city": "New York",
-    "st": "NY",
-    "country": "United States"
-   }
-  },
-  {
-   "ticker": "AXP",
-   "name": "AMERICAN EXPRESS CO",
-   "group": {
-    "it": "Finanza",
-    "en": "Financials"
-   },
-   "score": 45,
-   "verdict": {
-    "it": "Leggermente ribassista",
-    "en": "Mildly bearish"
-   },
-   "confidence": "Media",
-   "covered_pct": 80,
-   "driver": {
-    "name": {
-     "it": "Insider",
-     "en": "Insiders"
-    },
-    "up": false
-   },
-   "last": {
-    "d": "2026-12-28",
-    "c": 307.03,
-    "v": 543372
-   },
-   "tx": 811,
-   "buyers": 0,
-   "sellers": 3,
-   "net_musd": -137.069,
-   "cluster": false,
-   "errors": 0,
-   "next_report": "2027-01-29",
    "hq": {
     "city": "New York",
     "st": "NY",
@@ -47387,8 +49159,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 387.165,
-    "v": 70012
+    "c": 386.82,
+    "v": 85267
    },
    "tx": 1316,
    "buyers": 0,
@@ -47426,8 +49198,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 322.095,
-    "v": 139305
+    "c": 322.14,
+    "v": 161293
    },
    "tx": 1586,
    "buyers": 0,
@@ -47439,123 +49211,6 @@
    "hq": {
     "city": "Chicago",
     "st": "IL",
-    "country": "United States"
-   }
-  },
-  {
-   "ticker": "IDXX",
-   "name": "IDEXX LABORATORIES INC /DE",
-   "group": {
-    "it": "Sanità",
-    "en": "Health care"
-   },
-   "score": 45,
-   "verdict": {
-    "it": "Leggermente ribassista",
-    "en": "Mildly bearish"
-   },
-   "confidence": "Media",
-   "covered_pct": 80,
-   "driver": {
-    "name": {
-     "it": "Insider",
-     "en": "Insiders"
-    },
-    "up": false
-   },
-   "last": {
-    "d": "2026-12-28",
-    "c": 732.92,
-    "v": 35460
-   },
-   "tx": 1635,
-   "buyers": 0,
-   "sellers": 4,
-   "net_musd": -27.396,
-   "cluster": false,
-   "errors": 0,
-   "next_report": "2027-02-01",
-   "hq": {
-    "city": "Westbrook",
-    "st": "ME",
-    "country": "United States"
-   }
-  },
-  {
-   "ticker": "VRTX",
-   "name": "VERTEX PHARMACEUTICALS INC / MA",
-   "group": {
-    "it": "Sanità",
-    "en": "Health care"
-   },
-   "score": 45,
-   "verdict": {
-    "it": "Leggermente ribassista",
-    "en": "Mildly bearish"
-   },
-   "confidence": "Media",
-   "covered_pct": 80,
-   "driver": {
-    "name": {
-     "it": "Mercato",
-     "en": "Market"
-    },
-    "up": false
-   },
-   "last": {
-    "d": "2026-12-28",
-    "c": 523.03,
-    "v": 138507
-   },
-   "tx": 2970,
-   "buyers": 0,
-   "sellers": 0,
-   "net_musd": 0.0,
-   "cluster": false,
-   "errors": 0,
-   "next_report": "2027-02-11",
-   "hq": {
-    "city": "Boston",
-    "st": "MA",
-    "country": "United States"
-   }
-  },
-  {
-   "ticker": "REGN",
-   "name": "REGENERON PHARMACEUTICALS, INC.",
-   "group": {
-    "it": "Sanità",
-    "en": "Health care"
-   },
-   "score": 45,
-   "verdict": {
-    "it": "Leggermente ribassista",
-    "en": "Mildly bearish"
-   },
-   "confidence": "Media",
-   "covered_pct": 80,
-   "driver": {
-    "name": {
-     "it": "Insider",
-     "en": "Insiders"
-    },
-    "up": false
-   },
-   "last": {
-    "d": "2026-12-28",
-    "c": 1047.5601,
-    "v": 136618
-   },
-   "tx": 3602,
-   "buyers": 0,
-   "sellers": 5,
-   "net_musd": -46.429,
-   "cluster": false,
-   "errors": 0,
-   "next_report": "2027-01-29",
-   "hq": {
-    "city": "Tarrytown",
-    "st": "NY",
     "country": "United States"
    }
   },
@@ -47582,8 +49237,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 452.66,
-    "v": 147165
+    "c": 452.985,
+    "v": 189524
    },
    "tx": 1118,
    "buyers": 1,
@@ -47595,84 +49250,6 @@
    "hq": {
     "city": "Columbus",
     "st": "IN",
-    "country": "United States"
-   }
-  },
-  {
-   "ticker": "NKE",
-   "name": "NIKE, Inc.",
-   "group": {
-    "it": "Consumi discrezionali",
-    "en": "Consumer discretionary"
-   },
-   "score": 45,
-   "verdict": {
-    "it": "Leggermente ribassista",
-    "en": "Mildly bearish"
-   },
-   "confidence": "Media",
-   "covered_pct": 80,
-   "driver": {
-    "name": {
-     "it": "Mercato",
-     "en": "Market"
-    },
-    "up": false
-   },
-   "last": {
-    "d": "2026-12-28",
-    "c": 33.3951,
-    "v": 6079234
-   },
-   "tx": 915,
-   "buyers": 0,
-   "sellers": 0,
-   "net_musd": 0.0,
-   "cluster": false,
-   "errors": 0,
-   "next_report": null,
-   "hq": {
-    "city": "Beaverton",
-    "st": "OR",
-    "country": "United States"
-   }
-  },
-  {
-   "ticker": "DHI",
-   "name": "HORTON D R INC /DE/",
-   "group": {
-    "it": "Consumi discrezionali",
-    "en": "Consumer discretionary"
-   },
-   "score": 45,
-   "verdict": {
-    "it": "Leggermente ribassista",
-    "en": "Mildly bearish"
-   },
-   "confidence": "Media",
-   "covered_pct": 80,
-   "driver": {
-    "name": {
-     "it": "Insider",
-     "en": "Insiders"
-    },
-    "up": false
-   },
-   "last": {
-    "d": "2026-12-28",
-    "c": 131.57,
-    "v": 386309
-   },
-   "tx": 1045,
-   "buyers": 0,
-   "sellers": 1,
-   "net_musd": -2.908,
-   "cluster": false,
-   "errors": 0,
-   "next_report": "2027-01-19",
-   "hq": {
-    "city": "Arlington",
-    "st": "TX",
     "country": "United States"
    }
   },
@@ -47699,8 +49276,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 605.86,
-    "v": 172888
+    "c": 603.66,
+    "v": 190320
    },
    "tx": 554,
    "buyers": 0,
@@ -47712,6 +49289,45 @@
    "hq": {
     "city": "Bolingbrook",
     "st": "IL",
+    "country": "United States"
+   }
+  },
+  {
+   "ticker": "DRI",
+   "name": "DARDEN RESTAURANTS INC",
+   "group": {
+    "it": "Consumi discrezionali",
+    "en": "Consumer discretionary"
+   },
+   "score": 45,
+   "verdict": {
+    "it": "Leggermente ribassista",
+    "en": "Mildly bearish"
+   },
+   "confidence": "Alta",
+   "covered_pct": 100,
+   "driver": {
+    "name": {
+     "it": "Mercato",
+     "en": "Market"
+    },
+    "up": false
+   },
+   "last": {
+    "d": "2026-12-28",
+    "c": 246.15,
+    "v": 137551
+   },
+   "tx": 1179,
+   "buyers": 0,
+   "sellers": 2,
+   "net_musd": -1.535,
+   "cluster": false,
+   "errors": 0,
+   "next_report": null,
+   "hq": {
+    "city": "Orlando",
+    "st": "FL",
     "country": "United States"
    }
   },
@@ -47738,8 +49354,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 11.29,
-    "v": 2001107
+    "c": 11.3148,
+    "v": 2291769
    },
    "tx": 280,
    "buyers": 3,
@@ -47777,8 +49393,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 12.695,
-    "v": 3306714
+    "c": 12.766,
+    "v": 3521042
    },
    "tx": 1411,
    "buyers": 0,
@@ -47816,8 +49432,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 322.6899,
-    "v": 241832
+    "c": 322.58,
+    "v": 254663
    },
    "tx": 596,
    "buyers": 0,
@@ -47833,8 +49449,8 @@
    }
   },
   {
-   "ticker": "SARO",
-   "name": "StandardAero, Inc.",
+   "ticker": "RBC",
+   "name": "RBC Bearings INC",
    "group": {
     "it": "Medie capitalizzazioni USA",
     "en": "US mid caps"
@@ -47844,8 +49460,8 @@
     "it": "Leggermente ribassista",
     "en": "Mildly bearish"
    },
-   "confidence": "Media",
-   "covered_pct": 80,
+   "confidence": "Alta",
+   "covered_pct": 100,
    "driver": {
     "name": {
      "it": "Mercato",
@@ -47855,19 +49471,19 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 28.97,
-    "v": 885393
+    "c": 540.91,
+    "v": 20174
    },
-   "tx": 66,
+   "tx": 950,
    "buyers": 0,
-   "sellers": 2,
-   "net_musd": -0.026,
+   "sellers": 3,
+   "net_musd": -2.273,
    "cluster": false,
    "errors": 0,
-   "next_report": null,
+   "next_report": "2027-02-04",
    "hq": {
-    "city": "Scottsdale",
-    "st": "AZ",
+    "city": "Oxford",
+    "st": "CT",
     "country": "United States"
    }
   },
@@ -47894,8 +49510,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 127.4275,
-    "v": 72948
+    "c": 127.39,
+    "v": 88172
    },
    "tx": 484,
    "buyers": 0,
@@ -47933,8 +49549,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 179.935,
-    "v": 29381
+    "c": 179.35,
+    "v": 33143
    },
    "tx": 1069,
    "buyers": 4,
@@ -47973,7 +49589,7 @@
    "last": {
     "d": "2026-12-28",
     "c": 1125.34,
-    "v": 1637
+    "v": 1679
    },
    "tx": 292,
    "buyers": 0,
@@ -48011,8 +49627,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 183.6375,
-    "v": 204025
+    "c": 183.88,
+    "v": 261117
    },
    "tx": 533,
    "buyers": 0,
@@ -48050,8 +49666,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 5.2811,
-    "v": 7146515
+    "c": 5.295,
+    "v": 7888158
    },
    "tx": 382,
    "buyers": 0,
@@ -48089,8 +49705,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 38.0101,
-    "v": 459492
+    "c": 38.335,
+    "v": 593282
    },
    "tx": 740,
    "buyers": 0,
@@ -48128,8 +49744,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 81.465,
-    "v": 36722
+    "c": 81.16,
+    "v": 40069
    },
    "tx": 122,
    "buyers": 0,
@@ -48168,7 +49784,7 @@
    "last": {
     "d": "2026-12-28",
     "c": 62.63,
-    "v": 23297
+    "v": 24606
    },
    "tx": 964,
    "buyers": 0,
@@ -48181,45 +49797,6 @@
     "city": "New York",
     "st": "NY",
     "country": "United States"
-   }
-  },
-  {
-   "ticker": "SPNT",
-   "name": "SiriusPoint Ltd",
-   "group": {
-    "it": "Piccole capitalizzazioni USA",
-    "en": "US small caps"
-   },
-   "score": 45,
-   "verdict": {
-    "it": "Leggermente ribassista",
-    "en": "Mildly bearish"
-   },
-   "confidence": "Media",
-   "covered_pct": 80,
-   "driver": {
-    "name": {
-     "it": "Mercato",
-     "en": "Market"
-    },
-    "up": false
-   },
-   "last": {
-    "d": "2026-12-28",
-    "c": 26.7,
-    "v": 113229
-   },
-   "tx": 437,
-   "buyers": 0,
-   "sellers": 0,
-   "net_musd": 0.0,
-   "cluster": false,
-   "errors": 0,
-   "next_report": "2027-02-17",
-   "hq": {
-    "city": "Pembroke",
-    "st": null,
-    "country": "Bermuda"
    }
   },
   {
@@ -48245,8 +49822,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 36.23,
-    "v": 494895
+    "c": 36.12,
+    "v": 527137
    },
    "tx": 984,
    "buyers": 0,
@@ -48284,8 +49861,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 26.41,
-    "v": 47811
+    "c": 26.415,
+    "v": 54428
    },
    "tx": 612,
    "buyers": 0,
@@ -48301,41 +49878,41 @@
    }
   },
   {
-   "ticker": "MSFT",
-   "name": "MICROSOFT CORP",
+   "ticker": "ICHR",
+   "name": "ICHOR HOLDINGS, LTD.",
    "group": {
-    "it": "Grandi capitalizzazioni USA",
-    "en": "US large caps"
+    "it": "Semiconduttori e apparecchiature",
+    "en": "Semiconductors and equipment"
    },
    "score": 44,
    "verdict": {
     "it": "Leggermente ribassista",
     "en": "Mildly bearish"
    },
-   "confidence": "Media",
-   "covered_pct": 80,
+   "confidence": "Alta",
+   "covered_pct": 100,
    "driver": {
     "name": {
-     "it": "Insider",
-     "en": "Insiders"
+     "it": "Mercato",
+     "en": "Market"
     },
     "up": false
    },
    "last": {
     "d": "2026-12-28",
-    "c": 464.46,
-    "v": 3247070
+    "c": 28.09,
+    "v": 164031
    },
-   "tx": 1072,
+   "tx": 388,
    "buyers": 0,
-   "sellers": 2,
-   "net_musd": -10.616,
+   "sellers": 0,
+   "net_musd": 0.0,
    "cluster": false,
    "errors": 0,
-   "next_report": "2027-01-27",
+   "next_report": "2027-02-08",
    "hq": {
-    "city": "Redmond",
-    "st": "WA",
+    "city": "Fremont",
+    "st": "CA",
     "country": "United States"
    }
   },
@@ -48362,8 +49939,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 124.73,
-    "v": 2844625
+    "c": 124.66,
+    "v": 3206820
    },
    "tx": 3563,
    "buyers": 0,
@@ -48375,45 +49952,6 @@
    "hq": {
     "city": "Bentonville",
     "st": "AR",
-    "country": "United States"
-   }
-  },
-  {
-   "ticker": "PANW",
-   "name": "Palo Alto Networks Inc",
-   "group": {
-    "it": "Software",
-    "en": "Software"
-   },
-   "score": 44,
-   "verdict": {
-    "it": "Leggermente ribassista",
-    "en": "Mildly bearish"
-   },
-   "confidence": "Media",
-   "covered_pct": 80,
-   "driver": {
-    "name": {
-     "it": "Insider",
-     "en": "Insiders"
-    },
-    "up": false
-   },
-   "last": {
-    "d": "2026-12-28",
-    "c": 497.13,
-    "v": 1295255
-   },
-   "tx": 2575,
-   "buyers": 0,
-   "sellers": 2,
-   "net_musd": -39.014,
-   "cluster": false,
-   "errors": 0,
-   "next_report": "2027-02-16",
-   "hq": {
-    "city": "Santa Clara",
-    "st": "CA",
     "country": "United States"
    }
   },
@@ -48440,8 +49978,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 409.84,
-    "v": 36590
+    "c": 410.23,
+    "v": 43736
    },
    "tx": 1639,
    "buyers": 0,
@@ -48479,8 +50017,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 77.865,
-    "v": 348799
+    "c": 77.81,
+    "v": 384663
    },
    "tx": 630,
    "buyers": 1,
@@ -48492,45 +50030,6 @@
    "hq": {
     "city": "New York",
     "st": "NY",
-    "country": "United States"
-   }
-  },
-  {
-   "ticker": "FHN",
-   "name": "FIRST HORIZON CORP",
-   "group": {
-    "it": "Banche regionali",
-    "en": "Regional banks"
-   },
-   "score": 44,
-   "verdict": {
-    "it": "Leggermente ribassista",
-    "en": "Mildly bearish"
-   },
-   "confidence": "Media",
-   "covered_pct": 80,
-   "driver": {
-    "name": {
-     "it": "Mercato",
-     "en": "Market"
-    },
-    "up": false
-   },
-   "last": {
-    "d": "2026-12-28",
-    "c": 20.425,
-    "v": 874146
-   },
-   "tx": 1108,
-   "buyers": 0,
-   "sellers": 1,
-   "net_musd": -2.38,
-   "cluster": false,
-   "errors": 0,
-   "next_report": "2027-01-20",
-   "hq": {
-    "city": "Memphis",
-    "st": "TN",
     "country": "United States"
    }
   },
@@ -48557,8 +50056,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 113.12,
-    "v": 27143
+    "c": 113.18,
+    "v": 34553
    },
    "tx": 1404,
    "buyers": 0,
@@ -48596,8 +50095,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 45.23,
-    "v": 98928
+    "c": 45.19,
+    "v": 117914
    },
    "tx": 1982,
    "buyers": 0,
@@ -48609,45 +50108,6 @@
    "hq": {
     "city": "Kansas City",
     "st": "MO",
-    "country": "United States"
-   }
-  },
-  {
-   "ticker": "MRK",
-   "name": "Merck & Co., Inc.",
-   "group": {
-    "it": "Sanità",
-    "en": "Health care"
-   },
-   "score": 44,
-   "verdict": {
-    "it": "Leggermente ribassista",
-    "en": "Mildly bearish"
-   },
-   "confidence": "Media",
-   "covered_pct": 80,
-   "driver": {
-    "name": {
-     "it": "Insider",
-     "en": "Insiders"
-    },
-    "up": false
-   },
-   "last": {
-    "d": "2026-12-28",
-    "c": 138.12,
-    "v": 1106136
-   },
-   "tx": 727,
-   "buyers": 0,
-   "sellers": 1,
-   "net_musd": -8.612,
-   "cluster": false,
-   "errors": 0,
-   "next_report": "2027-02-02",
-   "hq": {
-    "city": "Rahway",
-    "st": "NJ",
     "country": "United States"
    }
   },
@@ -48674,8 +50134,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 47.77,
-    "v": 1467850
+    "c": 47.7516,
+    "v": 1800896
    },
    "tx": 479,
    "buyers": 0,
@@ -48713,8 +50173,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 288.9,
-    "v": 454569
+    "c": 288.81,
+    "v": 512919
    },
    "tx": 654,
    "buyers": 0,
@@ -48726,45 +50186,6 @@
    "hq": {
     "city": "Chicago",
     "st": "IL",
-    "country": "United States"
-   }
-  },
-  {
-   "ticker": "MAR",
-   "name": "MARRIOTT INTERNATIONAL INC /MD/",
-   "group": {
-    "it": "Consumi discrezionali",
-    "en": "Consumer discretionary"
-   },
-   "score": 44,
-   "verdict": {
-    "it": "Leggermente ribassista",
-    "en": "Mildly bearish"
-   },
-   "confidence": "Media",
-   "covered_pct": 80,
-   "driver": {
-    "name": {
-     "it": "Insider",
-     "en": "Insiders"
-    },
-    "up": false
-   },
-   "last": {
-    "d": "2026-12-28",
-    "c": 405.9214,
-    "v": 146222
-   },
-   "tx": 1205,
-   "buyers": 0,
-   "sellers": 8,
-   "net_musd": -40.397,
-   "cluster": false,
-   "errors": 0,
-   "next_report": "2027-02-09",
-   "hq": {
-    "city": "Bethesda",
-    "st": "MD",
     "country": "United States"
    }
   },
@@ -48791,8 +50212,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 98.0,
-    "v": 728794
+    "c": 98.08,
+    "v": 803388
    },
    "tx": 3225,
    "buyers": 0,
@@ -48830,8 +50251,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 79.175,
-    "v": 352357
+    "c": 79.095,
+    "v": 421997
    },
    "tx": 23,
    "buyers": 0,
@@ -48869,8 +50290,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 69.91,
-    "v": 740899
+    "c": 69.84,
+    "v": 837285
    },
    "tx": 1516,
    "buyers": 0,
@@ -48908,8 +50329,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 109.87,
-    "v": 230672
+    "c": 109.69,
+    "v": 247750
    },
    "tx": 868,
    "buyers": 0,
@@ -48947,8 +50368,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 18.905,
-    "v": 1176237
+    "c": 18.89,
+    "v": 1266885
    },
    "tx": 876,
    "buyers": 1,
@@ -48986,8 +50407,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 393.075,
-    "v": 46509
+    "c": 394.14,
+    "v": 47507
    },
    "tx": 1444,
    "buyers": 0,
@@ -49025,8 +50446,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 76.2899,
-    "v": 155915
+    "c": 76.11,
+    "v": 173678
    },
    "tx": 1096,
    "buyers": 0,
@@ -49064,8 +50485,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 59.325,
-    "v": 130659
+    "c": 59.3845,
+    "v": 136993
    },
    "tx": 555,
    "buyers": 0,
@@ -49077,45 +50498,6 @@
    "hq": {
     "city": "Pittsburgh",
     "st": "PA",
-    "country": "United States"
-   }
-  },
-  {
-   "ticker": "XRAY",
-   "name": "DENTSPLY SIRONA Inc.",
-   "group": {
-    "it": "Medie capitalizzazioni USA",
-    "en": "US mid caps"
-   },
-   "score": 44,
-   "verdict": {
-    "it": "Leggermente ribassista",
-    "en": "Mildly bearish"
-   },
-   "confidence": "Media",
-   "covered_pct": 80,
-   "driver": {
-    "name": {
-     "it": "Mercato",
-     "en": "Market"
-    },
-    "up": false
-   },
-   "last": {
-    "d": "2026-12-28",
-    "c": 7.755,
-    "v": 644869
-   },
-   "tx": 1299,
-   "buyers": 0,
-   "sellers": 0,
-   "net_musd": 0.0,
-   "cluster": false,
-   "errors": 0,
-   "next_report": null,
-   "hq": {
-    "city": "Charlotte",
-    "st": "NC",
     "country": "United States"
    }
   },
@@ -49142,8 +50524,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 12.085,
-    "v": 10740987
+    "c": 12.11,
+    "v": 11998891
    },
    "tx": 539,
    "buyers": 0,
@@ -49155,84 +50537,6 @@
    "hq": {
     "city": "Fort Worth",
     "st": "TX",
-    "country": "United States"
-   }
-  },
-  {
-   "ticker": "DCI",
-   "name": "DONALDSON Co INC",
-   "group": {
-    "it": "Medie capitalizzazioni USA",
-    "en": "US mid caps"
-   },
-   "score": 44,
-   "verdict": {
-    "it": "Leggermente ribassista",
-    "en": "Mildly bearish"
-   },
-   "confidence": "Media",
-   "covered_pct": 80,
-   "driver": {
-    "name": {
-     "it": "Insider",
-     "en": "Insiders"
-    },
-    "up": false
-   },
-   "last": {
-    "d": "2026-12-28",
-    "c": 88.2,
-    "v": 58630
-   },
-   "tx": 847,
-   "buyers": 0,
-   "sellers": 2,
-   "net_musd": -13.807,
-   "cluster": false,
-   "errors": 0,
-   "next_report": null,
-   "hq": {
-    "city": "Bloomington",
-    "st": "MN",
-    "country": "United States"
-   }
-  },
-  {
-   "ticker": "ESAB",
-   "name": "ESAB Corp",
-   "group": {
-    "it": "Medie capitalizzazioni USA",
-    "en": "US mid caps"
-   },
-   "score": 44,
-   "verdict": {
-    "it": "Leggermente ribassista",
-    "en": "Mildly bearish"
-   },
-   "confidence": "Media",
-   "covered_pct": 80,
-   "driver": {
-    "name": {
-     "it": "Mercato",
-     "en": "Market"
-    },
-    "up": false
-   },
-   "last": {
-    "d": "2026-12-28",
-    "c": 78.52,
-    "v": 43157
-   },
-   "tx": 470,
-   "buyers": 0,
-   "sellers": 1,
-   "net_musd": -0.294,
-   "cluster": false,
-   "errors": 0,
-   "next_report": null,
-   "hq": {
-    "city": "North Bethesda",
-    "st": "MD",
     "country": "United States"
    }
   },
@@ -49259,8 +50563,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 142.68,
-    "v": 89726
+    "c": 142.53,
+    "v": 106528
    },
    "tx": 2169,
    "buyers": 0,
@@ -49272,45 +50576,6 @@
    "hq": {
     "city": "Oshkosh",
     "st": "WI",
-    "country": "United States"
-   }
-  },
-  {
-   "ticker": "RBC",
-   "name": "RBC Bearings INC",
-   "group": {
-    "it": "Medie capitalizzazioni USA",
-    "en": "US mid caps"
-   },
-   "score": 44,
-   "verdict": {
-    "it": "Leggermente ribassista",
-    "en": "Mildly bearish"
-   },
-   "confidence": "Media",
-   "covered_pct": 80,
-   "driver": {
-    "name": {
-     "it": "Mercato",
-     "en": "Market"
-    },
-    "up": false
-   },
-   "last": {
-    "d": "2026-12-28",
-    "c": 541.77,
-    "v": 18254
-   },
-   "tx": 950,
-   "buyers": 0,
-   "sellers": 3,
-   "net_musd": -2.273,
-   "cluster": false,
-   "errors": 0,
-   "next_report": "2027-02-04",
-   "hq": {
-    "city": "Oxford",
-    "st": "CT",
     "country": "United States"
    }
   },
@@ -49337,8 +50602,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 34.24,
-    "v": 286328
+    "c": 34.15,
+    "v": 335153
    },
    "tx": 567,
    "buyers": 0,
@@ -49376,8 +50641,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 13.805,
-    "v": 2272117
+    "c": 13.8201,
+    "v": 2547841
    },
    "tx": 426,
    "buyers": 0,
@@ -49389,45 +50654,6 @@
    "hq": {
     "city": "Columbus",
     "st": "OH",
-    "country": "United States"
-   }
-  },
-  {
-   "ticker": "GNTX",
-   "name": "GENTEX CORP",
-   "group": {
-    "it": "Medie capitalizzazioni USA",
-    "en": "US mid caps"
-   },
-   "score": 44,
-   "verdict": {
-    "it": "Leggermente ribassista",
-    "en": "Mildly bearish"
-   },
-   "confidence": "Media",
-   "covered_pct": 80,
-   "driver": {
-    "name": {
-     "it": "Mercato",
-     "en": "Market"
-    },
-    "up": false
-   },
-   "last": {
-    "d": "2026-12-28",
-    "c": 20.14,
-    "v": 398339
-   },
-   "tx": 499,
-   "buyers": 0,
-   "sellers": 0,
-   "net_musd": 0.0,
-   "cluster": false,
-   "errors": 0,
-   "next_report": "2027-01-29",
-   "hq": {
-    "city": "Zeeland",
-    "st": "MI",
     "country": "United States"
    }
   },
@@ -49454,8 +50680,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 58.22,
-    "v": 452232
+    "c": 58.1575,
+    "v": 489283
    },
    "tx": 1144,
    "buyers": 0,
@@ -49493,8 +50719,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 33.2023,
-    "v": 1330011
+    "c": 33.17,
+    "v": 1479970
    },
    "tx": 852,
    "buyers": 0,
@@ -49510,47 +50736,8 @@
    }
   },
   {
-   "ticker": "USFD",
-   "name": "US Foods Holding Corp.",
-   "group": {
-    "it": "Medie capitalizzazioni USA",
-    "en": "US mid caps"
-   },
-   "score": 44,
-   "verdict": {
-    "it": "Leggermente ribassista",
-    "en": "Mildly bearish"
-   },
-   "confidence": "Media",
-   "covered_pct": 80,
-   "driver": {
-    "name": {
-     "it": "Mercato",
-     "en": "Market"
-    },
-    "up": false
-   },
-   "last": {
-    "d": "2026-12-28",
-    "c": 110.38,
-    "v": 104888
-   },
-   "tx": 848,
-   "buyers": 0,
-   "sellers": 0,
-   "net_musd": 0.0,
-   "cluster": false,
-   "errors": 0,
-   "next_report": "2027-02-11",
-   "hq": {
-    "city": "Rosemont",
-    "st": "IL",
-    "country": "United States"
-   }
-  },
-  {
-   "ticker": "PDFS",
-   "name": "PDF SOLUTIONS INC",
+   "ticker": "OFG",
+   "name": "OFG BANCORP",
    "group": {
     "it": "Piccole capitalizzazioni USA",
     "en": "US small caps"
@@ -49560,8 +50747,8 @@
     "it": "Leggermente ribassista",
     "en": "Mildly bearish"
    },
-   "confidence": "Media",
-   "covered_pct": 80,
+   "confidence": "Alta",
+   "covered_pct": 100,
    "driver": {
     "name": {
      "it": "Mercato",
@@ -49571,98 +50758,20 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 33.9601,
-    "v": 58324
+    "c": 43.215,
+    "v": 16293
    },
-   "tx": 232,
+   "tx": 656,
    "buyers": 0,
    "sellers": 1,
-   "net_musd": -0.408,
-   "cluster": false,
-   "errors": 0,
-   "next_report": "2027-02-11",
-   "hq": {
-    "city": "Santa Clara",
-    "st": "CA",
-    "country": "United States"
-   }
-  },
-  {
-   "ticker": "CASH",
-   "name": "PATHWARD FINANCIAL, INC.",
-   "group": {
-    "it": "Piccole capitalizzazioni USA",
-    "en": "US small caps"
-   },
-   "score": 44,
-   "verdict": {
-    "it": "Leggermente ribassista",
-    "en": "Mildly bearish"
-   },
-   "confidence": "Media",
-   "covered_pct": 80,
-   "driver": {
-    "name": {
-     "it": "Mercato",
-     "en": "Market"
-    },
-    "up": false
-   },
-   "last": {
-    "d": "2026-12-28",
-    "c": 64.06,
-    "v": 41552
-   },
-   "tx": 813,
-   "buyers": 0,
-   "sellers": 0,
-   "net_musd": 0.0,
+   "net_musd": -0.382,
    "cluster": false,
    "errors": 0,
    "next_report": "2027-01-28",
    "hq": {
-    "city": "Sioux Falls",
-    "st": "SD",
-    "country": "United States"
-   }
-  },
-  {
-   "ticker": "FCF",
-   "name": "FIRST COMMONWEALTH FINANCIAL CORP /PA/",
-   "group": {
-    "it": "Piccole capitalizzazioni USA",
-    "en": "US small caps"
-   },
-   "score": 44,
-   "verdict": {
-    "it": "Leggermente ribassista",
-    "en": "Mildly bearish"
-   },
-   "confidence": "Media",
-   "covered_pct": 80,
-   "driver": {
-    "name": {
-     "it": "Mercato",
-     "en": "Market"
-    },
-    "up": false
-   },
-   "last": {
-    "d": "2026-12-28",
-    "c": 17.97,
-    "v": 131747
-   },
-   "tx": 543,
-   "buyers": 0,
-   "sellers": 1,
-   "net_musd": -0.136,
-   "cluster": false,
-   "errors": 0,
-   "next_report": "2027-01-26",
-   "hq": {
-    "city": "Indiana",
-    "st": "PA",
-    "country": "United States"
+    "city": "San Juan",
+    "st": null,
+    "country": "Puerto Rico"
    }
   },
   {
@@ -49688,8 +50797,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 33.6,
-    "v": 61494
+    "c": 33.565,
+    "v": 66618
    },
    "tx": 465,
    "buyers": 0,
@@ -49727,8 +50836,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 470.89,
-    "v": 5456994
+    "c": 471.78,
+    "v": 5957021
    },
    "tx": 1690,
    "buyers": 0,
@@ -49737,45 +50846,6 @@
    "cluster": false,
    "errors": 0,
    "next_report": "2027-02-02",
-   "hq": {
-    "city": "Santa Clara",
-    "st": "CA",
-    "country": "United States"
-   }
-  },
-  {
-   "ticker": "AMAT",
-   "name": "APPLIED MATERIALS INC /DE",
-   "group": {
-    "it": "Semiconduttori e apparecchiature",
-    "en": "Semiconductors and equipment"
-   },
-   "score": 43,
-   "verdict": {
-    "it": "Leggermente ribassista",
-    "en": "Mildly bearish"
-   },
-   "confidence": "Media",
-   "covered_pct": 80,
-   "driver": {
-    "name": {
-     "it": "Mercato",
-     "en": "Market"
-    },
-    "up": false
-   },
-   "last": {
-    "d": "2026-12-28",
-    "c": 299.6,
-    "v": 1854060
-   },
-   "tx": 661,
-   "buyers": 0,
-   "sellers": 1,
-   "net_musd": -0.395,
-   "cluster": false,
-   "errors": 0,
-   "next_report": "2027-02-11",
    "hq": {
     "city": "Santa Clara",
     "st": "CA",
@@ -49805,8 +50875,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 36.29,
-    "v": 118159
+    "c": 36.32,
+    "v": 135516
    },
    "tx": 861,
    "buyers": 0,
@@ -49844,8 +50914,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 95.14,
-    "v": 2555089
+    "c": 95.03,
+    "v": 2861283
    },
    "tx": 891,
    "buyers": 0,
@@ -49857,6 +50927,45 @@
    "hq": {
     "city": "Atlanta",
     "st": "GA",
+    "country": "United States"
+   }
+  },
+  {
+   "ticker": "FHN",
+   "name": "FIRST HORIZON CORP",
+   "group": {
+    "it": "Banche regionali",
+    "en": "Regional banks"
+   },
+   "score": 43,
+   "verdict": {
+    "it": "Leggermente ribassista",
+    "en": "Mildly bearish"
+   },
+   "confidence": "Alta",
+   "covered_pct": 100,
+   "driver": {
+    "name": {
+     "it": "Mercato",
+     "en": "Market"
+    },
+    "up": false
+   },
+   "last": {
+    "d": "2026-12-28",
+    "c": 20.42,
+    "v": 962011
+   },
+   "tx": 1108,
+   "buyers": 0,
+   "sellers": 1,
+   "net_musd": -2.38,
+   "cluster": false,
+   "errors": 0,
+   "next_report": "2027-01-20",
+   "hq": {
+    "city": "Memphis",
+    "st": "TN",
     "country": "United States"
    }
   },
@@ -49883,8 +50992,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 300.175,
-    "v": 271252
+    "c": 300.805,
+    "v": 297613
    },
    "tx": 1101,
    "buyers": 0,
@@ -49900,80 +51009,41 @@
    }
   },
   {
-   "ticker": "RTX",
-   "name": "RTX Corp",
+   "ticker": "NKE",
+   "name": "NIKE, Inc.",
    "group": {
-    "it": "Industria",
-    "en": "Industrials"
+    "it": "Consumi discrezionali",
+    "en": "Consumer discretionary"
    },
    "score": 43,
    "verdict": {
     "it": "Leggermente ribassista",
     "en": "Mildly bearish"
    },
-   "confidence": "Media",
-   "covered_pct": 80,
+   "confidence": "Alta",
+   "covered_pct": 100,
    "driver": {
     "name": {
-     "it": "Mercato",
-     "en": "Market"
+     "it": "Guidance e tono",
+     "en": "Guidance and tone"
     },
     "up": false
    },
    "last": {
     "d": "2026-12-28",
-    "c": 210.5,
-    "v": 557809
+    "c": 33.31,
+    "v": 6525435
    },
-   "tx": 878,
+   "tx": 915,
    "buyers": 0,
-   "sellers": 1,
-   "net_musd": -1.83,
+   "sellers": 0,
+   "net_musd": 0.0,
    "cluster": false,
    "errors": 0,
-   "next_report": "2027-01-26",
+   "next_report": null,
    "hq": {
-    "city": "Arlington",
-    "st": "VA",
-    "country": "United States"
-   }
-  },
-  {
-   "ticker": "ITW",
-   "name": "ILLINOIS TOOL WORKS INC",
-   "group": {
-    "it": "Industria",
-    "en": "Industrials"
-   },
-   "score": 43,
-   "verdict": {
-    "it": "Leggermente ribassista",
-    "en": "Mildly bearish"
-   },
-   "confidence": "Media",
-   "covered_pct": 80,
-   "driver": {
-    "name": {
-     "it": "Insider",
-     "en": "Insiders"
-    },
-    "up": false
-   },
-   "last": {
-    "d": "2026-12-28",
-    "c": 282.97,
-    "v": 99588
-   },
-   "tx": 817,
-   "buyers": 0,
-   "sellers": 1,
-   "net_musd": -17.572,
-   "cluster": false,
-   "errors": 0,
-   "next_report": "2027-02-02",
-   "hq": {
-    "city": "Glenview",
-    "st": "IL",
+    "city": "Beaverton",
+    "st": "OR",
     "country": "United States"
    }
   },
@@ -50000,8 +51070,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 262.9873,
-    "v": 24300
+    "c": 263.15,
+    "v": 26121
    },
    "tx": 1028,
    "buyers": 0,
@@ -50013,123 +51083,6 @@
    "hq": {
     "city": "Duluth",
     "st": "GA",
-    "country": "United States"
-   }
-  },
-  {
-   "ticker": "RGEN",
-   "name": "REPLIGEN CORP",
-   "group": {
-    "it": "Medie capitalizzazioni USA",
-    "en": "US mid caps"
-   },
-   "score": 43,
-   "verdict": {
-    "it": "Leggermente ribassista",
-    "en": "Mildly bearish"
-   },
-   "confidence": "Media",
-   "covered_pct": 80,
-   "driver": {
-    "name": {
-     "it": "Mercato",
-     "en": "Market"
-    },
-    "up": false
-   },
-   "last": {
-    "d": "2026-12-28",
-    "c": 181.51,
-    "v": 37163
-   },
-   "tx": 724,
-   "buyers": 0,
-   "sellers": 0,
-   "net_musd": 0.0,
-   "cluster": false,
-   "errors": 0,
-   "next_report": null,
-   "hq": {
-    "city": "Waltham",
-    "st": "MA",
-    "country": "United States"
-   }
-  },
-  {
-   "ticker": "ALV",
-   "name": "AUTOLIV INC",
-   "group": {
-    "it": "Medie capitalizzazioni USA",
-    "en": "US mid caps"
-   },
-   "score": 43,
-   "verdict": {
-    "it": "Leggermente ribassista",
-    "en": "Mildly bearish"
-   },
-   "confidence": "Media",
-   "covered_pct": 80,
-   "driver": {
-    "name": {
-     "it": "Mercato",
-     "en": "Market"
-    },
-    "up": false
-   },
-   "last": {
-    "d": "2026-12-28",
-    "c": 119.11,
-    "v": 95617
-   },
-   "tx": 509,
-   "buyers": 0,
-   "sellers": 0,
-   "net_musd": 0.0,
-   "cluster": false,
-   "errors": 0,
-   "next_report": "2027-01-29",
-   "hq": {
-    "city": "Ogden",
-    "st": "UT",
-    "country": "United States"
-   }
-  },
-  {
-   "ticker": "LEA",
-   "name": "LEAR CORP",
-   "group": {
-    "it": "Medie capitalizzazioni USA",
-    "en": "US mid caps"
-   },
-   "score": 43,
-   "verdict": {
-    "it": "Leggermente ribassista",
-    "en": "Mildly bearish"
-   },
-   "confidence": "Media",
-   "covered_pct": 80,
-   "driver": {
-    "name": {
-     "it": "Mercato",
-     "en": "Market"
-    },
-    "up": false
-   },
-   "last": {
-    "d": "2026-12-28",
-    "c": 101.8601,
-    "v": 87609
-   },
-   "tx": 695,
-   "buyers": 0,
-   "sellers": 1,
-   "net_musd": -0.589,
-   "cluster": false,
-   "errors": 0,
-   "next_report": "2027-02-03",
-   "hq": {
-    "city": "Southfield",
-    "st": "MI",
     "country": "United States"
    }
   },
@@ -50156,8 +51109,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 31.33,
-    "v": 266375
+    "c": 31.35,
+    "v": 286922
    },
    "tx": 960,
    "buyers": 0,
@@ -50170,45 +51123,6 @@
     "city": "Billings",
     "st": "MT",
     "country": "United States"
-   }
-  },
-  {
-   "ticker": "OFG",
-   "name": "OFG BANCORP",
-   "group": {
-    "it": "Piccole capitalizzazioni USA",
-    "en": "US small caps"
-   },
-   "score": 43,
-   "verdict": {
-    "it": "Leggermente ribassista",
-    "en": "Mildly bearish"
-   },
-   "confidence": "Media",
-   "covered_pct": 80,
-   "driver": {
-    "name": {
-     "it": "Mercato",
-     "en": "Market"
-    },
-    "up": false
-   },
-   "last": {
-    "d": "2026-12-28",
-    "c": 43.2399,
-    "v": 13949
-   },
-   "tx": 656,
-   "buyers": 0,
-   "sellers": 1,
-   "net_musd": -0.382,
-   "cluster": false,
-   "errors": 0,
-   "next_report": "2027-01-28",
-   "hq": {
-    "city": "San Juan",
-    "st": null,
-    "country": "Puerto Rico"
    }
   },
   {
@@ -50235,7 +51149,7 @@
    "last": {
     "d": "2026-12-28",
     "c": 37.53,
-    "v": 56993
+    "v": 63920
    },
    "tx": 622,
    "buyers": 0,
@@ -50273,8 +51187,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 68.61,
-    "v": 51427
+    "c": 68.65,
+    "v": 55779
    },
    "tx": 844,
    "buyers": 0,
@@ -50312,8 +51226,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 31.6,
-    "v": 37833
+    "c": 31.65,
+    "v": 46817
    },
    "tx": 665,
    "buyers": 0,
@@ -50351,8 +51265,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 33.79,
-    "v": 116727
+    "c": 33.92,
+    "v": 128533
    },
    "tx": 56,
    "buyers": 0,
@@ -50390,8 +51304,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 291.78,
-    "v": 605128
+    "c": 292.9,
+    "v": 682919
    },
    "tx": 1246,
    "buyers": 0,
@@ -50403,45 +51317,6 @@
    "hq": {
     "city": "Dallas",
     "st": "TX",
-    "country": "United States"
-   }
-  },
-  {
-   "ticker": "ICHR",
-   "name": "ICHOR HOLDINGS, LTD.",
-   "group": {
-    "it": "Semiconduttori e apparecchiature",
-    "en": "Semiconductors and equipment"
-   },
-   "score": 42,
-   "verdict": {
-    "it": "Leggermente ribassista",
-    "en": "Mildly bearish"
-   },
-   "confidence": "Media",
-   "covered_pct": 80,
-   "driver": {
-    "name": {
-     "it": "Mercato",
-     "en": "Market"
-    },
-    "up": false
-   },
-   "last": {
-    "d": "2026-12-28",
-    "c": 28.025,
-    "v": 155471
-   },
-   "tx": 388,
-   "buyers": 0,
-   "sellers": 0,
-   "net_musd": 0.0,
-   "cluster": false,
-   "errors": 0,
-   "next_report": "2027-02-08",
-   "hq": {
-    "city": "Fremont",
-    "st": "CA",
     "country": "United States"
    }
   },
@@ -50468,8 +51343,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 344.01,
-    "v": 6953142
+    "c": 344.24,
+    "v": 8015048
    },
    "tx": 883,
    "buyers": 0,
@@ -50507,8 +51382,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 207.88,
-    "v": 886840
+    "c": 207.95,
+    "v": 971440
    },
    "tx": 2382,
    "buyers": 0,
@@ -50546,8 +51421,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 129.485,
-    "v": 60299
+    "c": 129.705,
+    "v": 67633
    },
    "tx": 625,
    "buyers": 0,
@@ -50585,8 +51460,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 107.77,
-    "v": 784248
+    "c": 107.845,
+    "v": 899578
    },
    "tx": 2221,
    "buyers": 0,
@@ -50624,8 +51499,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 94.135,
-    "v": 672766
+    "c": 94.245,
+    "v": 737350
    },
    "tx": 872,
    "buyers": 0,
@@ -50663,8 +51538,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 131.56,
-    "v": 514352
+    "c": 130.775,
+    "v": 604342
    },
    "tx": 777,
    "buyers": 0,
@@ -50702,8 +51577,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 102.08,
-    "v": 351363
+    "c": 102.22,
+    "v": 436680
    },
    "tx": 1434,
    "buyers": 0,
@@ -50741,8 +51616,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 173.025,
-    "v": 310815
+    "c": 173.83,
+    "v": 349882
    },
    "tx": 2520,
    "buyers": 0,
@@ -50780,8 +51655,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 239.11,
-    "v": 33379
+    "c": 239.44,
+    "v": 37718
    },
    "tx": 1007,
    "buyers": 0,
@@ -50797,8 +51672,8 @@
    }
   },
   {
-   "ticker": "ATI",
-   "name": "ATI INC",
+   "ticker": "ESAB",
+   "name": "ESAB Corp",
    "group": {
     "it": "Medie capitalizzazioni USA",
     "en": "US mid caps"
@@ -50808,8 +51683,8 @@
     "it": "Leggermente ribassista",
     "en": "Mildly bearish"
    },
-   "confidence": "Media",
-   "covered_pct": 80,
+   "confidence": "Alta",
+   "covered_pct": 100,
    "driver": {
     "name": {
      "it": "Mercato",
@@ -50819,58 +51694,19 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 222.43,
-    "v": 221641
+    "c": 78.55,
+    "v": 50348
    },
-   "tx": 677,
+   "tx": 470,
    "buyers": 0,
-   "sellers": 2,
-   "net_musd": -2.429,
+   "sellers": 1,
+   "net_musd": -0.294,
    "cluster": false,
    "errors": 0,
-   "next_report": "2027-02-02",
+   "next_report": null,
    "hq": {
-    "city": "Dallas",
-    "st": "TX",
-    "country": "United States"
-   }
-  },
-  {
-   "ticker": "CW",
-   "name": "CURTISS WRIGHT CORP",
-   "group": {
-    "it": "Medie capitalizzazioni USA",
-    "en": "US mid caps"
-   },
-   "score": 42,
-   "verdict": {
-    "it": "Leggermente ribassista",
-    "en": "Mildly bearish"
-   },
-   "confidence": "Media",
-   "covered_pct": 80,
-   "driver": {
-    "name": {
-     "it": "Mercato",
-     "en": "Market"
-    },
-    "up": false
-   },
-   "last": {
-    "d": "2026-12-28",
-    "c": 506.06,
-    "v": 50090
-   },
-   "tx": 605,
-   "buyers": 0,
-   "sellers": 2,
-   "net_musd": -1.872,
-   "cluster": false,
-   "errors": 0,
-   "next_report": "2027-02-10",
-   "hq": {
-    "city": "Davidson",
-    "st": "NC",
+    "city": "North Bethesda",
+    "st": "MD",
     "country": "United States"
    }
   },
@@ -50897,8 +51733,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 128.16,
-    "v": 30193
+    "c": 128.06,
+    "v": 32475
    },
    "tx": 787,
    "buyers": 0,
@@ -50910,6 +51746,45 @@
    "hq": {
     "city": "Houston",
     "st": "TX",
+    "country": "United States"
+   }
+  },
+  {
+   "ticker": "LEA",
+   "name": "LEAR CORP",
+   "group": {
+    "it": "Medie capitalizzazioni USA",
+    "en": "US mid caps"
+   },
+   "score": 42,
+   "verdict": {
+    "it": "Leggermente ribassista",
+    "en": "Mildly bearish"
+   },
+   "confidence": "Alta",
+   "covered_pct": 100,
+   "driver": {
+    "name": {
+     "it": "Mercato",
+     "en": "Market"
+    },
+    "up": false
+   },
+   "last": {
+    "d": "2026-12-28",
+    "c": 101.76,
+    "v": 100194
+   },
+   "tx": 695,
+   "buyers": 0,
+   "sellers": 1,
+   "net_musd": -0.589,
+   "cluster": false,
+   "errors": 0,
+   "next_report": "2027-02-03",
+   "hq": {
+    "city": "Southfield",
+    "st": "MI",
     "country": "United States"
    }
   },
@@ -50936,8 +51811,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 14.305,
-    "v": 956005
+    "c": 14.315,
+    "v": 1176130
    },
    "tx": 595,
    "buyers": 0,
@@ -50949,6 +51824,123 @@
    "hq": {
     "city": "El Segundo",
     "st": "CA",
+    "country": "United States"
+   }
+  },
+  {
+   "ticker": "USFD",
+   "name": "US Foods Holding Corp.",
+   "group": {
+    "it": "Medie capitalizzazioni USA",
+    "en": "US mid caps"
+   },
+   "score": 42,
+   "verdict": {
+    "it": "Leggermente ribassista",
+    "en": "Mildly bearish"
+   },
+   "confidence": "Alta",
+   "covered_pct": 100,
+   "driver": {
+    "name": {
+     "it": "Mercato",
+     "en": "Market"
+    },
+    "up": false
+   },
+   "last": {
+    "d": "2026-12-28",
+    "c": 110.355,
+    "v": 115512
+   },
+   "tx": 848,
+   "buyers": 0,
+   "sellers": 0,
+   "net_musd": 0.0,
+   "cluster": false,
+   "errors": 0,
+   "next_report": "2027-02-11",
+   "hq": {
+    "city": "Rosemont",
+    "st": "IL",
+    "country": "United States"
+   }
+  },
+  {
+   "ticker": "CASH",
+   "name": "PATHWARD FINANCIAL, INC.",
+   "group": {
+    "it": "Piccole capitalizzazioni USA",
+    "en": "US small caps"
+   },
+   "score": 42,
+   "verdict": {
+    "it": "Leggermente ribassista",
+    "en": "Mildly bearish"
+   },
+   "confidence": "Alta",
+   "covered_pct": 100,
+   "driver": {
+    "name": {
+     "it": "Mercato",
+     "en": "Market"
+    },
+    "up": false
+   },
+   "last": {
+    "d": "2026-12-28",
+    "c": 64.04,
+    "v": 44770
+   },
+   "tx": 813,
+   "buyers": 0,
+   "sellers": 0,
+   "net_musd": 0.0,
+   "cluster": false,
+   "errors": 0,
+   "next_report": "2027-01-28",
+   "hq": {
+    "city": "Sioux Falls",
+    "st": "SD",
+    "country": "United States"
+   }
+  },
+  {
+   "ticker": "FCF",
+   "name": "FIRST COMMONWEALTH FINANCIAL CORP /PA/",
+   "group": {
+    "it": "Piccole capitalizzazioni USA",
+    "en": "US small caps"
+   },
+   "score": 42,
+   "verdict": {
+    "it": "Leggermente ribassista",
+    "en": "Mildly bearish"
+   },
+   "confidence": "Alta",
+   "covered_pct": 100,
+   "driver": {
+    "name": {
+     "it": "Mercato",
+     "en": "Market"
+    },
+    "up": false
+   },
+   "last": {
+    "d": "2026-12-28",
+    "c": 17.98,
+    "v": 145121
+   },
+   "tx": 543,
+   "buyers": 0,
+   "sellers": 1,
+   "net_musd": -0.136,
+   "cluster": false,
+   "errors": 0,
+   "next_report": "2027-01-26",
+   "hq": {
+    "city": "Indiana",
+    "st": "PA",
     "country": "United States"
    }
   },
@@ -50975,8 +51967,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 19.325,
-    "v": 1096151
+    "c": 19.31,
+    "v": 1194917
    },
    "tx": 805,
    "buyers": 0,
@@ -51014,8 +52006,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 7.42,
-    "v": 206056
+    "c": 7.241,
+    "v": 277770
    },
    "tx": 447,
    "buyers": 0,
@@ -51054,7 +52046,7 @@
    "last": {
     "d": "2026-12-28",
     "c": 92.57,
-    "v": 297275
+    "v": 350038
    },
    "tx": 1425,
    "buyers": 0,
@@ -51092,8 +52084,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 46.885,
-    "v": 1768636
+    "c": 47.005,
+    "v": 2040340
    },
    "tx": 2638,
    "buyers": 0,
@@ -51131,8 +52123,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 211.97,
-    "v": 1214805
+    "c": 212.02,
+    "v": 1369802
    },
    "tx": 1209,
    "buyers": 0,
@@ -51143,6 +52135,45 @@
    "next_report": "2027-01-29",
    "hq": {
     "city": "Houston",
+    "st": "TX",
+    "country": "United States"
+   }
+  },
+  {
+   "ticker": "DHI",
+   "name": "HORTON D R INC /DE/",
+   "group": {
+    "it": "Consumi discrezionali",
+    "en": "Consumer discretionary"
+   },
+   "score": 41,
+   "verdict": {
+    "it": "Leggermente ribassista",
+    "en": "Mildly bearish"
+   },
+   "confidence": "Alta",
+   "covered_pct": 100,
+   "driver": {
+    "name": {
+     "it": "Guidance e tono",
+     "en": "Guidance and tone"
+    },
+    "up": false
+   },
+   "last": {
+    "d": "2026-12-28",
+    "c": 131.295,
+    "v": 428387
+   },
+   "tx": 1045,
+   "buyers": 0,
+   "sellers": 1,
+   "net_musd": -2.908,
+   "cluster": false,
+   "errors": 0,
+   "next_report": "2027-01-19",
+   "hq": {
+    "city": "Arlington",
     "st": "TX",
     "country": "United States"
    }
@@ -51170,8 +52201,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 96.485,
-    "v": 440784
+    "c": 96.47,
+    "v": 493880
    },
    "tx": 1101,
    "buyers": 0,
@@ -51209,8 +52240,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 77.83,
-    "v": 89917
+    "c": 77.96,
+    "v": 120086
    },
    "tx": 822,
    "buyers": 0,
@@ -51222,6 +52253,45 @@
    "hq": {
     "city": "Chattanooga",
     "st": "TN",
+    "country": "United States"
+   }
+  },
+  {
+   "ticker": "ALV",
+   "name": "AUTOLIV INC",
+   "group": {
+    "it": "Medie capitalizzazioni USA",
+    "en": "US mid caps"
+   },
+   "score": 41,
+   "verdict": {
+    "it": "Leggermente ribassista",
+    "en": "Mildly bearish"
+   },
+   "confidence": "Alta",
+   "covered_pct": 100,
+   "driver": {
+    "name": {
+     "it": "Mercato",
+     "en": "Market"
+    },
+    "up": false
+   },
+   "last": {
+    "d": "2026-12-28",
+    "c": 119.05,
+    "v": 103209
+   },
+   "tx": 509,
+   "buyers": 0,
+   "sellers": 0,
+   "net_musd": 0.0,
+   "cluster": false,
+   "errors": 0,
+   "next_report": "2027-01-29",
+   "hq": {
+    "city": "Ogden",
+    "st": "UT",
     "country": "United States"
    }
   },
@@ -51248,8 +52318,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 47.72,
-    "v": 84204
+    "c": 47.9,
+    "v": 99455
    },
    "tx": 876,
    "buyers": 0,
@@ -51287,8 +52357,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 448.22,
-    "v": 966365
+    "c": 448.02,
+    "v": 1069044
    },
    "tx": 1064,
    "buyers": 0,
@@ -51300,6 +52370,45 @@
    "hq": {
     "city": "San Francisco",
     "st": "CA",
+    "country": "United States"
+   }
+  },
+  {
+   "ticker": "PG",
+   "name": "PROCTER & GAMBLE Co",
+   "group": {
+    "it": "Grandi capitalizzazioni USA",
+    "en": "US large caps"
+   },
+   "score": 40,
+   "verdict": {
+    "it": "Leggermente ribassista",
+    "en": "Mildly bearish"
+   },
+   "confidence": "Alta",
+   "covered_pct": 100,
+   "driver": {
+    "name": {
+     "it": "Mercato",
+     "en": "Market"
+    },
+    "up": false
+   },
+   "last": {
+    "d": "2026-12-28",
+    "c": 176.055,
+    "v": 1374015
+   },
+   "tx": 2173,
+   "buyers": 0,
+   "sellers": 10,
+   "net_musd": -31.762,
+   "cluster": false,
+   "errors": 0,
+   "next_report": "2027-01-28",
+   "hq": {
+    "city": "Cincinnati",
+    "st": "OH",
     "country": "United States"
    }
   },
@@ -51326,8 +52435,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 256.21,
-    "v": 1579841
+    "c": 257.085,
+    "v": 1662414
    },
    "tx": 5675,
    "buyers": 0,
@@ -51365,8 +52474,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 95.28,
-    "v": 797362
+    "c": 95.31,
+    "v": 898850
    },
    "tx": 1736,
    "buyers": 0,
@@ -51404,8 +52513,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 485.495,
-    "v": 95455
+    "c": 486.365,
+    "v": 138294
    },
    "tx": 1417,
    "buyers": 0,
@@ -51443,8 +52552,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 142.175,
-    "v": 290711
+    "c": 142.25,
+    "v": 323708
    },
    "tx": 908,
    "buyers": 0,
@@ -51482,8 +52591,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 3075.03,
-    "v": 29382
+    "c": 3069.8999,
+    "v": 32170
    },
    "tx": 1789,
    "buyers": 0,
@@ -51521,8 +52630,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 113.825,
-    "v": 208276
+    "c": 113.59,
+    "v": 230763
    },
    "tx": 420,
    "buyers": 0,
@@ -51560,8 +52669,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 130.99,
-    "v": 99105
+    "c": 130.805,
+    "v": 105393
    },
    "tx": 1597,
    "buyers": 0,
@@ -51599,8 +52708,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 91.26,
-    "v": 85433
+    "c": 91.32,
+    "v": 92375
    },
    "tx": 621,
    "buyers": 0,
@@ -51613,6 +52722,45 @@
     "city": "Burnaby",
     "st": null,
     "country": "British Columbia, Canada"
+   }
+  },
+  {
+   "ticker": "GNTX",
+   "name": "GENTEX CORP",
+   "group": {
+    "it": "Medie capitalizzazioni USA",
+    "en": "US mid caps"
+   },
+   "score": 40,
+   "verdict": {
+    "it": "Leggermente ribassista",
+    "en": "Mildly bearish"
+   },
+   "confidence": "Media",
+   "covered_pct": 100,
+   "driver": {
+    "name": {
+     "it": "Guidance e tono",
+     "en": "Guidance and tone"
+    },
+    "up": false
+   },
+   "last": {
+    "d": "2026-12-28",
+    "c": 20.115,
+    "v": 440088
+   },
+   "tx": 499,
+   "buyers": 0,
+   "sellers": 0,
+   "net_musd": 0.0,
+   "cluster": false,
+   "errors": 0,
+   "next_report": "2027-01-29",
+   "hq": {
+    "city": "Zeeland",
+    "st": "MI",
+    "country": "United States"
    }
   },
   {
@@ -51638,8 +52786,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 76.07,
-    "v": 124031
+    "c": 76.105,
+    "v": 140591
    },
    "tx": 780,
    "buyers": 0,
@@ -51677,8 +52825,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 726.64,
-    "v": 3471586
+    "c": 728.0599,
+    "v": 3937579
    },
    "tx": 17221,
    "buyers": 0,
@@ -51690,45 +52838,6 @@
    "hq": {
     "city": "Menlo Park",
     "st": "CA",
-    "country": "United States"
-   }
-  },
-  {
-   "ticker": "PG",
-   "name": "PROCTER & GAMBLE Co",
-   "group": {
-    "it": "Grandi capitalizzazioni USA",
-    "en": "US large caps"
-   },
-   "score": 39,
-   "verdict": {
-    "it": "Leggermente ribassista",
-    "en": "Mildly bearish"
-   },
-   "confidence": "Media",
-   "covered_pct": 80,
-   "driver": {
-    "name": {
-     "it": "Mercato",
-     "en": "Market"
-    },
-    "up": false
-   },
-   "last": {
-    "d": "2026-12-28",
-    "c": 176.175,
-    "v": 1252189
-   },
-   "tx": 2173,
-   "buyers": 0,
-   "sellers": 10,
-   "net_musd": -31.762,
-   "cluster": false,
-   "errors": 0,
-   "next_report": "2027-01-28",
-   "hq": {
-    "city": "Cincinnati",
-    "st": "OH",
     "country": "United States"
    }
   },
@@ -51755,8 +52864,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 1056.0596,
-    "v": 243791
+    "c": 1055.725,
+    "v": 277091
    },
    "tx": 1212,
    "buyers": 0,
@@ -51794,8 +52903,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 180.4,
-    "v": 394836
+    "c": 180.5175,
+    "v": 465194
    },
    "tx": 2597,
    "buyers": 0,
@@ -51833,8 +52942,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 14.44,
-    "v": 695621
+    "c": 14.525,
+    "v": 801047
    },
    "tx": 338,
    "buyers": 0,
@@ -51872,8 +52981,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 357.66,
-    "v": 185136
+    "c": 357.76,
+    "v": 212268
    },
    "tx": 829,
    "buyers": 0,
@@ -51911,8 +53020,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 167.925,
-    "v": 161514
+    "c": 167.74,
+    "v": 181274
    },
    "tx": 1184,
    "buyers": 0,
@@ -51950,8 +53059,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 100.82,
-    "v": 92055
+    "c": 100.875,
+    "v": 100636
    },
    "tx": 732,
    "buyers": 0,
@@ -51963,6 +53072,45 @@
    "hq": {
     "city": "Oaks",
     "st": "PA",
+    "country": "United States"
+   }
+  },
+  {
+   "ticker": "XRAY",
+   "name": "DENTSPLY SIRONA Inc.",
+   "group": {
+    "it": "Medie capitalizzazioni USA",
+    "en": "US mid caps"
+   },
+   "score": 38,
+   "verdict": {
+    "it": "Leggermente ribassista",
+    "en": "Mildly bearish"
+   },
+   "confidence": "Alta",
+   "covered_pct": 100,
+   "driver": {
+    "name": {
+     "it": "Guidance e tono",
+     "en": "Guidance and tone"
+    },
+    "up": false
+   },
+   "last": {
+    "d": "2026-12-28",
+    "c": 7.735,
+    "v": 801311
+   },
+   "tx": 1299,
+   "buyers": 0,
+   "sellers": 0,
+   "net_musd": 0.0,
+   "cluster": false,
+   "errors": 0,
+   "next_report": null,
+   "hq": {
+    "city": "Charlotte",
+    "st": "NC",
     "country": "United States"
    }
   },
@@ -51989,8 +53137,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 54.395,
-    "v": 558940
+    "c": 54.485,
+    "v": 633993
    },
    "tx": 636,
    "buyers": 0,
@@ -52028,8 +53176,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 6.1461,
-    "v": 760222
+    "c": 6.165,
+    "v": 834874
    },
    "tx": 166,
    "buyers": 0,
@@ -52067,8 +53215,8 @@
    },
    "last": {
     "d": "2026-12-28",
-    "c": 332.38,
-    "v": 410831
+    "c": 331.73,
+    "v": 469709
    },
    "tx": 952,
    "buyers": 0,
