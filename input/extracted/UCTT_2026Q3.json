@@ -1,0 +1,207 @@
+{
+  "ticker": "UCTT",
+  "quarter": "T3 '26",
+  "call_date": "2026-10-27",
+  "tone": 82,
+  "tone_why": {
+    "it": "Ricavi record, +48,8% a 759 milioni di dollari, e utile sopra la guida: Ultra Clean costruisce parti dei macchinari per fabbricare chip e l'IA fa correre gli ordini. Per il quarto trimestre prevede 800–860 milioni. Il tono è molto positivo e pratico: «non abbiamo saltato un solo modulo». Per crescere però serve cassa: quella operativa è negativa per 42 milioni, il magazzino sale e la società ha venduto nuove azioni per oltre 200 milioni.",
+    "en": "Record revenue, up 48.8% to $759 million, and earnings above guidance: Ultra Clean builds parts of chipmaking machines and AI is driving orders. For the fourth quarter it expects $800–860 million. The tone is very positive and practical: \"we did not miss a single module\". Growing takes cash, though: operating cash flow is negative by $42.3 million, inventory is rising and the company has sold more than $200 million of new shares."
+  },
+  "guidance": [
+    {
+      "metric": {
+        "it": "Ricavi T4 2026",
+        "en": "Q4 2026 revenue"
+      },
+      "value": {
+        "it": "800–860 milioni di dollari, +9,4% a metà intervallo",
+        "en": "$800–860 million, up 9.4% at the midpoint"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Utile per azione T4 2026",
+        "en": "Q4 2026 EPS"
+      },
+      "value": {
+        "it": "1,11–1,35 $",
+        "en": "$1.11–1.35"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Spesa mondiale in macchine per chip 2027",
+        "en": "2027 global chip equipment spending"
+      },
+      "value": {
+        "it": "oltre 200 miliardi di dollari",
+        "en": "above $200 billion"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Capacità produttiva",
+        "en": "Production capacity"
+      },
+      "value": {
+        "it": "circa 4 miliardi di dollari di ricavi già nel primo trimestre 2027",
+        "en": "approximately $4 billion of revenue as early as Q1"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Margine lordo a 4 miliardi di ricavi",
+        "en": "Gross margin at $4 billion of revenue"
+      },
+      "value": {
+        "it": "20% (17,3% oggi)",
+        "en": "20% (17.3% now)"
+      },
+      "direction": "confermata"
+    }
+  ],
+  "qa": [
+    {
+      "question": {
+        "it": "Che garanzie avete dai clienti per questi investimenti?",
+        "en": "What assurances do customers give you for this investment?"
+      },
+      "answer_summary": {
+        "it": "Parla di dialogo aperto e previsioni condivise, non di impegni scritti.",
+        "en": "He talks about open dialogue and shared forecasts, not written commitments."
+      },
+      "directness": 3
+    },
+    {
+      "question": {
+        "it": "Puntate su un mercato da 330 miliardi?",
+        "en": "Are you betting on a $330 billion market?"
+      },
+      "answer_summary": {
+        "it": "No: 5 miliardi di ricavi corrispondono a circa 250.",
+        "en": "No: $5 billion of revenue corresponds to about $250 billion."
+      },
+      "directness": 5
+    },
+    {
+      "question": {
+        "it": "Quando finirà la scarsità di regolatori di gas?",
+        "en": "When will the shortage of gas flow controllers end?"
+      },
+      "answer_summary": {
+        "it": "Forse fra un trimestre o due.",
+        "en": "It may continue for a quarter or two."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "I ritardi di altri fornitori possono frenare anche voi?",
+        "en": "Can other suppliers' delays hold you back too?"
+      },
+      "answer_summary": {
+        "it": "Finora no; compra in anticipo le parti critiche.",
+        "en": "Not so far; it is buying critical parts ahead."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Siete più ottimisti di tre mesi fa?",
+        "en": "Are you more optimistic than three months ago?"
+      },
+      "answer_summary": {
+        "it": "L'umore è simile, ma il 2027 è più certo e il 2028 prende forma.",
+        "en": "The mood is similar, but 2027 is firmer and 2028 is taking shape."
+      },
+      "directness": 4
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {
+        "it": "Previsioni sul 2027",
+        "en": "View of 2027"
+      },
+      "from": {
+        "it": "un intervallo ampio, tre mesi fa",
+        "en": "a wider range a quarter ago"
+      },
+      "to": {
+        "it": "oltre 200 miliardi, più certi",
+        "en": "above $200 billion, more confirmed"
+      },
+      "note": {
+        "it": "Lo dicono anche i suoi clienti.",
+        "en": "Its customers say so too."
+      }
+    },
+    {
+      "topic": {
+        "it": "Lavoro con i clienti",
+        "en": "Work with customers"
+      },
+      "from": {
+        "it": "costruire su disegno altrui",
+        "en": "building to someone else's design"
+      },
+      "to": {
+        "it": "progettare insieme dall'inizio",
+        "en": "designing together from the start"
+      },
+      "note": {
+        "it": "Otto nuovi programmi vinti di recente.",
+        "en": "It recently won eight new programs."
+      }
+    },
+    {
+      "topic": {
+        "it": "Stabilimento in Malesia",
+        "en": "Malaysia plant"
+      },
+      "from": {
+        "it": "ampliamento previsto più avanti",
+        "en": "expansion planned for later"
+      },
+      "to": {
+        "it": "già in funzione",
+        "en": "already online"
+      },
+      "note": {
+        "it": "Ha aiutato a superare le attese.",
+        "en": "It helped beat expectations."
+      }
+    },
+    {
+      "topic": {
+        "it": "Linea di credito",
+        "en": "Credit line"
+      },
+      "from": {
+        "it": "in parte utilizzata",
+        "en": "partly drawn"
+      },
+      "to": {
+        "it": "rimborsata",
+        "en": "paid off"
+      },
+      "note": {
+        "it": "Con i 169 milioni delle azioni vendute a ottobre.",
+        "en": "With the $169.1 million from shares sold in October."
+      }
+    }
+  ],
+  "dictionary": {
+    "w": 3856,
+    "p": 75,
+    "n": 33,
+    "u": 37
+  },
+  "file": "UCTT_2026Q3.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}

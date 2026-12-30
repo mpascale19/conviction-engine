@@ -1,0 +1,207 @@
+{
+  "ticker": "PCAR",
+  "quarter": "T3 '26",
+  "call_date": "2026-10-27",
+  "tone": 78,
+  "tone_why": {
+    "it": "Utile +44% a 847,5 milioni di dollari per il costruttore dei camion Kenworth, Peterbilt e DAF, con ricavi +19% e vendite record di ricambi. La domanda c'è: il 2026 è tutto venduto e per il 2027 prevede un mercato americano in crescita. A frenare sono i fornitori, che non tengono il passo, e il margine del quarto trimestre resta fermo. Il tono è molto positivo, quasi da squadra vincente, ma sui margini del 2027 il capo non dà numeri.",
+    "en": "Profit up 44% to $847.5 million for the maker of Kenworth, Peterbilt and DAF trucks, with revenue up 19% and record parts sales. Demand is there: 2026 is sold out and it expects a growing American market in 2027. What holds it back is suppliers that cannot keep pace, and the fourth-quarter margin stays flat. The tone is very upbeat, almost that of a winning team, but on 2027 margins the CEO gives no numbers."
+  },
+  "guidance": [
+    {
+      "metric": {
+        "it": "Consegne di camion T4 2026",
+        "en": "Q4 2026 truck deliveries"
+      },
+      "value": {
+        "it": "41.000–43.000 (40.100 nel T3)",
+        "en": "41,000 to 43,000 (40,100 in Q3)"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Margine lordo T4 2026",
+        "en": "Q4 2026 gross margin"
+      },
+      "value": {
+        "it": "14–15%, stabile; prima lo attendeva in aumento",
+        "en": "14% to 15%, flat; it had previously pointed to an increase"
+      },
+      "direction": "ridotta"
+    },
+    {
+      "metric": {
+        "it": "Mercato dei camion pesanti in Nord America 2027",
+        "en": "2027 North American heavy truck market"
+      },
+      "value": {
+        "it": "240.000–280.000 (240.000–260.000 nel 2026)",
+        "en": "240,000 to 280,000 (240,000 to 260,000 in 2026)"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Mercato europeo 2027",
+        "en": "2027 European market"
+      },
+      "value": {
+        "it": "300.000–320.000 camion, come nel 2026",
+        "en": "300,000 to 320,000 trucks, as in 2026"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Crescita dei ricambi 2026",
+        "en": "2026 parts growth"
+      },
+      "value": {
+        "it": "3–5%",
+        "en": "3% to 5%"
+      },
+      "direction": "confermata"
+    }
+  ],
+  "qa": [
+    {
+      "question": {
+        "it": "Sono i fornitori a limitare le consegne?",
+        "en": "Are suppliers limiting deliveries?"
+      },
+      "answer_summary": {
+        "it": "Sì, nel terzo trimestre; nel quarto la situazione migliora.",
+        "en": "Yes, in the third quarter; the fourth is improving."
+      },
+      "directness": 5
+    },
+    {
+      "question": {
+        "it": "Prendete già ordini per il 2027 senza le nuove regole sulle emissioni?",
+        "en": "Are you taking 2027 orders without the new emissions rules?"
+      },
+      "answer_summary": {
+        "it": "Sì, ma è presto: i clienti vogliono i motori attuali, già provati.",
+        "en": "Yes, but it is early: customers want today's proven engines."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "C'è stato un beneficio straordinario dai dazi?",
+        "en": "Was there a one-off benefit from tariffs?"
+      },
+      "answer_summary": {
+        "it": "Qualche beneficio sì, ma lo definisce poco rilevante e non lo quantifica.",
+        "en": "Some benefits, but he calls them not material and gives no figure."
+      },
+      "directness": 2
+    },
+    {
+      "question": {
+        "it": "Che margini dobbiamo aspettarci nel 2027?",
+        "en": "What margins should we expect in 2027?"
+      },
+      "answer_summary": {
+        "it": "Nessun numero: incertezza all'inizio, poi un mercato più forte.",
+        "en": "No number: uncertainty at first, then a stronger market."
+      },
+      "directness": 2
+    },
+    {
+      "question": {
+        "it": "I dazi sui camion importati aiutano i vostri utili?",
+        "en": "Do tariffs on imported trucks help your profits?"
+      },
+      "answer_summary": {
+        "it": "Indica il margine sui camion, da 240 a 570 milioni da fine 2025.",
+        "en": "Points to truck margin, from $240 million to $570 million since late 2025."
+      },
+      "directness": 4
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {
+        "it": "Utile del trimestre",
+        "en": "Quarterly profit"
+      },
+      "from": {
+        "it": "590 milioni di dollari un anno fa",
+        "en": "$590 million a year ago"
+      },
+      "to": {
+        "it": "847,5 milioni",
+        "en": "$847.5 million"
+      },
+      "note": {
+        "it": "Prezzi dei camion più alti e costi sotto controllo.",
+        "en": "Higher truck prices and disciplined costs."
+      }
+    },
+    {
+      "topic": {
+        "it": "Sistemi digitali di bordo",
+        "en": "Onboard digital systems"
+      },
+      "from": {
+        "it": "aggiunti dopo, da altre aziende",
+        "en": "installed later, by third parties"
+      },
+      "to": {
+        "it": "già montati in fabbrica con PACCAR Connect",
+        "en": "built in at the factory with PACCAR Connect"
+      },
+      "note": {
+        "it": "Apre nuove entrate, dice il capo.",
+        "en": "It opens new revenue streams, the company says."
+      }
+    },
+    {
+      "topic": {
+        "it": "Ricambi",
+        "en": "Parts"
+      },
+      "from": {
+        "it": "più pezzi originali, che rendono di più",
+        "en": "more proprietary parts, which earn more"
+      },
+      "to": {
+        "it": "solo la manutenzione necessaria",
+        "en": "only required maintenance"
+      },
+      "note": {
+        "it": "Molti camion sono fermi senza autista.",
+        "en": "Many trucks are parked without a driver."
+      }
+    },
+    {
+      "topic": {
+        "it": "Crescita delle flotte",
+        "en": "Fleet growth"
+      },
+      "from": {
+        "it": "consolidamento negli ultimi anni",
+        "en": "consolidation in recent years"
+      },
+      "to": {
+        "it": "primi segnali di ripresa",
+        "en": "first signs of a pickup"
+      },
+      "note": {
+        "it": "Pesano ancora gasolio e autisti.",
+        "en": "Fuel and driver costs still weigh."
+      }
+    }
+  ],
+  "dictionary": {
+    "w": 6158,
+    "p": 156,
+    "n": 42,
+    "u": 54
+  },
+  "file": "PCAR_2026Q3.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}

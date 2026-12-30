@@ -1,0 +1,207 @@
+{
+  "ticker": "ADBE",
+  "quarter": "T4 '26 (anno fiscale)",
+  "call_date": "2026-12-09",
+  "tone": 68,
+  "tone_why": {
+    "it": "Ricavi annui +12% a 26,64 miliardi di dollari e utile sopra gli obiettivi, ma il dato che anticipa il futuro delude: gli abbonamenti ricorrenti (ARR) crescono del 9,5% contro il 10,2% promesso, e nel 2027 solo del 3% circa. La parte creativa, cuore di Adobe, resterà ferma. Il nuovo capo si dice «convinto» di vincere con l'IA e presenta molti prodotti, ma ammette che l'IA è anche un ostacolo. Le risposte sono lunghe e raramente numeriche.",
+    "en": "Annual revenue up 12% to $26.64 billion and earnings above target, but the figure that anticipates the future disappoints: recurring subscriptions (ARR) grow 9.5% against the 10.2% promised, and only about 3% in 2027. The creative side, Adobe's heart, will be flat. The new CEO is \"convinced\" it will win with AI and presents many products, but admits AI is also a headwind. Answers are long and rarely numeric."
+  },
+  "guidance": [
+    {
+      "metric": {
+        "it": "Ricavi anno fiscale 2027",
+        "en": "Fiscal 2027 revenue"
+      },
+      "value": {
+        "it": "27,9–28,1 miliardi di dollari",
+        "en": "$27.9–28.1 billion"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Utile per azione rettificato anno fiscale 2027",
+        "en": "Fiscal 2027 adjusted EPS"
+      },
+      "value": {
+        "it": "28–28,20 $",
+        "en": "$28–28.20"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Crescita dell'ARR anno fiscale 2027",
+        "en": "Fiscal 2027 ARR growth"
+      },
+      "value": {
+        "it": "circa 3% (9,5% nel 2026)",
+        "en": "approximately 3% (9.5% in 2026)"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Ricavi dell'area creativa anno fiscale 2027",
+        "en": "Fiscal 2027 creativity revenue"
+      },
+      "value": {
+        "it": "circa stabili",
+        "en": "roughly flat"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Ricavi dai prodotti nati con l'IA, anno fiscale 2027",
+        "en": "Fiscal 2027 AI-first revenue"
+      },
+      "value": {
+        "it": "oltre 850 milioni di dollari (450 nel 2026)",
+        "en": "above $850 million ($450 million in 2026)"
+      },
+      "direction": "prima"
+    }
+  ],
+  "qa": [
+    {
+      "question": {
+        "it": "Perché l'ARR ha deluso?",
+        "en": "Why did ARR disappoint?"
+      },
+      "answer_summary": {
+        "it": "Chi arriva dai social compra meno in fretta; le aziende firmano ampliamenti più piccoli.",
+        "en": "Visitors from social media convert more slowly; companies sign smaller expansions."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Quando gli utenti gratuiti diventeranno ricavi?",
+        "en": "When will free users turn into revenue?"
+      },
+      "answer_summary": {
+        "it": "Nel corso dell'anno, dice, senza numeri.",
+        "en": "Over the course of the year, he says, without numbers."
+      },
+      "directness": 3
+    },
+    {
+      "question": {
+        "it": "Perché l'area creativa resterà ferma?",
+        "en": "Why will creativity be flat?"
+      },
+      "answer_summary": {
+        "it": "L'IA aiuta alcune attività e ne frena altre; niente aumenti di prezzo generali.",
+        "en": "AI helps some areas and hurts others; no broad price increase."
+      },
+      "directness": 3
+    },
+    {
+      "question": {
+        "it": "Quanta crescita nell'area marketing viene da Semrush?",
+        "en": "How much marketing growth comes from Semrush?"
+      },
+      "answer_summary": {
+        "it": "Non lo dice: precisa solo che la guida ne include un anno intero.",
+        "en": "Does not say: only that guidance includes a full year of it."
+      },
+      "directness": 2
+    },
+    {
+      "question": {
+        "it": "Con l'IA potete lavorare con meno persone?",
+        "en": "With AI, can you run with fewer people?"
+      },
+      "answer_summary": {
+        "it": "Evita la domanda: parla di innovare e servire i clienti più in fretta.",
+        "en": "Sidesteps: he talks about innovating and serving customers faster."
+      },
+      "directness": 2
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {
+        "it": "Misura principale",
+        "en": "Main metric"
+      },
+      "from": {
+        "it": "l'ARR, ogni trimestre",
+        "en": "ARR, every quarter"
+      },
+      "to": {
+        "it": "i ricavi da abbonamento di tre aree",
+        "en": "subscription revenue for three areas"
+      },
+      "note": {
+        "it": "L'ARR sarà aggiornato solo a fine anno.",
+        "en": "ARR will be updated only at the end of the year."
+      }
+    },
+    {
+      "topic": {
+        "it": "Area creativa",
+        "en": "Creativity"
+      },
+      "from": {
+        "it": "+9% nel 2026",
+        "en": "up 9% in 2026"
+      },
+      "to": {
+        "it": "circa stabile nel 2027",
+        "en": "roughly flat in 2027"
+      },
+      "note": {
+        "it": "La priorità è stabilizzarla.",
+        "en": "The priority is stabilizing it."
+      }
+    },
+    {
+      "topic": {
+        "it": "Prezzi",
+        "en": "Prices"
+      },
+      "from": {
+        "it": "aumenti generali nel 2025 e nel 2026",
+        "en": "broad increases in 2025 and 2026"
+      },
+      "to": {
+        "it": "nessuno previsto nel 2027",
+        "en": "none assumed in 2027"
+      },
+      "note": {
+        "it": "Resta un'opportunità di lungo periodo.",
+        "en": "It remains a long-term opportunity."
+      }
+    },
+    {
+      "topic": {
+        "it": "Contratti con le aziende",
+        "en": "Enterprise contracts"
+      },
+      "from": {
+        "it": "impegni lunghi",
+        "en": "long commitments"
+      },
+      "to": {
+        "it": "durate più brevi e prova del valore prima",
+        "en": "shorter terms and proof of value first"
+      },
+      "note": {
+        "it": "I clienti controllano di più la spesa in software.",
+        "en": "Customers scrutinize software spending more."
+      }
+    }
+  ],
+  "dictionary": {
+    "w": 8713,
+    "p": 256,
+    "n": 34,
+    "u": 64
+  },
+  "file": "ADBE_2026Q4.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}

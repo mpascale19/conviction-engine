@@ -1,0 +1,196 @@
+{
+  "ticker": "SPXC",
+  "quarter": "T3 '26",
+  "call_date": "2026-10-29",
+  "tone": 72,
+  "tone_why": {
+    "it": "Ricavi +20,5% e utile per azione +20%, eppure la guida sull'utile scende: la domanda di impianti di raffreddamento per data center corre più della capacità di produrli. Per stare dietro ai clienti SPX ha assunto in fretta e affidato lavorazioni all'esterno, con circa 25 milioni di dollari di costi in più. I dirigenti lo spiegano con franchezza e ammettono che forse hanno esagerato un po'. Il tono resta fiducioso: ordini record e nessuna resistenza sui prezzi.",
+    "en": "Revenue up 20.5% and EPS up 20%, yet earnings guidance goes down: demand for data center cooling equipment is outrunning the ability to build it. To keep up with customers SPX hired in a hurry and outsourced fabrication, at about $25 million of extra cost. Management explains it frankly and admits it may have overinvested \"a little bit\". The tone remains confident: record backlog and no pushback on prices."
+  },
+  "guidance": [
+    {
+      "metric": {
+        "it": "Utile per azione rettificato 2026",
+        "en": "2026 adjusted EPS"
+      },
+      "value": {
+        "it": "8,35 $ a metà intervallo, con il massimo abbassato a 8,50",
+        "en": "$8.35 at the midpoint, with the top end lowered to $8.50"
+      },
+      "direction": "ridotta"
+    },
+    {
+      "metric": {
+        "it": "Ricavi dai data center 2026",
+        "en": "2026 data center revenue"
+      },
+      "value": {
+        "it": "20–30 milioni di dollari sopra i 430 previsti",
+        "en": "$20–30 million above the $430 million planned"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Capacità per i data center a regime",
+        "en": "Data center capacity at full production"
+      },
+      "value": {
+        "it": "circa 1,1 miliardi di dollari di ricavi",
+        "en": "approximately $1.1 billion of revenue"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Margini dell'area climatizzazione 2027",
+        "en": "2027 HVAC margins"
+      },
+      "value": {
+        "it": "verso la parte alta dell'obiettivo di medio periodo",
+        "en": "toward the high end of its medium-term target"
+      },
+      "direction": "prima"
+    }
+  ],
+  "qa": [
+    {
+      "question": {
+        "it": "Le inefficienze continueranno?",
+        "en": "Will the inefficiencies continue?"
+      },
+      "answer_summary": {
+        "it": "Sì nel quarto trimestre; nel 2027 i nuovi assunti renderanno di più.",
+        "en": "Yes in the fourth quarter; in 2027 new hires will be more productive."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Quanto pesano le inefficienze e quanto i rincari?",
+        "en": "How much comes from inefficiency and how much from inflation?"
+      },
+      "answer_summary": {
+        "it": "Circa due terzi le prime, un terzo i secondi.",
+        "en": "About two-thirds the former, a third the latter."
+      },
+      "directness": 5
+    },
+    {
+      "question": {
+        "it": "Sono 25–30 milioni di costi in più?",
+        "en": "Is that $25–30 million of extra costs?"
+      },
+      "answer_summary": {
+        "it": "Circa 25: 15 di inefficienze, il resto rincari.",
+        "en": "About $25 million: $15 million of inefficiencies, the rest price-cost."
+      },
+      "directness": 5
+    },
+    {
+      "question": {
+        "it": "Arriverete a pieno regime già a inizio 2028?",
+        "en": "Will you reach full capacity early in 2028?"
+      },
+      "answer_summary": {
+        "it": "Non dà una data: è ottimista e lavora per accelerare.",
+        "en": "Gives no date: optimistic and working to go faster."
+      },
+      "directness": 2
+    },
+    {
+      "question": {
+        "it": "Col senno di poi, avreste fatto altro?",
+        "en": "In hindsight, would you have done anything differently?"
+      },
+      "answer_summary": {
+        "it": "Ammette più dimissioni e meno produttività del previsto; hanno cambiato assunzioni e formazione.",
+        "en": "Admits higher turnover and lower productivity than planned; it changed recruiting and training."
+      },
+      "directness": 5
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {
+        "it": "Margine della climatizzazione",
+        "en": "HVAC margin"
+      },
+      "from": {
+        "it": "26,5% atteso nel secondo semestre",
+        "en": "26.5% expected in the second half"
+      },
+      "to": {
+        "it": "circa 24%",
+        "en": "about 24%"
+      },
+      "note": {
+        "it": "È il calcolo di un analista, giudicato quasi giusto.",
+        "en": "An analyst's math, which the CFO calls \"close to right\"."
+      }
+    },
+    {
+      "topic": {
+        "it": "Lavorazione dei metalli",
+        "en": "Metal fabrication"
+      },
+      "from": {
+        "it": "in casa",
+        "en": "in-house"
+      },
+      "to": {
+        "it": "in parte affidata ad altri, a costi più alti",
+        "en": "partly outsourced, at higher cost"
+      },
+      "note": {
+        "it": "Tornerà all'interno con la nuova fabbrica.",
+        "en": "It will come back in-house with the new plant."
+      }
+    },
+    {
+      "topic": {
+        "it": "Fabbrica di Madison",
+        "en": "Madison plant"
+      },
+      "from": {
+        "it": "in preparazione",
+        "en": "being prepared"
+      },
+      "to": {
+        "it": "prime consegne nel trimestre",
+        "en": "first shipments in the quarter"
+      },
+      "note": {
+        "it": "A pieno regime da inizio 2027.",
+        "en": "In full production at the start of next year."
+      }
+    },
+    {
+      "topic": {
+        "it": "Ordini della climatizzazione",
+        "en": "HVAC backlog"
+      },
+      "from": {
+        "it": "sotto il miliardo di dollari",
+        "en": "below $1 billion"
+      },
+      "to": {
+        "it": "circa 1,1 miliardi, un record",
+        "en": "approximately $1.1 billion, a record"
+      },
+      "note": {
+        "it": "+69% in un anno senza acquisizioni.",
+        "en": "Up 69% in a year on an organic basis."
+      }
+    }
+  ],
+  "dictionary": {
+    "w": 7670,
+    "p": 113,
+    "n": 59,
+    "u": 64
+  },
+  "file": "SPXC_2026Q3.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}

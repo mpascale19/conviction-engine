@@ -61,6 +61,7 @@ STATE = "cache-trascrizioni/scaricate.json"
 EMPTY_TRIES = 2   # dopo due risposte vuote per la stessa call si smette di chiederla
 WAIT_DAYS = 5     # il pacchetto dura tre giorni, più due per estrarlo: poi la call si dà per persa
 AGAIN = 2         # una call persa si richiede al massimo due volte
+NEAR, WIDE = 10, 45   # giorni fra una call estratta e il comunicato dei conti: vedi extracted_pairs
 
 
 Limit = alphavantage.Limit      # Alpha Vantage dice che le richieste di oggi sono finite
@@ -124,9 +125,36 @@ def wanted(index, cards, have, per_company=2, months=13, today=None):
     return out
 
 
+def _apart(day, other):
+    """I giorni fra due date, o None se una manca o non si legge."""
+    try:
+        return abs((date.fromisoformat(day) - date.fromisoformat(other)).days)
+    except (TypeError, ValueError):
+        return None
+
+
 def extracted_pairs(folder, cards, fy_end):
-    """Le call già estratte in input/extracted, come coppie (ticker, data della call)."""
-    names = {os.path.basename(p)[:-5] for p in glob.glob(os.path.join(folder, "*.json"))}
+    """Le call già estratte in input/extracted, come coppie (ticker, data della call).
+
+    Contano il trimestre nel nome del file e la data scritta dentro (`call_date`): stesso
+    trimestre e al massimo WIDE giorni di distanza (così un comunicato che anticipa i conti
+    non passa per un'altra call), oppure qualunque trimestre e al massimo NEAR giorni. Un
+    file senza data vale per il nome.
+
+    Fino al 30 dicembre 2026 bastava il nome, provato anche con l'anno solare: la call di
+    novembre 2026 di Nvidia passava per "NVDA_2026Q3", che è quella di novembre 2025
+    (terzo trimestre FISCALE 2026), e non si chiedeva mai. Lo stesso per Broadcom, Oracle,
+    Micron, Hormel e Aehr.
+    """
+    files = {}                          # {ticker: {trimestre: data della call}}
+    for p in glob.glob(os.path.join(folder, "*.json")):
+        t, _, lab = os.path.basename(p)[:-5].rpartition("_")
+        try:
+            with open(p, encoding="utf-8") as f:
+                day = json.load(f).get("call_date")
+        except (OSError, ValueError, AttributeError):
+            day = None
+        files.setdefault(t, {})[lab] = day
     out = set()
     for t, c in cards.items():
         for e in c.get("events_hist") or []:
@@ -134,8 +162,11 @@ def extracted_pairs(folder, cards, fy_end):
                 labels = {calendar_label(e[0])}
                 if t in fy_end:
                     labels.add(fiscal_label(e[0], fy_end[t]))
-                if any(f"{t}_{lab}" in names for lab in labels):
-                    out.add((t, e[0]))
+                for lab, day in (files.get(t) or {}).items():
+                    gap, same = _apart(day, e[0]), lab in labels
+                    if (gap is None and same) or (gap is not None and gap <= (WIDE if same else NEAR)):
+                        out.add((t, e[0]))
+                        break
     return out
 
 

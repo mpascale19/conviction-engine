@@ -1,0 +1,196 @@
+{
+  "ticker": "CLB",
+  "quarter": "T3 '26",
+  "call_date": "2026-10-28",
+  "tone": 58,
+  "tone_why": {
+    "it": "Trimestre in ripresa sul precedente ma sotto quello di un anno fa per questa società che analizza rocce e greggio per le compagnie petrolifere: ricavi 132 milioni di dollari, +6% e -2%, utile di 16 centesimi per azione contro 22. Il conflitto in Medio Oriente ritarda i progetti e frena i traffici da Hormuz. Per i prossimi tre mesi prevede ricavi fermi. Il tono è paziente: molte pagine sulla domanda del 2027 e pochi numeri nuovi; un solo analista, due domande.",
+    "en": "A quarter that improves on the last one but falls short of a year ago for this company, which analyzes rock and crude for oil producers: revenue of $132.1 million, up 6% and down 2%, EPS of $0.16 against $0.22. The Middle East conflict delays projects and holds back traffic through Hormuz. For the next quarter it expects flat revenue. The tone is patient: a lot about 2027 demand and few new numbers; a single analyst, with a couple of questions."
+  },
+  "guidance": [
+    {
+      "metric": {
+        "it": "Ricavi T4 2026",
+        "en": "Q4 2026 revenue"
+      },
+      "value": {
+        "it": "128,5–134,5 milioni di dollari, circa stabili",
+        "en": "$128.5–134.5 million, roughly flat"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Utile per azione T4 2026",
+        "en": "Q4 2026 EPS"
+      },
+      "value": {
+        "it": "0,12–0,20 $",
+        "en": "$0.12–0.20"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Margine operativo T4 2026",
+        "en": "Q4 2026 operating margin"
+      },
+      "value": {
+        "it": "10%",
+        "en": "10%"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Attività dei clienti 2027",
+        "en": "2027 client activity"
+      },
+      "value": {
+        "it": "in miglioramento, con un ciclo lungo davanti",
+        "en": "improving, with a long growth cycle ahead"
+      },
+      "direction": "confermata"
+    }
+  ],
+  "qa": [
+    {
+      "question": {
+        "it": "Il conflitto porterà davvero più spesa nel 2027?",
+        "en": "Will the conflict really bring more spending in 2027?"
+      },
+      "answer_summary": {
+        "it": "Sì, dice: emerge dai colloqui con i clienti, ma il quadro è ancora in costruzione.",
+        "en": "Yes, he says: it is emerging in talks with clients, though the picture is still being put together."
+      },
+      "directness": 3
+    },
+    {
+      "question": {
+        "it": "Quali regioni cresceranno di più?",
+        "en": "Which regions will grow most?"
+      },
+      "answer_summary": {
+        "it": "Non ne indica nessuna: vede un aumento in tutto il mondo.",
+        "en": "Names none: he sees an increase across the globe."
+      },
+      "directness": 2
+    },
+    {
+      "question": {
+        "it": "I soldi andranno altrove rispetto a quest'anno?",
+        "en": "Will the money go elsewhere than this year?"
+      },
+      "answer_summary": {
+        "it": "Risponde sui progetti a ciclo lungo, poco sensibili al prezzo del greggio.",
+        "en": "Answers about long-cycle projects, little influenced by the price of crude."
+      },
+      "directness": 3
+    },
+    {
+      "question": {
+        "it": "Com'è la domanda negli Stati Uniti?",
+        "en": "What is demand like in the U.S.?"
+      },
+      "answer_summary": {
+        "it": "In lieve ripresa, grazie agli operatori più piccoli.",
+        "en": "Picking up, thanks to smaller operators."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "E le grandi compagnie?",
+        "en": "And the larger operators?"
+      },
+      "answer_summary": {
+        "it": "Seguono i budget già fissati, senza ritoccarli molto.",
+        "en": "They are executing the budgets they had, without flexing them much."
+      },
+      "directness": 4
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {
+        "it": "Margine delle analisi in laboratorio",
+        "en": "Laboratory analysis margin"
+      },
+      "from": {
+        "it": "5% nel secondo trimestre",
+        "en": "5% in the second quarter"
+      },
+      "to": {
+        "it": "10%",
+        "en": "10%"
+      },
+      "note": {
+        "it": "I ricavi salgono e i costi restano quasi fissi.",
+        "en": "Revenue rises while costs stay almost fixed."
+      }
+    },
+    {
+      "topic": {
+        "it": "Grandi progetti di diagnostica",
+        "en": "Large diagnostic projects"
+      },
+      "from": {
+        "it": "previsti nel terzo trimestre",
+        "en": "scheduled for the third quarter"
+      },
+      "to": {
+        "it": "spostati al quarto",
+        "en": "delayed until the fourth"
+      },
+      "note": {
+        "it": "Per scelta dei clienti nel Golfo del Messico.",
+        "en": "Because of client schedules in the Gulf of Mexico."
+      }
+    },
+    {
+      "topic": {
+        "it": "Trasporto del greggio",
+        "en": "Crude shipments"
+      },
+      "from": {
+        "it": "bloccato a tratti per tutta l'estate",
+        "en": "disrupted through the summer"
+      },
+      "to": {
+        "it": "un po' meglio a fine trimestre",
+        "en": "somewhat better late in the quarter"
+      },
+      "note": {
+        "it": "Resta sotto i livelli di prima del conflitto.",
+        "en": "It remains below pre-conflict levels."
+      }
+    },
+    {
+      "topic": {
+        "it": "Acqua nei pozzi in mare",
+        "en": "Water in offshore wells"
+      },
+      "from": {
+        "it": "prove nei giacimenti",
+        "en": "field trials"
+      },
+      "to": {
+        "it": "un contratto di cinque anni nel Sud-est asiatico",
+        "en": "a 5-year contract in Southeast Asia"
+      },
+      "note": {
+        "it": "Nelle prove ha funzionato nel 100% dei casi.",
+        "en": "It had 100% operational success in the field."
+      }
+    }
+  ],
+  "dictionary": {
+    "w": 4954,
+    "p": 93,
+    "n": 80,
+    "u": 55
+  },
+  "file": "CLB_2026Q3.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}

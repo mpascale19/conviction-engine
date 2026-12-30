@@ -1,0 +1,196 @@
+{
+  "ticker": "CNXN",
+  "quarter": "T3 '26",
+  "call_date": "2026-10-28",
+  "tone": 77,
+  "tone_why": {
+    "it": "Vendite record, +23%, per questo rivenditore di informatica alle aziende, che a luglio prevedeva invece un calo rispetto al trimestre prima. Spingono server, reti e computer per l'IA; l'utile per azione sale di quasi il 28%. Il margine lordo però scende di 1,1 punti e i portatili venduti sono il 5% in meno: crescono i prezzi, non i pezzi. Il tono è soddisfatto e onesto sul 2027, quando il rinnovo dei computer sarà in gran parte alle spalle.",
+    "en": "Record sales, up 23.3%, for this reseller of technology to businesses, which back in July expected a sequential decline instead. Servers, networks and AI computers are driving it; EPS is up 27.8%. Gross margin, though, falls 110 basis points and it sold about 5% fewer notebooks: prices are growing, not units. The tone is satisfied and honest about 2027, when most of the device upgrade cycle will be \"behind us\"."
+  },
+  "guidance": [
+    {
+      "metric": {
+        "it": "Ricavi T4 2026",
+        "en": "Q4 2026 revenue"
+      },
+      "value": {
+        "it": "3–4% sotto il T3, come di solito",
+        "en": "3% or 4% below Q3, as usual"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Crescita 2026 rispetto al mercato informatico americano",
+        "en": "2026 growth against the U.S. IT market"
+      },
+      "value": {
+        "it": "2 punti in più",
+        "en": "200 basis points more"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Domanda di computer e dispositivi 2027",
+        "en": "2027 demand for devices"
+      },
+      "value": {
+        "it": "forse in lieve calo sul 2026",
+        "en": "might be down slightly from 2026"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Crescita 2027",
+        "en": "2027 growth"
+      },
+      "value": {
+        "it": "un po' più bassa del 2026",
+        "en": "a little lower than in 2026"
+      },
+      "direction": "prima"
+    }
+  ],
+  "qa": [
+    {
+      "question": {
+        "it": "A luglio prevedevate un calo: che cosa è andato meglio?",
+        "en": "In July you expected a decline: what went better?"
+      },
+      "answer_summary": {
+        "it": "Dispositivi, server e reti più forti; settembre sopra le attese.",
+        "en": "Stronger devices, servers and networking; September beat expectations."
+      },
+      "directness": 5
+    },
+    {
+      "question": {
+        "it": "Perché il settore pubblico cresce meno?",
+        "en": "Why is the public sector growing less?"
+      },
+      "answer_summary": {
+        "it": "Bene Stati e scuole; con il governo federale stanno ancora ricostruendo.",
+        "en": "States and schools are doing well; the federal business is still being rebuilt."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Questa crescita può durare nel 2027?",
+        "en": "Can this growth last in 2027?"
+      },
+      "answer_summary": {
+        "it": "Forse un po' meno: il grosso del rinnovo dei computer è passato.",
+        "en": "Maybe a little less: most of the device upgrade cycle is done."
+      },
+      "directness": 5
+    },
+    {
+      "question": {
+        "it": "Perché scendono i margini?",
+        "en": "Why are margins falling?"
+      },
+      "answer_summary": {
+        "it": "Metà per come si contabilizza il software, metà per i grandi clienti.",
+        "en": "Half from how software is booked, half from large customers."
+      },
+      "directness": 5
+    },
+    {
+      "question": {
+        "it": "Vedete la solita corsa a spendere il budget di fine anno?",
+        "en": "Do you see the usual year-end budget flush?"
+      },
+      "answer_summary": {
+        "it": "No, nessun segnale: insolito per il quarto trimestre.",
+        "en": "No, no sign of it: uncharacteristic for Q4."
+      },
+      "directness": 5
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {
+        "it": "Attese sul terzo trimestre",
+        "en": "Third-quarter expectations"
+      },
+      "from": {
+        "it": "sotto il secondo, diceva a luglio",
+        "en": "below the second, it said in July"
+      },
+      "to": {
+        "it": "vendite record",
+        "en": "record sales"
+      },
+      "note": {
+        "it": "Ha aiutato soprattutto settembre.",
+        "en": "September helped most."
+      }
+    },
+    {
+      "topic": {
+        "it": "Computer e dispositivi",
+        "en": "Devices"
+      },
+      "from": {
+        "it": "il motore del 2026",
+        "en": "the engine of 2026"
+      },
+      "to": {
+        "it": "forse in lieve calo nel 2027",
+        "en": "perhaps down slightly in 2027"
+      },
+      "note": {
+        "it": "Server, reti e sicurezza dovrebbero tenere.",
+        "en": "Servers, networking and security should hold."
+      }
+    },
+    {
+      "topic": {
+        "it": "Vendite al governo federale",
+        "en": "Federal sales"
+      },
+      "from": {
+        "it": "da ricostruire",
+        "en": "in need of rebuilding"
+      },
+      "to": {
+        "it": "di nuovo in crescita",
+        "en": "growing again"
+      },
+      "note": {
+        "it": "Stati e scuole corrono di più.",
+        "en": "States and schools are growing faster."
+      }
+    },
+    {
+      "topic": {
+        "it": "Vertice",
+        "en": "Leadership"
+      },
+      "from": {
+        "it": "Tim McGrath presidente e CEO",
+        "en": "Tim McGrath as president and CEO"
+      },
+      "to": {
+        "it": "Matt Zafirovski nuovo presidente e direttore operativo",
+        "en": "Matt Zafirovski as new president and COO"
+      },
+      "note": {
+        "it": "Risponderà a McGrath.",
+        "en": "He will report to McGrath."
+      }
+    }
+  ],
+  "dictionary": {
+    "w": 3094,
+    "p": 66,
+    "n": 16,
+    "u": 27
+  },
+  "file": "CNXN_2026Q3.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}

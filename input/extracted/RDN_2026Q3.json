@@ -1,0 +1,196 @@
+{
+  "ticker": "RDN",
+  "quarter": "T3 '26",
+  "call_date": "2026-11-05",
+  "tone": 77,
+  "tone_why": {
+    "it": "Ricavi più che raddoppiati a 624 milioni di dollari con l'acquisto della britannica Inigo, e utile operativo per azione +25%: Radian, che assicura i mutui, è ora anche un assicuratore di rischi speciali. Il trimestre è stato aiutato da poche catastrofi. Il nuovo capo si dice fiero e ha ricomprato azioni molto oltre il piano, approfittando di prezzi sotto il valore contabile. Il tono è sicuro e cortese; qualche mutuo in più va in ritardo, ma per la società è normale.",
+    "en": "Revenue more than doubled to $624 million with the purchase of Britain's Inigo, and operating EPS up 25%: Radian, which insures mortgages, is now also a specialty insurer. The quarter was helped by few catastrophes. The new CEO says he is proud and bought back far more shares than planned, taking advantage of prices below book value. The tone is confident and courteous; a few more mortgages are falling behind, but the company calls it normal."
+  },
+  "guidance": [
+    {
+      "metric": {
+        "it": "Dividendi dalla controllata dei mutui 2026",
+        "en": "2026 dividends from the mortgage unit"
+      },
+      "value": {
+        "it": "660 milioni di dollari (da 600)",
+        "en": "$660 million (from $600 million)"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Costi e perdite nei rischi speciali",
+        "en": "Specialty combined ratio"
+      },
+      "value": {
+        "it": "poco oltre il 90% dei premi",
+        "en": "in the low 90s"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Liquidità della capogruppo",
+        "en": "Holding company liquidity"
+      },
+      "value": {
+        "it": "300–400 milioni di dollari",
+        "en": "$300–400 million"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Mutui in ritardo nel quarto trimestre",
+        "en": "Fourth-quarter mortgage defaults"
+      },
+      "value": {
+        "it": "in aumento, come di stagione (2,68% ora)",
+        "en": "rising, as is seasonal (2.68% now)"
+      },
+      "direction": "confermata"
+    }
+  ],
+  "qa": [
+    {
+      "question": {
+        "it": "Ci sono già risparmi di capitale con Inigo?",
+        "en": "Are there capital savings with Inigo yet?"
+      },
+      "answer_summary": {
+        "it": "I primi: garanzie bancarie a condizioni migliori; altro nel 2027.",
+        "en": "The first ones: a letter of credit on better terms; more to share for next year."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Continuerete a ricomprare azioni a questo ritmo?",
+        "en": "Will you keep buying back shares at this pace?"
+      },
+      "answer_summary": {
+        "it": "Dipende dal prezzo: potrebbero aver finito per quest'anno.",
+        "en": "It depends on the price: they may be done for the year."
+      },
+      "directness": 3
+    },
+    {
+      "question": {
+        "it": "I due punteggi di credito concorrenti vi creano problemi?",
+        "en": "Do the two rival credit scores cause you problems?"
+      },
+      "answer_summary": {
+        "it": "Sì, il rischio di far pagare uguale mutui diversi; procede con cautela.",
+        "en": "Yes, the risk of charging the same for different loans; it will move carefully."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Quanto pesa la proposta di cancellare prima l'assicurazione?",
+        "en": "How much would easier cancellation of insurance weigh?"
+      },
+      "answer_summary": {
+        "it": "Troppo presto: sostiene l'idea, ma non dà stime.",
+        "en": "Too early: it supports the idea but gives no estimate."
+      },
+      "directness": 2
+    },
+    {
+      "question": {
+        "it": "I ritardi nei pagamenti saliranno anche nel 2027?",
+        "en": "Will defaults keep rising in 2027?"
+      },
+      "answer_summary": {
+        "it": "Salgono perché i mutui invecchiano, non perché peggiorano.",
+        "en": "They rise because loans are aging, not because credit is worsening."
+      },
+      "directness": 4
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {
+        "it": "Fonte dei premi",
+        "en": "Source of premiums"
+      },
+      "from": {
+        "it": "solo mutui",
+        "en": "mortgages only"
+      },
+      "to": {
+        "it": "57% dai rischi speciali",
+        "en": "57% from specialty risks"
+      },
+      "note": {
+        "it": "Inigo opera ai Lloyd's di Londra.",
+        "en": "Inigo operates at Lloyd's of London."
+      }
+    },
+    {
+      "topic": {
+        "it": "Servizi immobiliari",
+        "en": "Real estate services"
+      },
+      "from": {
+        "it": "in casa",
+        "en": "in-house"
+      },
+      "to": {
+        "it": "in vendita, accordo di agosto",
+        "en": "being sold, under an August deal"
+      },
+      "note": {
+        "it": "Così si concentra sulle assicurazioni.",
+        "en": "It now focuses on insurance."
+      }
+    },
+    {
+      "topic": {
+        "it": "Riacquisti di azioni 2026",
+        "en": "2026 share buybacks"
+      },
+      "from": {
+        "it": "200–250 milioni di dollari previsti",
+        "en": "$200–250 million planned"
+      },
+      "to": {
+        "it": "379 milioni a fine ottobre",
+        "en": "$379 million by the end of October"
+      },
+      "note": {
+        "it": "Ha comprato sotto il valore contabile.",
+        "en": "It bought below book value."
+      }
+    },
+    {
+      "topic": {
+        "it": "Concorrenza nei rischi speciali",
+        "en": "Competition in specialty"
+      },
+      "from": {
+        "it": "prezzi forti",
+        "en": "strong prices"
+      },
+      "to": {
+        "it": "mercato più combattuto, premi -3%",
+        "en": "a more competitive market, premiums down 3%"
+      },
+      "note": {
+        "it": "Rinuncia a crescere pur di guadagnare.",
+        "en": "It gives up growth to protect profit."
+      }
+    }
+  ],
+  "dictionary": {
+    "w": 6451,
+    "p": 132,
+    "n": 63,
+    "u": 78
+  },
+  "file": "RDN_2026Q3.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}

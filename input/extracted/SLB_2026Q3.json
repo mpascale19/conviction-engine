@@ -1,0 +1,207 @@
+{
+  "ticker": "SLB",
+  "quarter": "T3 '26",
+  "call_date": "2026-10-23",
+  "tone": 82,
+  "tone_why": {
+    "it": "«La prossima fase del ciclo di crescita è partita», dice il capo del più grande fornitore di servizi per i giacimenti: ricavi +5% sul trimestre prima e margini in aumento in tutte le divisioni. Sull'anno prima, però, l'utile per azione scende da 69 a 64 centesimi, e in Medio Oriente le nuove tensioni fermano la ripresa. Il tono è molto ottimista su Venezuela, acque profonde e data center. Per il 2027 dà solo la direzione: numeri sui margini a gennaio.",
+    "en": "\"The next phase of the upcycle is underway\", says the CEO of the largest oilfield services company: revenue up 5% on the previous quarter and margins higher in every division. Year over year, though, EPS slips by $0.05 to $0.64, and in the Middle East new tensions halt the recovery. The tone is very optimistic on Venezuela, deepwater and data centers. For 2027 it offers only a direction: figures on margins in January."
+  },
+  "guidance": [
+    {
+      "metric": {
+        "it": "Ricavi T4 2026",
+        "en": "Q4 2026 revenue"
+      },
+      "value": {
+        "it": "circa 10 miliardi di dollari, +5–7% sul trimestre",
+        "en": "approximately $10 billion, up 5% to 7% sequentially"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Margine EBITDA T4 2026",
+        "en": "Q4 2026 EBITDA margin"
+      },
+      "value": {
+        "it": "+1–1,5 punti sul trimestre",
+        "en": "up 100 to 150 basis points sequentially"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Mercato dei servizi petroliferi 2027",
+        "en": "2027 oilfield services market"
+      },
+      "value": {
+        "it": "in crescita intorno al 5%, con SLB sopra il mercato",
+        "en": "mid-single-digit growth, with SLB outperforming"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Ordini per impianti sottomarini in due anni",
+        "en": "Two-year subsea orders"
+      },
+      "value": {
+        "it": "oltre l'obiettivo di 9 miliardi di dollari",
+        "en": "above the $9 billion target"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Ricavi annui dai data center 2027",
+        "en": "2027 data center revenue run rate"
+      },
+      "value": {
+        "it": "oltre 2 miliardi di dollari",
+        "en": "above $2 billion"
+      },
+      "direction": "confermata"
+    }
+  ],
+  "qa": [
+    {
+      "question": {
+        "it": "Se il greggio torna a 65–70 dollari, la crescita regge?",
+        "en": "If crude goes back to $65 or $70, does growth hold?"
+      },
+      "answer_summary": {
+        "it": "Sì: le scorte vanno ricostruite e la sicurezza energetica pesa di più.",
+        "en": "Yes: inventories must be rebuilt and energy security matters more."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Quanto può valere il Venezuela?",
+        "en": "How big can Venezuela become?"
+      },
+      "answer_summary": {
+        "it": "Un miliardo di dollari di ricavi è un traguardo possibile, dice.",
+        "en": "$1 billion of revenue is a possible target, he says."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Con la pace in Medio Oriente, i margini tornano subito come prima?",
+        "en": "With peace in the Middle East, do margins return at once?"
+      },
+      "answer_summary": {
+        "it": "Risalirebbero, ma i numeri arrivano a gennaio.",
+        "en": "They would recover, but the numbers come in January."
+      },
+      "directness": 3
+    },
+    {
+      "question": {
+        "it": "Di quanto salirebbe la crescita del 2027?",
+        "en": "By how much would 2027 growth increase?"
+      },
+      "answer_summary": {
+        "it": "Non lo quantifica: parla solo di una spinta in più.",
+        "en": "Does not quantify it: only an additional catalyst."
+      },
+      "directness": 2
+    },
+    {
+      "question": {
+        "it": "Il digitale crescerà ancora a doppia cifra nel 2027?",
+        "en": "Will Digital keep growing at double digits in 2027?"
+      },
+      "answer_summary": {
+        "it": "È l'ambizione, sostenuta da esplorazione, automazione e IA.",
+        "en": "That is the ambition, backed by exploration, automation and AI."
+      },
+      "directness": 4
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {
+        "it": "Medio Oriente",
+        "en": "Middle East"
+      },
+      "from": {
+        "it": "in ripresa a inizio trimestre, +13%",
+        "en": "recovering early in the quarter, up 13%"
+      },
+      "to": {
+        "it": "fermo nel quarto",
+        "en": "flat in the fourth"
+      },
+      "note": {
+        "it": "Vale circa 1,9 miliardi di dollari a trimestre.",
+        "en": "Worth approximately $1.9 billion a quarter."
+      }
+    },
+    {
+      "topic": {
+        "it": "Venezuela",
+        "en": "Venezuela"
+      },
+      "from": {
+        "it": "oltre dieci anni di pochi investimenti",
+        "en": "more than a decade of limited investment"
+      },
+      "to": {
+        "it": "ricavi più che raddoppiati nel 2026",
+        "en": "revenue more than doubling in 2026"
+      },
+      "note": {
+        "it": "Può moltiplicarsi ancora nel 2027, dice.",
+        "en": "It sees \"multifold growth\" in 2027."
+      }
+    },
+    {
+      "topic": {
+        "it": "Data center",
+        "en": "Data centers"
+      },
+      "from": {
+        "it": "solo Americhe",
+        "en": "the Americas only"
+      },
+      "to": {
+        "it": "anche Asia",
+        "en": "Asia too"
+      },
+      "note": {
+        "it": "L'acquisto di Kelvion aggiungerà il raffreddamento.",
+        "en": "Buying Kelvion will add cooling."
+      }
+    },
+    {
+      "topic": {
+        "it": "Esplorazione",
+        "en": "Exploration"
+      },
+      "from": {
+        "it": "anni di investimenti ridotti",
+        "en": "years of restrained investment"
+      },
+      "to": {
+        "it": "nuove licenze dal Brasile alla Namibia",
+        "en": "new licensing from Brazil to Namibia"
+      },
+      "note": {
+        "it": "SLB ha valutato l'80% circa dei pozzi più importanti.",
+        "en": "SLB evaluated approximately 80% of high-impact wells."
+      }
+    }
+  ],
+  "dictionary": {
+    "w": 7770,
+    "p": 165,
+    "n": 39,
+    "u": 82
+  },
+  "file": "SLB_2026Q3.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}

@@ -1,0 +1,207 @@
+{
+  "ticker": "ALG",
+  "quarter": "T3 '26",
+  "call_date": "2026-11-02",
+  "tone": 62,
+  "tone_why": {
+    "it": "«I nostri risultati sono stati misti», ammette subito il capo di questo produttore di spazzaneve, spazzatrici e macchine per il verde: vendite -4%, utile per azione rettificato da 2,34 a 2,06 dollari. Pesano Comuni e agricoltori prudenti, acciaio e trasporti più cari. Di buono ci sono i margini del verde, dal 9,7% al 12,5%, gli ordini industriali a +24% e l'acquisto della britannica Econ. Il tono è pacato: per il 2027 nessuna guida, solo l'idea di essere vicini al fondo.",
+    "en": "\"Our results were mixed\", the CEO of this maker of snow plows, sweepers and mowing equipment admits at once: sales down 4%, adjusted EPS from $2.34 to $2.06. Cautious towns and farmers weigh, along with pricier steel and freight. On the bright side, vegetation margins rise from 9.7% to 12.5%, industrial orders are up 24% and it buys Britain's Econ. The tone is measured: no guidance for 2027, only a sense that the bottom is near."
+  },
+  "guidance": [
+    {
+      "metric": {
+        "it": "Vendite industriali 2027",
+        "en": "2027 industrial sales"
+      },
+      "value": {
+        "it": "stabili o in crescita di pochi punti; nessuna guida ufficiale",
+        "en": "\"low single digits or flattish\"; no formal guidance"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Mercati del verde 2027",
+        "en": "2027 vegetation markets"
+      },
+      "value": {
+        "it": "ancora deboli, ma vicini al fondo del ciclo",
+        "en": "still soft, but near the bottom of the cycle"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Recupero dei rincari sui prezzi",
+        "en": "Price recovery of higher costs"
+      },
+      "value": {
+        "it": "nel giro di uno o due trimestri",
+        "en": "over the next quarter or two"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Contributo di Econ all'utile per azione",
+        "en": "Econ's effect on EPS"
+      },
+      "value": {
+        "it": "positivo già nel primo anno intero",
+        "en": "accretive in the first full year"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Aliquota fiscale di lungo periodo",
+        "en": "Long-term tax rate"
+      },
+      "value": {
+        "it": "25–26%",
+        "en": "25% to 26%"
+      },
+      "direction": "confermata"
+    }
+  ],
+  "qa": [
+    {
+      "question": {
+        "it": "Il consenso vede +4% nel 2027: è troppo o troppo poco?",
+        "en": "Consensus has 4% growth in 2027: too high or too low?"
+      },
+      "answer_summary": {
+        "it": "Non dà una guida: verde ancora debole, industriale stabile o poco sopra.",
+        "en": "Gives no guidance: vegetation still soft, industrial flat or slightly up."
+      },
+      "directness": 3
+    },
+    {
+      "question": {
+        "it": "Quanto del calo dei margini industriali verrà recuperato con i prezzi?",
+        "en": "How much of the industrial margin drop will pricing recover?"
+      },
+      "answer_summary": {
+        "it": "Pesano soprattutto i volumi; i prezzi dovrebbero mettersi in pari in uno o due trimestri.",
+        "en": "Volume weighs most; prices should catch up in a quarter or two."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Quanto rende il noleggio di Econ rispetto alla vendita?",
+        "en": "How profitable is Econ's rental side against its sales side?"
+      },
+      "answer_summary": {
+        "it": "Non lo dice. Conferma solo la quota di mercato, oltre l'80% nel noleggio.",
+        "en": "Will not say. He only confirms the market share, above 80% in rental."
+      },
+      "directness": 2
+    },
+    {
+      "question": {
+        "it": "Quali gruppi industriali sono calati di più?",
+        "en": "Which industrial groups fell most?"
+      },
+      "answer_summary": {
+        "it": "Prima la neve, per il Canada, poi le spazzatrici; le macchine da scavo sono stabili.",
+        "en": "Snow first, because of Canada, then sweepers; excavators are flattish."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Quanto avete risparmiato sugli acquisti?",
+        "en": "How much did you save on procurement?"
+      },
+      "answer_summary": {
+        "it": "Non dà la cifra; promette un'accelerazione nel 2027.",
+        "en": "Gives no figure; promises an acceleration in 2027."
+      },
+      "directness": 2
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {
+        "it": "Margini del verde",
+        "en": "Vegetation margins"
+      },
+      "from": {
+        "it": "9,7% un anno fa",
+        "en": "9.7% a year ago"
+      },
+      "to": {
+        "it": "12,5%",
+        "en": "12.5%"
+      },
+      "note": {
+        "it": "Merito di prezzi e fabbriche, non del mercato.",
+        "en": "Thanks to pricing and factories, not to the market."
+      }
+    },
+    {
+      "topic": {
+        "it": "Piccole attività in perdita",
+        "en": "Small unprofitable businesses"
+      },
+      "from": {
+        "it": "da rivedere",
+        "en": "under review"
+      },
+      "to": {
+        "it": "vendute o chiuse",
+        "en": "sold or wound down"
+      },
+      "note": {
+        "it": "Valevano circa 30 milioni di vendite.",
+        "en": "They were worth about $30 million of sales."
+      }
+    },
+    {
+      "topic": {
+        "it": "Presenza nel Regno Unito",
+        "en": "Presence in the U.K."
+      },
+      "from": {
+        "it": "senza Econ",
+        "en": "without Econ"
+      },
+      "to": {
+        "it": "leader nel noleggio di mezzi per le strade",
+        "en": "the leader in road maintenance truck rental"
+      },
+      "note": {
+        "it": "Costa circa 159 milioni di dollari.",
+        "en": "It costs about $159 million."
+      }
+    },
+    {
+      "topic": {
+        "it": "Ordini industriali",
+        "en": "Industrial orders"
+      },
+      "from": {
+        "it": "attesi a inizio anno",
+        "en": "expected early in the year"
+      },
+      "to": {
+        "it": "arrivati nel terzo trimestre, +24%",
+        "en": "came in the third quarter, up 24%"
+      },
+      "note": {
+        "it": "Il capo parla di primi germogli dai Comuni.",
+        "en": "The CEO speaks of \"green shoots\" from towns."
+      }
+    }
+  ],
+  "dictionary": {
+    "w": 6836,
+    "p": 133,
+    "n": 58,
+    "u": 62
+  },
+  "file": "ALG_2026Q3.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}

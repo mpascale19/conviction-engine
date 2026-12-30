@@ -1,0 +1,207 @@
+{
+  "ticker": "CLH",
+  "quarter": "T3 '26",
+  "call_date": "2026-10-28",
+  "tone": 85,
+  "tone_why": {
+    "it": "Trimestre record e guida 2026 alzata di 80 milioni di dollari per il gruppo che raccoglie e smaltisce rifiuti pericolosi: ricavi +21%, EBITDA +42%. Due spinte però sono difficili da ripetere: un intervento da 120 milioni dopo l'incendio di un magazzino e il prezzo record degli oli rigenerati. Il tono è euforico, tanto che un dirigente dice di non poter essere «più ottimista». A fine anno uno dei due amministratori delegati va in pensione. I numeri sul 2027 arriveranno a febbraio.",
+    "en": "A record quarter and 2026 guidance raised by $80 million for the group that collects and disposes of hazardous waste: revenue up 21%, EBITDA up 42%. Two boosts, though, are hard to repeat: a $120 million cleanup after a warehouse fire and record prices for re-refined oil. The tone is elated, with one executive saying he \"couldn't be more bullish\". One of the two co-CEOs retires at year-end. Figures for 2027 will come in February."
+  },
+  "guidance": [
+    {
+      "metric": {
+        "it": "EBITDA rettificato 2026",
+        "en": "2026 adjusted EBITDA"
+      },
+      "value": {
+        "it": "1,44–1,48 miliardi di dollari, 80 milioni in più a metà intervallo",
+        "en": "$1.44–1.48 billion, $80 million more at the midpoint"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Cassa libera rettificata 2026",
+        "en": "2026 adjusted free cash flow"
+      },
+      "value": {
+        "it": "600–660 milioni di dollari, 80 milioni in più a metà intervallo",
+        "en": "$600–660 million, $80 million more at the midpoint"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Crescita dell'EBITDA dei servizi ambientali 2026",
+        "en": "2026 environmental services EBITDA growth"
+      },
+      "value": {
+        "it": "9–11%",
+        "en": "9% to 11%"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Margini dei servizi ambientali, ogni anno",
+        "en": "Environmental services margins, each year"
+      },
+      "value": {
+        "it": "+0,25–0,50 punti",
+        "en": "25 to 50 basis points higher"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Ricavi legati ai PFAS 2026",
+        "en": "2026 PFAS-related revenue"
+      },
+      "value": {
+        "it": "circa +30%",
+        "en": "up about 30%"
+      },
+      "direction": "confermata"
+    }
+  ],
+  "qa": [
+    {
+      "question": {
+        "it": "Da dove vengono gli 80 milioni in più di guida?",
+        "en": "Where do the extra $80 million of guidance come from?"
+      },
+      "answer_summary": {
+        "it": "Dal trimestre forte, con la grande emergenza, e da 10 milioni di acquisizioni.",
+        "en": "From the strong quarter, including the large emergency, and $10 million of acquisitions."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Nel 2027 i servizi ambientali cresceranno ancora così?",
+        "en": "Will environmental services keep growing like this in 2027?"
+      },
+      "answer_summary": {
+        "it": "Almeno a metà della singola cifra, dice; la guida arriva a febbraio.",
+        "en": "At least mid-single digits, he says; guidance comes in February."
+      },
+      "directness": 3
+    },
+    {
+      "question": {
+        "it": "Qual è il caso peggiore per gli oli rigenerati nel 2027?",
+        "en": "What is the 2027 worst case for re-refined oil?"
+      },
+      "answer_summary": {
+        "it": "Non dà un numero: dice solo che oggi l'attività regge meglio i cali.",
+        "en": "Gives no number: only says the business now holds up better in declines."
+      },
+      "directness": 2
+    },
+    {
+      "question": {
+        "it": "Che margine avreste senza la grande emergenza?",
+        "en": "What would the margin be without the large emergency?"
+      },
+      "answer_summary": {
+        "it": "Ammette che ha aiutato, ma non dice quanto.",
+        "en": "Admits it helped but does not say how much."
+      },
+      "directness": 2
+    },
+    {
+      "question": {
+        "it": "Che lavoro era quello da 120 milioni?",
+        "en": "What was the $120 million job?"
+      },
+      "answer_summary": {
+        "it": "Un magazzino di alimenti bruciato a Los Angeles: 75.000 tonnellate da rimuovere.",
+        "en": "A burned food warehouse in Los Angeles: over 75,000 tons to remove."
+      },
+      "directness": 5
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {
+        "it": "Guida dell'azienda",
+        "en": "Leadership"
+      },
+      "from": {
+        "it": "due amministratori delegati",
+        "en": "two co-CEOs"
+      },
+      "to": {
+        "it": "solo Eric Gerstenberg, dal 1° gennaio",
+        "en": "Eric Gerstenberg alone, from January 1"
+      },
+      "note": {
+        "it": "Mike Battles va in pensione e lascia anche il consiglio.",
+        "en": "Mike Battles retires and also leaves the board."
+      }
+    },
+    {
+      "topic": {
+        "it": "Investimenti per i data center",
+        "en": "Data center investment"
+      },
+      "from": {
+        "it": "50 milioni di dollari in due anni",
+        "en": "$50 million over two years"
+      },
+      "to": {
+        "it": "70 milioni",
+        "en": "$70 million"
+      },
+      "note": {
+        "it": "Ha circa 12 progetti attivi in trattativa.",
+        "en": "About 12 active projects are in the pipeline."
+      }
+    },
+    {
+      "topic": {
+        "it": "Contratto decennale da 600 milioni",
+        "en": "The 10-year, $600 million contract"
+      },
+      "from": {
+        "it": "firmato il trimestre scorso",
+        "en": "signed last quarter"
+      },
+      "to": {
+        "it": "partito nel quarto, meglio del previsto",
+        "en": "under way in the fourth, ahead of expectations"
+      },
+      "note": {
+        "it": "Vale circa 10 milioni di ricavi entro fine anno.",
+        "en": "Worth about $10 million of revenue by year-end."
+      }
+    },
+    {
+      "topic": {
+        "it": "Oli rigenerati",
+        "en": "Re-refined oil"
+      },
+      "from": {
+        "it": "un anno fa, meno di un terzo dell'EBITDA di oggi",
+        "en": "a year ago, less than a third of today's EBITDA"
+      },
+      "to": {
+        "it": "126 milioni di EBITDA, il massimo di sempre",
+        "en": "$126 million of EBITDA, the highest ever"
+      },
+      "note": {
+        "it": "Per il quarto trimestre resta prudente.",
+        "en": "It stays cautious for the fourth quarter."
+      }
+    }
+  ],
+  "dictionary": {
+    "w": 11386,
+    "p": 231,
+    "n": 65,
+    "u": 98
+  },
+  "file": "CLH_2026Q3.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}

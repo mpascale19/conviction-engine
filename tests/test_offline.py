@@ -1232,6 +1232,19 @@ _xd = tempfile.mkdtemp()
 open(os.path.join(_xd, "AAA_2026Q3.json"), "w").write("{}")
 check("le call già estratte in input/extracted si riconoscono dal nome del file",
       TR.extracted_pairs(_xd, _cards, {"AAA": 12}) == {("AAA", "2026-10-20")})
+def _pairs(name, day):
+    for x in os.listdir(_xd):
+        os.remove(os.path.join(_xd, x))
+    with open(os.path.join(_xd, name), "w") as f:
+        f.write('{"call_date": "%s"}' % day)
+    return TR.extracted_pairs(_xd, _cards, {"AAA": 12})
+check("e dalla data: con lo stesso trimestre basta che sia vicina (un comunicato può anticipare i conti)",
+      _pairs("AAA_2026Q3.json", "2026-11-12") == {("AAA", "2026-10-20")})
+check("una call di un altro periodo con lo stesso nome non conta: quella giusta si chiede ancora (Nvidia, novembre 2025 e 2026)",
+      _pairs("AAA_2026Q3.json", "2025-10-21") == set())
+check("la stessa call sotto un altro nome si riconosce dalla data (anno fiscale non ancora letto)",
+      _pairs("AAA_2027Q1.json", "2026-10-21") == {("AAA", "2026-10-20")})
+check("ma non quella del trimestre prima", _pairs("AAA_2026Q2.json", "2026-09-05") == set())
 
 # un pacchetto scaduto prima dell'estrazione: le sue call tornano in coda (25 dicembre 2026)
 _A, _B, _C, _D = (("AAA", "2026-10-20"), ("BBB", "2026-10-28"), ("CCC", "2026-10-30"), ("AAA", "2026-07-21"))
@@ -2397,7 +2410,11 @@ check("il blocco ha la parte di mercato anche senza le duecento aziende",
 _bw = build_one(cfg, dict(raws[0], ticker="BA"))
 _bw["_inst"] = fnd.series(_pp, "BA")
 _ow = tempfile.mkdtemp()
-_ixw = write_all([finish(cfg, _bw, [_bw["insider_90d"]])], cfg, _ow, mk=_ld, periods=_pp)
+# Il radar guarda gli ultimi 90 giorni da OGGI. Con le date fisse di ottobre questo controllo falliva dal
+# 30 dicembre 2026, e un controllo che fallisce ferma il giro: gli acquisti di prova seguono il calendario.
+_shw = date.today() - date(2026, 10, 5)
+_ldw = dict(_ld, buys=[dict(b, d=(date.fromisoformat(b["d"]) + _shw).isoformat()) for b in _ld["buys"]])
+_ixw = write_all([finish(cfg, _bw, [_bw["insider_90d"]])], cfg, _ow, mk=_ldw, periods=_pp)
 _rj = json.load(open(os.path.join(_ow, "radar.json"), encoding="utf-8"))
 check("la pipeline scrive il radar e lo riassume nell'indice",
       _ixw["radar"]["n"] == len(_rj["companies"]) >= 1 and _rj["companies"][0]["t"] == "EXSM", (_ixw["radar"], _rj["companies"][:1]))

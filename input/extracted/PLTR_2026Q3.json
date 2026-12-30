@@ -1,0 +1,207 @@
+{
+  "ticker": "PLTR",
+  "quarter": "T3 '26",
+  "call_date": "2026-11-02",
+  "tone": 95,
+  "tone_why": {
+    "it": "Ricavi +96%, la crescita più alta da quando è in Borsa, e guida 2026 alzata di nove punti: Palantir, software per dati e intelligenza artificiale, parla di domanda «insaziabile». Le aziende americane (+148%) superano per la prima volta il governo. Il tono è trionfale, spesso teatrale, con battute contro i critici. Qualche dato è più sobrio: i nuovi contratti con le aziende USA crescono solo dell'11% e durano meno del solito, e il valore residuo sale appena del 2% nel trimestre.",
+    "en": "Revenue up 96%, the fastest growth since it went public, and 2026 guidance up nine points: Palantir, maker of data and artificial intelligence software, calls demand \"insatiable\". American companies (up 148%) overtake the government for the first time. The tone is triumphant, often theatrical, with jabs at critics. Some figures are more sober: new contracts with U.S. companies grow only 11% and run shorter than usual, and remaining deal value rises just 2% in the quarter."
+  },
+  "guidance": [
+    {
+      "metric": {
+        "it": "Ricavi 2026",
+        "en": "2026 revenue"
+      },
+      "value": {
+        "it": "8,530–8,534 miliardi di dollari, circa +91%",
+        "en": "$8.530–8.534 billion, up about 91%"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Ricavi dalle aziende americane 2026",
+        "en": "2026 U.S. commercial revenue"
+      },
+      "value": {
+        "it": "oltre 3,559 miliardi di dollari, almeno +143%",
+        "en": "more than $3.559 billion, up at least 143%"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Utile operativo rettificato 2026",
+        "en": "2026 adjusted operating income"
+      },
+      "value": {
+        "it": "5,245–5,249 miliardi di dollari",
+        "en": "$5.245–5.249 billion"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Cassa libera rettificata 2026",
+        "en": "2026 adjusted free cash flow"
+      },
+      "value": {
+        "it": "4,8–5 miliardi di dollari",
+        "en": "$4.8–5 billion"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Ricavi T4 2026",
+        "en": "Q4 2026 revenue"
+      },
+      "value": {
+        "it": "2,649–2,653 miliardi di dollari",
+        "en": "$2.649–2.653 billion"
+      },
+      "direction": "prima"
+    }
+  ],
+  "qa": [
+    {
+      "question": {
+        "it": "Quanto in fretta chi viene ai vostri corsi diventa cliente?",
+        "en": "How fast do people at your boot camps become customers?"
+      },
+      "answer_summary": {
+        "it": "Molto più di prima: contratti più brevi, che poi si allargano in fretta.",
+        "en": "Much faster than before: shorter contracts that then expand dramatically."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Come convincete chi si rivolge ai laboratori di IA?",
+        "en": "How do you convince those who go straight to the AI labs?"
+      },
+      "answer_summary": {
+        "it": "Non ne ha bisogno, dice: la domanda supera già la capacità di servirla.",
+        "en": "It does not need them, he says: demand already exceeds what it can serve."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Quali esempi date sui rischi?",
+        "en": "What examples do you give them of the risk?"
+      },
+      "answer_summary": {
+        "it": "Nessuno preciso: parla in generale dei modelli chiusi.",
+        "en": "None in particular: he speaks broadly about closed models."
+      },
+      "directness": 2
+    },
+    {
+      "question": {
+        "it": "Che cosa intende per movimento contro la guerra?",
+        "en": "What do you mean by an anti-war movement?"
+      },
+      "answer_summary": {
+        "it": "La deterrenza: armi e software tanto forti da scoraggiare gli avversari.",
+        "en": "Deterrence: tools strong enough to put adversaries off fighting."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "E che cosa cambia per gli affari con il governo?",
+        "en": "And what does it mean for the government business?"
+      },
+      "answer_summary": {
+        "it": "Non risponde: parla di Cina ed Europa.",
+        "en": "Does not answer: he talks about China and Europe."
+      },
+      "directness": 1
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {
+        "it": "Clienti principali",
+        "en": "Main customers"
+      },
+      "from": {
+        "it": "il governo americano",
+        "en": "the U.S. government"
+      },
+      "to": {
+        "it": "le aziende americane, per la prima volta",
+        "en": "U.S. companies, for the first time"
+      },
+      "note": {
+        "it": "984 milioni di dollari contro 953.",
+        "en": "$984 million against $953 million."
+      }
+    },
+    {
+      "topic": {
+        "it": "Durata dei contratti",
+        "en": "Contract length"
+      },
+      "from": {
+        "it": "più lunga",
+        "en": "longer"
+      },
+      "to": {
+        "it": "più breve del solito",
+        "en": "shorter than usual"
+      },
+      "note": {
+        "it": "Conta di allungarli con il tempo.",
+        "en": "It expects them to lengthen over time."
+      }
+    },
+    {
+      "topic": {
+        "it": "Modelli di intelligenza artificiale",
+        "en": "AI models"
+      },
+      "from": {
+        "it": "quelli più potenti dei laboratori",
+        "en": "the labs' most powerful ones"
+      },
+      "to": {
+        "it": "più piccoli, addestrati sui dati del cliente",
+        "en": "smaller ones, trained on the customer's data"
+      },
+      "note": {
+        "it": "La chiama IA sovrana, «vecchia» di un trimestre.",
+        "en": "It calls this Sovereign AI, barely one quarter old."
+      }
+    },
+    {
+      "topic": {
+        "it": "Vecchi contratti con società partecipate",
+        "en": "Old strategic commercial contracts"
+      },
+      "from": {
+        "it": "circa 400.000 dollari nel trimestre",
+        "en": "approximately $400,000 in the quarter"
+      },
+      "to": {
+        "it": "zero dopo il quarto trimestre",
+        "en": "nothing after the fourth quarter"
+      },
+      "note": {
+        "it": "Pesano meno dello 0,02% dei ricavi.",
+        "en": "They are less than 0.02% of revenue."
+      }
+    }
+  ],
+  "dictionary": {
+    "w": 7463,
+    "p": 70,
+    "n": 70,
+    "u": 49
+  },
+  "file": "PLTR_2026Q3.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}

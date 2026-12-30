@@ -1,0 +1,196 @@
+{
+  "ticker": "SYK",
+  "quarter": "T3 '26",
+  "call_date": "2026-10-29",
+  "tone": 60,
+  "tone_why": {
+    "it": "Guida 2026 tagliata: Stryker cresce del 7,7% ma «sotto le attese», perché negli Stati Uniti si operano meno anche e ginocchia. Con franchigie assicurative più alte, alcuni pazienti convivono più a lungo con il dolore. Hanno pesato anche l'attacco informatico d'inizio anno e un nuovo sistema gestionale. Alla sua ultima call da amministratore delegato Kevin Lobo è franco («avrei preferito dare notizie migliori») e insieme difende il gruppo: il resto corre e l'utile per azione sale del 10,3%.",
+    "en": "Guidance for 2026 cut: Stryker grows 7.7% but \"short of our expectations\", because fewer hips and knees are being replaced in the U.S. With higher insurance deductibles, some patients are living with pain for longer. The cyber incident early in the year and a new business system weighed too. On his last call as CEO Kevin Lobo is frank (\"I would have preferred to deliver better news\") while defending the company: the rest is running and EPS is up 10.3%."
+  },
+  "guidance": [
+    {
+      "metric": {
+        "it": "Crescita organica delle vendite 2026",
+        "en": "2026 organic sales growth"
+      },
+      "value": {
+        "it": "6,5–7%",
+        "en": "6.5% to 7%"
+      },
+      "direction": "ridotta"
+    },
+    {
+      "metric": {
+        "it": "Utile per azione rettificato 2026",
+        "en": "2026 adjusted EPS"
+      },
+      "value": {
+        "it": "14,80–14,90 $",
+        "en": "$14.80–14.90"
+      },
+      "direction": "ridotta"
+    },
+    {
+      "metric": {
+        "it": "Crescita 2027",
+        "en": "2027 growth"
+      },
+      "value": {
+        "it": "nella parte alta dei suoi mercati, senza numeri",
+        "en": "at the high end of its markets, no figures"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Impegni finanziari di lungo periodo",
+        "en": "Long-range financial commitments"
+      },
+      "value": {
+        "it": "ancora validi",
+        "en": "still in place"
+      },
+      "direction": "confermata"
+    }
+  ],
+  "qa": [
+    {
+      "question": {
+        "it": "Quanto cresce ora il mercato di anche e ginocchia?",
+        "en": "How fast is the hip and knee market growing now?"
+      },
+      "answer_summary": {
+        "it": "Circa il 2,5% quest'anno, meno degli ultimi cinque o sei.",
+        "en": "About 2.5% this year, below the last five or six."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Quanto cresceranno i vostri mercati nel 2027?",
+        "en": "How fast will your markets grow in 2027?"
+      },
+      "answer_summary": {
+        "it": "Un po' meno del 6% indicato un anno fa; altro non dice.",
+        "en": "A little less than the 6% given a year ago; says no more."
+      },
+      "directness": 3
+    },
+    {
+      "question": {
+        "it": "La domanda può riprendersi in fretta?",
+        "en": "Could demand snap back quickly?"
+      },
+      "answer_summary": {
+        "it": "Forse, ma non ha la sfera di cristallo e non ci conta.",
+        "en": "Perhaps, but he has no crystal ball and is not counting on it."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Perché non comprare subito CMR Surgical?",
+        "en": "Why not buy CMR Surgical outright?"
+      },
+      "answer_summary": {
+        "it": "Troppo rischio: prima vuole vedere il robot vendere negli Stati Uniti.",
+        "en": "Too much risk: he first wants to see the robot sell in the U.S."
+      },
+      "directness": 5
+    },
+    {
+      "question": {
+        "it": "Quanto ha pesato l'incasso una tantum in Cina?",
+        "en": "How big was the one-time revenue in China?"
+      },
+      "answer_summary": {
+        "it": "Non lo rivela.",
+        "en": "Does not disclose it."
+      },
+      "directness": 2
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {
+        "it": "Amministratore delegato",
+        "en": "CEO"
+      },
+      "from": {
+        "it": "Kevin Lobo",
+        "en": "Kevin Lobo"
+      },
+      "to": {
+        "it": "Spencer Stiles, già nominato",
+        "en": "Spencer Stiles, already appointed"
+      },
+      "note": {
+        "it": "Lobo saluta dopo 57 call.",
+        "en": "Lobo leaves after 57 calls."
+      }
+    },
+    {
+      "topic": {
+        "it": "Quota di mercato in anche e ginocchia",
+        "en": "Hip and knee market share"
+      },
+      "from": {
+        "it": "in crescita per 5–6 anni",
+        "en": "growing for 5 to 6 years"
+      },
+      "to": {
+        "it": "ferma: cresce come il mercato",
+        "en": "flat: growing in line with the market"
+      },
+      "note": {
+        "it": "I venditori erano «distratti», ammette.",
+        "en": "The sales teams were \"distracted\", he admits."
+      }
+    },
+    {
+      "topic": {
+        "it": "Robot per la chirurgia generale",
+        "en": "Robots for general surgery"
+      },
+      "from": {
+        "it": "nessuno",
+        "en": "none"
+      },
+      "to": {
+        "it": "vendita negli USA di quello di CMR",
+        "en": "selling CMR's in the U.S."
+      },
+      "note": {
+        "it": "Spera di comprare la società più avanti.",
+        "en": "It hopes to buy the company later."
+      }
+    },
+    {
+      "topic": {
+        "it": "Forniture per i vasi periferici",
+        "en": "Peripheral vascular supply"
+      },
+      "from": {
+        "it": "interrotte dopo l'attacco informatico",
+        "en": "disrupted after the cyber incident"
+      },
+      "to": {
+        "it": "in via di normalizzazione",
+        "en": "normalizing"
+      },
+      "note": {
+        "it": "Conta di chiudere il problema entro l'anno.",
+        "en": "It expects this to be over by year-end."
+      }
+    }
+  ],
+  "dictionary": {
+    "w": 10124,
+    "p": 232,
+    "n": 94,
+    "u": 83
+  },
+  "file": "SYK_2026Q3.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}

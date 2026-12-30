@@ -1,0 +1,207 @@
+{
+  "ticker": "ITT",
+  "quarter": "T3 '26",
+  "call_date": "2026-11-04",
+  "tone": 88,
+  "tone_why": {
+    "it": "Ordini +58%, margine al 21% per la prima volta e guida alzata su ricavi, utile e cassa: un «trimestre davvero eccezionale» per ITT, che fa pompe, connettori e freni. L'utile per azione sale del 20% e i risparmi dall'acquisto di SPX FLOW corrono più del previsto. Il capo è entusiasta, ringrazia per nome le squadre e ripete che «c'è altro in arrivo». L'unica cautela riguarda l'auto, con possibili chiusure anticipate a dicembre.",
+    "en": "Orders up 58%, margin at 21% \"for the very first time\" and higher guidance on revenue, earnings and cash: a truly outstanding quarter, it says, for ITT, maker of pumps, connectors and brakes. EPS rises 20% and savings from the SPX FLOW purchase run ahead of plan. The CEO is enthusiastic, thanks teams by name and repeats that \"there is more to come\". The only caution is on cars, with possible early December shutdowns."
+  },
+  "guidance": [
+    {
+      "metric": {
+        "it": "Crescita organica dei ricavi 2026",
+        "en": "2026 organic revenue growth"
+      },
+      "value": {
+        "it": "7–9%",
+        "en": "7% to 9%"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Utile per azione rettificato 2026",
+        "en": "2026 adjusted EPS"
+      },
+      "value": {
+        "it": "8,58 $ a metà intervallo, 0,36 in più",
+        "en": "$8.58 at the midpoint, up $0.36"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Cassa libera 2026",
+        "en": "2026 free cash flow"
+      },
+      "value": {
+        "it": "610 milioni di dollari a metà intervallo",
+        "en": "$610 million at the midpoint"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Risparmi da SPX FLOW entro fine anno",
+        "en": "SPX FLOW savings by year-end"
+      },
+      "value": {
+        "it": "oltre 20 milioni di dollari (da 15)",
+        "en": "over $20 million (from $15 million)"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Margine dei freni al 2030",
+        "en": "Motion Technologies margin by 2030"
+      },
+      "value": {
+        "it": "23%",
+        "en": "23%"
+      },
+      "direction": "confermata"
+    }
+  ],
+  "qa": [
+    {
+      "question": {
+        "it": "Il debito scende: siete pronti per un'altra grande acquisizione?",
+        "en": "Debt is falling: are you ready for another large acquisition?"
+      },
+      "answer_summary": {
+        "it": "Fra 12–15 mesi; prima solo piccoli acquisti.",
+        "en": "In 12 to 15 months; until then only bolt-ons."
+      },
+      "directness": 5
+    },
+    {
+      "question": {
+        "it": "Perché i margini delle pompe sono un po' sotto le attese?",
+        "en": "Why are flow margins a little below expectations?"
+      },
+      "answer_summary": {
+        "it": "Prodotti venduti meno redditizi e 0,6 punti persi per l'acquisizione.",
+        "en": "A negative mix and 60 basis points of dilution from the acquisition."
+      },
+      "directness": 5
+    },
+    {
+      "question": {
+        "it": "Fin dove possono salire i margini dei connettori?",
+        "en": "How far can margins go in connectors and controls?"
+      },
+      "answer_summary": {
+        "it": "Spiega le leve, ma per l'obiettivo rimanda all'incontro con gli investitori del 2027.",
+        "en": "Explains the levers, but leaves the target to next year's Capital Markets Day."
+      },
+      "directness": 2
+    },
+    {
+      "question": {
+        "it": "Perché la guida sul quarto trimestre sembra prudente?",
+        "en": "Why does fourth-quarter guidance look cautious?"
+      },
+      "answer_summary": {
+        "it": "Quattro giorni in meno e case auto che potrebbero chiudere prima.",
+        "en": "Four fewer days, and carmakers might shut down earlier."
+      },
+      "directness": 5
+    },
+    {
+      "question": {
+        "it": "Le case auto premono di più sui prezzi?",
+        "en": "Are carmakers pressing harder on prices?"
+      },
+      "answer_summary": {
+        "it": "Ogni anno di più, ammette, senza entrare nei dettagli.",
+        "en": "It \"gets tougher and tougher\", he admits, without details."
+      },
+      "directness": 3
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {
+        "it": "Guida dei connettori",
+        "en": "Head of connectors and controls"
+      },
+      "from": {
+        "it": "Michael Guhde",
+        "en": "Michael Guhde"
+      },
+      "to": {
+        "it": "Davide Barbon, che già guida i freni",
+        "en": "Davide Barbon, who already runs Motion Technologies"
+      },
+      "note": {
+        "it": "È la divisione con più margine da guadagnare.",
+        "en": "It is the division with the most margin to gain."
+      }
+    },
+    {
+      "topic": {
+        "it": "Debito",
+        "en": "Debt"
+      },
+      "from": {
+        "it": "quasi 3 volte l'EBITDA dopo l'acquisto",
+        "en": "almost 3x after the purchase"
+      },
+      "to": {
+        "it": "2,3 volte, circa 2,1 a fine anno",
+        "en": "2.3x, approximately 2.1x by year-end"
+      },
+      "note": {
+        "it": "Ripagati oltre 200 milioni nel trimestre.",
+        "en": "It repaid over $200 million in the quarter."
+      }
+    },
+    {
+      "topic": {
+        "it": "Pompe Bran+Luebbe",
+        "en": "Bran+Luebbe pumps"
+      },
+      "from": {
+        "it": "fatte in Germania per tutto il mondo",
+        "en": "made in Germany for the whole world"
+      },
+      "to": {
+        "it": "montate anche in Cina e Medio Oriente",
+        "en": "also assembled in China and the Middle East"
+      },
+      "note": {
+        "it": "In Europa riduce la capacità.",
+        "en": "In Europe it is cutting capacity."
+      }
+    },
+    {
+      "topic": {
+        "it": "Connettori e difesa",
+        "en": "Connectors and defense"
+      },
+      "from": {
+        "it": "ordini già in ripresa nel secondo trimestre",
+        "en": "orders already recovering in the second quarter"
+      },
+      "to": {
+        "it": "+55% senza acquisizioni",
+        "en": "up 55% organically"
+      },
+      "note": {
+        "it": "Lavoro già ordinato fino al 2027: +30%.",
+        "en": "Backlog through 2027 is up more than 30%."
+      }
+    }
+  ],
+  "dictionary": {
+    "w": 6788,
+    "p": 181,
+    "n": 29,
+    "u": 44
+  },
+  "file": "ITT_2026Q3.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}

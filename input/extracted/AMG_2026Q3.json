@@ -1,0 +1,207 @@
+{
+  "ticker": "AMG",
+  "quarter": "T3 '26",
+  "call_date": "2026-11-09",
+  "tone": 87,
+  "tone_why": {
+    "it": "Record su quasi ogni riga per questa società che possiede quote di circa 40 gestori di fondi: utile per azione +56%, 31 miliardi di dollari raccolti nelle strategie alternative, 400 milioni di azioni ricomprate in tre mesi. Il capo dice che il profilo dell'azienda non è «mai stato così convincente» e che la cassa dei prossimi anni varrà quanto tutta la società in Borsa. Il tono è trionfale. Si irrigidisce solo quando un analista fa pensare che tutto dipenda dai fondi pensati per ridurre le tasse.",
+    "en": "Records on almost every line for this company that owns stakes in nearly 40 fund managers: EPS up 56%, $31 billion of inflows into alternative strategies, $400 million of shares bought back in three months. The CEO says the company's profile \"has never been more compelling\" and that cash flow in the coming years will equal its entire market value. The tone is triumphant. He stiffens only when an analyst implies that everything depends on tax-aware funds."
+  },
+  "guidance": [
+    {
+      "metric": {
+        "it": "EBITDA rettificato T4 2026",
+        "en": "Q4 2026 adjusted EBITDA"
+      },
+      "value": {
+        "it": "405–475 milioni di dollari",
+        "en": "$405–475 million"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Utile economico per azione T4 2026",
+        "en": "Q4 2026 economic EPS"
+      },
+      "value": {
+        "it": "11,37–13,43 $",
+        "en": "$11.37–13.43"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Riacquisti di azioni 2026",
+        "en": "2026 share buybacks"
+      },
+      "value": {
+        "it": "oltre 900 milioni di dollari",
+        "en": "more than $900 million"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Crescita dell'utile economico per azione 2026",
+        "en": "2026 economic EPS growth"
+      },
+      "value": {
+        "it": "circa +50%",
+        "en": "approximately 50%"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Crescita di lungo periodo dell'utile per azione",
+        "en": "Long-term EPS growth"
+      },
+      "value": {
+        "it": "15–20% l'anno",
+        "en": "15% to 20% a year"
+      },
+      "direction": "confermata"
+    }
+  ],
+  "qa": [
+    {
+      "question": {
+        "it": "C'è un limite a quante azioni potete ricomprare?",
+        "en": "Is there a limit to how many shares you can buy back?"
+      },
+      "answer_summary": {
+        "it": "È «molto lontano»; continuerà insieme a nuovi investimenti nei gestori.",
+        "en": "It is \"a long way off\"; it will go on alongside new investments in managers."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Perché restare in Borsa, se non usate le azioni per comprare?",
+        "en": "Why stay public, if you do not use stock for deals?"
+      },
+      "answer_summary": {
+        "it": "Dà stabilità ai gestori, credito a buon prezzo e azioni da ricomprare nei cali.",
+        "en": "It gives managers permanence, cheap debt and shares to buy in dislocations."
+      },
+      "directness": 5
+    },
+    {
+      "question": {
+        "it": "Le elezioni di medio termine cambiano le prospettive?",
+        "en": "Do the midterm elections change the outlook?"
+      },
+      "answer_summary": {
+        "it": "Troppo presto per dirlo.",
+        "en": "\"Too early to tell\"."
+      },
+      "directness": 2
+    },
+    {
+      "question": {
+        "it": "I paletti di due grandi custodi frenano i fondi attenti alle tasse?",
+        "en": "Are limits at two big custodians slowing tax-aware funds?"
+      },
+      "answer_summary": {
+        "it": "Contesta la premessa e vede più aiuti che ostacoli, senza numeri.",
+        "en": "Disputes the premise and sees more tailwinds than headwinds, without numbers."
+      },
+      "directness": 2
+    },
+    {
+      "question": {
+        "it": "Se quei fondi rallentano, le commissioni crescono ancora più delle masse?",
+        "en": "If those funds slow, do fees still grow faster than assets?"
+      },
+      "answer_summary": {
+        "it": "Non risponde sullo scenario: spiega che oggi possiede parte del margine dei gestori.",
+        "en": "Does not address the scenario: explains that it now owns part of the managers' margin."
+      },
+      "directness": 3
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {
+        "it": "Utili dalle strategie alternative",
+        "en": "Earnings from alternatives"
+      },
+      "from": {
+        "it": "meno del 35% nel 2019",
+        "en": "less than 35% in 2019"
+      },
+      "to": {
+        "it": "quasi il 70%",
+        "en": "nearly 70%"
+      },
+      "note": {
+        "it": "I fondi azionari tradizionali perdono ancora 12 miliardi.",
+        "en": "Traditional equity funds are still losing $12 billion."
+      }
+    },
+    {
+      "topic": {
+        "it": "Come guadagna dai gestori",
+        "en": "How it earns from managers"
+      },
+      "from": {
+        "it": "una quota dei ricavi",
+        "en": "a share of revenue"
+      },
+      "to": {
+        "it": "una quota del margine, in oltre metà dei casi",
+        "en": "a share of the margin, in more than half of cases"
+      },
+      "note": {
+        "it": "Così cresce più in fretta delle masse gestite.",
+        "en": "That way it grows faster than assets."
+      }
+    },
+    {
+      "topic": {
+        "it": "Fondi attenti alle tasse",
+        "en": "Tax-aware funds"
+      },
+      "from": {
+        "it": "una nicchia che esiste da 30 anni",
+        "en": "a niche that has existed for 30 years"
+      },
+      "to": {
+        "it": "in fase di «adozione ampia»",
+        "en": "in the \"broad adoption phase\""
+      },
+      "note": {
+        "it": "Li vende soprattutto un gestore, AQR.",
+        "en": "They come mainly from one manager, AQR."
+      }
+    },
+    {
+      "topic": {
+        "it": "Crescita dell'utile per azione",
+        "en": "EPS growth"
+      },
+      "from": {
+        "it": "oltre il 20% nel 2025",
+        "en": "more than 20% in 2025"
+      },
+      "to": {
+        "it": "circa il 50% nel 2026",
+        "en": "approximately 50% in 2026"
+      },
+      "note": {
+        "it": "Aiutano anche le azioni ricomprate.",
+        "en": "Share buybacks help too."
+      }
+    }
+  ],
+  "dictionary": {
+    "w": 5284,
+    "p": 96,
+    "n": 28,
+    "u": 56
+  },
+  "file": "AMG_2026Q3.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}

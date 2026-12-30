@@ -1,0 +1,196 @@
+{
+  "ticker": "MAT",
+  "quarter": "T3 '26",
+  "call_date": "2026-11-05",
+  "tone": 57,
+  "tone_why": {
+    "it": "Guida 2026 tagliata su vendite, margine e utile alla prima call del nuovo capo Roger Lynch: i giocattoli escono dai negozi più lentamente del previsto e la frenata continua. Hot Wheels va verso il nono anno record, Barbie «non è dove dovrebbe essere». Senza 88 milioni di rimborsi dei dazi il margine sarebbe rimasto fermo. Il tono è sobrio, con molta disciplina e poche promesse. Sul perché del rallentamento e sul 2027 i dirigenti non rispondono.",
+    "en": "Guidance for 2026 cut on sales, margin and earnings at new CEO Roger Lynch's first call: toys are leaving stores more slowly than expected and the slowdown continues. Hot Wheels is heading for its ninth record year, while Barbie \"is not where it needs to be\". Without $88 million of tariff refunds the margin would have been flat. The tone is sober, heavy on discipline and light on promises. On why things slowed and on 2027, management does not answer."
+  },
+  "guidance": [
+    {
+      "metric": {
+        "it": "Crescita delle vendite 2026",
+        "en": "2026 sales growth"
+      },
+      "value": {
+        "it": "1–4%",
+        "en": "1% to 4%"
+      },
+      "direction": "ridotta"
+    },
+    {
+      "metric": {
+        "it": "Margine lordo rettificato 2026",
+        "en": "2026 adjusted gross margin"
+      },
+      "value": {
+        "it": "circa 48%",
+        "en": "roughly 48%"
+      },
+      "direction": "ridotta"
+    },
+    {
+      "metric": {
+        "it": "Utile operativo rettificato 2026",
+        "en": "2026 adjusted operating income"
+      },
+      "value": {
+        "it": "500–570 milioni di dollari",
+        "en": "$500–570 million"
+      },
+      "direction": "ridotta"
+    },
+    {
+      "metric": {
+        "it": "Utile per azione rettificato 2026",
+        "en": "2026 adjusted EPS"
+      },
+      "value": {
+        "it": "1,05–1,20 $",
+        "en": "$1.05–1.20"
+      },
+      "direction": "ridotta"
+    }
+  ],
+  "qa": [
+    {
+      "question": {
+        "it": "Che cosa è cambiato da settembre?",
+        "en": "What has changed since September?"
+      },
+      "answer_summary": {
+        "it": "Le vendite nei negozi hanno rallentato ovunque; il motivo non lo spiega.",
+        "en": "Store sales slowed everywhere; he does not explain why."
+      },
+      "directness": 3
+    },
+    {
+      "question": {
+        "it": "Rallenta tutto il settore o solo Mattel?",
+        "en": "Is it the whole industry slowing, or just Mattel?"
+      },
+      "answer_summary": {
+        "it": "Non commenta.",
+        "en": "Does not comment."
+      },
+      "directness": 1
+    },
+    {
+      "question": {
+        "it": "Hot Wheels e Barbie caleranno nel quarto trimestre?",
+        "en": "Will Hot Wheels and Barbie fall in the fourth quarter?"
+      },
+      "answer_summary": {
+        "it": "Hot Wheels va bene, dice; su Barbie parla solo di potenziale.",
+        "en": "Hot Wheels is doing well, he says; on Barbie he only discusses potential."
+      },
+      "directness": 2
+    },
+    {
+      "question": {
+        "it": "Abbandonate la strategia digitale?",
+        "en": "Are you dropping the digital strategy?"
+      },
+      "answer_summary": {
+        "it": "No: cambia l'attenzione, prima i giocattoli e poi il resto.",
+        "en": "No: the focus changes, toys first and then the rest."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Gli obiettivi indicati per il 2027 valgono ancora?",
+        "en": "Do the goals set for 2027 still stand?"
+      },
+      "answer_summary": {
+        "it": "Non risponde: se ne parla a febbraio.",
+        "en": "Does not answer: that is for February."
+      },
+      "directness": 2
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {
+        "it": "Amministratore delegato",
+        "en": "CEO"
+      },
+      "from": {
+        "it": "Ynon Kreiz",
+        "en": "Ynon Kreiz"
+      },
+      "to": {
+        "it": "Roger Lynch",
+        "en": "Roger Lynch"
+      },
+      "note": {
+        "it": "Nuovo anche il direttore finanziario, Peter Griffith.",
+        "en": "The CFO, Peter Griffith, is new as well."
+      }
+    },
+    {
+      "topic": {
+        "it": "Priorità",
+        "en": "Priorities"
+      },
+      "from": {
+        "it": "anche digitale e intrattenimento",
+        "en": "digital and entertainment too"
+      },
+      "to": {
+        "it": "prima di tutto i giocattoli",
+        "en": "toys above all"
+      },
+      "note": {
+        "it": "«Non è un cambio di strategia», assicura.",
+        "en": "\"It's not a strategy change\", he insists."
+      }
+    },
+    {
+      "topic": {
+        "it": "Vendite nei negozi",
+        "en": "Store sales"
+      },
+      "from": {
+        "it": "in crescita nel terzo trimestre",
+        "en": "growing in the third quarter"
+      },
+      "to": {
+        "it": "in frenata da fine trimestre",
+        "en": "slowing since late in the quarter"
+      },
+      "note": {
+        "it": "Succede in tutti i mercati principali.",
+        "en": "It is happening in all major markets."
+      }
+    },
+    {
+      "topic": {
+        "it": "Barbie",
+        "en": "Barbie"
+      },
+      "from": {
+        "it": "ripresa attesa nella seconda metà dell'anno",
+        "en": "a recovery expected in the back half"
+      },
+      "to": {
+        "it": "ancora in calo",
+        "en": "still declining"
+      },
+      "note": {
+        "it": "Punta su novità e collezionisti adulti.",
+        "en": "It is counting on new products and adult collectors."
+      }
+    }
+  ],
+  "dictionary": {
+    "w": 6790,
+    "p": 188,
+    "n": 42,
+    "u": 67
+  },
+  "file": "MAT_2026Q3.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}

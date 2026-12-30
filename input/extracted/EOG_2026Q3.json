@@ -1,0 +1,207 @@
+{
+  "ticker": "EOG",
+  "quarter": "T3 '26",
+  "call_date": "2026-11-05",
+  "tone": 83,
+  "tone_why": {
+    "it": "Produzione record di petrolio e gas, dividendo 2027 alzato dell'8% e costi sotto le previsioni: per il capo di questo produttore americano le prospettive «non sono mai state così forti». La cassa libera del trimestre è di 2,2 miliardi di dollari. Molto dipende dal greggio, vicino a 88 dollari per il conflitto in Medio Oriente. Il tono è molto sicuro e disciplinato: nel 2027 il petrolio crescerà solo di pochi punti e niente grandi acquisizioni. Avvisa però che i costi dei pozzi torneranno a salire.",
+    "en": "Record oil and gas production, a 2027 dividend raised by 8% and costs below plan: for the CEO of this American producer the outlook has \"never been stronger\". Free cash flow for the quarter is $2.2 billion. Much depends on crude, close to $88 because of the Middle East conflict. The tone is very confident and disciplined: oil output will grow only by low single digits in 2027, with no big acquisitions. It warns, though, that well costs will start rising again."
+  },
+  "guidance": [
+    {
+      "metric": {
+        "it": "Dividendo ordinario 2027",
+        "en": "2027 regular dividend"
+      },
+      "value": {
+        "it": "4,40 $ per azione, +8%",
+        "en": "$4.40 per share, up 8%"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Produzione di petrolio 2026",
+        "en": "2026 oil production"
+      },
+      "value": {
+        "it": "+5%",
+        "en": "up 5%"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Produzione di petrolio 2027",
+        "en": "2027 oil production"
+      },
+      "value": {
+        "it": "in crescita di pochi punti percentuali",
+        "en": "low-single-digit growth"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Cassa restituita ai soci 2026",
+        "en": "2026 cash returned to shareholders"
+      },
+      "value": {
+        "it": "almeno il 70% della cassa libera",
+        "en": "at least 70% of free cash flow"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Cassa libera 2026",
+        "en": "2026 free cash flow"
+      },
+      "value": {
+        "it": "9,7 miliardi di dollari ai prezzi di oggi",
+        "en": "$9.7 billion at strip prices"
+      },
+      "direction": "prima"
+    }
+  ],
+  "qa": [
+    {
+      "question": {
+        "it": "Quanto vale il nuovo contratto di gas con ENGIE?",
+        "en": "How much is the new gas contract with ENGIE worth?"
+      },
+      "answer_summary": {
+        "it": "Spiega volumi, durata e prezzi di riferimento, ma non la cassa in più.",
+        "en": "Explains volumes, length and price index, but not the extra cash."
+      },
+      "directness": 3
+    },
+    {
+      "question": {
+        "it": "Pensate a una grande acquisizione?",
+        "en": "Are you thinking about a large acquisition?"
+      },
+      "answer_summary": {
+        "it": "No: strategia invariata, al massimo piccoli acquisti vicino ai propri terreni.",
+        "en": "No: strategy unchanged, at most small bolt-ons."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Dove vedete salire i costi nel 2027?",
+        "en": "Where do you see costs rising in 2027?"
+      },
+      "answer_summary": {
+        "it": "Servizi, acciaio e gasolio; ha già fissato il 60% dei servizi.",
+        "en": "Services, steel and diesel; about 60% of services are already contracted."
+      },
+      "directness": 5
+    },
+    {
+      "question": {
+        "it": "Quanta attività serve per crescere nel 2027?",
+        "en": "How much activity do you need to grow in 2027?"
+      },
+      "answer_summary": {
+        "it": "Circa quella del quarto trimestre, più 200 milioni per l'impianto Janus.",
+        "en": "About the fourth-quarter pace, plus $200 million for the Janus plant."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Riuscirete a restituire altri 1,5 miliardi entro dicembre?",
+        "en": "Can you return another $1.5 billion by December?"
+      },
+      "answer_summary": {
+        "it": "Sì, ricomprando azioni: il totale dell'anno è 6,8 miliardi.",
+        "en": "Yes, through buybacks: the full-year total is $6.8 billion."
+      },
+      "directness": 4
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {
+        "it": "Costi dei pozzi",
+        "en": "Well costs"
+      },
+      "from": {
+        "it": "in calo di qualche punto nel 2026",
+        "en": "down by low single digits in 2026"
+      },
+      "to": {
+        "it": "in modesto aumento nel 2027",
+        "en": "modest inflation in 2027"
+      },
+      "note": {
+        "it": "Fornitori più richiesti e acciaio più caro.",
+        "en": "Busier suppliers and pricier steel."
+      }
+    },
+    {
+      "topic": {
+        "it": "Impianto di gas Janus",
+        "en": "Janus gas plant"
+      },
+      "from": {
+        "it": "300 milioni di piedi cubi al giorno",
+        "en": "300 million cubic feet per day"
+      },
+      "to": {
+        "it": "600 milioni, nella seconda metà del 2028",
+        "en": "600 million, in the second half of 2028"
+      },
+      "note": {
+        "it": "Costa circa 300 milioni di dollari.",
+        "en": "It costs approximately $300 million."
+      }
+    },
+    {
+      "topic": {
+        "it": "Direttore finanziario",
+        "en": "CFO"
+      },
+      "from": {
+        "it": "Ann Janssen, in azienda da 31 anni",
+        "en": "Ann Janssen, with the company for 31 years"
+      },
+      "to": {
+        "it": "Jeffrey Hibbert, dal 1° gennaio",
+        "en": "Jeffrey Hibbert, from January 1"
+      },
+      "note": {
+        "it": "Janssen va in pensione nel 2027.",
+        "en": "Janssen retires next year."
+      }
+    },
+    {
+      "topic": {
+        "it": "Vecchi giacimenti Barnett e Woodford",
+        "en": "Legacy Barnett and Woodford fields"
+      },
+      "from": {
+        "it": "in portafoglio",
+        "en": "in the portfolio"
+      },
+      "to": {
+        "it": "venduti per 400 milioni di dollari",
+        "en": "sold for $400 million"
+      },
+      "note": {
+        "it": "La guida sulla produzione non cambia.",
+        "en": "Production guidance does not change."
+      }
+    }
+  ],
+  "dictionary": {
+    "w": 8846,
+    "p": 185,
+    "n": 49,
+    "u": 71
+  },
+  "file": "EOG_2026Q3.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}

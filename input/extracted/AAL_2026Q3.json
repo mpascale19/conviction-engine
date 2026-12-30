@@ -1,0 +1,207 @@
+{
+  "ticker": "AAL",
+  "quarter": "T3 '26",
+  "call_date": "2026-10-22",
+  "tone": 64,
+  "tone_why": {
+    "it": "Ricavi record in crescita del 19,3%, eppure American Airlines chiude in perdita: il carburante è costato 1,9 miliardi di dollari in più e nel quarto trimestre salirà ancora, quasi al doppio di un anno fa. La guida 2026 è una perdita fra 1 e 1,60 dollari per azione. Il capo dice «non siamo soddisfatti» e promette di frenare la crescita dei voli nel 2027. Il tono è fiero sui prezzi e sui posti di pregio, ma molte domande sul futuro restano senza numeri.",
+    "en": "Record revenue, up 19.3%, and yet American Airlines ends in the red: fuel cost $1.9 billion more, and in the fourth quarter it will rise again, to nearly double a year ago. Guidance for 2026 is a loss of $1.00 to $1.60 a share. The CEO says \"we are not satisfied\" and promises to slow growth in flights in 2027. The tone is proud about prices and premium seats, but many questions about the future are left without numbers."
+  },
+  "guidance": [
+    {
+      "metric": {
+        "it": "Risultato rettificato per azione 2026",
+        "en": "2026 adjusted EPS"
+      },
+      "value": {
+        "it": "perdita di 1,00–1,60 $",
+        "en": "loss of $1.00–1.60"
+      },
+      "direction": "ridotta"
+    },
+    {
+      "metric": {
+        "it": "Crescita dei ricavi T4 2026",
+        "en": "Q4 2026 revenue growth"
+      },
+      "value": {
+        "it": "+19,5–22,5%",
+        "en": "up 19.5% to 22.5%"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Risultato rettificato per azione T4 2026",
+        "en": "Q4 2026 adjusted EPS"
+      },
+      "value": {
+        "it": "perdita di 0,50–1,10 $",
+        "en": "loss of $0.50–1.10"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Crescita dei voli 2027",
+        "en": "2027 capacity growth"
+      },
+      "value": {
+        "it": "molto più lenta del 2026",
+        "en": "considerably slower than in 2026"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Debito netto a fine 2026",
+        "en": "Net debt at the end of 2026"
+      },
+      "value": {
+        "it": "circa 30,5 miliardi di dollari, come a fine 2025",
+        "en": "approximately $30.5 billion, flat to the end of 2025"
+      },
+      "direction": "prima"
+    }
+  ],
+  "qa": [
+    {
+      "question": {
+        "it": "Di quanto rallenterà la crescita nel 2027?",
+        "en": "How much will growth slow in 2027?"
+      },
+      "answer_summary": {
+        "it": "Aerei usati meno ore; nessuna percentuale.",
+        "en": "Aircraft will fly fewer hours; no percentage."
+      },
+      "directness": 3
+    },
+    {
+      "question": {
+        "it": "Con meno voli, di quanto salirebbero i prezzi?",
+        "en": "With fewer flights, how much would prices rise?"
+      },
+      "answer_summary": {
+        "it": "Non lo quantifica: parla di equilibrio fra domanda e offerta.",
+        "en": "Does not quantify it: he talks about matching supply and demand."
+      },
+      "directness": 2
+    },
+    {
+      "question": {
+        "it": "Pensate a una fusione?",
+        "en": "Are you thinking about a merger?"
+      },
+      "answer_summary": {
+        "it": "Risponde sulle alleanze, da Alaska a JAL, e si dice pronto a cogliere occasioni.",
+        "en": "Answers about partnerships, from Alaska to JAL, and says it will be opportunistic."
+      },
+      "directness": 2
+    },
+    {
+      "question": {
+        "it": "State valutando altri modi per ridurre il debito?",
+        "en": "Are you weighing other ways to cut debt?"
+      },
+      "answer_summary": {
+        "it": "No: la chiave sono gli utili, non le operazioni finanziarie.",
+        "en": "No: the key is earnings, not transactions."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Potete tornare in utile nel 2027 con il carburante a questi prezzi?",
+        "en": "Can you be profitable in 2027 with fuel at these prices?"
+      },
+      "answer_summary": {
+        "it": "«Certo», dice, purché i prezzi si stabilizzino.",
+        "en": "\"Of course\", he says, as long as prices stabilize."
+      },
+      "directness": 4
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {
+        "it": "Prezzo del carburante",
+        "en": "Fuel price"
+      },
+      "from": {
+        "it": "3,85 dollari al gallone nel terzo trimestre",
+        "en": "$3.85 per gallon in the third quarter"
+      },
+      "to": {
+        "it": "circa 4,70 nel quarto",
+        "en": "approximately $4.70 in the fourth"
+      },
+      "note": {
+        "it": "Un anno fa costava quasi la metà.",
+        "en": "A year ago it was almost half that."
+      }
+    },
+    {
+      "topic": {
+        "it": "Aerei pieni o prezzi alti",
+        "en": "Full planes or high prices"
+      },
+      "from": {
+        "it": "leader nel riempire gli aerei",
+        "en": "a leader in filling planes"
+      },
+      "to": {
+        "it": "precedenza ai prezzi",
+        "en": "priority to prices"
+      },
+      "note": {
+        "it": "Meno posti occupati, ma ricavi sopra la guida.",
+        "en": "Fewer seats filled, but revenue above guidance."
+      }
+    },
+    {
+      "topic": {
+        "it": "Rete",
+        "en": "Network"
+      },
+      "from": {
+        "it": "ricostruzione nel 2026",
+        "en": "rebuilding in 2026"
+      },
+      "to": {
+        "it": "crescita ridotta dal 2027",
+        "en": "slower growth from 2027"
+      },
+      "note": {
+        "it": "Chicago, Filadelfia e Phoenix sono tornate a regime.",
+        "en": "Chicago, Philadelphia and Phoenix are back in place."
+      }
+    },
+    {
+      "topic": {
+        "it": "Internet Starlink a bordo",
+        "en": "Starlink internet on board"
+      },
+      "from": {
+        "it": "500 aerei, annunciati a maggio",
+        "en": "500 aircraft, announced in May"
+      },
+      "to": {
+        "it": "tutta la flotta, in circa un anno",
+        "en": "the whole fleet, in about a year"
+      },
+      "note": {
+        "it": "Per il capo diventerà lo standard minimo.",
+        "en": "The CEO thinks it will become \"table stakes\"."
+      }
+    }
+  ],
+  "dictionary": {
+    "w": 8071,
+    "p": 215,
+    "n": 59,
+    "u": 64
+  },
+  "file": "AAL_2026Q3.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}

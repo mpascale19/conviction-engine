@@ -1,0 +1,207 @@
+{
+  "ticker": "AMD",
+  "quarter": "T3 '26",
+  "call_date": "2026-11-03",
+  "tone": 90,
+  "tone_why": {
+    "it": "Trimestre più grande e redditizio di sempre: ricavi +45% a 13,4 miliardi di dollari, utile per azione +74%, data center quasi raddoppiati. Per il 2027 AMD, che fa processori e chip per l'IA, prevede ora ricavi in crescita di oltre l'80%. Il tono è molto sicuro, con obiettivi rivisti al rialzo e la frase «la domanda è superiore all'offerta». Le note stonate sono i PC, frenati dal prezzo delle memorie, e i videogiochi, -40%. Sui margini del 2027 niente numeri.",
+    "en": "The largest and most profitable quarter ever: revenue up 45% to $13.4 billion, EPS up 74%, data center almost doubled. For 2027 AMD, maker of processors and AI chips, now expects revenue to grow more than 80%. The tone is very assured, with goals revised up and the phrase \"demand is higher than supply\". The off notes are PCs, held back by memory prices, and gaming, down 40%. No numbers on 2027 margins."
+  },
+  "guidance": [
+    {
+      "metric": {
+        "it": "Crescita dei ricavi 2027",
+        "en": "2027 revenue growth"
+      },
+      "value": {
+        "it": "oltre +80%",
+        "en": "more than 80%"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Ricavi dai processori per server 2027",
+        "en": "2027 server processor revenue"
+      },
+      "value": {
+        "it": "raddoppiati (prima +70% o più)",
+        "en": "doubled (previously up more than 70%)"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Ricavi T4 2026",
+        "en": "Q4 2026 revenue"
+      },
+      "value": {
+        "it": "circa 17 miliardi di dollari, più o meno 3%",
+        "en": "approximately $17 billion, plus or minus 3%"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Margine lordo T4 2026",
+        "en": "Q4 2026 gross margin"
+      },
+      "value": {
+        "it": "circa 55% (56% nel T3)",
+        "en": "approximately 55% (56% in Q3)"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Mercato dei PC 2027",
+        "en": "2027 PC market"
+      },
+      "value": {
+        "it": "vendite in calo a doppia cifra",
+        "en": "unit shipments down by a double-digit percentage"
+      },
+      "direction": "prima"
+    }
+  ],
+  "qa": [
+    {
+      "question": {
+        "it": "Avete componenti a sufficienza per crescere dell'80%?",
+        "en": "Do you have enough components to grow 80%?"
+      },
+      "answer_summary": {
+        "it": "Sì, ma la domanda supera ancora l'offerta; cerca di averne altri.",
+        "en": "Yes, but demand still exceeds supply; it is working to get more."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "I clienti hanno davvero i fondi e l'energia per i data center?",
+        "en": "Do customers really have the money and power for the data centers?"
+      },
+      "answer_summary": {
+        "it": "Sa dove andrà ogni chip; sui finanziamenti è vaga.",
+        "en": "She knows where each chip will go; on financing she is vague."
+      },
+      "directness": 3
+    },
+    {
+      "question": {
+        "it": "Riuscite a scaricare sui clienti il rincaro delle memorie?",
+        "en": "Can you pass higher memory costs to customers?"
+      },
+      "answer_summary": {
+        "it": "I costi saranno condivisi, dice, senza quantificare.",
+        "en": "Costs will be shared, she says, without quantifying."
+      },
+      "directness": 3
+    },
+    {
+      "question": {
+        "it": "Come pesano i diritti sulle azioni concessi ai clienti?",
+        "en": "How do the warrants given to customers weigh?"
+      },
+      "answer_summary": {
+        "it": "Spiega le tre voci; sul numero di azioni dirà di più nel 2027.",
+        "en": "Explains the three parts; more on the share count in 2027."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Dove può arrivare il margine lordo nel 2027?",
+        "en": "Where can gross margin go in 2027?"
+      },
+      "answer_summary": {
+        "it": "Non lo sa ancora: indica il quarto trimestre come riferimento.",
+        "en": "Does not know yet: points to the fourth quarter as a benchmark."
+      },
+      "directness": 2
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {
+        "it": "Peso dei data center",
+        "en": "Weight of data centers"
+      },
+      "from": {
+        "it": "47% dei ricavi un anno fa",
+        "en": "47% of revenue a year ago"
+      },
+      "to": {
+        "it": "64%, oltre l'80% nel 2027",
+        "en": "64%, more than 80% in 2027"
+      },
+      "note": {
+        "it": "PC e videogiochi contano sempre meno.",
+        "en": "PCs and gaming matter less and less."
+      }
+    },
+    {
+      "topic": {
+        "it": "Sistemi Helios",
+        "en": "Helios systems"
+      },
+      "from": {
+        "it": "produzione in avvio",
+        "en": "production ramping"
+      },
+      "to": {
+        "it": "già al lavoro da OpenAI, Meta e altri",
+        "en": "already running at OpenAI, Meta and others"
+      },
+      "note": {
+        "it": "Nel quarto trimestre l'IA supererà i processori.",
+        "en": "In the fourth quarter AI will overtake processors."
+      }
+    },
+    {
+      "topic": {
+        "it": "PC",
+        "en": "PCs"
+      },
+      "from": {
+        "it": "+7% nel trimestre",
+        "en": "up 7% in the quarter"
+      },
+      "to": {
+        "it": "un 2027 in calo",
+        "en": "a down year in 2027"
+      },
+      "note": {
+        "it": "Le memorie care frenano gli acquisti.",
+        "en": "Expensive memory holds back purchases."
+      }
+    },
+    {
+      "topic": {
+        "it": "Ricerca sull'IA",
+        "en": "AI research"
+      },
+      "from": {
+        "it": "Fei-Fei Li alla guida di World Labs",
+        "en": "Fei-Fei Li leading World Labs"
+      },
+      "to": {
+        "it": "capo scienziata di AMD",
+        "en": "Chief Scientist at AMD"
+      },
+      "note": {
+        "it": "AMD compra anche Taalas, chip per risposte rapide.",
+        "en": "AMD is also buying Taalas, chips for fast answers."
+      }
+    }
+  ],
+  "dictionary": {
+    "w": 7707,
+    "p": 128,
+    "n": 38,
+    "u": 57
+  },
+  "file": "AMD_2026Q3.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}

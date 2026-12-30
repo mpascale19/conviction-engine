@@ -1,0 +1,207 @@
+{
+  "ticker": "VSAT",
+  "quarter": "T2 '27 (anno fiscale)",
+  "call_date": "2026-11-05",
+  "tone": 67,
+  "tone_why": {
+    "it": "Due storie opposte: la difesa di Viasat cresce del 20%, mentre l'internet in aereo perderà alcuni clienti e i suoi ricavi scenderanno nel prossimo anno fiscale. La società ora prevede un margine lordo fermo, ma più cassa, oltre 225 milioni di dollari, perché spende meno: i nuovi satelliti sono in servizio e il picco degli investimenti è alle spalle. Il tono è fiducioso e un po' promozionale. Quando gli analisti chiedono date e cifre, però, la risposta è spesso di aspettare.",
+    "en": "Two opposite stories: Viasat's defense business is growing 20%, while in-flight internet will lose some customers and its revenue will fall next fiscal year. The company now expects flat EBITDA but more cash, above $225 million, because it is spending less: the new satellites are in service and \"our peak CapEx phase is behind us\". The tone is confident and a little promotional. When analysts ask for dates and figures, though, the answer is often to wait."
+  },
+  "guidance": [
+    {
+      "metric": {
+        "it": "EBITDA rettificato anno fiscale 2027",
+        "en": "Fiscal 2027 adjusted EBITDA"
+      },
+      "value": {
+        "it": "circa come nel 2026",
+        "en": "about flat with fiscal 2026"
+      },
+      "direction": "ridotta"
+    },
+    {
+      "metric": {
+        "it": "Cassa libera anno fiscale 2027",
+        "en": "Fiscal 2027 free cash flow"
+      },
+      "value": {
+        "it": "oltre 225 milioni di dollari",
+        "en": "more than $225 million"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Ricavi anno fiscale 2027",
+        "en": "Fiscal 2027 revenue"
+      },
+      "value": {
+        "it": "in crescita intorno al 5%",
+        "en": "up mid-single digits"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Nuovi contratti nella difesa, anno fiscale 2027",
+        "en": "Fiscal 2027 defense awards"
+      },
+      "value": {
+        "it": "circa 2 miliardi di dollari (1,6 nel 2026)",
+        "en": "about $2 billion ($1.6 billion in 2026)"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Ricavi dall'internet in aereo, anno fiscale 2028",
+        "en": "Fiscal 2028 aviation revenue"
+      },
+      "value": {
+        "it": "in calo",
+        "en": "declining"
+      },
+      "direction": "prima"
+    }
+  ],
+  "qa": [
+    {
+      "question": {
+        "it": "Quanto pesa l'addio di alcune compagnie aeree?",
+        "en": "How much do departing airlines weigh?"
+      },
+      "answer_summary": {
+        "it": "Fra il 15 e il 20% dei ricavi dell'aviazione, un po' alla volta.",
+        "en": "Between 15% and 20% of aviation revenue, gradually."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "I servizi di comunicazione cresceranno il prossimo anno?",
+        "en": "Will communication services grow next year?"
+      },
+      "answer_summary": {
+        "it": "Prima o poi sì; per il prossimo anno rimanda.",
+        "en": "Over time, yes; on next year he defers."
+      },
+      "directness": 2
+    },
+    {
+      "question": {
+        "it": "La revisione strategica riguarda le frequenze o la difesa?",
+        "en": "Is the strategic review about spectrum or defense?"
+      },
+      "answer_summary": {
+        "it": "È ancora aperta e valuta più strade, ma non dice quali.",
+        "en": "It is still open and weighing several options, without saying which."
+      },
+      "directness": 2
+    },
+    {
+      "question": {
+        "it": "Costruire satelliti interi cambia i margini?",
+        "en": "Does building whole satellites change margins?"
+      },
+      "answer_summary": {
+        "it": "Racconta l'esperienza della società, non i margini.",
+        "en": "Talks about the company's experience, not margins."
+      },
+      "directness": 2
+    },
+    {
+      "question": {
+        "it": "Quando partiranno i primi satelliti di Equatys?",
+        "en": "When will the first Equatys satellites launch?"
+      },
+      "answer_summary": {
+        "it": "Nessuna data: servono ancora alcune autorizzazioni.",
+        "en": "No date: some approvals are still needed."
+      },
+      "directness": 2
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {
+        "it": "Satelliti ViaSat-3",
+        "en": "ViaSat-3 satellites"
+      },
+      "from": {
+        "it": "programma da completare",
+        "en": "program being completed"
+      },
+      "to": {
+        "it": "secondo e terzo in servizio",
+        "en": "Flights 2 and 3 in service"
+      },
+      "note": {
+        "it": "Ora conta riempirli di clienti.",
+        "en": "Now the task is filling them with customers."
+      }
+    },
+    {
+      "topic": {
+        "it": "Lavoro per la difesa",
+        "en": "Defense work"
+      },
+      "from": {
+        "it": "componenti e moduli",
+        "en": "components and modules"
+      },
+      "to": {
+        "it": "satelliti e missioni complete",
+        "en": "satellites and whole missions"
+      },
+      "note": {
+        "it": "La NASA ne ha appena ordinati due.",
+        "en": "NASA has just ordered two."
+      }
+    },
+    {
+      "topic": {
+        "it": "Ricavi dall'internet in aereo",
+        "en": "In-flight internet revenue"
+      },
+      "from": {
+        "it": "+8% nel trimestre",
+        "en": "up 8% in the quarter"
+      },
+      "to": {
+        "it": "in calo nell'anno fiscale 2028",
+        "en": "declining in fiscal 2028"
+      },
+      "note": {
+        "it": "Cerca nuove compagnie per compensare.",
+        "en": "It is seeking new airlines to compensate."
+      }
+    },
+    {
+      "topic": {
+        "it": "Uso della cassa",
+        "en": "Use of cash"
+      },
+      "from": {
+        "it": "grandi infrastrutture",
+        "en": "major infrastructure"
+      },
+      "to": {
+        "it": "ridurre il debito",
+        "en": "reducing debt"
+      },
+      "note": {
+        "it": "Debito a 3,2 volte l'EBITDA, in calo.",
+        "en": "Debt is 3.2 times EBITDA, and falling."
+      }
+    }
+  ],
+  "dictionary": {
+    "w": 8213,
+    "p": 174,
+    "n": 41,
+    "u": 48
+  },
+  "file": "VSAT_2027Q2.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}

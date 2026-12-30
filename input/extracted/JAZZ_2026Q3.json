@@ -1,0 +1,207 @@
+{
+  "ticker": "JAZZ",
+  "quarter": "T3 '26",
+  "call_date": "2026-11-02",
+  "tone": 83,
+  "tone_why": {
+    "it": "Ricavi record, +10% a 1,24 miliardi di dollari, guida alzata per il secondo trimestre di fila e un lancio definito «fantastico»: Ziihera, per tumori gastrici con la proteina HER2, triplica i nuovi centri clienti in un mese. Sul conto economico pesa però l'acquisto di Actio, che porta una perdita di 3,88 dollari per azione. Il tono è entusiasta. Con chiarezza la società segnala anche un concorrente in arrivo per Zepzelca nel 2027 e un ritmo più lento per Modeyso.",
+    "en": "Record revenue, up 10% to $1.24 billion, guidance raised for the second quarter in a row and a launch off to \"a fantastic start\": Ziihera, for HER2-positive stomach cancers, triples new ordering accounts in a month. The Actio purchase, however, weighs on the accounts, bringing a loss of $3.88 a share. The tone is enthusiastic. The company also clearly flags a rival coming for Zepzelca in 2027 and a slower pace for Modeyso."
+  },
+  "guidance": [
+    {
+      "metric": {
+        "it": "Ricavi 2026",
+        "en": "2026 revenue"
+      },
+      "value": {
+        "it": "4,775–4,85 miliardi di dollari, sopra la guida di prima",
+        "en": "$4.775–4.85 billion, above the previous guidance"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Margine lordo rettificato 2026",
+        "en": "2026 adjusted gross margin"
+      },
+      "value": {
+        "it": "90,5–91,5%, mezzo punto in più",
+        "en": "90.5% to 91.5%, up 50 basis points"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Vendite massime di Ziihera",
+        "en": "Ziihera peak sales"
+      },
+      "value": {
+        "it": "3–5 miliardi di dollari",
+        "en": "$3–5 billion"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Vendite massime di Modeyso negli USA",
+        "en": "Modeyso peak U.S. sales"
+      },
+      "value": {
+        "it": "500 milioni di dollari",
+        "en": "$500 million"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Vendite di Zepzelca 2027",
+        "en": "2027 Zepzelca sales"
+      },
+      "value": {
+        "it": "sotto pressione per un nuovo concorrente",
+        "en": "under pressure from a new competitor"
+      },
+      "direction": "prima"
+    }
+  ],
+  "qa": [
+    {
+      "question": {
+        "it": "Da dove viene l'aumento della guida?",
+        "en": "Where does the higher guidance come from?"
+      },
+      "answer_summary": {
+        "it": "Oltre metà dai farmaci per il sonno: i generici pesano meno del previsto.",
+        "en": "More than half from sleep medicines: generics hurt less than expected."
+      },
+      "directness": 5
+    },
+    {
+      "question": {
+        "it": "Quanti centri hanno già riordinato Ziihera?",
+        "en": "How many accounts have already reordered Ziihera?"
+      },
+      "answer_summary": {
+        "it": "Non lo dice: parla dei nuovi centri, oltre l'80% negli ospedali di zona.",
+        "en": "Does not say: talks about new accounts, more than 80% in the community."
+      },
+      "directness": 2
+    },
+    {
+      "question": {
+        "it": "I nuovi farmaci contro la narcolessia minacciano Xywav?",
+        "en": "Do new narcolepsy drugs threaten Xywav?"
+      },
+      "answer_summary": {
+        "it": "Possono ritardare qualche nuovo paziente, ma chi è stabile resta.",
+        "en": "They may delay some new patients, but stable ones stay."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Che ne sarà di Zepzelca dopo i dati di Amgen?",
+        "en": "What happens to Zepzelca after Amgen's data?"
+      },
+      "answer_summary": {
+        "it": "Un ostacolo dal 2027, ammette; nessun effetto sulla guida 2026.",
+        "en": "A headwind from 2027, she admits; no effect on 2026 guidance."
+      },
+      "directness": 5
+    },
+    {
+      "question": {
+        "it": "Quali risultati vi aspettate da ABS-1230?",
+        "en": "What results do you expect from ABS-1230?"
+      },
+      "answer_summary": {
+        "it": "Nessuna soglia: oggi per questa epilessia c'è poco e i dati arrivano entro l'anno.",
+        "en": "No threshold: little exists today for this epilepsy and data come this year."
+      },
+      "directness": 3
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {
+        "it": "Ziihera",
+        "en": "Ziihera"
+      },
+      "from": {
+        "it": "solo per tumori delle vie biliari",
+        "en": "only for biliary tract cancer"
+      },
+      "to": {
+        "it": "anche per tumori gastrici, da fine agosto",
+        "en": "stomach cancers too, since late August"
+      },
+      "note": {
+        "it": "Nei primi mesi i pazienti sono tutti nuovi.",
+        "en": "Early demand comes from new patients."
+      }
+    },
+    {
+      "topic": {
+        "it": "Zepzelca",
+        "en": "Zepzelca"
+      },
+      "from": {
+        "it": "due indicazioni",
+        "en": "two indications"
+      },
+      "to": {
+        "it": "una sola, il mantenimento in prima linea",
+        "en": "only one, first-line maintenance"
+      },
+      "note": {
+        "it": "L'altra è stata tolta d'accordo con la FDA.",
+        "en": "The other was removed in agreement with the FDA."
+      }
+    },
+    {
+      "topic": {
+        "it": "Farmaci per l'epilessia",
+        "en": "Epilepsy medicines"
+      },
+      "from": {
+        "it": "Epidiolex",
+        "en": "Epidiolex"
+      },
+      "to": {
+        "it": "anche ABS-1230, con l'acquisto di Actio",
+        "en": "ABS-1230 too, by buying Actio"
+      },
+      "note": {
+        "it": "L'acquisto è costato 820 milioni di dollari.",
+        "en": "The purchase cost $820 million."
+      }
+    },
+    {
+      "topic": {
+        "it": "Direzione commerciale",
+        "en": "Commercial leadership"
+      },
+      "from": {
+        "it": "Sam Pearce",
+        "en": "Sam Pearce"
+      },
+      "to": {
+        "it": "un successore da nominare",
+        "en": "a successor to be appointed"
+      },
+      "note": {
+        "it": "Va in pensione, ma segue il passaggio.",
+        "en": "She is retiring but will see through the transition."
+      }
+    }
+  ],
+  "dictionary": {
+    "w": 8023,
+    "p": 153,
+    "n": 67,
+    "u": 72
+  },
+  "file": "JAZZ_2026Q3.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}

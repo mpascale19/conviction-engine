@@ -1,0 +1,207 @@
+{
+  "ticker": "PB",
+  "quarter": "T3 '26",
+  "call_date": "2026-10-28",
+  "tone": 74,
+  "tone_why": {
+    "it": "Dividendo alzato del 6,7% e un'altra banca più grande del 41% dopo tre fusioni: Prosperity, texana, guadagna 1,67 dollari per azione senza i costi straordinari e porta il margine di interesse dal 3,24% al 3,73%. Per il 2027 prevede prestiti fermi ma utili per azione in crescita a doppia cifra, grazie a tassi e risparmi. Il tono è fiducioso e un po' all'antica: meglio la prudenza che rincorrere la crescita. Salgono però i crediti deteriorati.",
+    "en": "Dividend raised 6.7% and a bank 41% larger after three mergers: Prosperity, of Texas, earns $1.67 a share before one-time costs and lifts its net interest margin from 3.24% to 3.73%. For 2027 it expects flat loans but double-digit EPS growth, thanks to rates and cost savings. The tone is confident and a little old-school: better to be prudent than to go \"overboard chasing growth\". Bad loans, however, are rising."
+  },
+  "guidance": [
+    {
+      "metric": {
+        "it": "Dividendo trimestrale",
+        "en": "Quarterly dividend"
+      },
+      "value": {
+        "it": "0,64 $ per azione (da 0,60)",
+        "en": "$0.64 per share (from $0.60)"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Margine di interesse 2027",
+        "en": "2027 net interest margin"
+      },
+      "value": {
+        "it": "3,80–3,85% in media",
+        "en": "3.80% to 3.85% on average"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Crescita dell'utile per azione 2027",
+        "en": "2027 EPS growth"
+      },
+      "value": {
+        "it": "fra il 10 e il 15% circa",
+        "en": "low- to mid-teens"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Prestiti 2027",
+        "en": "2027 loans"
+      },
+      "value": {
+        "it": "stabili o in lieve aumento",
+        "en": "flat to slightly increasing"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Spese trimestrali a fusioni concluse",
+        "en": "Quarterly expenses once mergers are done"
+      },
+      "value": {
+        "it": "220–225 milioni di dollari, da circa 239",
+        "en": "$220–225 million, from about $239 million"
+      },
+      "direction": "prima"
+    }
+  ],
+  "qa": [
+    {
+      "question": {
+        "it": "Con questi tassi il margine non potrebbe salire di più?",
+        "en": "With these rates, could the margin not rise further?"
+      },
+      "answer_summary": {
+        "it": "È possibile: i conti sono fatti a tassi fermi, per prudenza.",
+        "en": "It might: the model assumes flat rates, to be conservative."
+      },
+      "directness": 5
+    },
+    {
+      "question": {
+        "it": "I nuovi prestiti possono far crescere di più il totale?",
+        "en": "Can new lending lift loan growth?"
+      },
+      "answer_summary": {
+        "it": "Nel 2027 no, per le uscite dopo le fusioni; nel 2028 vede il 3–5%.",
+        "en": "Not in 2027, because of runoff after the mergers; it sees 3% to 5% in 2028."
+      },
+      "directness": 5
+    },
+    {
+      "question": {
+        "it": "Ricomprerete un altro 2% delle azioni?",
+        "en": "Will you buy back another 2% of your shares?"
+      },
+      "answer_summary": {
+        "it": "Nessuna cifra: sotto 10 volte gli utili dice che conviene.",
+        "en": "No figure: below 10 times earnings, he says, it is opportune."
+      },
+      "directness": 3
+    },
+    {
+      "question": {
+        "it": "Venderete titoli per comprarne di più redditizi?",
+        "en": "Will you sell bonds to buy higher-yielding ones?"
+      },
+      "answer_summary": {
+        "it": "No: secondo lui l'ingegneria finanziaria finisce sempre male.",
+        "en": "No: in his view financial engineering \"never turns out well\"."
+      },
+      "directness": 5
+    },
+    {
+      "question": {
+        "it": "Le perdite attese sui prestiti di Stellar sono più alte del previsto?",
+        "en": "Are Stellar's expected loan losses higher than planned?"
+      },
+      "answer_summary": {
+        "it": "Sì, un po': dà la colpa alla prudenza, senza numeri.",
+        "en": "Yes, a little: he puts it down to caution, without numbers."
+      },
+      "directness": 3
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {
+        "it": "Dimensione della banca",
+        "en": "Size of the bank"
+      },
+      "from": {
+        "it": "38 miliardi di dollari un anno fa",
+        "en": "$38 billion a year ago"
+      },
+      "to": {
+        "it": "54,1 miliardi",
+        "en": "$54.1 billion"
+      },
+      "note": {
+        "it": "Tre fusioni: American, Texas Partners e Stellar.",
+        "en": "Three mergers: American, Texas Partners and Stellar."
+      }
+    },
+    {
+      "topic": {
+        "it": "Unione dei sistemi",
+        "en": "Systems integration"
+      },
+      "from": {
+        "it": "American Bank, finita a settembre",
+        "en": "American Bank, finished in September"
+      },
+      "to": {
+        "it": "Texas Partners a novembre, Stellar a marzo 2027",
+        "en": "Texas Partners in November, Stellar in March 2027"
+      },
+      "note": {
+        "it": "Ne dipendono altri 65–70 milioni di risparmi.",
+        "en": "Another $65–70 million of savings depends on it."
+      }
+    },
+    {
+      "topic": {
+        "it": "Crediti deteriorati",
+        "en": "Nonperforming assets"
+      },
+      "from": {
+        "it": "130 milioni di dollari a giugno",
+        "en": "$130 million in June"
+      },
+      "to": {
+        "it": "193 milioni",
+        "en": "$193 million"
+      },
+      "note": {
+        "it": "In parte arrivano con le banche acquistate.",
+        "en": "Partly inherited from the acquired banks."
+      }
+    },
+    {
+      "topic": {
+        "it": "Tassi sui depositi",
+        "en": "Deposit rates"
+      },
+      "from": {
+        "it": "2,75% sui conti più ricchi",
+        "en": "2.75% on larger accounts"
+      },
+      "to": {
+        "it": "3%",
+        "en": "3%"
+      },
+      "note": {
+        "it": "Dopo il rialzo dei tassi della Fed.",
+        "en": "After the Fed's rate increase."
+      }
+    }
+  ],
+  "dictionary": {
+    "w": 8044,
+    "p": 116,
+    "n": 51,
+    "u": 85
+  },
+  "file": "PB_2026Q3.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}

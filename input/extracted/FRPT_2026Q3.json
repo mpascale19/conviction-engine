@@ -1,0 +1,207 @@
+{
+  "ticker": "FRPT",
+  "quarter": "T3 '26",
+  "call_date": "2026-11-04",
+  "tone": 79,
+  "tone_why": {
+    "it": "Guida 2026 alzata ancora, con vendite +10% tutte di volume e un margine lordo del 50%, il migliore da oltre sette anni: Freshpet, cibo fresco per cani, cresce mentre arrivano nuovi concorrenti. Il capo si dice «molto ottimista» e parla di vantaggi difficili da copiare. Restano ombre sui costi: trasporti più cari, carne di manzo in aumento, qualche rincaro nel 2027 e un margine EBITDA che l'anno prossimo potrebbe fermarsi nella metà bassa dell'obiettivo.",
+    "en": "Guidance for 2026 raised again, with sales up 10%, all from volume, and a gross margin of 50%, the best in over seven years: Freshpet, fresh food for dogs, grows while new competitors arrive. The CEO says it is \"very bullish\" and speaks of advantages that are hard to copy. Costs remain a shadow: pricier transport, rising beef, some price increases in 2027 and an EBITDA margin that may land in the lower half of next year's target."
+  },
+  "guidance": [
+    {
+      "metric": {
+        "it": "Crescita delle vendite 2026",
+        "en": "2026 sales growth"
+      },
+      "value": {
+        "it": "12–13% (da 10–12%)",
+        "en": "12% to 13% (from 10% to 12%)"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "EBITDA rettificato 2026",
+        "en": "2026 adjusted EBITDA"
+      },
+      "value": {
+        "it": "215–220 milioni di dollari (da 210–220)",
+        "en": "$215–220 million (from $210–220 million)"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Margine lordo rettificato 2026",
+        "en": "2026 adjusted gross margin"
+      },
+      "value": {
+        "it": "circa +1,5 punti (da 1–1,5)",
+        "en": "about 150 basis points higher (from 100 to 150)"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Margine lordo rettificato 2027",
+        "en": "2027 adjusted gross margin"
+      },
+      "value": {
+        "it": "almeno 49%",
+        "en": "at least 49%"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Margine EBITDA rettificato 2027",
+        "en": "2027 adjusted EBITDA margin"
+      },
+      "value": {
+        "it": "nella metà bassa dell'intervallo, se i costi non calano",
+        "en": "in the lower half of the range, if costs do not ease"
+      },
+      "direction": "ridotta"
+    }
+  ],
+  "qa": [
+    {
+      "question": {
+        "it": "Nel quarto trimestre le vendite possono scendere sotto il terzo?",
+        "en": "Could fourth-quarter sales fall below the third?"
+      },
+      "answer_summary": {
+        "it": "È possibile, per feste, meteo e scorte; i consumi però non rallentano.",
+        "en": "Possible, because of holidays, weather and inventory; consumption is not slowing."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Quanto pesano i rincari e di quanto alzerete i prezzi?",
+        "en": "How big is inflation and how much will you raise prices?"
+      },
+      "answer_summary": {
+        "it": "Indica manzo e imballaggi e aumenti mirati, senza cifre.",
+        "en": "Points to beef and packaging and selective increases, without figures."
+      },
+      "directness": 2
+    },
+    {
+      "question": {
+        "it": "I nuovi concorrenti vi tolgono spazio nei negozi?",
+        "en": "Are new competitors taking your space in stores?"
+      },
+      "answer_summary": {
+        "it": "No: lo spazio cresce del 14% e vendono da sei a otto volte di più.",
+        "en": "No: distribution is up 14% and it sells six to eight times faster."
+      },
+      "directness": 5
+    },
+    {
+      "question": {
+        "it": "Il margine del quarto trimestre calerà anche sull'anno prima?",
+        "en": "Will the fourth-quarter margin fall from a year ago too?"
+      },
+      "answer_summary": {
+        "it": "Potrebbe essere stabile o in calo: fermano gli impianti per manutenzione.",
+        "en": "It could be flat to down: they are stopping plants for maintenance."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Quanto aggiungeranno i nuovi spazi nel 2027?",
+        "en": "How much will new distribution add in 2027?"
+      },
+      "answer_summary": {
+        "it": "Nessuna percentuale: rimanda a febbraio.",
+        "en": "No percentage: it defers to February."
+      },
+      "directness": 2
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {
+        "it": "Nuova tecnologia dei sacchetti",
+        "en": "New bag technology"
+      },
+      "from": {
+        "it": "0,25 punti di margine in più nel 2026",
+        "en": "25 basis points of margin in 2026"
+      },
+      "to": {
+        "it": "0,35 punti, e circa 1 punto nel 2027",
+        "en": "35 basis points, and about 100 in 2027"
+      },
+      "note": {
+        "it": "Migliora anche la qualità, dicono i clienti.",
+        "en": "Customers say quality improves too."
+      }
+    },
+    {
+      "topic": {
+        "it": "Prezzi",
+        "en": "Prices"
+      },
+      "from": {
+        "it": "crescita tutta di volume",
+        "en": "growth entirely from volume"
+      },
+      "to": {
+        "it": "aumenti mirati nel 2027",
+        "en": "selective increases in 2027"
+      },
+      "note": {
+        "it": "Riguarderanno pochi prodotti.",
+        "en": "They will touch a small number of items."
+      }
+    },
+    {
+      "topic": {
+        "it": "Investimenti 2026",
+        "en": "2026 investment"
+      },
+      "from": {
+        "it": "circa 150 milioni di dollari",
+        "en": "approximately $150 million"
+      },
+      "to": {
+        "it": "125–150 milioni",
+        "en": "$125–150 million"
+      },
+      "note": {
+        "it": "Trovata capacità pari a una linea nuova negli impianti che ha già.",
+        "en": "It found capacity equal to a new line in its existing plants."
+      }
+    },
+    {
+      "topic": {
+        "it": "Centro di distribuzione",
+        "en": "Distribution center"
+      },
+      "from": {
+        "it": "di un'altra società, ad Allentown",
+        "en": "run by a third party, in Allentown"
+      },
+      "to": {
+        "it": "dedicato, a Bethlehem, a inizio 2027",
+        "en": "its own, in Bethlehem, from early 2027"
+      },
+      "note": {
+        "it": "Sarà più vicino alla fabbrica.",
+        "en": "It will be closer to the plant."
+      }
+    }
+  ],
+  "dictionary": {
+    "w": 10362,
+    "p": 251,
+    "n": 59,
+    "u": 86
+  },
+  "file": "FRPT_2026Q3.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}

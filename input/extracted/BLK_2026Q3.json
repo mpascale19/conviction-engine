@@ -1,0 +1,207 @@
+{
+  "ticker": "BLK",
+  "quarter": "T3 '26",
+  "call_date": "2026-10-14",
+  "tone": 86,
+  "tone_why": {
+    "it": "Record di ricavi, utile operativo e utile per azione (+38%) per il più grande gestore del mondo: 205 miliardi di dollari raccolti in tre mesi e 15.500 miliardi gestiti. Il margine sale al 47,8%. Larry Fink parla di una fase mai vista in 50 anni di carriera, con una vera «scarsità di capitale», e vede BlackRock al centro del finanziamento dell'IA. Il tono è solenne e molto sicuro. Alle domande su quanto renderà quel business, però, non arrivano cifre.",
+    "en": "Records for revenue, operating income and EPS (up 38%) at the world's largest asset manager: $205 billion of inflows in the quarter and $15.5 trillion under management. Margin rises to 47.8%. Larry Fink speaks of something he has not seen in 50 years, \"genuine shortages of capital\", and sees BlackRock at the center of financing AI. The tone is solemn and very assured. Asked how much that business will earn, though, no figures come."
+  },
+  "guidance": [
+    {
+      "metric": {
+        "it": "Riacquisti di azioni T4 2026",
+        "en": "Q4 2026 share buybacks"
+      },
+      "value": {
+        "it": "almeno 550 milioni di dollari",
+        "en": "at least $550 million"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Crescita organica delle commissioni",
+        "en": "Organic base fee growth"
+      },
+      "value": {
+        "it": "6–8% l'anno, sopra l'obiettivo del 5%",
+        "en": "6%–8% a year, above the 5% target"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Crescita dei contratti tecnologici",
+        "en": "Technology contract growth"
+      },
+      "value": {
+        "it": "fra il 10 e il 15% nel lungo periodo",
+        "en": "low- to mid-teens over the long term"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Ricavi dagli ETF attivi",
+        "en": "Active ETF revenue"
+      },
+      "value": {
+        "it": "in anticipo sull'obiettivo di 500 milioni di dollari",
+        "en": "ahead of the $500 million ambition"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Margine sulle commissioni ricorrenti",
+        "en": "Margin on recurring fees"
+      },
+      "value": {
+        "it": "verso il 50% e oltre (48,6% oggi)",
+        "en": "toward 50% and beyond (48.6% now)"
+      },
+      "direction": "prima"
+    }
+  ],
+  "qa": [
+    {
+      "question": {
+        "it": "I tassi più alti rallentano i progetti per l'IA?",
+        "en": "Are higher rates slowing AI projects?"
+      },
+      "answer_summary": {
+        "it": "Spiega perché i tassi resteranno alti, ma non dice se i progetti rallentano.",
+        "en": "Explains why rates will stay high, but does not say whether projects are slowing."
+      },
+      "directness": 2
+    },
+    {
+      "question": {
+        "it": "I limiti di due grandi custodi frenano i fondi attenti alle tasse?",
+        "en": "Do limits at two big custodians slow tax-aware funds?"
+      },
+      "answer_summary": {
+        "it": "Dà le cifre della raccolta e dice che entrano nuovi partner.",
+        "en": "Gives the flow figures and says new partners are coming in."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Di quanto possono salire i margini nel 2027?",
+        "en": "How much can margins rise in 2027?"
+      },
+      "answer_summary": {
+        "it": "Indica le leve e un traguardo oltre il 50%, ma non per il 2027.",
+        "en": "Points to the levers and a goal above 50%, but not for 2027."
+      },
+      "directness": 3
+    },
+    {
+      "question": {
+        "it": "Quanto può rendere il finanziamento dell'IA?",
+        "en": "How much can AI financing earn?"
+      },
+      "answer_summary": {
+        "it": "Un'enorme opportunità, dice Fink, ma nessuna cifra per BlackRock.",
+        "en": "A huge opportunity, says Fink, but no figure for BlackRock."
+      },
+      "directness": 2
+    },
+    {
+      "question": {
+        "it": "Che cosa trainerà la raccolta nei prossimi mesi?",
+        "en": "What will drive flows in the coming months?"
+      },
+      "answer_summary": {
+        "it": "Gli ETF, che raccolgono il 30–40% dell'anno nel quarto trimestre, e i mercati privati.",
+        "en": "ETFs, which gather 30%–40% of the year in the fourth quarter, and private markets."
+      },
+      "directness": 5
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {
+        "it": "Preoccupazioni dei clienti",
+        "en": "What clients focus on"
+      },
+      "from": {
+        "it": "l'incertezza su inflazione e tassi, un anno fa",
+        "en": "uncertainty over inflation and rates, a year ago"
+      },
+      "to": {
+        "it": "le opportunità di IA e infrastrutture",
+        "en": "opportunities in AI and infrastructure"
+      },
+      "note": {
+        "it": "E un nuovo interesse per le obbligazioni.",
+        "en": "And a renewed interest in bonds."
+      }
+    },
+    {
+      "topic": {
+        "it": "Finanziare i chip per l'IA",
+        "en": "Financing AI chips"
+      },
+      "from": {
+        "it": "accordi su misura",
+        "en": "bespoke transactions"
+      },
+      "to": {
+        "it": "titoli scambiabili, come i mutui negli anni '80",
+        "en": "tradable securities, like mortgages in the 1980s"
+      },
+      "note": {
+        "it": "Servono dati e regole comuni: ci vorrà tempo.",
+        "en": "It needs data and common standards: it will take time."
+      }
+    },
+    {
+      "topic": {
+        "it": "ETF a gestione attiva",
+        "en": "Active ETFs"
+      },
+      "from": {
+        "it": "la metà un anno fa",
+        "en": "half as much a year ago"
+      },
+      "to": {
+        "it": "oltre 160 miliardi di dollari",
+        "en": "more than $160 billion"
+      },
+      "note": {
+        "it": "Raccolta record: 22 miliardi nel trimestre.",
+        "en": "Record inflows: $22 billion in the quarter."
+      }
+    },
+    {
+      "topic": {
+        "it": "Fondi pensione olandesi",
+        "en": "Dutch pension funds"
+      },
+      "from": {
+        "it": "rendita garantita",
+        "en": "defined benefit"
+      },
+      "to": {
+        "it": "contributi definiti",
+        "en": "defined contribution"
+      },
+      "note": {
+        "it": "Quello dell'edilizia vuole affidarle 80 miliardi di dollari.",
+        "en": "The construction industry's fund wants to hand it $80 billion."
+      }
+    }
+  ],
+  "dictionary": {
+    "w": 8347,
+    "p": 134,
+    "n": 37,
+    "u": 59
+  },
+  "file": "BLK_2026Q3.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}

@@ -1,0 +1,196 @@
+{
+  "ticker": "AAMI",
+  "quarter": "T3 '26",
+  "call_date": "2026-10-29",
+  "tone": 84,
+  "tone_why": {
+    "it": "Utile per azione +79%, il più alto di sempre, e masse gestite a 239,6 miliardi di dollari, più del doppio di fine 2024: Acadian, che investe con modelli matematici, vive il suo momento migliore. Quasi tutte le strategie battono il mercato. La raccolta però rallenta, dal 21% annualizzato nei nove mesi al 4% nel trimestre, perché alcuni clienti hanno ribilanciato. Il tono è entusiasta ma misurato: sui margini chiedono di guardare l'anno intero.",
+    "en": "EPS up 79%, the highest ever, and assets under management of $239.6 billion, more than double the end of 2024: Acadian, which invests with mathematical models, is enjoying its best moment. Almost every strategy beats the market. Inflows, though, are slowing, from 21% annualized over nine months to 4% in the quarter, as some clients rebalanced. The tone is enthusiastic but measured: on margins they ask to look at the full year."
+  },
+  "guidance": [
+    {
+      "metric": {
+        "it": "Margine operativo 2026",
+        "en": "2026 operating margin"
+      },
+      "value": {
+        "it": "nell'obiettivo del 38–40% o sopra, prima del previsto",
+        "en": "within or above the 38%–40% target, earlier than expected"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Commissioni legate ai risultati 2026",
+        "en": "2026 performance fees"
+      },
+      "value": {
+        "it": "un buon anno",
+        "en": "a solid year"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Primo cliente esterno nel credito",
+        "en": "First external credit client"
+      },
+      "value": {
+        "it": "entro fine 2026",
+        "en": "later this year"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Uso della cassa",
+        "en": "Use of cash"
+      },
+      "value": {
+        "it": "prima la crescita, poi dividendi e riacquisti",
+        "en": "growth first, then dividends and buybacks"
+      },
+      "direction": "confermata"
+    }
+  ],
+  "qa": [
+    {
+      "question": {
+        "it": "Che cosa c'è fra i mandati in arrivo?",
+        "en": "What is in the institutional pipeline?"
+      },
+      "answer_summary": {
+        "it": "Soprattutto strategie Extension ed Enhanced, con mandati già vinti da finanziare.",
+        "en": "Mostly Extension and Enhanced strategies, with mandates already won and awaiting funding."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Perché nessun riacquisto di azioni nel trimestre?",
+        "en": "Why no share buybacks in the quarter?"
+      },
+      "answer_summary": {
+        "it": "Le priorità non cambiano: prima la crescita, poi le occasioni.",
+        "en": "Priorities are unchanged: growth first, then opportunities."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Le commissioni medie resteranno stabili?",
+        "en": "Will the average fee rate stay stable?"
+      },
+      "answer_summary": {
+        "it": "Può andare in entrambe le direzioni; stavolta ha aiutato Extension.",
+        "en": "It can go either way; this time Extension helped."
+      },
+      "directness": 3
+    },
+    {
+      "question": {
+        "it": "Quando si vedranno i frutti dell'accordo con UBS?",
+        "en": "When will the UBS partnership show up in flows?"
+      },
+      "answer_summary": {
+        "it": "I primi fondi sono già arrivati, ma non dà tempi.",
+        "en": "The first funding has come in, but she gives no timetable."
+      },
+      "directness": 3
+    },
+    {
+      "question": {
+        "it": "Un margine sopra il 42% può durare?",
+        "en": "Can a margin above 42% last?"
+      },
+      "answer_summary": {
+        "it": "Conta l'anno intero: 38–40%, e forse rivedranno l'obiettivo.",
+        "en": "The full year is what counts: 38%–40%, and they might revisit the target."
+      },
+      "directness": 4
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {
+        "it": "Strategie Extension",
+        "en": "Extension strategies"
+      },
+      "from": {
+        "it": "circa 5 miliardi di dollari un anno fa",
+        "en": "approximately $5 billion a year ago"
+      },
+      "to": {
+        "it": "oltre 13 miliardi",
+        "en": "over $13 billion"
+      },
+      "note": {
+        "it": "Rendono commissioni più alte.",
+        "en": "They bring in higher fees."
+      }
+    },
+    {
+      "topic": {
+        "it": "Strategie sopra il mercato in un anno",
+        "en": "Strategies beating the market over one year"
+      },
+      "from": {
+        "it": "73% un anno fa",
+        "en": "73% a year ago"
+      },
+      "to": {
+        "it": "95%",
+        "en": "95%"
+      },
+      "note": {
+        "it": "Aiuta anche le commissioni sui risultati.",
+        "en": "It also helps performance fees."
+      }
+    },
+    {
+      "topic": {
+        "it": "Raccolta netta",
+        "en": "Net inflows"
+      },
+      "from": {
+        "it": "21% annualizzato nei nove mesi",
+        "en": "21% annualized over nine months"
+      },
+      "to": {
+        "it": "4% nel trimestre",
+        "en": "4% in the quarter"
+      },
+      "note": {
+        "it": "È l'undicesimo trimestre positivo di fila.",
+        "en": "It is the 11th positive quarter in a row."
+      }
+    },
+    {
+      "topic": {
+        "it": "Clienti",
+        "en": "Clients"
+      },
+      "from": {
+        "it": "grandi istituzioni",
+        "en": "large institutions"
+      },
+      "to": {
+        "it": "anche clienti privati, con UBS in Asia",
+        "en": "wealth clients too, with UBS in Asia"
+      },
+      "note": {
+        "it": "Passa dai partner, senza una rete propria.",
+        "en": "It works through partners, without its own network."
+      }
+    }
+  ],
+  "dictionary": {
+    "w": 4622,
+    "p": 120,
+    "n": 10,
+    "u": 52
+  },
+  "file": "AAMI_2026Q3.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}

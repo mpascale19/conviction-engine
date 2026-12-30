@@ -1,0 +1,196 @@
+{
+  "ticker": "RYAN",
+  "quarter": "T3 '26",
+  "call_date": "2026-10-29",
+  "tone": 71,
+  "tone_why": {
+    "it": "Crescita organica scesa al 4%, contro il 15% di un anno fa, in uno dei mercati «più difficili di sempre»: questo intermediario di assicurazioni per rischi complessi paga il crollo dei prezzi delle polizze sugli immobili. Tiene però i margini, migliora la guida e l'utile per azione sale dell'8,5%. Il tono è orgoglioso e combattivo: insiste su ciò che può controllare, persone, prodotti nuovi, IA. Sul 2027 non dà numeri, nonostante le molte domande.",
+    "en": "Organic growth down to 4%, against 15% a year ago, in one of \"the most challenging markets\" it has seen: this intermediary for complex insurance risks is paying for falling property prices. Yet it holds margins, improves its guidance and EPS rises 8.5%. The tone is proud and combative: it insists on what it can control, people, new products, AI. On 2027 it gives no numbers, despite many questions."
+  },
+  "guidance": [
+    {
+      "metric": {
+        "it": "Margine EBITDAC rettificato 2026",
+        "en": "2026 adjusted EBITDAC margin"
+      },
+      "value": {
+        "it": "circa mezzo punto in meno del 2025 (prima da 0,5 a 1)",
+        "en": "down around 50 basis points from 2025 (previously 50 to 100)"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Crescita organica dei ricavi 2026",
+        "en": "2026 organic revenue growth"
+      },
+      "value": {
+        "it": "verso la parte alta di un intervallo intorno al 5%",
+        "en": "toward the higher end of mid-single digits"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Prezzi delle polizze sugli immobili",
+        "en": "Property insurance prices"
+      },
+      "value": {
+        "it": "ancora in calo nel quarto trimestre e nel 2027",
+        "en": "still falling in the fourth quarter and into 2027"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Margini nei prossimi anni",
+        "en": "Margins in coming years"
+      },
+      "value": {
+        "it": "in lieve aumento quasi ogni anno",
+        "en": "modest expansion in most years"
+      },
+      "direction": "confermata"
+    }
+  ],
+  "qa": [
+    {
+      "question": {
+        "it": "I clienti stanno tornando al mercato assicurativo ordinario?",
+        "en": "Is business going back to the standard insurance market?"
+      },
+      "answer_summary": {
+        "it": "Non in misura rilevante: la concorrenza è tutta interna al settore.",
+        "en": "Not measurably: the fierce competition is within the sector."
+      },
+      "directness": 5
+    },
+    {
+      "question": {
+        "it": "Il 2027 può essere migliore del 2026?",
+        "en": "Can 2027 be better than 2026?"
+      },
+      "answer_summary": {
+        "it": "Elenca i punti di forza ma non dà alcuna guida.",
+        "en": "Lists its strengths but gives no guidance."
+      },
+      "directness": 2
+    },
+    {
+      "question": {
+        "it": "La fusione fra Aon e USI, vostri clienti, vi danneggia?",
+        "en": "Does the merger of your clients Aon and USI hurt you?"
+      },
+      "answer_summary": {
+        "it": "Al contrario: vede più lavoro per pochi intermediari scelti.",
+        "en": "The opposite: it sees more work for a few chosen wholesalers."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Per i rischi legati all'IA manca la domanda o manca la capacità?",
+        "en": "For AI-related risks, is demand or capacity missing?"
+      },
+      "answer_summary": {
+        "it": "La capacità è una sfida, con richieste record; finora ci riescono.",
+        "en": "Capacity is the challenge, with record requests; so far it copes."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Quanto hanno pesato i grandi cantieri sulla crescita?",
+        "en": "How much did large construction projects weigh on growth?"
+      },
+      "answer_summary": {
+        "it": "Non dà la cifra: parla di livelli più normali.",
+        "en": "Gives no figure: activity is at a more normalized level."
+      },
+      "directness": 2
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {
+        "it": "Concorrenza nella responsabilità civile",
+        "en": "Competition in casualty"
+      },
+      "from": {
+        "it": "solo sui rischi piccoli e medi",
+        "en": "only in small and middle-market risks"
+      },
+      "to": {
+        "it": "anche su alcuni rischi elevati",
+        "en": "also in some high-hazard classes"
+      },
+      "note": {
+        "it": "I prezzi salgono ancora, ma meno.",
+        "en": "Prices still rise, but less."
+      }
+    },
+    {
+      "topic": {
+        "it": "Schede grafiche in viaggio",
+        "en": "GPUs in transit"
+      },
+      "from": {
+        "it": "coperte fino a 10 milioni di dollari per carico",
+        "en": "covered up to $10 million per shipment"
+      },
+      "to": {
+        "it": "fino a 100 milioni",
+        "en": "up to $100 million"
+      },
+      "note": {
+        "it": "Con la nuova società Tera, dedicata all'IA.",
+        "en": "With Tera, its new firm for the AI economy."
+      }
+    },
+    {
+      "topic": {
+        "it": "Tempo per esaminare una richiesta",
+        "en": "Time to review a submission"
+      },
+      "from": {
+        "it": "fino a due ore",
+        "en": "as much as two hours"
+      },
+      "to": {
+        "it": "meno di tre minuti",
+        "en": "under three minutes"
+      },
+      "note": {
+        "it": "Con l'IA, per le polizze auto aziendali.",
+        "en": "With AI, for commercial auto cover."
+      }
+    },
+    {
+      "topic": {
+        "it": "Acquisizioni",
+        "en": "Acquisitions"
+      },
+      "from": {
+        "it": "poche nel 2026",
+        "en": "slow in 2026"
+      },
+      "to": {
+        "it": "un 2027 più vivace",
+        "en": "a more robust 2027"
+      },
+      "note": {
+        "it": "Diverse società specializzate andranno in vendita.",
+        "en": "Several specialty firms are due to come up for sale."
+      }
+    }
+  ],
+  "dictionary": {
+    "w": 8507,
+    "p": 198,
+    "n": 83,
+    "u": 110
+  },
+  "file": "RYAN_2026Q3.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}

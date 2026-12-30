@@ -1,0 +1,207 @@
+{
+  "ticker": "CFR",
+  "quarter": "T3 '26",
+  "call_date": "2026-10-29",
+  "tone": 79,
+  "tone_why": {
+    "it": "Guida 2026 alzata su margine di interesse, prestiti e commissioni: la banca texana Cullen/Frost guadagna 2,84 dollari per azione, +6,4%, con prestiti in crescita del 9% e richieste in arrivo ai massimi. Le nuove filiali portano quasi metà della crescita e le fusioni fra concorrenti regalano clienti. Il tono è caloroso e orgoglioso, ricco di aneddoti e di dati. Due note più prudenti: sale il costo dei depositi e le perdite non realizzate sui titoli arrivano a 2 miliardi.",
+    "en": "Guidance for 2026 raised on net interest income, loans and fees: Texas bank Cullen/Frost earns $2.84 a share, up 6.4%, with loans up 9% and a loan pipeline at an all-time high. New branches bring almost half the growth and rivals' mergers hand it clients. The tone is warm and proud, full of anecdotes and data. Two more cautious notes: deposit costs are rising and unrealized losses on securities reach $2 billion."
+  },
+  "guidance": [
+    {
+      "metric": {
+        "it": "Margine di interesse in dollari 2026",
+        "en": "2026 net interest income"
+      },
+      "value": {
+        "it": "+5–5,5% (da 4,75–5,25%)",
+        "en": "up 5% to 5.5% (from 4.75% to 5.25%)"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Crescita dei prestiti 2026",
+        "en": "2026 loan growth"
+      },
+      "value": {
+        "it": "+8–8,5% (da 7–8%)",
+        "en": "up 8% to 8.5% (from 7% to 8%)"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Commissioni e altri ricavi 2026",
+        "en": "2026 non-interest income"
+      },
+      "value": {
+        "it": "+8,5–9% (da 7,5–8,5%)",
+        "en": "up 8.5% to 9% (from 7.5% to 8.5%)"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Crescita dei depositi 2026",
+        "en": "2026 deposit growth"
+      },
+      "value": {
+        "it": "+2–3%",
+        "en": "up 2% to 3%"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Perdite sui prestiti 2026",
+        "en": "2026 net charge-offs"
+      },
+      "value": {
+        "it": "0,15–0,20% dei prestiti",
+        "en": "15 to 20 basis points of loans"
+      },
+      "direction": "confermata"
+    }
+  ],
+  "qa": [
+    {
+      "question": {
+        "it": "Da dove viene la crescita dei prestiti?",
+        "en": "Where does loan growth come from?"
+      },
+      "answer_summary": {
+        "it": "40% imprese, 40% immobili commerciali, il resto soprattutto mutui.",
+        "en": "40% businesses, 40% investor real estate, the rest mostly mortgages."
+      },
+      "directness": 5
+    },
+    {
+      "question": {
+        "it": "Quante filiali aprirete ogni anno?",
+        "en": "How many branches will you open each year?"
+      },
+      "answer_summary": {
+        "it": "Dodici nel 2026, 14 previste nel 2027, poi 12–15.",
+        "en": "Some 12 in 2026, 14 planned in 2027, then 12 to 15."
+      },
+      "directness": 5
+    },
+    {
+      "question": {
+        "it": "L'IA vi aiuta già a contenere i costi?",
+        "en": "Does AI already help contain costs?"
+      },
+      "answer_summary": {
+        "it": "Non ancora: spera che succeda presto.",
+        "en": "Not yet: he hopes it will soon."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "C'è un tetto ai prestiti rispetto ai depositi?",
+        "en": "Is there a ceiling on loans relative to deposits?"
+      },
+      "answer_summary": {
+        "it": "Nessun numero preciso: vuole che crescano insieme.",
+        "en": "No specific number: he wants them to grow together."
+      },
+      "directness": 3
+    },
+    {
+      "question": {
+        "it": "Perché avete rallentato i riacquisti di azioni?",
+        "en": "Why did you slow share buybacks?"
+      },
+      "answer_summary": {
+        "it": "Tiene munizioni di riserva; a fine anno 190–200 milioni in tutto.",
+        "en": "It is holding back some powder; $190–200 million in all by year-end."
+      },
+      "directness": 4
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {
+        "it": "Clienti in arrivo da banche che si fondono",
+        "en": "Clients coming from merging banks"
+      },
+      "from": {
+        "it": "circa 150 nel 2025",
+        "en": "around 150 last year"
+      },
+      "to": {
+        "it": "oltre 250 nel 2026",
+        "en": "over 250 this year"
+      },
+      "note": {
+        "it": "Ne conquista quasi quattro su cinque.",
+        "en": "It wins almost four in five."
+      }
+    },
+    {
+      "topic": {
+        "it": "Peso delle nuove filiali sui prestiti",
+        "en": "New branches' share of loans"
+      },
+      "from": {
+        "it": "10,8% un anno fa",
+        "en": "10.8% a year ago"
+      },
+      "to": {
+        "it": "13,9%",
+        "en": "13.9%"
+      },
+      "note": {
+        "it": "Nel trimestre valgono 22 centesimi per azione.",
+        "en": "Worth $0.22 a share in the quarter."
+      }
+    },
+    {
+      "topic": {
+        "it": "Mutui",
+        "en": "Mortgages"
+      },
+      "from": {
+        "it": "un prodotto che mancava",
+        "en": "a product it did not have"
+      },
+      "to": {
+        "it": "oltre 1 miliardo di dollari",
+        "en": "more than $1 billion"
+      },
+      "note": {
+        "it": "Quasi metà di chi lo sceglie è un cliente nuovo.",
+        "en": "Almost half of those who choose it are new clients."
+      }
+    },
+    {
+      "topic": {
+        "it": "Perdite non realizzate sui titoli",
+        "en": "Unrealized losses on securities"
+      },
+      "from": {
+        "it": "1,1 miliardi di dollari a giugno",
+        "en": "$1.1 billion in the previous quarter"
+      },
+      "to": {
+        "it": "2 miliardi",
+        "en": "$2 billion"
+      },
+      "note": {
+        "it": "Colpa del rialzo dei tassi.",
+        "en": "Because of the rise in rates."
+      }
+    }
+  ],
+  "dictionary": {
+    "w": 10006,
+    "p": 169,
+    "n": 63,
+    "u": 95
+  },
+  "file": "CFR_2026Q3.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}

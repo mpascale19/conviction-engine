@@ -1,0 +1,196 @@
+{
+  "ticker": "WSO",
+  "quarter": "T3 '26",
+  "call_date": "2026-10-27",
+  "tone": 75,
+  "tone_why": {
+    "it": "La domanda si riprende dopo anni agitati: il primo distributore americano di climatizzatori vende il 7% in più, 2,22 miliardi di dollari, e il 4% a parità di negozi. Quasi tutte le domande riguardano però il margine lordo, sceso al 26,4%: pesano clienti più grandi, un confronto difficile e un'acquisizione. I dirigenti rispondono con pazienza e molti dettagli, senza dare guide: l'obiettivo del 30% resta, «non in linea retta». Il tono è sereno e di lungo periodo.",
+    "en": "Demand recovers after turbulent years: America's largest distributor of air conditioners sells 7% more, $2.22 billion, and 4% more on a same-store basis. Almost every question, though, is about gross margin, down to 26.4%: larger customers, a tough comparison and an acquisition weigh. Management answers patiently and in detail, without guidance: the 30% goal stands, but \"it will not be a straight line\". The tone is calm and long-term."
+  },
+  "guidance": [
+    {
+      "metric": {
+        "it": "Margine lordo di lungo periodo",
+        "en": "Long-term gross margin"
+      },
+      "value": {
+        "it": "30%",
+        "en": "30%"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Ricavi del T4 2026 finora",
+        "en": "Q4 2026 revenue so far"
+      },
+      "value": {
+        "it": "in crescita a doppia cifra, acquisizioni comprese",
+        "en": "up double digits, including acquisitions"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Passaggio ai nuovi refrigeranti",
+        "en": "Move to new refrigerants"
+      },
+      "value": {
+        "it": "in gran parte concluso entro fine anno",
+        "en": "largely over by the end of the year"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Prezzi dei produttori 2027",
+        "en": "2027 manufacturer prices"
+      },
+      "value": {
+        "it": "qualche aumento, per metalli e trasporti",
+        "en": "some increases, because of metals and freight"
+      },
+      "direction": "prima"
+    }
+  ],
+  "qa": [
+    {
+      "question": {
+        "it": "Il margine cala perché vendete di più alle case nuove?",
+        "en": "Is margin falling because you sell more to new homes?"
+      },
+      "answer_summary": {
+        "it": "Solo in parte: pesano anche il confronto con il 2025 e l'acquisto di Jackson.",
+        "en": "Only in part: the comparison with last year and Jackson also weigh."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Come va ottobre?",
+        "en": "How is October going?"
+      },
+      "answer_summary": {
+        "it": "Meglio di settembre; da maggio ogni mese migliora sul precedente.",
+        "en": "Better than September; every month since May has improved."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "I produttori alzeranno i prezzi nel 2027?",
+        "en": "Will manufacturers raise prices in 2027?"
+      },
+      "answer_summary": {
+        "it": "Se lo aspetta, ma non ha ancora indicazioni precise.",
+        "en": "He expects so but has little indication yet."
+      },
+      "directness": 3
+    },
+    {
+      "question": {
+        "it": "Le sostituzioni di impianti sono tornate normali?",
+        "en": "Are replacements back to normal?"
+      },
+      "answer_summary": {
+        "it": "Quasi: i pezzi venduti restano del 10–15% sotto due anni fa.",
+        "en": "Almost: units are still 10%–15% below where they were two years ago."
+      },
+      "directness": 5
+    },
+    {
+      "question": {
+        "it": "Le due acquisizioni peseranno sui margini?",
+        "en": "Will the two acquisitions weigh on margins?"
+      },
+      "answer_summary": {
+        "it": "Non vede rischi a breve, ma non quantifica.",
+        "en": "Sees no short-term risk but gives no figures."
+      },
+      "directness": 3
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {
+        "it": "Impianti per case nuove",
+        "en": "Equipment for new homes"
+      },
+      "from": {
+        "it": "oltre il 10% in meno un anno fa",
+        "en": "down more than 10% a year ago"
+      },
+      "to": {
+        "it": "oltre il 10% in più",
+        "en": "up more than 10%"
+      },
+      "note": {
+        "it": "Rendono meno delle sostituzioni.",
+        "en": "They earn less than replacements."
+      }
+    },
+    {
+      "topic": {
+        "it": "Negozi con clima e idraulica insieme",
+        "en": "Locations with both HVAC and plumbing"
+      },
+      "from": {
+        "it": "circa 30, prima di Granite",
+        "en": "about 30, before Granite"
+      },
+      "to": {
+        "it": "112",
+        "en": "112"
+      },
+      "note": {
+        "it": "Vorrebbe aggiungere altre società simili.",
+        "en": "It hopes similar businesses will join."
+      }
+    },
+    {
+      "topic": {
+        "it": "Sostituzioni",
+        "en": "Replacements"
+      },
+      "from": {
+        "it": "circa ferme nel secondo trimestre",
+        "en": "around flat in the second quarter"
+      },
+      "to": {
+        "it": "in lieve crescita nel terzo",
+        "en": "up low single digits in the third"
+      },
+      "note": {
+        "it": "I consumatori restano incerti.",
+        "en": "Consumers remain uncertain."
+      }
+    },
+    {
+      "topic": {
+        "it": "Mercato",
+        "en": "Market"
+      },
+      "from": {
+        "it": "anni di scossoni, dalla pandemia ai dazi",
+        "en": "years of disruption, from the pandemic to tariffs"
+      },
+      "to": {
+        "it": "domanda in via di normalizzazione",
+        "en": "demand trends normalizing"
+      },
+      "note": {
+        "it": "L'online vale ormai il 37% delle vendite.",
+        "en": "E-commerce is now 37% of sales."
+      }
+    }
+  ],
+  "dictionary": {
+    "w": 7708,
+    "p": 160,
+    "n": 51,
+    "u": 55
+  },
+  "file": "WSO_2026Q3.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}

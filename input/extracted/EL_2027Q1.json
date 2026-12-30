@@ -1,0 +1,207 @@
+{
+  "ticker": "EL",
+  "quarter": "T1 '27 (anno fiscale)",
+  "call_date": "2026-11-02",
+  "tone": 85,
+  "tone_why": {
+    "it": "Guida annua alzata su vendite, margine, utile e cassa: Estée Lauder cresce del 6% organico, i profumi del 20%, e l'utile per azione passa da 32 a 72 centesimi. Il capo parla di «un altro passo potente» e insiste che la ripresa è reale. Il tono è entusiasta e poco incline ai dubbi. Con franchezza, però, avverte che la seconda metà dell'anno sarà più lenta e che negli Stati Uniti la quota di mercato cresce nei pezzi, non ancora nel valore.",
+    "en": "Full-year guidance raised on sales, margin, earnings and cash: Estée Lauder grows 6% organically, fragrance 20%, and EPS goes from $0.32 to $0.72. The CEO speaks of \"another powerful step forward\" and insists the recovery is real. The tone is enthusiastic, with little room for doubt. Candidly, though, it warns that the second half will be slower and that in the U.S. its share is growing in units, not yet in value."
+  },
+  "guidance": [
+    {
+      "metric": {
+        "it": "Crescita organica delle vendite, anno fiscale 2027",
+        "en": "Fiscal 2027 organic sales growth"
+      },
+      "value": {
+        "it": "4–5,5% (da 3–5%)",
+        "en": "4% to 5.5% (from 3% to 5%)"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Margine operativo anno fiscale 2027",
+        "en": "Fiscal 2027 operating margin"
+      },
+      "value": {
+        "it": "12,9–13,7% (da 12,7–13,5%)",
+        "en": "12.9% to 13.7% (from 12.7% to 13.5%)"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Utile per azione anno fiscale 2027",
+        "en": "Fiscal 2027 EPS"
+      },
+      "value": {
+        "it": "3,20–3,45 $ (da 3,10–3,35)",
+        "en": "$3.20–3.45 (from $3.10–3.35)"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Cassa dalle attività operative, anno fiscale 2027",
+        "en": "Fiscal 2027 operating cash flow"
+      },
+      "value": {
+        "it": "1,4–1,5 miliardi di dollari (da 1,3–1,4)",
+        "en": "$1.4–1.5 billion (from $1.3–1.4 billion)"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Vendite nella seconda metà dell'anno",
+        "en": "Second-half sales"
+      },
+      "value": {
+        "it": "in crescita, ma meno della prima",
+        "en": "growing, but less than in the first"
+      },
+      "direction": "confermata"
+    }
+  ],
+  "qa": [
+    {
+      "question": {
+        "it": "Il 6% è il nuovo ritmo di crescita?",
+        "en": "Is 6% the new pace of growth?"
+      },
+      "answer_summary": {
+        "it": "No: secondo semestre più lento, per meno novità e un confronto difficile negli aeroporti.",
+        "en": "No: a slower second half, with fewer launches and a tougher travel retail comparison."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Quanto vale il nuovo modello organizzativo?",
+        "en": "How much is the new operating model worth?"
+      },
+      "answer_summary": {
+        "it": "Ne descrive i vantaggi, senza cifre.",
+        "en": "Describes the benefits, without figures."
+      },
+      "directness": 2
+    },
+    {
+      "question": {
+        "it": "State spedendo ai negozi più di quanto si vende?",
+        "en": "Are you shipping more to stores than they sell?"
+      },
+      "answer_summary": {
+        "it": "No, assicura; in Asia le spedizioni crescono di più perché un anno fa erano basse.",
+        "en": "No, they insist; in Asia shipments grow faster because last year's were low."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Quanto dell'aumento viene solo dal primo trimestre?",
+        "en": "How much of the raise comes just from the first quarter?"
+      },
+      "answer_summary": {
+        "it": "Una parte, ammette, senza dire quanto.",
+        "en": "Some of it, he admits, without saying how much."
+      },
+      "directness": 3
+    },
+    {
+      "question": {
+        "it": "Come sta andando la festa dello shopping dell'11/11 in Cina?",
+        "en": "How is China's 11/11 shopping festival going?"
+      },
+      "answer_summary": {
+        "it": "Troppo presto per dirlo.",
+        "en": "\"Too early to tell\"."
+      },
+      "directness": 2
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {
+        "it": "Profumi",
+        "en": "Fragrance"
+      },
+      "from": {
+        "it": "quasi solo di lusso",
+        "en": "mostly luxury"
+      },
+      "to": {
+        "it": "anche fascia media, con Glimmer e Kilian",
+        "en": "prestige tier too, with Glimmer and KILIAN"
+      },
+      "note": {
+        "it": "È il primo profumo Estée Lauder in oltre dieci anni.",
+        "en": "It is the first Estée Lauder fragrance in over a decade."
+      }
+    },
+    {
+      "topic": {
+        "it": "Quota di mercato negli Stati Uniti",
+        "en": "U.S. market share"
+      },
+      "from": {
+        "it": "persa per oltre dieci anni",
+        "en": "lost for over a decade"
+      },
+      "to": {
+        "it": "in crescita nei pezzi venduti",
+        "en": "growing in units sold"
+      },
+      "note": {
+        "it": "Nel valore solo per profumi e capelli.",
+        "en": "In value only for fragrance and hair care."
+      }
+    },
+    {
+      "topic": {
+        "it": "Aeroporti di Pechino e Shanghai",
+        "en": "Beijing and Shanghai airports"
+      },
+      "from": {
+        "it": "in transizione l'anno scorso",
+        "en": "in transition last year"
+      },
+      "to": {
+        "it": "passaggio concluso",
+        "en": "transition complete"
+      },
+      "note": {
+        "it": "Le vendite al dettaglio si stabilizzano.",
+        "en": "Retail sales are stabilizing."
+      }
+    },
+    {
+      "topic": {
+        "it": "Ristrutturazione",
+        "en": "Restructuring"
+      },
+      "from": {
+        "it": "fase di approvazione",
+        "en": "approval phase"
+      },
+      "to": {
+        "it": "in esecuzione",
+        "en": "being carried out"
+      },
+      "note": {
+        "it": "Quasi tutti i risparmi entro metà 2027.",
+        "en": "The vast majority of savings by the end of fiscal 2027."
+      }
+    }
+  ],
+  "dictionary": {
+    "w": 8137,
+    "p": 298,
+    "n": 43,
+    "u": 34
+  },
+  "file": "EL_2027Q1.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}

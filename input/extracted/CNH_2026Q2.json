@@ -1,0 +1,218 @@
+{
+  "ticker": "CNH",
+  "quarter": "T2 '26",
+  "call_date": "2026-08-03",
+  "tone": 61,
+  "tone_why": {
+    "it": "Guida per il 2026 ritoccata verso l'alto, in un mercato che il capo definisce «difficile»: questo produttore di trattori e macchine da cantiere incassa 4,8 miliardi di dollari, +2%, ma i margini calano per i dazi. Gli agricoltori guadagnano poco e il Sud America crolla del 27%. Per il 2027 prevede una ripresa a «L», cioè un mercato fermo, con produzione però più alta. Il tono è lucido e ordinato: elenca cinque segnali da seguire e dice che gli ultimi due mancano ancora.",
+    "en": "Guidance for 2026 nudged higher in what the CEO calls \"a difficult point\" of the cycle: this maker of tractors and construction machines brings in $4.8 billion, up 2%, but tariffs cut margins. Farmers earn little and South America slumps 27%. For 2027 it expects an L-shaped recovery, meaning a flat market, though with higher production. The tone is clear-headed and orderly: it lists five signals to watch and says the last two are still missing."
+  },
+  "guidance": [
+    {
+      "metric": {
+        "it": "Vendite agricole 2026",
+        "en": "2026 agriculture sales"
+      },
+      "value": {
+        "it": "circa stabili, la parte alta della guida precedente",
+        "en": "about flat, the high end of the previous range"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Margine agricolo 2026",
+        "en": "2026 agriculture margin"
+      },
+      "value": {
+        "it": "5–5,5%, la parte alta della guida precedente",
+        "en": "5–5.5%, the high end of the previous range"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Vendite di macchine da cantiere 2026",
+        "en": "2026 construction sales"
+      },
+      "value": {
+        "it": "+5–10%",
+        "en": "up 5% to 10%"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Utile per azione rettificato 2026",
+        "en": "2026 adjusted EPS"
+      },
+      "value": {
+        "it": "0,41–0,46 $",
+        "en": "$0.41–0.46"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Scorte dei concessionari",
+        "en": "Dealer inventories"
+      },
+      "value": {
+        "it": "altri 400–500 milioni di dollari in meno entro fine anno",
+        "en": "another $400–500 million lower by year-end"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Mercato agricolo 2027",
+        "en": "2027 agriculture market"
+      },
+      "value": {
+        "it": "circa stabile",
+        "en": "broadly flat"
+      },
+      "direction": "prima"
+    }
+  ],
+  "qa": [
+    {
+      "question": {
+        "it": "Che cosa spinge i margini agricoli nel quarto trimestre?",
+        "en": "What lifts agriculture margins in the fourth quarter?"
+      },
+      "answer_summary": {
+        "it": "Volumi più alti e dazi più bassi, poi prezzi ed efficienza.",
+        "en": "Higher volumes and lower tariffs, then pricing and operations."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Come si concilia la guida più alta con un mercato più debole?",
+        "en": "How does higher guidance fit with a weaker market?"
+      },
+      "answer_summary": {
+        "it": "Primo semestre meglio del previsto; il calo in Sud America era già nei conti.",
+        "en": "The first half beat its plan; the South American decline was already built in."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Nel 2027 gli utili possono almeno tenere?",
+        "en": "Can earnings at least hold in 2027?"
+      },
+      "answer_summary": {
+        "it": "Sì: produzione più alta, prezzi ed efficienza; «non meno di quest'anno».",
+        "en": "Yes: higher production, pricing and efficiency; \"no less than what we do this year\"."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Potete quantificare i passaggi verso i margini del 2027?",
+        "en": "Can you quantify the bridge to 2027 margins?"
+      },
+      "answer_summary": {
+        "it": "Non ancora: rimanda, salvo la stima sui dazi.",
+        "en": "Not yet: it defers, apart from the tariff estimate."
+      },
+      "directness": 2
+    },
+    {
+      "question": {
+        "it": "L'Europa vi ha sorpreso in negativo?",
+        "en": "Did Europe surprise you on the downside?"
+      },
+      "answer_summary": {
+        "it": "Sì per il direttore finanziario, no per il capo: siccità e costi pesano sugli agricoltori.",
+        "en": "Yes for the CFO, no for the CEO: drought and costs weigh on farmers."
+      },
+      "directness": 3
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {
+        "it": "Dazi su alcune macchine",
+        "en": "Tariffs on some equipment"
+      },
+      "from": {
+        "it": "25%",
+        "en": "25%"
+      },
+      "to": {
+        "it": "15%",
+        "en": "15%"
+      },
+      "note": {
+        "it": "Restano un freno: circa 4,7 punti di margine nelle macchine da cantiere.",
+        "en": "Still a drag: about 470 basis points of margin in construction."
+      }
+    },
+    {
+      "topic": {
+        "it": "Europa",
+        "en": "Europe"
+      },
+      "from": {
+        "it": "un punto luminoso",
+        "en": "a bright spot"
+      },
+      "to": {
+        "it": "agricoltori più cupi e scorte in aumento",
+        "en": "gloomier farmers and rising inventories"
+      },
+      "note": {
+        "it": "Siccità, soprattutto in Francia e Germania.",
+        "en": "Drought, above all in France and Germany."
+      }
+    },
+    {
+      "topic": {
+        "it": "Produzione agricola",
+        "en": "Agriculture production"
+      },
+      "from": {
+        "it": "circa il 4% sotto la domanda nel 2026",
+        "en": "about 4% below demand in 2026"
+      },
+      "to": {
+        "it": "in linea con la domanda nel 2027",
+        "en": "in line with demand in 2027"
+      },
+      "note": {
+        "it": "Un aiuto automatico, dice il capo.",
+        "en": "An \"automatic tailwind\", says the CEO."
+      }
+    },
+    {
+      "topic": {
+        "it": "Macchine da cantiere",
+        "en": "Construction machines"
+      },
+      "from": {
+        "it": "colloqui fermi con possibili partner",
+        "en": "talks with possible partners on hold"
+      },
+      "to": {
+        "it": "ripresi, con più candidati",
+        "en": "restarted, with several candidates"
+      },
+      "note": {
+        "it": "Cerca dimensioni maggiori e nuovi escavatori.",
+        "en": "It wants more scale and better excavators."
+      }
+    }
+  ],
+  "dictionary": {
+    "w": 5793,
+    "p": 136,
+    "n": 50,
+    "u": 40
+  },
+  "file": "CNH_2026Q2.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}

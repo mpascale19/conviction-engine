@@ -1,0 +1,207 @@
+{
+  "ticker": "SNPS",
+  "quarter": "T4 '26 (anno fiscale)",
+  "call_date": "2026-12-08",
+  "tone": 86,
+  "tone_why": {
+    "it": "Chiusura d'anno sopra la guida: ricavi del trimestre +16% a 2,6 miliardi di dollari, utile per azione cresciuto di oltre il 50% e ordini record per 14 miliardi, spinti anche da un accordo con Amazon da più di un miliardo. Synopsys fa i programmi con cui si progettano i chip e sostiene che l'IA li rende più necessari, non meno. Il tono è entusiasta: il capo «non potrebbe essere più fiducioso». La guida 2027 però resta quella di settembre: è presto, dice, per toccarla.",
+    "en": "A year-end above guidance: quarterly revenue up 16% to $2.6 billion, EPS up more than 50% and a record backlog of $14 billion, helped by a deal with Amazon worth more than $1 billion. Synopsys makes the software used to design chips and argues that AI makes it more necessary, not less. The tone is enthusiastic: the CEO says \"we cannot be more confident\". Guidance for 2027, however, stays where it was in September: too early, he says, to touch it."
+  },
+  "guidance": [
+    {
+      "metric": {
+        "it": "Ricavi anno fiscale 2027",
+        "en": "Fiscal 2027 revenue"
+      },
+      "value": {
+        "it": "11,1–11,2 miliardi di dollari",
+        "en": "$11.1–11.2 billion"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Utile per azione rettificato, anno fiscale 2027",
+        "en": "Fiscal 2027 adjusted EPS"
+      },
+      "value": {
+        "it": "19,04–19,12 $",
+        "en": "$19.04–19.12"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Margine operativo rettificato, anno fiscale 2027",
+        "en": "Fiscal 2027 adjusted operating margin"
+      },
+      "value": {
+        "it": "44% (41,8% nel 2026)",
+        "en": "44% (41.8% in 2026)"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Ricavi primo trimestre 2027",
+        "en": "First-quarter 2027 revenue"
+      },
+      "value": {
+        "it": "2,825–2,875 miliardi di dollari",
+        "en": "$2.825–2.875 billion"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Risparmi dall'acquisto di Ansys",
+        "en": "Savings from the Ansys purchase"
+      },
+      "value": {
+        "it": "400 milioni l'anno già nel 2027",
+        "en": "$400 million a year already in 2027"
+      },
+      "direction": "confermata"
+    }
+  ],
+  "qa": [
+    {
+      "question": {
+        "it": "Perché non alzate la guida 2027?",
+        "en": "Why not raise 2027 guidance?"
+      },
+      "answer_summary": {
+        "it": "È presto: l'ha data il 30 settembre e la aggiornerà durante l'anno.",
+        "en": "It is early: he gave it on September 30 and will update it during the year."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Da dove arriva il balzo degli ordini?",
+        "en": "What is behind the jump in backlog?"
+      },
+      "answer_summary": {
+        "it": "Dal contratto con Amazon, da altri accordi su misura e dai programmi.",
+        "en": "The Amazon contract, other tailored deals and design software."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Quanto spende in più chi usa i vostri agenti IA?",
+        "en": "How much more do users of your AI agents spend?"
+      },
+      "answer_summary": {
+        "it": "Nessuna cifra: elenca i modi in cui guadagna.",
+        "en": "No figure: he lists the ways it makes money."
+      },
+      "directness": 2
+    },
+    {
+      "question": {
+        "it": "I modelli di IA possono sostituire i vostri programmi?",
+        "en": "Can AI models replace your software?"
+      },
+      "answer_summary": {
+        "it": "No: il modello propone, i programmi verificano che il chip funzioni.",
+        "en": "No: the model suggests, the software proves the chip works."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "I clienti rinviano progetti per il nervosismo sull'IA?",
+        "en": "Are customers delaying projects amid AI nerves?"
+      },
+      "answer_summary": {
+        "it": "No, non cambia nulla: i progetti aumentano.",
+        "en": "No, nothing is changing: projects are expanding."
+      },
+      "directness": 5
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {
+        "it": "Ordini da evadere",
+        "en": "Backlog"
+      },
+      "from": {
+        "it": "3,1 miliardi di dollari in meno, un trimestre fa",
+        "en": "$3.1 billion lower a quarter ago"
+      },
+      "to": {
+        "it": "circa 14 miliardi",
+        "en": "approximately $14 billion"
+      },
+      "note": {
+        "it": "Quasi tutto l'aumento da contratti di più anni.",
+        "en": "Most of the increase is in multi-year contracts."
+      }
+    },
+    {
+      "topic": {
+        "it": "Clienti che provano gli agenti IA",
+        "en": "Customers trying AI agents"
+      },
+      "from": {
+        "it": "oltre 50 a settembre",
+        "en": "more than 50 in September"
+      },
+      "to": {
+        "it": "oltre 100",
+        "en": "more than 100"
+      },
+      "note": {
+        "it": "Fra loro Intel, MediaTek e NVIDIA.",
+        "en": "Among them Intel, MediaTek and NVIDIA."
+      }
+    },
+    {
+      "topic": {
+        "it": "Guadagno sui blocchi di chip su misura",
+        "en": "Income from tailored chip blocks"
+      },
+      "from": {
+        "it": "licenza e adattamento",
+        "en": "license and customization fees"
+      },
+      "to": {
+        "it": "anche una quota sui chip prodotti",
+        "en": "a royalty on chips produced as well"
+      },
+      "note": {
+        "it": "Le quote partono dal 2028.",
+        "en": "Royalties start in 2028."
+      }
+    },
+    {
+      "topic": {
+        "it": "Nuovi progetti di chip per auto e industria",
+        "en": "New chip projects for cars and industry"
+      },
+      "from": {
+        "it": "in calo",
+        "en": "declining"
+      },
+      "to": {
+        "it": "in ripresa da due trimestri",
+        "en": "picking up for two quarters"
+      },
+      "note": {
+        "it": "Restano lontani dal ritmo dell'IA.",
+        "en": "Still nowhere near the pace of AI."
+      }
+    }
+  ],
+  "dictionary": {
+    "w": 6755,
+    "p": 127,
+    "n": 26,
+    "u": 53
+  },
+  "file": "SNPS_2026Q4.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}

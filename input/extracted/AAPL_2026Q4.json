@@ -1,0 +1,196 @@
+{
+  "ticker": "AAPL",
+  "quarter": "T4 '26 (anno fiscale)",
+  "call_date": "2026-11-02",
+  "tone": 85,
+  "tone_why": {
+    "it": "Prima call di John Ternus da amministratore delegato e anno migliore di sempre: ricavi del trimestre +12% a 114,5 miliardi di dollari, iPhone +17%, utile per azione +14%. Per il periodo di Natale prevede +7–10%. Il tono è di entusiasmo continuo per i nuovi prodotti, dall'iPhone pieghevole a Siri AI. Il punto debole sono le memorie, con rincari «senza precedenti»: frenano le consegne, hanno fatto alzare i prezzi e abbasseranno il margine lordo. Sulle forniture i dirigenti ripetono sempre la stessa risposta.",
+    "en": "John Ternus's first call as CEO and the best year ever: quarterly revenue up 12% to $114.5 billion, iPhone up 17%, EPS up 14%. For the holiday quarter it expects growth of 7% to 10%. The tone is one of constant excitement about new products, from the foldable iPhone to Siri AI. The weak spot is memory, with \"unprecedented\" pricing: it limits deliveries, has led to price increases and will lower gross margin. On supply, management keeps repeating the same answer."
+  },
+  "guidance": [
+    {
+      "metric": {
+        "it": "Crescita dei ricavi, trimestre di dicembre",
+        "en": "Revenue growth, December quarter"
+      },
+      "value": {
+        "it": "+7–10%",
+        "en": "up 7% to 10%"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Crescita dei servizi, trimestre di dicembre",
+        "en": "Services growth, December quarter"
+      },
+      "value": {
+        "it": "+8–9%",
+        "en": "up 8% to 9%"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Margine lordo, trimestre di dicembre",
+        "en": "Gross margin, December quarter"
+      },
+      "value": {
+        "it": "45–46% (era 47,9%)",
+        "en": "45% to 46% (it was 47.9%)"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Disponibilità di Mac e iPad, trimestre di dicembre",
+        "en": "Mac and iPad supply, December quarter"
+      },
+      "value": {
+        "it": "limitata dalla scarsità di memorie",
+        "en": "constrained by memory"
+      },
+      "direction": "prima"
+    }
+  ],
+  "qa": [
+    {
+      "question": {
+        "it": "Perché a settembre non c'era l'iPhone 18 normale?",
+        "en": "Why was there no standard iPhone 18 in September?"
+      },
+      "answer_summary": {
+        "it": "Non lo spiega: loda la gamma attuale.",
+        "en": "Does not explain: he praises the current lineup."
+      },
+      "directness": 1
+    },
+    {
+      "question": {
+        "it": "La crescita dei servizi può durare?",
+        "en": "Can services growth last?"
+      },
+      "answer_summary": {
+        "it": "Spiega cambio e giochi; sul lungo periodo solo ottimismo.",
+        "en": "Explains currency and gaming; on the long term only optimism."
+      },
+      "directness": 3
+    },
+    {
+      "question": {
+        "it": "Che cosa abbassa il margine lordo?",
+        "en": "What is lowering gross margin?"
+      },
+      "answer_summary": {
+        "it": "Quasi tutto il calo viene dalle memorie; poi i costi di Siri AI.",
+        "en": "Memory accounts for most of the decline; then Siri AI costs."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "State cambiando il modo di comprare le memorie?",
+        "en": "Are you changing how you buy memory?"
+      },
+      "answer_summary": {
+        "it": "Non risponde: cita gli impegni d'acquisto, +33 miliardi.",
+        "en": "Does not answer: he cites purchase obligations, up $33 billion."
+      },
+      "directness": 2
+    },
+    {
+      "question": {
+        "it": "Quando ci saranno abbastanza iPhone Duo?",
+        "en": "When will there be enough iPhone Duo?"
+      },
+      "answer_summary": {
+        "it": "Difficile prevederlo: oggi non bastano.",
+        "en": "Hard to predict: supply is short today."
+      },
+      "directness": 3
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {
+        "it": "Amministratore delegato",
+        "en": "CEO"
+      },
+      "from": {
+        "it": "Tim Cook",
+        "en": "Tim Cook"
+      },
+      "to": {
+        "it": "John Ternus",
+        "en": "John Ternus"
+      },
+      "note": {
+        "it": "Alla call c'è anche il direttore operativo, Sabih Khan.",
+        "en": "COO Sabih Khan now joins the call too."
+      }
+    },
+    {
+      "topic": {
+        "it": "Prezzi",
+        "en": "Prices"
+      },
+      "from": {
+        "it": "più alti su Mac e iPad da fine giugno",
+        "en": "higher on Mac and iPad since late June"
+      },
+      "to": {
+        "it": "anche sull'iPhone da settembre",
+        "en": "on iPhone too since September"
+      },
+      "note": {
+        "it": "La decisione è arrivata «a malincuore».",
+        "en": "It made the decision \"reluctantly\"."
+      }
+    },
+    {
+      "topic": {
+        "it": "Componenti scarsi",
+        "en": "Scarce components"
+      },
+      "from": {
+        "it": "i chip più avanzati",
+        "en": "the most advanced chips"
+      },
+      "to": {
+        "it": "le memorie, per Mac e iPad",
+        "en": "memory, for Mac and iPad"
+      },
+      "note": {
+        "it": "La domanda è stata più alta del previsto.",
+        "en": "Demand was higher than expected."
+      }
+    },
+    {
+      "topic": {
+        "it": "Siri AI",
+        "en": "Siri AI"
+      },
+      "from": {
+        "it": "solo in inglese americano, a settembre",
+        "en": "U.S. English only, in September"
+      },
+      "to": {
+        "it": "altre cinque lingue da ottobre",
+        "en": "five more languages from October"
+      },
+      "note": {
+        "it": "Per ora risponde a richieste: non agisce da sola.",
+        "en": "For now it is \"request-based\": it does not act alone."
+      }
+    }
+  ],
+  "dictionary": {
+    "w": 9437,
+    "p": 180,
+    "n": 52,
+    "u": 63
+  },
+  "file": "AAPL_2026Q4.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}

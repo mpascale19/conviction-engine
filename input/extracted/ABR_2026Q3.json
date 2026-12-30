@@ -1,0 +1,207 @@
+{
+  "ticker": "ABR",
+  "quarter": "T3 '26",
+  "call_date": "2026-10-30",
+  "tone": 32,
+  "tone_why": {
+    "it": "Dividendo sospeso per conservare cassa: è la notizia più dura della call di questa società, che presta denaro a chi compra palazzi in affitto. Il balzo dei tassi ha fatto salire morosità e accantonamenti e l'utile è sceso a 8 centesimi per azione. Il capo parla di ambiente «estremamente difficile», il direttore finanziario di un effetto «draconiano». Il piano resta: 700 milioni di liquidità entro marzo e vecchi prestiti smaltiti in quattro-sei trimestri. Gli utili, avvertono, toccheranno il fondo nei prossimi due.",
+    "en": "Dividend suspended to preserve cash: that is the hardest news from this lender to owners of rental apartment buildings. The jump in rates pushed up delinquencies and reserves, and earnings fell to $0.08 a share. The CEO speaks of an \"extremely challenging environment\", the CFO of a \"draconian\" effect. The plan stands: $700 million of liquidity by March and legacy loans worked through in 4 to 6 quarters. Earnings, they warn, will bottom out over the next 2."
+  },
+  "guidance": [
+    {
+      "metric": {
+        "it": "Dividendo trimestrale",
+        "en": "Quarterly dividend"
+      },
+      "value": {
+        "it": "sospeso da subito, 31 milioni di dollari risparmiati a trimestre",
+        "en": "suspended immediately, saving $31 million a quarter"
+      },
+      "direction": "ridotta"
+    },
+    {
+      "metric": {
+        "it": "Accantonamenti e svalutazioni",
+        "en": "Reserves and impairments"
+      },
+      "value": {
+        "it": "simili a questo trimestre ancora per qualche trimestre, più di quanto detto prima",
+        "en": "similar to this quarter for a few more quarters, more than it said before"
+      },
+      "direction": "ridotta"
+    },
+    {
+      "metric": {
+        "it": "Tempi per chiudere i vecchi prestiti",
+        "en": "Time to resolve legacy loans"
+      },
+      "value": {
+        "it": "uno o due trimestri in più, 4–6 in tutto",
+        "en": "another quarter or two, 4 to 6 in all"
+      },
+      "direction": "ridotta"
+    },
+    {
+      "metric": {
+        "it": "Liquidità a fine marzo 2027",
+        "en": "Liquidity at the end of March 2027"
+      },
+      "value": {
+        "it": "circa 700 milioni di dollari",
+        "en": "around $700 million"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Prestiti con le agenzie pubbliche 2026",
+        "en": "2026 agency loan volume"
+      },
+      "value": {
+        "it": "3,5–4 miliardi di dollari",
+        "en": "$3.5–4 billion"
+      },
+      "direction": "prima"
+    }
+  ],
+  "qa": [
+    {
+      "question": {
+        "it": "Perché solo 35 milioni dalla vendita degli immobili ripresi?",
+        "en": "Why only $35 million from selling repossessed properties?"
+      },
+      "answer_summary": {
+        "it": "È uno solo, già sotto contratto. Ne usciranno circa 225 milioni e altrettanti ne entreranno.",
+        "en": "It is a single asset, already under contract. About $225 million will go out and as much will come in."
+      },
+      "directness": 5
+    },
+    {
+      "question": {
+        "it": "Con quali tassi ripartono le vendite?",
+        "en": "At what rates does activity pick up again?"
+      },
+      "answer_summary": {
+        "it": "Il salto dal 4,5% al 5,30% ha bloccato tutto; sotto il 5% il movimento torna.",
+        "en": "The jump from 4.5% to 5.30% froze everything; below 5% momentum comes back."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Come coprirete le scadenze del secondo semestre 2027?",
+        "en": "How will you cover the maturities in the second half of 2027?"
+      },
+      "answer_summary": {
+        "it": "Dividendo sospeso e prestiti incassati o venduti: vede 150–200 milioni in più.",
+        "en": "Suspended dividend and loans repaid or sold: it sees $150–200 million more."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Toccherete anche il dividendo delle azioni privilegiate?",
+        "en": "Will you also touch the preferred dividend?"
+      },
+      "answer_summary": {
+        "it": "Non ne hanno discusso, ma resta una possibilità.",
+        "en": "They have not discussed it, but it remains an option."
+      },
+      "directness": 3
+    },
+    {
+      "question": {
+        "it": "Quanto sono occupati gli immobili ripresi?",
+        "en": "How occupied are the repossessed properties?"
+      },
+      "answer_summary": {
+        "it": "Non ha il dato davanti: rimanda ai documenti ufficiali.",
+        "en": "He does not have the figure in front of him: it is in the filings."
+      },
+      "directness": 2
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {
+        "it": "Tassi a dieci anni",
+        "en": "Ten-year rates"
+      },
+      "from": {
+        "it": "intorno al 4% qualche trimestre fa",
+        "en": "around 4% a few quarters ago"
+      },
+      "to": {
+        "it": "fino al 5,3%, ora appena sotto il 5%",
+        "en": "up to 5.3%, now just below 5%"
+      },
+      "note": {
+        "it": "Il piano era costruito sui tassi bassi.",
+        "en": "The plan was built on low rates."
+      }
+    },
+    {
+      "topic": {
+        "it": "Prestiti e immobili che non rendono",
+        "en": "Loans and properties earning nothing"
+      },
+      "from": {
+        "it": "200 milioni in meno tre mesi fa",
+        "en": "$200 million lower three months ago"
+      },
+      "to": {
+        "it": "circa 1,25 miliardi di dollari",
+        "en": "roughly $1.25 billion"
+      },
+      "note": {
+        "it": "Resteranno alti finché il vecchio portafoglio non si riduce.",
+        "en": "They will stay high until the legacy book shrinks."
+      }
+    },
+    {
+      "topic": {
+        "it": "Controlli sull'immigrazione",
+        "en": "Immigration enforcement"
+      },
+      "from": {
+        "it": "un effetto non previsto",
+        "en": "an effect it had not anticipated"
+      },
+      "to": {
+        "it": "meno inquilini in cinque città del Sud",
+        "en": "fewer tenants in five Southern cities"
+      },
+      "note": {
+        "it": "Dice che era fuori dal suo controllo.",
+        "en": "It says this was out of its control."
+      }
+    },
+    {
+      "topic": {
+        "it": "Nuovi prestiti a bilancio",
+        "en": "New balance sheet loans"
+      },
+      "from": {
+        "it": "molto selettivi",
+        "en": "very selective"
+      },
+      "to": {
+        "it": "solo per rimpiazzare quelli rimborsati",
+        "en": "only to replace those repaid"
+      },
+      "note": {
+        "it": "La priorità è la liquidità.",
+        "en": "Liquidity comes first."
+      }
+    }
+  ],
+  "dictionary": {
+    "w": 6014,
+    "p": 60,
+    "n": 104,
+    "u": 77
+  },
+  "file": "ABR_2026Q3.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}

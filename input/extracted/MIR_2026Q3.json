@@ -1,0 +1,207 @@
+{
+  "ticker": "MIR",
+  "quarter": "T3 '26",
+  "call_date": "2026-10-27",
+  "tone": 76,
+  "tone_why": {
+    "it": "Ordini +62% e ricavi 2026 rivisti al rialzo, ma Mirion rinuncia all'obiettivo di un margine del 30% entro il 2028: «troppo ambizioso», dice il fondatore di questo produttore di strumenti per misurare le radiazioni. Pesano le spese per l'intelligenza artificiale, l'acquisizione Paragon e un mercato medico fiacco. Il nucleare invece accelera, con ordini raddoppiati dalle centrali già in funzione. Il tono è entusiasta sulla domanda e franco sui margini, che nel trimestre restano sotto la guida di luglio.",
+    "en": "Orders up 62% and 2026 revenue guidance higher, but Mirion drops its goal of a 30% margin by 2028, now \"too aggressive\", says the founder of this maker of radiation measuring instruments. Spending on artificial intelligence, the Paragon acquisition and a sluggish medical market weigh. Nuclear, though, is accelerating, with orders doubling thanks to reactors already running. The tone is enthusiastic about demand and frank about margins, which fall short of July's guidance."
+  },
+  "guidance": [
+    {
+      "metric": {
+        "it": "Crescita organica dei ricavi 2026",
+        "en": "2026 organic revenue growth"
+      },
+      "value": {
+        "it": "7–8% (da 5–7%)",
+        "en": "7% to 8% (from 5% to 7%)"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Cassa libera rettificata 2026",
+        "en": "2026 adjusted free cash flow"
+      },
+      "value": {
+        "it": "170–185 milioni di dollari (da 155–175)",
+        "en": "$170–185 million (from $155–175 million)"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "EBITDA rettificato 2026",
+        "en": "2026 adjusted EBITDA"
+      },
+      "value": {
+        "it": "285–292 milioni di dollari, con il massimo più basso di prima",
+        "en": "$285–292 million, with a lower top end than before"
+      },
+      "direction": "ridotta"
+    },
+    {
+      "metric": {
+        "it": "Margine EBITDA al 2028",
+        "en": "EBITDA margin by 2028"
+      },
+      "value": {
+        "it": "obiettivo del 30% ritirato",
+        "en": "30% target withdrawn"
+      },
+      "direction": "ridotta"
+    },
+    {
+      "metric": {
+        "it": "Utile per azione rettificato 2026",
+        "en": "2026 adjusted EPS"
+      },
+      "value": {
+        "it": "0,50–0,54 $ (da 0,48–0,55)",
+        "en": "$0.50–0.54 (from $0.48–0.55)"
+      },
+      "direction": "confermata"
+    }
+  ],
+  "qa": [
+    {
+      "question": {
+        "it": "Nel 2027 i freni ai margini si allenteranno?",
+        "en": "Will the margin headwinds ease in 2027?"
+      },
+      "answer_summary": {
+        "it": "Spiega le tre cause e promette miglioramenti, ma senza date.",
+        "en": "Explains the three causes and promises improvement, but gives no dates."
+      },
+      "directness": 3
+    },
+    {
+      "question": {
+        "it": "Tolto il 30%, che margini dobbiamo aspettarci?",
+        "en": "With the 30% gone, what margins should we expect?"
+      },
+      "answer_summary": {
+        "it": "Da uno a due punti in più ogni anno; dettagli all'incontro con gli investitori.",
+        "en": "One to two points more every year; details at the Investor Day."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Quando renderanno le spese per l'intelligenza artificiale?",
+        "en": "When will the spending on AI pay off?"
+      },
+      "answer_summary": {
+        "it": "Non lo dice ancora: ne parlerà nel 2027.",
+        "en": "Will not say yet: it will address this next year."
+      },
+      "directness": 2
+    },
+    {
+      "question": {
+        "it": "Quanti di questi ordini diventano ricavi a breve?",
+        "en": "How many of these orders turn into revenue soon?"
+      },
+      "answer_summary": {
+        "it": "Senza Paragon, il 18% in più quest'anno e il 26% in più nel 2027.",
+        "en": "Leaving Paragon aside, 18% more this year and 26% more next year."
+      },
+      "directness": 5
+    },
+    {
+      "question": {
+        "it": "Accelererete i riacquisti di azioni?",
+        "en": "Will you speed up share buybacks?"
+      },
+      "answer_summary": {
+        "it": "Prima il debito deve scendere sotto 3 volte l'EBITDA entro fine anno.",
+        "en": "First, debt has to fall under 3 times EBITDA by year-end."
+      },
+      "directness": 4
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {
+        "it": "Obiettivo sui margini",
+        "en": "Margin goal"
+      },
+      "from": {
+        "it": "30% nel 2028",
+        "en": "30% in 2028"
+      },
+      "to": {
+        "it": "in crescita ogni anno, senza una data",
+        "en": "higher every year, with no date"
+      },
+      "note": {
+        "it": "Dice che era diventato una distrazione.",
+        "en": "It says the target was becoming \"a distraction\"."
+      }
+    },
+    {
+      "topic": {
+        "it": "Ricavi dal nucleare",
+        "en": "Nuclear power revenue"
+      },
+      "from": {
+        "it": "fermi nel primo semestre",
+        "en": "flat in the first half"
+      },
+      "to": {
+        "it": "+14% organico",
+        "en": "up 14% organically"
+      },
+      "note": {
+        "it": "L'80% circa viene da centrali già in funzione.",
+        "en": "Approximately 80% comes from plants already running."
+      }
+    },
+    {
+      "topic": {
+        "it": "Lavoro già ordinato",
+        "en": "Order backlog"
+      },
+      "from": {
+        "it": "816 milioni di dollari un anno fa",
+        "en": "$816 million a year ago"
+      },
+      "to": {
+        "it": "1,25 miliardi",
+        "en": "$1.25 billion"
+      },
+      "note": {
+        "it": "Comprende le società acquistate.",
+        "en": "It includes acquired companies."
+      }
+    },
+    {
+      "topic": {
+        "it": "Riacquisti di azioni",
+        "en": "Share buybacks"
+      },
+      "from": {
+        "it": "programma da 100 milioni, completato",
+        "en": "a $100 million program, completed"
+      },
+      "to": {
+        "it": "nuovo programma da 250 milioni",
+        "en": "a new $250 million program"
+      },
+      "note": {
+        "it": "Ne restano 235 milioni.",
+        "en": "Some $235 million remains."
+      }
+    }
+  ],
+  "dictionary": {
+    "w": 8111,
+    "p": 142,
+    "n": 47,
+    "u": 71
+  },
+  "file": "MIR_2026Q3.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}

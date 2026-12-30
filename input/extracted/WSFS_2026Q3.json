@@ -1,0 +1,207 @@
+{
+  "ticker": "WSFS",
+  "quarter": "T3 '26",
+  "call_date": "2026-10-22",
+  "tone": 72,
+  "tone_why": {
+    "it": "Utile per azione +25% a 1,75 dollari: WSFS, banca del Delaware, cresce soprattutto con i servizi fiduciari e patrimoniali, +30%, e con i mutui. Il tono è pacato e concreto: il direttore finanziario risponde quasi sempre con un numero e smorza gli entusiasmi, avvertendo che i ritmi dell'ultimo anno non dureranno. Con i tassi di nuovo in salita i depositi costano di più, le domande di mutuo diminuiscono e la banca «alza un po' il piede dall'acceleratore» sui riacquisti di azioni.",
+    "en": "EPS up 25% to $1.75: WSFS, a Delaware bank, is growing mostly through trust and wealth services, up 30%, and mortgages. The tone is calm and concrete: the CFO almost always answers with a number and tempers enthusiasm, warning that last year's pace will not last. With rates rising again, deposits cost more, mortgage demand is easing and the bank \"took our foot off the gas a little bit\" on share buybacks."
+  },
+  "guidance": [
+    {
+      "metric": {
+        "it": "Perdite sui prestiti 2026",
+        "en": "2026 net charge-offs"
+      },
+      "value": {
+        "it": "un po' meglio della guida",
+        "en": "a bit better than guidance"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Crescita di prestiti e depositi",
+        "en": "Loan and deposit growth"
+      },
+      "value": {
+        "it": "intorno al 5% l'anno",
+        "en": "mid-single digits a year"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Servizi fiduciari e patrimoniali",
+        "en": "Trust and wealth services"
+      },
+      "value": {
+        "it": "crescita oltre il 10% l'anno",
+        "en": "double-digit growth"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Obiettivo di capitale a medio termine",
+        "en": "Medium-term capital target"
+      },
+      "value": {
+        "it": "12%",
+        "en": "12%"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Margine d'interesse a ogni rialzo dei tassi",
+        "en": "Interest margin with each rate hike"
+      },
+      "value": {
+        "it": "circa 0,02 punti in più",
+        "en": "about 2 basis points higher"
+      },
+      "direction": "prima"
+    }
+  ],
+  "qa": [
+    {
+      "question": {
+        "it": "Oltre quale livello dei tassi i prestiti soffrono?",
+        "en": "Above what rate level do loans suffer?"
+      },
+      "answer_summary": {
+        "it": "Nessuna soglia: con i mutui oltre il 7% la domanda già cala.",
+        "en": "No threshold: with mortgages above 7% demand is already easing."
+      },
+      "directness": 3
+    },
+    {
+      "question": {
+        "it": "Quanto dei rialzi finirà ai depositanti?",
+        "en": "How much of the hikes will go to depositors?"
+      },
+      "answer_summary": {
+        "it": "Fra il 45 e il 50% nell'intero ciclo.",
+        "en": "Between 45% and 50% over the whole cycle."
+      },
+      "directness": 5
+    },
+    {
+      "question": {
+        "it": "I servizi fiduciari possono crescere ancora del 30%?",
+        "en": "Can trust services keep growing 30%?"
+      },
+      "answer_summary": {
+        "it": "No; punta comunque a restare sopra il 10%.",
+        "en": "No; the goal is still double digits."
+      },
+      "directness": 5
+    },
+    {
+      "question": {
+        "it": "Vedete clienti in difficoltà con i tassi alti?",
+        "en": "Do you see borrowers struggling with higher rates?"
+      },
+      "answer_summary": {
+        "it": "Finora no: un solo prestito, per alloggi universitari.",
+        "en": "Not so far: a single loan, for student housing."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "I costi così bassi dureranno?",
+        "en": "Will such low costs last?"
+      },
+      "answer_summary": {
+        "it": "Non del tutto: 2–3 milioni sono risparmi irripetibili.",
+        "en": "Not entirely: $2–3 million is nonrecurring."
+      },
+      "directness": 5
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {
+        "it": "Utile restituito ai soci",
+        "en": "Profit returned to shareholders"
+      },
+      "from": {
+        "it": "circa il 100% nei trimestri scorsi",
+        "en": "about 100% in prior quarters"
+      },
+      "to": {
+        "it": "circa l'80%",
+        "en": "about 80%"
+      },
+      "note": {
+        "it": "Prudenza perché i tassi sono risaliti.",
+        "en": "Caution because rates have risen."
+      }
+    },
+    {
+      "topic": {
+        "it": "Costi rispetto ai ricavi",
+        "en": "Costs relative to revenue"
+      },
+      "from": {
+        "it": "poco sopra il 60%",
+        "en": "a little over 60%"
+      },
+      "to": {
+        "it": "56%",
+        "en": "56%"
+      },
+      "note": {
+        "it": "Vuole continuare a scendere piano.",
+        "en": "It wants to keep edging down."
+      }
+    },
+    {
+      "topic": {
+        "it": "Titoli in portafoglio",
+        "en": "Securities portfolio"
+      },
+      "from": {
+        "it": "in riduzione per un paio d'anni",
+        "en": "shrinking for a couple of years"
+      },
+      "to": {
+        "it": "stabile, con nuovi acquisti",
+        "en": "stable, with new purchases"
+      },
+      "note": {
+        "it": "Compra titoli che rendono circa il 5%.",
+        "en": "It buys securities yielding around 5%."
+      }
+    },
+    {
+      "topic": {
+        "it": "Nuovi prestiti alle imprese",
+        "en": "New business lending"
+      },
+      "from": {
+        "it": "eccezionali nel primo semestre",
+        "en": "exceptionally strong in the first half"
+      },
+      "to": {
+        "it": "a livelli normali",
+        "en": "at a more normalized level"
+      },
+      "note": {
+        "it": "La concorrenza sui prezzi si fa sentire.",
+        "en": "Competition is picking up."
+      }
+    }
+  ],
+  "dictionary": {
+    "w": 5148,
+    "p": 72,
+    "n": 37,
+    "u": 64
+  },
+  "file": "WSFS_2026Q3.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}

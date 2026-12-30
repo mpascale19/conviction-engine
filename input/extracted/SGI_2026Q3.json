@@ -1,0 +1,207 @@
+{
+  "ticker": "SGI",
+  "quarter": "T3 '26",
+  "call_date": "2026-11-09",
+  "tone": 67,
+  "tone_why": {
+    "it": "Utile per azione record, +10% a 1,04 dollari, ma «un po' sotto le attese», ammette il gruppo dei materassi Tempur, Sealy e Mattress Firm, che taglia la guida 2026. Il colpevole principale è la catena britannica Dreams: un nuovo sistema informatico ha fatto crollare le vendite del 35%. Pesano anche trasporti più cari e un settore debole. Il tono è franco e fiducioso: la società se ne assume la colpa e indica la strada verso i 3,40 dollari nel 2027.",
+    "en": "Record EPS, up 10% to $1.04, but \"a bit below our expectations\", admits the mattress group behind Tempur, Sealy and Mattress Firm, which cuts its 2026 guidance. The main culprit is British chain Dreams, where a new IT system sent sales down 35%. Pricier transport and a weak industry weigh too. The tone is frank and confident: the company takes the blame and maps a path to $3.40 for 2027."
+  },
+  "guidance": [
+    {
+      "metric": {
+        "it": "Utile per azione rettificato 2026",
+        "en": "2026 adjusted EPS"
+      },
+      "value": {
+        "it": "2,85–2,95 $, circa 0,20 in meno di prima",
+        "en": "$2.85–2.95, about $0.20 lower than before"
+      },
+      "direction": "ridotta"
+    },
+    {
+      "metric": {
+        "it": "Mercato mondiale dei materassi, secondo semestre",
+        "en": "Global bedding market, second half"
+      },
+      "value": {
+        "it": "in calo intorno al 5%",
+        "en": "down mid-single digits"
+      },
+      "direction": "ridotta"
+    },
+    {
+      "metric": {
+        "it": "Utile per azione 2027, ritmo a regime",
+        "en": "2027 EPS, run rate"
+      },
+      "value": {
+        "it": "circa 3,40 $",
+        "en": "about $3.40"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Utile per azione 2028",
+        "en": "2028 EPS"
+      },
+      "value": {
+        "it": "obiettivo di 5,15 $",
+        "en": "$5.15 goal"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Risparmi in arrivo dal 2027",
+        "en": "Synergies from 2027"
+      },
+      "value": {
+        "it": "circa 125 milioni di dollari di EBITDA",
+        "en": "approximately $125 million of EBITDA"
+      },
+      "direction": "prima"
+    }
+  ],
+  "qa": [
+    {
+      "question": {
+        "it": "I consumatori si muovono di più dopo le elezioni?",
+        "en": "Are consumers more active after the elections?"
+      },
+      "answer_summary": {
+        "it": "Troppo presto; il quarto trimestre va un po' meglio per il confronto facile.",
+        "en": "Too early; the fourth quarter is slightly better on an easier comparison."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Che cosa è cambiato rispetto a due mesi fa?",
+        "en": "What changed from two months ago?"
+      },
+      "answer_summary": {
+        "it": "Dreams pesa 25 milioni, i trasporti 15, il settore è un po' più debole.",
+        "en": "Dreams costs $25 million, transport $15 million, the industry is a bit softer."
+      },
+      "directness": 5
+    },
+    {
+      "question": {
+        "it": "Alzerete i prezzi?",
+        "en": "Will you raise prices?"
+      },
+      "answer_summary": {
+        "it": "Probabilmente nella prima metà del 2027; non è ancora deciso.",
+        "en": "Probably in the first half of next year; not decided yet."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Come vi adattate alle ricerche fatte con l'IA?",
+        "en": "How are you adapting to AI searches?"
+      },
+      "answer_summary": {
+        "it": "È una priorità, dice, ma preferisce non spiegare.",
+        "en": "It is a top priority, he says, but he would rather not explain."
+      },
+      "directness": 2
+    },
+    {
+      "question": {
+        "it": "Quanti negozi aprirete nel 2027?",
+        "en": "How many stores will you open in 2027?"
+      },
+      "answer_summary": {
+        "it": "Pochi all'inizio, senza un numero; l'obiettivo è arrivare a 2.500.",
+        "en": "A modest number at first, with no figure; the goal is 2,500."
+      },
+      "directness": 3
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {
+        "it": "Leggett & Platt",
+        "en": "Leggett & Platt"
+      },
+      "from": {
+        "it": "fornitore da quasi 50 anni",
+        "en": "a supplier for nearly 50 years"
+      },
+      "to": {
+        "it": "parte del gruppo da fine agosto",
+        "en": "part of the group since late August"
+      },
+      "note": {
+        "it": "Produce molle e componenti per materassi.",
+        "en": "It makes springs and mattress components."
+      }
+    },
+    {
+      "topic": {
+        "it": "Sistema informatico di Dreams",
+        "en": "Dreams' IT system"
+      },
+      "from": {
+        "it": "vecchio di 25 anni",
+        "en": "25 years old"
+      },
+      "to": {
+        "it": "nuovo, con ritardi e ordini persi",
+        "en": "new, with delays and lost orders"
+      },
+      "note": {
+        "it": "Conta di risolvere a inizio 2027.",
+        "en": "It expects to fix this early in the first quarter of 2027."
+      }
+    },
+    {
+      "topic": {
+        "it": "Negozi Mattress Firm",
+        "en": "Mattress Firm stores"
+      },
+      "from": {
+        "it": "circa 150 in meno in due anni",
+        "en": "about 150 fewer over a couple of years"
+      },
+      "to": {
+        "it": "di nuovo in espansione dal 2027",
+        "en": "expanding again from 2027"
+      },
+      "note": {
+        "it": "Ogni negozio si ripaga in un anno e mezzo circa.",
+        "en": "Each store pays back in about 1.5 years."
+      }
+    },
+    {
+      "topic": {
+        "it": "Materassi Stearns & Foster",
+        "en": "Stearns & Foster mattresses"
+      },
+      "from": {
+        "it": "linea rinnovata in autunno",
+        "en": "line renewed in the fall"
+      },
+      "to": {
+        "it": "una serie di lusso a fine 2027",
+        "en": "a luxury range in late 2027"
+      },
+      "note": {
+        "it": "Costerà fino a 10.999 dollari.",
+        "en": "It will cost up to $10,999."
+      }
+    }
+  ],
+  "dictionary": {
+    "w": 8806,
+    "p": 183,
+    "n": 87,
+    "u": 94
+  },
+  "file": "SGI_2026Q3.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}

@@ -1,0 +1,196 @@
+{
+  "ticker": "PENG",
+  "quarter": "T4 '26 (anno fiscale)",
+  "call_date": "2026-10-06",
+  "tone": 85,
+  "tone_why": {
+    "it": "Trimestre record su ogni voce: vendite +68% a 567 milioni di dollari e utile per azione più che raddoppiato, a 1 dollaro. Penguin Solutions vende memorie e costruisce data center per l'IA, e per il nuovo anno alza la previsione: vendite +40% circa, utile +55%. Il tono è entusiasta e ripetitivo sui punti di forza. Le cautele stanno nei numeri: la cassa operativa è negativa per 163 milioni nel trimestre e il margine lordo scenderà un po'.",
+    "en": "A record quarter on every line: sales up 68% to $567 million and EPS more than doubled, to $1. Penguin Solutions sells memory and builds AI data centers, and it raises its view of the new year: sales up about 40%, earnings up 55%. The tone is enthusiastic and repetitive about its strengths. The cautions are in the numbers: operating cash flow is negative by $163 million in the quarter and gross margin will slip a little."
+  },
+  "guidance": [
+    {
+      "metric": {
+        "it": "Vendite anno fiscale 2027",
+        "en": "Fiscal 2027 sales"
+      },
+      "value": {
+        "it": "circa +40%, più o meno 10 punti (prima +30%)",
+        "en": "up approximately 40%, plus or minus 10 points (previously 30%)"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Utile per azione anno fiscale 2027",
+        "en": "Fiscal 2027 EPS"
+      },
+      "value": {
+        "it": "circa 4,45 $, più o meno 0,70",
+        "en": "approximately $4.45, plus or minus $0.70"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Vendite di memorie anno fiscale 2027",
+        "en": "Fiscal 2027 memory sales"
+      },
+      "value": {
+        "it": "circa +50%",
+        "en": "up approximately 50%"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Margine lordo anno fiscale 2027",
+        "en": "Fiscal 2027 gross margin"
+      },
+      "value": {
+        "it": "circa 28% (29,3% nel 2026)",
+        "en": "approximately 28% (29.3% in 2026)"
+      },
+      "direction": "prima"
+    }
+  ],
+  "qa": [
+    {
+      "question": {
+        "it": "Che cosa è migliorato in 90 giorni?",
+        "en": "What has improved in 90 days?"
+      },
+      "answer_summary": {
+        "it": "Gli ordini per l'IA, soprattutto dai fornitori di calcolo in affitto.",
+        "en": "AI orders, mostly from providers of rented computing."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "I margini salgono anche nei data center?",
+        "en": "Are margins rising in data centers too?"
+      },
+      "answer_summary": {
+        "it": "Non dà i margini per area; ammette qualche pressione al ribasso.",
+        "en": "Does not give margins by segment; admits some downward pressure."
+      },
+      "directness": 3
+    },
+    {
+      "question": {
+        "it": "Le memorie crescono per i prezzi o per i volumi?",
+        "en": "Is memory growing from prices or volumes?"
+      },
+      "answer_summary": {
+        "it": "Non li separa: dice che gli ordini superano i ricavi.",
+        "en": "Does not split them: says backlog exceeds revenue."
+      },
+      "directness": 2
+    },
+    {
+      "question": {
+        "it": "Quando arriveranno i ricavi dei nuovi progetti?",
+        "en": "When will revenue from the new projects arrive?"
+      },
+      "answer_summary": {
+        "it": "La maggior parte è già partita, ma non entra nei dettagli.",
+        "en": "Most have already started, but he gives no detail."
+      },
+      "directness": 3
+    },
+    {
+      "question": {
+        "it": "Quanta parte delle vendite 2027 è già ordinata?",
+        "en": "How much of 2027 sales is already on order?"
+      },
+      "answer_summary": {
+        "it": "Non lo dice: parla solo di un livello record.",
+        "en": "Does not say: only that it is a record level."
+      },
+      "directness": 2
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {
+        "it": "Crescita attesa nei data center",
+        "en": "Expected data center growth"
+      },
+      "from": {
+        "it": "circa 15%, tre mesi fa",
+        "en": "mid-teens, a quarter ago"
+      },
+      "to": {
+        "it": "circa 40%",
+        "en": "approximately 40%"
+      },
+      "note": {
+        "it": "Quattro dei sei nuovi clienti affittano calcolo.",
+        "en": "Four of the six new customers rent out computing."
+      }
+    },
+    {
+      "topic": {
+        "it": "Ritmo delle vendite",
+        "en": "Pace of sales"
+      },
+      "from": {
+        "it": "quasi ferme nel primo semestre",
+        "en": "relatively flat in the first half"
+      },
+      "to": {
+        "it": "+58% nel secondo",
+        "en": "up 58% in the second"
+      },
+      "note": {
+        "it": "La svolta arriva con la piattaforma per l'IA.",
+        "en": "The turn came with the AI factory platform."
+      }
+    },
+    {
+      "topic": {
+        "it": "Cassa dalle attività operative",
+        "en": "Operating cash flow"
+      },
+      "from": {
+        "it": "positiva per 113 milioni nel 2025",
+        "en": "positive by $113 million in fiscal 2025"
+      },
+      "to": {
+        "it": "negativa per 152 milioni nel 2026",
+        "en": "negative by $152 million in fiscal 2026"
+      },
+      "note": {
+        "it": "Ha comprato in anticipo per servire gli ordini.",
+        "en": "It bought ahead to serve its orders."
+      }
+    },
+    {
+      "topic": {
+        "it": "Direttore finanziario",
+        "en": "CFO"
+      },
+      "from": {
+        "it": "Aaron Johnson, a interim",
+        "en": "Aaron Johnson, on an interim basis"
+      },
+      "to": {
+        "it": "Stephen Cumming",
+        "en": "Stephen Cumming"
+      },
+      "note": {
+        "it": "Annunciato lo stesso giorno della call.",
+        "en": "Announced on the day of the call."
+      }
+    }
+  ],
+  "dictionary": {
+    "w": 7164,
+    "p": 144,
+    "n": 24,
+    "u": 74
+  },
+  "file": "PENG_2026Q4.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}

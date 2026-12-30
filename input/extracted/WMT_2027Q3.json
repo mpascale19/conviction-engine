@@ -1,0 +1,207 @@
+{
+  "ticker": "WMT",
+  "quarter": "T3 '27 (anno fiscale)",
+  "call_date": "2026-11-19",
+  "tone": 82,
+  "tone_why": {
+    "it": "Guida alzata su vendite, utile operativo e utile per azione: Walmart cresce del 4,4%, con l'online a +17% nel mondo e +23% negli Stati Uniti, e nella spesa alimentare guadagna quote come non accadeva da tre anni. Pubblicità e abbonamenti, che rendono di più, corrono ancora più in fretta. Il tono è orgoglioso e pieno di energia. La società ammette anche i pesi: gasolio e trasporti costano oltre 2 miliardi in più e i farmaci a prezzo regolato frenano le vendite.",
+    "en": "Guidance raised on sales, operating income and EPS: Walmart grows 4.4%, with e-commerce up 17% worldwide and 23% in the U.S., and grocery share gains are \"some of the highest in three years\". Advertising and memberships, which earn more, are growing even faster. The tone is proud and full of energy. The company also admits the burdens: diesel and transport add more than $2 billion of costs, and price-regulated medicines hold back sales."
+  },
+  "guidance": [
+    {
+      "metric": {
+        "it": "Vendite anno fiscale 2027",
+        "en": "Fiscal 2027 sales"
+      },
+      "value": {
+        "it": "+4,9–5,2% (da 4–5%)",
+        "en": "up 4.9% to 5.2% (from 4% to 5%)"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Utile operativo anno fiscale 2027",
+        "en": "Fiscal 2027 operating income"
+      },
+      "value": {
+        "it": "+8–8,6% (da 7–8,5%)",
+        "en": "up 8% to 8.6% (from 7% to 8.5%)"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Utile per azione anno fiscale 2027",
+        "en": "Fiscal 2027 EPS"
+      },
+      "value": {
+        "it": "2,84–2,89 $ (da 2,80–2,87)",
+        "en": "$2.84–2.89 (from $2.80–2.87)"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Vendite quarto trimestre",
+        "en": "Fourth-quarter sales"
+      },
+      "value": {
+        "it": "+4,5–5,5%",
+        "en": "up 4.5% to 5.5%"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Utile operativo nel prossimo anno fiscale",
+        "en": "Operating income next fiscal year"
+      },
+      "value": {
+        "it": "in crescita più delle vendite",
+        "en": "growing faster than sales"
+      },
+      "direction": "confermata"
+    }
+  ],
+  "qa": [
+    {
+      "question": {
+        "it": "Il margine lordo salirà sempre di mezzo punto?",
+        "en": "Will gross margin keep rising by half a point?"
+      },
+      "answer_summary": {
+        "it": "Non lo promette, ma la tendenza resta positiva.",
+        "en": "Does not promise it, but the trend stays positive."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Come stanno i consumatori?",
+        "en": "How are consumers doing?"
+      },
+      "answer_summary": {
+        "it": "Stabili e resistenti, dopo debolezze ad aprile e a giugno.",
+        "en": "Stable and resilient, after soft patches in April and June."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "L'anno prossimo reggerete il solito ritmo di crescita?",
+        "en": "Will you keep the usual growth pace next year?"
+      },
+      "answer_summary": {
+        "it": "Sì sugli utili più veloci delle vendite; i numeri arriveranno fra un trimestre.",
+        "en": "Yes on income outpacing sales; figures come next quarter."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Dove andrà l'inflazione alimentare?",
+        "en": "Where is food inflation heading?"
+      },
+      "answer_summary": {
+        "it": "Difficile dirlo; finora fra l'1 e il 2%.",
+        "en": "Hard to call; so far between 1% and 2%."
+      },
+      "directness": 3
+    },
+    {
+      "question": {
+        "it": "Come proteggete la pubblicità se a comprare è un agente IA?",
+        "en": "How do you protect advertising if an AI agent does the shopping?"
+      },
+      "answer_summary": {
+        "it": "Sta ancora imparando: per ora vuole esserci.",
+        "en": "Still learning: for now it wants to be there."
+      },
+      "directness": 3
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {
+        "it": "Abbonamenti Walmart+ e Sam's Club Plus",
+        "en": "Walmart+ and Sam's Club Plus memberships"
+      },
+      "from": {
+        "it": "venduti separatamente",
+        "en": "sold separately"
+      },
+      "to": {
+        "it": "insieme a 120 dollari l'anno",
+        "en": "together for $120 a year"
+      },
+      "note": {
+        "it": "Già un paio di milioni di nuovi soci a Sam's Club.",
+        "en": "Already a couple million new members at Sam's Club."
+      }
+    },
+    {
+      "topic": {
+        "it": "Ribassi nei negozi USA",
+        "en": "Price cuts in U.S. stores"
+      },
+      "from": {
+        "it": "oltre 11.000 in estate",
+        "en": "just over 11,000 in the summer"
+      },
+      "to": {
+        "it": "circa 7.700",
+        "en": "about 7,700"
+      },
+      "note": {
+        "it": "Di solito sono 5.000–5.500.",
+        "en": "The usual range is 5,000 to 5,500."
+      }
+    },
+    {
+      "topic": {
+        "it": "Assistente per gli acquisti Sparky",
+        "en": "Sparky shopping assistant"
+      },
+      "from": {
+        "it": "nell'app Walmart negli Stati Uniti",
+        "en": "in Walmart's U.S. app"
+      },
+      "to": {
+        "it": "anche in Messico, Canada e Sam's Club",
+        "en": "in Mexico, Canada and Sam's Club too"
+      },
+      "note": {
+        "it": "Chi lo usa riempie carrelli più grandi del 40%.",
+        "en": "Baskets are 40% larger with it."
+      }
+    },
+    {
+      "topic": {
+        "it": "Consegne a domicilio",
+        "en": "Home deliveries"
+      },
+      "from": {
+        "it": "spesa e altri prodotti",
+        "en": "groceries and other goods"
+      },
+      "to": {
+        "it": "anche pasti da oltre 2.400 ristoranti",
+        "en": "meals from over 2,400 restaurants too"
+      },
+      "note": {
+        "it": "Un solo ordine, una sola consegna.",
+        "en": "One order, one delivery."
+      }
+    }
+  ],
+  "dictionary": {
+    "w": 9966,
+    "p": 220,
+    "n": 40,
+    "u": 66
+  },
+  "file": "WMT_2027Q3.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}

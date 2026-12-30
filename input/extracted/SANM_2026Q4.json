@@ -1,0 +1,207 @@
+{
+  "ticker": "SANM",
+  "quarter": "T4 '26 (anno fiscale)",
+  "call_date": "2026-11-09",
+  "tone": 86,
+  "tone_why": {
+    "it": "Ricavi annui +79% a 14,5 miliardi di dollari e utile per azione più che raddoppiato, a 13,28: Sanmina assembla elettronica e, dopo l'acquisto di ZT Systems, sistemi per l'intelligenza artificiale. Per il nuovo anno prevede 17,5–19,5 miliardi. Il tono è euforico: ordini forti, prime consegne dei sistemi AMD, una seconda piattaforma già vinta e una terza in trattativa. Le cautele arrivano nelle risposte: crescita concentrata nel secondo semestre, qualche componente scarso, 30 milioni di rimborsi dei dazi che non si ripeteranno.",
+    "en": "Annual revenue up 79% to $14.5 billion and EPS more than doubled, to $13.28: Sanmina assembles electronics and, since buying ZT Systems, artificial intelligence systems. For the new year it expects $17.5–19.5 billion. The tone is elated: strong orders, first shipments of AMD systems, a second platform won and a third in talks. The cautions come in the answers: growth is loaded into the second half, some parts are short, and $30 million of tariff recoveries will not repeat."
+  },
+  "guidance": [
+    {
+      "metric": {
+        "it": "Ricavi anno fiscale 2027",
+        "en": "Fiscal 2027 revenue"
+      },
+      "value": {
+        "it": "17,5–19,5 miliardi di dollari (l'obiettivo era circa 16)",
+        "en": "$17.5–19.5 billion (the goal was about $16 billion)"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Margine operativo anno fiscale 2027",
+        "en": "Fiscal 2027 operating margin"
+      },
+      "value": {
+        "it": "7–7,5%, sopra le attese iniziali",
+        "en": "7.0–7.5%, above its initial expectations"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Utile per azione anno fiscale 2027",
+        "en": "Fiscal 2027 EPS"
+      },
+      "value": {
+        "it": "15,50–17,50 $",
+        "en": "$15.50–17.50"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Ricavi da cloud e sistemi per l'IA, anno fiscale 2027",
+        "en": "Fiscal 2027 cloud and AI systems revenue"
+      },
+      "value": {
+        "it": "7,5–9 miliardi di dollari",
+        "en": "$7.5–9.0 billion"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Utile per azione del primo trimestre",
+        "en": "First-quarter EPS"
+      },
+      "value": {
+        "it": "3,50–3,85 $",
+        "en": "$3.50–3.85"
+      },
+      "direction": "prima"
+    }
+  ],
+  "qa": [
+    {
+      "question": {
+        "it": "Come si dividono i ricavi dell'IA fra primo e secondo semestre?",
+        "en": "How is AI revenue split between the two halves?"
+      },
+      "answer_summary": {
+        "it": "Soprattutto nel secondo, senza percentuali né tipi di prodotto.",
+        "en": "Mostly in the second, with no percentages or product types."
+      },
+      "directness": 3
+    },
+    {
+      "question": {
+        "it": "Perché la guida ha un intervallo così ampio?",
+        "en": "Why is the guidance range so wide?"
+      },
+      "answer_summary": {
+        "it": "L'anno è lungo, i programmi sono nuovi e mancano alcuni componenti.",
+        "en": "The year is long, programs are new and some parts are short."
+      },
+      "directness": 5
+    },
+    {
+      "question": {
+        "it": "Perché l'attività storica rallenta nel 2027?",
+        "en": "Why does the core business slow in 2027?"
+      },
+      "answer_summary": {
+        "it": "Crescerà di poco oltre il 10%: il confronto diventa più difficile.",
+        "en": "It will grow low double digits: comparisons get tougher."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Quanto vale la seconda piattaforma?",
+        "en": "How big is the second platform?"
+      },
+      "answer_summary": {
+        "it": "Non lo dice: parla di clienti diversificati.",
+        "en": "Does not say: he talks about a diversified customer base."
+      },
+      "directness": 2
+    },
+    {
+      "question": {
+        "it": "La crescita a doppia cifra continuerà nel 2028?",
+        "en": "Will double-digit growth continue into 2028?"
+      },
+      "answer_summary": {
+        "it": "«Tutto è possibile», risponde, senza impegnarsi.",
+        "en": "\"Everything is possible\", he replies, without committing."
+      },
+      "directness": 2
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {
+        "it": "Obiettivo di ricavi",
+        "en": "Revenue goal"
+      },
+      "from": {
+        "it": "circa 16 miliardi di dollari in tre anni",
+        "en": "about $16 billion within three years"
+      },
+      "to": {
+        "it": "18,5 miliardi nel secondo, a metà intervallo",
+        "en": "$18.5 billion in the second, at the midpoint"
+      },
+      "note": {
+        "it": "L'aveva fissato con l'acquisto di ZT.",
+        "en": "It was set when it bought ZT."
+      }
+    },
+    {
+      "topic": {
+        "it": "Sistemi Helios con AMD",
+        "en": "Helios systems with AMD"
+      },
+      "from": {
+        "it": "in prova dai clienti",
+        "en": "in customer validation"
+      },
+      "to": {
+        "it": "prime piccole consegne",
+        "en": "first small shipments"
+      },
+      "note": {
+        "it": "Il grosso arriverà nella seconda metà dell'anno.",
+        "en": "The bulk will come in the second half of the year."
+      }
+    },
+    {
+      "topic": {
+        "it": "Piattaforme per l'IA",
+        "en": "AI platforms"
+      },
+      "from": {
+        "it": "solo AMD",
+        "en": "AMD only"
+      },
+      "to": {
+        "it": "una seconda vinta, una terza in trattativa",
+        "en": "a second one won, a third in talks"
+      },
+      "note": {
+        "it": "La terza non è nella guida.",
+        "en": "The third is not in the guidance."
+      }
+    },
+    {
+      "topic": {
+        "it": "Trasformatori elettrici",
+        "en": "Power transformers"
+      },
+      "from": {
+        "it": "un progetto nuovo",
+        "en": "a new project"
+      },
+      "to": {
+        "it": "in produzione da gennaio",
+        "en": "in production from January"
+      },
+      "note": {
+        "it": "Pesano oltre 12 tonnellate e la richiesta è enorme.",
+        "en": "They weigh over 12 tonnes and demand is huge."
+      }
+    }
+  ],
+  "dictionary": {
+    "w": 9079,
+    "p": 172,
+    "n": 30,
+    "u": 53
+  },
+  "file": "SANM_2026Q4.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}

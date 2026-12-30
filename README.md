@@ -180,6 +180,12 @@ scarica dalla pagina del giro (sezione *Artifacts*) e resta lì tre giorni, con
 un `riepilogo.txt` di che cosa è arrivato e che cosa no. **Non entra nel
 repository né sul sito**: sono testi protetti, e il repository è pubblico.
 
+Una call risulta già estratta se in `input/extracted/` c'è un file con lo stesso
+trimestre e una data vicina (`extracted_pairs`). Fino al 30 dicembre 2026 bastava
+il trimestre, provato anche con l'anno solare, e le ultime call di Nvidia,
+Broadcom, Oracle, Micron, Hormel e Aehr passavano per quelle di un trimestre
+fiscale con lo stesso nome: non si chiedevano mai.
+
 Se un pacchetto scade prima che qualcuno lo scarichi, le sue call non si
 perdono: dopo cinque giorni senza estrazione in `input/extracted/` tornano in
 coda da sole, al massimo due volte (`lost` in `pipeline/trascrizioni.py`). Il
@@ -227,7 +233,7 @@ all'inizio, prima del primo trattino o underscore. `INTC_2026Q3.txt` finisce su
 Intel, `transcript (3).txt` su nessuno. Se un export contiene più call
 accodate, va diviso in un file per trimestre.
 
-**Che cosa c'è dentro.** Al 28 dicembre 2026, 284 call di 265 aziende: quasi
+**Che cosa c'è dentro.** Al 30 dicembre 2026, 329 call di 310 aziende: quasi
 sempre una sola, la più recente. Ne hanno di più Intel (8 trimestri), Oracle,
 NVIDIA, Bank of America e Coca-Cola (4 ciascuna). Il punteggio usa al massimo le
 ultime quattro: la media del loro tono e la guidance dell'ultima.

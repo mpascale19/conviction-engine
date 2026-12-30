@@ -1,0 +1,196 @@
+{
+  "ticker": "SUPN",
+  "quarter": "T3 '26",
+  "call_date": "2026-10-29",
+  "tone": 81,
+  "tone_why": {
+    "it": "Ricavi record, +18% a 226,8 milioni di dollari, e guida 2026 alzata: Supernus, che vende farmaci per la mente e il sistema nervoso, cresce con Qelbree (disturbo dell'attenzione) e Zurzuvae (depressione dopo il parto). Il 2 novembre si fonde con Indivior e da quel giorno la guida non vale più. Il capo è molto soddisfatto e trova quasi tutto in ottima salute. Più tiepidi i dettagli: le nuove richieste di Onapgo restano intorno a 400 e i dati sull'epilessia slittano verso il 2028.",
+    "en": "Record revenue, up 18% to $226.8 million, and 2026 guidance raised: Supernus, which sells medicines for the mind and nervous system, is growing with Qelbree (ADHD) and Zurzuvae (postpartum depression). It merges with Indivior on November 2, and from then the guidance no longer applies. The CEO is very satisfied and finds almost everything \"doing extremely well\". The details are cooler: new Onapgo requests stay around 400 and epilepsy data are likely in 2028."
+  },
+  "guidance": [
+    {
+      "metric": {
+        "it": "Ricavi 2026",
+        "en": "2026 revenue"
+      },
+      "value": {
+        "it": "875–900 milioni di dollari (da 860–890)",
+        "en": "$875–900 million (from $860–890 million)"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Utile operativo rettificato 2026",
+        "en": "2026 adjusted operating earnings"
+      },
+      "value": {
+        "it": "160–180 milioni di dollari (da 150–180)",
+        "en": "$160–180 million (from $150–180 million)"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Risparmi dalla fusione con Indivior",
+        "en": "Savings from the Indivior merger"
+      },
+      "value": {
+        "it": "125 milioni di dollari l'anno",
+        "en": "$125 million a year"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Secondo fornitore per Onapgo",
+        "en": "Second supplier for Onapgo"
+      },
+      "value": {
+        "it": "approvazione attesa entro metà 2027",
+        "en": "approval expected by midyear 2027"
+      },
+      "direction": "prima"
+    }
+  ],
+  "qa": [
+    {
+      "question": {
+        "it": "Aumenterete i venditori di Zurzuvae?",
+        "en": "Will you add sales reps for Zurzuvae?"
+      },
+      "answer_summary": {
+        "it": "Non risponde su questo: parla della campagna al pubblico e della domanda.",
+        "en": "Does not say: talks about the consumer campaign and demand."
+      },
+      "directness": 2
+    },
+    {
+      "question": {
+        "it": "Quanto si aspetta ora per ricevere Onapgo?",
+        "en": "How long is the wait for Onapgo now?"
+      },
+      "answer_summary": {
+        "it": "Tempi di nuovo normali, arretrato smaltito; nessun numero di giorni.",
+        "en": "Timing is back to normal, backlog cleared; no number of days."
+      },
+      "directness": 3
+    },
+    {
+      "question": {
+        "it": "Farete altri acquisti dopo la fusione?",
+        "en": "Will you make more acquisitions after the merger?"
+      },
+      "answer_summary": {
+        "it": "La ricerca continua, ma i primi sei mesi sono per l'integrazione.",
+        "en": "The search goes on, but the first six months are for integration."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Siete delusi dalle richieste per Onapgo?",
+        "en": "Are you disappointed by requests for Onapgo?"
+      },
+      "answer_summary": {
+        "it": "No: dopo mesi di fermo è come un nuovo lancio.",
+        "en": "No: after months on hold it is like a new launch."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Quando arrivano i dati sull'epilessia?",
+        "en": "When will the epilepsy data arrive?"
+      },
+      "answer_summary": {
+        "it": "Probabilmente nel 2028; il mese lo dirà più avanti.",
+        "en": "Most likely in 2028; he will be more specific later."
+      },
+      "directness": 4
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {
+        "it": "La società",
+        "en": "The company"
+      },
+      "from": {
+        "it": "indipendente",
+        "en": "independent"
+      },
+      "to": {
+        "it": "unita a Indivior dal 2 novembre",
+        "en": "merged with Indivior from November 2"
+      },
+      "note": {
+        "it": "Insieme avranno 11 medicinali.",
+        "en": "Together they will have 11 medicines."
+      }
+    },
+    {
+      "topic": {
+        "it": "Forniture di Onapgo",
+        "en": "Onapgo supply"
+      },
+      "from": {
+        "it": "ferme per tre o quattro mesi",
+        "en": "on hold for three or four months"
+      },
+      "to": {
+        "it": "regolari",
+        "en": "back to normal"
+      },
+      "note": {
+        "it": "Nel trimestre vendite +27% sul precedente.",
+        "en": "Sales up 27% from the previous quarter."
+      }
+    },
+    {
+      "topic": {
+        "it": "Pubblicità di Zurzuvae",
+        "en": "Zurzuvae advertising"
+      },
+      "from": {
+        "it": "nessuna campagna al pubblico",
+        "en": "no consumer campaign"
+      },
+      "to": {
+        "it": "avviata quest'anno",
+        "en": "started this year"
+      },
+      "note": {
+        "it": "Le ricette crescono del 43%.",
+        "en": "Prescriptions are up 43%."
+      }
+    },
+    {
+      "topic": {
+        "it": "Risparmi dall'acquisto di Sage",
+        "en": "Savings from the Sage purchase"
+      },
+      "from": {
+        "it": "obiettivo di 200 milioni di dollari",
+        "en": "a $200 million target"
+      },
+      "to": {
+        "it": "raggiunto",
+        "en": "reached"
+      },
+      "note": {
+        "it": "Per questo si fida dell'obiettivo su Indivior.",
+        "en": "That is why it trusts the Indivior target."
+      }
+    }
+  ],
+  "dictionary": {
+    "w": 4029,
+    "p": 84,
+    "n": 26,
+    "u": 32
+  },
+  "file": "SUPN_2026Q3.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}

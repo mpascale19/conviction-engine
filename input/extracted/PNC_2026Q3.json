@@ -1,0 +1,207 @@
+{
+  "ticker": "PNC",
+  "quarter": "T3 '26",
+  "call_date": "2026-10-15",
+  "tone": 81,
+  "tone_why": {
+    "it": "Clienti nuovi a un ritmo mai visto e prestiti molto sopra le attese di inizio anno: PNC guadagna 2,1 miliardi di dollari e 5,09 dollari per azione. Qualche ombra c'è: il margine di interesse scende al 2,94% e le commissioni dei mercati finanziari calano del 25% sul trimestre prima. Il tono è molto sicuro; per il capo lo slancio è «fantastico» e una grande acquisizione oggi rallenterebbe soltanto la trasformazione con l'IA. Ammette però che un freno agli investimenti sull'IA peserebbe sui prestiti.",
+    "en": "New clients at a pace never seen before and loans well above early-year expectations: PNC earns $2.1 billion and $5.09 a share. There are a few shadows: net interest margin slips to 2.94% and capital markets fees fall 25% from the previous quarter. The tone is very assured; the CEO calls momentum \"fantastic\" and says a big acquisition now would only slow its AI transformation. He admits, though, that a slowdown in AI investment would weigh on loans."
+  },
+  "guidance": [
+    {
+      "metric": {
+        "it": "Crescita dei prestiti 2026",
+        "en": "2026 loan growth"
+      },
+      "value": {
+        "it": "circa +13,5% in media",
+        "en": "up approximately 13.5% on average"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Margine di interesse in dollari 2026",
+        "en": "2026 net interest income"
+      },
+      "value": {
+        "it": "+15,5%",
+        "en": "up 15.5%"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Margine di interesse in dollari 2027",
+        "en": "2027 net interest income"
+      },
+      "value": {
+        "it": "1–1,1 miliardi di dollari in più del 2026",
+        "en": "$1–1.1 billion above 2026"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Margine di interesse percentuale T4 2026",
+        "en": "Q4 2026 net interest margin"
+      },
+      "value": {
+        "it": "3% o più",
+        "en": "3% or above"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Perdite su prestiti T4 2026",
+        "en": "Q4 2026 net charge-offs"
+      },
+      "value": {
+        "it": "circa 250 milioni di dollari",
+        "en": "approximately $250 million"
+      },
+      "direction": "prima"
+    }
+  ],
+  "qa": [
+    {
+      "question": {
+        "it": "Siete sicuri di superare il 3% di margine nel quarto trimestre?",
+        "en": "Are you sure of a margin above 3% in the fourth quarter?"
+      },
+      "answer_summary": {
+        "it": "Il capo non ne vuole parlare; il direttore finanziario conferma, «è solo un calcolo».",
+        "en": "The CEO will not discuss it; the CFO confirms, calling it \"just a calculation\"."
+      },
+      "directness": 3
+    },
+    {
+      "question": {
+        "it": "Quanto crescerà il margine di interesse nel 2027?",
+        "en": "How much will net interest income grow in 2027?"
+      },
+      "answer_summary": {
+        "it": "Concorda con gli analisti: 1–1,1 miliardi in più. Più precisione a gennaio.",
+        "en": "Agrees with analysts: $1–1.1 billion more. More precision in January."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "I tassi più alti frenano già i clienti?",
+        "en": "Are higher rates already slowing clients?"
+      },
+      "answer_summary": {
+        "it": "Non ancora, ma si aspetta che prima o poi succeda.",
+        "en": "Not yet, though he expects that they eventually will."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Quanta crescita dipende dagli investimenti sull'IA?",
+        "en": "How much growth depends on AI investment?"
+      },
+      "answer_summary": {
+        "it": "Non ha una stima precisa; se rallentano, frenano anche i prestiti.",
+        "en": "Has no accurate estimate; if they slow, loans would slow too."
+      },
+      "directness": 3
+    },
+    {
+      "question": {
+        "it": "Pensate a un'altra acquisizione?",
+        "en": "Are you considering another acquisition?"
+      },
+      "answer_summary": {
+        "it": "Non una grande: rallenterebbe la trasformazione dell'azienda.",
+        "en": "Not a big one: it would slow the company's transformation."
+      },
+      "directness": 5
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {
+        "it": "Margine di interesse",
+        "en": "Net interest margin"
+      },
+      "from": {
+        "it": "2,94%",
+        "en": "2.94%"
+      },
+      "to": {
+        "it": "3% o più nel quarto trimestre",
+        "en": "3% or above in the fourth quarter"
+      },
+      "note": {
+        "it": "I titoli vecchi si rinnovano a tassi più alti.",
+        "en": "Older securities are replaced at higher rates."
+      }
+    },
+    {
+      "topic": {
+        "it": "Prestiti agli studenti",
+        "en": "Student loans"
+      },
+      "from": {
+        "it": "nessuno nuovo dall'anno scorso",
+        "en": "no new ones since last year"
+      },
+      "to": {
+        "it": "tutto il portafoglio in vendita",
+        "en": "the whole portfolio up for sale"
+      },
+      "note": {
+        "it": "Costa 35 milioni di perdite nel trimestre.",
+        "en": "It adds $35 million of charge-offs in the quarter."
+      }
+    },
+    {
+      "topic": {
+        "it": "Intelligenza artificiale",
+        "en": "Artificial intelligence"
+      },
+      "from": {
+        "it": "dati e infrastrutture, già pronti",
+        "en": "data and infrastructure, already built"
+      },
+      "to": {
+        "it": "ripensare il lavoro con gli agenti",
+        "en": "re-engineering the work with agents"
+      },
+      "note": {
+        "it": "Ne parlerà quando ci saranno risultati.",
+        "en": "It will talk about it when there are results."
+      }
+    },
+    {
+      "topic": {
+        "it": "Espansione negli Stati Uniti",
+        "en": "U.S. expansion"
+      },
+      "from": {
+        "it": "mercati storici",
+        "en": "legacy markets"
+      },
+      "to": {
+        "it": "mercati nuovi, che crescono due o tre volte di più",
+        "en": "new markets, growing two to three times faster"
+      },
+      "note": {
+        "it": "Nei prestiti alle imprese locali valgono già di più.",
+        "en": "In local corporate loans they are already bigger."
+      }
+    }
+  ],
+  "dictionary": {
+    "w": 7582,
+    "p": 92,
+    "n": 60,
+    "u": 70
+  },
+  "file": "PNC_2026Q3.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}

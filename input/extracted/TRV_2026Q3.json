@@ -1,0 +1,196 @@
+{
+  "ticker": "TRV",
+  "quarter": "T3 '26",
+  "call_date": "2026-10-16",
+  "tone": 84,
+  "tone_why": {
+    "it": "Utile di 9,18 dollari per azione e rendimento del capitale al 22,1%: l'assicuratore Travelers definisce i suoi numeri «spettacolari». Danni e costi assorbono 86,8 centesimi per ogni dollaro di premi. Crescono le polizze per le imprese, +4%, e le garanzie per i costruttori, +21%; l'auto invece rallenta, perché i prezzi scendono. Il tono è sicuro e molto compiaciuto. I dirigenti però non danno un'indicazione di crescita per il 2027 e ricordano che le cause legali fanno salire i risarcimenti.",
+    "en": "Earnings of $9.18 a share and a return on equity of 22.1%: insurer Travelers calls its own \"spectacular numbers\". Claims and costs take 86.8 cents of every premium dollar. Business policies are growing, up 4%, as are guarantees for builders, up 21%; auto is slowing instead, because prices are falling. The tone is confident and very pleased. Management, however, gives no growth outlook for 2027 and notes that lawsuits keep pushing up claims."
+  },
+  "guidance": [
+    {
+      "metric": {
+        "it": "Interessi dagli investimenti nel quarto trimestre",
+        "en": "Fourth-quarter investment income"
+      },
+      "value": {
+        "it": "circa 875 milioni di dollari, poco più di prima",
+        "en": "approximately $875 million, up slightly from before"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Interessi dagli investimenti 2027",
+        "en": "2027 investment income"
+      },
+      "value": {
+        "it": "da 875 milioni nel primo trimestre a 965 nel quarto",
+        "en": "from $875 million in the first quarter to $965 million in the fourth"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Utile dall'attività assicurativa",
+        "en": "Underlying underwriting income"
+      },
+      "value": {
+        "it": "vicino ai livelli attuali anche nel 2027",
+        "en": "near current levels in 2027 too"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Premi netti dopo la nuova riassicurazione informatica",
+        "en": "Net premiums after new cyber reinsurance"
+      },
+      "value": {
+        "it": "165 milioni in meno nel quarto trimestre, utile quasi invariato",
+        "en": "$165 million lower in the fourth quarter, little effect on earnings"
+      },
+      "direction": "prima"
+    }
+  ],
+  "qa": [
+    {
+      "question": {
+        "it": "L'utile assicurativo può restare così alto nel 2027?",
+        "en": "Can underwriting income stay this high in 2027?"
+      },
+      "answer_summary": {
+        "it": "Sì: un po' più su o più giù, ma su questi livelli.",
+        "en": "Yes: a little higher or lower, but around these levels."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Gli assistenti IA toglieranno lavoro agli agenti?",
+        "en": "Will AI assistants take business from agents?"
+      },
+      "answer_summary": {
+        "it": "È presto e i volumi sono minimi; comunque si dice pronta.",
+        "en": "It is early and volumes are minor; either way it is prepared."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Quali polizze fanno rallentare i prezzi?",
+        "en": "Which lines are slowing price growth?"
+      },
+      "answer_summary": {
+        "it": "Non le elenca: parla di mercato «stabile» e ordinato.",
+        "en": "Does not list them: calls the market \"stable\" and orderly."
+      },
+      "directness": 3
+    },
+    {
+      "question": {
+        "it": "Quanto cresceranno le polizze per le imprese nel 2027?",
+        "en": "How much will business policies grow in 2027?"
+      },
+      "answer_summary": {
+        "it": "Nessuna indicazione, solo ottimismo.",
+        "en": "No outlook, only optimism."
+      },
+      "directness": 2
+    },
+    {
+      "question": {
+        "it": "Userete i risparmi dell'IA per abbassare i prezzi?",
+        "en": "Will you use AI savings to cut prices?"
+      },
+      "answer_summary": {
+        "it": "Può farlo, se non tocca gli obiettivi di rendimento.",
+        "en": "It may, provided its return goals are not affected."
+      },
+      "directness": 4
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {
+        "it": "Attività in Canada",
+        "en": "Canadian business"
+      },
+      "from": {
+        "it": "di proprietà",
+        "en": "owned"
+      },
+      "to": {
+        "it": "venduta a inizio 2026",
+        "en": "sold at the beginning of 2026"
+      },
+      "note": {
+        "it": "Senza, i premi crescono comunque.",
+        "en": "Premiums are growing even without it."
+      }
+    },
+    {
+      "topic": {
+        "it": "Reddito trimestrale dagli investimenti",
+        "en": "Quarterly investment income"
+      },
+      "from": {
+        "it": "sotto i 900 milioni di dollari",
+        "en": "below $900 million"
+      },
+      "to": {
+        "it": "908 milioni",
+        "en": "$908 million"
+      },
+      "note": {
+        "it": "Mai così alto.",
+        "en": "The highest ever."
+      }
+    },
+    {
+      "topic": {
+        "it": "Perdite non realizzate sui titoli",
+        "en": "Unrealized losses on securities"
+      },
+      "from": {
+        "it": "2 miliardi di dollari a giugno",
+        "en": "$2 billion at June 30"
+      },
+      "to": {
+        "it": "6,4 miliardi a settembre",
+        "en": "$6.4 billion at September 30"
+      },
+      "note": {
+        "it": "Effetto dei tassi: di solito li tiene fino a scadenza.",
+        "en": "Due to rates: it generally holds them to maturity."
+      }
+    },
+    {
+      "topic": {
+        "it": "Rischi informatici",
+        "en": "Cyber risk"
+      },
+      "from": {
+        "it": "quota minore passata ai riassicuratori",
+        "en": "a smaller share passed to reinsurers"
+      },
+      "to": {
+        "it": "quota maggiore dal 1° ottobre",
+        "en": "a larger share from October 1"
+      },
+      "note": {
+        "it": "Quasi tutte le polizze coprono al massimo 1 milione.",
+        "en": "Most policies cover $1 million or less."
+      }
+    }
+  ],
+  "dictionary": {
+    "w": 8888,
+    "p": 247,
+    "n": 117,
+    "u": 76
+  },
+  "file": "TRV_2026Q3.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}

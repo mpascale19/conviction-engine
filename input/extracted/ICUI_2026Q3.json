@@ -1,0 +1,207 @@
+{
+  "ticker": "ICUI",
+  "quarter": "T3 '26",
+  "call_date": "2026-11-05",
+  "tone": 75,
+  "tone_why": {
+    "it": "Pompe e materiali per flebo a livelli record e utile per azione +20%, a 2,44 dollari: questo fornitore di ospedali punta ora alla parte alta della guida 2026. Unire i magazzini ereditati da Smiths ha però creato intoppi e le vendite dei prodotti meno pregiati calano del 10%. Il capo ne parla senza giri di parole e li considera quasi risolti. Il tono è concreto e soddisfatto: «è un buon punto in cui trovarsi», dice.",
+    "en": "Record pumps and infusion supplies and EPS up 20%, to $2.44: this hospital supplier now aims for the higher end of its 2026 guidance. Merging the warehouses inherited from Smiths, though, caused some bumps, and sales of its less valuable products fall 10%. The CEO is plain about it and considers it mostly solved. The tone is concrete and satisfied: \"it's a good place to be\", he says."
+  },
+  "guidance": [
+    {
+      "metric": {
+        "it": "EBITDA e utile per azione 2026",
+        "en": "2026 EBITDA and EPS"
+      },
+      "value": {
+        "it": "verso la parte alta di 415–435 milioni e 8,60–9 $",
+        "en": "toward the higher end of $415–435 million and $8.60–9"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Crescita delle pompe per infusione 2026",
+        "en": "2026 infusion systems growth"
+      },
+      "value": {
+        "it": "almeno vicina al 10%",
+        "en": "\"at least high single digits\""
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Vendite di prodotti per terapia intensiva 2026",
+        "en": "2026 Vital Care sales"
+      },
+      "value": {
+        "it": "in calo più di quanto detto prima",
+        "en": "a larger decrease than previously mentioned"
+      },
+      "direction": "ridotta"
+    },
+    {
+      "metric": {
+        "it": "Crescita dei materiali di consumo 2026",
+        "en": "2026 consumables growth"
+      },
+      "value": {
+        "it": "circa 5%",
+        "en": "mid-single digits"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Margine lordo a fine 2027",
+        "en": "Gross margin at the end of 2027"
+      },
+      "value": {
+        "it": "43%",
+        "en": "43%"
+      },
+      "direction": "confermata"
+    }
+  ],
+  "qa": [
+    {
+      "question": {
+        "it": "Il riordino dei magazzini ha pesato su ricavi o utili?",
+        "en": "Did the warehouse consolidation hurt revenue or profit?"
+      },
+      "answer_summary": {
+        "it": "Sul totale no: più pompe e meno prodotti per terapia intensiva.",
+        "en": "Not on a net basis: more infusion products, fewer Vital Care ones."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Si vede già il ricambio delle vecchie pompe?",
+        "en": "Is the replacement of old pumps visible yet?"
+      },
+      "answer_summary": {
+        "it": "È ancora agli inizi: arriverà fra il 2027 e il 2029.",
+        "en": "Still early days: it is a 2027, 2028 and 2029 dynamic."
+      },
+      "directness": 5
+    },
+    {
+      "question": {
+        "it": "Potete superare il 43% di margine lordo, o arrivarci prima?",
+        "en": "Can you beat a 43% gross margin, or get there sooner?"
+      },
+      "answer_summary": {
+        "it": "Non anticipa i tempi; il dopo si vedrà.",
+        "en": "Will not bring it forward; what comes after remains to be seen."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Con questi costi il margine crescerà anche nel 2027?",
+        "en": "With these costs, will the margin still grow in 2027?"
+      },
+      "answer_summary": {
+        "it": "Ci prova, ma i dazi sono un'incognita: dettagli a febbraio.",
+        "en": "It will try, but tariffs are an unknown: details in February."
+      },
+      "directness": 3
+    },
+    {
+      "question": {
+        "it": "Senza rincari avreste alzato di più la guida?",
+        "en": "Without inflation, would you have raised guidance further?"
+      },
+      "answer_summary": {
+        "it": "Non lo dice; il cambio ha pesato, i dazi meno del previsto.",
+        "en": "Does not say; currency hurt, tariffs were lighter than planned."
+      },
+      "directness": 3
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {
+        "it": "Magazzini",
+        "en": "Warehouses"
+      },
+      "from": {
+        "it": "due reti separate, ICU e Smiths",
+        "en": "two separate networks, ICU and Smiths"
+      },
+      "to": {
+        "it": "una sola, con qualche intoppo",
+        "en": "a single one, with some bumps"
+      },
+      "note": {
+        "it": "Nel quarto trimestre dovrebbe tornare quasi tutto a posto.",
+        "en": "Most of it should be fixed in the fourth quarter."
+      }
+    },
+    {
+      "topic": {
+        "it": "Debito",
+        "en": "Debt"
+      },
+      "from": {
+        "it": "sopra l'obiettivo",
+        "en": "above target"
+      },
+      "to": {
+        "it": "2 volte l'EBITDA, obiettivo raggiunto",
+        "en": "2x EBITDA, target reached"
+      },
+      "note": {
+        "it": "Ora può valutare se restituire capitale ai soci.",
+        "en": "It can now weigh returning capital to shareholders."
+      }
+    },
+    {
+      "topic": {
+        "it": "Margine lordo",
+        "en": "Gross margin"
+      },
+      "from": {
+        "it": "41% nel secondo trimestre",
+        "en": "41% in the second quarter"
+      },
+      "to": {
+        "it": "42%",
+        "en": "42%"
+      },
+      "note": {
+        "it": "Anni fa era al 36%.",
+        "en": "It once stood at 36%."
+      }
+    },
+    {
+      "topic": {
+        "it": "Nuova pompa a siringa",
+        "en": "New syringe pump"
+      },
+      "from": {
+        "it": "richiesti altri test",
+        "en": "more testing requested"
+      },
+      "to": {
+        "it": "nuova domanda alle autorità entro poche settimane",
+        "en": "a new filing within a few weeks"
+      },
+      "note": {
+        "it": "La versione portatile arriverà un paio di mesi dopo.",
+        "en": "The ambulatory one will follow a couple of months later."
+      }
+    }
+  ],
+  "dictionary": {
+    "w": 6621,
+    "p": 110,
+    "n": 53,
+    "u": 76
+  },
+  "file": "ICUI_2026Q3.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}
