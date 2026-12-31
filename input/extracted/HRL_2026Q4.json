@@ -1,0 +1,207 @@
+{
+  "ticker": "HRL",
+  "quarter": "T4 '26 (anno fiscale)",
+  "call_date": "2026-12-03",
+  "tone": 56,
+  "tone_why": {
+    "it": "Anno chiuso sotto le attese: nell'ultimo trimestre le vendite, a parità di perimetro, calano dell'1,5%, e l'utile per azione dell'anno, 1,44 dollari, manca la previsione. Il 2027 parte in salita: fra 1,32 e 1,42 dollari. Il capo è franco: il 2026 è andato «meglio, ma non benissimo», e il problema sono i prodotti venduti nei supermercati. Promette un rilancio con molta più pubblicità, che darà frutti solo nella seconda metà dell'anno.",
+    "en": "The year closes below expectations: in the last quarter organic sales fell 1.5%, and full-year EPS of $1.44 missed the guidance. 2027 starts uphill: between $1.32 and $1.42. The CEO is frank: 2026 was \"better, but it wasn't great\", and the trouble lies with products sold in supermarkets. He promises a relaunch with much more advertising, which will pay off only in the second half of the year."
+  },
+  "guidance": [
+    {
+      "metric": {
+        "it": "Utile per azione rettificato 2027",
+        "en": "2027 adjusted EPS"
+      },
+      "value": {
+        "it": "1,32–1,42 $ (1,44 nel 2026)",
+        "en": "$1.32–1.42 ($1.44 in 2026)"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Crescita organica dei ricavi 2027",
+        "en": "2027 organic revenue growth"
+      },
+      "value": {
+        "it": "0–3%",
+        "en": "0–3%"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Utile operativo rettificato 2027",
+        "en": "2027 adjusted operating income"
+      },
+      "value": {
+        "it": "da −2% a +4%",
+        "en": "−2% to +4%"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Margine lordo 2027",
+        "en": "2027 gross margin"
+      },
+      "value": {
+        "it": "simile al 2026",
+        "en": "similar to 2026"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Effetto dell'acquisto di Brakebush sull'utile",
+        "en": "Effect of the Brakebush purchase on earnings"
+      },
+      "value": {
+        "it": "negativo nel 2027, positivo dal 2028",
+        "en": "negative in 2027, positive from 2028"
+      },
+      "direction": "confermata"
+    }
+  ],
+  "qa": [
+    {
+      "question": {
+        "it": "Che cosa è successo nei supermercati, e perché credervi sul 2027?",
+        "en": "What happened in supermarkets, and why believe you on 2027?"
+      },
+      "answer_summary": {
+        "it": "Ammette che il problema dura da anni. Conta sui marchi più forti, su prodotti nuovi e su una nuova dirigenza.",
+        "en": "He admits the problem is years old. He counts on the strongest brands, new products and new leaders."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Quanto spenderete in più in pubblicità?",
+        "en": "How much more will you spend on advertising?"
+      },
+      "answer_summary": {
+        "it": "Parla di un aumento significativo, ma la cifra non la dà.",
+        "en": "He speaks of a significant step-up, but gives no figure."
+      },
+      "directness": 2
+    },
+    {
+      "question": {
+        "it": "Il maiale costa meno: perché i margini non salgono?",
+        "en": "Pork costs less: why don't margins rise?"
+      },
+      "answer_summary": {
+        "it": "Trasporti, imballaggi e altre materie prime mangiano il beneficio, che non durerà tutto l'anno.",
+        "en": "Freight, packaging and other inputs eat up the benefit, which will not last all year."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Quanto peserà Brakebush sull'utile del 2027?",
+        "en": "How much will Brakebush weigh on 2027 earnings?"
+      },
+      "answer_summary": {
+        "it": "Il totale non lo dice; indica solo 6 centesimi per azione di interessi in più.",
+        "en": "He does not give the total; only 6 cents a share of extra interest."
+      },
+      "directness": 2
+    },
+    {
+      "question": {
+        "it": "Le vendite ai ristoranti possono continuare a crescere?",
+        "en": "Can sales to restaurants keep growing?"
+      },
+      "answer_summary": {
+        "it": "Sì, anche se il settore soffre. Nel breve i prezzi più bassi della carne frenano i ricavi.",
+        "en": "Yes, even with the industry struggling. In the short run, cheaper meat holds revenue back."
+      },
+      "directness": 5
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {
+        "it": "Utile per azione 2026",
+        "en": "2026 EPS"
+      },
+      "from": {
+        "it": "1,45–1,51 $, previsti ad agosto",
+        "en": "$1.45–1.51 forecast in August"
+      },
+      "to": {
+        "it": "1,44 $",
+        "en": "$1.44"
+      },
+      "note": {
+        "it": "Consumi più deboli e trasporti più cari del previsto.",
+        "en": "Weaker consumers and costlier freight than expected."
+      }
+    },
+    {
+      "topic": {
+        "it": "Volumi nei supermercati",
+        "en": "Supermarket volumes"
+      },
+      "from": {
+        "it": "un calo già messo in conto",
+        "en": "a decline already factored in"
+      },
+      "to": {
+        "it": "circa −7%, più del previsto",
+        "en": "about −7%, more than expected"
+      },
+      "note": {
+        "it": "Circa due terzi del calo erano attesi; il resto è arrivato a fine trimestre.",
+        "en": "About two-thirds of the drop was expected; the rest came late in the quarter."
+      }
+    },
+    {
+      "topic": {
+        "it": "Interessi sul debito",
+        "en": "Interest expense"
+      },
+      "from": {
+        "it": "circa 80 milioni di dollari nel 2026",
+        "en": "about $80 million in 2026"
+      },
+      "to": {
+        "it": "115–120 milioni nel 2027",
+        "en": "$115–120 million in 2027"
+      },
+      "note": {
+        "it": "Finanziano Brakebush, che produce pollo pronto per i ristoranti.",
+        "en": "They fund Brakebush, which makes ready chicken for restaurants."
+      }
+    },
+    {
+      "topic": {
+        "it": "Prezzi",
+        "en": "Prices"
+      },
+      "from": {
+        "it": "aumenti su larga scala a inizio 2026",
+        "en": "broad increases early in 2026"
+      },
+      "to": {
+        "it": "nessun aumento generale annunciato",
+        "en": "no broad increase announced"
+      },
+      "note": {
+        "it": "Con i consumatori sotto pressione, preferisce tagliare i costi.",
+        "en": "With consumers under strain, it would rather cut costs."
+      }
+    }
+  ],
+  "dictionary": {
+    "w": 10980,
+    "p": 227,
+    "n": 100,
+    "u": 96
+  },
+  "file": "HRL_2026Q4.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}

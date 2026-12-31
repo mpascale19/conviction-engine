@@ -1,0 +1,196 @@
+{
+  "ticker": "RBA",
+  "quarter": "T3 '26",
+  "call_date": "2026-11-09",
+  "tone": 75,
+  "tone_why": {
+    "it": "Il valore dei beni venduti sulle sue aste sale del 20% a 4,7 miliardi di dollari, e l'azienda alza le previsioni dell'anno. Crescono sia le auto sia i macchinari. Su ogni vendita, però, RB Global incassa una percentuale più bassa: è voluto, spiega, per attirare più volumi. Il tono è sicuro e ordinato. Si irrigidisce solo sulle domande su un rapporto americano dedicato alle transazioni sospette: «se avessimo qualcosa da comunicare, lo comunicheremmo».",
+    "en": "The value of goods sold at its auctions rises 20% to $4.7 billion, and the company raises its yearly outlook. Both cars and machinery grow. On each sale, though, RB Global keeps a smaller percentage: this is deliberate, it explains, to attract more volume. The tone is sure and orderly. It stiffens only on questions about a US report on suspicious transactions: \"if we had anything to disclose, we would disclose it\"."
+  },
+  "guidance": [
+    {
+      "metric": {
+        "it": "Crescita del valore venduto 2026",
+        "en": "2026 growth in value sold"
+      },
+      "value": {
+        "it": "14–15%",
+        "en": "14–15%"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Crescita dell'utile lordo operativo (EBITDA) 2026",
+        "en": "2026 growth in core profit (EBITDA)"
+      },
+      "value": {
+        "it": "9,7% a metà della fascia",
+        "en": "9.7% at the midpoint"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Percentuale incassata sulle vendite, quarto trimestre",
+        "en": "Share kept on sales, fourth quarter"
+      },
+      "value": {
+        "it": "simile al 19,8% del terzo",
+        "en": "similar to the third quarter's 19.8%"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Tariffe delle aziende comprate",
+        "en": "Fees at acquired companies"
+      },
+      "value": {
+        "it": "da allineare a quelle del gruppo, in più anni",
+        "en": "to be aligned with the group's over several years"
+      },
+      "direction": "prima"
+    }
+  ],
+  "qa": [
+    {
+      "question": {
+        "it": "Da dove viene tanta crescita?",
+        "en": "Where does so much growth come from?"
+      },
+      "answer_summary": {
+        "it": "Un po' da tutto: quote di mercato, nuovi beni sulla piattaforma e prezzi più alti. Non dà le proporzioni.",
+        "en": "A bit of everything: market share, new goods on the platform and higher prices. No breakdown."
+      },
+      "directness": 3
+    },
+    {
+      "question": {
+        "it": "Che cosa fate contro le transazioni sospette?",
+        "en": "What do you do against suspicious transactions?"
+      },
+      "answer_summary": {
+        "it": "Lo descrive come un lavoro senza fine e dice che molti buchi sono stati chiusi. Nessun esempio.",
+        "en": "He describes it as endless work and says many holes have been closed. No examples."
+      },
+      "directness": 2
+    },
+    {
+      "question": {
+        "it": "Ci sono indagini sull'azienda?",
+        "en": "Is the company under investigation?"
+      },
+      "answer_summary": {
+        "it": "Rimanda ai documenti ufficiali, dove, dice, non compare nulla.",
+        "en": "He points to the official disclosures, where, he says, nothing appears."
+      },
+      "directness": 3
+    },
+    {
+      "question": {
+        "it": "I volumi di auto crescono meno di prima: perché?",
+        "en": "Car volumes are growing less than before: why?"
+      },
+      "answer_summary": {
+        "it": "Si dichiara soddisfatto e parla di quote guadagnate; la causa non la spiega.",
+        "en": "He says he is happy and speaks of share gains; he does not explain the cause."
+      },
+      "directness": 2
+    },
+    {
+      "question": {
+        "it": "Che cosa vi dicono i grandi clienti sul 2027?",
+        "en": "What are large customers telling you about 2027?"
+      },
+      "answer_summary": {
+        "it": "Nessun commento sul 2027.",
+        "en": "No comment on 2027."
+      },
+      "directness": 1
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {
+        "it": "Percentuale incassata su ogni vendita",
+        "en": "Share kept on each sale"
+      },
+      "from": {
+        "it": "186 centesimi di punto in più, un anno fa",
+        "en": "186 basis points higher a year ago"
+      },
+      "to": {
+        "it": "19,8%",
+        "en": "19.8%"
+      },
+      "note": {
+        "it": "130 di quei 186 vengono da scelte: contratti pubblici, acquisizioni, immobili.",
+        "en": "130 of those 186 come from choices: government contracts, acquisitions, real estate."
+      }
+    },
+    {
+      "topic": {
+        "it": "Come si compra su rbauction.com",
+        "en": "How to buy on rbauction.com"
+      },
+      "from": {
+        "it": "all'asta; a prezzo fisso solo su IronPlanet",
+        "en": "at auction; fixed price only on IronPlanet"
+      },
+      "to": {
+        "it": "anche a prezzo fisso o trattando",
+        "en": "also at a fixed price or by making an offer"
+      },
+      "note": {
+        "it": "È la prima tappa del mercato unico promesso da tempo.",
+        "en": "It is a first milestone of its planned single marketplace."
+      }
+    },
+    {
+      "topic": {
+        "it": "Auto vendute",
+        "en": "Cars sold"
+      },
+      "from": {
+        "it": "+10,6% nel secondo trimestre",
+        "en": "up 10.6% in the second quarter"
+      },
+      "to": {
+        "it": "+8,4%",
+        "en": "up 8.4%"
+      },
+      "note": {
+        "it": "Rallentano anche se il contratto col governo americano ora pesa per intero.",
+        "en": "Slower even though the US government contract now counts in full."
+      }
+    },
+    {
+      "topic": {
+        "it": "Contratti con prezzo garantito al venditore",
+        "en": "Contracts with a price guaranteed to the seller"
+      },
+      "from": {
+        "it": "il livello di un anno fa",
+        "en": "the level of a year ago"
+      },
+      "to": {
+        "it": "+61%",
+        "en": "up 61%"
+      },
+      "note": {
+        "it": "Il rischio passa a RB Global; per l'azienda non è una tendenza.",
+        "en": "The risk moves to RB Global; the company sees nothing systemic."
+      }
+    }
+  ],
+  "dictionary": {
+    "w": 4889,
+    "p": 88,
+    "n": 60,
+    "u": 52
+  },
+  "file": "RBA_2026Q3.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}

@@ -1,0 +1,196 @@
+{
+  "ticker": "STZ",
+  "quarter": "T2 '27 (anno fiscale)",
+  "call_date": "2026-10-06",
+  "tone": 74,
+  "tone_why": {
+    "it": "Risultati sopra le attese e previsioni confermate: se la tendenza di settembre continua, l'utile per azione finirà nella parte alta della fascia, 11,20–11,90 dollari. Constellation vende in America le birre Modelo, Corona e Pacifico, e dice di essere l'azienda di alcolici che guadagna più quote. Il nuovo capo è entusiasta dei marchi, ma franco su Corona: è la birra più amata, eppure non rende quanto dovrebbe. Per questo spende di più in pubblicità.",
+    "en": "Results above expectations and guidance confirmed: if September's trend continues, EPS will land at the high end of the range, $11.20–11.90. Constellation sells Modelo, Corona and Pacifico beers in the United States and says it is gaining more share than any other alcohol company. The new CEO is enthusiastic about the brands, but frank about Corona: it is the most-loved beer, yet it does not perform as it should. That is why the company is spending more on marketing."
+  },
+  "guidance": [
+    {
+      "metric": {
+        "it": "Utile per azione, anno fiscale 2027",
+        "en": "Fiscal 2027 EPS"
+      },
+      "value": {
+        "it": "11,20–11,90 $, verso la parte alta se settembre continua",
+        "en": "$11.20–11.90, toward the high end if September continues"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Margine operativo della birra, secondo semestre",
+        "en": "Beer operating margin, second half"
+      },
+      "value": {
+        "it": "34,5–35,5%",
+        "en": "34.5–35.5%"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Aumenti di prezzo, anno fiscale 2027",
+        "en": "Fiscal 2027 price increases"
+      },
+      "value": {
+        "it": "nella parte bassa della fascia 1–2%",
+        "en": "at the low end of the 1–2% range"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Consegne ai distributori, secondo semestre",
+        "en": "Shipments to distributors, second half"
+      },
+      "value": {
+        "it": "normali, in linea con le vendite reali",
+        "en": "normal, in line with actual sales"
+      },
+      "direction": "prima"
+    }
+  ],
+  "qa": [
+    {
+      "question": {
+        "it": "Che cosa serve per arrivare alla parte alta delle previsioni?",
+        "en": "What does it take to reach the high end of guidance?"
+      },
+      "answer_summary": {
+        "it": "Che settembre continui. Per finire nella parte bassa ci vorrebbe una vera inversione.",
+        "en": "For September to continue. Ending at the low end would take a real reversal."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Avete consegnato più di quanto si è venduto: ora frenerete?",
+        "en": "You shipped more than was sold: will you slow down now?"
+      },
+      "answer_summary": {
+        "it": "No: i magazzini erano troppo vuoti e sono ancora sotto la media storica.",
+        "en": "No: warehouses were too empty and are still below the historical average."
+      },
+      "directness": 5
+    },
+    {
+      "question": {
+        "it": "Dove si vede il miglioramento di settembre? Nei dati di mercato non c'è.",
+        "en": "Where is September's improvement? Market data don't show it."
+      },
+      "answer_summary": {
+        "it": "Dappertutto, risponde, e soprattutto nei grandi club d'acquisto. Cifre non ne dà.",
+        "en": "Everywhere, he answers, and especially in warehouse clubs. He gives no figures."
+      },
+      "directness": 3
+    },
+    {
+      "question": {
+        "it": "I margini reggeranno anche l'anno prossimo?",
+        "en": "Will margins hold next year too?"
+      },
+      "answer_summary": {
+        "it": "Quest'anno i costi sono coperti per circa il 90%. Dal 2028 il birrificio di Veracruz toglierà circa 90 centesimi di punto l'anno.",
+        "en": "This year costs are about 90% hedged. From 2028 the Veracruz brewery will take away about 90 basis points a year."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Perché Corona non cresce, se tutti la amano?",
+        "en": "Why isn't Corona growing, if everyone loves it?"
+      },
+      "answer_summary": {
+        "it": "È la sfida che ha dato alla squadra: riportarla in spiaggia, nella musica e nello sport, con formati più mirati.",
+        "en": "It is the challenge he set the team: bring it back to beaches, music and sport, with better-aimed pack sizes."
+      },
+      "directness": 4
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {
+        "it": "Scorte presso i distributori",
+        "en": "Distributor inventories"
+      },
+      "from": {
+        "it": "troppo basse a inizio anno fiscale",
+        "en": "too low at the start of the fiscal year"
+      },
+      "to": {
+        "it": "in ottima posizione",
+        "en": "in a great position"
+      },
+      "note": {
+        "it": "Restano comunque sotto la media storica.",
+        "en": "They are still below the historical average."
+      }
+    },
+    {
+      "topic": {
+        "it": "Nuovo birrificio di Veracruz",
+        "en": "New Veracruz brewery"
+      },
+      "from": {
+        "it": "apertura attesa quest'anno fiscale",
+        "en": "opening expected this fiscal year"
+      },
+      "to": {
+        "it": "a inizio anno fiscale 2028",
+        "en": "at the start of fiscal 2028"
+      },
+      "note": {
+        "it": "È pronto circa all'85%: mancano impianti e strade.",
+        "en": "It is about 85% done: utilities and roads are missing."
+      }
+    },
+    {
+      "topic": {
+        "it": "Spesa in pubblicità",
+        "en": "Marketing spending"
+      },
+      "from": {
+        "it": "un po' troppo bassa negli ultimi due anni",
+        "en": "a bit too low over the last couple of years"
+      },
+      "to": {
+        "it": "circa 10% delle vendite nel secondo semestre",
+        "en": "about 10% of sales in the second half"
+      },
+      "note": {
+        "it": "Più di 11% nel terzo trimestre, con baseball e football universitario.",
+        "en": "More than 11% in the third quarter, with baseball and college football."
+      }
+    },
+    {
+      "topic": {
+        "it": "Bevande alcoliche pronte",
+        "en": "Ready-to-drink cocktails"
+      },
+      "from": {
+        "it": "catalogo concentrato sulla birra",
+        "en": "a portfolio focused on beer"
+      },
+      "to": {
+        "it": "acquisto di SpikedAde, limonata con vodka",
+        "en": "purchase of SpikedAde, lemonade with vodka"
+      },
+      "note": {
+        "it": "Un acquisto piccolo: quest'anno venderà quasi 2 milioni di casse.",
+        "en": "A small deal: it will sell close to 2 million cases this year."
+      }
+    }
+  ],
+  "dictionary": {
+    "w": 8165,
+    "p": 138,
+    "n": 42,
+    "u": 52
+  },
+  "file": "STZ_2027Q2.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}

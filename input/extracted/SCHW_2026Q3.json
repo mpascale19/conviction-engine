@@ -1,0 +1,207 @@
+{
+  "ticker": "SCHW",
+  "quarter": "T3 '26",
+  "call_date": "2026-10-15",
+  "tone": 82,
+  "tone_why": {
+    "it": "Ricavi record a 7,2 miliardi di dollari, +17%, e utile per azione rettificato +29%. Nel trimestre i clienti hanno portato 190 miliardi di nuovi risparmi. Il tono è trionfante: «stiamo vincendo», dice il capo, con un modello molto difficile da copiare. Fra le righe c'è però una frenata: ricavi e margine d'interesse dell'anno arriveranno verso la parte bassa delle previsioni, perché i prestiti crescono più in fretta dei depositi.",
+    "en": "Record revenue of $7.2 billion, up 17%, and adjusted EPS up 29%. In the quarter clients brought in $190 billion of new savings. The tone is triumphant: \"we are winning today\", says the CEO, with a model that is very hard to copy. Between the lines, though, there is a slowdown: the year's revenue and interest margin will land toward the low end of the forecast ranges, because loans are growing faster than deposits."
+  },
+  "guidance": [
+    {
+      "metric": {
+        "it": "Crescita dei ricavi 2026",
+        "en": "2026 revenue growth"
+      },
+      "value": {
+        "it": "verso la parte bassa della previsione estiva",
+        "en": "toward the low end of the summer range"
+      },
+      "direction": "ridotta"
+    },
+    {
+      "metric": {
+        "it": "Margine d'interesse 2026",
+        "en": "2026 net interest margin"
+      },
+      "value": {
+        "it": "verso la parte bassa della previsione estiva",
+        "en": "toward the low end of the summer range"
+      },
+      "direction": "ridotta"
+    },
+    {
+      "metric": {
+        "it": "Crescita dei ricavi meno crescita dei costi, 2026",
+        "en": "Revenue growth minus cost growth, 2026"
+      },
+      "value": {
+        "it": "circa 800 centesimi di punto, il doppio di quanto atteso a inizio anno",
+        "en": "about 800 basis points, double what was expected at the start of the year"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Margine d'interesse nel quarto trimestre",
+        "en": "Fourth-quarter net interest margin"
+      },
+      "value": {
+        "it": "25–30 centesimi di punto più di un anno prima",
+        "en": "25–30 basis points above a year earlier"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Margine d'interesse 2027",
+        "en": "2027 net interest margin"
+      },
+      "value": {
+        "it": "in ulteriore aumento",
+        "en": "rising further"
+      },
+      "direction": "prima"
+    }
+  ],
+  "qa": [
+    {
+      "question": {
+        "it": "L'IA vi porta ricavi, e potrà operare per i clienti?",
+        "en": "Does AI bring you revenue, and will it act for clients?"
+      },
+      "answer_summary": {
+        "it": "Sì: più scambi e più consulenza. Può collegarsi solo da canali controllati, e non può spostare denaro.",
+        "en": "Yes: more trading and more advice. It can connect only through controlled channels, and cannot move money."
+      },
+      "directness": 5
+    },
+    {
+      "question": {
+        "it": "Perché la liquidità dei clienti cala, se arrivano tanti risparmi?",
+        "en": "Why is client cash falling if so many savings come in?"
+      },
+      "answer_summary": {
+        "it": "I clienti l'hanno investita, anche in nuove quotazioni in borsa. A fine anno, dice, di solito risale.",
+        "en": "Clients invested it, also in new stock listings. It usually picks up toward year-end, he says."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Ricomprerete più azioni proprie?",
+        "en": "Will you buy back more shares?"
+      },
+      "answer_summary": {
+        "it": "Prima viene la crescita dei prestiti. Lo spazio per i soci c'è, ma il ritmo non lo dice.",
+        "en": "Growth in lending comes first. There is room for shareholders, but he gives no pace."
+      },
+      "directness": 3
+    },
+    {
+      "question": {
+        "it": "Avete frenato le strategie fiscali long/short: che effetti vedete?",
+        "en": "You slowed the long/short tax strategies: what effects do you see?"
+      },
+      "answer_summary": {
+        "it": "Il freno, da metà settembre, serve a reggerne la crescita. Sui nuovi risparmi non vede effetti.",
+        "en": "The brake, since mid-September, is there to handle their growth. He sees no effect on new savings."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Cambierete il modo di guadagnare sulla liquidità dei clienti?",
+        "en": "Will you change how you earn on client cash?"
+      },
+      "answer_summary": {
+        "it": "No. I ricavi nuovi verranno da fondi, cripto e contratti sugli eventi finanziari.",
+        "en": "No. New revenue will come from funds, crypto and contracts on financial events."
+      },
+      "directness": 4
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {
+        "it": "Prestiti ai clienti",
+        "en": "Loans to clients"
+      },
+      "from": {
+        "it": "meno del portafoglio di titoli",
+        "en": "smaller than the securities portfolio"
+      },
+      "to": {
+        "it": "più del portafoglio di titoli",
+        "en": "larger than the securities portfolio"
+      },
+      "note": {
+        "it": "Rendono di più, ma crescono più dei depositi e chiedono altri fondi.",
+        "en": "They earn more, but they outpace deposits and need other funding."
+      }
+    },
+    {
+      "topic": {
+        "it": "Clienti che operano con un'IA collegata",
+        "en": "Clients trading through a connected AI"
+      },
+      "from": {
+        "it": "la metà, circa sei mesi fa",
+        "en": "half as many about six months ago"
+      },
+      "to": {
+        "it": "raddoppiati",
+        "en": "doubled"
+      },
+      "note": {
+        "it": "Tengono più liquidità degli altri clienti attivi, il contrario di ciò che si temeva.",
+        "en": "They hold more cash than other active traders, the opposite of what was feared."
+      }
+    },
+    {
+      "topic": {
+        "it": "Strategie fiscali long/short",
+        "en": "Long/short tax strategies"
+      },
+      "from": {
+        "it": "crescita molto rapida",
+        "en": "very fast growth"
+      },
+      "to": {
+        "it": "frenate da metà settembre",
+        "en": "slowed since mid-September"
+      },
+      "note": {
+        "it": "Schwab prepara un prodotto suo, più facile da reggere.",
+        "en": "Schwab is preparing a product of its own, easier to sustain."
+      }
+    },
+    {
+      "topic": {
+        "it": "Nuovi risparmi dei clienti",
+        "en": "New client savings"
+      },
+      "from": {
+        "it": "il livello di un anno fa",
+        "en": "the level of a year ago"
+      },
+      "to": {
+        "it": "+38%, a 190 miliardi di dollari",
+        "en": "up 38%, to $190 billion"
+      },
+      "note": {
+        "it": "Crescono sia i privati sia i consulenti.",
+        "en": "Both individuals and advisors are growing."
+      }
+    }
+  ],
+  "dictionary": {
+    "w": 8998,
+    "p": 201,
+    "n": 50,
+    "u": 57
+  },
+  "file": "SCHW_2026Q3.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}

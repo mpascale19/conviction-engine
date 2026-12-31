@@ -1,0 +1,207 @@
+{
+  "ticker": "TWLO",
+  "quarter": "T3 '26",
+  "call_date": "2026-10-29",
+  "tone": 82,
+  "tone_why": {
+    "it": "Ricavi +20%, o +16% senza i costi che gli operatori telefonici le fanno girare ai clienti, e previsioni 2026 alzate. Per il 2027 promette almeno +10%, più dell'obiettivo dato agli investitori nel 2025. Twilio fa viaggiare messaggi e telefonate fra aziende e clienti, e vede nell'IA un «superciclo» appena iniziato. Il tono è molto ottimista, anche se la direttrice finanziaria ammette che i messaggi, il 60% dei ricavi, rallentano un poco.",
+    "en": "Revenue up 20%, or 16% without the carrier fees it passes on to customers, and 2026 guidance raised. For 2027 it promises at least 10% growth, more than the target given to investors in 2025. Twilio carries messages and calls between companies and their customers, and sees in AI a \"super cycle\" that has barely begun. The tone is very optimistic, even if the CFO admits that messaging, 60% of revenue, is slowing a little."
+  },
+  "guidance": [
+    {
+      "metric": {
+        "it": "Crescita organica dei ricavi 2026",
+        "en": "2026 organic revenue growth"
+      },
+      "value": {
+        "it": "15% (era 13–13,5%)",
+        "en": "15% (was 13–13.5%)"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Utile operativo rettificato 2026",
+        "en": "2026 adjusted operating income"
+      },
+      "value": {
+        "it": "1,19–1,2 miliardi di dollari (era 1,135–1,155)",
+        "en": "$1.19–1.2 billion (was $1.135–1.155 billion)"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Crescita organica dei ricavi 2027",
+        "en": "2027 organic revenue growth"
+      },
+      "value": {
+        "it": "almeno 10% (l'obiettivo del 2025 era 7–8%)",
+        "en": "at least 10% (the 2025 target was 7–8%)"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Utile operativo rettificato 2027",
+        "en": "2027 adjusted operating income"
+      },
+      "value": {
+        "it": "almeno 1,35 miliardi di dollari (era 1,23)",
+        "en": "at least $1.35 billion (was $1.23 billion)"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Crescita organica dei ricavi, quarto trimestre",
+        "en": "Fourth-quarter organic revenue growth"
+      },
+      "value": {
+        "it": "11–12%",
+        "en": "11–12%"
+      },
+      "direction": "prima"
+    }
+  ],
+  "qa": [
+    {
+      "question": {
+        "it": "Perché avete superato le attese meno di prima?",
+        "en": "Why did you beat expectations by less than before?"
+      },
+      "answer_summary": {
+        "it": "I messaggi sono passati dal 18% al 17% di crescita; tutto il resto ha tenuto il ritmo.",
+        "en": "Messaging growth went from 18% to 17%; everything else kept its pace."
+      },
+      "directness": 5
+    },
+    {
+      "question": {
+        "it": "Perché l'utile lordo non cresce più dei ricavi?",
+        "en": "Why doesn't gross profit grow faster than revenue?"
+      },
+      "answer_summary": {
+        "it": "Perché i messaggi, il 60% dei ricavi, rendono meno; e a fine anno costano di più i server.",
+        "en": "Because messaging, 60% of revenue, earns less; and hosting costs rise at year-end."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Quanto renderà il servizio che verifica gli agenti IA?",
+        "en": "How much will the service that verifies AI agents bring in?"
+      },
+      "answer_summary": {
+        "it": "Il modello di prezzo non c'è ancora; si aspetta un pagamento a consumo e margini più alti.",
+        "en": "There is no pricing model yet; he expects usage-based fees and higher margins."
+      },
+      "directness": 3
+    },
+    {
+      "question": {
+        "it": "La voce cresce per i volumi o per i servizi aggiuntivi?",
+        "en": "Is voice growing on volume or on add-on services?"
+      },
+      "answer_summary": {
+        "it": "Quasi alla pari: crescono i minuti, e cresce in fretta chi aggiunge altri servizi.",
+        "en": "Pretty balanced: minutes are growing, and add-on take-up is growing fast too."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Il canale self-service anticipa la crescita della voce?",
+        "en": "Does self-service predict growth in voice?"
+      },
+      "answer_summary": {
+        "it": "Dati storici non ne dà. Ricorda che oltre il 60% dei clienti grandi è partito da lì.",
+        "en": "She gives no historical figures. More than 60% of enterprise customers started there, they recall."
+      },
+      "directness": 3
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {
+        "it": "Crescita dei messaggi",
+        "en": "Messaging growth"
+      },
+      "from": {
+        "it": "+18% nel secondo trimestre",
+        "en": "up 18% in the second quarter"
+      },
+      "to": {
+        "it": "+17%",
+        "en": "up 17%"
+      },
+      "note": {
+        "it": "Il confronto con un anno fa è diventato più difficile.",
+        "en": "The comparison with a year ago has become tougher."
+      }
+    },
+    {
+      "topic": {
+        "it": "IA nelle telefonate con i clienti",
+        "en": "AI in customer phone calls"
+      },
+      "from": {
+        "it": "soprattutto prove, un paio di trimestri fa",
+        "en": "mostly trials a couple of quarters ago"
+      },
+      "to": {
+        "it": "servizi in funzione",
+        "en": "services in production"
+      },
+      "note": {
+        "it": "Vale ancora solo circa l'1% delle telefonate.",
+        "en": "It is still only about 1% of calls."
+      }
+    },
+    {
+      "topic": {
+        "it": "Contratti per le conversazioni automatiche",
+        "en": "Deals for automated conversations"
+      },
+      "from": {
+        "it": "più piccoli",
+        "en": "smaller ones"
+      },
+      "to": {
+        "it": "il primo a otto cifre, con un assicuratore sanitario",
+        "en": "the first eight-figure one, with a health insurer"
+      },
+      "note": {
+        "it": "Assistenti vocali che trascrivono e riassumono la chiamata.",
+        "en": "Voice assistants that transcribe and sum up the call."
+      }
+    },
+    {
+      "topic": {
+        "it": "Servizio di posta elettronica",
+        "en": "Email service"
+      },
+      "from": {
+        "it": "su server propri",
+        "en": "on its own servers"
+      },
+      "to": {
+        "it": "tutto nel cloud",
+        "en": "all in the cloud"
+      },
+      "note": {
+        "it": "Ha alzato i margini per gran parte dell'anno; ora l'effetto è finito.",
+        "en": "It lifted margins for most of the year; that effect is now over."
+      }
+    }
+  ],
+  "dictionary": {
+    "w": 8343,
+    "p": 138,
+    "n": 29,
+    "u": 68
+  },
+  "file": "TWLO_2026Q3.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}

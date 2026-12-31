@@ -1,0 +1,207 @@
+{
+  "ticker": "TXN",
+  "quarter": "T3 '26",
+  "call_date": "2026-10-21",
+  "tone": 78,
+  "tone_why": {
+    "it": "Ricavi +28% a 6,1 miliardi di dollari e utile operativo +73%: la ripresa dei chip di base, quelli dentro macchinari, auto e centri dati, è ormai ampia. Le fabbriche preparate negli anni magri ora servono, e Texas Instruments può consegnare mentre altri faticano. Il tono è sicuro, da ingegneri: niente proclami, ma il capo insiste che «controlliamo il nostro destino». Per il quarto trimestre prevede ricavi stabili, meglio del solito calo stagionale.",
+    "en": "Revenue up 28% to $6.1 billion and operating profit up 73%: the recovery in basic chips, the ones inside machinery, cars and data centers, is now broad. Factories prepared in the lean years are now needed, and Texas Instruments can deliver while others struggle. The tone is sure, an engineer's: no proclamations, but the CEO insists that \"we control our destiny\". For the fourth quarter he expects flat revenue, better than the usual seasonal drop."
+  },
+  "guidance": [
+    {
+      "metric": {
+        "it": "Ricavi quarto trimestre",
+        "en": "Fourth-quarter revenue"
+      },
+      "value": {
+        "it": "5,8–6,3 miliardi di dollari",
+        "en": "$5.8–6.3 billion"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Utile per azione quarto trimestre",
+        "en": "Fourth-quarter EPS"
+      },
+      "value": {
+        "it": "2,45–2,79 $",
+        "en": "$2.45–2.79"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Investimenti 2026",
+        "en": "2026 investment"
+      },
+      "value": {
+        "it": "2–3 miliardi di dollari, forse verso l'alto",
+        "en": "$2–3 billion, maybe at the higher end"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Quota dei ricavi in più che diventa margine",
+        "en": "Share of extra revenue that becomes margin"
+      },
+      "value": {
+        "it": "75–85%, esclusi gli ammortamenti",
+        "en": "75–85%, excluding depreciation"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Aliquota fiscale 2027",
+        "en": "2027 tax rate"
+      },
+      "value": {
+        "it": "circa 13–14%",
+        "en": "about 13–14%"
+      },
+      "direction": "prima"
+    }
+  ],
+  "qa": [
+    {
+      "question": {
+        "it": "Il margine è salito molto: quanto dura?",
+        "en": "The margin rose a lot: how long can it last?"
+      },
+      "answer_summary": {
+        "it": "Viene soprattutto dai volumi, un po' dai prezzi. Per il futuro consiglia di usare la regola del 75–85%.",
+        "en": "It comes mostly from volume, partly from prices. For the future she suggests using the 75–85% rule."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Alzerete i prezzi nel 2027?",
+        "en": "Will you raise prices in 2027?"
+      },
+      "answer_summary": {
+        "it": "Le trattative sono in corso, e chi vuole forniture garantite ne discute anche il prezzo. La risposta a gennaio.",
+        "en": "Talks are under way, and supply guarantees have a price element. The answer comes in January."
+      },
+      "directness": 3
+    },
+    {
+      "question": {
+        "it": "Perché il quarto trimestre non cala come al solito?",
+        "en": "Why isn't the fourth quarter falling as usual?"
+      },
+      "answer_summary": {
+        "it": "Perché industria, auto e centri dati crescono insieme, e i centri dati non hanno stagioni.",
+        "en": "Because industry, cars and data centers are growing together, and data centers have no seasons."
+      },
+      "directness": 5
+    },
+    {
+      "question": {
+        "it": "Quanto investirete nel 2027?",
+        "en": "How much will you invest in 2027?"
+      },
+      "answer_summary": {
+        "it": "Nessuna cifra: dipende dalla domanda, ne parlerà a febbraio.",
+        "en": "No figure: it depends on demand, he will speak about it in February."
+      },
+      "directness": 2
+    },
+    {
+      "question": {
+        "it": "State guadagnando quote di mercato?",
+        "en": "Are you gaining market share?"
+      },
+      "answer_summary": {
+        "it": "È presto per dirlo: secondo lui si misura solo alla fine del ciclo.",
+        "en": "Too early to say: in his view it can only be measured through the cycle."
+      },
+      "directness": 3
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {
+        "it": "Vendite all'industria",
+        "en": "Sales to industry"
+      },
+      "from": {
+        "it": "sotto il picco per quattro anni",
+        "en": "below the peak for four years"
+      },
+      "to": {
+        "it": "picco superato",
+        "en": "peak passed"
+      },
+      "note": {
+        "it": "Sono cresciute di oltre il 40% in un anno; alcuni settori sono ancora indietro.",
+        "en": "They grew more than 40% in a year; some sectors still lag."
+      }
+    },
+    {
+      "topic": {
+        "it": "Prezzi dei chip",
+        "en": "Chip prices"
+      },
+      "from": {
+        "it": "stabili nella prima metà del 2026",
+        "en": "flat in the first half of 2026"
+      },
+      "to": {
+        "it": "in lieve aumento nella seconda",
+        "en": "slightly up in the second"
+      },
+      "note": {
+        "it": "Soprattutto per i chip analogici, dove la capacità scarseggia.",
+        "en": "Mostly for analog chips, where capacity is short."
+      }
+    },
+    {
+      "topic": {
+        "it": "Cassa libera in 12 mesi",
+        "en": "Free cash flow over 12 months"
+      },
+      "from": {
+        "it": "2,4 miliardi di dollari un anno fa",
+        "en": "$2.4 billion a year ago"
+      },
+      "to": {
+        "it": "8,4 miliardi",
+        "en": "$8.4 billion"
+      },
+      "note": {
+        "it": "Comprende 1,6 miliardi di incentivi pubblici per le fabbriche.",
+        "en": "It includes $1.6 billion of public incentives for factories."
+      }
+    },
+    {
+      "topic": {
+        "it": "Vendite ai centri dati",
+        "en": "Sales to data centers"
+      },
+      "from": {
+        "it": "circa la metà, un anno fa",
+        "en": "about half as much a year ago"
+      },
+      "to": {
+        "it": "+95%",
+        "en": "up 95%"
+      },
+      "note": {
+        "it": "Valgono circa il 13% dei ricavi e non vede rallentamenti.",
+        "en": "They are about 13% of revenue, and he sees no slowdown."
+      }
+    }
+  ],
+  "dictionary": {
+    "w": 6353,
+    "p": 90,
+    "n": 34,
+    "u": 47
+  },
+  "file": "TXN_2026Q3.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}

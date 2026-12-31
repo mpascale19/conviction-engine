@@ -1,0 +1,207 @@
+{
+  "ticker": "BNY",
+  "quarter": "T3 '26",
+  "call_date": "2026-10-15",
+  "tone": 81,
+  "tone_why": {
+    "it": "Ricavi +12% e utile per azione +24%: la banca che custodisce i titoli dei grandi investitori alza di nuovo le stime per il 2026. I ricavi cresceranno quasi 5 punti più dei costi, contro i 4 previsti tre mesi fa. Il tono è entusiasta, con molto spazio all'intelligenza artificiale. Sui numeri è però selettiva: non dice quanto spende in IA, e nemmeno quanto è cresciuta nel trimestre senza l'aiuto dei mercati.",
+    "en": "Revenue up 12% and EPS up 24%: the bank that safeguards securities for big investors raises its 2026 outlook again. Revenue will grow nearly 5 points faster than costs, against 4 expected three months ago. The tone is enthusiastic, with plenty of room for artificial intelligence. On figures, though, it is selective: it does not say how much it spends on AI, nor how much it grew in the quarter without help from the markets."
+  },
+  "guidance": [
+    {
+      "metric": {
+        "it": "Crescita dei ricavi meno crescita dei costi, 2026",
+        "en": "Revenue growth minus cost growth, 2026"
+      },
+      "value": {
+        "it": "quasi 5 punti (erano 4 tre mesi fa)",
+        "en": "nearly 5 points (was 4 three months ago)"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Crescita dei ricavi 2026",
+        "en": "2026 revenue growth"
+      },
+      "value": {
+        "it": "a metà fra 12% e 13%",
+        "en": "around the middle of 12–13%"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Margine d'interesse 2026",
+        "en": "2026 net interest income"
+      },
+      "value": {
+        "it": "+15%",
+        "en": "up 15%"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Depositi nel quarto trimestre",
+        "en": "Fourth-quarter deposits"
+      },
+      "value": {
+        "it": "un po' più alti del terzo",
+        "en": "a little higher than in the third"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Nuovi patrimoni dai consulenti finanziari, medio periodo",
+        "en": "Net new assets from financial advisors, medium term"
+      },
+      "value": {
+        "it": "crescita annua a una cifra, a metà scala",
+        "en": "mid-single-digit yearly growth"
+      },
+      "direction": "confermata"
+    }
+  ],
+  "qa": [
+    {
+      "question": {
+        "it": "Quanto spendete in IA e quanto rende?",
+        "en": "How much do you spend on AI and what do you get back?"
+      },
+      "answer_summary": {
+        "it": "Non lo dice: pubblicarlo sarebbe controproducente. Un ritorno c'è, assicura, e vuole investire di più.",
+        "en": "Does not say: publishing it could be counterproductive. There is a return, he insists, and wants to do more."
+      },
+      "directness": 2
+    },
+    {
+      "question": {
+        "it": "Quanto siete cresciuti senza l'aiuto dei mercati?",
+        "en": "How much did you grow without help from the markets?"
+      },
+      "answer_summary": {
+        "it": "Il dato del trimestre non lo dà: era 4,5% nella prima metà dell'anno, e lo slancio continua.",
+        "en": "Gives no quarterly figure: it was 4.5% in the first half, and the momentum continues."
+      },
+      "directness": 2
+    },
+    {
+      "question": {
+        "it": "Il quarto trimestre sarà più debole?",
+        "en": "Will the fourth quarter be weaker?"
+      },
+      "answer_summary": {
+        "it": "Commissioni circa stabili; i costi salgono per voci di fine anno.",
+        "en": "Fees roughly flat; costs rise on year-end items."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Perché il margine d'interesse va molto meglio del previsto?",
+        "en": "Why is net interest income doing so much better than expected?"
+      },
+      "answer_summary": {
+        "it": "Più depositi dai clienti, e titoli in scadenza reinvestiti a tassi più alti di 150–200 centesimi di punto.",
+        "en": "More client deposits, and maturing securities reinvested at yields 150–200 basis points higher."
+      },
+      "directness": 5
+    },
+    {
+      "question": {
+        "it": "Arrivano grandi concorrenti nei servizi ai consulenti: temete per i prezzi?",
+        "en": "Big rivals are entering services for advisors: do you fear for prices?"
+      },
+      "answer_summary": {
+        "it": "Sui prezzi non risponde: punta sui servizi di tutta la banca.",
+        "en": "Does not answer on prices: it counts on services from across the bank."
+      },
+      "directness": 3
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {
+        "it": "Margine dei servizi sui titoli",
+        "en": "Margin in securities services"
+      },
+      "from": {
+        "it": "21% nel 2021",
+        "en": "21% in 2021"
+      },
+      "to": {
+        "it": "36%",
+        "en": "36%"
+      },
+      "note": {
+        "it": "Il traguardo fissato allora era il 30%.",
+        "en": "The milestone set back then was 30%."
+      }
+    },
+    {
+      "topic": {
+        "it": "Crescita senza l'aiuto dei mercati",
+        "en": "Growth without help from the markets"
+      },
+      "from": {
+        "it": "3% nel 2025",
+        "en": "3% in 2025"
+      },
+      "to": {
+        "it": "4,5% nella prima metà del 2026",
+        "en": "4.5% in the first half of 2026"
+      },
+      "note": {
+        "it": "Nel 2022 e nel 2023 era zero.",
+        "en": "In 2022 and 2023 it was zero."
+      }
+    },
+    {
+      "topic": {
+        "it": "Crescita dei costi nel 2026",
+        "en": "Cost growth in 2026"
+      },
+      "from": {
+        "it": "un punto in meno, tre mesi fa",
+        "en": "one point lower three months ago"
+      },
+      "to": {
+        "it": "a metà fra 7% e 8%",
+        "en": "around the middle of 7–8%"
+      },
+      "note": {
+        "it": "Più ricavi portano anche più costi variabili.",
+        "en": "More revenue also brings more variable costs."
+      }
+    },
+    {
+      "topic": {
+        "it": "Servizi ai fondi d'investimento",
+        "en": "Services to investment funds"
+      },
+      "from": {
+        "it": "solo tradizionali",
+        "en": "traditional only"
+      },
+      "to": {
+        "it": "anche per fondi su blockchain, da luglio",
+        "en": "also for funds on blockchain, since July"
+      },
+      "note": {
+        "it": "Lo usano già BlackRock e Baillie Gifford.",
+        "en": "BlackRock and Baillie Gifford already use it."
+      }
+    }
+  ],
+  "dictionary": {
+    "w": 9488,
+    "p": 171,
+    "n": 55,
+    "u": 57
+  },
+  "file": "BNY_2026Q3.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}

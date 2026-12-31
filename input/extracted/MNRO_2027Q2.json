@@ -1,0 +1,207 @@
+{
+  "ticker": "MNRO",
+  "quarter": "T2 '27 (anno fiscale)",
+  "call_date": "2026-10-29",
+  "tone": 58,
+  "tone_why": {
+    "it": "Trimestre difficile: vendite a parità di negozi in calo dell'1,8% e una piccola perdita, contro un utile un anno fa. Entrano meno auto in officina, e chi cambia le gomme ne sceglie di più economiche. Monro abbassa la previsione dell'anno e rifinanzia il debito a costi più alti; resta aperta anche l'ipotesi di vendere l'azienda. Il tono è più fiducioso dei numeri: il capo si dice «sinceramente incoraggiato» dai progressi nei negozi.",
+    "en": "A hard quarter: same-store sales down 1.8% and a small loss, against a profit a year ago. Fewer cars come into the shops, and those who change tires choose cheaper ones. Monro lowers its yearly outlook and refinances its debt at higher cost; selling the company also remains an option. The tone is more confident than the figures: the CEO says he is \"genuinely encouraged\" by progress in the stores."
+  },
+  "guidance": [
+    {
+      "metric": {
+        "it": "Vendite a parità di negozi, anno fiscale 2027",
+        "en": "Fiscal 2027 same-store sales"
+      },
+      "value": {
+        "it": "stabili o in lieve calo",
+        "en": "flat to slightly down"
+      },
+      "direction": "ridotta"
+    },
+    {
+      "metric": {
+        "it": "Margine lordo, anno fiscale 2027",
+        "en": "Fiscal 2027 gross margin"
+      },
+      "value": {
+        "it": "stabile o in lieve calo",
+        "en": "flat to slightly down"
+      },
+      "direction": "ridotta"
+    },
+    {
+      "metric": {
+        "it": "Vendite di ottobre, dato provvisorio",
+        "en": "October sales, preliminary"
+      },
+      "value": {
+        "it": "stabili rispetto a un anno fa",
+        "en": "flat from a year ago"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Investimenti, anno fiscale 2027",
+        "en": "Fiscal 2027 capital spending"
+      },
+      "value": {
+        "it": "25–35 milioni di dollari",
+        "en": "$25–35 million"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Esame delle alternative, compresa la vendita dell'azienda",
+        "en": "Review of options, including a sale of the company"
+      },
+      "value": {
+        "it": "ancora in corso, senza scadenza",
+        "en": "still under way, with no deadline"
+      },
+      "direction": "confermata"
+    }
+  ],
+  "qa": [
+    {
+      "question": {
+        "it": "Quanto della crescita dei servizi viene dal rincaro dell'olio?",
+        "en": "How much of the growth in services comes from pricier oil?"
+      },
+      "answer_summary": {
+        "it": "Un numero esatto non ce l'ha. Alza i prezzi dove può, ma usa l'olio soprattutto per attirare clienti.",
+        "en": "He has no exact number. Prices go up where possible, but oil is mainly used to draw customers in."
+      },
+      "directness": 2
+    },
+    {
+      "question": {
+        "it": "I clienti comprano meno gomme alla volta?",
+        "en": "Are customers buying fewer tires at a time?"
+      },
+      "answer_summary": {
+        "it": "Sì, un po' meno e di fascia più bassa. A settembre e ottobre vede un miglioramento.",
+        "en": "Yes, slightly fewer and from lower tiers. He sees some improvement in September and October."
+      },
+      "directness": 5
+    },
+    {
+      "question": {
+        "it": "State perdendo quote di mercato?",
+        "en": "Are you losing market share?"
+      },
+      "answer_summary": {
+        "it": "Difficile da misurare, dice; sulle gomme ritiene di aver tenuto.",
+        "en": "Hard to measure, he says; in tires he believes they held their own."
+      },
+      "directness": 3
+    },
+    {
+      "question": {
+        "it": "Il recupero recente viene dall'economia o da voi?",
+        "en": "Is the recent recovery down to the economy or to you?"
+      },
+      "answer_summary": {
+        "it": "Da loro, sostiene: pubblicità, assortimento e formazione nei negozi.",
+        "en": "To them, he argues: marketing, product range and training in the stores."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Quanto costa il nuovo prestito, e che ne sarà del dividendo?",
+        "en": "What does the new loan cost, and what about the dividend?"
+      },
+      "answer_summary": {
+        "it": "Per i dettagli rimanda ai documenti. Il dividendo di dicembre è permesso; poi dipende da alcuni parametri.",
+        "en": "For the details he points to the filings. December's dividend is allowed; after that it depends on certain metrics."
+      },
+      "directness": 3
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {
+        "it": "Vendite a parità di negozi",
+        "en": "Same-store sales"
+      },
+      "from": {
+        "it": "−3% ad agosto",
+        "en": "down 3% in August"
+      },
+      "to": {
+        "it": "stabili a settembre e ottobre",
+        "en": "flat in September and October"
+      },
+      "note": {
+        "it": "L'azienda lo attribuisce soprattutto a promozioni e pubblicità.",
+        "en": "The company puts it down mainly to promotions and marketing."
+      }
+    },
+    {
+      "topic": {
+        "it": "Chi presta i soldi",
+        "en": "Who lends the money"
+      },
+      "from": {
+        "it": "un credito aperto nel 2019",
+        "en": "a credit line from 2019"
+      },
+      "to": {
+        "it": "Ares, 375 milioni di dollari fino al 2030",
+        "en": "Ares, $375 million until 2030"
+      },
+      "note": {
+        "it": "Costa di più: interessi per 28–32 milioni nell'anno.",
+        "en": "It costs more: $28–32 million of interest in the year."
+      }
+    },
+    {
+      "topic": {
+        "it": "Utile operativo rettificato",
+        "en": "Adjusted operating profit"
+      },
+      "from": {
+        "it": "4,8% delle vendite un anno fa",
+        "en": "4.8% of sales a year ago"
+      },
+      "to": {
+        "it": "1,6%",
+        "en": "1.6%"
+      },
+      "note": {
+        "it": "Pesano affitti, personale in negozio e pubblicità.",
+        "en": "Rents, in-store staff and marketing weigh on it."
+      }
+    },
+    {
+      "topic": {
+        "it": "Metodo di controllo per i capi di zona",
+        "en": "Performance toolkit for district managers"
+      },
+      "from": {
+        "it": "circa 340 negozi",
+        "en": "about 340 stores"
+      },
+      "to": {
+        "it": "la maggioranza dei negozi",
+        "en": "the majority of stores"
+      },
+      "note": {
+        "it": "In 146 negozi seguiti da vicino l'utile sale di oltre il 20%.",
+        "en": "In 146 closely coached stores, profit is up more than 20%."
+      }
+    }
+  ],
+  "dictionary": {
+    "w": 5681,
+    "p": 119,
+    "n": 50,
+    "u": 35
+  },
+  "file": "MNRO_2027Q2.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}

@@ -1,0 +1,207 @@
+{
+  "ticker": "MET",
+  "quarter": "T3 '26",
+  "call_date": "2026-11-04",
+  "tone": 83,
+  "tone_why": {
+    "it": "L'utile per azione rettificato più alto di sempre in un trimestre: 2,85 dollari senza le voci straordinarie, +22%. Crescono i ricavi di tutti i rami, ma la spinta maggiore viene dalle quote in aziende non quotate, che hanno reso quasi il doppio di quanto previsto. Il tono è trionfale: il modello «gira a pieno regime». Per il quarto trimestre l'azienda conta però su rendimenti normali, e per il 2027 mette in conto più richieste per invalidità.",
+    "en": "The highest adjusted earnings per share ever for a quarter: $2.85 excluding notable items, up 22%. Revenue grows in every arm, but the biggest push comes from stakes in unlisted companies, which paid almost twice what was planned. The tone is triumphant: the model is \"firing on all cylinders\". For the fourth quarter, though, the company assumes normal returns, and for 2027 it is planning for more disability claims."
+  },
+  "guidance": [
+    {
+      "metric": {
+        "it": "Rendimenti variabili degli investimenti, 2026",
+        "en": "Variable investment income, 2026"
+      },
+      "value": {
+        "it": "sopra 1,6 miliardi di dollari, l'obiettivo",
+        "en": "above the $1.6 billion target"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Rendimento del capitale, 2026",
+        "en": "Return on equity, 2026"
+      },
+      "value": {
+        "it": "sopra la fascia prevista, 15–17%",
+        "en": "above the 15–17% target range"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Costi diretti sui ricavi, 2026",
+        "en": "Direct expense ratio, 2026"
+      },
+      "value": {
+        "it": "sotto l'obiettivo del 12,1%",
+        "en": "below the 12.1% target"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Utile del ramo pensioni, 2026",
+        "en": "Retirement arm earnings, 2026"
+      },
+      "value": {
+        "it": "poco sopra la metà della fascia 1,6–1,8 miliardi di dollari",
+        "en": "slightly above the middle of the $1.6–1.8 billion range"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Rendimenti variabili nel quarto trimestre",
+        "en": "Variable investment income in the fourth quarter"
+      },
+      "value": {
+        "it": "circa 400 milioni di dollari, il ritmo normale",
+        "en": "about $400 million, the normal pace"
+      },
+      "direction": "prima"
+    }
+  ],
+  "qa": [
+    {
+      "question": {
+        "it": "Le richieste per invalidità aumentano anche da voi?",
+        "en": "Are disability claims rising for you too?"
+      },
+      "answer_summary": {
+        "it": "Sì, in particolare per disturbi psichici, ma in linea con i piani. L'invalidità vale circa il 15% dei premi.",
+        "en": "Yes, especially mental health claims, but in line with plans. Disability is about 15% of premiums."
+      },
+      "directness": 5
+    },
+    {
+      "question": {
+        "it": "La minore mortalità fra chi lavora può durare?",
+        "en": "Can lower mortality among working people last?"
+      },
+      "answer_summary": {
+        "it": "Difficile prevederlo: se dura, il beneficio svanirà piano, in anni, con i rinnovi dei contratti.",
+        "en": "Hard to predict: if it lasts, the benefit will fade slowly, over years, as contracts renew."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Quanto del miglior rendimento viene dai tassi?",
+        "en": "How much of the better return comes from interest rates?"
+      },
+      "answer_summary": {
+        "it": "Non sa dirlo con precisione: tassi, prodotti e costi hanno contato in modo simile.",
+        "en": "He cannot be precise: rates, products and costs counted to a similar extent."
+      },
+      "directness": 3
+    },
+    {
+      "question": {
+        "it": "Ci sono novità sulla cessione dei vecchi contratti?",
+        "en": "Any news on offloading old contracts?"
+      },
+      "answer_summary": {
+        "it": "No. Si continua a parlare con altri, senza alcuna urgenza.",
+        "en": "No. Talks with others continue, with no urgency."
+      },
+      "directness": 3
+    },
+    {
+      "question": {
+        "it": "Gli utili dalle aziende non quotate sono già incassati?",
+        "en": "Are the gains from unlisted companies already cashed in?"
+      },
+      "answer_summary": {
+        "it": "Non ha le percentuali; assicura che gli incassi sono stati i più alti di sempre.",
+        "en": "He does not have the percentages; he says realizations were higher than in any other quarter."
+      },
+      "directness": 3
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {
+        "it": "Rendimento dei nuovi contratti",
+        "en": "Return on new contracts"
+      },
+      "from": {
+        "it": "12% dieci anni fa, con rientro in 8 anni",
+        "en": "12% ten years ago, with payback in 8 years"
+      },
+      "to": {
+        "it": "19%, con rientro in 5 anni",
+        "en": "19%, with payback in 5 years"
+      },
+      "note": {
+        "it": "Il capitale investito è salito da 2,9 a 3,8 miliardi di dollari.",
+        "en": "Capital deployed rose from $2.9 billion to $3.8 billion."
+      }
+    },
+    {
+      "topic": {
+        "it": "Peso dei decessi sui premi, polizze vita di gruppo",
+        "en": "Deaths as a share of premiums, group life"
+      },
+      "from": {
+        "it": "83,4% un anno fa",
+        "en": "83.4% a year ago"
+      },
+      "to": {
+        "it": "79,5%",
+        "en": "79.5%"
+      },
+      "note": {
+        "it": "Più basso è meglio: l'obiettivo era fra 83% e 88%.",
+        "en": "Lower is better: the target was between 83% and 88%."
+      }
+    },
+    {
+      "topic": {
+        "it": "Rendimento delle quote in aziende non quotate",
+        "en": "Return on stakes in unlisted companies"
+      },
+      "from": {
+        "it": "3% un anno fa",
+        "en": "3% a year ago"
+      },
+      "to": {
+        "it": "oltre 4% nel trimestre",
+        "en": "more than 4% in the quarter"
+      },
+      "note": {
+        "it": "Hanno aiutato le quotazioni in borsa e i nomi dell'IA in portafoglio.",
+        "en": "Stock market listings and AI names in the portfolio helped."
+      }
+    },
+    {
+      "topic": {
+        "it": "Utile in Europa, Medio Oriente e Africa",
+        "en": "Earnings in Europe, the Middle East and Africa"
+      },
+      "from": {
+        "it": "90–100 milioni di dollari a trimestre, il ritmo atteso",
+        "en": "$90–100 million a quarter, the expected pace"
+      },
+      "to": {
+        "it": "114 milioni",
+        "en": "$114 million"
+      },
+      "note": {
+        "it": "Crescono le polizze vendute dentro altre app, come Revolut.",
+        "en": "Policies sold inside other apps, such as Revolut, are growing."
+      }
+    }
+  ],
+  "dictionary": {
+    "w": 7874,
+    "p": 165,
+    "n": 60,
+    "u": 83
+  },
+  "file": "MET_2026Q3.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}

@@ -1,0 +1,207 @@
+{
+  "ticker": "CRWD",
+  "quarter": "T3 '27 (anno fiscale)",
+  "call_date": "2026-11-23",
+  "tone": 91,
+  "tone_why": {
+    "it": "Il miglior trimestre della sua storia: nuovi abbonamenti annui per 419 milioni di dollari, +58%, e previsioni dell'anno alzate ancora. In più CrowdStrike annuncia l'acquisto di Zscaler, che protegge le reti, per circa 43,9 miliardi in azioni. Il tono è al massimo volume: un record quasi a ogni riga, e un'operazione descritta come un matrimonio «nel paradiso» della cybersicurezza. A chi chiede dei rischi, il capo risponde che ci sarà da lavorare sodo e passa alle opportunità.",
+    "en": "The best quarter in its history: $419 million of new annual subscriptions, up 58%, and the yearly outlook raised again. CrowdStrike also announces the purchase of Zscaler, which protects networks, for about $43.9 billion in shares. The tone is at full volume: a record in almost every line, and a deal described as \"a match made in cyber heaven\". Asked about the risks, the CEO answers that there is hard work ahead and moves on to the opportunities."
+  },
+  "guidance": [
+    {
+      "metric": {
+        "it": "Crescita dei nuovi abbonamenti annui, anno fiscale 2027",
+        "en": "Growth in new annual subscriptions, fiscal 2027"
+      },
+      "value": {
+        "it": "circa +45% (era +34%)",
+        "en": "about 45% (was 34%)"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Ricavi anno fiscale 2027",
+        "en": "Fiscal 2027 revenue"
+      },
+      "value": {
+        "it": "6,078–6,084 miliardi di dollari, +26%",
+        "en": "$6.078–6.084 billion, up 26%"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Nuovi abbonamenti annui, quarto trimestre",
+        "en": "New annual subscriptions, fourth quarter"
+      },
+      "value": {
+        "it": "452–456 milioni di dollari",
+        "en": "$452–456 million"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Crescita dei nuovi abbonamenti annui, anno fiscale 2028",
+        "en": "Growth in new annual subscriptions, fiscal 2028"
+      },
+      "value": {
+        "it": "almeno 20%, senza contare Zscaler",
+        "en": "at least 20%, not counting Zscaler"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Benefici attesi da Zscaler, a regime",
+        "en": "Expected benefits from Zscaler, at full run rate"
+      },
+      "value": {
+        "it": "1 miliardo l'anno di ricavi in più, 500 milioni di costi in meno",
+        "en": "$1 billion a year more revenue, $500 million less cost"
+      },
+      "direction": "prima"
+    }
+  ],
+  "qa": [
+    {
+      "question": {
+        "it": "Perché Zscaler, e perché ora?",
+        "en": "Why Zscaler, and why now?"
+      },
+      "answer_summary": {
+        "it": "Gli attacchi aiutati dall'IA sono più veloci e i clienti vogliono una sola piattaforma, più larga.",
+        "en": "AI-driven attacks are faster and customers want one broader platform."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Zscaler cresce meno di voi: come può accelerare la vostra crescita?",
+        "en": "Zscaler grows less than you: how can it speed up your growth?"
+      },
+      "answer_summary": {
+        "it": "Vendendo i suoi prodotti ai clienti attuali. Una cifra per il gruppo unito non la dà.",
+        "en": "By selling its products to existing customers. No figure for the combined group."
+      },
+      "directness": 3
+    },
+    {
+      "question": {
+        "it": "I clienti non temono di dipendere da un solo fornitore?",
+        "en": "Don't customers fear depending on a single vendor?"
+      },
+      "answer_summary": {
+        "it": "Risponde che la piattaforma resta aperta ai dati e ai prodotti degli altri.",
+        "en": "He replies that the platform stays open to other vendors' data and products."
+      },
+      "directness": 3
+    },
+    {
+      "question": {
+        "it": "A Zscaler: con risultati così buoni, perché vendere adesso?",
+        "en": "To Zscaler: with results this good, why sell now?"
+      },
+      "answer_summary": {
+        "it": "Perché i clienti chiedono una difesa completa per l'IA; di prezzo non parla.",
+        "en": "Because customers ask for a complete defense for AI; he does not discuss price."
+      },
+      "directness": 3
+    },
+    {
+      "question": {
+        "it": "Da dove vengono i risparmi, e che cosa vi preoccupa?",
+        "en": "Where do the savings come from, and what worries you?"
+      },
+      "answer_summary": {
+        "it": "Da centri dati e fornitori. Sui rischi resta generico: servirà molto lavoro.",
+        "en": "From data centers and vendors. On the risks he stays generic: a lot of hard work."
+      },
+      "directness": 3
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {
+        "it": "Il rapporto con Zscaler",
+        "en": "The relationship with Zscaler"
+      },
+      "from": {
+        "it": "alleati, con 16 integrazioni fra i prodotti",
+        "en": "allies, with 16 product integrations"
+      },
+      "to": {
+        "it": "acquisto per 43,9 miliardi di dollari in azioni",
+        "en": "a $43.9 billion all-share purchase"
+      },
+      "note": {
+        "it": "Chiusura attesa nella seconda metà dell'anno fiscale 2028.",
+        "en": "Closing expected in the second half of fiscal 2028."
+      }
+    },
+    {
+      "topic": {
+        "it": "Che cosa collega la rete",
+        "en": "What the network connects"
+      },
+      "from": {
+        "it": "persone e luoghi",
+        "en": "people to places"
+      },
+      "to": {
+        "it": "agenti IA e dati",
+        "en": "AI agents to data"
+      },
+      "note": {
+        "it": "Prevede che su internet gli agenti saranno più degli esseri umani.",
+        "en": "It expects more agents than humans on the internet."
+      }
+    },
+    {
+      "topic": {
+        "it": "Quando arriva la sicurezza",
+        "en": "When security comes in"
+      },
+      "from": {
+        "it": "dopo il cloud, a volte solo dopo un attacco",
+        "en": "after the cloud, sometimes only after a breach"
+      },
+      "to": {
+        "it": "prima di accendere l'IA",
+        "en": "before AI is switched on"
+      },
+      "note": {
+        "it": "Grandi clienti hanno sospeso l'uso dell'IA finché non era protetta.",
+        "en": "Large customers paused AI until it could be secured."
+      }
+    },
+    {
+      "topic": {
+        "it": "Guardian, la protezione per gli agenti IA",
+        "en": "Guardian, protection for AI agents"
+      },
+      "from": {
+        "it": "meno della metà, un trimestre fa",
+        "en": "less than half, a quarter ago"
+      },
+      "to": {
+        "it": "oltre 100 milioni di dollari di abbonamenti annui",
+        "en": "more than $100 million of annual subscriptions"
+      },
+      "note": {
+        "it": "È il prodotto cresciuto più in fretta nella sua storia.",
+        "en": "It is the fastest-growing product it has ever shipped."
+      }
+    }
+  ],
+  "dictionary": {
+    "w": 12318,
+    "p": 242,
+    "n": 99,
+    "u": 57
+  },
+  "file": "CRWD_2027Q3.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}

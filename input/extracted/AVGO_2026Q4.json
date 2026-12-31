@@ -1,0 +1,207 @@
+{
+  "ticker": "AVGO",
+  "quarter": "T4 '26 (anno fiscale)",
+  "call_date": "2026-12-09",
+  "tone": 83,
+  "tone_why": {
+    "it": "Ricavi quasi raddoppiati a 35,4 miliardi di dollari e previsione sull'IA per il 2027 alzata da 115 a 125 miliardi. Broadcom progetta chip su misura per i laboratori di IA e dice di lavorare con tutti e cinque i più avanzati. Il tono è molto sicuro, a tratti brusco: a chi chiede se l'obiettivo 2028 resta di 230 miliardi il capo risponde che «è pignoleria». Cresce anche il rischio: le garanzie date ai clienti saliranno a circa 50 miliardi.",
+    "en": "Revenue nearly doubled to $35.4 billion, and the 2027 AI forecast rises from $115 billion to $125 billion. Broadcom designs custom chips for AI labs and says it works with all five of the most advanced ones. The tone is very sure, at times blunt: asked whether the 2028 target is still $230 billion, the CEO replies \"you're really nitpicking\". Risk is growing too: guarantees given to customers will rise to about $50 billion."
+  },
+  "guidance": [
+    {
+      "metric": {
+        "it": "Ricavi dall'IA, anno fiscale 2027",
+        "en": "Fiscal 2027 AI revenue"
+      },
+      "value": {
+        "it": "125 miliardi di dollari (era 115)",
+        "en": "$125 billion (was $115 billion)"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Ricavi primo trimestre 2027",
+        "en": "First-quarter 2027 revenue"
+      },
+      "value": {
+        "it": "38,7 miliardi di dollari, il doppio di un anno fa",
+        "en": "$38.7 billion, double a year ago"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Margine lordo primo trimestre 2027",
+        "en": "First-quarter 2027 gross margin"
+      },
+      "value": {
+        "it": "circa 71%",
+        "en": "about 71%"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Margine operativo primo trimestre 2027",
+        "en": "First-quarter 2027 operating margin"
+      },
+      "value": {
+        "it": "circa 66%, stabile",
+        "en": "about 66%, flat"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Ricavi dall'IA, anno fiscale 2028",
+        "en": "Fiscal 2028 AI revenue"
+      },
+      "value": {
+        "it": "in linea con quanto già detto, senza ripetere la cifra",
+        "en": "in line with what was said before, without repeating the figure"
+      },
+      "direction": "confermata"
+    }
+  ],
+  "qa": [
+    {
+      "question": {
+        "it": "Perché fidarsi di previsioni fino al 2028?",
+        "en": "Why trust forecasts out to 2028?"
+      },
+      "answer_summary": {
+        "it": "Segue uno per uno circa 40 cantieri di centri dati e ne conta solo il 60%.",
+        "en": "It tracks about 40 data center sites one by one and counts on only 60% of them."
+      },
+      "directness": 5
+    },
+    {
+      "question": {
+        "it": "Il margine lordo continuerà a scendere?",
+        "en": "Will gross margin keep falling?"
+      },
+      "answer_summary": {
+        "it": "Dà la cifra solo per il primo trimestre. Il margine operativo conta di mantenerlo.",
+        "en": "Gives a figure for the first quarter only. Operating margin, it expects to hold."
+      },
+      "directness": 3
+    },
+    {
+      "question": {
+        "it": "Confermate i 230 miliardi di ricavi dall'IA nel 2028?",
+        "en": "Do you confirm $230 billion of AI revenue in 2028?"
+      },
+      "answer_summary": {
+        "it": "«A questa domanda non rispondo.»",
+        "en": "\"I'm not answering that question.\""
+      },
+      "directness": 1
+    },
+    {
+      "question": {
+        "it": "Il 2028 poggia su progetti già finanziati e autorizzati?",
+        "en": "Does 2028 rest on projects already financed and permitted?"
+      },
+      "answer_summary": {
+        "it": "Non dice quanti: applica uno sconto prudente ai cantieri che segue.",
+        "en": "Does not say how many: it applies a cautious haircut to the sites it tracks."
+      },
+      "directness": 2
+    },
+    {
+      "question": {
+        "it": "Perché i laboratori di IA vogliono chip propri?",
+        "en": "Why do AI labs want their own chips?"
+      },
+      "answer_summary": {
+        "it": "Ogni modello lavora a modo suo: un chip su misura spreca meno tempo ed energia.",
+        "en": "Each model works in its own way: a custom chip wastes less time and energy."
+      },
+      "directness": 5
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {
+        "it": "Chip su misura prodotti in grandi volumi",
+        "en": "Custom chips made in high volume"
+      },
+      "from": {
+        "it": "3 nel 2026",
+        "en": "3 in 2026"
+      },
+      "to": {
+        "it": "4 nel 2027, almeno 5 nel 2028",
+        "en": "4 in 2027, at least 5 in 2028"
+      },
+      "note": {
+        "it": "Per 4 clienti; nel 2024 era uno solo.",
+        "en": "For 4 customers; in 2024 there was just one."
+      }
+    },
+    {
+      "topic": {
+        "it": "Garanzie date ai clienti",
+        "en": "Guarantees given to customers"
+      },
+      "from": {
+        "it": "1,5 miliardi di dollari a inizio novembre",
+        "en": "$1.5 billion in early November"
+      },
+      "to": {
+        "it": "circa 50 miliardi a fine 2027",
+        "en": "about $50 billion at the end of 2027"
+      },
+      "note": {
+        "it": "Coprono parte del valore dei centri dati affittati; l'azienda ritiene improbabile doverle pagare.",
+        "en": "They cover part of the value of leased data centers; the company thinks paying out is unlikely."
+      }
+    },
+    {
+      "topic": {
+        "it": "Come si decide il dividendo",
+        "en": "How the dividend is set"
+      },
+      "from": {
+        "it": "metà della cassa generata l'anno prima",
+        "en": "half of the previous year's free cash flow"
+      },
+      "to": {
+        "it": "+11%, più 20 miliardi di riacquisti di azioni",
+        "en": "up 11%, plus $20 billion of buybacks"
+      },
+      "note": {
+        "it": "Un analista nota che cresce molto meno della cassa.",
+        "en": "An analyst notes it grows far less than cash flow."
+      }
+    },
+    {
+      "topic": {
+        "it": "Margine lordo",
+        "en": "Gross margin"
+      },
+      "from": {
+        "it": "73% nel quarto trimestre",
+        "en": "73% in the fourth quarter"
+      },
+      "to": {
+        "it": "circa 71% nel primo",
+        "en": "about 71% in the first"
+      },
+      "note": {
+        "it": "I chip su misura contengono sempre più memoria, che abbassa il margine.",
+        "en": "Custom chips carry more and more memory, which lowers the margin."
+      }
+    }
+  ],
+  "dictionary": {
+    "w": 7121,
+    "p": 82,
+    "n": 42,
+    "u": 60
+  },
+  "file": "AVGO_2026Q4.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}

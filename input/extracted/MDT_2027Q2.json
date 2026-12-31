@@ -1,0 +1,218 @@
+{
+  "ticker": "MDT",
+  "quarter": "T2 '27 (anno fiscale)",
+  "call_date": "2026-11-24",
+  "tone": 77,
+  "tone_why": {
+    "it": "Ricavi +6,5% a parità di perimetro, trascinati dalla cura delle aritmie cardiache, +58%. Medtronic ha completato la separazione del ramo diabete e mantiene le previsioni dell'anno anche senza il suo contributo: di fatto le alza un poco. Il tono è convinto, a tratti entusiasta: la terapia contro la pressione alta, dice il capo, sarà «la cosa più grande che abbiamo mai fatto». Avverte però che nel terzo trimestre la crescita scenderà a circa il 5%.",
+    "en": "Revenue up 6.5% on a like-for-like basis, driven by the treatment of irregular heartbeats, up 58%. Medtronic completed the separation of its diabetes arm and keeps its yearly outlook even without that contribution: in effect, a small raise. The tone is convinced, at times enthusiastic: the treatment for high blood pressure, says the CEO, will be \"the biggest thing we've ever done\". He warns, though, that growth will slow to about 5% in the third quarter."
+  },
+  "guidance": [
+    {
+      "metric": {
+        "it": "Crescita organica dei ricavi, anno fiscale 2027",
+        "en": "Fiscal 2027 organic revenue growth"
+      },
+      "value": {
+        "it": "7,25–7,75%, anche senza il diabete",
+        "en": "7.25–7.75%, even without diabetes"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Utile per azione rettificato, anno fiscale 2027",
+        "en": "Fiscal 2027 adjusted EPS"
+      },
+      "value": {
+        "it": "5,94–6 $",
+        "en": "$5.94–6"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Crescita organica dei ricavi, terzo trimestre",
+        "en": "Third-quarter organic revenue growth"
+      },
+      "value": {
+        "it": "circa 5%",
+        "en": "about 5%"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Utile per azione rettificato, terzo trimestre",
+        "en": "Third-quarter adjusted EPS"
+      },
+      "value": {
+        "it": "1,40–1,42 $",
+        "en": "$1.40–1.42"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Ricavi dalle aziende comprate di recente, 2027",
+        "en": "Revenue from recently bought companies, 2027"
+      },
+      "value": {
+        "it": "oltre 175 milioni di dollari",
+        "en": "more than $175 million"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Robot chirurgici Hugo installati a fine anno fiscale",
+        "en": "Hugo surgical robots installed by fiscal year-end"
+      },
+      "value": {
+        "it": "oltre 250",
+        "en": "more than 250"
+      },
+      "direction": "confermata"
+    }
+  ],
+  "qa": [
+    {
+      "question": {
+        "it": "Senza l'uscita del diabete avreste alzato le previsioni?",
+        "en": "Without the diabetes exit, would you have raised guidance?"
+      },
+      "answer_summary": {
+        "it": "Sì: pesa circa 20 centesimi di punto, quindi confermare equivale ad alzare.",
+        "en": "Yes: it is worth about 20 basis points, so confirming amounts to raising."
+      },
+      "directness": 5
+    },
+    {
+      "question": {
+        "it": "Temete i nuovi concorrenti nella cura delle aritmie?",
+        "en": "Do you fear the new rivals in heart rhythm treatment?"
+      },
+      "answer_summary": {
+        "it": "No: tolgono quote a un terzo rivale, sostiene, e Medtronic crescerà circa 2,5 volte il mercato.",
+        "en": "No: they take share from a third rival, he argues, and Medtronic will grow about 2.5 times the market."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Perché il terzo trimestre rallenta al 5%?",
+        "en": "Why does the third quarter slow to 5%?"
+      },
+      "answer_summary": {
+        "it": "Confronti più difficili, l'uscita del diabete e le gare pubbliche che abbassano i prezzi in Cina.",
+        "en": "Tougher comparisons, the diabetes exit and public tenders that cut prices in China."
+      },
+      "directness": 5
+    },
+    {
+      "question": {
+        "it": "Che crescita dell'utile aspettarsi nel 2028?",
+        "en": "What earnings growth should we expect in 2028?"
+      },
+      "answer_summary": {
+        "it": "Elenca i pro e i contro; per la cifra rimanda a maggio.",
+        "en": "He lists the pluses and minuses; for the figure, wait until May."
+      },
+      "directness": 2
+    },
+    {
+      "question": {
+        "it": "Quando decollerà la terapia contro la pressione alta?",
+        "en": "When will the high blood pressure treatment take off?"
+      },
+      "answer_summary": {
+        "it": "Non è questione di se, ma di quando. Una data non c'è: conta sui rimborsi, più semplici dal 2028.",
+        "en": "It is not a question of if but of when. There is no date: he counts on easier reimbursement from 2028."
+      },
+      "directness": 3
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {
+        "it": "Ramo diabete (MiniMed)",
+        "en": "Diabetes arm (MiniMed)"
+      },
+      "from": {
+        "it": "nel gruppo fino a metà ottobre",
+        "en": "part of the group until mid-October"
+      },
+      "to": {
+        "it": "azienda separata, data ai soci",
+        "en": "a separate company, handed to shareholders"
+      },
+      "note": {
+        "it": "Abbassava il margine operativo di 90–100 centesimi di punto.",
+        "en": "It lowered the operating margin by 90–100 basis points."
+      }
+    },
+    {
+      "topic": {
+        "it": "Quota nella chirurgia di cranio e colonna",
+        "en": "Share in cranial and spine surgery"
+      },
+      "from": {
+        "it": "circa 30% a inizio 2024",
+        "en": "about 30% in early 2024"
+      },
+      "to": {
+        "it": "38%",
+        "en": "38%"
+      },
+      "note": {
+        "it": "Il merito va ai robot e alla navigazione durante l'intervento.",
+        "en": "Credit goes to robots and navigation during surgery."
+      }
+    },
+    {
+      "topic": {
+        "it": "Terapia contro la pressione alta",
+        "en": "Treatment for high blood pressure"
+      },
+      "from": {
+        "it": "sperimentale, per quasi il 30% degli assicuratori",
+        "en": "investigational, for almost 30% of payers"
+      },
+      "to": {
+        "it": "codice di rimborso pieno dal 2028",
+        "en": "full reimbursement code from 2028"
+      },
+      "note": {
+        "it": "Con il codice gli assicuratori la trattano come una cura stabile.",
+        "en": "With the code, payers treat it as an established therapy."
+      }
+    },
+    {
+      "topic": {
+        "it": "Robot Hugo negli Stati Uniti",
+        "en": "Hugo robot in the United States"
+      },
+      "from": {
+        "it": "chirurgia generale esclusa",
+        "en": "general surgery excluded"
+      },
+      "to": {
+        "it": "chirurgia generale autorizzata",
+        "en": "general surgery cleared"
+      },
+      "note": {
+        "it": "Vale circa il 60% degli interventi.",
+        "en": "It accounts for about 60% of procedures."
+      }
+    }
+  ],
+  "dictionary": {
+    "w": 8279,
+    "p": 175,
+    "n": 44,
+    "u": 48
+  },
+  "file": "MDT_2027Q2.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}

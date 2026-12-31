@@ -1,0 +1,207 @@
+{
+  "ticker": "CL",
+  "quarter": "T3 '26",
+  "call_date": "2026-10-30",
+  "tone": 71,
+  "tone_why": {
+    "it": "Crescita solida in un anno difficile: le vendite, a parità di perimetro, salgono in tutte e quattro le categorie, spinte da India, Brasile e Cina, e il margine lordo migliora. Per questo l'azienda alza la previsione sul margine del 2026. Il tono è fiducioso ma prudente: materie prime e trasporti resteranno cari anche a inizio 2027, anno su cui non dà cifre. E negli Stati Uniti il rilancio, ammette il capo, «richiederà tempo».",
+    "en": "Solid growth in a hard year: organic sales rose in all four categories, led by India, Brazil and China, and gross margin improved. That is why the company raises its 2026 margin outlook. The tone is confident but careful: raw materials and freight will stay expensive into early 2027, a year for which it gives no figures. And in the United States, the CEO admits, the turnaround \"is going to take some time\"."
+  },
+  "guidance": [
+    {
+      "metric": {
+        "it": "Margine lordo 2026",
+        "en": "2026 gross margin"
+      },
+      "value": {
+        "it": "in aumento (prima: circa stabile)",
+        "en": "up (previously: roughly flat)"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Rincaro delle materie prime nel 2026",
+        "en": "Raw material inflation in 2026"
+      },
+      "value": {
+        "it": "poco più di 300 milioni di dollari",
+        "en": "$300-plus million"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Crescita del mercato nel mondo",
+        "en": "Worldwide category growth"
+      },
+      "value": {
+        "it": "1,5–3%",
+        "en": "1.5–3%"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Vendite in Messico, quarto trimestre",
+        "en": "Sales in Mexico, fourth quarter"
+      },
+      "value": {
+        "it": "un altro trimestre difficile",
+        "en": "another tough quarter"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Materie prime e trasporti a inizio 2027",
+        "en": "Raw materials and freight in early 2027"
+      },
+      "value": {
+        "it": "ancora cari",
+        "en": "still elevated"
+      },
+      "direction": "prima"
+    }
+  ],
+  "qa": [
+    {
+      "question": {
+        "it": "Che cosa si può già dire del 2027?",
+        "en": "What can you already say about 2027?"
+      },
+      "answer_summary": {
+        "it": "Poco: le cifre arrivano nel primo trimestre. I costi restano alti anche a inizio anno.",
+        "en": "Little: figures come in the first quarter. Costs stay high into the start of the year."
+      },
+      "directness": 3
+    },
+    {
+      "question": {
+        "it": "Perché alzate il margine con costi così alti?",
+        "en": "Why raise the margin with costs this high?"
+      },
+      "answer_summary": {
+        "it": "I risparmi interni valgono 290 centesimi di punto e quasi coprono i 300 di rincari; il resto lo fanno i prezzi.",
+        "en": "Internal savings are worth 290 basis points and almost cover the 300 of inflation; prices do the rest."
+      },
+      "directness": 5
+    },
+    {
+      "question": {
+        "it": "Negli Stati Uniti che cosa funziona già?",
+        "en": "What is already working in the United States?"
+      },
+      "answer_summary": {
+        "it": "Il dentifricio recupera quote. Il resto è un cantiere aperto, con una squadra nuova.",
+        "en": "Toothpaste is regaining share. The rest is \"very much a work in process\", with a new team."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Quanto dovrete ancora alzare i prezzi?",
+        "en": "How much more will you have to raise prices?"
+      },
+      "answer_summary": {
+        "it": "Nessuna cifra. Nei Paesi ricchi passeranno soprattutto dai prodotti nuovi.",
+        "en": "No figure. In developed countries it will come mostly through new products."
+      },
+      "directness": 3
+    },
+    {
+      "question": {
+        "it": "La crescita del cibo per animali Hill's può durare?",
+        "en": "Can the growth of Hill's pet food last?"
+      },
+      "answer_summary": {
+        "it": "Sì per gatti e cibo umido, dove è ancora piccola. Il fresco parte piano, di proposito.",
+        "en": "Yes for cats and wet food, where it is still small. Fresh food starts slowly, on purpose."
+      },
+      "directness": 4
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {
+        "it": "Aumenti di prezzo",
+        "en": "Price increases"
+      },
+      "from": {
+        "it": "160 centesimi di punto nel secondo trimestre",
+        "en": "160 basis points in the second quarter"
+      },
+      "to": {
+        "it": "circa 200 nel terzo",
+        "en": "about 200 in the third"
+      },
+      "note": {
+        "it": "L'idea è alzare i prezzi prima che arrivino i rincari.",
+        "en": "The idea is to raise prices before costs arrive."
+      }
+    },
+    {
+      "topic": {
+        "it": "Volumi di Hill's",
+        "en": "Hill's volumes"
+      },
+      "from": {
+        "it": "+1,2% nel secondo trimestre",
+        "en": "up 1.2% in the second quarter"
+      },
+      "to": {
+        "it": "+1,8%",
+        "en": "up 1.8%"
+      },
+      "note": {
+        "it": "Senza contare i prodotti fatti per altri marchi.",
+        "en": "Excluding products made for other brands."
+      }
+    },
+    {
+      "topic": {
+        "it": "Spesa in pubblicità",
+        "en": "Advertising spending"
+      },
+      "from": {
+        "it": "il livello di quattro anni fa",
+        "en": "the level of four years ago"
+      },
+      "to": {
+        "it": "circa il 40% in più",
+        "en": "about 40% higher"
+      },
+      "note": {
+        "it": "Il conto è di un analista; il capo difende la resa di quei soldi.",
+        "en": "The figure is an analyst's; the CEO defends the return on that money."
+      }
+    },
+    {
+      "topic": {
+        "it": "Organizzazione commerciale negli Stati Uniti",
+        "en": "Sales organization in the United States"
+      },
+      "from": {
+        "it": "costruita per i canali di vendita",
+        "en": "built for sales channels"
+      },
+      "to": {
+        "it": "da rifare intorno a dati, negozi e piattaforme",
+        "en": "to be rebuilt around data, retailers and platforms"
+      },
+      "note": {
+        "it": "Copia ciò che funziona in Cina, dove Colgate cresce quasi a due cifre.",
+        "en": "It borrows what works in China, where Colgate is growing at a high single-digit rate."
+      }
+    }
+  ],
+  "dictionary": {
+    "w": 9798,
+    "p": 219,
+    "n": 89,
+    "u": 81
+  },
+  "file": "CL_2026Q3.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}

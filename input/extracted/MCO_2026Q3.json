@@ -1,0 +1,218 @@
+{
+  "ticker": "MCO",
+  "quarter": "T3 '26",
+  "call_date": "2026-10-21",
+  "tone": 74,
+  "tone_why": {
+    "it": "Trimestre solido contro un anno fa da record: ricavi sopra i 2 miliardi di dollari per la terza volta di fila, utile per azione rettificato +6%. Il debito legato all'IA è quadruplicato e ha compensato il calo dei prestiti alle aziende più indebitate. Moody's conferma le previsioni dell'anno ma non le alza. Il tono è sicuro e misurato: nel quarto trimestre si aspetta emissioni in calo, e a chi chiede quanto rende l'IA risponde di guardare prima quanto viene usata.",
+    "en": "A solid quarter against a record one a year ago: revenue above $2 billion for the third time in a row, adjusted EPS up 6%. Debt tied to AI grew fourfold and made up for fewer loans to highly indebted companies. Moody's confirms its yearly outlook but does not raise it. The tone is sure and measured: it expects issuance to fall in the fourth quarter, and to those asking what AI earns it replies to look first at how much it is used."
+  },
+  "guidance": [
+    {
+      "metric": {
+        "it": "Utile per azione rettificato 2026",
+        "en": "2026 adjusted EPS"
+      },
+      "value": {
+        "it": "16,50–17 $",
+        "en": "$16.50–17"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Crescita dei ricavi 2026",
+        "en": "2026 revenue growth"
+      },
+      "value": {
+        "it": "a una cifra, nella parte alta",
+        "en": "high single digit"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Primi rating a nuovi clienti, 2026",
+        "en": "First ratings for new clients, 2026"
+      },
+      "value": {
+        "it": "900–950",
+        "en": "900–950"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Emissioni delle aziende più indebitate, 2026",
+        "en": "Issuance by highly indebted companies, 2026"
+      },
+      "value": {
+        "it": "attese abbassate dopo un trimestre debole",
+        "en": "expectations lowered after a weak quarter"
+      },
+      "direction": "ridotta"
+    },
+    {
+      "metric": {
+        "it": "Emissioni di banche, infrastrutture e finanza strutturata, 2026",
+        "en": "Issuance by banks, infrastructure and structured finance, 2026"
+      },
+      "value": {
+        "it": "attese alzate",
+        "en": "expectations raised"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Emissioni di debito nel quarto trimestre",
+        "en": "Debt issuance in the fourth quarter"
+      },
+      "value": {
+        "it": "in calo a due cifre sull'anno prima",
+        "en": "down by a mid-teens percentage from a year earlier"
+      },
+      "direction": "prima"
+    }
+  ],
+  "qa": [
+    {
+      "question": {
+        "it": "Dove si vede che l'IA porta ricavi nuovi?",
+        "en": "Where can we see AI bringing new revenue?"
+      },
+      "answer_summary": {
+        "it": "In una riga sola non c'è. Chiede di guardare l'uso, cresciuto di oltre 10 volte in tre mesi.",
+        "en": "Not in a single line. He asks to look at usage, up more than 10 times in three months."
+      },
+      "directness": 3
+    },
+    {
+      "question": {
+        "it": "Che cosa avete messo in conto per il quarto trimestre?",
+        "en": "What have you assumed for the fourth quarter?"
+      },
+      "answer_summary": {
+        "it": "Emissioni in calo. I giganti del cloud hanno quasi finito: se ne arrivano altre, sono un di più.",
+        "en": "Lower issuance. The big cloud companies are mostly done: anything more is upside."
+      },
+      "directness": 5
+    },
+    {
+      "question": {
+        "it": "Quanto pesa il debito per l'IA, e nel 2027?",
+        "en": "How much does AI debt weigh, and in 2027?"
+      },
+      "answer_summary": {
+        "it": "Poco più di metà della crescita delle emissioni e circa il 40% in termini di ricavi. Nel 2027 crescerà ancora.",
+        "en": "A little over half of issuance growth and close to 40% in revenue terms. It will keep growing in 2027."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Le multe alle banche spingono i vostri controlli antiriciclaggio?",
+        "en": "Do fines on banks boost your anti-money-laundering tools?"
+      },
+      "answer_summary": {
+        "it": "Sì. Ammette però di essere in ritardo nel portare i clienti sulla nuova piattaforma.",
+        "en": "Yes. But he admits being behind in moving customers to the new platform."
+      },
+      "directness": 5
+    },
+    {
+      "question": {
+        "it": "Volete crescere ancora nel credito privato?",
+        "en": "Do you want to grow further in private credit?"
+      },
+      "answer_summary": {
+        "it": "Sì, ma che il debito sia privato o pubblico gli è indifferente: lo valutano gli stessi analisti.",
+        "en": "Yes, but private or public debt is the same to him: the same analysts rate it."
+      },
+      "directness": 4
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {
+        "it": "Debito legato a IA ed energia",
+        "en": "Debt tied to AI and power"
+      },
+      "from": {
+        "it": "il livello di un anno fa",
+        "en": "the level of a year ago"
+      },
+      "to": {
+        "it": "circa quattro volte tanto",
+        "en": "about four times as much"
+      },
+      "note": {
+        "it": "Ha tenuto in piedi un trimestre altrimenti debole.",
+        "en": "It held up an otherwise weak quarter."
+      }
+    },
+    {
+      "topic": {
+        "it": "Anno con più debito da rifinanziare negli Stati Uniti",
+        "en": "Peak year for US debt to be refinanced"
+      },
+      "from": {
+        "it": "2028",
+        "en": "2028"
+      },
+      "to": {
+        "it": "2031",
+        "en": "2031"
+      },
+      "note": {
+        "it": "Ogni rifinanziamento può portare un nuovo rating.",
+        "en": "Each refinancing can bring a new rating."
+      }
+    },
+    {
+      "topic": {
+        "it": "Primi rating a nuovi clienti",
+        "en": "First ratings for new clients"
+      },
+      "from": {
+        "it": "il livello di un anno fa",
+        "en": "the level of a year ago"
+      },
+      "to": {
+        "it": "+40%, il massimo da cinque anni",
+        "en": "up 40%, the most in five years"
+      },
+      "note": {
+        "it": "Diventano ricavi ricorrenti negli anni dopo.",
+        "en": "They turn into recurring revenue in later years."
+      }
+    },
+    {
+      "topic": {
+        "it": "Clienti che pagano per portare i dati Moody's nella propria IA",
+        "en": "Customers paying to bring Moody's data into their own AI"
+      },
+      "from": {
+        "it": "meno della metà, un trimestre fa",
+        "en": "less than half, a quarter ago"
+      },
+      "to": {
+        "it": "più che raddoppiati",
+        "en": "more than doubled"
+      },
+      "note": {
+        "it": "La base di partenza, precisa, è ancora piccola.",
+        "en": "The starting base, he notes, is still small."
+      }
+    }
+  ],
+  "dictionary": {
+    "w": 8488,
+    "p": 140,
+    "n": 74,
+    "u": 75
+  },
+  "file": "MCO_2026Q3.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}

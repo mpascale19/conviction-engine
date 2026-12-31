@@ -1,0 +1,207 @@
+{
+  "ticker": "CVX",
+  "quarter": "T3 '26",
+  "call_date": "2026-10-30",
+  "tone": 80,
+  "tone_why": {
+    "it": "Utile di 9,9 miliardi di dollari in un trimestre in cui il petrolio è oscillato fra 68 e 132 dollari al barile. La produzione è vicina a 4 milioni di barili al giorno e le raffinerie americane non hanno mai lavorato tanto greggio. Il tono è molto sicuro: il portafoglio, dice il capo, è «il migliore di sempre», e punta sul Venezuela, dove vuole raddoppiare la produzione. I prezzi alti però non lo tentano: riacquisti di azioni e piani di spesa non cambiano.",
+    "en": "Earnings of $9.9 billion in a quarter when oil swung between $68 and $132 a barrel. Output is close to 4 million barrels a day, and its US refineries have never run as much crude. The tone is very sure: the portfolio, says the CEO, is \"the best that it's ever been\", and he bets on Venezuela, where he wants to double production. High prices do not tempt him, though: buybacks and spending plans do not change."
+  },
+  "guidance": [
+    {
+      "metric": {
+        "it": "Produzione in Venezuela entro il 2031",
+        "en": "Production in Venezuela by 2031"
+      },
+      "value": {
+        "it": "circa 600.000 barili al giorno, il doppio di oggi",
+        "en": "about 600,000 barrels a day, double today's level"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Produzione in Venezuela a fine 2026",
+        "en": "Production in Venezuela at the end of 2026"
+      },
+      "value": {
+        "it": "circa 300.000 barili al giorno, +20% in 12 mesi",
+        "en": "about 300,000 barrels a day, up 20% in 12 months"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Produzione nel bacino Permiano",
+        "en": "Production in the Permian Basin"
+      },
+      "value": {
+        "it": "stabile sopra 1 milione di barili al giorno",
+        "en": "steady above 1 million barrels a day"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Centrale elettrica Kilby, in Texas",
+        "en": "Kilby power plant, in Texas"
+      },
+      "value": {
+        "it": "prima energia nel 2028, piena potenza nel 2031",
+        "en": "first power in 2028, full power in 2031"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Investimenti 2026",
+        "en": "2026 investment"
+      },
+      "value": {
+        "it": "nella parte bassa della previsione",
+        "en": "at the low end of guidance"
+      },
+      "direction": "confermata"
+    }
+  ],
+  "qa": [
+    {
+      "question": {
+        "it": "Come gestite i rischi in Venezuela?",
+        "en": "How do you manage the risks in Venezuela?"
+      },
+      "answer_summary": {
+        "it": "Vendono loro tutto il greggio e controllano gli incassi. Il piano si paga da sé, senza altro capitale.",
+        "en": "They sell all the crude themselves and control the cash. The plan pays for itself, with no extra capital."
+      },
+      "directness": 5
+    },
+    {
+      "question": {
+        "it": "A che punto è il rinnovo della concessione in Kazakistan?",
+        "en": "Where does the concession renewal in Kazakhstan stand?"
+      },
+      "answer_summary": {
+        "it": "Si avanza e non vede segnali d'allarme; su richieste del governo e tempi non commenta.",
+        "en": "Progress, and no red flags; no comment on the government's requests or the timing."
+      },
+      "directness": 2
+    },
+    {
+      "question": {
+        "it": "Con un bilancio così forte, cambierete l'uso della cassa?",
+        "en": "With a balance sheet this strong, will you change how you use cash?"
+      },
+      "answer_summary": {
+        "it": "No: i prezzi sono troppo volatili. Prima il dividendo, poi investimenti, bilancio e riacquisti.",
+        "en": "No: prices are too volatile. Dividend first, then investment, balance sheet and buybacks."
+      },
+      "directness": 5
+    },
+    {
+      "question": {
+        "it": "Che cosa vi riporterebbe a crescere nel Permiano?",
+        "en": "What would bring you back to growth in the Permian?"
+      },
+      "answer_summary": {
+        "it": "Non fa ipotesi: per ora vuole ricavare di più dalla produzione attuale.",
+        "en": "He does not speculate: for now the aim is to get more from current output."
+      },
+      "directness": 2
+    },
+    {
+      "question": {
+        "it": "Con i conflitti in corso, comprerete altre aziende?",
+        "en": "With the ongoing conflicts, will you buy other companies?"
+      },
+      "answer_summary": {
+        "it": "Non vede buchi da colmare e ricorda che i grandi affari non si fanno col petrolio a 100 dollari.",
+        "en": "He sees no gaps to fill and recalls that great deals are not done with oil at $100."
+      },
+      "directness": 4
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {
+        "it": "Chi vende il greggio venezuelano",
+        "en": "Who sells the Venezuelan crude"
+      },
+      "from": {
+        "it": "la compagnia di Stato PDVSA",
+        "en": "the state company PDVSA"
+      },
+      "to": {
+        "it": "Chevron, al 100%",
+        "en": "Chevron, 100% of it"
+      },
+      "note": {
+        "it": "Così controlla anche gli incassi, le tasse e i costi da pagare.",
+        "en": "This way it also controls revenue, taxes and costs to be paid."
+      }
+    },
+    {
+      "topic": {
+        "it": "Greggio lavorato che viene dai propri pozzi",
+        "en": "Refined crude that comes from its own wells"
+      },
+      "from": {
+        "it": "circa 15%, in passato",
+        "en": "about 15% in the past"
+      },
+      "to": {
+        "it": "intorno al 50%",
+        "en": "in the 50% range"
+      },
+      "note": {
+        "it": "Con le guerre in corso dipende meno da noli e assicurazioni cari.",
+        "en": "With wars under way, it depends less on costly freight and insurance."
+      }
+    },
+    {
+      "topic": {
+        "it": "Area dove cercare nuovi giacimenti",
+        "en": "Acreage for finding new fields"
+      },
+      "from": {
+        "it": "la metà, due anni fa",
+        "en": "half as much two years ago"
+      },
+      "to": {
+        "it": "22 milioni di acri in più",
+        "en": "22 million acres more"
+      },
+      "note": {
+        "it": "La spesa in ricerca salirà del 50% rispetto al 2025.",
+        "en": "Exploration spending will rise 50% from 2025."
+      }
+    },
+    {
+      "topic": {
+        "it": "Tariffe di trasporto nel Bakken",
+        "en": "Transport tariffs in the Bakken"
+      },
+      "from": {
+        "it": "piene",
+        "en": "in full"
+      },
+      "to": {
+        "it": "dimezzate, −50%",
+        "en": "cut in half, −50%"
+      },
+      "note": {
+        "it": "Più pozzi diventano convenienti; nel quarto trimestre costa una perdita contabile di 3–4 miliardi di dollari.",
+        "en": "More wells become profitable; it brings an accounting loss of $3–4 billion in the fourth quarter."
+      }
+    }
+  ],
+  "dictionary": {
+    "w": 8318,
+    "p": 176,
+    "n": 66,
+    "u": 78
+  },
+  "file": "CVX_2026Q3.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}

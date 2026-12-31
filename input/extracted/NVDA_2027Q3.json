@@ -1,0 +1,207 @@
+{
+  "ticker": "NVDA",
+  "quarter": "T3 '27 (anno fiscale)",
+  "call_date": "2026-11-17",
+  "tone": 80,
+  "tone_why": {
+    "it": "Trimestre record: ricavi a 116 miliardi di dollari, più del doppio di un anno fa, e crescita prevista per il 2028 alzata dal 70% al 75%. Il lancio dei nuovi sistemi Vera Rubin è il più rapido della sua storia. Ma è la prima call senza Jensen Huang, dimesso pochi giorni prima: secondo il consiglio, per comportamenti personali contrari al codice aziendale (tornerà alla guida il 23 novembre). Colette Kress, capo ad interim, ripete «il nostro slancio è reale»; sulle dimissioni non si accettano domande.",
+    "en": "A record quarter: revenue of $116 billion, more than double a year ago, with the 2028 growth outlook raised from 70% to 75%. The new Vera Rubin systems are its fastest launch ever. But it is the first call without Jensen Huang, who had resigned days earlier: according to the board, over personal behavior that broke the company's code of conduct (he came back as CEO on November 23). Interim CEO Colette Kress repeats that \"our momentum is real\"; no questions allowed on the resignation."
+  },
+  "guidance": [
+    {
+      "metric": {
+        "it": "Crescita dei ricavi, anno fiscale 2028",
+        "en": "Fiscal 2028 revenue growth"
+      },
+      "value": {
+        "it": "circa +75% (era +70%)",
+        "en": "about 75% (was 70%)"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Ricavi quarto trimestre",
+        "en": "Fourth-quarter revenue"
+      },
+      "value": {
+        "it": "130 miliardi di dollari ±3%",
+        "en": "$130 billion ±3%"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Margine lordo quarto trimestre",
+        "en": "Fourth-quarter gross margin"
+      },
+      "value": {
+        "it": "71–72%, il punto più basso",
+        "en": "71–72%, the low point"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Margine lordo, anno fiscale 2028",
+        "en": "Fiscal 2028 gross margin"
+      },
+      "value": {
+        "it": "72–73%",
+        "en": "72–73%"
+      },
+      "direction": "confermata"
+    },
+    {
+      "metric": {
+        "it": "Ricavi dai processori (CPU), anno fiscale 2028",
+        "en": "Fiscal 2028 processor (CPU) revenue"
+      },
+      "value": {
+        "it": "più del doppio",
+        "en": "more than double"
+      },
+      "direction": "confermata"
+    }
+  ],
+  "qa": [
+    {
+      "question": {
+        "it": "Perché alzate la crescita 2028? La domanda vale ancora il 100%?",
+        "en": "Why raise 2028 growth? Is demand still worth 100%?"
+      },
+      "answer_summary": {
+        "it": "Più domanda e più forniture. Le nuove regole sull'export le studia ancora; del 100% non parla.",
+        "en": "More demand and more supply. Still studying the new export rules; no word on the 100%."
+      },
+      "directness": 3
+    },
+    {
+      "question": {
+        "it": "Cosa può cambiare senza Huang?",
+        "en": "What could change without Huang?"
+      },
+      "answer_summary": {
+        "it": "I clienti e i fornitori restano al loro fianco. Il nuovo capo si cerca dentro e fuori, senza forzare i tempi.",
+        "en": "Customers and suppliers stand behind them. The search covers insiders and outsiders and will not be rushed."
+      },
+      "directness": 3
+    },
+    {
+      "question": {
+        "it": "Accettereste margini più bassi per difendervi dai chip su misura?",
+        "en": "Would you accept lower margins to fend off custom chips?"
+      },
+      "answer_summary": {
+        "it": "Conferma i margini del 2028; sui concorrenti e sui prezzi futuri non entra.",
+        "en": "Confirms 2028 margins; does not go into rivals or future prices."
+      },
+      "directness": 2
+    },
+    {
+      "question": {
+        "it": "È nuova la frase sugli impegni con i cloud specializzati in IA?",
+        "en": "Is the wording on commitments to AI-focused clouds new?"
+      },
+      "answer_summary": {
+        "it": "No, non è cambiato nulla: la garanzia parte solo quando il centro dati è finanziato e pronto.",
+        "en": "No, nothing changed: the guarantee starts only once the data center is funded and ready."
+      },
+      "directness": 5
+    },
+    {
+      "question": {
+        "it": "La nuova politica può frenare il 2028?",
+        "en": "Could the new politics slow down 2028?"
+      },
+      "answer_summary": {
+        "it": "Non dice se ha parlato col governo: la domanda, sostiene, continua anche nel 2028.",
+        "en": "Does not say whether it has spoken with the government: demand, she argues, carries on into 2028."
+      },
+      "directness": 2
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {
+        "it": "Chi guida l'azienda",
+        "en": "Who leads the company"
+      },
+      "from": {
+        "it": "Jensen Huang",
+        "en": "Jensen Huang"
+      },
+      "to": {
+        "it": "Colette Kress, ad interim",
+        "en": "Colette Kress, as interim CEO"
+      },
+      "note": {
+        "it": "Il consiglio cercava un successore; il 23 novembre ha richiamato Huang.",
+        "en": "The board was looking for a successor; on November 23 it brought Huang back."
+      }
+    },
+    {
+      "topic": {
+        "it": "Ordini in mano ai grandi cloud",
+        "en": "Orders held by the big clouds"
+      },
+      "from": {
+        "it": "2 mila miliardi di dollari, tre mesi fa",
+        "en": "$2 trillion three months ago"
+      },
+      "to": {
+        "it": "2,5 mila miliardi",
+        "en": "$2.5 trillion"
+      },
+      "note": {
+        "it": "Sono i clienti di Nvidia: più ordini per loro, più chip da comprare.",
+        "en": "They are Nvidia's customers: more orders for them mean more chips to buy."
+      }
+    },
+    {
+      "topic": {
+        "it": "Chip Hopper per la Cina",
+        "en": "Hopper chips for China"
+      },
+      "from": {
+        "it": "2,4 miliardi di dollari di vendite nel trimestre",
+        "en": "$2.4 billion of sales in the quarter"
+      },
+      "to": {
+        "it": "spedizioni ferme",
+        "en": "no longer shipping"
+      },
+      "note": {
+        "it": "Le previsioni non ne contano nessuna.",
+        "en": "The outlook counts none."
+      }
+    },
+    {
+      "topic": {
+        "it": "Cassa restituita agli azionisti",
+        "en": "Cash returned to shareholders"
+      },
+      "from": {
+        "it": "60% da inizio anno, ad agosto",
+        "en": "60% year to date in August"
+      },
+      "to": {
+        "it": "65% da inizio anno",
+        "en": "65% year to date"
+      },
+      "note": {
+        "it": "Autorizzati altri 150 miliardi di riacquisti di azioni.",
+        "en": "Another $150 billion of buybacks authorized."
+      }
+    }
+  ],
+  "dictionary": {
+    "w": 6414,
+    "p": 99,
+    "n": 35,
+    "u": 54
+  },
+  "file": "NVDA_2027Q3.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}

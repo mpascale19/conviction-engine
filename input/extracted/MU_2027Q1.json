@@ -1,0 +1,207 @@
+{
+  "ticker": "MU",
+  "quarter": "T1 '27 (anno fiscale)",
+  "call_date": "2026-12-17",
+  "tone": 80,
+  "tone_why": {
+    "it": "Settimo trimestre record di fila: ricavi a 63,6 miliardi di dollari, più del quadruplo di un anno fa, con un margine lordo dell'87%. L'IA ha fame di memoria e l'offerta non basta: la più veloce, la HBM, è già tutta venduta per il 2027. Il tono resta molto fiducioso, ma compare una cautela: limiti all'export, regole e finanziamenti dei centri dati e consumi deboli hanno pesato sulle previsioni di domanda, soprattutto per la memoria che archivia i dati (NAND).",
+    "en": "A seventh straight record quarter: revenue of $63.6 billion, more than four times a year ago, with an 87% gross margin. AI is hungry for memory and supply falls short: the fastest kind, HBM, is already sold out for 2027. The tone stays very confident, but a note of caution appears: export limits, data center rules and financing, and weak consumers have weighed on the demand outlook, mainly for the memory that stores data (NAND)."
+  },
+  "guidance": [
+    {
+      "metric": {
+        "it": "Ricavi secondo trimestre",
+        "en": "Second-quarter revenue"
+      },
+      "value": {
+        "it": "68 miliardi di dollari ±1,5, un altro record",
+        "en": "$68 billion ±$1.5 billion, another record"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Utile per azione secondo trimestre",
+        "en": "Second-quarter EPS"
+      },
+      "value": {
+        "it": "43,50 $ ±1",
+        "en": "$43.50 ±$1"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Margine lordo, anno fiscale 2027",
+        "en": "Fiscal 2027 gross margin"
+      },
+      "value": {
+        "it": "circa 87% nel secondo trimestre, simile dopo",
+        "en": "about 87% in the second quarter, similar afterwards"
+      },
+      "direction": "prima"
+    },
+    {
+      "metric": {
+        "it": "Domanda di memoria DRAM dai centri dati, 2027 e 2028",
+        "en": "Data center demand for DRAM memory, 2027 and 2028"
+      },
+      "value": {
+        "it": "più forte delle stime precedenti",
+        "en": "stronger than prior estimates"
+      },
+      "direction": "alzata"
+    },
+    {
+      "metric": {
+        "it": "Telefoni venduti nel mondo nel 2026",
+        "en": "Smartphones sold worldwide in 2026"
+      },
+      "value": {
+        "it": "calo vicino al 20%, peggio del previsto",
+        "en": "down close to 20%, worse than expected"
+      },
+      "direction": "ridotta"
+    }
+  ],
+  "qa": [
+    {
+      "question": {
+        "it": "I clienti cinesi vogliono uscire dai contratti?",
+        "en": "Are Chinese customers trying to get out of contracts?"
+      },
+      "answer_summary": {
+        "it": "Un effetto c'è, più sulla NAND. La Cina è una quota a una cifra dei ricavi, senza accordi pluriennali.",
+        "en": "There is some impact, mostly in NAND. China is a single-digit share of revenue, with no multi-year deals."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Come si risolve la debolezza dei consumi?",
+        "en": "How does the consumer weakness get resolved?"
+      },
+      "answer_summary": {
+        "it": "Spostando la produzione verso i centri dati, ma servono un paio di trimestri. Ripresa attesa nel secondo semestre 2027.",
+        "en": "By shifting output to data centers, which takes a couple of quarters. Rebound expected in the second half of 2027."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "La previsione conta già i limiti all'export?",
+        "en": "Does the outlook already include export limits?"
+      },
+      "answer_summary": {
+        "it": "Sì: tutti i fattori insieme tolgono alla domanda una percentuale a una cifra nel 2027 e nel 2028.",
+        "en": "Yes: all factors together take a single-digit percentage off demand in 2027 and 2028."
+      },
+      "directness": 5
+    },
+    {
+      "question": {
+        "it": "Quanto può durare un margine dell'87%?",
+        "en": "How long can an 87% margin last?"
+      },
+      "answer_summary": {
+        "it": "Livelli simili per tutto l'anno fiscale 2027. Oltre, nessuna cifra.",
+        "en": "Similar levels through fiscal 2027. No figure beyond that."
+      },
+      "directness": 4
+    },
+    {
+      "question": {
+        "it": "Se la domanda rallenta, potete frenare?",
+        "en": "If demand slows, can you hit the brakes?"
+      },
+      "answer_summary": {
+        "it": "Sì: quasi metà degli investimenti è edilizia, e le macchine si ordinano seguendo i contratti.",
+        "en": "Yes: nearly half of investment is construction, and equipment orders follow the contracts."
+      },
+      "directness": 4
+    }
+  ],
+  "language_changes": [
+    {
+      "topic": {
+        "it": "Accordi pluriennali con i clienti",
+        "en": "Multi-year customer agreements"
+      },
+      "from": {
+        "it": "19 alla fine del trimestre scorso",
+        "en": "19 at the end of last quarter"
+      },
+      "to": {
+        "it": "29",
+        "en": "29"
+      },
+      "note": {
+        "it": "I ricavi minimi già impegnati sono circa 172 miliardi di dollari.",
+        "en": "Minimum revenue already committed is about $172 billion."
+      }
+    },
+    {
+      "topic": {
+        "it": "Aumento delle spese operative 2027",
+        "en": "Rise in 2027 operating expenses"
+      },
+      "from": {
+        "it": "1 miliardo di dollari, previsto a giugno",
+        "en": "$1 billion, forecast in June"
+      },
+      "to": {
+        "it": "circa 3 miliardi",
+        "en": "about $3 billion"
+      },
+      "note": {
+        "it": "Pesano i premi ai dipendenti e la ricerca.",
+        "en": "Driven by staff incentives and research."
+      }
+    },
+    {
+      "topic": {
+        "it": "Riacquisto di azioni",
+        "en": "Share buybacks"
+      },
+      "from": {
+        "it": "35 miliardi di dollari autorizzati a ottobre",
+        "en": "$35 billion authorized in October"
+      },
+      "to": {
+        "it": "altri 36 miliardi",
+        "en": "another $36 billion"
+      },
+      "note": {
+        "it": "Dal 9 dicembre ne ha già spesi circa 19.",
+        "en": "About $19 billion already spent since December 9."
+      }
+    },
+    {
+      "topic": {
+        "it": "Peso della Cina sui ricavi",
+        "en": "China's share of revenue"
+      },
+      "from": {
+        "it": "a due cifre, un anno fa",
+        "en": "double digits a year ago"
+      },
+      "to": {
+        "it": "a una cifra",
+        "en": "single digit"
+      },
+      "note": {
+        "it": "Nessun accordo pluriennale con clienti cinesi.",
+        "en": "No multi-year agreements with Chinese customers."
+      }
+    }
+  ],
+  "dictionary": {
+    "w": 6992,
+    "p": 104,
+    "n": 49,
+    "u": 49
+  },
+  "file": "MU_2027Q1.json",
+  "source": "Alpha Vantage transcript (non ridistribuito)",
+  "extracted_by": "Claude (estrazione manuale, stessa forma del passo automatico)"
+}
