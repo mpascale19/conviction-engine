@@ -1,6 +1,6 @@
 {
- "generated_at": "2027-01-01T02:55:17+00:00",
- "changed_at": "2027-01-01T02:55:17+00:00",
+ "generated_at": "2027-01-01T15:07:36+00:00",
+ "changed_at": "2027-01-01T15:07:36+00:00",
  "groups": [
   {
    "nome": {
@@ -35152,7 +35152,7 @@
     },
     {
      "m": "2026-11",
-     "b": 2264,
+     "b": 2265,
      "s": 6119,
      "r": 27.0,
      "co": 1,
@@ -35160,16 +35160,16 @@
     },
     {
      "m": "2026-12",
-     "b": 2221,
-     "s": 5755,
-     "r": 27.8,
+     "b": 2234,
+     "s": 5775,
+     "r": 27.9,
      "co": 1,
-     "part": true
+     "part": false
     },
     {
      "m": "2027-01",
-     "b": 1864,
-     "s": 4414,
+     "b": 1877,
+     "s": 4434,
      "r": 29.7,
      "co": 1,
      "part": true
@@ -35178,8 +35178,8 @@
    "now": {
     "m": "2027-01",
     "r": 29.7,
-    "b": 1864,
-    "s": 4414,
+    "b": 1877,
+    "s": 4434,
     "co": 1,
     "from": "2026-11-01",
     "to": "2027-01-01",
@@ -35188,8 +35188,8 @@
    },
    "test": {
     "from": "2006-03",
-    "to": "2026-11",
-    "months": 249,
+    "to": "2026-12",
+    "months": 250,
     "bands": [
      [
       17.8,
@@ -35197,7 +35197,7 @@
      ],
      [
       26.1,
-      31.3
+      31.2
      ],
      [
       31.3,
@@ -35261,7 +35261,7 @@
      }
     }
    },
-   "through": "2026-12-30"
+   "through": "2026-12-31"
   },
   "series": [
    {
@@ -36324,9 +36324,9 @@
   "items": 100
  },
  "radar": {
-  "n": 619,
+  "n": 621,
   "clusters": 147,
-  "through": "2026-12-30",
+  "through": "2026-12-31",
   "pending": 0,
   "top": [
    {
@@ -38542,7 +38542,7 @@
   "with_quotes": 17102,
   "from": "2016-11-29",
   "pending": 0,
-  "updated": "2026-12-31T23:57:27+00:00",
+  "updated": "2027-01-01T07:44:49+00:00",
   "now": {
    "up": 59,
    "down": 65,
@@ -39364,7 +39364,7 @@
  "alphavantage": {
   "earnings": 399,
   "total": 400,
-  "calendar_on": "2026-12-31",
+  "calendar_on": "2027-01-01",
   "listing_on": "2026-12-31",
   "not_listed": []
  },
@@ -39596,7 +39596,7 @@
    "net_musd": 2.001,
    "cluster": false,
    "errors": 0,
-   "next_report": "2027-02-09",
+   "next_report": null,
    "hq": {
     "city": "Woonsocket",
     "st": "RI",
@@ -39908,7 +39908,7 @@
    "net_musd": 1.143,
    "cluster": false,
    "errors": 0,
-   "next_report": null,
+   "next_report": "2027-02-24",
    "hq": {
     "city": "Houston",
     "st": "TX",
@@ -40142,7 +40142,7 @@
    "net_musd": 0.0,
    "cluster": false,
    "errors": 0,
-   "next_report": null,
+   "next_report": "2027-02-24",
    "hq": {
     "city": "San Francisco",
     "st": "CA",
@@ -40220,7 +40220,7 @@
    "net_musd": 0.2,
    "cluster": false,
    "errors": 0,
-   "next_report": null,
+   "next_report": "2027-02-24",
    "hq": {
     "city": "Framingham",
     "st": "MA",
@@ -40376,7 +40376,7 @@
    "net_musd": -0.547,
    "cluster": false,
    "errors": 0,
-   "next_report": "2027-02-09",
+   "next_report": null,
    "hq": {
     "city": "Philadelphia",
     "st": "PA",
@@ -40961,7 +40961,7 @@
    "net_musd": 0.237,
    "cluster": false,
    "errors": 0,
-   "next_report": "2027-02-09",
+   "next_report": null,
    "hq": {
     "city": "Cedar Rapids",
     "st": "IA",
@@ -41351,7 +41351,7 @@
    "net_musd": 0.0,
    "cluster": false,
    "errors": 0,
-   "next_report": "2027-02-09",
+   "next_report": null,
    "hq": {
     "city": "Foster City",
     "st": "CA",
@@ -41819,7 +41819,7 @@
    "net_musd": 0.0,
    "cluster": false,
    "errors": 0,
-   "next_report": null,
+   "next_report": "2027-02-24",
    "hq": {
     "city": "Miramar",
     "st": "FL",
@@ -42248,7 +42248,7 @@
    "net_musd": 0.0,
    "cluster": false,
    "errors": 0,
-   "next_report": null,
+   "next_report": "2027-02-24",
    "hq": {
     "city": "Mooresville",
     "st": "NC",
@@ -42755,7 +42755,7 @@
    "net_musd": -363.456,
    "cluster": false,
    "errors": 0,
-   "next_report": null,
+   "next_report": "2027-02-24",
    "hq": {
     "city": "Houston",
     "st": "TX",
@@ -42794,7 +42794,7 @@
    "net_musd": -0.186,
    "cluster": false,
    "errors": 0,
-   "next_report": null,
+   "next_report": "2027-02-24",
    "hq": {
     "city": "Long Island City",
     "st": "NY",
@@ -43691,7 +43691,7 @@
    "net_musd": 0.0,
    "cluster": false,
    "errors": 0,
-   "next_report": "2027-02-09",
+   "next_report": null,
    "hq": {
     "city": "Atlanta",
     "st": "GA",
@@ -43730,7 +43730,7 @@
    "net_musd": 0.0,
    "cluster": false,
    "errors": 0,
-   "next_report": null,
+   "next_report": "2027-02-24",
    "hq": {
     "city": "San Diego",
     "st": "CA",
@@ -43769,7 +43769,7 @@
    "net_musd": -0.636,
    "cluster": false,
    "errors": 0,
-   "next_report": null,
+   "next_report": "2027-02-24",
    "hq": {
     "city": "Houston",
     "st": "TX",
@@ -43808,7 +43808,7 @@
    "net_musd": 0.0,
    "cluster": false,
    "errors": 0,
-   "next_report": null,
+   "next_report": "2027-02-24",
    "hq": {
     "city": "New York",
     "st": "NY",
@@ -43847,7 +43847,7 @@
    "net_musd": -0.772,
    "cluster": false,
    "errors": 0,
-   "next_report": "2027-02-09",
+   "next_report": null,
    "hq": {
     "city": "Kingwood",
     "st": "TX",
@@ -44510,7 +44510,7 @@
    "net_musd": 0.0,
    "cluster": false,
    "errors": 0,
-   "next_report": "2027-02-09",
+   "next_report": null,
    "hq": {
     "city": "Dearborn",
     "st": "MI",
@@ -45212,7 +45212,7 @@
    "net_musd": 0.0,
    "cluster": false,
    "errors": 0,
-   "next_report": null,
+   "next_report": "2027-02-24",
    "hq": {
     "city": "Santa Clara",
     "st": "CA",
@@ -45329,7 +45329,7 @@
    "net_musd": -0.08,
    "cluster": false,
    "errors": 0,
-   "next_report": null,
+   "next_report": "2027-02-24",
    "hq": {
     "city": "Plainview",
     "st": "NY",
@@ -45758,7 +45758,7 @@
    "net_musd": -1.756,
    "cluster": false,
    "errors": 0,
-   "next_report": "2027-02-09",
+   "next_report": null,
    "hq": {
     "city": "Tulsa",
     "st": "OK",
@@ -46382,7 +46382,7 @@
    "net_musd": 0.0,
    "cluster": false,
    "errors": 0,
-   "next_report": null,
+   "next_report": "2027-02-24",
    "hq": {
     "city": "Thornton",
     "st": "CO",
@@ -46460,7 +46460,7 @@
    "net_musd": 0.0,
    "cluster": false,
    "errors": 0,
-   "next_report": null,
+   "next_report": "2027-02-24",
    "hq": {
     "city": "Minnetonka",
     "st": "MN",
@@ -46928,7 +46928,7 @@
    "net_musd": -20.302,
    "cluster": false,
    "errors": 0,
-   "next_report": "2027-02-09",
+   "next_report": null,
    "hq": {
     "city": "New York",
     "st": "NY",
@@ -47474,7 +47474,7 @@
    "net_musd": -40.397,
    "cluster": false,
    "errors": 0,
-   "next_report": "2027-02-09",
+   "next_report": null,
    "hq": {
     "city": "Bethesda",
     "st": "MD",
@@ -47786,7 +47786,7 @@
    "net_musd": -0.026,
    "cluster": false,
    "errors": 0,
-   "next_report": null,
+   "next_report": "2027-02-24",
    "hq": {
     "city": "Scottsdale",
     "st": "AZ",
@@ -48410,7 +48410,7 @@
    "net_musd": -13.373,
    "cluster": false,
    "errors": 0,
-   "next_report": null,
+   "next_report": "2027-02-24",
    "hq": {
     "city": "Sunnyvale",
     "st": "CA",
@@ -49619,7 +49619,7 @@
    "net_musd": 0.0,
    "cluster": false,
    "errors": 0,
-   "next_report": null,
+   "next_report": "2027-02-24",
    "hq": {
     "city": "Burlingame",
     "st": "CA",
@@ -50360,7 +50360,7 @@
    "net_musd": 18.734,
    "cluster": true,
    "errors": 0,
-   "next_report": null,
+   "next_report": "2027-02-24",
    "hq": {
     "city": "Miami Beach",
     "st": "FL",
@@ -50555,7 +50555,7 @@
    "net_musd": 0.0,
    "cluster": false,
    "errors": 0,
-   "next_report": null,
+   "next_report": "2027-02-24",
    "hq": {
     "city": "Louisville",
     "st": "KY",
@@ -50633,7 +50633,7 @@
    "net_musd": 0.0,
    "cluster": false,
    "errors": 0,
-   "next_report": null,
+   "next_report": "2027-02-24",
    "hq": {
     "city": "Boston",
     "st": "MA",
@@ -51600,7 +51600,7 @@
    "last": {
     "d": "2026-12-31",
     "c": 1137.64,
-    "v": 22865
+    "v": 23300
    },
    "tx": 292,
    "buyers": 0,
@@ -51608,7 +51608,7 @@
    "net_musd": 0.0,
    "cluster": false,
    "errors": 0,
-   "next_report": null,
+   "next_report": "2027-02-24",
    "hq": {
     "city": "Arlington",
     "st": "VA",
@@ -51834,7 +51834,7 @@
    "last": {
     "d": "2026-12-31",
     "c": 42.85,
-    "v": 338518
+    "v": 338500
    },
    "tx": 657,
    "buyers": 1,
@@ -51998,7 +51998,7 @@
    "net_musd": -16.481,
    "cluster": false,
    "errors": 0,
-   "next_report": "2027-02-09",
+   "next_report": null,
    "hq": {
     "city": "Atlanta",
     "st": "GA",
@@ -52037,7 +52037,7 @@
    "net_musd": 0.01,
    "cluster": false,
    "errors": 0,
-   "next_report": "2027-02-09",
+   "next_report": null,
    "hq": {
     "city": "New York",
     "st": "NY",
@@ -52427,7 +52427,7 @@
    "net_musd": 0.0,
    "cluster": false,
    "errors": 0,
-   "next_report": null,
+   "next_report": "2027-02-24",
    "hq": {
     "city": "Houston",
     "st": "TX",
@@ -54338,7 +54338,7 @@
    "net_musd": 0.0,
    "cluster": false,
    "errors": 0,
-   "next_report": null,
+   "next_report": "2027-02-24",
    "hq": {
     "city": "Toledo",
     "st": "OH",
@@ -54650,7 +54650,7 @@
    "net_musd": -1094.657,
    "cluster": false,
    "errors": 0,
-   "next_report": null,
+   "next_report": "2027-02-24",
    "hq": {
     "city": "Scottsdale",
     "st": "AZ",
@@ -54923,7 +54923,7 @@
    "net_musd": 0.0,
    "cluster": false,
    "errors": 0,
-   "next_report": "2027-02-09",
+   "next_report": null,
    "hq": {
     "city": "El Segundo",
     "st": "CA",
